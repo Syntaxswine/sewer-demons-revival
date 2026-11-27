@@ -1,0 +1,44 @@
+:: TheThroat [threshold]
+The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes
+soft and wet and unmistakably red, faintly moving, warm through your boots in a way the
+cold front of the mouth is not — the most alive surface you have walked on down here,
+because it is not a street pretending to be a body but a body not bothering to pretend.
+Partway across it you feel the floor *taste* you, a slow gathering of attention through
+the soles of your feet, an appraisal, a savouring.
+
+Here, at the back, two ways offer themselves. A flight of stairs has been cut into the
+throat-stone, switchbacking down past the last of the teeth into firelight and smoke and
+the carnival roar — the way down into the Shambles, the way everything taken eventually
+goes. And straight back, where the throat tips into a peristaltic dark that is neither the
+sewer above nor the stairs below, hangs the uvula: a soft red pendulum the size of a
+church bell, swaying gently in the breath. To touch it, some old animal reflex tells you,
+is to trigger the swallow — the third way, the mouth's own way, down its gullet into the
+gut of the thing the whole of hell is the inside of.
+
+<<if not $throatVoiceHeard>>
+There is a voice in the red dark behind the uvula — thick, half-drowned, a person caught mid-swallow
+and lodged there, neither freed nor gone down, speaking out of the soft wet throat of the thing.
+<<linkreplace "Lean toward the red dark and listen to the one the mouth half-took">><<nobr>><<set $throatVoiceHeard to true>><<if not $heardOfWord>><<set $heardOfWord to true>><</if>>
+//Don't touch the pendulum,// it says, with great effort. //That's the swallow. That's what took me —
+I brushed it, just brushed it, wanting to know what it was, and it //took.// Don't.// A long wet pause.
+//And the arch — out front — over the throat. All those names. I never went back to read it, more fool
+me; everyone takes it for a tally and it's a //primer.// It can be //read,// and the reading is the one
+trick worth having down here. Go back to the front and stand under it like you mean it — before the
+dark draws you down here to me.//
+<</nobr>><</linkreplace>>
+<<else>>
+The dark behind the uvula has drawn the half-swallowed one a little further down; it no longer answers,
+and the wet red throat keeps swaying, patient, in the breath.
+<</if>>
+
+<<link "Down the stairs at the back of the throat, into the Shambles">><<goto "TheMidway">><</link>>
+<<link "Touch the uvula. See what the mouth does.">><<goto "EndingSwallowed">><</link>>
+<<link "Back to the front of the mouth">><<goto "Hellmouth">><</link>>
+
+
+/* ---------- THE ARRIVALS — waiting-room: reckoning + pen + sacks + rest ----------
+   Folded from TheReckoning / TheNewlyTaken / TheSackHeap / TheVestibule. This is the
+   seat of the §C arrivals-intro & work-curse (next phase): the intro will spawn the
+   player HERE among the newly-taken, with the sneak-out / take-the-curse fork. For now
+   it is reached aside from the hub, offers the rest, and keeps the strongest beats. */
+

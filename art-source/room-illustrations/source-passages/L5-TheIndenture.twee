@@ -1,0 +1,39 @@
+:: TheIndenture [threshold]
+You step into the line, and the clerk-thing's too-many eyes settle on you with something
+almost like relief — the recently-taken so seldom volunteer. It wets the nib of a claw,
+turns the ledger to a clean page, and asks, in a voice like a drawer of old paper, the only
+question the threshold ever truly asks: //what are you good for?//
+
+The answer, it explains without explaining, is a *posting*. You'll be bound to a station and
+returned to it whenever the world is done knocking you down — fed, housed, ''kept'', in
+exchange for the work, and for what the work makes of you, a little more each shift, until
+the books balance. It is the deep's great mercy and its great trap in one clause: bound to a
+post, you cannot really *die* down here. You can only become what the post is for. A second
+clerk is already folding away the clothes you came down in and setting out, in their place, a
+bundle of rough grey rags — //your work clothes now//, it conveys, without words, without asking.
+The clerk slides two contracts across the bone counter. They are the same contract. Only the floor,
+and what it turns you into, differ.
+
+The pen-light is bad and the page is darker than it should be, and when you bend to read the terms
+you find there are no terms — only the long incised list again, the register from the arch out front,
+run down the contract in the same not-language, with a blank cut at the foot of it the exact size of a
+name. The signing, you understand, is not agreement. It is *enrolment*: you are not promising to work,
+you are asking to be entered, and the difference is the whole of what the threshold is for. From the
+holding-pen behind you the wedding-ring man is still saying it is a mistake, and will be sorted, and
+here you are at the front of the line asking to be sorted first. The clerk turns the page a fraction
+toward you, patient as the throat, and waits — for the threshold never reaches, never takes; it only
+ever holds the page out, and lets you be the one who picks up the nib.
+
+<<link "Sign for the carnival cage — up among the lights, to play the oddity">>
+  <<run setup.takeWorkCurse("cage")>><<set $workOwed to true>>
+  <<goto "TheCageAct">>
+<</link>>
+<<link "Sign for the rendering vats — down in the works, to stir the boil">>
+  <<run setup.takeWorkCurse("vats")>><<set $workOwed to true>>
+  <<goto "TheBoilHouse">>
+<</link>>
+<<link "Take your hand back from the pen — step out of the line">><<goto "TheArrivals">><</link>>
+
+
+/* ---------- LAYER-5 BAD END (the swallow) ---------- */
+
