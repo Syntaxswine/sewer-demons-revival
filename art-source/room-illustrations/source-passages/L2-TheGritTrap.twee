@@ -1,0 +1,39 @@
+:: TheGritTrap [upper]
+The grit trap is a sunken bay where the flow slows and drops its heavy load — sand,
+stone, and a century of whatever the city poured down a drain and wished away, all of
+it settled into a grey bank that slopes down into water you can't see the bottom of.
+The smell here is mineral, gritty, almost clean compared to the mains — the smell of
+the river the sewer used to be.
+
+Step to the edge of the bank and the load resolves into its century of contents: not
+just sand but the silt of a thousand spilled pockets, a sediment of small lost things
+pressed flat by the weight of all the grit above them. Half-glimpsed in it: rings,
+coins, a wristwatch stopped at a time that mattered to someone. You can dig, if you
+don't mind what your hands come up wearing.
+
+<<if $gritLooted>>
+You've already picked the trap over. The rest is just grit and old sorrow.
+<<else>>
+Half-glimpsed in the heavy load the flow drops here: rings, coin, a wristwatch stopped
+at a time that mattered to someone — diggable, if you come back this way and don't mind
+what your hands come up wearing.
+<</if>>
+
+<<if not $sifterTalked>>
+A man sits in the heavy load, arms grey to the shoulder in it, sorting it handful by patient handful,
+and does not startle when your light finds him.
+<<linkreplace "Ask him what he's looking for">><<nobr>><<set $sifterTalked to true>>
+//Found a watch yet?// he says, not looking up. //Stopped at a time that mattered to someone. They
+all are.// His hands do not pause. //You'll dig past a hundred and not feel the one where you stopped
+mattering too — that's the trick of it, friend. There's no clean line, no step where the man ends and
+the sorting starts. You just look up one day and your hands are still going, and you can't think why
+you'd want them to quit.//
+<</nobr>><</linkreplace>>
+<<else>>
+The sifter sorts on, past speech now, his hands going of their own accord; he has nothing left to say
+that his hands aren't already saying.
+<</if>>
+
+<<link "Back to the screening hall">><<goto "TheScreeningHall">><</link>>
+
+
