@@ -86,6 +86,12 @@ painterly skins, editable sculpture and measured connection points. The
 [native assembly constraints](docs/contracts/native-assembly-v1.md) govern later
 physical binding; these assets do not yet provide walkable maps or collision.
 
+The active next round is the [walkable Hellmouth project](docs/projects/hellmouth-walkable.md):
+Artist authors traversal data from the accepted kit, Coder binds actual headless
+walking/story/saves, and UI builds the current-location/action projection. Its
+[walking contract](docs/contracts/hellmouth-walk-v1.md) keeps the first tests
+headless and records the physical/story boundary before native integration.
+
 ## Sources
 
 - [Original Twine game](https://github.com/Syntaxswine/sewer-demons)
