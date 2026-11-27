@@ -28,6 +28,15 @@ Stairs use the public authored-route provider with real endpoint support and
 measured width/headroom. No universal mesh collider, step solver or fall/fluid
 simulation is implied. Unsupported geometry needs refusal or a reviewed provider.
 
+Record physical stair flight width separately from the conservative usable query
+corridor. Prefer a centered 1.0 m traversal lane where supported, retaining the
+measured 1.55 m A1 flight width; an already-proved full-width lane may be kept.
+The public SDK binding validator requires endpoint support across the declared
+route-width square. Prove that complete landing footprint, not only the smaller
+actor footprint. Keep `validateBindings` intact; actor-only checks cannot replace
+that readiness gate. A2 may author the minimal real landing needed for this
+declared subset, with source/correction provenance and no invented destination.
+
 Authoring stays in A1 local coordinates. Coder records any positive-determinant
 art-to-query-world translation/yaw needed by the SDK, transforms geometry and
 anchors consistently, and retains it as immutable binding identity. No mirroring.
