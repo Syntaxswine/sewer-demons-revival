@@ -32,6 +32,27 @@
 - Do not update other games, consumer pins, engine sources or publication settings
   as a side effect. Publication and licensing decisions remain separate work.
 
+## Artist working rules
+
+- Work with the Coder, UI builder and Architect on bounded asset batches. Begin
+  with the original text and its passage references; the Architect reviews the
+  interpretation before finished artwork becomes the basis for maps.
+- Begin with a more complex source sculpt and simplify the production asset
+  toward one third of its original complexity. Use mesh complexity as the working
+  interpretation of size, preserve intended world dimensions and silhouette,
+  and retain the source sculpt for later revision. Record source and final counts
+  when available instead of claiming an unmeasured reduction.
+- Use skins for handles, straps and other shallow surface details. Keep geometry
+  where depth affects the silhouette, movement or interaction. Prefer painterly
+  skins with deliberate brushwork, color variation and wear over flat colors.
+- Break the conversion to 3D and reskinning into small, reviewable parts. Hand off
+  each asset with its source references, editable source, production mesh and
+  skins, measured complexity, visual previews and any integration limitations.
+  Coordinate runtime requirements with the Coder and presentation with UI.
+- Reserve one third of artist working time for self-directed projects or creative
+  exploration chosen by the Artist. Keep personal studies distinguishable from
+  accepted game assets and record actual work honestly when reporting time.
+
 ## Delivery
 
 - Run the checks relevant to the current change and record their results. Review
