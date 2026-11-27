@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 51,
-    "queuedPlaces": 136,
+    "selectedIllustrations": 55,
+    "queuedPlaces": 132,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -3678,7 +3678,7 @@
         "physicalLocationId": "TheGreatSink",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -3708,8 +3708,13 @@
               "Mouth shapes, galleries, rim stairs, iron ring/grate, lighting and water level"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewedCommit": "4d3dcfffc0e293989e5fe70fa68c45cc1410cae6",
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "05516adc0febd25bcab8e4ab5b4b346dfc58f08a"
+          },
           "kind": "room",
           "physicalLocationId": "TheGreatSink",
           "references": []
@@ -3742,7 +3747,7 @@
         "physicalLocationId": "TheCorkscrew",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -3772,8 +3777,13 @@
               "Exact tread profile, turn count, masonry niches and placement of borrowed light"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewedCommit": "4d3dcfffc0e293989e5fe70fa68c45cc1410cae6",
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "05516adc0febd25bcab8e4ab5b4b346dfc58f08a"
+          },
           "kind": "room",
           "physicalLocationId": "TheCorkscrew",
           "references": []
@@ -3806,7 +3816,7 @@
         "physicalLocationId": "TheOlderStair",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 2,
       "versions": [
         {
@@ -3868,8 +3878,13 @@
               "Depth, tread bowls and spacing, upper side gallery and exact lower bend"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewedCommit": "4d3dcfffc0e293989e5fe70fa68c45cc1410cae6",
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "05516adc0febd25bcab8e4ab5b4b346dfc58f08a"
+          },
           "kind": "room",
           "physicalLocationId": "TheOlderStair",
           "references": [
@@ -3907,7 +3922,7 @@
         "physicalLocationId": "TheChokedArch",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -3937,8 +3952,13 @@
               "Exact rubble, visible higher stair fragment, side-opening positions and mounted lamp design"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewedCommit": "4d3dcfffc0e293989e5fe70fa68c45cc1410cae6",
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "05516adc0febd25bcab8e4ab5b4b346dfc58f08a"
+          },
           "kind": "room",
           "physicalLocationId": "TheChokedArch",
           "references": []
@@ -3963,17 +3983,51 @@
         "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
         "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
         "passageSha256": "c64d45602a379e728689b948cf9f27245571dc83c87de601b8124494104b09e0",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheCounterweight.twee"
       },
       "originalDescription": "The counterweight-house is a tall slot of a room full of seized iron: a great stone block hung on a chain gone to orange lace, ringed by a sequence of pawls and ratchets and a sluice-gate cranked shut a century ago and never opened since. Nothing here wants to move.\n\nUp close the iron is more wreck than machine — the chain has wept itself into a single rusted column, the ratchet-teeth furred orange, the whole works fused by a hundred years of nobody. But the logic of it is still legible, if you read the wear: drop the pawls in order, let the block fall by stages, and the gate it governs will lift and let the standing water through. Some engineer's hand cut the sequence into the frame in a tidy stencilled script, sure once that whoever came after would want the drains to keep working.\n\nYou are, you suppose, whoever came after. The silence in the slot is the particular silence of a thing that has waited a long time to be of use again, and is in no hurry, because it has already outlasted everyone who knew its name.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheCounterweight",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L3/TheCounterweight-v1.png",
+          "sha256": "9487a6edc0bd17276a42f6008f49fa9b57ff1b1a984085accfe1242a91d10e06",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L3-TheCounterweight-v1.jpg",
+          "thumbnailSha256": "daa15a3761beb01b42a7443b6733ffb3f06ba9e439dde0f9bb0e708a865a0f35",
+          "recordPath": "art-source/room-illustrations/L3/TheCounterweight/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L3/TheCounterweight/v1.prompt.txt",
+          "promptSha256": "b68ecfd4868e52a30fc8b0759b2118083badef8d05a57f2a4afcf875f852b45f",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Raised stone block, rust-furred chain and seized pawl/ratchet frame",
+              "Closed sluice gate and coherent tall slot-like machine room",
+              "Initial unoperated state with an undisturbed pan"
+            ],
+            "findings": [
+              "Links and pawls remain legible through the corrosion. Cut-frame traces are invented abstract wear/sequence marks, not a source-provided operating code."
+            ],
+            "incidentalInterpretation": [
+              "Exact mechanical linkage, link/pawl count, gate frame and block height"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheCounterweight",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheVotiveDrain",
@@ -3993,17 +4047,51 @@
         "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
         "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
         "passageSha256": "c1d7d02a3fdbb90a790c2261243b7373e60d36bd48aed264b8a4a798aa09c286",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheVotiveDrain.twee"
       },
       "originalDescription": "A narrow side-drain, and someone — many someones, across a very long time — has made it a wishing-well. Coins are pressed into the wet mortar of the walls, knotted to old nails by rotted thread, dropped in their hundreds into the silt at the bottom: pennies and pfennigs and pieces with no nation's face at all, each one a wish dropped down a drain by a hand reaching for a god that lived in the right direction, which is to say down.\n\nCloser, you start to read the wishes. Not in words — there are no words — but in the way each coin was placed: some thumbed flat into the mortar with care, some flung, some tied on with a knot you can tell was tied by someone weeping. A milk tooth on a thread. A wedding band gone green. Each one is a small held breath, a bargain struck in the dark by a hand that had run out of the upward kinds of god and come looking down here for one that answers.\n\nAnd the drain has the listened-to stillness of a place that has been talked to like this for so long, and did answer, at least once. You find you are being careful where you put your feet, the way you'd be careful in a church — and you keep your voice down, without deciding to, in case the thing all those coins were dropped to is still in, and still in the habit of listening.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheVotiveDrain",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L3/TheVotiveDrain-v1.png",
+          "sha256": "622a7f23d90b5bc180e51fa171d2e6b350631a6feb4c58791fcb429fbd1ca8c4",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L3-TheVotiveDrain-v1.jpg",
+          "thumbnailSha256": "cf5e664c7a24bb6a06d055ac675c55998284a09423a052defc650632d1a3028e",
+          "recordPath": "art-source/room-illustrations/L3/TheVotiveDrain/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L3/TheVotiveDrain/v1.prompt.txt",
+          "promptSha256": "200d47741efdd89d912da83b15e239e2fad0845bdfc19b3dd7b90a349ba1e765",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Coins pressed into wet mortar, tied to nails and sunk into silt",
+              "Individual frayed knots, small tooth and greened wedding band",
+              "Narrow hushed drain continuing toward a grate"
+            ],
+            "findings": [
+              "Offerings remain present. The right ledge/stair is an incidental near return approach, not a demonstrated bypass of the weeping grate or an added destination."
+            ],
+            "incidentalInterpretation": [
+              "Coin designs, tooth/band size and patina, ledge/stair geometry, grate placement; no microscope reference supplied or used"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheVotiveDrain",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheDeadLetterDrain",
@@ -4023,17 +4111,51 @@
         "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
         "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
         "passageSha256": "6a61d415702d161e9b491f0c061e6fdde0786a9250668c6e08f3c2b04d49ca80",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheDeadLetterDrain.twee"
       },
       "originalDescription": "A drain where things wash in and never wash out: the silted dead-end where the old system gave up its current and let the water stand and drop whatever it carried. At the doorway it is only a heap, the grey undifferentiated sludge of every dead-end down here, and you almost turn back before the heap resolves.\n\nThen it resolves, and you wish it hadn't. The silt is a strata of the lost — a child's shoe, a ring of keys, a sodden brick of envelopes fused into one grey loaf, all the addresses run to nothing, a hundred years of dead letters the city flushed and forgot it owed an answer to. You can read the layers like a riverbank: each flood that ever reached this far laid down its losses and moved on, and none of it ever left, because this is where leaving stops.\n\nThe water here does not move at all. It has the perfect flatness of water that has forgotten how, and standing over it you understand the drain is not a place things pass through on the way to somewhere — it is the somewhere, the address every lost thing was secretly directed to, and your own two footprints, pressed fresh in the silt behind you, are only the latest delivery the drain has signed for.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheDeadLetterDrain",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L3/TheDeadLetterDrain-v1.png",
+          "sha256": "1034f4fd413a1ad56d9bedc6b7ced0969d945d8ea4efa00dac0738a2acac00dd",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L3-TheDeadLetterDrain-v1.jpg",
+          "thumbnailSha256": "b9a5a1c511ff525b7e08ef757560c42b5a97f6fe028db6c17d61e26c742c5e50",
+          "recordPath": "art-source/room-illustrations/L3/TheDeadLetterDrain/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L3/TheDeadLetterDrain/v1.prompt.txt",
+          "promptSha256": "3b88863b79b0742e95ea0be6b99348fb3c7ddec6c3f4fafa27408ea5940060ae",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Still enclosed terminal water pocket with no hole through its end wall",
+              "Flood-laid paper/silt strata, small shoe, corroded keys and fused envelopes",
+              "Two fresh approach footprints and dissolved unreadable addresses"
+            ],
+            "findings": [
+              "The source overflow-tank connection and lime-vault return remain off the near approach; no physical routing is asserted by this camera."
+            ],
+            "incidentalInterpretation": [
+              "Lamp, object placement, footwear impressions and exact bank/water level"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheDeadLetterDrain",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheLimeVault",
@@ -4053,17 +4175,51 @@
         "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
         "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
         "passageSha256": "ac7c6e72051d4060f71c0f2bdaec2de0a3987abf0a25039d7b1a2cb96e9fb1d5",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheLimeVault.twee"
       },
       "originalDescription": "Off the side of the choke there is a dry room, and dry is a miracle down here. It was a lime-store once — the old works kept quicklime to sweeten the worst of the flow — and a drift of the white powder still lines the floor and the long shelves, caustic and bitter and, crucially, hateful to rot. Nothing wet grows here. Nothing soft lives here. The air bites your throat and your eyes water, and it is the cleanest air you have breathed since the sack came down.\n\nDeeper in, the shelves go back further than the doorway promised, ranked with burst sacks and the chalk-pale outlines where bags long crumbled left their shadow on the stone. Here and there in the white drift are the clean small bones of things that crawled in to die and were kept instead of taken — a rat curled tidy as a fossil, a bird gone to lace — held perfect by the same hatred of rot that makes the room safe. The lime does not save them. It only refuses to let them rot, which down here you are coming to understand is a different and lonelier thing.\n\nYou sit with your back to a shelf of bagged lime that has set hard as stone, and the dust stings the cuts on your hands honestly, like the world used to, and the shaking goes out of you by degrees. For a little while, in the one room down here the rot can't enter, you are nobody's and nothing's.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheLimeVault",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L3/TheLimeVault-v1.png",
+          "sha256": "aa729398801ca52325215cd166ee030886f9197bb0c1778930943d738463be0a",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L3-TheLimeVault-v1.jpg",
+          "thumbnailSha256": "12e0e279c05e1e10156e2e521d4c470de058648aa1e824b3801774d26486c2ee",
+          "recordPath": "art-source/room-illustrations/L3/TheLimeVault/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L3/TheLimeVault/v1.prompt.txt",
+          "promptSha256": "c90d49d84aef0ed31d6a933a3c7e21af7133ea1accb2bfe8a982281574e1eeca",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Long dry shelves, burst sacks and caustic white powder drifts",
+              "Hard-set lime bags and preserved small rat/bird skeletons",
+              "Readable far door and a quiet place against the stored bags"
+            ],
+            "findings": [
+              "Pale shelf/ceiling accretions read as dry residue. No wet growth, healing fountain or rest outcome is shown."
+            ],
+            "incidentalInterpretation": [
+              "Shelf material/layout, door design, skeleton placement and exact depth"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheLimeVault",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheWeepingGrate",
@@ -8692,7 +8848,7 @@
         "bodyDigest": "ae66b8436460114066f64f84a6f926fba098d8e6691167bd89f77710ce67b620"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheCorkscrew",
@@ -8704,7 +8860,7 @@
         "bodyDigest": "6c291f6cc24bd637967334588f58ea56d0c3aac932f8da0309df606b161023c6"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheOlderStair",
@@ -8716,7 +8872,7 @@
         "bodyDigest": "fbf17d78d9f96d53a6089507c698432988716f6bc1312f8484c87a2a094c3475"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheChokedArch",
@@ -8728,7 +8884,7 @@
         "bodyDigest": "b1d279605886a5c63fcad86a5b30ad544ecf11db4cc0a939c2fd3573adc1f5da"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheCounterweight",
@@ -8740,7 +8896,7 @@
         "bodyDigest": "5197fe882970ae7c05ac27ed0cfde02c661dcababef537a2a5ee43f0d176c335"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheVotiveDrain",
@@ -8752,7 +8908,7 @@
         "bodyDigest": "43d700fc1b2620764616d0f325ef61fed2ce7cea91f3bc32349486f98529ad3f"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheDeadLetterDrain",
@@ -8764,7 +8920,7 @@
         "bodyDigest": "838ec28ee3d9f87667d6c2b3c1484cf1972e45e3874aa3f7903d4d821d7cd4a5"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheLimeVault",
@@ -8776,7 +8932,7 @@
         "bodyDigest": "fea53acc164f25a065334f9e5f0b8522b99670a34c5b40dde2c30388716fd2a2"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheWeepingGrate",
