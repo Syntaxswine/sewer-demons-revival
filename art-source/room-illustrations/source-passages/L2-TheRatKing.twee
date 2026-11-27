@@ -1,0 +1,38 @@
+:: TheRatKing [upper]
+The rat-run opens, without warning, into a chamber it had no business hiding: a den, high and dry
+and warm, lit by nothing you can find and yet somehow not quite dark, its walls a woven thatch of
+gnawed cable and bone and stolen cloth, layered and patched and *built*, the work of patient hands
+over patient years.
+
+And it is not rats that keep it. It is rat-//men//, the mutation finished, upright and handed and
+unhurried, a dozen of them at least sitting the den's edges like a council — and as your light moves
+over them you see how settled they are, how at home, grooming, murmuring, one of them working a
+strip of cloth between clever black fingers, a household going about its evening with you standing in
+the door of it. At the heart of it, on a heaped throne of matted nest, a vast pale bloated thing they
+tend and feed: the rat-king, the den's swollen mother-father, gone too heavy to move, ringed by its
+grown children.
+
+Then, as one, every wet clever face turns to you, and the murmuring stops, and the only sound is the
+small wet working of the king's breath on its throne. You are the thing that came up out of the run.
+You are not, the silence makes plain, the first to come up out of the run, only the latest, and the
+den knows exactly what to do with the latest. One of them stands. Two of the den's dog-sized
+rats come off the walls with it, unhurried, flanking wide — a household attending its champion,
+because a den that has done this before does not send anything alone.
+
+<<if $ratKingCleared>>
+The one that stood lies where you put it, and the council has drawn back to the den's dark edges,
+watching, unwilling to be the next to try you, and the rat-king on its nest regards you out of its
+fat patience with something almost like respect. You are not welcome here. But you are, for now, not
+food.
+
+<<link "Back out to the rat-run">><<goto "TheRatRun">><</link>>
+<<else>>
+<<scentof `["ratman","rat","rat"]`>>
+<<link "Put the rising rat-man down before the rest decide">>
+  <<run setup.startFight(["ratman", "rat", "rat"], "TheRatKingCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Back out, slowly, before the council decides for you">><<goto "TheRatRun">><</link>>
+<</if>>
+
+

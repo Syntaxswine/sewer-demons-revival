@@ -102,7 +102,7 @@ walking guards and mid-route reload/resume. The first headless workflow is
 complete. A renderer/input workflow follows these gates.
 
 The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
-contains forty-two selected ImageGen views across L1, L2 and L5. Each picture has its
+contains forty-six selected ImageGen views across L1, L2 and L5. Each picture has its
 original description, full-resolution file, prompt and retained revisions.
 Portable HTML/ZIP review packs are exported under `output/art-review/`; the
 Artist continues through the nine-level queue. The
@@ -128,6 +128,8 @@ LostConduit, ValvePuzzle and the conditional unoccupied view of StallRow.
 ScreeningHall, the new-state CleanPool and the unburned Fatberg.
 [Batch eleven](docs/reviews/2026-11-27-a3-batch-011.md) adds DrumStore,
 Weir, ManholeBase and the low RatRun crawl.
+[Batch twelve](docs/reviews/2026-11-27-a3-batch-012.md) adds RatKing,
+Sluice, the close Gut encounter and Confluence. GritChamber remains to close L2.
 
 ## Sources
 
