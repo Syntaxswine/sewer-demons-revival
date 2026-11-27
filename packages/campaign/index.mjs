@@ -1,6 +1,12 @@
 import {catalogue, CONTENT_DIGEST, digest, copy, freeze, requireThat, placeIdFor, routeIdFor, gateIdFor} from './data.mjs';
+import {PROCEDURAL_PROFILE, PROCEDURAL_VERSION, layoutLevel, addConnectors, validateConnectorRoutes, validateBundleLayouts} from './generation.mjs';
+import {randomUUID} from 'node:crypto';
+import {analyzeCampaign} from './feasibility.mjs';
 export {catalogue, CONTENT_DIGEST, placeIdFor, routeIdFor} from './data.mjs';
-export const GENERATOR_VERSION = 'c1-source-layout-1';
+export const SOURCE_REFERENCE_VERSION = 'c1-source-layout-1';
+export const GENERATOR_VERSION = PROCEDURAL_VERSION;
+export {generationPolicy, connectorLedger} from './generation.mjs';
+export {analyzeCampaign} from './feasibility.mjs';
 const PROFILE = 'source-topology-reference-v1';
 const worldKeys = ['schemaVersion', 'worldId', 'seed', 'generatorVersion', 'contentDigest', 'generationProfile', 'levels', 'routes'];
 function exactKeys(record, keys, code) {requireThat(record && typeof record === 'object' && !Array.isArray(record) && Object.keys(record).sort().join('|') === keys.slice().sort().join('|'), code);}
@@ -11,7 +17,16 @@ export function createSourceWorld({seed = 'source-reference'} = {}) {
   requireThat(typeof seed === 'string' && seed.length > 0 && seed.length <= 128, 'INVALID_SEED');
   const levels = catalogue.levels.map(level => ({...level, places: catalogue.places.filter(place => place.levelId === level.levelId).map((place, i) => ({placeId: placeIdFor(place.contentId), contentId: place.contentId, passageIds: place.passageIds.slice(), tags: place.tags.slice(), layout: {x: (i % 6) * 4, y: Math.floor(i / 6) * 4}}))}));
   const routes = catalogue.exits.filter(exit => exit.fromContentId && exit.toContentId && exit.fromContentId !== exit.toContentId).map(exit => ({routeId: routeIdFor(exit.exitId), fromPlaceId: placeIdFor(exit.fromContentId), toPlaceId: placeIdFor(exit.toContentId), kind: exit.kind, gateId: gateIdFor(exit)}));
-  return sealWorld({schemaVersion: 1, seed, generatorVersion: GENERATOR_VERSION, contentDigest: CONTENT_DIGEST, generationProfile: PROFILE, levels, routes});
+  return sealWorld({schemaVersion: 1, seed, generatorVersion: SOURCE_REFERENCE_VERSION, contentDigest: CONTENT_DIGEST, generationProfile: PROFILE, levels, routes});
+}
+export function generateCampaign({seed = randomUUID(), attemptLimit = 32} = {}) {
+  const source = createSourceWorld({seed});
+  const levels = source.levels.map(level => layoutLevel(level, seed, {attemptLimit}));
+  const world = sealWorld({schemaVersion: 1, seed, generatorVersion: PROCEDURAL_VERSION, contentDigest: CONTENT_DIGEST, generationProfile: PROCEDURAL_PROFILE, levels, routes: [...source.routes, ...addConnectors(source, seed)]});
+  validateSourceWorld(world);
+  const evidence = analyzeCampaign(world);
+  requireThat(evidence.guarantees.structural && evidence.clock.lowerBoundWithinSealLimit, 'PROGRESSION_PROFILE_UNSATISFIED');
+  return world;
 }
 export function validateWorld(input) {
   requireThat(Buffer.byteLength(JSON.stringify(input) || '') <= 4_000_000, 'WORLD_BUDGET');
@@ -51,7 +66,9 @@ export function validateWorld(input) {
 export function validateSourceWorld(world) {
   validateWorld(world);
   requireThat(world.contentDigest === CONTENT_DIGEST, 'UNSUPPORTED_CONTENT');
-  requireThat(world.generatorVersion === GENERATOR_VERSION && world.generationProfile === PROFILE, 'UNSUPPORTED_GENERATOR');
+  const reference = world.generatorVersion === SOURCE_REFERENCE_VERSION && world.generationProfile === PROFILE;
+  const procedural = world.generatorVersion === PROCEDURAL_VERSION && world.generationProfile === PROCEDURAL_PROFILE;
+  requireThat(reference || procedural, 'UNSUPPORTED_GENERATOR');
   for (const level of world.levels) {
     const source = catalogue.levels.find(record => record.levelId === level.levelId);
     requireThat(level.title === source.title && level.band === source.band, 'SOURCE_LEVEL');
@@ -59,6 +76,7 @@ export function validateSourceWorld(world) {
     requireThat(digest(level.places.map(({layout, ...place}) => place)) === digest(expected), 'SOURCE_PLACES');
   }
   const expectedRoutes = catalogue.exits.filter(exit => exit.fromContentId && exit.toContentId && exit.fromContentId !== exit.toContentId).map(exit => ({routeId: routeIdFor(exit.exitId), fromPlaceId: placeIdFor(exit.fromContentId), toPlaceId: placeIdFor(exit.toContentId), kind: exit.kind, gateId: gateIdFor(exit)}));
-  requireThat(digest(world.routes) === digest(expectedRoutes), 'SOURCE_ROUTES');
+  if (reference) requireThat(digest(world.routes) === digest(expectedRoutes), 'SOURCE_ROUTES');
+  else {validateConnectorRoutes(world, expectedRoutes); validateBundleLayouts(world);}
   return world;
 }

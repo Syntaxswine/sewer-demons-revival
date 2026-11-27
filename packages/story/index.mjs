@@ -1,5 +1,5 @@
 import {randomUUID} from 'node:crypto';
-import {validateSourceWorld, placeIdFor, routeIdFor, CONTENT_DIGEST} from '../campaign/index.mjs';
+import {validateSourceWorld, generateCampaign, placeIdFor, routeIdFor, CONTENT_DIGEST} from '../campaign/index.mjs';
 import {copy, digest, freeze, requireThat, fail, sourceExits} from '../campaign/data.mjs';
 import {initialLife, validateLife, enterPlace, learnInscription, canReadInscription, STORY_PROFILE} from './first-slice.mjs';
 export {initialLife, STORY_PROFILE} from './first-slice.mjs';
@@ -62,6 +62,19 @@ export function createStoryHost({world, runId = randomUUID(), life = initialLife
     snapshot() {return freeze(copy({runId: state.runId, worldId: currentWorld.worldId, stateRevision: state.stateRevision, currentPlaceId: state.currentPlaceId, discoveredPlaceIds: state.discoveredPlaceIds, visitedPlaceIds: state.visitedPlaceIds, discoveredRouteIds: state.discoveredRouteIds, routeStates: currentWorld.routes.filter(route => state.discoveredRouteIds.includes(route.routeId)).map(route => ({routeId: route.routeId, ...routeStatus(route)}))}));},
     previewInscription() {return freeze({available: state.currentPlaceId === placeIdFor('Hellmouth') && canReadInscription(state.life) && !state.life.magicKnown, stateRevision: state.stateRevision});},
     load(save) {try {requireThat(!committing, 'REENTRANT_COMMIT'); const data = decode(save); accept(data.world, data.state); return {ok: true, events: []};} catch (error) {return {ok: false, code: error.code || 'PERSISTENCE_FAILURE'};}},
+    newRun({seed, runId: nextRunId = randomUUID(), attemptLimit = 32, profileMode = 'fresh'} = {}) {
+      try {
+        requireThat(!committing, 'REENTRANT_COMMIT');
+        requireThat(['fresh','carry'].includes(profileMode) && nextRunId !== state.runId, 'NEW_RUN_POLICY');
+        const candidateWorld = generateCampaign({seed, attemptLimit});
+        const candidate = createStoryHost({world: candidateWorld, runId: nextRunId}).inspect().state;
+        const next = copy(candidate);
+        if (profileMode === 'carry') next.profile.discoveredPassageIds = [...new Set([...state.profile.discoveredPassageIds, ...next.profile.discoveredPassageIds])];
+        validateState(next, candidateWorld);
+        accept(candidateWorld, next);
+        return {ok: true, worldId: currentWorld.worldId, runId: state.runId, events: []};
+      } catch (error) {return {ok: false, code: error.code || 'GENERATION_FAILED'};}
+    },
     dispatch(input) {
       try {
         requireThat(!committing, 'REENTRANT_COMMIT');
