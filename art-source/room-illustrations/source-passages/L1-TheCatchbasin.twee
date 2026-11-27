@@ -1,0 +1,42 @@
+:: TheCatchbasin [upper]
+<<nobr>>
+The risers let you out into the storm drains, and the storm drains are a different
+country from the trunk mains below: built for rain, not waste, generous and grey
+and almost clean, and laced all over their ceiling with grates and gulley-mouths
+that leak the one thing you have not seen in what feels like a year. Daylight. Thin
+and grey and falling in dusty bars through a dozen openings onto the catch-basin's
+standing water, and with it the smell of rain, and far off the drowned grumble of
+traffic. The surface. Right there. A body's length of brick and iron away.
+<</nobr>>
+
+<<if $corruption gte 70>>
+And the light is *wrong* on you now — too thin, too cold, too honest, picking out
+the black in the seams of your hands and asking questions you have stopped being
+able to answer. You notice you have moved out of the bars of daylight without
+deciding to, into the good clean shadow, and that the noticing comes a half-beat
+too late to do anything about.
+<<elseif $corruption gte 35>>
+The daylight ought to feel like hope and mostly it does, but there's a new thing
+under the hope now, a small resentment of the brightness, a sense that the clean
+grey world up there has no idea what it costs to climb back into it and would not
+thank you for the telling.
+<<else>>
+You could weep. You don't, because weeping is a thing you have been saving, but you
+stand in the falling light with your face turned up to it like a plant, and breathe
+rain, and let yourself believe for one whole minute that this ends with you up there.
+<</if>>
+
+The drains run off every way, all of them tending, you can feel it, toward the
+light.
+
+<<link "A chamber with a real draft — the way out, maybe">><<goto "Outfall">><</link>>
+<<link "A maintenance shaft, with a chain of daylight at the top">><<goto "Maintenance">><</link>>
+<<link "A dry gauge-house, off the basin">><<goto "TheGaugeHouse">><</link>>
+<<link "A street-catch, choked with what the gutters swallowed">><<goto "TheStreetCatch">><</link>>
+<<link "A great overflow chamber, to the west">><<goto "TheStormFront">><</link>>
+<<link "A long gallery under a street, grates all along its roof">><<goto "TheGalleryOfGrates">><</link>>
+<<link "Back down the risers, toward the trunk mains">><<goto "TheRisers">><</link>>
+
+
+/* ---------- THE ESCAPE SPINE (moved from core; re-linked into L1) ---------- */
+

@@ -1,0 +1,31 @@
+:: ExitShaft [upper]
+You set your hands on the rope. The iron above the gap is cold — actually cold,
+the cold of the upper world — and the rain coming down the shaft tastes of a city
+that has no idea what lives under it. Above you, the coin of grey light. Behind
+you, the dark leans in close, curious whether you'll really go.
+
+The rope creaks as you test your weight on it, the weighted end snug over the
+sound rung, the bridge holding. Above the gap the rungs resume, true and climbable
+all the way to the slot of day, each one nearer the noise of the surface — gulls,
+a far horn, the long hiss of tyres on wet road, the whole indifferent racket of
+being alive up there, getting louder the higher you let your eye go.
+
+And you feel it now, the thing the climb is really asking, settling into your
+arms before they've taken the first pull: that going up is the easy part, that the
+gap was never only in the wall, and that whatever sets its hands on this rope will
+arrive at the top, and the only open question down here in the cold is what.
+
+<<link "Climb out">>
+  <<if $sealed>>
+    <<goto "EndingTrapped">>
+  <<elseif $corruption gte 70>>
+    <<goto "EndingPyrrhic">>
+  <<else>>
+    <<goto "EndingTrueEscape">>
+  <</if>>
+<</link>>
+<<link "Not yet — back to the catch-basin">><<goto "TheCatchbasin">><</link>>
+
+
+/* ---------- REST ---------- */
+

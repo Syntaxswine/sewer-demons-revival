@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 4,
-    "queuedPlaces": 183,
+    "selectedIllustrations": 8,
+    "queuedPlaces": 179,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -456,17 +456,53 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "5d91d7103ead046a36a93a794fde9b817b700c72e01fbc74e371c73d6093dbb2",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheCatchbasin.twee"
       },
       "originalDescription": "The risers let you out into the storm drains, and the storm drains are a different country from the trunk mains below: built for rain, not waste, generous and grey and almost clean, and laced all over their ceiling with grates and gulley-mouths that leak the one thing you have not seen in what feels like a year. Daylight. Thin and grey and falling in dusty bars through a dozen openings onto the catch-basin's standing water, and with it the smell of rain, and far off the drowned grumble of traffic. The surface. Right there. A body's length of brick and iron away.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheCatchbasin",
+        "reason": "Near-surface storm-drain hub: broad standing-water basin, repeated overhead grates and branching drains. Exact proportions and branch placement remain artist interpretation."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/TheCatchbasin-v1.png",
+          "sha256": "2eef44e02c75ad3d2a1018f383165b246328c266b8ef6702631622b1c78d7f3b",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheCatchbasin-v1.jpg",
+          "thumbnailSha256": "10a1be0097923853cc1b98f0a3846edb7f448a17a215f315b4a7641a31526432",
+          "recordPath": "art-source/room-illustrations/L1/TheCatchbasin/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheCatchbasin/v1.prompt.txt",
+          "promptSha256": "83af8f31b56a6e29edd66abd8e0fff62578ac773f3277072f8a3745ce31678b6",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Broad rain-drain hub with repeated street grates",
+              "Cold daylight bars, standing water, runoff foam and silt margins",
+              "Distinct branching drain mouths, dry gauge-house opening and downward access/riser",
+              "Ordinary near-surface municipal materials, no hell anatomy or invented inhabitants"
+            ],
+            "findings": [
+              "Exact room dimensions, grate count in frame, branch placement and fittings are artist interpretation; semantic connections are source-linked."
+            ],
+            "incidentalInterpretation": [
+              "Chamber proportions and culvert shapes",
+              "Visible iron-rung riser/access detail",
+              "Gauge alcove fittings, mineral staining and lighting perspective"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "kind": "room",
+          "physicalLocationId": "TheCatchbasin",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "Outfall",
@@ -486,17 +522,53 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "a32f5b2ca7c1bc717de832e0ace332052c4072b235125cd8c2897c1100e0d242",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-Outfall.twee"
       },
       "originalDescription": "A real draft pours from a collapsed culvert here, cold and mineral and almost clean, and following your nose toward it is the first thing that has felt like hope since the sack came down. The passage narrows to a throat of cracked concrete, then opens onto a chamber where grey light leaks down through a storm grating far overhead. You can see sky through it, a coin of dirty daylight.\n\nThis is the honest way out. There is a maintenance shaft off this chamber with iron rungs set into the wall — except a whole stretch of them, above head height, has rusted clean away, leaving a smooth gap of wet brick between you and the light. You'd need something to bridge it. A rope. A chain. Something.\n\nYou fix the route in your mind: left at the sump, past the grit chamber, here.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "Outfall",
+        "reason": "Interior collapsed-culvert chamber on the escape spine, with an overhead storm grate and a narrow Maintenance flue off it. The honest route is preserved; this is not the separate river-mouth location."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/Outfall-v1.png",
+          "sha256": "130913b46da6494b9a5b31d24ba9e59c65e181d6cdce034795e85a1d410ea278",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-Outfall-v1.jpg",
+          "thumbnailSha256": "97b96ec681150d9a44a8dc624b83e1919d5bbbe16fbb8160810a1413d246652e",
+          "recordPath": "art-source/room-illustrations/L1/Outfall/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/Outfall/v1.prompt.txt",
+          "promptSha256": "59298859d5028357b471d5c3f0d01a2417cc0caeb8c1d4d3cef71bf12e39374d",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Interior collapsed-culvert chamber, not river/ocean mouth",
+              "Single overhead sky grate with cold mineral draft/rain light",
+              "Side maintenance brick flue and conspicuous missing-rung gap",
+              "Dark return culvert and ordinary wet municipal materials"
+            ],
+            "findings": [
+              "Illustrated state: unsealed escape approach before a rope bridges the missing rung stretch."
+            ],
+            "incidentalInterpretation": [
+              "Exact chamber/flue proportions and broken-concrete/rebar forms",
+              "Opening positions and iron rung spacing",
+              "Mineral runs, algae and wet reflections"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "kind": "room",
+          "physicalLocationId": "Outfall",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "Maintenance",
@@ -516,17 +588,58 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "52906448e8ef6d45a19d6da1a1292df50f6f9e716103c12346c74e7ab36fe5e9",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-Maintenance.twee"
       },
       "originalDescription": "The maintenance shaft is the most ordinary thing in this whole place and you could weep at the sight of it: a brick chimney, a chain of grey daylight at the top, the smell of rain thinning the reek. This is the seam between down-here and up-there.\n\nStep in under it and the shaft resolves out of the dimness — narrower than the light let you hope, a man's-width flue of old engineering brick gone slick and green. A council number is stencilled at chest height, half eaten by rust-bloom, the last honest mark anyone made down here before the dark had the place to itself.\n\nThe rain comes down the flue in a fine constant drizzle, ringing faint on the brick, beading on your upturned face, and for all its ordinariness the shaft has the held quiet of a thing that has watched a great many people stand exactly here and look exactly up.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "Maintenance",
+        "reason": "Narrow brick maintenance chimney reached from Outfall. This view shows the unsealed shaft and missing-rung reach before the rope is secured."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/Maintenance-v1.png",
+          "sha256": "5cdce5e4c019927bf7d7eca80b7441fa3d6211d83ba2103e13c97d5a50f74db5",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-Maintenance-v1.jpg",
+          "thumbnailSha256": "99c0afe2b40f50315c591b1c6e4bb3fad5c8a7781784d4e5a35316474dff96d0",
+          "recordPath": "art-source/room-illustrations/L1/Maintenance/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/Maintenance/v1.prompt.txt",
+          "promptSha256": "31a34f368b2bd54fc58941ab1abe40b78b530ba6fc02f40eb7e78c0de2ecf01e",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Close inside the same side-flue seen from Outfall",
+              "Man-width green-slick brick chimney and high grey sky",
+              "Missing-rung stretch visibly separates low rungs from sound upper iron",
+              "Eroded council stencil, fine drizzle and ordinary wet engineering surfaces"
+            ],
+            "findings": [
+              "Illustrated state: unsealed shaft before a rope bridge is secured."
+            ],
+            "incidentalInterpretation": [
+              "Flue proportions and rung spacing remain unmeasured art interpretation",
+              "Number fragments are invented weathered municipal paint, not a canonical code",
+              "Exact moss/rust patterns and camera lens"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "kind": "room",
+          "physicalLocationId": "Maintenance",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L1/Outfall-v1.png",
+              "sha256": "130913b46da6494b9a5b31d24ba9e59c65e181d6cdce034795e85a1d410ea278"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "ExitShaft",
@@ -546,17 +659,59 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "ced34bbe903cfeb0cb0aa3bce97d0f7848fd4592a15097b3c58be993746d7235",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-ExitShaft.twee"
       },
       "originalDescription": "You set your hands on the rope. The iron above the gap is cold — actually cold, the cold of the upper world — and the rain coming down the shaft tastes of a city that has no idea what lives under it. Above you, the coin of grey light. Behind you, the dark leans in close, curious whether you'll really go.\n\nThe rope creaks as you test your weight on it, the weighted end snug over the sound rung, the bridge holding. Above the gap the rungs resume, true and climbable all the way to the slot of day, each one nearer the noise of the surface — gulls, a far horn, the long hiss of tyres on wet road, the whole indifferent racket of being alive up there, getting louder the higher you let your eye go.\n\nAnd you feel it now, the thing the climb is really asking, settling into your arms before they've taken the first pull: that going up is the easy part, that the gap was never only in the wall, and that whatever sets its hands on this rope will arrive at the top, and the only open question down here in the cold is what.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "co-located-ascent-vignette",
+        "physicalLocationId": "Maintenance",
+        "reason": "The same physical Maintenance flue after the rope is secured over sound iron. This distinct source-stage/view preserves the escape spine and does not create another room or a completed ending."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/ExitShaft-v1.png",
+          "sha256": "ea6c0fc8ccce6d6e1a560d587430262a006843a89358a03845a29e5709772765",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-ExitShaft-v1.jpg",
+          "thumbnailSha256": "07f44fbbdf8a9c1fa5fabc13c7670d9d04b53a95a1aa21d33367ed2c4e0fad00",
+          "recordPath": "art-source/room-illustrations/L1/ExitShaft/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/ExitShaft/v1.prompt.txt",
+          "promptSha256": "5bf99e4da4beb0c7d936ccb6f8b8e96ecfccd27ccdf9a2fe78f93a59e0413245",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Same green-slick brick flue as Maintenance",
+              "Rope seats over lowest sound upper rung and spans blank missing-rung reach",
+              "Cold rain and upper rungs lead toward an unreached sky slot",
+              "Close hands/rope view gives a source-stage vignette without inventing another room"
+            ],
+            "findings": [
+              "Illustrated state: unsealed shaft after rope is secured, before an escape outcome.",
+              "The weighted end is interpreted as a secure loop/seat; the loose weight is outside this crop."
+            ],
+            "incidentalInterpretation": [
+              "Generic adult hands and worn sleeves",
+              "Rope diameter, knot/seat shape and weathered number fragments",
+              "Exact camera and flue proportions remain unmeasured art interpretation"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "kind": "co-located-ascent-vignette",
+          "physicalLocationId": "Maintenance",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L1/Maintenance-v1.png",
+              "sha256": "5cdce5e4c019927bf7d7eca80b7441fa3d6211d83ba2103e13c97d5a50f74db5"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheGaugeHouse",
@@ -5958,7 +6113,7 @@
         "bodyDigest": "25ac73bf2313a0195862047360280cc53a3b7b9fc81d4b283b7fa8ecb60178c4"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "Outfall",
@@ -5970,7 +6125,7 @@
         "bodyDigest": "a95075a5cd9f29e521903bd8ab754344111d6e1584b3cdbf0df7c9c534e5d6f5"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "Maintenance",
@@ -5982,7 +6137,7 @@
         "bodyDigest": "59efd6c245d5596455e93d6da773022ea124a2c7c35bece1369fae2f4c169133"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "ExitShaft",
@@ -5994,7 +6149,7 @@
         "bodyDigest": "543b8e2c827d17a7c3dc465861de20509832d31104123729ae3cdb60dfc7bcac"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheGaugeHouse",

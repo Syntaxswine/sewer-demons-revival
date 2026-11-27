@@ -200,7 +200,11 @@ def build_gallery(manifest,folder,portable=False,commit=None,reader=None):
         parts=[]
         for room in rooms:
             v=selected_version(room);dest=room_page(room)
-            kind="Counter vignette within "+title(room["disposition"]["physicalLocationId"]) if room["disposition"]["kind"].startswith("co-located") else "Room illustration"
+            scene_kind=room["disposition"]["kind"]
+            if scene_kind.startswith("co-located"):
+                prefix="Counter vignette within " if scene_kind=="co-located-counter-vignette" else "Ascent vignette within " if scene_kind=="co-located-ascent-vignette" else "Scene within "
+                kind=prefix+title(room["disposition"]["physicalLocationId"])
+            else:kind="Room illustration"
             parts.append('<article class="card"><a href="'+local(current,dest)+'"><img loading="lazy" src="'+link(current,v["thumbnailPath"])+'" alt="'+escape(room["title"]+' illustration',quote=True)+'"></a><h3><a href="'+local(current,dest)+'">'+escape(room["title"])+'</a></h3><p><code>'+escape(room["canonicalPlaceId"])+'</code> · '+room["levelId"]+' · v'+str(v["version"])+'</p><p class="badge pending">'+escape(v["reviewStatus"].replace("-"," "))+'</p><p>'+escape(kind)+'</p><p class="muted">'+escape(room["originalDescription"][:190])+'…</p><a href="'+link(current,v["path"])+'">Full-resolution image</a> · <a href="'+local(current,dest)+'">Description and revisions</a></article>')
         return '<div class="grid">'+''.join(parts)+'</div>' if parts else '<p class="muted">No finished pictures in this level yet.</p>'
     def queued(rooms):
@@ -274,6 +278,7 @@ def validate_queue(m,cat,catalogue_bytes=None):
             chosen=[v for v in room["versions"] if v["version"]==room["selectedVersion"]]
             if len(chosen)!=1 or chosen[0]["qa"]["status"]!="artist-selected" or chosen[0]["reviewStatus"]=="not-submitted":raise ValueError("Failed/unreviewed draft was presented as selected")
         if room["canonicalPlaceId"]=="TheIndenture" and (room["disposition"]["kind"]!="co-located-counter-vignette" or room["disposition"]["physicalLocationId"]!="TheArrivals"):raise ValueError("Indenture is co-located at the Arrivals counter, not a fourth room")
+        if room["canonicalPlaceId"]=="ExitShaft" and room["selectedVersion"] is not None and (room["disposition"]["kind"]!="co-located-ascent-vignette" or room["disposition"]["physicalLocationId"]!="Maintenance"):raise ValueError("ExitShaft is the rope-secured stage of the Maintenance ascent, not a separate shaft")
 
 
 def check():
@@ -299,6 +304,8 @@ def check():
     reject("variant-invented-as-extra-room",lambda d:d["queue"].append({"canonicalPlaceId":"TheCleanPoolWon"}))
     reject("failed-draft-marked-selected",lambda d:next(r for r in d["queue"] if r["canonicalPlaceId"]=="Hellmouth").update(selectedVersion=1))
     reject("indenture-invented-as-fourth-room",lambda d:next(r for r in d["queue"] if r["canonicalPlaceId"]=="TheIndenture")["disposition"].update(kind="room",physicalLocationId="TheIndenture"))
+    if next(r for r in m["queue"] if r["canonicalPlaceId"]=="ExitShaft")["selectedVersion"] is not None:
+        reject("exitshaft-invented-as-separate-room",lambda d:next(r for r in d["queue"] if r["canonicalPlaceId"]=="ExitShaft")["disposition"].update(kind="room",physicalLocationId="ExitShaft"))
     images=0;selected=0
     for room in m["queue"]:
         for version in room["versions"]:
