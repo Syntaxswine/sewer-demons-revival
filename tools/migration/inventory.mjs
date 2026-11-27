@@ -60,7 +60,7 @@ export function buildInventory() {
         if (token.name === 'elseif') top.seen.push(token.argument);
       }
       if (['link', 'linkreplace', 'button'].includes(token.name)) containers.push({name: token.name, label: token.argument, effects: []});
-      if (['set', 'run', 'corrupt', 'soothe'].includes(token.name)) {
+      if (['set', 'run', 'corrupt', 'soothe', 'acquire'].includes(token.name)) {
         effects.push({effectId: `${passage.name}:effect:${effects.filter(e => e.passageId === passage.name).length}`, passageId: passage.name, macro: token.name, source: token.argument, conditions: conditions.map(c => c.active), trigger: containers.length ? 'action' : 'entry', line: passage.line + token.line});
         if (containers.length) containers.at(-1).effects.push(token.argument);
       }
@@ -85,7 +85,12 @@ export function buildInventory() {
       source: {path: passage.path, line: passage.line, bodyDigest: passage.bodyDigest}, dynamicCombatReturns: [...new Set(dynamicReturns)], macros: [...new Set(tokens.map(t => t.name))].sort()});
   }
   for (const place of places) place.requiredPorts = exits.filter(e => e.fromContentId === place.contentId && e.toContentId && e.toContentId !== place.contentId).map(e => e.exitId);
-  const catalogue = {schemaVersion: 1, sourceCommit: '0f3451fc69956d68219d75f6c40928527c88e0ae', levels: titles.map((title, i) => ({levelId: `L${i + 1}`, title, band: i < 3 ? 'sewer' : i < 6 ? 'between' : 'hell'})), places, passages: definitions, exits, effects, macroCounts, unresolved,
+  const initialScalars = {};
+  for (const token of macrosIn(passages.find(p => p.name === 'StoryInit').body)) {
+    const value = token.name === 'set' && /^\$(\w+)\s+to\s+(true|false|null|\d+|"[^"\\]*")$/.exec(token.argument);
+    if (value) initialScalars[value[1]] = JSON.parse(value[2]);
+  }
+  const catalogue = {schemaVersion: 1, sourceCommit: '0f3451fc69956d68219d75f6c40928527c88e0ae', initialScalars, levels: titles.map((title, i) => ({levelId: `L${i + 1}`, title, band: i < 3 ? 'sewer' : i < 6 ? 'between' : 'hell'})), places, passages: definitions, exits, effects, macroCounts, unresolved,
     limitations: ['Macro/condition source records are inventory evidence, not an arbitrary Twine interpreter.', 'Only explicitly bound first-slice behaviors are executable. Other gates/effects require typed bindings before play.', 'Dynamic targets and combat return landers require explicit story handlers; do not turn them into random physical rooms.']};
   const json = JSON.stringify(catalogue, null, 2) + '\n';
   if (process.argv.includes('--check')) {if (readFileSync(resolve(root, 'source/catalogue.json'), 'utf8').replace(/\r\n/g, '\n') !== json) throw Error('Source catalogue drift');}
