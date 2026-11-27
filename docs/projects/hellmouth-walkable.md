@@ -5,6 +5,13 @@ and turn accepted Hellmouth art into a walkable map connected to the story.
 Initial tests remain headless. Accepted starting point:
 `5fb508fa6bed60be9dc780ce9f8c7e4cad6e0131` on `codex/architect`.
 
+This headless round is accepted: [A2 geometry](../reviews/2026-11-27-a2-complete.md),
+[C4 native/story host](../reviews/2026-11-27-c4-complete.md) and
+[U2 current-location bridge](../reviews/2026-11-27-u2-complete.md). Both stair
+flights support both directions and mid-route restore. The generated nine-level
+campaign remains in the complete save. Rendered camera/input playability is the
+next gate; the assignment and acceptance criteria below retain this round's scope.
+
 ## First outcome
 
 Build one real art-derived native map: A1 layout A, local-right Arrivals. Keep

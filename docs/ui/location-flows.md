@@ -54,8 +54,9 @@ eligibility at commit. Nearby decorations do not automatically grant effects.
 +-------------------------------------------------------+
 ```
 
-The current flat C4 producer has no available real stair route. The pending-route
-panel describes the next tranche, not an enabled capability in this checkpoint.
+The final fixed C4 producer now supplies both real stair flights in both
+directions, with mid-route restore/resume verified by the [headless bridge](u2-final-c4-review.md).
+This panel remains a flow schematic for a later renderer.
 A supported stair action is an interaction supplied by the host. Only a later
 explicit advance-traversal request progresses it, in steps of at most .25 s.
 Opening/reopening this panel, loading a save, focusing a button and reading the
@@ -64,8 +65,11 @@ advance from projection. Ordinary walking is guarded during traversal.
 
 Use host motion/progress for feedback; never use an internal route/floor ID as
 a product label. Direction is retained state (1 forward / -1 reverse), not a
-direction choice added to an advance request. Supported interactions during a
-route still follow the host's action statuses.
+direction choice added to an advance request. Distance is positive progress along
+the current trip in either direction; do not negate it or turn the route ID into
+a label. Restoring shows the saved progress and the Continue control, with no
+automatic catch-up or movement from reopening the panel. Supported interactions
+during a route still follow the host's action statuses.
 
 ## Refusal, restore and context changes
 
@@ -87,6 +91,6 @@ Only authoritative accepted events are presented, once. Receipt storage and
 event deduplication remain the host's responsibility.
 
 These are flow schematics, not rendered skins, browser/input accessibility
-measurements, camera choices or a playable workflow proof. The fixed flat C4
-producer has supplied a real story/pose/action bridge; its final stair producer
-must supply actual traversal/restore evidence before those later checks.
+measurements, camera choices or a playable workflow proof. Fixed flat and final
+C4 producers now supply the real story/pose/action and stair/restore bridges.
+Rendered skins and actual player input still need their own later review.

@@ -96,9 +96,10 @@ The [complete A2 packet](docs/reviews/2026-11-27-a2-complete.md) and
 Hellmouth hub, side Arrivals and rear Throat connect physical walking to selected
 original story effects and complete saves. Both stair flights work in both
 directions with mid-route restore through the installed public core.
-The [current-location UI and flat bridge](docs/reviews/2026-11-27-u2-flat.md)
-are accepted at `sewer-demons-revival/location-view`; the final stair bridge
-is in review. A renderer/input workflow follows these headless gates.
+The [current-location UI and complete host bridge](docs/reviews/2026-11-27-u2-complete.md)
+are accepted at `sewer-demons-revival/location-view`, including signed traversal,
+walking guards and mid-route reload/resume. The first headless workflow is
+complete. A renderer/input workflow follows these gates.
 
 ## Sources
 
