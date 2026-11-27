@@ -1,0 +1,35 @@
+:: TheReflectingHall [deep]
+The hall beyond the plaza is the largest yet, and the most still: a black sheet
+of standing water from wall to distant wall, unbroken, holding the vaulted dark
+above it so perfectly that you cannot find the line where stone ends and reflection
+begins. The deeper galleries are across it. There is no bridge. There is only the
+water, and the thing the water does — which is to show you yourself, crossing,
+a half-beat before you move, and waiting for you on the far side with a patience
+you do not like.
+
+<<if $causewayFound>>
+But you have the font's secret now: the true causeway runs just under the skin of
+the water, and the way to read it is to watch not your feet but your *reflection's*,
+which step on the stones a moment before you reach them. You cross dry to the
+ankle, and the far-side you turns and walks into the dark a half-beat ahead, and is
+gone.
+
+<<link "Across the causeway, into the deeper galleries">><<goto "TheTombIsland">><</link>>
+<<else>>
+You can't find the footing by looking. The font-chamber off the side might hold
+the trick of it — or you can simply wade, straight out into the black, and trust
+that something in water this old and this still won't take the offering of a warm
+body walking willingly in.
+
+<<link "To the font-chamber, to learn the crossing">><<goto "TheStillFont">><</link>>
+<<set _tlbl to "Wade straight across the black (" + setup.tollTag("legL", "filth", 18) + ")">><<link _tlbl>>
+  <<corrupt "legL" "filth" 18>>
+  <<goto "TheTombIsland">>
+<</link>>
+<</if>>
+<<link "A current tugs from a side-channel — investigate">><<goto "TheUndertow">><</link>>
+<<link "Back to the plaza of lamps">><<goto "DeepHub">><</link>>
+
+
+/* ---------- CACHES / PUZZLE ---------- */
+
