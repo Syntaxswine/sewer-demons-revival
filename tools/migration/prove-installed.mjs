@@ -3,6 +3,7 @@ import {createHash} from 'node:crypto';
 import {mkdirSync,mkdtempSync,existsSync,readFileSync,writeFileSync,copyFileSync,realpathSync,rmSync} from 'node:fs';
 import {resolve,join,dirname,sep,basename} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {tmpdir} from 'node:os';
 const root = resolve(dirname(fileURLToPath(import.meta.url)),'../..');
 const option = process.argv.indexOf('--engine-repo');
 const reuseOption = process.argv.indexOf('--core-archive');
@@ -10,8 +11,9 @@ if ((option < 0 || !process.argv[option+1]) && reuseOption < 0) throw Error('Sup
 const donor = option < 0 ? null : resolve(process.argv[option+1]), pin = '5d19e6198b25e14ef98caf8dbad04ba739f96506', tree = '4504277cc6576a7c425c1c6668aa82041403c4bc';
 const npmCli = [process.env.npm_execpath,join(dirname(process.execPath),'node_modules/npm/bin/npm-cli.js')].find(path => path && basename(path) === 'npm-cli.js' && existsSync(path));
 if (!npmCli) throw Error('Run the proof through npm or a Node installation with npm.');
-const base = join(root,'tmp'); mkdirSync(base,{recursive:true});
-const task = mkdtempSync(join(base,'installed-proof-')), snapshot = join(task,'engine-source'), consumer = join(task,'consumer');
+// Keep npm/cache paths short on Windows, including when this project itself
+// lives in a nested clean-archive review folder. This is a task-owned temp dir.
+const task = mkdtempSync(join(tmpdir(),'sdr-proof-')), snapshot = join(task,'engine-source'), consumer = join(task,'consumer');
 const env = {...process.env,npm_config_offline:'true',npm_config_cache:join(task,'npm-cache'),npm_config_audit:'false',npm_config_fund:'false'};
 const run = (exe,args,cwd=root) => execFileSync(exe,args,{cwd,encoding:'utf8',windowsHide:true,maxBuffer:32*1024*1024,env});
 const npm = (args,cwd) => run(process.execPath,[npmCli,...args],cwd);
@@ -63,10 +65,14 @@ mkdirSync(join(root,'source/evidence'),{recursive:true});
 writeFileSync(join(root,'source/evidence/c3-installed.json'),JSON.stringify(evidence,null,2)+'\n');
 copyFileSync(join(stage,'package.json'),join(root,'source/evidence/nautilus-core-manifest.json'));
 copyFileSync(join(stage,'package-provenance.json'),join(root,'source/evidence/nautilus-core-provenance.json'));
+const retainedArchives = join(root,'tmp',`installed-archives-${basename(task)}`);
+mkdirSync(retainedArchives,{recursive:true});
+copyFileSync(coreTar,join(retainedArchives,basename(coreTar)));
+copyFileSync(ownTar,join(retainedArchives,basename(ownTar)));
 // Keep the small exact archives in ignored task output for deliberate replay;
 // remove disposable installed packages and the large source materialization.
 for (const path of [consumer,snapshot,join(task,'npm-cache'),join(task,'unpacked-core')]) if (existsSync(path)) dispose(path);
-console.log(`Recorded installed-package hashes/import evidence. Exact archives retained at ${archives}. No helper process or server remains.`);
+console.log(`Recorded installed-package hashes/import evidence. Exact archives retained at ${retainedArchives}. No helper process or server remains.`);
 } finally {
   for (const path of [consumer,snapshot,join(task,'npm-cache'),join(task,'unpacked-core')]) if (existsSync(path)) dispose(path);
 }
