@@ -27,10 +27,11 @@ the finished project.
 
 ## Current checkpoint
 
-Repository and Architect workspace setup only. No game code, donor assets or
-engine dependency has been imported. The Nautilus primer is pending; its
-recommendations will be reconciled with a fixed reviewed engine revision before
-adoption. Existing Nautilus consumers can demonstrate integration patterns.
+Repository and Architect workspace setup, with the [Nautilus primer received](docs/nautilus-primer.md).
+The engine team's reviewed starting reference is recorded; game code, donor
+assets and an engine dependency have not been imported. Consumer acceptance and
+dependency selection belong to the first implementation task. Existing Nautilus
+consumers can demonstrate integration patterns.
 
 The next content task will be an inventory of the original descriptions and
 connections, followed by a bounded first location brief. Presentation, camera,
@@ -42,6 +43,7 @@ combat, simulation detail and release platforms remain open decisions.
 - [2D tactics adaptation](https://github.com/Syntaxswine/sewer-demons-tactics)
 - [Nautilus Engine](https://github.com/Syntaxswine/nautilus-engine)
 - [Initial source observations](docs/source-intake.md)
+- [Nautilus primer and first-adoption guidance](docs/nautilus-primer.md)
 
 See [AGENTS.md](AGENTS.md) for contributor boundaries and delivery rules.
 
