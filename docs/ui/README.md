@@ -41,6 +41,11 @@ painterly rusted iron, mud and grime in the no-save state. Its image, exact gene
 prompt and provenance are retained for visual review; interactive menus and
 production skins remain a later implementation.
 
+The first [inventory popup mockup](inventory-popup-mockup.md) uses the burlap
+interior with stitched item slots, a focused item and a Close control over a
+dimmed backdrop. Its grid and item examples are illustrative rather than an
+adopted inventory capacity or content set.
+
 Menus, pause/settings, save/load, gameplay controls, interaction prompts and
 result/refusal feedback belong to the UI role as the game needs them. Additional
 interfaces such as inventory, dialogue or a journal follow adopted gameplay;
