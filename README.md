@@ -102,7 +102,7 @@ walking guards and mid-route reload/resume. The first headless workflow is
 complete. A renderer/input workflow follows these gates.
 
 The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
-contains twenty-four selected ImageGen views across L1 and L5. Each picture has its
+contains twenty-six selected ImageGen views across L1 and L5. Each picture has its
 original description, full-resolution file, prompt and retained revisions.
 Portable HTML/ZIP review packs are exported under `output/art-review/`; the
 Artist continues through the nine-level queue. The
@@ -117,6 +117,9 @@ underground Foamfall, occupied RatDrift and dry StormFront terraces.
 the drowned SubwayBreach, low CulvertRun and the Cantor's Larder.
 [Batch six](docs/reviews/2026-11-27-a3-batch-006.md) adds the Curdworks,
 top-hinged TideFlap, RainShaft and GalleryOfGrates.
+[Batch seven](docs/reviews/2026-11-27-a3-batch-007.md) adds JunctionVault and
+StreetStair, completing illustration coverage for all 22 L1 canonical entries,
+including shared-location views. The Artist continues with L2.
 
 ## Sources
 

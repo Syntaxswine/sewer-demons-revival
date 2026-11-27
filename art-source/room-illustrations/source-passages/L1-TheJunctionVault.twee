@@ -1,0 +1,43 @@
+:: TheJunctionVault [upper]
+A utility vault where the undergrounds of the city all shake hands: storm-drain and
+sewer and the dead bundled cables of telephone and power and the gas main's single
+fat artery, all crammed through one brick chamber with the casual danger of work
+done by men who are all now dead.
+
+The chamber is low and close and crowded with infrastructure — cable-trays bolted
+in tiers up the walls, conduit elbowing past conduit, the gas main running through
+the middle of it all at head height so you duck under the city's own breath. Stencils
+and tags hang off everything, the freemasonry of trades that never met: a power
+crew's hazard diamond, a phone exchange's coded loop, a chalked figure some plumber
+left forty years ago and never came back to rub out. It is warm in here, faintly,
+and the warmth comes off the live cable somewhere in the bundle — the one dead-looking
+thing in the room that is, you realise, still carrying the surface's current right
+past you in the dark.
+
+A junction box on the wall still has a faded notice — IN CASE OF FLOODING — and a
+number to call, the ink run but legible, a direct line to a surface office that
+would, you are fairly sure, still answer, and would not, you are entirely sure,
+believe you.
+
+<<if not $inspectorTalked>>
+Slumped against the junction box, under its own run-but-legible notice, is the man who came
+down to read it: a council inspector dried to leather and half gone to mineral, so much a part
+of the brickwork now that you take him for a sandbag until the head turns. The eyes still work.
+He knew this whole system once, before it kept him.
+<<linkreplace "Ask the dead man what he knows of the way up">><<nobr>><<set $inspectorTalked to true>>
+//The rungs,// he says, the voice like a page turning. //You'll have found the shaft off the
+outfall. The rungs run out — above head-height they've rusted clean to nothing, and there's no
+free-climbing wet brick, not unless you've made your peace with the falling. You want a line. A
+rope.// A pause, the patience of a thing with nothing but time. //And there's none up here. Only
+place that still deals in rope is back down — through the teeth, in the market. You go down to
+come up. That's the joke they built into the plumbing, and nobody left to laugh at it.//
+<</nobr>><</linkreplace>>
+<<else>>
+The inspector has gone back to watching his own notice — IN CASE OF FLOODING, and a number
+nobody will answer. He told you the way of it; the brick has the rest of him.
+<</if>>
+
+<<link "Through to a breached subway tunnel">><<goto "TheSubwayBreach">><</link>>
+<<link "Back to the gauge-house">><<goto "TheGaugeHouse">><</link>>
+
+
