@@ -58,8 +58,12 @@ writeFileSync(join(consumer,'package.json'),JSON.stringify({name:'revival-instal
 npm(['install','--offline','--ignore-scripts','--package-lock=false','--no-audit','--no-fund',coreTar,ownTar],consumer);
 copyFileSync(join(root,'tools/migration/installed-consumer.mjs'),join(consumer,'proof.mjs'));
 console.log(run(process.execPath,['proof.mjs'],consumer).trim());
+copyFileSync(join(root,'tools/migration/installed-regressions.mjs'),join(consumer,'regressions.mjs'));
+try {console.log(run(process.execPath,['regressions.mjs'],consumer).trim());}
+finally {if(existsSync(join(consumer,'regression-report.json'))){mkdirSync(join(root,'source/evidence'),{recursive:true});copyFileSync(join(consumer,'regression-report.json'),join(root,'source/evidence/c3-regressions.json'));}}
 const proof = JSON.parse(readFileSync(join(consumer,'proof-report.json'),'utf8'));
 const evidence = {...proof,toolchain:{node:process.version,npm:npm(['--version'],root).trim()},archives:{core:{sha256:hash(coreTar),bytes:readFileSync(coreTar).length},revival:{sha256:hash(ownTar),bytes:readFileSync(ownTar).length}},
+  regressions:JSON.parse(readFileSync(join(consumer,'regression-report.json'),'utf8')),
   provenance:{source:provenance.source,fileCount:provenance.files.length,manifestExports:Object.keys(manifest.exports)},sourceMutation:'Donor Git objects read only; packing used a separate task-owned clone.',limitations:['Semantic fixture, not accepted production geometry/art.', 'Selected first-slice/no-ambient story profile only.', 'No complete campaign combat/resource/clock proof or persistent disk store.']};
 mkdirSync(join(root,'source/evidence'),{recursive:true});
 writeFileSync(join(root,'source/evidence/c3-installed.json'),JSON.stringify(evidence,null,2)+'\n');

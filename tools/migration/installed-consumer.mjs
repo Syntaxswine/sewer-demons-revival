@@ -22,7 +22,7 @@ const {createInstalledHeadlessHost,selectedEngine} = await import('sewer-demons-
 const world = generateCampaign({seed:'installed-public-proof'});
 let durable = null;
 const host = createInstalledHeadlessHost({world,runId:'installed-run',life:initialLife({hp:3}),persist:packet => {durable = structuredClone(packet.next); return true;}});
-const wrap = (kind,payload,id) => ({kind,payload,commandId:id,revision:host.inspect().revision});
+const wrap = (kind,payload,id) => ({kind,payload,commandId:id,revision:host.inspect().revision,runId:host.snapshot().runId,worldId:host.snapshot().worldId});
 const storyTravel = () => {const s = host.snapshot(); return {kind:'travel',commandId:'source-arrival',runId:s.runId,worldId:s.worldId,stateRevision:s.stateRevision,routeId:'route:Hellmouth:exit:2',fromPlaceId:s.currentPlaceId};};
 const premature = host.dispatch(wrap('story',storyTravel(),'premature'));
 assert.equal(premature.code,'PORT_NOT_REACHED');
@@ -46,7 +46,9 @@ let snapshot = host.snapshot();
 assert.equal(host.dispatch(wrap('story',{kind:'travel',commandId:'source-return',runId:snapshot.runId,worldId:snapshot.worldId,stateRevision:snapshot.stateRevision,fromPlaceId:snapshot.currentPlaceId,routeId:'route:TheArrivals:exit:0'},'return')).ok,true);
 snapshot = host.snapshot();
 const learning = wrap('story',{kind:'action',commandId:'source-learn',runId:snapshot.runId,worldId:snapshot.worldId,stateRevision:snapshot.stateRevision,fromPlaceId:snapshot.currentPlaceId,actionId:'Hellmouth:learn-inscription'},'learn');
-assert.equal(host.dispatch(learning).ok,true);
+const learned = host.dispatch(learning);
+assert.equal(learned.ok,true);
+assert.equal(learned.events[0].eventId,'installed-run:source-learn:0'); // Preserve C1's committed namespace.
 assert.equal(host.inspect().story.state.life.mana,4);
 assert.deepEqual(durable,JSON.parse(host.save()));
 const checkpoint = host.save(), restored = createInstalledHeadlessHost({saved:checkpoint});
@@ -55,7 +57,7 @@ assert.equal(restored.dispatch(learning).retry,true);
 const unchanged = restored.save(); assert.equal(restored.load('{bad').ok,false); assert.ok(restored.save() === unchanged,'Failed load changed state');
 const beforeFail = host.save();
 const declined = createInstalledHeadlessHost({saved:beforeFail,persist:() => false});
-assert.equal(declined.dispatch({kind:'walk',commandId:'decline',revision:declined.inspect().revision,payload:{direction:{x:1,y:0},seconds:.1}}).ok,false);
+assert.equal(declined.dispatch({kind:'walk',commandId:'decline',revision:declined.inspect().revision,runId:declined.snapshot().runId,worldId:declined.snapshot().worldId,payload:{direction:{x:1,y:0},seconds:.1}}).ok,false);
 assert.ok(declined.save() === beforeFail,'Declined compound commit changed state');
 await assert.rejects(import('@nautilus-engine/core/packages/interactions/index.js'),{code:'ERR_PACKAGE_PATH_NOT_EXPORTED'});
 const coreManifest = JSON.parse(readFileSync('node_modules/@nautilus-engine/core/package.json','utf8'));

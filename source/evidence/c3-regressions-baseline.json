@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "profile": "revival-installed-semantic-fixture-v1",
+  "passed": 3,
+  "total": 16,
+  "results": [
+    {
+      "name": "old physical input rejects after loading a different run and world",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "old physical input rejects after loading a different run independently",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "old physical input rejects after loading a different world independently",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "physical event identity differs across runs and across generated worlds",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\n1 !== 3\n"
+    },
+    {
+      "name": "legitimate within-context retries remain quiet after reload",
+      "passed": true
+    },
+    {
+      "name": "missing required fixture door refuses before persistence",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "changed required fixture door geometry refuses before persistence",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "renamed required fixture door refuses before persistence",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "additional valid engine interaction refuses for this fixed scene profile",
+      "passed": true
+    },
+    {
+      "name": "changed required actor identity refuses before persistence",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "changed required actor body refuses before persistence",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "supported door state and actor pose still round-trip",
+      "passed": true
+    },
+    {
+      "name": "receipt context must match its retained story run and world",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Expected values to be strictly equal:\n\ntrue !== false\n"
+    },
+    {
+      "name": "prototype v1 saves and context-free command shapes refuse explicitly",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Missing expected exception."
+    },
+    {
+      "name": "constructor and load share the exact UTF-8 save budget boundary",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Missing expected exception."
+    },
+    {
+      "name": "the review-sized receipt payload rejects equally at both restore entry points",
+      "passed": false,
+      "code": "ERR_ASSERTION",
+      "message": "Missing expected exception."
+    }
+  ],
+  "baselineReviewCommit": "336e669b9b018fe9d9fc03301111c00f8dc31bec",
+  "purpose": "Expected failures reproduced against the pre-correction installed runtime; not the current implementation result.",
+  "baselineRuntimeArchiveSHA256": "8ec1553d9926b6b4268590b025a08474b4641f1d16914fe76d9785f61ad4e515",
+  "reviewedCoreArchiveSHA256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20"
+}
