@@ -24,7 +24,7 @@ def main():
         api.GetProcessTimes.argtypes=[wintypes.HANDLE]+[ctypes.POINTER(wintypes.FILETIME)]*4
         if not api.GetProcessTimes(api.GetCurrentProcess(),ctypes.byref(create),ctypes.byref(exit_time),ctypes.byref(kernel),ctypes.byref(user)):raise ctypes.WinError(ctypes.get_last_error())
         identity["creationTimeFiletime"]=(create.dwHighDateTime<<32)+create.dwLowDateTime
-    record={"owner":OWNER,"project":"Sewer Demons Revival / artist A1","purpose":script.name,"process":identity,
+    record={"owner":OWNER,"project":"Sewer Demons Revival / Artist","purpose":script.name,"process":identity,
             "startTime":now.isoformat(),"intendedExpiry":(now+timedelta(minutes=20)).isoformat(),"ports":[],
             "endCondition":"One foreground script finishes; owning exec session returns exit code.",
             "stopMethod":"Owning exec session interruption if required; no force termination or process tree stop.",

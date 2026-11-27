@@ -1,0 +1,178 @@
+{
+  "status": "passed",
+  "scope": "Saved native source/proxy authoring only; no SDK motion claim",
+  "mapId": "hellmouth-a2-layout-a-v1",
+  "supports": 10,
+  "blockers": 1881,
+  "passages": 2,
+  "standardBody": {
+    "id": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25,
+    "footprintSizeM": {
+      "x": 0.5,
+      "y": 0.5
+    },
+    "walkSpeedMps": 2.4
+  },
+  "sourceMeshCoverage": {
+    "activeMeshes": 338,
+    "proxyCoveredMeshes": 327,
+    "visualOnlyMeshes": [
+      "a2-primer-name-band",
+      "inside-woodcut",
+      "inward-name-register",
+      "ledger-same-register"
+    ],
+    "unsupportedExteriorMeshes": [
+      "inlet-spandrel--1",
+      "inlet-spandrel-1",
+      "inlet-walk--1",
+      "inlet-walk-1",
+      "municipal-brick-vault",
+      "painted-channel-ripples",
+      "sewer-channel"
+    ],
+    "completeFineTrianglePartitions": 32
+  },
+  "correctionTriangles": {
+    "source": 942,
+    "production": 314
+  },
+  "stairSweeps": [
+    {
+      "routeId": "stair.first",
+      "forwardAndReverseContinuousSweepsClear": true,
+      "segments": 19,
+      "lengthM": 5.634471347363761,
+      "conservativeHeadroomM": 1.778,
+      "limitingClearanceAtHeightM": 1.778003454208374,
+      "limitingSegments": [
+        {
+          "segmentIndex": 14,
+          "blockerIds": [
+            "blocker.a2-gullet-clearance-shell.tri-71.sub-01"
+          ]
+        },
+        {
+          "segmentIndex": 15,
+          "blockerIds": [
+            "blocker.a2-gullet-clearance-shell.tri-71.sub-01"
+          ]
+        }
+      ],
+      "physicalFlightWidthM": 1.55,
+      "queryLaneWidthM": 1.0,
+      "sdkMotionNotExecuted": true
+    },
+    {
+      "routeId": "stair.return",
+      "forwardAndReverseContinuousSweepsClear": true,
+      "segments": 19,
+      "lengthM": 5.731947182803378,
+      "conservativeHeadroomM": 1.817,
+      "limitingClearanceAtHeightM": 1.8180017471313477,
+      "limitingSegments": [
+        {
+          "segmentIndex": 0,
+          "blockerIds": [
+            "blocker.a2-gullet-clearance-shell.tri-144.sub-22",
+            "blocker.a2-gullet-clearance-shell.tri-145.sub-22",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-00",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-02",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-03",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-20",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-22",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-23",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-32",
+            "blocker.a2-gullet-clearance-shell.tri-181.sub-22"
+          ]
+        }
+      ],
+      "physicalFlightWidthM": 1.55,
+      "queryLaneWidthM": 1.0,
+      "sdkMotionNotExecuted": true
+    }
+  ],
+  "negativeGeometryCases": 10,
+  "rejectedOrUnsupportedMutations": [
+    {
+      "case": "body-shrinking",
+      "result": "refused",
+      "reason": "Body profile was silently resized"
+    },
+    {
+      "case": "foreign-body-radius",
+      "result": "refused",
+      "reason": "Body profile was silently resized"
+    },
+    {
+      "case": "altered-source-hash",
+      "result": "refused",
+      "reason": "Changed source bytes: assets/rooms/hellmouth/hellmouth-production.gltf"
+    },
+    {
+      "case": "missing-source-hash",
+      "result": "refused",
+      "reason": "Missing required art input hash"
+    },
+    {
+      "case": "unknown-source-mesh",
+      "result": "refused",
+      "reason": "Unknown source mesh"
+    },
+    {
+      "case": "rear-boundary-at-art-seam",
+      "result": "refused",
+      "reason": "Rear story boundary moved in front of side branch"
+    },
+    {
+      "case": "physical-edge-used-as-body-centre-stop",
+      "result": "refused",
+      "reason": "Unsafe unbuilt-Shambles body-centre stop"
+    },
+    {
+      "case": "missing-curved-shell-cell",
+      "result": "refused",
+      "reason": "Missing physical source face coverage: a2-gullet-clearance-shell"
+    },
+    {
+      "case": "room-AABB-bridges-stairwell-hole",
+      "result": "refused",
+      "reason": "Source support gap unsafe.stairwell-bridge: 1.5399994754782522 square metres"
+    },
+    {
+      "case": "unsupported-full-flight-width-query",
+      "result": "refused",
+      "reason": "Flight/query widths drifted"
+    },
+    {
+      "case": "1.55-metre-query-actual-middle-landing",
+      "result": "unsupported-footprint",
+      "uncoveredAreaM2": 0.6277000000000013
+    },
+    {
+      "case": "direct-diagonal-stair.first",
+      "result": "blocked",
+      "blockers": [
+        "blocker.soft-throat-floor",
+        "blocker.a2-gullet-clearance-shell.tri-107.sub-01",
+        "blocker.a2-gullet-clearance-shell.tri-107.sub-10",
+        "blocker.a2-gullet-clearance-shell.tri-107.sub-11",
+        "blocker.a2-gullet-clearance-shell.tri-142.sub-11"
+      ]
+    },
+    {
+      "case": "direct-diagonal-stair.return",
+      "result": "blocked",
+      "blockers": [
+        "blocker.rear-stair-return-3",
+        "blocker.rear-stair-return-4",
+        "blocker.rear-stair-return-5",
+        "blocker.rear-stair-return-6",
+        "blocker.rear-stair-return-7"
+      ]
+    }
+  ],
+  "artToQueryTransformApplied": false
+}

@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "early-flat-feasibility-passed",
+  "status": "complete-source-geometry-authoring-passed",
   "mapId": "hellmouth-a2-layout-a-v1",
   "supports": [
     {
@@ -238,9 +238,105 @@
     "correctApproachSide": "positive native y, toward inward face"
   },
   "notProved": [
-    "SDK motion/collision/support",
-    "stair sweeps/headroom/traversal or restore",
-    "complete story crossing/save implementation",
-    "rendered or playable scene"
-  ]
+    "Actual installed SDK motion/support/collision or binding validation",
+    "Stair save/reload/restore and authoritative story effects",
+    "Renderer integration or playable scene"
+  ],
+  "stairSweeps": [
+    {
+      "routeId": "stair.first",
+      "forwardAndReverseContinuousSweepsClear": true,
+      "segments": 19,
+      "lengthM": 5.634471347363761,
+      "conservativeHeadroomM": 1.778,
+      "limitingClearanceAtHeightM": 1.778003454208374,
+      "limitingSegments": [
+        {
+          "segmentIndex": 14,
+          "blockerIds": [
+            "blocker.a2-gullet-clearance-shell.tri-71.sub-01"
+          ]
+        },
+        {
+          "segmentIndex": 15,
+          "blockerIds": [
+            "blocker.a2-gullet-clearance-shell.tri-71.sub-01"
+          ]
+        }
+      ],
+      "physicalFlightWidthM": 1.55,
+      "queryLaneWidthM": 1.0,
+      "sdkMotionNotExecuted": true
+    },
+    {
+      "routeId": "stair.return",
+      "forwardAndReverseContinuousSweepsClear": true,
+      "segments": 19,
+      "lengthM": 5.731947182803378,
+      "conservativeHeadroomM": 1.817,
+      "limitingClearanceAtHeightM": 1.8180017471313477,
+      "limitingSegments": [
+        {
+          "segmentIndex": 0,
+          "blockerIds": [
+            "blocker.a2-gullet-clearance-shell.tri-144.sub-22",
+            "blocker.a2-gullet-clearance-shell.tri-145.sub-22",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-00",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-02",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-03",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-20",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-22",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-23",
+            "blocker.a2-gullet-clearance-shell.tri-180.sub-32",
+            "blocker.a2-gullet-clearance-shell.tri-181.sub-22"
+          ]
+        }
+      ],
+      "physicalFlightWidthM": 1.55,
+      "queryLaneWidthM": 1.0,
+      "sdkMotionNotExecuted": true
+    }
+  ],
+  "turnLandingCrossing": {
+    "fullFootprintSweptSupport": true,
+    "bodySweepClear": true
+  },
+  "unbuiltShamblesStop": {
+    "physicalSourcePoint": {
+      "x": 1.325,
+      "y": 8.5,
+      "h": -2.7
+    },
+    "safeCenterStop": {
+      "axis": "y",
+      "coordinate": 8.8,
+      "outwardDirection": -1,
+      "bodyProfileId": "human-standing-175-v1",
+      "sourceSupportId": "support.rear.lower-landing",
+      "marginM": 0.03
+    },
+    "fullFootprintSupport": true,
+    "capabilityRefusalOnly": true
+  },
+  "rearToStairApproach": {
+    "points": [
+      {
+        "x": 0.0,
+        "y": 9.1,
+        "h": -0.1
+      },
+      {
+        "x": 0.0,
+        "y": 9.05,
+        "h": -0.1
+      },
+      {
+        "x": -1.325,
+        "y": 9.05,
+        "h": -0.1
+      }
+    ],
+    "fullFootprintSweptSupport": true,
+    "bodySweepClear": true
+  }
 }

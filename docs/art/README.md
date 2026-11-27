@@ -1,4 +1,11 @@
-# A1 review packet
+# Art review packets
+
+The current [A2 native traversal handoff](a2-handoff.md) adds measured supports,
+body clearance, both rear stairs and explicit source-faithful corrections to
+accepted layout A. Its geometric evidence still requires independent Coder SDK
+proof. The [early flat checkpoint](a2-feasibility.md) records the staged delivery.
+
+## Accepted A1 visual prototype
 
 The fixed assignment was cherry-picked from
 `c8e62e3ecd010a77dbd86c5729400b2d7daf67c7`, preserving the artist's standing-rule
