@@ -1,0 +1,35 @@
+:: TheStillFont [deep]
+A side-chamber off the reflecting hall, and at its centre a font — a wide shallow
+basin of the same black water, raised on a plinth carved with the worn figures of
+people kneeling to look into it. Whoever built this place came here to *read* the
+water. The trick declares itself as you lean in: your reflection in the font moves
+first. Lift your hand and the reflection has already lifted its own; the water runs
+a half-beat ahead of the world, and shows you what your body is about to do.
+
+<<if $causewayFound>>
+You have the way of it now — watch the reflection's feet, not your own. The font
+has nothing left to teach.
+<<else>>
+<<linkreplace "Kneel and learn to read the half-beat">>
+<<set $causewayFound to true>><<corrupt "torso" "filth" 2>>
+You kneel where a thousand drowned penitents knelt, and you learn the thing they
+learned: to trust the reflection over the body, to step where the ahead-of-you
+already stepped. It is a small skill and a terrible one, because some cold patient
+part of you understands that this is how it begins — that you learn to follow the
+thing in the water, and then one day the thing in the water leads.
+<</linkreplace>>
+<</if>>
+
+<<if $fontLooted>>
+The coin's gone from the font's lip now — you came back for it — and the figures carved
+into the plinth go on kneeling, untroubled by the lifting of what the kneeling drowned
+once left.
+<<else>>
+Coin rings the font's lip, pressed edgewise into the carving by the kneeling dead,
+offerings left above the reading-water — there for whoever comes back to gather them.
+<</if>>
+
+<<link "Back to the reflecting hall">><<goto "TheReflectingHall">><</link>>
+<<link "Along the flooded colonnade">><<goto "TheColonnade">><</link>>
+
+
