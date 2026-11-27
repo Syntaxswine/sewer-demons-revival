@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 46,
-    "queuedPlaces": 141,
+    "selectedIllustrations": 47,
+    "queuedPlaces": 140,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -3048,7 +3048,7 @@
         "physicalLocationId": "TheDrumStore",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -3078,8 +3078,13 @@
               "Exact drums/floor damage, ghost hazard marks, purse and Tarman appearance"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewedCommit": "fc8e72109a647edadfdd39a42c10319a6c38a02b",
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "7255bc32cc8d26662bdb18e50ec0f58e6cff2a67"
+          },
           "kind": "room",
           "physicalLocationId": "TheDrumStore",
           "references": []
@@ -3112,7 +3117,7 @@
         "physicalLocationId": "TheWeir",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -3142,8 +3147,13 @@
               "Exact drop, basin/foam motion, board fragments, clothing/keys and side doorway"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewedCommit": "fc8e72109a647edadfdd39a42c10319a6c38a02b",
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "7255bc32cc8d26662bdb18e50ec0f58e6cff2a67"
+          },
           "kind": "room",
           "physicalLocationId": "TheWeir",
           "references": []
@@ -3176,7 +3186,7 @@
         "physicalLocationId": "TheManholeBase",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -3206,8 +3216,13 @@
               "Exact shaft dimensions, rung/cover hardware and tar/mineral marks"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewedCommit": "fc8e72109a647edadfdd39a42c10319a6c38a02b",
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "7255bc32cc8d26662bdb18e50ec0f58e6cff2a67"
+          },
           "kind": "room",
           "physicalLocationId": "TheManholeBase",
           "references": []
@@ -3240,7 +3255,7 @@
         "physicalLocationId": "TheRatRun",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -3270,8 +3285,13 @@
               "Rat anatomy/count, nest contents, aperture positions and metallic glint form"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewedCommit": "fc8e72109a647edadfdd39a42c10319a6c38a02b",
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "7255bc32cc8d26662bdb18e50ec0f58e6cff2a67"
+          },
           "kind": "room",
           "physicalLocationId": "TheRatRun",
           "references": []
@@ -3561,17 +3581,51 @@
         "fileSha256": "ed472643c70d91d95b0c3166a7258698f91b5274505dcbd714f749bd443bd57d",
         "gitBlob": "bd5b7c283365e9db4b646a8d55f076b61aa390c3",
         "passageSha256": "140369b2b5967cefeda9641b0f6e0ae6bcb74ae21427906d4b939fcf4a6dc6d6",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L2-GritChamber.twee"
       },
       "originalDescription": "The chamber opens around a dead machine — the screen-rake that once dragged the solids from the flow, its long corroded screw seized in a trough of grey sludge that steams faintly and should not, at this temperature, be steaming at all. The rake's teeth are hung with a beard of rag and root and something that has begun, very slowly, to grow back toward the light of your lamp.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "GritChamber",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L2/GritChamber-v1.png",
+          "sha256": "8163f4db0f759305fdc156dc377451039abe4407063ed43f0c7a3c5ad59e757a",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L2-GritChamber-v1.jpg",
+          "thumbnailSha256": "cb650d688cb71b6b2c1f1083ec05b90334fd9bb34a1ef999c4d056cb7efcd216",
+          "recordPath": "art-source/room-illustrations/L2/GritChamber/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L2/GritChamber/v1.prompt.txt",
+          "promptSha256": "574be033d4bd314dcb23658ae312418e7cb95aa8e1f729c6568b8b980df500e6",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Dead screen-rake, seized long screw and faintly steaming grey trough",
+              "Rag/root beard with pale growth toward light",
+              "Hairless dog-sized many-eyed rat emerging from gearbox nest"
+            ],
+            "findings": [
+              "Initial uncleared chamber; no fight, corpse removal or post-fight route grant is illustrated."
+            ],
+            "incidentalInterpretation": [
+              "Machine/rake/gearbox design, pipe positions, rat anatomy and dimensions"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "GritChamber",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheGreatSink",
@@ -8278,7 +8332,7 @@
         "bodyDigest": "f4b9f7c677f60b411842473acfab838db4ae8eaee1e87164976be33d8c7acd74"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheWeir",
@@ -8290,7 +8344,7 @@
         "bodyDigest": "bd897d9e188f481e55d61cdabdbcfb3891665bd7f6f96f202be0fda88fdbd6ce"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheManholeBase",
@@ -8302,7 +8356,7 @@
         "bodyDigest": "78547f90edee1563cc6ff2455318dd14887708cb7477d0c75312c0bbc853530a"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheRatRun",
@@ -8314,7 +8368,7 @@
         "bodyDigest": "75dde1ca4ebda9b8e1508738aa687a8635abddbe8d8a0933c4982e594d25dda5"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheRatKing",
@@ -8410,7 +8464,7 @@
         "bodyDigest": "6e7b3dfc6e470b51cceb256a322633033c744ccd53ba0efe29566efef8407bf4"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "GritChamberCleared",
@@ -8422,7 +8476,13 @@
         "bodyDigest": "6cf9e736a6e7a107cd10251f9682bdfa4ab5f530aaeb1105f4825ee5bcd2d69c"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": {
+        "sourceRead": true,
+        "physicalLocationId": "GritChamber",
+        "depiction": "Same chamber after gearbox-rat combat. Selected picture shows the initial live emerging rat; no separate cleared-state image, removal action or second physical room.",
+        "sourceIdentityAndEffects": "Retained unchanged in canonical source."
+      }
     },
     {
       "passageId": "TheGreatSink",
