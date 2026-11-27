@@ -33,7 +33,16 @@ result/refusal feedback belong to the UI role as the game needs them. Additional
 interfaces such as inventory, dialogue or a journal follow adopted gameplay;
 this inventory does not decide which systems the game will contain.
 
-## Current assignment: establish the UI workspace
+## Standing work allocation
+
+The user extended the one-third personal-work rule to the UI builder on
+2026-11-26. Reserve one-third of active working time for independently chosen
+projects or enjoyable exploration, balancing across sessions with approximate
+time records explicitly labeled as estimates. Required UI work does not count
+as personal work. Keep those artifacts and their time notes outside this game
+repository and its review packets.
+
+## Completed setup: establish the UI workspace
 
 | Item | Scope |
 | --- | --- |
@@ -44,10 +53,25 @@ this inventory does not decide which systems the game will contain.
 | File ownership for this assignment | `docs/ui/**` |
 | Acceptance | Brief matches the user's direction; branch/worktree isolation and `git diff --check` pass |
 
-The project currently has no adopted runtime. This checkpoint supplies a brief;
-it does not supply playable menus, approved skins or an engine dependency.
-The next implementation assignment should name a screen or workflow, starting
-commit, owned files and relevant runtime/input decisions.
+The setup brief was delivered in `e9bcfdbe9ea7faa40ffb8ff41498983ee37ee37d`.
+
+## Current assignment: U1 headless overmap
+
+The Architect's assignment baseline is
+`c8e62e3ecd010a77dbd86c5729400b2d7daf67c7`, imported as `a6dc460` while
+preserving the UI brief. UI owns `packages/overmap-view/**`,
+`tests/overmap-view/**` and `docs/ui/**`; root package/test configuration and
+campaign/story authority remain with Coder. Architect owns shared contracts.
+
+Deliver the pure discovery/navigation projection, single-route travel intents,
+focused Node checks and future workflow wireframes. Use the
+[shared v1 boundary](../contracts/run-overmap-v1.md) and
+[migration assignment](../projects/nine-level-migration.md). The implemented
+projection and fixed C1 producer bridge are recorded in the
+[U1 review packet](u1-review.md). The
+[module guide](../../packages/overmap-view/README.md) records the public API;
+[wireframes](overmap-flows.md) record player flow and skin direction. This
+tranche adopts no renderer, production skins or engine dependency.
 
 The [Nautilus primer](../nautilus-primer.md) proposes a later first slice with
 interaction controls, result/refusal feedback and save/reload. Its platform,
