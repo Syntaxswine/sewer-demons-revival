@@ -55,7 +55,7 @@ repository and its review packets.
 
 The setup brief was delivered in `e9bcfdbe9ea7faa40ffb8ff41498983ee37ee37d`.
 
-## Current assignment: U1 headless overmap
+## Completed: U1 headless overmap
 
 The Architect's assignment baseline is
 `c8e62e3ecd010a77dbd86c5729400b2d7daf67c7`, imported as `a6dc460` while
@@ -76,6 +76,20 @@ tranche adopts no renderer, production skins or engine dependency.
 The [Nautilus primer](../nautilus-primer.md) proposes a later first slice with
 interaction controls, result/refusal feedback and save/reload. Its platform,
 camera, source location and runtime selection remain with the Architect.
+
+## Current assignment: U2 native location
+
+Start from fixed `77d7f8f7e101c73ca95041955866d7e8aa4c03ea` on
+`codex/ui-u2`. Own `packages/location-view/**`, `tests/location-view/**`
+and `docs/ui/**`; preserve accepted U1 and leave shared/root integration
+with Architect/Coder.
+
+The [initial U2 packet](u2-protocol-review.md) records the pure current-location
+projection, bounded walk/interaction/traversal intents and direct Node checks.
+The [module guide](../../packages/location-view/README.md) specifies the API;
+[location flow notes](location-flows.md) retain the painterly surface direction.
+The real fixed C4 producer bridge follows its delivery. No native map, engine,
+renderer, camera or browser workflow claim comes from UI protocol fixtures.
 
 ## Review criteria for implemented UI
 
