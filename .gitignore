@@ -12,3 +12,9 @@ tmp/
 *.key
 .DS_Store
 Thumbs.db
+
+# Immutable evidence preserves upstream paths, including their dist directories.
+!source/original/**/dist/
+!source/original/**/dist/**
+# The older tactics engine's reference source remains private local evidence.
+source/original/tactics/
