@@ -113,6 +113,9 @@ def sync():
         path=p["source"]["path"]
         if path not in grouped:grouped[path]=passages(path)
     overrides=load(ROOT/ART/"dispositions.json")
+    notes_path=ROOT/ART/"passage-details.json"
+    passage_notes=load(notes_path) if notes_path.exists() else {}
+    if set(passage_notes)-{p["passageId"] for p in cat["passages"]}:raise ValueError("Unknown passage in art assessment")
     records={}
     for path in sorted((ROOT/ART).glob("L*/*/v*.record.json")):
         r=load(path);id=r["canonicalPlaceId"]
@@ -161,6 +164,7 @@ def sync():
         elif c=="ending":disposition="ending/action outcome; no invented standalone physical room"
         else:disposition="system/action/return/support passage; no invented standalone physical room"
         passage_dispositions.append({"passageId":p["passageId"],"sourceClassification":c,"canonicalPlaceId":canonical,"source":p["source"],"coverageDisposition":disposition,"imageCoverage":by[canonical]["coverageStatus"] if canonical in by else "no-room-image-required-by-this-classification"})
+        if p["passageId"] in passage_notes:passage_dispositions[-1]["artAssessment"]=passage_notes[p["passageId"]]
     manifest={"schemaVersion":1,"assignmentCommit":BASE,"originalSourceCommit":SOURCE,"cataloguePath":"source/catalogue.json","catalogueHashPolicy":CATALOGUE_HASH_POLICY,"catalogueSha256":catalogue_sha((ROOT/"source/catalogue.json").read_bytes()),"format":{"aspectRatio":"3:2","generation":"built-in image_gen, one call per asset/revision","presentation":"static offline HTML; no account, CDN, build or server"},"counts":{"canonicalPlaces":187,"allPassageDispositions":len(passage_dispositions),"selectedIllustrations":sum(r["selectedVersion"] is not None for r in rooms),"queuedPlaces":sum(r["selectedVersion"] is None for r in rooms),"totalPhysicalRooms":"not asserted before individual source reading; canonical place count is not a physical-room count"},"levels":cat["levels"],"queue":rooms,"passageDispositions":passage_dispositions,"limits":["Finished environment illustrations, not replacement geometry or map adoption","State/action/ending identities do not create extra rooms","Exact model/seed metadata is unavailable unless actually returned by the built-in tool","Artist QA and Architect acceptance are separate"]}
     dump(ROOT/ART/"coverage.json",manifest)
     build_gallery(manifest,ROOT/DOC)

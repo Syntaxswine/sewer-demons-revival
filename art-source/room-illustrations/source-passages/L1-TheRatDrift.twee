@@ -1,0 +1,30 @@
+:: TheRatDrift [upper]
+The culvert widens into a slack-water bay where the storm-drift fetches up, and the
+drift here is rats — a sodden grey raft of them, drowned in the last storm and
+washed to this dead corner to rot, hundreds of them matted into one slow-turning
+mass against the brick. The smell is enormous and almost ordinary, almost honest,
+the clean rot of real dead animals, and it is nearly a comfort until the raft
+*moves*.
+
+<<if $ratDriftCleared>>
+The drift lies still now, its one living tenant dealt with, the drowned and the
+dead-again turning slowly together in the slack water, going wherever the next storm
+decides to take them.
+
+<<link "On, toward the rain-shaft">><<goto "TheRainShaft">><</link>>
+<<link "Back along the culvert">><<goto "TheCulvertRun">><</link>>
+<<else>>
+One rat in the raft is not drowned. It has been *living* on the drowned, fattening
+in the dark on a hundred of its dead kin, and it comes off the raft swollen and
+wrong and far too large, hauling itself toward the only warm thing in the bay, which
+is you.
+
+<<scentof "rat">>
+<<link "Put the bloated thing down">>
+  <<run setup.startFight("rat", "TheRatDriftCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Back along the culvert, away from the drift">><<goto "TheCulvertRun">><</link>>
+<</if>>
+
+
