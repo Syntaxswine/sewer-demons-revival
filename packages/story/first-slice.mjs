@@ -1,7 +1,7 @@
 // Original rules from the pinned Twine StoryInit and layer5-hellmouth.twee.
 // See source/adaptations.json. No renderer or wall-clock authority lives here.
 import {copy, requireThat} from '../campaign/data.mjs';
-export const STORY_PROFILE = 'sewer-hellmouth-arrivals-v1';
+export const STORY_PROFILE = 'sewer-hellmouth-arrivals-selected-fragments-no-ambient-v1';
 export const SEAL_LIMIT = 440;
 export const REST_TIME = 4;
 const stats = ['str', 'dex', 'con', 'int', 'wis', 'cha'];
@@ -39,7 +39,7 @@ export const maxMana = life => life.magicKnown ? (life.level || 1) * 4 + Math.fl
 export function enterPlace(life, contentId) {
   requireThat(['Hellmouth','TheArrivals'].includes(contentId), 'UNSUPPORTED_STORY_PLACE');
   const next = copy(life), events = [];
-  next.deepTurns += 5; // Actual PassageHeader depth charge; both source places are L5.
+  next.deepTurns += 5; // Selected original clock fragment; ambient encounter rolls are not adopted.
   next.sealed = next.deepTurns >= SEAL_LIMIT;
   events.push({kind: 'room-entered', passageId: contentId, clockCost: 5});
   if (contentId === 'TheArrivals') {

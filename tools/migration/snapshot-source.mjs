@@ -17,16 +17,19 @@ function github(path) {
   return JSON.parse(execFileSync('gh', ['api', `repos/${path}`], {encoding: 'utf8', maxBuffer: 32 * 1024 * 1024}));
 }
 for (const [source, pin] of Object.entries(pins)) {
+  const commit = github(`${pin.repository}/git/commits/${pin.commit}`);
+  if (commit.sha !== pin.commit || !/^[a-f0-9]{40}$/.test(commit.tree?.sha)) throw Error(`Invalid pinned commit identity: ${source}`);
   const destination = resolve(root, 'source/original', source, pin.commit);
   const manifestPath = resolve(destination, 'provenance.json');
   if (existsSync(manifestPath)) {
     const manifest = JSON.parse(readFileSync(manifestPath, 'utf8'));
     for (const file of manifest.files) if (sha256(readFileSync(resolve(destination, file.path))) !== file.sha256) throw Error(`Changed original: ${source}/${file.path}`);
+    if (manifest.tree !== commit.tree.sha) {manifest.tree = commit.tree.sha; writeFileSync(manifestPath, JSON.stringify(manifest, null, 2) + '\n');}
     console.log(`${source}: verified ${manifest.files.length} preserved source files`);
     continue;
   }
-  const tree = github(`${pin.repository}/git/trees/${pin.commit}?recursive=1`);
-  if (tree.truncated) throw Error(`Truncated source tree: ${source}`);
+  const tree = github(`${pin.repository}/git/trees/${commit.tree.sha}?recursive=1`);
+  if (tree.truncated || tree.sha !== commit.tree.sha) throw Error(`Truncated or mismatched source tree: ${source}`);
   const selected = tree.tree.filter(entry => entry.type === 'blob' && (pin.include(entry.path) || /(^|\/)(LICENSE|COPYING|NOTICE)(\.[^/]*)?$/i.test(entry.path))).sort((a, b) => a.path.localeCompare(b.path, 'en'));
   const files = [];
   for (const entry of selected) {

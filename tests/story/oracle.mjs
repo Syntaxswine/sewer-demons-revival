@@ -1,4 +1,6 @@
-// Test-only original-code oracle. Nothing here is a production Twee interpreter.
+// Selected-fragment oracle, not full PassageHeader parity. Ambient encounter
+// eligibility/rolls and broader header effects are deliberately outside C1.
+// Nothing here is a production Twee interpreter.
 import vm from 'node:vm';
 import {readSources, passagesIn, assignedFunction, balanced} from '../../tools/migration/source-reader.mjs';
 import {macrosIn} from '../../tools/migration/inventory.mjs';

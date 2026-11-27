@@ -9,6 +9,9 @@ test('all nine source layers classify places, variants, effects and unresolved d
   for (const level of catalogue.levels) assert.ok(catalogue.places.some(place => place.levelId === level.levelId));
   assert.ok(catalogue.passages.some(p => p.passageId === 'GritChamberCleared' && p.classification === 'state-variant'));
   assert.ok(!catalogue.places.some(place => place.contentId === 'Combat'));
+  assert.ok(!catalogue.places.some(place => place.contentId === 'TheCleanPoolWon'));
+  assert.ok(catalogue.places.find(place => place.contentId === 'TheCleanPool').passageIds.includes('TheCleanPoolWon'));
+  assert.ok(catalogue.effects.some(effect => effect.passageId === 'TheCleanPoolWon' && effect.source.includes('$cleanPool')));
   assert.ok(catalogue.places.some(place => place.contentId === 'TheIndenture'));
   assert.ok(catalogue.exits.some(exit => exit.passageId === 'TheIndenture' && exit.classification === 'cross-level-story-transfer'));
   assert.ok(catalogue.exits.some(exit => exit.passageId === 'Hellmouth' && exit.targetPassageId === 'Confluence' && exit.classification === 'cross-level-shortcut'));
@@ -17,7 +20,8 @@ test('all nine source layers classify places, variants, effects and unresolved d
 test('concrete world producer matches the UI contract and stable source identities', () => {
   const world = createSourceWorld({seed: 'first'}); assert.deepEqual(validateWorld(world), world);
   assert.equal(digest(world), digest(createSourceWorld({seed: 'first'})));
-  assert.equal(world.levels.reduce((n, level) => n + level.places.length, 0), 188);
+  assert.equal(world.levels.reduce((n, level) => n + level.places.length, 0), catalogue.places.length);
+  assert.ok(!world.routes.some(route => route.fromPlaceId === 'place:TheCleanPoolWon' || route.toPlaceId === 'place:TheCleanPoolWon'));
   assert.equal(world.levels.find(level => level.levelId === 'L5').places.length, 4);
   assert.ok(world.routes.every(route => route.kind === 'story' || route.kind === 'physical'));
   assert.ok(Object.isFrozen(world));
