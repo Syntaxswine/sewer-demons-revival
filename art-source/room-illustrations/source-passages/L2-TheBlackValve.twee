@@ -1,0 +1,29 @@
+:: TheBlackValve [upper]
+The way up to the risers runs through a low gallery flooded to the chest with
+something that is not water: black, oily, dead still, a skin on it that holds the
+shape of your lamplight a beat too long after you move. A single drip of it on
+your boot has already eaten a pale crater into the leather. To reach the risers,
+you have to get through it.
+
+<<if $valveClosed>>
+But the gallery is draining — you shut the valve upstream, and the black tide is
+sinking past your knees, your ankles, gone, leaving only a greasy tideline on the
+brick and a smell that will follow you for days. You cross on almost-dry ground.
+
+<<link "Through to the risers">><<goto "TheRisers">><</link>>
+<<link "Back to the weir">><<goto "TheWeir">><</link>>
+<<else>>
+The valve-house upstream might drain it, if you can work the seized wheel. Or you
+can simply wade — and let whatever lives in the black water take its bite of you.
+
+<<link "Wade through the black water (it costs you)">>
+  <<corrupt "legL" "filth" 15>>
+  <<goto "TheRisers">>
+<</link>>
+<<link "Go back and try the valve-house first">><<goto "TheValvePuzzle">><</link>>
+<<link "Back to the weir">><<goto "TheWeir">><</link>>
+<</if>>
+
+
+/* ---------- REST ---------- */
+
