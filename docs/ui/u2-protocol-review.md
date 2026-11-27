@@ -1,9 +1,10 @@
 # U2 initial protocol checkpoint
 
 This delivers the pure current-location boundary before C4/A2 production
-integration. The **real C4 producer bridge is pending**; the current fixtures are
-explicit UI protocol inputs, not accepted map geometry, original prose, actual
-engine movement or story/save parity evidence.
+integration. Its fixtures are explicit UI protocol inputs, not accepted map
+geometry, original prose, actual engine movement or story/save parity evidence.
+The later [flat C4 bridge](u2-flat-c4-review.md) supplies real installed-producer
+evidence; full real stair traversal remains a later extension.
 
 ## Fixed basis and ownership
 
