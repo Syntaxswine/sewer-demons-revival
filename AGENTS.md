@@ -1,5 +1,16 @@
 # Sewer Demons Revival
 
+## Standing work allocation
+
+- At the user's direction, the Architect reserves one-third of active working
+  time for independently chosen projects or creative/technical exploration.
+  These projects may be unrelated to Sewer Demons Revival.
+- The other two-thirds goes to requested project work. Balance the allocation
+  across sessions using honest approximate time records; label estimates as
+  estimates. Required game work does not count as self-directed work.
+- Keep self-directed artifacts and their work notes separate from game source
+  and review deliverables. The Architect chooses the subject independently.
+
 ## Direction and ownership
 
 - The Architect owns broad direction, shared interfaces, acceptance and integration.
