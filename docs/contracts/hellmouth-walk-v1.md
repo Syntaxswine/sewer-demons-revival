@@ -90,7 +90,7 @@ and snapshot are detached/quiet. Constructor/load use the same bounded decoder.
   storyRevision, // inner selected story revision; UI never commits against it
   currentPlaceId,
   pose: {position: {x, y, h}, floorId, motion: 'idle' /* or 'traversing' */,
-    traversal: null /* or {routeId, direction, distanceM, totalLengthM} */},
+    traversal: null /* or {routeId, direction: 1 | -1, distanceM, totalLengthM} */},
   story: {passageId, title, description}, // host-selected safe plain text
   actions: [{actionId, label, status: 'available' /* blocked|unsupported */,
     reason: null /* safe player-facing string when relevant */}]
@@ -101,6 +101,9 @@ Descriptions use source-linked selected prose fragments with an explicit
 adaptation record. Do not execute/render arbitrary Twee/HTML, invent gate text
 or display internal IDs as labels. Only current/known context enters this view.
 Host action previews are presentation evidence; commit rechecks all conditions.
+Traversal direction is `1` from the authored route's `from` endpoint toward
+`to`, and `-1` for reverse. UI displays this state but does not choose a new
+direction through an advance-traversal command.
 
 Native intent fields are exactly:
 
