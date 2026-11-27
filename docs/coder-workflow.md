@@ -39,6 +39,33 @@ integration. At this bootstrap, validation is documentation whitespace plus
 repository, branch, worktree and remote verification. Runtime checks will follow
 when an approved game runtime exists.
 
+## Headless first test batches
+
+The user requested on 2026-11-26 that the first testing batches be headless.
+Run the initial behavior checks in Node without a browser, DOM, renderer or
+art dependency. Small semantic fixtures can exercise the wiring while the
+text-to-art-to-map production sequence continues; they are not accepted maps.
+
+1. Source and content: preserve passage/room IDs, resolve static and dynamic
+   exits, exercise conditional gates, and report unsupported source constructs.
+2. Game rules: compare extracted behavior with the actual original logic for
+   corruption caps/overflow, body changes, inventory/curses, mana, rewards and
+   room-entry clocks. Use explicit seeds and record before/after state; mirrored
+   balance simulations alone do not establish parity.
+3. Transactions and persistence: exercise scripted choices, one-time effects,
+   repeated/stale commands, failure before commit, complete save/load, invalid
+   loads and the separation of current-life state from cross-life marks. Verify
+   that inspection consumes no time/RNG and reload grants no unintended refill.
+4. Installed engine integration: drive a bounded story/world/action scenario
+   through the selected installed public headless exports. Verify capabilities,
+   supported geometry/units, retained state and reproducible command/event traces
+   without depending on donor checkouts or private engine paths.
+
+Deliver fixture/source identities, commands, results and unresolved differences
+to the Architect after each batch. Add visual, animation, keyboard/touch and
+complete playable-workflow review after the relevant headless behavior passes.
+Headless success establishes the checked logic, not presentation or input quality.
+
 ## Standing time allocation
 
 The user reserves one third of this coding lane's working time for self-directed
