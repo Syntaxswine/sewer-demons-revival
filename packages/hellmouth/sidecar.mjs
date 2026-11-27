@@ -1,7 +1,7 @@
 // Converts reviewed local A2 declarations to the public SDK's AABB vocabulary.
 // Compilation is preparation, not acceptance of an artist artifact or a route.
 import {copy,digest,freeze,requireThat} from '../campaign/data.mjs';
-import {BODY_PROFILE,NATIVE_PROFILE,pointIn} from './protocol.mjs';
+import {BODY_PROFILE,NATIVE_PROFILE,pointIn,pathLength} from './protocol.mjs';
 export const ROOT_TRANSFORM=freeze({translation:{x:8,y:8,h:4},yawRadians:0,determinant:1});
 export const toQueryPoint=point=>Object.fromEntries(['x','y','h'].map(axis=>[axis,point[axis]+ROOT_TRANSFORM.translation[axis]]));
 export const toArtPoint=point=>Object.fromEntries(['x','y','h'].map(axis=>[axis,point[axis]-ROOT_TRANSFORM.translation[axis]]));
@@ -79,30 +79,47 @@ export function compileSidecar(value,{sourceCommit,sidecarSHA256,enableStairs=fa
   checkedPoint(primer.position);checkedBounds(primer.approachVolume);
   requireThat(primer.interactionOriginOffsetH>0&&primer.interactionOriginOffsetH<=BODY_PROFILE.heightM&&primer.maxReachM>0&&primer.maxReachM<=1.5&&primer.inwardNormal.x===0&&primer.inwardNormal.y===1&&primer.inwardNormal.h===0&&primer.approachVolume.min.y>primer.position.y&&primer.requiresSourceEligibilityAtCommit===true,'SIDECAR_PRIMER');
   const interactionAnchors=[{id:primer.id,actionId:'Hellmouth:learn-inscription',floorId:standingById.get(primer.standingAnchorId).floorId,position:toQueryPoint(primer.position),approachBounds:transformedBox(primer.approachVolume),originHeightM:primer.interactionOriginOffsetH,reachM:primer.maxReachM}];
-  const stairRoutes=[],unavailableStairs=[];
+  const stairRoutes=[],unavailableStairs=[],pathNormalization=[];
   for(const stair of stairs) {
     const from=standingById.get(stair.fromAnchorId),to=standingById.get(stair.toAnchorId);
     requireThat(from?.surfaceId===stair.fromSupportId&&to?.surfaceId===stair.toSupportId&&stair.proposedClearWidthM>=.5&&stair.proposedClearWidthM<=stair.sourceStairWidthM&&stair.endpointSupportQueryRadiusM===stair.proposedClearWidthM/2,'SIDECAR_STAIR');
     const label=stair.id==='stair.first'?'First stair flight':'Second stair flight';
-    if(!enableStairs) {unavailableStairs.push({id:stair.id,label,floorIds:[from.floorId,to.floorId],reason:'The stair route is awaiting clearance review.'});continue;}
+    if(!enableStairs) {unavailableStairs.push({id:stair.id,label,floorIds:[from.floorId,to.floorId],reason:'These stairs are not available.'});continue;}
     requireThat(Array.isArray(stair.points)&&stair.points.length>=2&&stair.points.length<=128&&Number.isFinite(stair.headroomM)&&stair.headroomM>=BODY_PROFILE.heightM,'STAIRS_UNAVAILABLE');
     stair.points.forEach(checkedPoint);
     const landing=record=>({floorId:record.floorId,surfaceId:record.surfaceId,position:record.position});
-    stairRoutes.push({id:stair.id,label,from:landing(from),to:landing(to),path:stair.points.map(toQueryPoint),widthM:stair.proposedClearWidthM,clearanceM:stair.headroomM,bidirectional:true,reachM:.35});
+    const path=stair.points.map((point,index)=>{
+      // Float32 tread tops can be a few nanometres below the authored decimal
+      // floor. Preserve the original point, and explicitly align only a near-
+      // floor height before the SDK's strict monotonic-route validation.
+      const floor=[...elevations].find(([,h])=>Math.abs(point.h-h)<=1e-7);
+      const h=floor?floor[1]:point.h;
+      if(h!==point.h)pathNormalization.push({routeId:stair.id,pointIndex:index,floorId:floor[0],originalHeightM:point.h,queryArtHeightM:h,deltaM:h-point.h,toleranceM:1e-7});
+      return toQueryPoint({...point,h});
+    });
+    requireThat(Math.abs(pathLength(path)-stair.lengthM)<=1e-6,'SIDECAR_ROUTE_LENGTH');
+    stairRoutes.push({id:stair.id,label,from:landing(from),to:landing(to),path,widthM:stair.proposedClearWidthM,clearanceM:stair.headroomM,bidirectional:true,reachM:.35});
   }
   const unsupported=boundaries.filter(b=>b.kind==='unsupported-destination').map(boundary=>{
     checkedPoint(boundary.position);checkedPoint(boundary.outwardNormal);
     requireThat(boundary.sourceExitId==='TheThroat:exit:0'&&boundary.outwardNormal.x===0&&boundary.outwardNormal.y===-1&&boundary.outwardNormal.h===0,'SIDECAR_DESTINATION');
     const bottom=standingById.get('standing.stairs.bottom');requireThat(bottom,'SIDECAR_DESTINATION');
-    const support=supportById.get(bottom.surfaceId),point=toQueryPoint(boundary.position);
-    return {id:boundary.id,floorId:bottom.floorId,point,normal:{x:0,y:-1},bounds:transformedBox({min:{...support.bounds.min,y:boundary.position.y},max:{...support.bounds.max,y:boundary.position.y}}),unsupported:true,outwardDirection:1,actionId:boundary.sourceExitId};
+    const support=supportById.get(bottom.surfaceId),stop=boundary.safeCenterStop;
+    if(enableStairs) requireThat(stop&&stop.axis==='y'&&stop.outwardDirection===-1&&stop.bodyProfileId===BODY_PROFILE.id&&stop.sourceSupportId===support.id&&stop.marginM>=.03&&stop.coordinate<bottom.position.y-ROOT_TRANSFORM.translation.y&&Math.abs(stop.coordinate-(support.bounds.min.y+BODY_PROFILE.radiusM+stop.marginM))<1e-7,'SIDECAR_CAPABILITY_STOP');
+    const y=stop?stop.coordinate:boundary.position.y,point=toQueryPoint({...boundary.position,y});
+    return {id:boundary.id,floorId:bottom.floorId,point,sourcePoint:toQueryPoint(boundary.position),sourceSafeCenterStop:stop||null,normal:{x:0,y:-1},bounds:transformedBox({min:{...support.bounds.min,y},max:{...support.bounds.max,y}}),unsupported:true,outwardDirection:1,actionId:boundary.sourceExitId};
   });
   requireThat(boundaries.every(b=>['story-region','closed-world-support','unsupported-destination'].includes(b.kind)),'UNSUPPORTED_SIDECAR_BOUNDARY');
+  const composition=source.sceneComposition;
+  if(enableStairs) {
+    requireThat(source.authoringRevision==='a2-complete-v1'&&composition&&source.sourceFiles.some(file=>file.path===composition.path&&file.role==='active-composition')&&digest(composition.omittedAcceptedMeshIds)===digest(['gullet-shadow-shell'])&&digest(composition.replacementMeshIds)===digest(['a2-gullet-clearance-shell']),'SIDECAR_COMPOSITION');
+    requireThat(!blockers.some(blocker=>blocker.sourceMeshIds.some(id=>composition.omittedAcceptedMeshIds.includes(id)))&&composition.replacementMeshIds.every(id=>blockers.some(blocker=>blocker.sourceMeshIds.includes(id))),'SIDECAR_REPLACEMENT');
+  }
   const maximum=axis=>Math.max(...surfaces.map(surface=>surface.bounds.max[axis]),...anchors.map(a=>toQueryPoint(a.position)[axis]));
   const world={kind:'nautilus-extended-world',version:1,id:source.mapId,name:'Hellmouth · accepted local-right layout A',profileId:'native-metres-v1',
     bounds:{widthM:Math.ceil(maximum('x')+1),depthM:Math.ceil(maximum('y')+1),minHeightM:0,heightM:Math.ceil(maximum('h')+1)},floors,surfaces,entities:[],links:[]};
   return freeze({schemaVersion:1,profile:NATIVE_PROFILE,mapId:source.mapId,layoutId:source.layoutId,scope:enableStairs?'flat-and-authored-stairs':'flat-stairs-unavailable',bodyProfile:BODY_PROFILE,rootTransform:ROOT_TRANSFORM,
-    source:{commit:sourceCommit,sidecarSHA256,recordDigest:digest(source),files:source.sourceFiles},
+    source:{commit:sourceCommit,sidecarSHA256,recordDigest:digest(source),files:source.sourceFiles,sceneComposition:composition||null,pathNormalization},
     sourceMeshRefs:[...supports,...blockers,...portals,...anchors,...stairs,...boundaries].map(record=>({id:record.id,sourceMeshIds:record.sourceMeshIds})),
     coverageLimits:source.coverageLimits,world,spawn:{floorId:spawn.floorId,surfaceId:spawn.surfaceId,position:spawn.position},standingAnchors:[...standingById.values()],anchors:interactionAnchors,passages,regions,stairRoutes,unavailableStairs,boundaries:unsupported});
 }

@@ -1,7 +1,7 @@
 // Runs unchanged in the repo or copied into an empty installed consumer.
 // Runtime imports use only public package entries, including the actual A2 map.
 import assert from 'node:assert/strict';
-import {mkdirSync,writeFileSync} from 'node:fs';
+import {mkdirSync,writeFileSync,readFileSync} from 'node:fs';
 import {join,resolve} from 'node:path';
 import {createHellmouthHost} from 'sewer-demons-revival/hellmouth/nautilus';
 import {hellmouthDefinition as definition,hellmouthSelection as selection,toQueryPoint,toArtPoint} from 'sewer-demons-revival/hellmouth';
@@ -9,7 +9,9 @@ import {initialLife} from 'sewer-demons-revival/story';
 import {createInteractionQueries,createInteractionActor} from '@nautilus-engine/core/interactions';
 const outIndex=process.argv.indexOf('--out'),out=resolve(outIndex<0?'.':process.argv[outIndex+1]);mkdirSync(out,{recursive:true});
 const results=[],snapshots=[],commands=[];let serial=0,firstEntryBefore,firstEntryCommand;
-const make=(options={})=>createHellmouthHost({seed:'c4-flat-a2',runId:'c4-flat-a2',...options});
+const full=definition.scope==='flat-and-authored-stairs',seed=full?'c4-final-a2':'c4-flat-a2';
+const make=(options={})=>createHellmouthHost({seed,runId:seed,...options});
+let firstStairSave,bottomSave;
 function intent(host,kind,payload,id=`c4-flat:${serial++}`) {
   const {context,stateRevision}=host.snapshot(),{runId,worldId,mapId,bindingDigest}=context;
   return {commandId:id,runId,worldId,mapId,bindingDigest,stateRevision,kind,payload};
@@ -35,7 +37,7 @@ function go(host,x,y,record=false) {
 function checkpoint(host,id) {snapshots.push({id,snapshot:host.snapshot()});}
 function quietRefusal(host,command,code) {const before=host.save(),result=host.dispatch(command);assert.equal(result.ok,false);if(code)assert.equal(result.code,code);assert.deepEqual(result.events,[]);assert.equal(host.save(),before);return result.code;}
 function scenario(name,run) {const evidence=run();results.push({name,ok:true,...evidence});}
-const host=make({life:initialLife({hp:2})});checkpoint(host,'initial');
+let host=make({life:initialLife({hp:2})});checkpoint(host,'initial');
 scenario('actual jaw to Arrivals commits one original injured entry/rest with native feet',()=>{
   go(host,0,4.8,true);go(host,5.1,4.8,true);checkpoint(host,'arrivals-first-entry');
   assert.equal(host.snapshot().currentPlaceId,'place:TheArrivals');const state=host.inspect().story.state;
@@ -65,12 +67,12 @@ scenario('first departure, rear round trip and later departure use original sour
   go(host,0,4.8,true);checkpoint(host,'first-departure');assert.equal(host.inspect().story.state.life.sneakedOut,true);
   assert.equal(host.inspect().story.state.receipts.at(-1).command.routeId,'route:TheArrivals:exit:0');
   go(host,0,9.1,true);checkpoint(host,'rear-throat');assert.equal(host.snapshot().currentPlaceId,'place:TheThroat');
-  for(const id of ['stairs:stair.first','stairs:stair.return'])quietRefusal(host,intent(host,'interact',{actionId:id}),'STAIRS_UNAVAILABLE');
+  if(!full)for(const id of ['stairs:stair.first','stairs:stair.return'])quietRefusal(host,intent(host,'interact',{actionId:id}),'STAIRS_UNAVAILABLE');
   for(const id of ['TheThroat:listen','TheThroat:exit:1','TheThroat:exit:0'])quietRefusal(host,intent(host,'interact',{actionId:id}),'UNSUPPORTED_STORY_EFFECT');
-  assert.ok(host.snapshot().actions.filter(a=>a.actionId.startsWith('stairs:')).every(a=>a.status==='unsupported'));
+  assert.ok(host.snapshot().actions.filter(a=>a.actionId.startsWith('stairs:')).every(a=>a.status===(full?'blocked':'unsupported')));
   go(host,0,4.8,true);go(host,5.1,4.8,true);go(host,0,4.8,true);
   const state=host.inspect().story.state;assert.equal(state.receipts.at(-1).command.routeId,'route:TheArrivals:exit:2');assert.equal(state.life.deepTurns,55);
-  return {sourceExits:state.receipts.map(r=>r.command.routeId),clock:55,enabledStairs:0};
+  return {sourceExits:state.receipts.map(r=>r.command.routeId),clock:55,enabledStairs:definition.stairRoutes.length};
 });
 scenario('actual inward primer approach rechecks eligibility and grants mana once',()=>{
   go(host,0,1.8,true);go(host,-3.15,1.8,true);go(host,-3.15,1.15,true);checkpoint(host,'primer-eligible');
@@ -140,6 +142,64 @@ scenario('public SDK sweep sees real far wall and overhead lintel; host preserve
   assert.equal(queries.sweep({state,actor:normal,from:normal.position,to:normal.position}).ok,true);
   assert.equal(queries.sweep({state,actor:tall,from:tall.position,to:tall.position}).code,'BLOCKED');return {sourceMeshes:['waiting-room-far-wall','arrival-collar-lintel'],tallProbeHeightM:2.8};
 });
+if(full) {
+  const flight=(current,routeId,direction,id)=>{
+    const clock=current.inspect().story.state.life.deepTurns;
+    const start=act(current,'interact',{actionId:`stairs:${routeId}`},{record:true});assert.equal(start.result.ok,true,JSON.stringify(start.result));assert.equal(start.result.events[0].type,'stairs-started');
+    assert.equal(current.snapshot().pose.traversal.direction,direction);
+    for(let i=0;i<2;i++)assert.equal(act(current,'advance-traversal',{seconds:.25},{record:true}).result.ok,true);
+    checkpoint(current,`${id}-mid-route`);const saved=current.save();if(!firstStairSave)firstStairSave=saved;
+    current=createHellmouthHost({saved});assert.ok(current.save()===saved,'Mid-stair restore changed complete state');
+    assert.equal(current.dispatch(commands.at(-1).command).retry,true);assert.ok(current.save()===saved,'Mid-stair retry changed state');
+    quietRefusal(current,intent(current,'walk',{direction:{x:0,y:1},seconds:.25}),'IN_TRANSIT');
+    for(let steps=0;current.snapshot().pose.motion==='traversing';steps++) {assert.ok(steps<64,'Traversal step bound');const r=act(current,'advance-traversal',{seconds:.25},{record:true}).result;assert.equal(r.ok,true,JSON.stringify(r));}
+    assert.equal(current.inspect().story.state.life.deepTurns,clock);checkpoint(current,`${id}-arrived`);return current;
+  };
+  scenario('actual installed first and return flights descend with mid-route restore',()=>{
+    go(host,-3.15,1.8,true);go(host,0,1.8,true);go(host,0,9.1,true);go(host,-1.325,9.1,true);go(host,-1.325,9.05,true);
+    assert.equal(host.inspect().story.state.life.deepTurns,60);
+    host=flight(host,'stair.first',1,'first-down');go(host,1.325,13.6,true);host=flight(host,'stair.return',1,'return-down');bottomSave=host.save();
+    assert.equal(host.snapshot().pose.floorId,'floor.hellmouth.stair-bottom');return {clock:60,bodyHeightM:1.75,laneWidthM:1,endpointQueries:'SDK validateBindings intact'};
+  });
+  scenario('real y8.80 capability stop respects tiny, unit, tangent and short vectors',()=>{
+    const bottom=()=>createHellmouthHost({saved:bottomSave});
+    const short=bottom();go(short,1.325,8.85);assert.equal(act(short,'walk',{direction:{x:0,y:-.05},seconds:.25}).result.ok,true);
+    assert.ok(Math.abs(toArtPoint(short.snapshot().pose.position).y-8.82)<1e-7);
+    quietRefusal(short,intent(short,'walk',{direction:{x:0,y:-.05},seconds:.25}),'MAP_DESTINATION_UNSUPPORTED');
+    for(const [y,seconds] of [[8.85,.25],[8.8005,.001]]) {const probe=bottom();go(probe,1.325,y);quietRefusal(probe,intent(probe,'walk',{direction:{x:0,y:-1},seconds}),'MAP_DESTINATION_UNSUPPORTED');}
+    const tangent=bottom();go(tangent,1.325,8.85);assert.equal(act(tangent,'walk',{direction:{x:.05,y:0},seconds:.25}).result.ok,true);
+    assert.equal(act(tangent,'walk',{direction:{x:0,y:1},seconds:.001}).result.ok,true);
+    const invalid=JSON.parse(bottomSave);invalid.scene.actor.position=toQueryPoint({x:1.325,y:8.79,h:-2.7});const text=JSON.stringify(invalid),probe=bottom(),before=probe.save();
+    assert.throws(()=>createHellmouthHost({saved:text}),{code:'UNSUPPORTED_DESTINATION_POSE'});assert.equal(probe.load(text).code,'UNSUPPORTED_DESTINATION_POSE');assert.ok(probe.save()===before);
+    return {sourceDestinationY:8.5,safeCentreY:8.8,marginM:.03,actualSDKDisplacement:true,noAddedWall:true};
+  });
+  scenario('both real flights ascend after middle-landing walking with mid-route restore',()=>{
+    host=flight(host,'stair.return',-1,'return-up');go(host,-1.325,13.6,true);host=flight(host,'stair.first',-1,'first-up');
+    assert.equal(host.snapshot().pose.floorId,'floor.hellmouth.flat');assert.equal(host.inspect().story.state.life.deepTurns,60);
+    go(host,0,9.05,true);go(host,0,4.8,true);assert.equal(host.inspect().story.state.life.deepTurns,65);checkpoint(host,'returned-to-hub');return {fourFlightRestores:true,stairClockCost:0,finalClock:65};
+  });
+  scenario('in-flight path, progress, body, route and story/pose tampering refuse atomically',()=>{
+    const probe=createHellmouthHost({saved:firstStairSave}),before=probe.save();
+    for(const tamper of [s=>{s.scene.actor.traversal.path[2].x+=.1;},s=>{s.scene.actor.traversal.distanceM+=.1;},s=>{s.scene.actor.heightM=1.6;},s=>{s.scene.interactions.stairs[0].widthM=.9;},s=>{const story=JSON.parse(s.storySave);story.state.currentPlaceId='place:Hellmouth';s.storySave=JSON.stringify(story);}]) {
+      const value=JSON.parse(before);tamper(value);const text=JSON.stringify(value);assert.equal(probe.load(text).ok,false);assert.throws(()=>createHellmouthHost({saved:text}));assert.ok(probe.save()===before,'Invalid route load changed accepted progress');
+    }
+    return {tamperCases:5};
+  });
+  scenario('native event identity is run-bound and within-run start retries stay quiet',()=>{
+    const events=[];
+    for(const runId of ['native-event-a','native-event-b']) {
+      const probe=make({runId});go(probe,0,9.1);go(probe,-1.325,9.1);go(probe,-1.325,9.05);
+      const cmd=intent(probe,'interact',{actionId:'stairs:stair.first'},'same-stair-id'),result=probe.dispatch(cmd);assert.equal(result.ok,true,JSON.stringify(result));events.push(result.events[0].eventId);
+      const before=probe.save();assert.equal(probe.dispatch(cmd).retry,true);assert.ok(probe.save()===before);
+    }
+    assert.notEqual(events[0],events[1]);return {eventIds:events};
+  });
+  scenario('accepted earlier flat-map save explicitly refuses without replacing the final run',()=>{
+    const index=process.argv.indexOf('--previous-flat-save');assert.ok(index>=0,'Full proof requires the earlier accepted flat-save fixture');
+    const previous=readFileSync(process.argv[index+1],'utf8'),before=host.save();
+    assert.throws(()=>createHellmouthHost({saved:previous}),{code:'SAVE_VERSION'});assert.equal(host.load(previous).code,'SAVE_VERSION');assert.ok(host.save()===before);return {refusal:'SAVE_VERSION',oldMapPreservedAsFixture:true};
+  });
+}
 scenario('complete generated campaign/native/story save restores and inspection stays quiet',()=>{
   const saved=host.save(),restored=createHellmouthHost({saved});checkpoint(restored,'restored-final');assert.equal(restored.save(),saved);
   assert.equal(restored.inspect().story.world.levels.length,9);assert.deepEqual(restored.snapshot(),host.snapshot());assert.equal(restored.inspect().story.state.rng.story,1947);
@@ -155,8 +215,9 @@ scenario('literal native-command replay reproduces the complete final save bytes
 });
 writeFileSync(join(out,'hellmouth-snapshots.json'),JSON.stringify({schemaVersion:1,scope:definition.scope,artCommit:selection.productionGeometry.commit,rootTransform:definition.rootTransform,snapshots},null,2)+'\n');
 writeFileSync(join(out,'hellmouth-scenario-save.json'),host.save()+'\n');
-writeFileSync(join(out,'hellmouth-commands.json'),JSON.stringify({schemaVersion:1,seed:'c4-flat-a2',runId:'c4-flat-a2',initialLife:initialLife({hp:2}),commands},null,2)+'\n');
-const report={schemaVersion:1,ok:true,profile:'c4-actual-a2-flat-public-package',scope:definition.scope,context:host.snapshot().context,art:selection.productionGeometry,passed:results.length,results,
-  limitations:['Early accepted A2 flat map only; both stair routes remain explicitly unavailable.', 'Conservative declared AABB support/collision, no mesh physics or implicit stepping/falling/fluids.', 'Selected original fragments without ambient encounters; no combat/resource/complete-clock proof.', 'No renderer or visual/input playability claim.']};
+if(firstStairSave)writeFileSync(join(out,'hellmouth-stair-save.json'),firstStairSave+'\n');
+writeFileSync(join(out,'hellmouth-commands.json'),JSON.stringify({schemaVersion:1,seed,runId:seed,initialLife:initialLife({hp:2}),commands},null,2)+'\n');
+const report={schemaVersion:1,ok:true,profile:full?'c4-actual-a2-stairs-public-package':'c4-actual-a2-flat-public-package',scope:definition.scope,context:host.snapshot().context,art:selection.productionGeometry,passed:results.length,results,
+  limitations:[...(full?[]:['Early accepted A2 flat map only; both stair routes remain explicitly unavailable.']), 'Conservative declared AABB support/collision and authored-route stairs, no mesh physics or implicit stepping/falling/fluids.', 'Selected original fragments without ambient encounters; no combat/resource/complete-clock proof.', 'No renderer or visual/input playability claim.']};
 writeFileSync(join(out,'hellmouth-report.json'),JSON.stringify(report,null,2)+'\n');
-console.log(`Actual A2 flat host: ${results.length}/${results.length} headless scenarios passed; ${commands.length} replayable native commands.`);
+console.log(`Actual A2 ${full?'stair':'flat'} host: ${results.length}/${results.length} headless scenarios passed; ${commands.length} replayable native commands.`);

@@ -2,7 +2,8 @@
 // These test fixtures do not claim art correspondence or A2 clearance.
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {createFixtureHost as create} from './runtime-fixture.mjs';
+import {createFixtureHost as create,fixtureDefinition} from './runtime-fixture.mjs';
+import {bindHellmouthDefinition} from '../../packages/hellmouth/runtime.mjs';
 import {initialLife} from '../../packages/story/index.mjs';
 let serial=0;
 const intent=(host,kind,payload,id=`probe-${serial++}`)=>{
@@ -80,5 +81,14 @@ test('kernel square footprint, floor edges and overhead obstruction use actual p
   for(const [position,direction,code] of [[{x:5.3,y:2,h:4},{x:1,y:0},'BLOCKED'],[{x:1.4,y:4,h:4},{x:-1,y:0},'NO_SUPPORT'],[{x:2.7,y:5.65,h:4},{x:1,y:0},'BLOCKED']]) {
     const host=make(),saved=JSON.parse(host.save());saved.scene.actor.position=position;assert.equal(host.load(JSON.stringify(saved)).ok,true);
     const before=host.save();assert.equal(walk(host,direction.x,direction.y).code,code);assert.equal(host.save(),before);
+  }
+});
+test('unsupported-destination preflight uses actual SDK short-vector displacement before support queries',()=>{
+  const createBoundaryHost=bindHellmouthDefinition({...fixtureDefinition,mapId:'test-only-capability-boundary',boundaries:[{id:'unbuilt-test-destination',floorId:'floor-2',point:{x:2,y:1.3,h:4},normal:{x:0,y:-1},bounds:{min:{x:1,y:1.3,h:4},max:{x:18,y:1.3,h:4}},unsupported:true,outwardDirection:1,actionId:'Hellmouth:exit:1'}]});
+  for(const [position,direction,seconds,expected] of [[1.45,-.1,.25,true],[1.45,-.5,.25,false],[1.45,-1,.25,false],[1.3005,-1,.001,false]]) {
+    const host=createBoundaryHost({seed:'boundary-proof',runId:'boundary-proof'});go(host,2,4);go(host,2,position);
+    const before=host.save(),r=walk(host,0,direction,seconds);assert.equal(r.ok,expected,JSON.stringify(r));
+    if(expected)assert.ok(Math.abs(host.snapshot().pose.position.y-(position+2.4*direction*seconds))<1e-7);
+    else {assert.equal(r.code,'MAP_DESTINATION_UNSUPPORTED');assert.equal(host.save(),before);}
   }
 });
