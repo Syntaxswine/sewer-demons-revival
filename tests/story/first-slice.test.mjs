@@ -10,7 +10,7 @@ const travel = (host, id, exit) => host.dispatch(command(host, id, {kind: 'trave
 function prepare(life = initialLife(), options = {}) {return createStoryHost({world, runId: 'test-run', life, ...options});}
 
 for (const [name, overrides] of [['fresh', {}], ['injured', {hp: 3}], ['near-seal', {hp: 1, deepTurns: 418}], ['known-spent-mana', {magicKnown: true, magicSource: 'wall', mana: 1, maxmana: 4}]]) {
-  test(`actual source entry parity: ${name}`, () => {
+  test(`selected original clock/Arrivals fragment parity (no ambient encounters): ${name}`, () => {
     const life = initialLife(overrides), oracle = originalOracle(life, 73);
     let actual = life;
     for (const place of ['Hellmouth', 'TheArrivals', 'Hellmouth', 'TheArrivals']) {

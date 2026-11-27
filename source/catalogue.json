@@ -883,7 +883,8 @@
       "contentId": "TheCleanPool",
       "levelId": "L2",
       "passageIds": [
-        "TheCleanPool"
+        "TheCleanPool",
+        "TheCleanPoolWon"
       ],
       "tags": [
         "upper"
@@ -896,23 +897,6 @@
         "TheCleanPool:exit:2",
         "TheCleanPool:exit:3",
         "TheCleanPool:exit:4"
-      ]
-    },
-    {
-      "contentId": "TheCleanPoolWon",
-      "levelId": "L2",
-      "passageIds": [
-        "TheCleanPoolWon"
-      ],
-      "tags": [
-        "upper"
-      ],
-      "source": {
-        "path": "src/layer2-trunk-mains.twee",
-        "line": 446
-      },
-      "requiredPorts": [
-        "TheCleanPoolWon:exit:0"
       ]
     },
     {
@@ -4369,8 +4353,8 @@
     },
     {
       "passageId": "TheCleanPoolWon",
-      "classification": "place",
-      "contentId": "TheCleanPoolWon",
+      "classification": "state-variant",
+      "contentId": "TheCleanPool",
       "levelId": "L2",
       "source": {
         "path": "src/layer2-trunk-mains.twee",
@@ -10692,10 +10676,10 @@
       "passageId": "TheCleanPoolWon",
       "targetPassageId": "TheCleanPool",
       "expression": null,
-      "fromContentId": "TheCleanPoolWon",
+      "fromContentId": "TheCleanPool",
       "toContentId": "TheCleanPool",
       "kind": "physical",
-      "classification": "local-route",
+      "classification": "state-variant",
       "conditions": [],
       "actionLabel": "\"To the pool you kept clean\"",
       "precedingActionEffects": [],

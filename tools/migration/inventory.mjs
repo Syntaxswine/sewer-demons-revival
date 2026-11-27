@@ -38,7 +38,7 @@ export function buildInventory() {
   const depthStart = core.indexOf('{', core.indexOf('setup.depthOf ='));
   const depths = vm.runInNewContext('(' + balanced(core, depthStart) + ')', Object.create(null), {timeout: 1000});
   const byName = new Map(passages.map(p => [p.name, p]));
-  const aliases = {TheGapCleared: 'TheGapCrossing'};
+  const aliases = {TheGapCleared: 'TheGapCrossing', TheCleanPoolWon: 'TheCleanPool'};
   for (const name of Object.keys(depths)) if (name.endsWith('Cleared') && byName.has(name.slice(0, -7))) aliases[name] = name.slice(0, -7);
   const places = Object.entries(depths).filter(([name, depth]) => depth > 0 && byName.has(name) && !aliases[name]).map(([name, depth]) => ({
     contentId: name, levelId: `L${depth}`, passageIds: [name, ...Object.keys(aliases).filter(key => aliases[key] === name)], tags: byName.get(name).tags,
@@ -88,7 +88,7 @@ export function buildInventory() {
   const catalogue = {schemaVersion: 1, sourceCommit: '0f3451fc69956d68219d75f6c40928527c88e0ae', levels: titles.map((title, i) => ({levelId: `L${i + 1}`, title, band: i < 3 ? 'sewer' : i < 6 ? 'between' : 'hell'})), places, passages: definitions, exits, effects, macroCounts, unresolved,
     limitations: ['Macro/condition source records are inventory evidence, not an arbitrary Twine interpreter.', 'Only explicitly bound first-slice behaviors are executable. Other gates/effects require typed bindings before play.', 'Dynamic targets and combat return landers require explicit story handlers; do not turn them into random physical rooms.']};
   const json = JSON.stringify(catalogue, null, 2) + '\n';
-  if (process.argv.includes('--check')) {if (readFileSync(resolve(root, 'source/catalogue.json'), 'utf8') !== json) throw Error('Source catalogue drift');}
+  if (process.argv.includes('--check')) {if (readFileSync(resolve(root, 'source/catalogue.json'), 'utf8').replace(/\r\n/g, '\n') !== json) throw Error('Source catalogue drift');}
   else writeFileSync(resolve(root, 'source/catalogue.json'), json);
   console.log(JSON.stringify({passages: definitions.length, places: places.length, exits: exits.length, unresolved: unresolved.length, digest: sha256(json), levels: catalogue.levels.map(level => ({levelId: level.levelId, places: places.filter(p => p.levelId === level.levelId).length}))}));
   return catalogue;

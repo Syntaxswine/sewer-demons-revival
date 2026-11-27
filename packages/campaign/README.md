@@ -2,7 +2,9 @@
 
 C1 implements the Architect's run-overmap-v1 fields in `index.mjs` and
 `index.d.ts`. `createSourceWorld({seed})` returns nine source-backed levels,
-188 classified places and directed route records. This C1 reference producer
+187 classified places and directed route records. The non-suffix victory lander
+`TheCleanPoolWon` binds to TheCleanPool, retaining its passage effects without
+creating a second room or physical return corridor. This C1 reference producer
 retains source connectivity and a fixed drawing layout; it is not yet the C2
 procedural generator. `layout` has no physical units. `seed` is a string;
 canonical JSON sorts object keys, preserves array order and uses SHA-256.
@@ -33,7 +35,13 @@ route availability. Unknown routes are not authorizations.
 
 ## C1 behavior and validation
 
-The executable slice is Hellmouth and TheArrivals with a fresh human body.
+The named policy is
+`sewer-hellmouth-arrivals-selected-fragments-no-ambient-v1`. The executable slice
+is Hellmouth and TheArrivals with a fresh human body. It adopts selected clock,
+hint/rest and inscription fragments, not complete original PassageHeader parity.
+Original `encounterEligible()` / `random(1,100)` ambient encounter logic is not
+adopted in this policy, and the saved story RNG therefore remains unchanged.
+That omission cannot certify full entry/RNG or campaign clock feasibility.
 Entering a real room books its authored depth (5). Arrivals grants its hint,
 charges 20 additional belonging points only if injured, and heals HP. It does
 not refill mana. The first departure marks `sneakedOut`. Inscription learning
