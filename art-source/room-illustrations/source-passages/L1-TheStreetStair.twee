@@ -1,0 +1,45 @@
+:: TheStreetStair [upper]
+A stair — an actual stair, concrete, with a handrail, going *up* — and at the top of
+it a steel hatch with a wheel, the kind of municipal access a worker in a hi-vis
+vest comes down through on a Tuesday. You climb it two at a time.
+
+The stair is so ordinary it hurts: poured concrete treads worn to a shine down the
+middle, a steel handrail your hand closes round out of plain habit, a painted depth
+mark on the wall and a light fitting at the top with the bulb long dead in its cage.
+This is a stair built to be walked up and down by people with lanyards and lunchboxes,
+a stair that means nothing worse than the end of a shift, and your body climbs it the
+way it once climbed a hundred such stairs without a thought, toward the door at the
+top and the day on the other side.
+
+You spin the wheel, or you try, and it has not turned in thirty years and does not
+turn now, rusted to one solid forged thing, and on the far side of it — you can hear —
+is the underside of a manhole cover, and on the far side of *that* is the street, and
+the gap between your hands and the open air is four inches of rust and the whole
+weight of the world not letting you through.
+
+<<if not setup.has("graft_hand")>>
+At the foot of the dead stair, where four inches of rust taunt you with the street, something
+crouches that has been working the seam far longer than you. One of its hands has gone over — a
+single overgrown claw, levered into the gap, patient and wrong — and it watches you fail at the
+wheel with a fellow-feeling worse than mockery. It could give you a hand like its own, it says. A
+hand that could force four inches of rust and never feel the splinters. The hatch would stay shut
+either way; the deal was never about the door.
+<<set _plbl to "Let it do to your hand what the filth did to its (" + setup.tollTag(setup.items.graft_hand.graftSeg, "rat", setup.items.graft_hand.graftAmt) + ", and there is no taking it back)">><<link _plbl>>
+<<run setup.installGraft("graft_hand", "rat")>>
+<<goto "TheGalleryOfGrates">>
+<</link>>
+<<link "Refuse — keep the hand you were born with">>
+<<soothe 4>>
+<<goto "TheGalleryOfGrates">>
+<</link>>
+<<else>>
+The crouched thing has gone back to working its own claw into the seam and does not look up. It
+gave you the hand; it has nothing else you would take, and the hatch above is as shut as ever.
+<</if>>
+
+<<link "Back down the stair">><<goto "TheGalleryOfGrates">><</link>>
+<<link "Toward the rain-shaft">><<goto "TheRainShaft">><</link>>
+
+
+/* ---------- LAYER-1 BAD END ---------- */
+
