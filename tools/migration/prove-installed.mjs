@@ -1,0 +1,72 @@
+import {execFileSync} from 'node:child_process';
+import {createHash} from 'node:crypto';
+import {mkdirSync,mkdtempSync,existsSync,readFileSync,writeFileSync,copyFileSync,realpathSync,rmSync} from 'node:fs';
+import {resolve,join,dirname,sep,basename} from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root = resolve(dirname(fileURLToPath(import.meta.url)),'../..');
+const option = process.argv.indexOf('--engine-repo');
+const reuseOption = process.argv.indexOf('--core-archive');
+if ((option < 0 || !process.argv[option+1]) && reuseOption < 0) throw Error('Supply --engine-repo PATH or --core-archive PATH for a previously verified exact archive.');
+const donor = option < 0 ? null : resolve(process.argv[option+1]), pin = '5d19e6198b25e14ef98caf8dbad04ba739f96506', tree = '4504277cc6576a7c425c1c6668aa82041403c4bc';
+const npmCli = [process.env.npm_execpath,join(dirname(process.execPath),'node_modules/npm/bin/npm-cli.js')].find(path => path && basename(path) === 'npm-cli.js' && existsSync(path));
+if (!npmCli) throw Error('Run the proof through npm or a Node installation with npm.');
+const base = join(root,'tmp'); mkdirSync(base,{recursive:true});
+const task = mkdtempSync(join(base,'installed-proof-')), snapshot = join(task,'engine-source'), consumer = join(task,'consumer');
+const env = {...process.env,npm_config_offline:'true',npm_config_cache:join(task,'npm-cache'),npm_config_audit:'false',npm_config_fund:'false'};
+const run = (exe,args,cwd=root) => execFileSync(exe,args,{cwd,encoding:'utf8',windowsHide:true,maxBuffer:32*1024*1024,env});
+const npm = (args,cwd) => run(process.execPath,[npmCli,...args],cwd);
+const hash = file => createHash('sha256').update(readFileSync(file)).digest('hex');
+function dispose(path) {
+  const target = realpathSync(path), checkedBase = realpathSync(task);
+  if (!target.startsWith(checkedBase+sep) || target === checkedBase || donor && target === realpathSync(donor)) throw Error('Refusing cleanup outside the task-owned proof directory.');
+  rmSync(target,{recursive:true,force:true});
+}
+try {
+let packed, stage;
+if (reuseOption >= 0) {
+  const archive = resolve(process.argv[reuseOption+1]), previous = JSON.parse(readFileSync(join(root,'source/nautilus-selection.json'),'utf8'));
+  if (hash(archive) !== previous.archiveSHA256 || previous.commit !== pin || previous.tree !== tree) throw Error('Cached archive identity mismatch.');
+  const unpacked = join(task,'unpacked-core'); mkdirSync(unpacked);
+  run('tar',['-xf',archive,'-C',unpacked]); stage = join(unpacked,'package'); packed = {file:archive};
+  console.log('Reusing the byte-verified reviewed core archive.');
+} else {
+console.log('Preparing a task-owned exact-pin snapshot; donor checkout remains read-only.');
+if (run('git',['-C',donor,'rev-parse',`${pin}^{tree}`]).trim() !== tree) throw Error('Reviewed engine tree mismatch.');
+run('git',['clone','--shared','--no-checkout','--local','--no-tags',donor,snapshot]);
+run('git',['-C',snapshot,'config','core.autocrlf','false']);
+run('git',['-C',snapshot,'config','core.longpaths','true']);
+run('git',['-C',snapshot,'-c','core.autocrlf=false','-c','core.longpaths=true','checkout','--detach',pin]);
+if (run('git',['-C',snapshot,'status','--porcelain']).trim()) throw Error('Task-owned engine snapshot is dirty before packing.');
+console.log('Packing the reviewed public headless core profile.');
+run(process.execPath,['tools/distribution.mjs','--profile','core'],snapshot);
+packed = JSON.parse(readFileSync(join(snapshot,'artifacts/distribution/core-report.json'),'utf8'));
+stage = join(snapshot,'artifacts/distribution/stage-core');
+}
+const manifest = JSON.parse(readFileSync(join(stage,'package.json'),'utf8'));
+const provenance = JSON.parse(readFileSync(join(stage,'package-provenance.json'),'utf8'));
+if (manifest.name !== '@nautilus-engine/core' || provenance.source.commit !== pin || provenance.source.tree !== tree || provenance.source.dirty) throw Error('Packed profile/source identity mismatch.');
+const archives = join(task,'archives'); mkdirSync(archives);
+const coreTar = join(archives,basename(packed.file)); copyFileSync(packed.file,coreTar);
+const selection = {schemaVersion:1,repository:'https://github.com/Syntaxswine/nautilus-engine',commit:pin,tree,profile:'core',packageName:manifest.name,packageVersion:manifest.version,archiveSHA256:hash(coreTar),payloadSHA256:provenance.source.payloadSHA256,
+  publicImports:['@nautilus-engine/core/world','@nautilus-engine/core/interactions','@nautilus-engine/core/capabilities'],authority:'Revival retains story, overmap, life/profile state, RNG, clock, transactions and complete saves. The current physical binding is a semantic conformance fixture.'};
+writeFileSync(join(root,'source/nautilus-selection.json'),JSON.stringify(selection,null,2)+'\n');
+const own = JSON.parse(npm(['pack','--ignore-scripts','--json','--pack-destination',archives],root))[0], ownTar = join(archives,own.filename);
+mkdirSync(consumer);
+writeFileSync(join(consumer,'package.json'),JSON.stringify({name:'revival-installed-proof',private:true,type:'module'}));
+npm(['install','--offline','--ignore-scripts','--package-lock=false','--no-audit','--no-fund',coreTar,ownTar],consumer);
+copyFileSync(join(root,'tools/migration/installed-consumer.mjs'),join(consumer,'proof.mjs'));
+console.log(run(process.execPath,['proof.mjs'],consumer).trim());
+const proof = JSON.parse(readFileSync(join(consumer,'proof-report.json'),'utf8'));
+const evidence = {...proof,toolchain:{node:process.version,npm:npm(['--version'],root).trim()},archives:{core:{sha256:hash(coreTar),bytes:readFileSync(coreTar).length},revival:{sha256:hash(ownTar),bytes:readFileSync(ownTar).length}},
+  provenance:{source:provenance.source,fileCount:provenance.files.length,manifestExports:Object.keys(manifest.exports)},sourceMutation:'Donor Git objects read only; packing used a separate task-owned clone.',limitations:['Semantic fixture, not accepted production geometry/art.', 'Selected first-slice/no-ambient story profile only.', 'No complete campaign combat/resource/clock proof or persistent disk store.']};
+mkdirSync(join(root,'source/evidence'),{recursive:true});
+writeFileSync(join(root,'source/evidence/c3-installed.json'),JSON.stringify(evidence,null,2)+'\n');
+copyFileSync(join(stage,'package.json'),join(root,'source/evidence/nautilus-core-manifest.json'));
+copyFileSync(join(stage,'package-provenance.json'),join(root,'source/evidence/nautilus-core-provenance.json'));
+// Keep the small exact archives in ignored task output for deliberate replay;
+// remove disposable installed packages and the large source materialization.
+for (const path of [consumer,snapshot,join(task,'npm-cache'),join(task,'unpacked-core')]) if (existsSync(path)) dispose(path);
+console.log(`Recorded installed-package hashes/import evidence. Exact archives retained at ${archives}. No helper process or server remains.`);
+} finally {
+  for (const path of [consumer,snapshot,join(task,'npm-cache'),join(task,'unpacked-core')]) if (existsSync(path)) dispose(path);
+}

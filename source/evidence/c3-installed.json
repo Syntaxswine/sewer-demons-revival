@@ -1,0 +1,1389 @@
+{
+  "schemaVersion": 1,
+  "engine": {
+    "schemaVersion": 1,
+    "repository": "https://github.com/Syntaxswine/nautilus-engine",
+    "commit": "5d19e6198b25e14ef98caf8dbad04ba739f96506",
+    "tree": "4504277cc6576a7c425c1c6668aa82041403c4bc",
+    "profile": "core",
+    "packageName": "@nautilus-engine/core",
+    "packageVersion": "0.10.0",
+    "archiveSHA256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+    "payloadSHA256": "16f0c5688a86ac6a84a65db192b0b2b14067df533c54863f18e2589785e77210",
+    "publicImports": [
+      "@nautilus-engine/core/world",
+      "@nautilus-engine/core/interactions",
+      "@nautilus-engine/core/capabilities"
+    ],
+    "authority": "Revival retains story, overmap, life/profile state, RNG, clock, transactions and complete saves. The current physical binding is a semantic conformance fixture."
+  },
+  "installedPackage": {
+    "name": "@nautilus-engine/core",
+    "version": "0.10.0",
+    "exports": [
+      ".",
+      "./prefabs",
+      "./rules",
+      "./melee",
+      "./melee/equipment",
+      "./fantasy-equipment-art",
+      "./rules/dialogue",
+      "./rules/aft",
+      "./buildings",
+      "./contracts",
+      "./capabilities",
+      "./persistence",
+      "./assets",
+      "./adapters/tinderbox",
+      "./roofs",
+      "./items",
+      "./rules/progression",
+      "./runtime",
+      "./world",
+      "./adapters/farmyard/rules",
+      "./floors",
+      "./grenades",
+      "./grenades/aim",
+      "./parts",
+      "./parts/fixtures",
+      "./interactions",
+      "./traversal",
+      "./game-ui",
+      "./adapters/farmyard/doors",
+      "./windows",
+      "./adapters/farmyard/windows",
+      "./tiles",
+      "./windows/authoring",
+      "./tiles/art",
+      "./tiles/art/example",
+      "./tiles/stack",
+      "./tiles/finishes",
+      "./tiles/authoring",
+      "./trains",
+      "./mount-dora",
+      "./stealth",
+      "./stealth/foliage",
+      "./native-actors/crawl",
+      "./player-setup",
+      "./native-actors",
+      "./vehicles"
+    ]
+  },
+  "proof": {
+    "allNineLevels": 9,
+    "sourceStoryProfile": "sewer-hellmouth-arrivals-selected-fragments-no-ambient-v1",
+    "closedGateRefuses": true,
+    "realPublicMovement": true,
+    "authoredHintRest": true,
+    "onceOnlyLearning": true,
+    "completeAtomicSave": true,
+    "quietReloadRetry": true,
+    "invalidLoadPreserves": true,
+    "declinedCompoundCommitPreserves": true,
+    "privateImportRefuses": true,
+    "allResolvedFilesInsideConsumer": true,
+    "installedFileHashesVerified": 463,
+    "dom": false,
+    "renderer": false
+  },
+  "imports": [
+    {
+      "specifier": "sewer-demons-revival/campaign",
+      "from": "proof.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/index.mjs"
+    },
+    {
+      "specifier": "./data.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/index.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+    },
+    {
+      "specifier": "../../source/catalogue.json",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/data.mjs",
+      "file": "node_modules/sewer-demons-revival/source/catalogue.json"
+    },
+    {
+      "specifier": "./generation.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/index.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs"
+    },
+    {
+      "specifier": "../../source/generation-policy.json",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs",
+      "file": "node_modules/sewer-demons-revival/source/generation-policy.json"
+    },
+    {
+      "specifier": "./data.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+    },
+    {
+      "specifier": "./feasibility.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/index.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs"
+    },
+    {
+      "specifier": "./data.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+    },
+    {
+      "specifier": "./generation.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs"
+    },
+    {
+      "specifier": "./predicates.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/predicates.mjs"
+    },
+    {
+      "specifier": "./index.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/index.mjs"
+    },
+    {
+      "specifier": "sewer-demons-revival/story",
+      "from": "proof.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/story/index.mjs"
+    },
+    {
+      "specifier": "../campaign/index.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/story/index.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/index.mjs"
+    },
+    {
+      "specifier": "../campaign/data.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/story/index.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+    },
+    {
+      "specifier": "./first-slice.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/story/index.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/story/first-slice.mjs"
+    },
+    {
+      "specifier": "../campaign/data.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/story/first-slice.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+    },
+    {
+      "specifier": "sewer-demons-revival/campaign/nautilus",
+      "from": "proof.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/nautilus-binding.mjs"
+    },
+    {
+      "specifier": "@nautilus-engine/core/world",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/nautilus-binding.mjs",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/index.js"
+    },
+    {
+      "specifier": "./state.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/state.js"
+    },
+    {
+      "specifier": "./validation.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/state.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+    },
+    {
+      "specifier": "./parts-refusal.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/state.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/parts-refusal.js"
+    },
+    {
+      "specifier": "./queries.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/queries.js"
+    },
+    {
+      "specifier": "./state.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/queries.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/state.js"
+    },
+    {
+      "specifier": "./validation.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/queries.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+    },
+    {
+      "specifier": "./legacy.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/legacy.js"
+    },
+    {
+      "specifier": "./state.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/legacy.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/state.js"
+    },
+    {
+      "specifier": "./validation.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/legacy.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+    },
+    {
+      "specifier": "./validation.js",
+      "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+    },
+    {
+      "specifier": "@nautilus-engine/core/capabilities",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/nautilus-binding.mjs",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/capabilities.js"
+    },
+    {
+      "specifier": "./railway-map.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/capabilities.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/railway-map.js"
+    },
+    {
+      "specifier": "./roof-maps.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-map.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-maps.js"
+    },
+    {
+      "specifier": "./prefab-maps.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-maps.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/prefab-maps.js"
+    },
+    {
+      "specifier": "./maps.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/prefab-maps.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/maps.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js"
+    },
+    {
+      "specifier": "../map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "../tutorial-mission.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/tutorial-mission.js"
+    },
+    {
+      "specifier": "../dialogue-schema.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/dialogue-schema.js"
+    },
+    {
+      "specifier": "./character-stats.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/dialogue-schema.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/character-stats.js"
+    },
+    {
+      "specifier": "./core/archetypes.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/dialogue-schema.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/archetypes.js"
+    },
+    {
+      "specifier": "./dialogue-variables.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/dialogue-schema.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/dialogue-variables.js"
+    },
+    {
+      "specifier": "./tutorial-mission.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/dialogue-variables.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/tutorial-mission.js"
+    },
+    {
+      "specifier": "../hedge-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/hedge-data.js"
+    },
+    {
+      "specifier": "../climbing-routes.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbing-routes.js"
+    },
+    {
+      "specifier": "./core/maps.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbing-routes.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js"
+    },
+    {
+      "specifier": "./core/environment.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbing-routes.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js"
+    },
+    {
+      "specifier": "../hedge-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/hedge-data.js"
+    },
+    {
+      "specifier": "../biome-gameplay-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/biome-gameplay-data.js"
+    },
+    {
+      "specifier": "../scenery-index.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-index.js"
+    },
+    {
+      "specifier": "./map-geometry-cache.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-index.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-geometry-cache.js"
+    },
+    {
+      "specifier": "../scenery-catalog.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-catalog.js"
+    },
+    {
+      "specifier": "./stone-arch-geometry.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-catalog.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/stone-arch-geometry.js"
+    },
+    {
+      "specifier": "../scenery-rules.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-rules.js"
+    },
+    {
+      "specifier": "./helicopter-gameplay-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-rules.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/helicopter-gameplay-data.js"
+    },
+    {
+      "specifier": "./scenery-catalog.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-rules.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-catalog.js"
+    },
+    {
+      "specifier": "./stone-arch-geometry.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-rules.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/stone-arch-geometry.js"
+    },
+    {
+      "specifier": "./scenery-collision.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-rules.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-collision.js"
+    },
+    {
+      "specifier": "./scenery-index.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-rules.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-index.js"
+    },
+    {
+      "specifier": "./factory-gameplay.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-rules.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/factory-gameplay.js"
+    },
+    {
+      "specifier": "./factory-gameplay-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/factory-gameplay.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/factory-gameplay-data.js"
+    },
+    {
+      "specifier": "./scenery-catalog.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/factory-gameplay.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-catalog.js"
+    },
+    {
+      "specifier": "../strategic-site-rules.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/strategic-site-rules.js"
+    },
+    {
+      "specifier": "./map-geometry-cache.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/strategic-site-rules.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-geometry-cache.js"
+    },
+    {
+      "specifier": "./strategic-site-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/strategic-site-rules.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/strategic-site-data.js"
+    },
+    {
+      "specifier": "../explosive-barrels.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/explosive-barrels.js"
+    },
+    {
+      "specifier": "./tower-geometry.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/explosive-barrels.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/tower-geometry.js"
+    },
+    {
+      "specifier": "../climbable-roofs.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbable-roofs.js"
+    },
+    {
+      "specifier": "./map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbable-roofs.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "./map-geometry-cache.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbable-roofs.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-geometry-cache.js"
+    },
+    {
+      "specifier": "../ramp-banks.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/ramp-banks.js"
+    },
+    {
+      "specifier": "../cliff-ramps.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/cliff-ramps.js"
+    },
+    {
+      "specifier": "./map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/cliff-ramps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "./bridge-trellis.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/cliff-ramps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/bridge-trellis.js"
+    },
+    {
+      "specifier": "../diagonal-roads.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/diagonal-roads.js"
+    },
+    {
+      "specifier": "../cliff-map.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/cliff-map.js"
+    },
+    {
+      "specifier": "../light-sources.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/light-sources.js"
+    },
+    {
+      "specifier": "./tower-geometry.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/light-sources.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/tower-geometry.js"
+    },
+    {
+      "specifier": "./game-clock.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/light-sources.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/game-clock.js"
+    },
+    {
+      "specifier": "./movement-timing.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/game-clock.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/movement-timing.js"
+    },
+    {
+      "specifier": "./spotlight-path.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/light-sources.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/spotlight-path.js"
+    },
+    {
+      "specifier": "./map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/spotlight-path.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "./character-patrol.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/spotlight-path.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/character-patrol.js"
+    },
+    {
+      "specifier": "./map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/character-patrol.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "./climbable-roofs.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbing-routes.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbable-roofs.js"
+    },
+    {
+      "specifier": "../climbing.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbing.js"
+    },
+    {
+      "specifier": "./core/inventory.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbing.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/inventory.js"
+    },
+    {
+      "specifier": "../one-handed.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/inventory.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/one-handed.js"
+    },
+    {
+      "specifier": "../squad-ammo.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/inventory.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/squad-ammo.js"
+    },
+    {
+      "specifier": "./one-handed.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/squad-ammo.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/one-handed.js"
+    },
+    {
+      "specifier": "../inventory-tools.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/inventory.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/inventory-tools.js"
+    },
+    {
+      "specifier": "./inventory-tools.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbing.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/inventory-tools.js"
+    },
+    {
+      "specifier": "./combat-state.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbing.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/combat-state.js"
+    },
+    {
+      "specifier": "../map-geometry-cache.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-geometry-cache.js"
+    },
+    {
+      "specifier": "../environment-regions.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/environment-regions.js"
+    },
+    {
+      "specifier": "../light-sources.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/light-sources.js"
+    },
+    {
+      "specifier": "../stone-arches.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/stone-arches.js"
+    },
+    {
+      "specifier": "./scenery-catalog.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/stone-arches.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-catalog.js"
+    },
+    {
+      "specifier": "./stone-arch-geometry.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/stone-arches.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/stone-arch-geometry.js"
+    },
+    {
+      "specifier": "./scenery-index.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/stone-arches.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-index.js"
+    },
+    {
+      "specifier": "../scenery-rules.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-rules.js"
+    },
+    {
+      "specifier": "../scenery-catalog.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-catalog.js"
+    },
+    {
+      "specifier": "../scenery-placement.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-placement.js"
+    },
+    {
+      "specifier": "./map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-placement.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "./scenery-catalog.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-placement.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-catalog.js"
+    },
+    {
+      "specifier": "./factory-gameplay.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-placement.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/factory-gameplay.js"
+    },
+    {
+      "specifier": "./scenery-collision.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-placement.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-collision.js"
+    },
+    {
+      "specifier": "./stone-arches.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-placement.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/stone-arches.js"
+    },
+    {
+      "specifier": "../character-patrol.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/character-patrol.js"
+    },
+    {
+      "specifier": "../foliage-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js"
+    },
+    {
+      "specifier": "./map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "./foliage-presets.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-presets.js"
+    },
+    {
+      "specifier": "./biome-family.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/biome-family.js"
+    },
+    {
+      "specifier": "./foliage-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/biome-family.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js"
+    },
+    {
+      "specifier": "./environment-regions.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/biome-family.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/environment-regions.js"
+    },
+    {
+      "specifier": "./cliff-map.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/biome-family.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/cliff-map.js"
+    },
+    {
+      "specifier": "./biome-gameplay-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/biome-family.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/biome-gameplay-data.js"
+    },
+    {
+      "specifier": "./foliage-tree-cover.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-tree-cover.js"
+    },
+    {
+      "specifier": "./biome-gameplay-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/biome-gameplay-data.js"
+    },
+    {
+      "specifier": "./environment.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/environment.js"
+    },
+    {
+      "specifier": "./hedge-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/hedge-data.js"
+    },
+    {
+      "specifier": "./climbable-roofs.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbable-roofs.js"
+    },
+    {
+      "specifier": "./ramp-banks.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/ramp-banks.js"
+    },
+    {
+      "specifier": "./cliff-ramps.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/cliff-ramps.js"
+    },
+    {
+      "specifier": "./diagonal-roads.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/diagonal-roads.js"
+    },
+    {
+      "specifier": "./biome-gameplay-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/environment.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/biome-gameplay-data.js"
+    },
+    {
+      "specifier": "./strategic-site-rules.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/strategic-site-rules.js"
+    },
+    {
+      "specifier": "./scenery-catalog.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-catalog.js"
+    },
+    {
+      "specifier": "../breach-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/breach-data.js"
+    },
+    {
+      "specifier": "./map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/breach-data.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "../strategic-site-rules.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/strategic-site-rules.js"
+    },
+    {
+      "specifier": "../land-paint.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/land-paint.js"
+    },
+    {
+      "specifier": "./map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/land-paint.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "../bridge-trellis.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/bridge-trellis.js"
+    },
+    {
+      "specifier": "../editor-canopies.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/editor-canopies.js"
+    },
+    {
+      "specifier": "./map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/editor-canopies.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "./climbable-roofs.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/editor-canopies.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbable-roofs.js"
+    },
+    {
+      "specifier": "../climbable-roofs.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/climbable-roofs.js"
+    },
+    {
+      "specifier": "../cliff-ramps.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/cliff-ramps.js"
+    },
+    {
+      "specifier": "../character-properties.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/character-properties.js"
+    },
+    {
+      "specifier": "./dialogue-schema.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/character-properties.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/dialogue-schema.js"
+    },
+    {
+      "specifier": "../tower-geometry.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/tower-geometry.js"
+    },
+    {
+      "specifier": "../cliff-map.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/cliff-map.js"
+    },
+    {
+      "specifier": "./feature-plan.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/feature-plan.js"
+    },
+    {
+      "specifier": "./connections.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/feature-plan.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/connections.js"
+    },
+    {
+      "specifier": "../map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/connections.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "./environment.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/connections.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js"
+    },
+    {
+      "specifier": "./connections.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/connections.js"
+    },
+    {
+      "specifier": "./environment.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js"
+    },
+    {
+      "specifier": "./sector-rules.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/sector-rules.js"
+    },
+    {
+      "specifier": "./wall-runs.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/wall-runs.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/tower-geometry.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/maps.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/tower-geometry.js"
+    },
+    {
+      "specifier": "./wall-runs.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/prefab-maps.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/wall-runs.js"
+    },
+    {
+      "specifier": "../prefab-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/prefab-maps.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js"
+    },
+    {
+      "specifier": "./registry.js",
+      "from": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/registry.js"
+    },
+    {
+      "specifier": "./catalogue.js",
+      "from": "node_modules/@nautilus-engine/core/packages/prefab-core/registry.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/catalogue.js"
+    },
+    {
+      "specifier": "./original-catalogue.js",
+      "from": "node_modules/@nautilus-engine/core/packages/prefab-core/registry.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/original-catalogue.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js",
+      "from": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "from": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/editor-canopies.js",
+      "from": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/editor-canopies.js"
+    },
+    {
+      "specifier": "../map-core/wall-runs.js",
+      "from": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/wall-runs.js"
+    },
+    {
+      "specifier": "../roof-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/roof-core/index.js"
+    },
+    {
+      "specifier": "../roof-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-maps.js",
+      "file": "node_modules/@nautilus-engine/core/packages/roof-core/index.js"
+    },
+    {
+      "specifier": "./roof-data.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-maps.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-data.js"
+    },
+    {
+      "specifier": "../roof-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-data.js",
+      "file": "node_modules/@nautilus-engine/core/packages/roof-core/index.js"
+    },
+    {
+      "specifier": "../prefab-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-data.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js"
+    },
+    {
+      "specifier": "../world-core/parts-refusal.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-data.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/parts-refusal.js"
+    },
+    {
+      "specifier": "../world-core/parts-refusal.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-maps.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/parts-refusal.js"
+    },
+    {
+      "specifier": "./roof-blocks.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-map.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-blocks.js"
+    },
+    {
+      "specifier": "./prefab-blocks.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-blocks.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/prefab-blocks.js"
+    },
+    {
+      "specifier": "./blocks.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/prefab-blocks.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/blocks.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js"
+    },
+    {
+      "specifier": "../map-layers.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/map-layers.js"
+    },
+    {
+      "specifier": "../light-sources.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/light-sources.js"
+    },
+    {
+      "specifier": "../character-patrol.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/character-patrol.js"
+    },
+    {
+      "specifier": "../foliage-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/foliage-data.js"
+    },
+    {
+      "specifier": "../breach-data.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/breach-data.js"
+    },
+    {
+      "specifier": "../land-paint.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/land-paint.js"
+    },
+    {
+      "specifier": "../editor-canopies.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/editor-canopies.js"
+    },
+    {
+      "specifier": "../character-properties.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/character-properties.js"
+    },
+    {
+      "specifier": "./connections.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/connections.js"
+    },
+    {
+      "specifier": "./maps.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/maps.js"
+    },
+    {
+      "specifier": "./environment.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-block-rotation.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-block-rotation.js"
+    },
+    {
+      "specifier": "./scenery-catalog.js",
+      "from": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-block-rotation.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/scenery-catalog.js"
+    },
+    {
+      "specifier": "./maps.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/maps.js"
+    },
+    {
+      "specifier": "./wall-runs.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/blocks.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/wall-runs.js"
+    },
+    {
+      "specifier": "../prefab-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/prefab-blocks.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js"
+    },
+    {
+      "specifier": "./roof-data.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-blocks.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-data.js"
+    },
+    {
+      "specifier": "./roof-generator.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-map.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-generator.js"
+    },
+    {
+      "specifier": "./prefab-generator.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/prefab-generator.js"
+    },
+    {
+      "specifier": "./generator.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/prefab-generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/generator.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/feature-plan.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/generator.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/feature-plan.js"
+    },
+    {
+      "specifier": "./maps.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/maps.js"
+    },
+    {
+      "specifier": "./blocks.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/blocks.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/connections.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/generator.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/connections.js"
+    },
+    {
+      "specifier": "./wall-runs.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/wall-runs.js"
+    },
+    {
+      "specifier": "../prefab-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/prefab-generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js"
+    },
+    {
+      "specifier": "../prefab-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js"
+    },
+    {
+      "specifier": "../world-core/parts-refusal.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/parts-refusal.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/feature-plan.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-generator.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/feature-plan.js"
+    },
+    {
+      "specifier": "./roof-maps.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-maps.js"
+    },
+    {
+      "specifier": "./roof-blocks.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-blocks.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/connections.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-generator.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/connections.js"
+    },
+    {
+      "specifier": "./wall-runs.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-generator.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/wall-runs.js"
+    },
+    {
+      "specifier": "./roof-rotation.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-map.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-rotation.js"
+    },
+    {
+      "specifier": "./prefab-rotation.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-rotation.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/prefab-rotation.js"
+    },
+    {
+      "specifier": "./blocks.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/prefab-rotation.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/blocks.js"
+    },
+    {
+      "specifier": "../prefab-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/prefab-rotation.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js"
+    },
+    {
+      "specifier": "./roof-data.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-rotation.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-data.js"
+    },
+    {
+      "specifier": "./roof-blocks.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/roof-rotation.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/roof-blocks.js"
+    },
+    {
+      "specifier": "../railway-visuals/route.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-map.js",
+      "file": "node_modules/@nautilus-engine/core/packages/railway-visuals/route.js"
+    },
+    {
+      "specifier": "./catalogue.js",
+      "from": "node_modules/@nautilus-engine/core/packages/railway-visuals/route.js",
+      "file": "node_modules/@nautilus-engine/core/packages/railway-visuals/catalogue.js"
+    },
+    {
+      "specifier": "./railway-routes.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-map.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/railway-routes.js"
+    },
+    {
+      "specifier": "../railway-visuals/route.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-routes.js",
+      "file": "node_modules/@nautilus-engine/core/packages/railway-visuals/route.js"
+    },
+    {
+      "specifier": "../prefab-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-routes.js",
+      "file": "node_modules/@nautilus-engine/core/packages/prefab-core/index.js"
+    },
+    {
+      "specifier": "./wall-runs.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-routes.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/wall-runs.js"
+    },
+    {
+      "specifier": "./maps.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-routes.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/maps.js"
+    },
+    {
+      "specifier": "./railway-train.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-routes.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/railway-train.js"
+    },
+    {
+      "specifier": "../railway-visuals/route.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-train.js",
+      "file": "node_modules/@nautilus-engine/core/packages/railway-visuals/route.js"
+    },
+    {
+      "specifier": "../railway-visuals/stock-profile.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-train.js",
+      "file": "node_modules/@nautilus-engine/core/packages/railway-visuals/stock-profile.js"
+    },
+    {
+      "specifier": "./railway-traffic.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-routes.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/railway-traffic.js"
+    },
+    {
+      "specifier": "../railway-visuals/route.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-traffic.js",
+      "file": "node_modules/@nautilus-engine/core/packages/railway-visuals/route.js"
+    },
+    {
+      "specifier": "../railway-visuals/catalogue.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-traffic.js",
+      "file": "node_modules/@nautilus-engine/core/packages/railway-visuals/catalogue.js"
+    },
+    {
+      "specifier": "./railway-train.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-traffic.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/railway-train.js"
+    },
+    {
+      "specifier": "../../vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-routes.js",
+      "file": "node_modules/@nautilus-engine/core/vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist/tactics/core/environment.js"
+    },
+    {
+      "specifier": "./contract-manifest.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/railway-map.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/contract-manifest.js"
+    },
+    {
+      "specifier": "../railway-visuals/route.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/contract-manifest.js",
+      "file": "node_modules/@nautilus-engine/core/packages/railway-visuals/route.js"
+    },
+    {
+      "specifier": "./contract-manifest.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/capabilities.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/contract-manifest.js"
+    },
+    {
+      "specifier": "./requirements.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/capabilities.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/requirements.js"
+    },
+    {
+      "specifier": "./contract-manifest.js",
+      "from": "node_modules/@nautilus-engine/core/packages/map-core/requirements.js",
+      "file": "node_modules/@nautilus-engine/core/packages/map-core/contract-manifest.js"
+    },
+    {
+      "specifier": "@nautilus-engine/core/interactions",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/nautilus-binding.mjs",
+      "file": "node_modules/@nautilus-engine/core/packages/interactions/index.js"
+    },
+    {
+      "specifier": "./state.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+    },
+    {
+      "specifier": "../world-core/validation.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/state.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+    },
+    {
+      "specifier": "./queries.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/interactions/queries.js"
+    },
+    {
+      "specifier": "../world-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/queries.js",
+      "file": "node_modules/@nautilus-engine/core/packages/world-core/index.js"
+    },
+    {
+      "specifier": "./state.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/queries.js",
+      "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+    },
+    {
+      "specifier": "../traversal-core/index.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/queries.js",
+      "file": "node_modules/@nautilus-engine/core/packages/traversal-core/index.js"
+    },
+    {
+      "specifier": "./actions.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/interactions/actions.js"
+    },
+    {
+      "specifier": "./state.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/actions.js",
+      "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+    },
+    {
+      "specifier": "./supported-travel.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/actions.js",
+      "file": "node_modules/@nautilus-engine/core/packages/interactions/supported-travel.js"
+    },
+    {
+      "specifier": "./state.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/supported-travel.js",
+      "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+    },
+    {
+      "specifier": "./supported-travel.js",
+      "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+      "file": "node_modules/@nautilus-engine/core/packages/interactions/supported-travel.js"
+    },
+    {
+      "specifier": "../../source/nautilus-selection.json",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/nautilus-binding.mjs",
+      "file": "node_modules/sewer-demons-revival/source/nautilus-selection.json"
+    },
+    {
+      "specifier": "../story/index.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/nautilus-binding.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/story/index.mjs"
+    },
+    {
+      "specifier": "./data.mjs",
+      "from": "node_modules/sewer-demons-revival/packages/campaign/nautilus-binding.mjs",
+      "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+    }
+  ],
+  "toolchain": {
+    "node": "v24.15.0",
+    "npm": "11.12.1"
+  },
+  "archives": {
+    "core": {
+      "sha256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+      "bytes": 1927595
+    },
+    "revival": {
+      "sha256": "fe9aac281a49c3e9b2a892b9587bd844deb8bac31fbc7dcd9292baa5f470d3ae",
+      "bytes": 136915
+    }
+  },
+  "provenance": {
+    "source": {
+      "kind": "git-worktree",
+      "commit": "5d19e6198b25e14ef98caf8dbad04ba739f96506",
+      "tree": "4504277cc6576a7c425c1c6668aa82041403c4bc",
+      "dirty": false,
+      "payloadSHA256": "16f0c5688a86ac6a84a65db192b0b2b14067df533c54863f18e2589785e77210"
+    },
+    "fileCount": 463,
+    "manifestExports": [
+      ".",
+      "./prefabs",
+      "./rules",
+      "./melee",
+      "./melee/equipment",
+      "./fantasy-equipment-art",
+      "./rules/dialogue",
+      "./rules/aft",
+      "./buildings",
+      "./contracts",
+      "./capabilities",
+      "./persistence",
+      "./assets",
+      "./adapters/tinderbox",
+      "./roofs",
+      "./items",
+      "./rules/progression",
+      "./runtime",
+      "./world",
+      "./adapters/farmyard/rules",
+      "./floors",
+      "./grenades",
+      "./grenades/aim",
+      "./parts",
+      "./parts/fixtures",
+      "./interactions",
+      "./traversal",
+      "./game-ui",
+      "./adapters/farmyard/doors",
+      "./windows",
+      "./adapters/farmyard/windows",
+      "./tiles",
+      "./windows/authoring",
+      "./tiles/art",
+      "./tiles/art/example",
+      "./tiles/stack",
+      "./tiles/finishes",
+      "./tiles/authoring",
+      "./trains",
+      "./mount-dora",
+      "./stealth",
+      "./stealth/foliage",
+      "./native-actors/crawl",
+      "./player-setup",
+      "./native-actors",
+      "./vehicles"
+    ]
+  },
+  "sourceMutation": "Donor Git objects read only; packing used a separate task-owned clone.",
+  "limitations": [
+    "Semantic fixture, not accepted production geometry/art.",
+    "Selected first-slice/no-ambient story profile only.",
+    "No complete campaign combat/resource/clock proof or persistent disk store."
+  ]
+}

@@ -5,13 +5,18 @@
   "type": "module",
   "exports": {
     "./campaign": {"types": "./packages/campaign/index.d.ts", "import": "./packages/campaign/index.mjs"},
-    "./story": "./packages/story/index.mjs"
+    "./story": "./packages/story/index.mjs",
+    "./campaign/nautilus": "./packages/campaign/nautilus-binding.mjs"
   },
+  "files": ["packages/campaign/**", "packages/story/**", "source/catalogue.json", "source/generation-policy.json", "source/nautilus-selection.json", "source/adaptations.json", "source/NOTICE.md"],
+  "peerDependencies": {"@nautilus-engine/core": "0.10.0"},
+  "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}},
   "engines": {"node": ">=22"},
   "scripts": {
     "check": "node tools/migration/check.mjs",
     "test": "node --test tests/campaign/*.test.mjs tests/story/*.test.mjs",
     "inventory": "node tools/migration/inventory.mjs",
-    "report:generation": "node tools/migration/generation-report.mjs"
+    "report:generation": "node tools/migration/generation-report.mjs",
+    "test:installed": "node tools/migration/prove-installed.mjs"
   }
 }
