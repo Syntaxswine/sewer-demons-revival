@@ -1,0 +1,43 @@
+:: TheRiverMouth [upper]
+The drain ends, or means to: a great round outfall opening onto the river, the city's
+old apology to the water, the place all of this was always headed. And it is *open* —
+no brick here, no seal, just a screen of heavy bars set across the mouth to keep the
+big debris in, and beyond them the river, grey and wide and moving, and beyond the
+river the far bank with its lights, the whole indifferent breathing city laid out
+in the rain. You get your hands on the bars. They do not give. They were set to hold
+back a flood of refuse; a single person is, to them, just more refuse, held.
+
+The bars are wrist-thick and set close, furred with the river's green where the
+tide reaches and bright-worn where it doesn't, and the gaps between them are not even
+the width of a hopeful thought. Real wind comes through — proper river wind, salt
+and diesel and cold open distance — and it moves your hair and dries your eyes and
+carries the slap of wake against the outfall stones, the whole living sound of the
+estuary going about its enormous business a forearm's length beyond the iron.
+
+You stand with your face to the bars and the cold river air on you and the city
+right there across the water, and learn the particular cruelty of the storm drains:
+that the way out is everywhere, and barred everywhere, and that the surface keeps
+you out with exactly the same care it once took to keep its waste in.
+
+<<if not $barHolderHeard>>
+There is someone else at the bars. A woman — or the long-held idea of one — both hands locked on
+the iron exactly where yours are, worn so far into the screen that the river has made her half its
+own. She is not looking at the river. She has finished looking at the river.
+<<linkreplace "Speak to the shape with both hands on the bars">><<nobr>><<set $barHolderHeard to true>>
+//I had both hands on it, love — just here, where you've got yours,// she says, not turning. //I
+thought I'd hold till someone up top looked down and saw a person and not a sack the river fetched
+up. I lost the count of winters in it.// Her knuckles do not loosen; they have forgotten how. //You
+stop being someone who's holding on. You become a thing the screen holds. And there's a mercy in it,
+when you let it come — you were never going to be let out, so you can put down the dreadful work of
+deserving to be.// A long quiet, the river going by. //Loosen one finger. Go on. See how it rests
+you.//
+<</nobr>><<corrupt "head" "filth" 3>><</linkreplace>>
+<<else>>
+She has gone back to her holding-on, or to her having-let-go; at this distance you can no longer
+tell which, and neither, you suspect, can she.
+<</if>>
+
+<<link "Back to the trash-screen">><<goto "TheStrainer">><</link>>
+<<link "Toward a clanking tide-gate">><<goto "TheTideFlap">><</link>>
+
+

@@ -1,0 +1,97 @@
+:: TheLarder [upper]
+The side-bay is half-blocked by it: a delivery pallet, shrink-wrap burst, tumbled
+down some loading-dock drain in a storm and fetched up here in the dark — and stacked
+on it, sweating in the damp, a whole consignment of cheese. Good cheese, once. Stinky
+cheese, the expensive kind, the washed-rind and the blue-veined and the soft ripe
+rounds gone well past ripe into something that is no longer quite food and not yet
+quite rot, the two states holding hands. Who knows why a pallet of stinky cheeses
+ended up down in the sewer. Your belly rumbles as you look at it, loud and frank and
+not remotely on your side.
+
+And the rats are here. Of course the rats are here — fat and unbothered and many,
+nesting in the burst rounds, grooming each other on the warm reeking wax, looking at
+you not with the usual scurrying fear but with a kind of patient collegial interest,
+as if you have arrived, at last, for a job they have been keeping open.
+
+<<if setup.cheeseCompelled()>>
+You are not going to manage not to. You know it stepping into the bay — your hands
+know it, your jaw knows it, the rat that most of you now is knows it — and the small
+human remainder of you watches from somewhere behind your own eyes as your body
+crosses to the pallet and breaks off a fistful of the reeking soft and eats, fast,
+crouched, among the rats, who shift to make room the way you make room for family.
+<<set _r to setup.eatCheese()>>
+<<nobr>>
+//(the body feeds itself: +<<= _r.heal>> vigor, and the rat works <<= _r.bite>> deeper into you<<if _r.mana gt 0>>; the Word wells up +<<= _r.mana>> mana<</if>>)//
+<</nobr>>
+<<elseif not setup.inuredEnough()>>
+Your belly howls at the sight of it, loud and frank and not on your side — but you cannot. You
+stand over the pallet and your body will not do the thing the hunger is screaming for: it will not
+put //that// in your mouth, the reeking soft, the rot holding hands with itself; it will not lie
+down in //that// to be groomed into something new. The fresh animal you still are keeps its one
+last refusal. The rats watch you fail to, unbothered, patient, with the look of things that have
+seen this exact hesitation a hundred times and know exactly how it ends.
+<<else>>
+<<if $cheeseTasted>>
+You told yourself, last time, that it was the once. Your mouth is already wet.
+<</if>>
+
+<<linkreplace "Eat — your belly has already decided">><<nobr>>
+<<set _r to setup.eatCheese()>>
+You break off a piece of the soft reeking ripe and eat it, and it is — god help you —
+//good//, rich and animal and exactly what some new part of you has been wanting, and
+it sits warm in you and the warmth has teeth. The rats watch you eat with what is
+unmistakably approval.
+//(+<<= _r.heal>> vigor, <<= _r.bite>> rat worked into you<<if _r.mana gt 0>>; +<<= _r.mana>> mana<</if>>)//
+<</nobr>><</linkreplace>>
+<</if>>
+
+<<if setup.inuredEnough()>>
+<<linkreplace "Bed down in the nest among the pallet — just to rest">><<nobr>>
+<<set _r to setup.ratNestRest()>>
+You make a hollow for yourself in the warm reeking heap and the rats do not object;
+they close in around you instead, a living blanket, breathing and twitching and
+warm, and you sleep the best sleep you have had down here — and wake rested to the
+back teeth and groomed, washed all over by a hundred small tongues, smelling of the
+nest, of them, of what you are evidently becoming while you sleep.
+//(rested to full — and <<= _r.bite>> rat groomed into you<<if _r.mana gt 0>>; the Word in you full again<</if>>)//
+<</nobr>><</linkreplace>>
+<</if>>
+
+
+
+Deeper in the nest, where the heaped wax is oldest and the dark is warmest, something sits
+that was a man further along than you are: a rat-thing gone almost all the way over, hunched
+and grey and patient, whiskered, its hands folded the way a person folds their hands. It is
+not eating. It is //singing// — a low continuous chitter under the scrabble of the others,
+and the longer you listen the less it sounds like vermin-noise and the more it sounds like
+//language//, close and wet and old, a thing with grammar in it. The Cantor, some part of you
+names it, with no idea where the word came from. It watches you listen, and tips its head, and
+you understand it is deciding whether you are far enough gone to be taught.
+
+<<if $magicKnown>>
+You carry the Word already; the Cantor hears it in you when you draw near, and goes back to its
+singing, having no more to give you that you do not now own.
+<<else>>
+<<linkreplace "Sit among them and learn the song — let the Cantor teach you the Word">><<nobr>>
+<<run setup.learnMagic("cantor")>>
+You sit. You let the human part of you that recoils go quiet, and you listen, and you let your
+own throat try the shapes — and they //fit//, the way the cheese fit, the way a key you didn't
+know you'd been carrying fits a lock you didn't know was yours. The Cantor sings the close wet
+syllable and you sing it back, wrong, and again, less wrong, and then right — and something far
+down under the floor of the world turns over and //answers//, and the answering pours into you
+and waits there now, behind your eyes, a well with a voice. You can speak to the deep. Worse:
+it will speak back through whatever you point the Word at — and a little, each time, through you.
+//(you have learned the Word — Mana now shows in your kit; in a fight, the Cast action calls it)//
+<</nobr>><</linkreplace>>
+<</if>>
+
+<<link "Deeper into the nest, where the wheels are cured">><<goto "TheCurdworks">><</link>>
+<<link "Back along the culvert, away from the pallet">><<goto "TheCulvertRun">><</link>>
+
+
+/* ---------- THE CURDWORKS (the rat JOB — cheese-curing; owner 2026-07-20) ----------
+   The rat column's JOB, twin of the still and the LAST cell of the food×class matrix. The rats cure the
+   fallen pallet (and build more): setup.cheeseShift(mode) — light/hard pay meager coin for rat; the
+   standing offer is payment-in-kind — take your wage in the WHEEL (setup.eatCheese, which feeds the
+   cheese vice). Spur off TheLarder (the rat FOOD faucet). */
+

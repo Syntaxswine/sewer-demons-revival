@@ -1,0 +1,46 @@
+:: TheSubwayBreach [upper]
+The drain's wall has failed here against something older and squarer — a tunnel of
+dressed concrete and dead cable, a transit tunnel, the underground proper, breached
+where the storm-water ate through and the two undergrounds met. It is flooded
+black and silent, the rails gone to rust under the water, but every so often a
+pressure rolls down it and a far light swells and fades and the whole flooded tube
+*breathes*, and you understand a train is still running somewhere on the live part
+of the line, full of people in the dry lit world, a wall's thickness and an entire
+universe away.
+
+Through the ragged mouth of the breach the tunnel opens up wrong and grand — a
+proper bore, tiled once, a strip of dead cable looping along the wall like a
+dropped necklace, a platform edge sliding away into the flood-black with the white
+stripe still painted along its lip. MIND THE GAP, the worn floor still tells the
+drowned. A signboard hangs from one chain over the still water, its lettering gone,
+pointing the way to a WAY OUT that the water closed a long time ago.
+
+The flooded part holds the cold like a held breath, and the still black surface
+gives back the breach behind you, and you, leaning into it. When the pressure rolls
+down and the far light swells, the whole drowned mirror of it lifts toward gold and
+then lets go, and for the second the light lasts you can see clean down the tunnel
+to where the dry world keeps running — close enough to time, far enough that timing
+it is the cruelest game the drains have taught you yet.
+
+<<if not $breachKnown>>
+Something stands at the breach, pressed to the gap where the storm-drain spills into the flooded
+tube — shaped like a person waiting on a platform and turned the wrong way by the runoff that made
+it. It is watching the dark water for the trains. It has the timetable nearly learned.
+<<linkreplace "Ask it what it's waiting for">><<nobr>><<set $breachKnown to true>>
+//Up,// it says, without turning, in a voice like a far train. //Everything down here is going up,
+given long enough — the water taught me that. You think the breach is where the clean tunnel got
+//in.// It's where //we// get out. Up the breaches and the gulleys and the grates, into the lit dry
+world, to wear it.// A pressure rolls down the tube; the far light swells and dies. //I'll have the
+gap between two trains timed to the second, soon. Then I ride one up in someone's coat, and no one
+aboard reads me right until it's far too late to matter — the same way,// it says, almost kindly,
+//no one read you.//
+<</nobr>><<corrupt "head" "filth" 9>><</linkreplace>>
+<<else>>
+It has stopped noticing you; it is counting the dark between trains, and the count is all there is
+of it now. A pressure builds in the tube, and the far light begins, again, to swell.
+<</if>>
+
+<<link "Toward a rain-shaft">><<goto "TheRainShaft">><</link>>
+<<link "Back to the utility vault">><<goto "TheJunctionVault">><</link>>
+
+
