@@ -67,8 +67,8 @@ Deliver the pure discovery/navigation projection, single-route travel intents,
 focused Node checks and future workflow wireframes. Use the
 [shared v1 boundary](../contracts/run-overmap-v1.md) and
 [migration assignment](../projects/nine-level-migration.md). The implemented
-projection and fixed C1 producer bridge are recorded in the
-[U1 review packet](u1-review.md). The
+projection and fixed C1/C2 producer bridges are recorded in the
+[initial U1 packet](u1-review.md) and [C2 review packet](u1-c2-review.md). The
 [module guide](../../packages/overmap-view/README.md) records the public API;
 [wireframes](overmap-flows.md) record player flow and skin direction. This
 tranche adopts no renderer, production skins or engine dependency.

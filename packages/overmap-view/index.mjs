@@ -172,6 +172,12 @@ function compareIds(left, right) {
   return left < right ? -1 : left > right ? 1 : 0;
 }
 
+function placeLabel(placeId, currentPlaceId, visited, placeLabels) {
+  if (Object.hasOwn(placeLabels, placeId)) return placeLabels[placeId];
+  return placeId === currentPlaceId ? 'Current location'
+    : visited.has(placeId) ? 'Visited place' : 'Unvisited place';
+}
+
 /**
  * @param {object} world Serializable WorldManifest v1; validated by its producer.
  * @param {object} snapshot Host snapshot with a nonnegative safe-integer stateRevision.
@@ -202,6 +208,7 @@ export function projectOvermap(world, snapshot, options = {}) {
         fromLevelId: index.places.get(route.fromPlaceId).levelId,
         toLevelId: index.places.get(route.toPlaceId).levelId,
         kind: route.kind,
+        label: `To ${placeLabel(route.toPlaceId, snapshot.currentPlaceId, visited, placeLabels)}`,
         status,
         reason: state?.reason ?? null,
         canRequestTravel: status === 'open' && route.fromPlaceId === snapshot.currentPlaceId,
@@ -217,8 +224,7 @@ export function projectOvermap(world, snapshot, options = {}) {
           const wasVisited = visited.has(place.placeId);
           return {
             placeId: place.placeId,
-            label: Object.hasOwn(placeLabels, place.placeId) ? placeLabels[place.placeId]
-              : current ? 'Current location' : wasVisited ? 'Visited place' : 'Unvisited place',
+            label: placeLabel(place.placeId, snapshot.currentPlaceId, visited, placeLabels),
             contentId: place.contentId,
             passageIds: [...place.passageIds],
             tags: [...place.tags],

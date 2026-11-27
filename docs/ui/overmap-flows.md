@@ -81,7 +81,9 @@ undiscovered level titles or hidden world extents appear.
 
 The renderer reads routes from the projection, including directed and cross-level
 destinations. A selected route panel uses the host's reason for blocked/unknown
-availability. `Travel` is available only for an open route at the current place.
+availability. Its route label comes from the known destination's display name;
+new Revival connectors do not reuse a recovered source choice label.
+`Travel` is available only for an open route at the current place.
 Activation sends one intent and waits for the host. A stale/refused command shows
 feedback and refreshes from the accepted host state; it does not move a marker
 optimistically or chain another route. Inspection and changing levels stay quiet.

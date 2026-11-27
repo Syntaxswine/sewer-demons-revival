@@ -29,6 +29,7 @@ export interface RouteView {
   readonly fromLevelId: LevelId;
   readonly toLevelId: LevelId;
   readonly kind: 'physical' | 'story';
+  readonly label: string;
   readonly status: RouteStatus;
   readonly reason: string | null;
   readonly canRequestTravel: boolean;
