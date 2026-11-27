@@ -1,0 +1,48 @@
+:: Maintenance [upper]
+The maintenance shaft is the most ordinary thing in this whole place and you
+could weep at the sight of it: a brick chimney, a chain of grey daylight at the
+top, the smell of rain thinning the reek. This is the seam between down-here and
+up-there.
+
+Step in under it and the shaft resolves out of the dimness — narrower than the
+light let you hope, a man's-width flue of old engineering brick gone slick and
+green. A council number is stencilled at chest height, half eaten by rust-bloom,
+the last honest mark anyone made down here before the dark had the place to
+itself.
+
+The rain comes down the flue in a fine constant drizzle, ringing faint on the
+brick, beading on your upturned face, and for all its ordinariness the shaft has
+the held quiet of a thing that has watched a great many people stand exactly
+here and look exactly up.
+
+<<if $sealed>>
+You set your hand to the cold brick to start the climb, and there is no climb.
+The shaft is gone — weeping wall where the daylight was — and rising in you is the
+unhurried, final certainty that there was never a way up from here, that you have
+always been down here, that the grey coin of sky you remember was a thing you
+dreamed to keep your legs moving.
+<<elseif not $foundRealExit>>
+But you haven't yet found the honest route to it through the maze — you're not
+even sure this is the right shaft. There must be a way to be certain.
+<<elseif not setup.has("rope")>>
+But the rungs above head height are gone — a smooth gap of rusted brick between
+you and the rest of the climb. You can't free-climb wet brick. You need a rope
+or a chain to bridge it, and the only place that sells such things is back down
+through the teeth, in the market.
+<<else>>
+You uncoil the rope, swing the weighted end up over the lowest sound rung above
+the gap, and it catches on the second throw. The bridge is made. All that's left
+is to climb it — and to decide what you're climbing out *as*.
+<</if>>
+
+<<if $sealed>>
+<<link "Stop. Stop hoping.">><<goto "EndingTrapped">><</link>>
+<<else>>
+<<if $foundRealExit and setup.has("rope")>>
+<<link "Climb out">><<goto "ExitShaft">><</link>>
+<</if>>
+<<link "Back to the chamber with the draft">><<goto "Outfall">><</link>>
+<<link "Back to the catch-basin">><<goto "TheCatchbasin">><</link>>
+<</if>>
+
+

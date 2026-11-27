@@ -134,7 +134,7 @@ def sync():
         refs=[{"path":x,"sha256":sha((ROOT/x).read_bytes())} for x in r["projectReferencePaths"]]
         r["captured"]={"imageSha256":sha(image.read_bytes()),"imageSize":{"width":width,"height":height},"promptSha256":sha(prompt.read_bytes()),"referenceImages":refs,"sourceFileSha256":p["sourceFileSha256"],"sourceGitBlob":p["gitBlob"]}
         dump(path,r)
-        records.setdefault(id,[]).append({"version":r["version"],"path":r["imagePath"],"sha256":r["captured"]["imageSha256"],"dimensions":r["captured"]["imageSize"],"thumbnailPath":thumb,"thumbnailSha256":sha((ROOT/thumb).read_bytes()),"recordPath":path.relative_to(ROOT).as_posix(),"promptPath":prompt.relative_to(ROOT).as_posix(),"promptSha256":r["captured"]["promptSha256"],"qa":r["qa"],"reviewStatus":r["reviewStatus"],"kind":r["kind"],"physicalLocationId":r.get("physicalLocationId",id),"references":refs})
+        records.setdefault(id,[]).append({"version":r["version"],"path":r["imagePath"],"sha256":r["captured"]["imageSha256"],"dimensions":r["captured"]["imageSize"],"thumbnailPath":thumb,"thumbnailSha256":sha((ROOT/thumb).read_bytes()),"recordPath":path.relative_to(ROOT).as_posix(),"promptPath":prompt.relative_to(ROOT).as_posix(),"promptSha256":r["captured"]["promptSha256"],"qa":r["qa"],"reviewStatus":r["reviewStatus"],"reviewEvidence":r.get("reviewEvidence"),"kind":r["kind"],"physicalLocationId":r.get("physicalLocationId",id),"references":refs})
     first=["Hellmouth","TheThroat","TheArrivals","TheIndenture"]
     ordered=sorted(cat["places"],key=lambda p:(0,first.index(p["contentId"])) if p["contentId"] in first else (int(p["levelId"][1:]),p["source"]["line"]))
     rooms=[]
@@ -151,7 +151,8 @@ def sync():
             target=ROOT/snapshot;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(p["raw"].encode("utf-8"))
         description=opening(p["body"])
         if selected and not description:raise ValueError("Selected room needs a curated source description: "+id)
-        rooms.append({"canonicalPlaceId":id,"title":title(id),"levelId":place["levelId"],"queueOrder":number,"passageIds":place["passageIds"],"source":{"commit":SOURCE,"path":place["source"]["path"],"span":{"startLine":p["startLine"],"endLine":p["endLine"]},"fileSha256":p["sourceFileSha256"],"gitBlob":p["gitBlob"],"passageSha256":sha(p["raw"].encode("utf-8")),"snapshotPath":snapshot if selected else None},"originalDescription":description,"disposition":disposition,"coverageStatus":"artist-reviewed-pending-architect" if selected else "queued-no-image","selectedVersion":selected["version"] if selected else None,"versions":versions})
+        status=selected["reviewStatus"] if selected and selected["reviewStatus"] in {"ready-for-user-feedback","accepted-by-architect"} else "artist-reviewed-pending-architect" if selected else "queued-no-image"
+        rooms.append({"canonicalPlaceId":id,"title":title(id),"levelId":place["levelId"],"queueOrder":number,"passageIds":place["passageIds"],"source":{"commit":SOURCE,"path":place["source"]["path"],"span":{"startLine":p["startLine"],"endLine":p["endLine"]},"fileSha256":p["sourceFileSha256"],"gitBlob":p["gitBlob"],"passageSha256":sha(p["raw"].encode("utf-8")),"snapshotPath":snapshot if selected else None},"originalDescription":description,"disposition":disposition,"coverageStatus":status,"selectedVersion":selected["version"] if selected else None,"versions":versions})
     by={r["canonicalPlaceId"]:r for r in rooms};passage_dispositions=[]
     for p in cat["passages"]:
         c=p["classification"];canonical=p.get("contentId")
@@ -189,7 +190,7 @@ def build_gallery(manifest,folder,portable=False,commit=None,reader=None):
         css=quote(os.path.relpath(folder/"styles.css",path.parent).replace(os.sep,"/"))
         index=quote(os.path.relpath(folder/"index.html",path.parent).replace(os.sep,"/"))
         stamp=f"Fixed batch {escape(commit)}" if commit else "Artist review packet; fixed commit supplied with the batch handoff"
-        html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title)+' · Sewer Demons Revival</title><link rel="stylesheet" href="'+css+'"></head><body><header><a href="'+index+'">Sewer Demons Revival · room illustrations</a><h1>'+escape(title)+'</h1><p class="muted">'+stamp+'</p>'+nav+'</header><main>'+content+'</main><footer>Review by stable room ID in chat. Artist-selected images remain pending Architect review unless explicitly marked accepted. Illustrations supply appearance and source relationships; map, collision and playability adoption are separate work.</footer></body></html>'
+        html='<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>'+escape(title)+' · Sewer Demons Revival</title><link rel="stylesheet" href="'+css+'"></head><body><header><a href="'+index+'">Sewer Demons Revival · room illustrations</a><h1>'+escape(title)+'</h1><p class="muted">'+stamp+'</p>'+nav+'</header><main>'+content+'</main><footer>Review by stable room ID in chat. Each picture carries its current review status; artist selection and review acceptance are distinct. Illustrations supply appearance and source relationships; map, collision and playability adoption are separate work.</footer></body></html>'
         path.write_text(html,encoding="utf-8",newline="\n")
     (folder/"styles.css").write_text(CSS,encoding="utf-8",newline="\n")
     selected=[r for r in manifest["queue"] if r["selectedVersion"] is not None]
@@ -200,7 +201,11 @@ def build_gallery(manifest,folder,portable=False,commit=None,reader=None):
         parts=[]
         for room in rooms:
             v=selected_version(room);dest=room_page(room)
-            kind="Counter vignette within "+title(room["disposition"]["physicalLocationId"]) if room["disposition"]["kind"].startswith("co-located") else "Room illustration"
+            scene_kind=room["disposition"]["kind"]
+            if scene_kind.startswith("co-located"):
+                prefix="Counter vignette within " if scene_kind=="co-located-counter-vignette" else "Ascent vignette within " if scene_kind=="co-located-ascent-vignette" else "Scene within "
+                kind=prefix+title(room["disposition"]["physicalLocationId"])
+            else:kind="Room illustration"
             parts.append('<article class="card"><a href="'+local(current,dest)+'"><img loading="lazy" src="'+link(current,v["thumbnailPath"])+'" alt="'+escape(room["title"]+' illustration',quote=True)+'"></a><h3><a href="'+local(current,dest)+'">'+escape(room["title"])+'</a></h3><p><code>'+escape(room["canonicalPlaceId"])+'</code> · '+room["levelId"]+' · v'+str(v["version"])+'</p><p class="badge pending">'+escape(v["reviewStatus"].replace("-"," "))+'</p><p>'+escape(kind)+'</p><p class="muted">'+escape(room["originalDescription"][:190])+'…</p><a href="'+link(current,v["path"])+'">Full-resolution image</a> · <a href="'+local(current,dest)+'">Description and revisions</a></article>')
         return '<div class="grid">'+''.join(parts)+'</div>' if parts else '<p class="muted">No finished pictures in this level yet.</p>'
     def queued(rooms):
@@ -274,6 +279,7 @@ def validate_queue(m,cat,catalogue_bytes=None):
             chosen=[v for v in room["versions"] if v["version"]==room["selectedVersion"]]
             if len(chosen)!=1 or chosen[0]["qa"]["status"]!="artist-selected" or chosen[0]["reviewStatus"]=="not-submitted":raise ValueError("Failed/unreviewed draft was presented as selected")
         if room["canonicalPlaceId"]=="TheIndenture" and (room["disposition"]["kind"]!="co-located-counter-vignette" or room["disposition"]["physicalLocationId"]!="TheArrivals"):raise ValueError("Indenture is co-located at the Arrivals counter, not a fourth room")
+        if room["canonicalPlaceId"]=="ExitShaft" and room["selectedVersion"] is not None and (room["disposition"]["kind"]!="co-located-ascent-vignette" or room["disposition"]["physicalLocationId"]!="Maintenance"):raise ValueError("ExitShaft is the rope-secured stage of the Maintenance ascent, not a separate shaft")
 
 
 def check():
@@ -299,6 +305,8 @@ def check():
     reject("variant-invented-as-extra-room",lambda d:d["queue"].append({"canonicalPlaceId":"TheCleanPoolWon"}))
     reject("failed-draft-marked-selected",lambda d:next(r for r in d["queue"] if r["canonicalPlaceId"]=="Hellmouth").update(selectedVersion=1))
     reject("indenture-invented-as-fourth-room",lambda d:next(r for r in d["queue"] if r["canonicalPlaceId"]=="TheIndenture")["disposition"].update(kind="room",physicalLocationId="TheIndenture"))
+    if next(r for r in m["queue"] if r["canonicalPlaceId"]=="ExitShaft")["selectedVersion"] is not None:
+        reject("exitshaft-invented-as-separate-room",lambda d:next(r for r in d["queue"] if r["canonicalPlaceId"]=="ExitShaft")["disposition"].update(kind="room",physicalLocationId="ExitShaft"))
     images=0;selected=0
     for room in m["queue"]:
         for version in room["versions"]:

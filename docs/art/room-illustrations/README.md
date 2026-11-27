@@ -55,8 +55,10 @@ available for comparison and are not selected.
 Arrivals retains the open pen and ordinary lobby horror. Indenture uses the
 same counter/clerk, two register contracts, blank name slots, ink-wet claw nib,
 second clerk and rough work rags. The wedding band is a very small background
-cue, not a jewellery/portrait accuracy claim. All four selected pictures are
-**pending Architect review**.
+cue, not a jewellery/portrait accuracy claim. The Architect accepted the first
+review delivery at `c6152b1838a3a296b17cf80601a02d13166f430a`, including independent
+source-image and archive checks. Those four pictures are **ready for user
+feedback**. Later picture statuses are recorded individually in the gallery.
 
 Style, lighting, exact camera, creature anatomy, lamp/rail designs, wear and
 alien mark shapes are artist interpretation. Protected source relations follow

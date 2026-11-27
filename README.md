@@ -101,12 +101,14 @@ are accepted at `sewer-demons-revival/location-view`, including signed traversal
 walking guards and mid-route reload/resume. The first headless workflow is
 complete. A renderer/input workflow follows these gates.
 
-The first [room illustration gallery](docs/art/room-illustrations/index.html)
-contains detailed ImageGen pictures of Hellmouth, TheThroat, TheArrivals and
-the Indenture counter scene. Each picture has its original description,
-full-resolution file, prompt and retained revisions. Portable HTML/ZIP review
-packs are exported under `output/art-review/`; the Artist continues through the
-nine-level queue. See the [batch review](docs/reviews/2026-11-27-a3-batch-001.md).
+The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
+contains eight selected ImageGen views across L1 and L5. Each picture has its
+original description, full-resolution file, prompt and retained revisions.
+Portable HTML/ZIP review packs are exported under `output/art-review/`; the
+Artist continues through the nine-level queue. The
+[first batch](docs/reviews/2026-11-27-a3-batch-001.md) covers Hellmouth and Arrivals;
+[batch two](docs/reviews/2026-11-27-a3-batch-002.md) adds the storm drains and the
+shared Maintenance/ExitShaft ascent.
 
 ## Sources
 
