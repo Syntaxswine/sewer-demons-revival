@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 55,
-    "queuedPlaces": 132,
+    "selectedIllustrations": 59,
+    "queuedPlaces": 128,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -4056,7 +4056,7 @@
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
       "coverageStatus": "artist-reviewed-pending-architect",
-      "selectedVersion": 1,
+      "selectedVersion": 2,
       "versions": [
         {
           "version": 1,
@@ -4072,24 +4072,62 @@
           "promptPath": "art-source/room-illustrations/L3/TheVotiveDrain/v1.prompt.txt",
           "promptSha256": "200d47741efdd89d912da83b15e239e2fad0845bdfc19b3dd7b90a349ba1e765",
           "qa": {
-            "status": "artist-selected",
+            "status": "revision-required",
             "strengths": [
               "Coins pressed into wet mortar, tied to nails and sunk into silt",
               "Individual frayed knots, small tooth and greened wedding band",
               "Narrow hushed drain continuing toward a grate"
             ],
             "findings": [
-              "Offerings remain present. The right ledge/stair is an incidental near return approach, not a demonstrated bypass of the weeping grate or an added destination."
+              "Offerings remain present. The right ledge/stair is an incidental near return approach, not a demonstrated bypass of the weeping grate or an added destination.",
+              "Subsequent reading of WeepingGrate exposed an incorrect full-height gate. Superseded by v2's closed stone/small face-height window; original image/request bytes retained."
             ],
             "incidentalInterpretation": [
               "Coin designs, tooth/band size and patina, ledge/stair geometry, grate placement; no microscope reference supplied or used"
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheVotiveDrain",
+          "references": []
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L3/TheVotiveDrain-v2.png",
+          "sha256": "035bcb3bdfe8eea4fb042135bec5f482263e9b2ddb241872d3ee52c5891435e3",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L3-TheVotiveDrain-v2.jpg",
+          "thumbnailSha256": "fea584492b4132dd127c3c56bae8ac8acbf2e94464f0852353a7ac17202fd1c0",
+          "recordPath": "art-source/room-illustrations/L3/TheVotiveDrain/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L3/TheVotiveDrain/v2.prompt.txt",
+          "promptSha256": "67c68f58d22feb3000a9c4553515e12a24f07bbc1f35f5319e2165aeb6389ef7",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Close offerings preserved; full-height gate corrected to small barred window in closed stone",
+              "Rust-red tongue-shaped stain below the distant window"
+            ],
+            "findings": [
+              "Correction follows WeepingGrate lines267–289. Near right return ledge/stair is incidental, not a bypass."
+            ],
+            "incidentalInterpretation": [
+              "Object scale, patina, bar count, courses, near return ledge and distances"
             ]
           },
           "reviewStatus": "pending-architect-review",
           "reviewEvidence": null,
           "kind": "room",
           "physicalLocationId": "TheVotiveDrain",
-          "references": []
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L3/TheVotiveDrain-v1.png",
+              "sha256": "622a7f23d90b5bc180e51fa171d2e6b350631a6feb4c58791fcb429fbd1ca8c4"
+            }
+          ]
         }
       ]
     },
@@ -4239,17 +4277,50 @@
         "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
         "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
         "passageSha256": "2335eb4c6bddc99b22943805e5423ca8f445f20035f99bf62ebb2a474d63de86",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheWeepingGrate.twee"
       },
       "originalDescription": "The drain narrows to a dead face of stone, and set into it at the height of your own face is a grate — a small barred window into a deeper dark, its iron weeping a slow rust-red that has stained the wall beneath it the shape of a long tongue. From behind the bars comes a draft, and on the draft a voice: not loud, not threatening, only patient and terribly kind, and it is saying your name. Not the name on your papers. The other one. The one you only ever say to yourself.\n\nThere you are, it says, through the bars, in the dark, in your own voice worn soft. I've kept your place. Just tell me which of us is on which side of the grate, and I'll let you through to the easier part. You've earned the easier part.\n\nIt is the oldest trick the dark has, and you know it is a trick, and the knowing does nothing to the wanting, because the wanting was here long before you and will be here long after, waiting at the grate for exactly one tired and solitary fool.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheWeepingGrate",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L3/TheWeepingGrate-v1.png",
+          "sha256": "661424e387ab9dd993fb97ff04fdd8346d1978da99dd4f4737b0c467141ec9a7",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L3-TheWeepingGrate-v1.jpg",
+          "thumbnailSha256": "863b56724fbc471713d019633812a862ffd49f1beb8af7c71ac88b6abeadf0ed",
+          "recordPath": "art-source/room-illustrations/L3/TheWeepingGrate/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L3/TheWeepingGrate/v1.prompt.txt",
+          "promptSha256": "c0c599042946862fd5d822dade1e051973aa8ed0e2641f9e020b2cb06df07546",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Small face-height window with continuous terminal stone below",
+              "Rust-red tongue-shaped stain and only darkness behind intact bars"
+            ],
+            "findings": [
+              "Before any answer or EndingGrate; no speaker or literal door appears."
+            ],
+            "incidentalInterpretation": [
+              "Bar/frame count and design, courses, seep shape and approach coin traces"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheWeepingGrate",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheWarmSilt",
@@ -4269,17 +4340,50 @@
         "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
         "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
         "passageSha256": "33ac480809b6e039b64e2fb1f4c387457269f660355a924f6fe7df975de98412",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheWarmSilt.twee"
       },
       "originalDescription": "The gallery bottoms out in a bay of silt, and the silt is warm — blood-warm, body-warm, a heat that has no business in this cold deep and asks no permission to feel wonderful. It gives under your boot like a made bed.\n\nYou crouch and put your hand to it before you've decided to, and the warmth comes up through your palm the way warmth comes up off a sleeping animal, even and slow and somehow breathing. There is a depression near the middle, you notice, a long shallow trough pressed into the silt the exact length of a lying person, its edges gone smooth — as if someone rested here before you and the bed remembers the shape, and has kept it ready, and faintly warm, against the next tired thing to come this far down.\n\nAfter the standing cold of the drowned places, after the ache the deep has worked into every joint of you, the urge to simply lie down in it, to let the warmth come up around you and take the weight of being upright and afraid, is enormous, and patient, and exactly your size.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheWarmSilt",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L3/TheWarmSilt-v1.png",
+          "sha256": "1b250cb268941db2c3d4c4405e0d3404e8afcf21d84c414f3b0f05cfd3efadf8",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L3-TheWarmSilt-v1.jpg",
+          "thumbnailSha256": "d3755ba95943b8d4134c6dca1d87ee777cec9b4269fbdb9df6085128565c7fd6",
+          "recordPath": "art-source/room-illustrations/L3/TheWarmSilt/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L3/TheWarmSilt/v1.prompt.txt",
+          "promptSha256": "68acb0411f534f251472f26ef8db898041d262b9aa223fbc527c2f705c29d2dd",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Empty person-length shallow hollow in a terminal silt bay",
+              "Warm reflected light against cold masonry without glowing heat"
+            ],
+            "findings": [
+              "Before lying down. Barred round inlet is incidental drainage, not a movement exit; return is near gallery."
+            ],
+            "incidentalInterpretation": [
+              "Trough contour, barred inlet, bay size and lighting"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheWarmSilt",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheCrawl",
@@ -4300,17 +4404,61 @@
         "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
         "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
         "passageSha256": "8e73d65cc3f1c90e9ae710b648df292a28434c21237200b30bfbe4ebc811583e",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheCrawl.twee",
+        "descriptionSelection": {
+          "startLine": 338,
+          "endLine": 342,
+          "label": "initial uncleared encounter / live crawler approaching",
+          "sha256": "9f74a6804c88d17c095ae9fe170251f25f9574c735ba43064348dec96d286834"
+        }
       },
-      "originalDescription": "Behind the bone-weir a crawl opens in the old brick, shoulder-width, going back and down. The smell that comes out of it is not the chemical reek of the mains nor the cold nothing of the deep but something between — a hot animal stink, a den-smell, ammonia and milk and rot.",
+      "originalDescription": "Something is denned in there, and as your light reaches in it comes to meet you — not a rat. Longer. Pale as a root, blind, its skin the wet white of a thing grown in the dark and never finished, with a mouth that opens too wide and too eagerly for a head that has no eyes to aim it. A drain-crawler. It has heard you for some time, and it is glad.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheCrawl",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L3/TheCrawl-v1.png",
+          "sha256": "6da9342c93d18e45abc25f7b7d4a74efa431557129294bdbd069a22a4358be50",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L3-TheCrawl-v1.jpg",
+          "thumbnailSha256": "51fbfe603bcc1bd867b8a823848f98ed3f5c4819e4defb0d6c6cb5359d87355a",
+          "recordPath": "art-source/room-illustrations/L3/TheCrawl/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L3/TheCrawl/v1.prompt.txt",
+          "promptSha256": "33528a9b9111aa0596fce132b06c2d0cb38b25b3b0614496883a667b8b4afb57",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Low shoulder-width crawl behind weir debris",
+              "One live elongated blind pale crawler with an overwide mouth"
+            ],
+            "findings": [
+              "Initial encounter excerpt is exact; full source retains the weir relationship. No cleared onward room or outcome."
+            ],
+            "incidentalInterpretation": [
+              "Forelimbs, teeth, skin/body anatomy, side pipe and tunnel shape"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheCrawl",
+          "references": [],
+          "sourceDescriptionSelection": {
+            "startLine": 338,
+            "endLine": 342,
+            "label": "initial uncleared encounter / live crawler approaching"
+          }
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheBoneWeir",
@@ -4331,17 +4479,61 @@
         "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
         "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
         "passageSha256": "14cbf439dd6973692722fb12927e788bf23bb80bcf1eddcc0a0c28ff2c1d1d86",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheBoneWeir.twee",
+        "descriptionSelection": {
+          "startLine": 383,
+          "endLine": 390,
+          "label": "initial uncleared encounter / reef gathering into a golem",
+          "sha256": "a0de62973062556afeb4fe9f52f0b17d9ae435290af153a1e44ab924177523e7"
+        }
       },
-      "originalDescription": "A low weir crosses the drain here, and the slow water has built against it a reef of everything it carried and couldn't lift over: a pale felted mass of bone and root and rag and the small light architecture of a thousand dead things, combed out of the flow and woven by the current into something that looks, in the lamplight, disquietingly made.",
+      "originalDescription": "It is only debris. You tell yourself it is only debris, right up until the reef gathers — until the bone and the rag and the rope of matted hair haul themselves up off the weir into the rough shape of a man twice your size, and you understand the thing the old galleries keep trying to teach you: that down here the filth does not merely rot, it agrees. A thousand discarded and individually harmless things, given enough dark and enough time, will pool their small separate ruins into one shared appetite — and the appetite is so much larger than the sum of what fed it. A shit-golem. The drain, standing up.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheBoneWeir",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L3/TheBoneWeir-v1.png",
+          "sha256": "d16cc67e7540affbfaadf24119435627c447d1ffa0db0d36732e547bfee7f12f",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L3-TheBoneWeir-v1.jpg",
+          "thumbnailSha256": "dcc006040e29d2a25c3ed03d299e7790c7db2200fb9ae0b7ea93d16aa10feb84",
+          "recordPath": "art-source/room-illustrations/L3/TheBoneWeir/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L3/TheBoneWeir/v1.prompt.txt",
+          "promptSha256": "1f13c6dbb8e6c8a3d25259231a22e1ce91670a6671b947f6a65bdd93bd44f7be",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Low weir joined to one gathering bone/root/rag golem",
+              "Bricked round outfall; rear crawl obscured by the gathering mass"
+            ],
+            "findings": [
+              "Initial encounter excerpt is exact. Crawl remains behind weir; no cleared route, reward or safe bypass."
+            ],
+            "incidentalInterpretation": [
+              "Bone assemblage, rag mantle, anatomy/size, flow and lateral positions"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheBoneWeir",
+          "references": [],
+          "sourceDescriptionSelection": {
+            "startLine": 383,
+            "endLine": 390,
+            "label": "initial uncleared encounter / reef gathering into a golem"
+          }
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheOldOutfall",
@@ -8944,7 +9136,7 @@
         "bodyDigest": "e22286bb510a32b2a16963b49b82113819bc9cc544db0bf9bf50e21130633748"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheWarmSilt",
@@ -8956,7 +9148,7 @@
         "bodyDigest": "9c442cb1a92e0f7a033851ea5da4bb61adf324ed8c5653c0d30b064a37030999"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheCrawl",
@@ -8968,7 +9160,7 @@
         "bodyDigest": "a63dce4a2aa0aa9803ddcc34c60c955980ac9117e90afd859a89e36dd4ac11d9"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheCrawlCleared",
@@ -8980,7 +9172,12 @@
         "bodyDigest": "160f0063a167f75920ffaa073b579696ad90b4d81fedef97e04b4cd53d6cd92d"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": {
+        "physicalLocationId": "TheCrawl",
+        "pictureStatus": "not-separately-illustrated",
+        "reading": "Same crawl after combat; selected live crawler does not depict killing, remains or a cleared onward grant."
+      }
     },
     {
       "passageId": "TheBoneWeir",
@@ -8992,7 +9189,7 @@
         "bodyDigest": "9a3239e34a7b9e073e6da6fb4e6b44aba72a19b1d75733ecb53a43593494b96e"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheBoneWeirCleared",
@@ -9004,7 +9201,12 @@
         "bodyDigest": "7ae4201411237d593f9fb1d8f78fb988136c47d907c25ce66a7066fe2d4e914a"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": {
+        "physicalLocationId": "TheBoneWeir",
+        "pictureStatus": "not-separately-illustrated",
+        "reading": "Same weir after golem sloughs apart. Selected gathering state grants neither cleared passage nor reward."
+      }
     },
     {
       "passageId": "TheOldOutfall",
@@ -9124,7 +9326,12 @@
         "bodyDigest": "dce6fb51ad2f3d9aaf273d21b70058254635f430cfbb6cae624702e54df05bf0"
       },
       "coverageDisposition": "ending/action outcome; no invented standalone physical room",
-      "imageCoverage": "no-room-image-required-by-this-classification"
+      "imageCoverage": "no-room-image-required-by-this-classification",
+      "artAssessment": {
+        "physicalLocationId": "TheWeepingGrate",
+        "pictureStatus": "outcome-not-separately-illustrated",
+        "reading": "Narrative outcome at the same barred window; no new room, visible speaker or literal unlocked gate is invented."
+      }
     },
     {
       "passageId": "DrownedHall",
