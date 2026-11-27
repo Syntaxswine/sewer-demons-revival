@@ -1,0 +1,28 @@
+:: TheLimeVault [upper]
+Off the side of the choke there is a dry room, and dry is a miracle down here. It
+was a lime-store once — the old works kept quicklime to sweeten the worst of the
+flow — and a drift of the white powder still lines the floor and the long shelves,
+caustic and bitter and, crucially, *hateful to rot*. Nothing wet grows here.
+Nothing soft lives here. The air bites your throat and your eyes water, and it is
+the cleanest air you have breathed since the sack came down.
+
+Deeper in, the shelves go back further than the doorway promised, ranked with
+burst sacks and the chalk-pale outlines where bags long crumbled left their shadow
+on the stone. Here and there in the white drift are the clean small bones of things
+that crawled in to die and were kept instead of taken — a rat curled tidy as a
+fossil, a bird gone to lace — held perfect by the same hatred of rot that makes the
+room safe. The lime does not save them. It only refuses to let them rot, which down
+here you are coming to understand is a different and lonelier thing.
+
+You sit with your back to a shelf of bagged lime that has set hard as stone, and
+the dust stings the cuts on your hands honestly, like the world used to, and the
+shaking goes out of you by degrees. For a little while, in the one room down here
+the rot can't enter, you are nobody's and nothing's.
+<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>
+
+<<link "A silted dead-end drain, beyond the far door">><<goto "TheDeadLetterDrain">><</link>>
+<<link "Back to the choked arch">><<goto "TheChokedArch">><</link>>
+
+
+/* ---------- SNARES (bad ends) ---------- */
+

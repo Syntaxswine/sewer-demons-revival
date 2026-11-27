@@ -102,7 +102,7 @@ walking guards and mid-route reload/resume. The first headless workflow is
 complete. A renderer/input workflow follows these gates.
 
 The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
-contains fifty-one selected ImageGen views across L1, L2, L3 and L5. Each picture has its
+contains fifty-nine selected ImageGen views across L1, L2, L3 and L5. Each picture has its
 original description, full-resolution file, prompt and retained revisions.
 Portable HTML/ZIP review packs are exported under `output/art-review/`; the
 Artist continues through the nine-level queue. The
@@ -135,6 +135,9 @@ completing illustration coverage for all 21 L2 canonical entries and their
 26 passage dispositions. L1 and L2 are ready for review; the Artist continues L3.
 [Batch fourteen](docs/reviews/2026-11-27-a3-batch-014.md) begins L3 with
 GreatSink, Corkscrew, the revised OlderStair descent and ChokedArch.
+[Combined batches fifteen and sixteen](docs/reviews/2026-11-27-a3-batches-015-016.md)
+add eight L3 views, including the corrected VotiveDrain window, WeepingGrate,
+WarmSilt and the two initial creature encounters.
 
 ## Sources
 

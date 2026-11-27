@@ -1,0 +1,29 @@
+:: TheCrawl [upper]
+Behind the bone-weir a crawl opens in the old brick, shoulder-width, going back and
+down. The smell that comes out of it is not the chemical reek of the mains nor the
+cold nothing of the deep but something between — a hot animal stink, a den-smell,
+ammonia and milk and rot.
+
+<<if $crawlCleared>>
+The crawl is quiet now, its tenant dealt with, only the den-stink lingering and a
+litter of cracked pale things you choose not to examine. The way through opens onto
+the silted dead-end drain beyond.
+
+<<link "On, to the dead-letter drain">><<goto "TheDeadLetterDrain">><</link>>
+<<link "Back out to the weir">><<goto "TheBoneWeir">><</link>>
+<<else>>
+Something is denned in there, and as your light reaches in it comes to meet you —
+not a rat. Longer. Pale as a root, blind, its skin the wet white of a thing grown
+in the dark and never finished, with a mouth that opens too wide and too eagerly
+for a head that has no eyes to aim it. A drain-crawler. It has heard you for some
+time, and it is glad.
+
+<<scentof "crawler">>
+<<link "Meet it in the mouth of the crawl">>
+  <<run setup.startFight("crawler", "TheCrawlCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Back out to the weir, quietly">><<goto "TheBoneWeir">><</link>>
+<</if>>
+
+

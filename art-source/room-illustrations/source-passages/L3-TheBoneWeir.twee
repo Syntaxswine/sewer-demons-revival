@@ -1,0 +1,34 @@
+:: TheBoneWeir [upper]
+A low weir crosses the drain here, and the slow water has built against it a reef
+of everything it carried and couldn't lift over: a pale felted mass of bone and
+root and rag and the small light architecture of a thousand dead things, combed out
+of the flow and woven by the current into something that looks, in the lamplight,
+disquietingly *made*.
+
+<<if $weirGolemCleared>>
+What rose out of the reef is spilled muck again, sliding back down the weir in slow
+grey sheets to be only debris once more — which is the lie it told the first time,
+and the lie the next solitary traveller will believe. The way past it is open.
+
+<<link "A bricked outfall, off the basin">><<goto "TheOldOutfall">><</link>>
+<<link "A low crawl, behind the weir">><<goto "TheCrawl">><</link>>
+<<link "Back to the great sink">><<goto "TheGreatSink">><</link>>
+<<else>>
+It is only debris. You tell yourself it is only debris, right up until the reef
+*gathers* — until the bone and the rag and the rope of matted hair haul themselves
+up off the weir into the rough shape of a man twice your size, and you understand
+the thing the old galleries keep trying to teach you: that down here the filth does
+not merely rot, it *agrees*. A thousand discarded and individually harmless things,
+given enough dark and enough time, will pool their small separate ruins into one
+shared appetite — and the appetite is so much larger than the sum of what fed it. A
+shit-golem. The drain, standing up.
+
+<<scentof "shitgolem">>
+<<link "Put it down before it finishes standing">>
+  <<run setup.startFight("shitgolem", "TheBoneWeirCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Back to the great sink, while it's still gathering">><<goto "TheGreatSink">><</link>>
+<</if>>
+
+
