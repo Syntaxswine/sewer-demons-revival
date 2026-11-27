@@ -45,9 +45,10 @@
 
 ## Delivery
 
-- Run the checks relevant to the current change and record their results. Review
-  visuals and affected playable workflows. At bootstrap, use `git diff --check`
-  and verify repository/worktree configuration; there is no runtime toolchain yet.
+- Run `npm run check` and `npm test` before implementation delivery and record
+  relevant results. Initial behavioral batches are headless; installed-engine,
+  visual/input and playable checks follow when their boundaries are adopted.
+  Preserve source bytes, review task scope and check affected documentation links.
 - Commit only this task's files and push the current branch to its configured
   GitHub remote after checks pass. Never force-push without explicit user direction.
 - Do not push failed checks, unrelated files, secrets or an ambiguous destination.

@@ -45,8 +45,18 @@ generation and an installed public engine consumer. Accepted artwork then
 informs local physical maps; visual/input/playable review follows the relevant
 headless gates. See the [shared overmap boundary](docs/contracts/run-overmap-v1.md).
 
-These are dispatched projects, not completed runtime adoption. The Architect
-branch currently contains coordination and source-reference documentation.
+C1 is accepted on the Architect branch: a source-backed nine-level reference
+world and a headless Hellmouth/Arrivals story-and-save proof. The catalogue
+classifies 245 passages into 187 places, preserving state variants and reporting
+42 unresolved exits. The current producer retains authored connectivity and
+layout; procedural rearrangement is C2 work in progress. C3 will prove the
+installed public Nautilus closure. Artist and UI work continues in parallel.
+
+The executable C1 policy covers selected source clock, hint/rest and inscription
+effects without ambient encounters. Its saved profile is explicit; it is not a
+complete original campaign or entry/RNG proof. See the
+[component guide](packages/campaign/README.md) and
+[C1 acceptance record](docs/reviews/2026-11-26-c1-headless.md).
 Camera, combat conversion, final cast and release platforms remain open.
 
 ## Sources
@@ -61,7 +71,9 @@ See [AGENTS.md](AGENTS.md) for contributor boundaries and delivery rules.
 
 ## Validation
 
-This checkpoint contains documentation and repository configuration. Review
-`git diff --check`, the staged file list, remote visibility and worktree/branch
-configuration. Runtime checks and build commands will be documented when the
-first runtime is adopted.
+Run `npm run check` and `npm test` for the current headless foundation. The check
+verifies syntax, catalogue reproduction and immutable original source hashes;
+the tests cover source classification, the world contract and selected original
+story effects with command/save failure cases. Review task scope and relevant
+documentation links before delivery. Installed-engine and visual/input checks
+belong to the later checkpoints that adopt those boundaries.
