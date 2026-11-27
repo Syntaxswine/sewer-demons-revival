@@ -91,6 +91,8 @@ Artist authors traversal data from the accepted kit, Coder binds actual headless
 walking/story/saves, and UI builds the current-location/action projection. Its
 [walking contract](docs/contracts/hellmouth-walk-v1.md) keeps the first tests
 headless and records the physical/story boundary before native integration.
+The [early A2 flat-path packet](docs/reviews/2026-11-27-a2-flat.md) is accepted
+for C4 adoption; installed movement and stair clearance remain in progress.
 
 ## Sources
 
