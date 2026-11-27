@@ -130,3 +130,51 @@ rejection, bounded failure and complete generated-world/first-slice saves.
 UI uses the same v1 fields and source IDs; there are now 187 physical places
 after the reviewed CleanPool victory-lander correction. C3 adoption and the
 broader executable story/cast/combat remain separate evidence.
+
+## C3 installed public headless boundary
+
+The optional `sewer-demons-revival/campaign/nautilus` entry imports only
+`@nautilus-engine/core/world`, `/interactions` and `/capabilities`. The exact
+commit, actual tree, offline core archive SHA-256 and payload hash are recorded
+in `source/nautilus-selection.json`. The optional peer version is a package
+resolution hint; only the recorded hashes identify the reviewed installation.
+Root campaign/story modules continue to work without the optional engine.
+
+Run on Node 24 (the proof uses synchronous import auditing):
+
+```sh
+npm run test:installed -- --engine-repo PATH_TO_READ_ONLY_NAUTILUS_CHECKOUT
+# Subsequent adapter checks can reuse the exact, already verified archive:
+npm run test:installed -- --core-archive PATH_TO_RETAINED_CORE_TGZ
+```
+
+The first command reads the assigned Git objects into a task-owned snapshot,
+checks out the exact reviewed tree with local byte/long-path settings, runs the
+engine's core packer there, and validates package provenance. It never changes
+the donor. It packs Revival's explicitly whitelisted runtime and installs both
+archives offline with lifecycle scripts disabled in an otherwise empty consumer.
+The consumer verifies every installed core file hash and audits actual module
+resolution: all non-builtin files must remain within that installation, no Three
+or DOM is loaded, and private package imports refuse. The recorded manifest and
+file provenance are in `source/evidence/nautilus-core-*.json`; actual resolved
+imports and behavior results are in `source/evidence/c3-installed.json`.
+
+`createInstalledHeadlessHost` owns a complete compound candidate containing the
+generated nine-level campaign, selected-fragment story state, physical world,
+interaction sidecar, actor, engine identity and durable receipt records. It
+stages story operations on a separate candidate host, combines physical and story
+state, and calls one whole-save persistence hook before replacing accepted state.
+Failed queries, stale/duplicate commands, invalid loads and declined persistence
+cannot grant effects again. Its default store remains memory; production disk
+durability and ambiguous write reconciliation are separate work.
+
+The physical test scene is explicitly a semantic conformance fixture, not an
+artist-approved map. It proves a closed gate blocks movement, an opened gate
+permits it, and reaching the test port lets the original Arrivals hint/rest
+transaction commit. The return/inscription path grants mana once. The full
+generated world, engine state and life/profile state survive save/reload; retries
+are quiet. Broad campaign execution, ambient encounters, combat and full resource/
+clock feasibility remain outside this profile. No engine/editor/donor application
+is copied into Revival's source runtime. Disposable snapshots, installed packages
+and caches are removed even on failure; exact small archives stay in ignored
+task output for deliberate replay. No helper/server remains running.
