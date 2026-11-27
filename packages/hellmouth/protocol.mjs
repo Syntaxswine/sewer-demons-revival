@@ -4,7 +4,8 @@ export const BODY_PROFILE = Object.freeze({id:'human-standing-175-v1',heightM:1.
 export const MAX_SAVE_BYTES = 8_000_000;
 export const MAX_RECEIPTS = 4096;
 export const fields = (value, keys, code) => requireThat(value && typeof value === 'object' && !Array.isArray(value) && Object.keys(value).sort().join('|') === keys.slice().sort().join('|'),code);
-export const pointIn = (point, bounds, epsilon=1e-7) => ['x','y','h'].every(axis=>point[axis]>=bounds.min[axis]-epsilon && point[axis]<=bounds.max[axis]+epsilon);
+export const POINT_TOLERANCE=1e-7;
+export const pointIn = (point, bounds, epsilon=POINT_TOLERANCE) => ['x','y','h'].every(axis=>point[axis]>=bounds.min[axis]-epsilon && point[axis]<=bounds.max[axis]+epsilon);
 export const distance = (a,b) => Math.hypot(a.x-b.x,a.y-b.y,a.h-b.h);
 export const pathLength = path => path.slice(1).reduce((sum,p,i)=>sum+distance(path[i],p),0);
 export function checkedCommand(value, context) {
@@ -32,12 +33,12 @@ export function checkedCommand(value, context) {
 // A declared portal plane is distinct from an art seam. Endpoint equality is
 // handled using the current source place, so stopping/retrying at a plane is quiet.
 export function crossedPortals(portals, from, to, floorId) {
-  const epsilon=1e-8, result=[];
+  const epsilon=POINT_TOLERANCE, result=[];
   for(const portal of portals) {
     if(portal.floorId!==floorId) continue;
     const signed=p=>(p.x-portal.point.x)*portal.normal.x+(p.y-portal.point.y)*portal.normal.y;
     const a=signed(from),b=signed(to),delta=b-a;
-    if(Math.abs(delta)<epsilon) continue;
+    if(delta===0) continue;
     const direction=delta>0?1:-1;
     if(direction===1 ? !(a<=epsilon && b>=-epsilon) : !(a>=-epsilon && b<=epsilon)) continue;
     const t=Math.min(1,Math.max(0,-a/delta));

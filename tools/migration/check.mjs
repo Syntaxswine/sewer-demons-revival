@@ -8,6 +8,8 @@ for (const file of ['package.json', ...['packages','tools/migration','tests'].fl
   if (file.endsWith('.json')) JSON.parse(readFileSync(file, 'utf8'));
 }
 execFileSync(process.execPath, ['tools/migration/inventory.mjs', '--check'], {stdio: 'inherit'});
+if (JSON.parse(readFileSync('source/hellmouth-selection.json','utf8')).productionGeometry)
+  execFileSync(process.execPath,['tools/migration/check-hellmouth.mjs'],{stdio:'inherit'});
 for (const file of filesIn('source/original/twine').filter(path => path.endsWith('provenance.json'))) {
   const manifest = JSON.parse(readFileSync(file, 'utf8'));
   for (const original of manifest.files) {

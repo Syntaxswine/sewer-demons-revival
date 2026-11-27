@@ -18,6 +18,8 @@ test('continuous passage crossing is ordered, aperture/floor constrained, and bo
   assert.equal(crossedPortals([portal],from,to,'other').length,0);
   assert.equal(crossedPortals([portal],{...from,y:6},{...to,y:6},'main').length,0);
   assert.equal(crossedPortals([portal],to,to,'main').length,0);
+  assert.equal(crossedPortals([portal],{...from,x:3+5e-8},{...to,x:3.01},'main').length,1); // Same tie window as restore regions.
+  assert.equal(crossedPortals([portal],{...from,x:3-5e-10},{...to,x:3+5e-10},'main').length,1); // Real tiny crossing is not discarded.
   assert.throws(()=>crossedPortals(Array.from({length:9},(_,i)=>({...portal,id:String(i)})),from,to,'main'),{code:'PASSAGE_CROSSING_BUDGET'});
 });
 test('primer reach uses a declared upper-body origin and inward standing volume',()=>{

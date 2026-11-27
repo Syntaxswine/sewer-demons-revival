@@ -61,6 +61,18 @@ console.log(run(process.execPath,['proof.mjs'],consumer).trim());
 copyFileSync(join(root,'tools/migration/installed-regressions.mjs'),join(consumer,'regressions.mjs'));
 try {console.log(run(process.execPath,['regressions.mjs'],consumer).trim());}
 finally {if(existsSync(join(consumer,'regression-report.json'))){mkdirSync(join(root,'source/evidence'),{recursive:true});copyFileSync(join(consumer,'regression-report.json'),join(root,'source/evidence/c3-regressions.json'));}}
+const hasHellmouth=JSON.parse(readFileSync(join(root,'source/hellmouth-selection.json'),'utf8')).productionGeometry!==null;
+if(hasHellmouth) {
+  copyFileSync(join(root,'tools/migration/hellmouth-scenario.mjs'),join(consumer,'hellmouth-scenario.mjs'));
+  copyFileSync(join(root,'tools/migration/installed-hellmouth.mjs'),join(consumer,'installed-hellmouth.mjs'));
+  console.log(run(process.execPath,['installed-hellmouth.mjs'],consumer).trim());
+  const report=JSON.parse(readFileSync(join(consumer,'hellmouth-report.json'),'utf8'));
+  report.archives={core:{sha256:hash(coreTar),bytes:readFileSync(coreTar).length},revival:{sha256:hash(ownTar),bytes:readFileSync(ownTar).length}};
+  mkdirSync(join(root,'source/evidence'),{recursive:true});
+  writeFileSync(join(root,'source/evidence/c4-flat-installed.json'),JSON.stringify(report,null,2)+'\n');
+  for(const [from,to] of [['hellmouth-snapshots.json','c4-flat-snapshots.json'],['hellmouth-scenario-save.json','c4-flat-save.json'],['hellmouth-commands.json','c4-flat-commands.json']])
+    copyFileSync(join(consumer,from),join(root,'source/evidence',to));
+}
 const proof = JSON.parse(readFileSync(join(consumer,'proof-report.json'),'utf8'));
 const evidence = {...proof,toolchain:{node:process.version,npm:npm(['--version'],root).trim()},archives:{core:{sha256:hash(coreTar),bytes:readFileSync(coreTar).length},revival:{sha256:hash(ownTar),bytes:readFileSync(ownTar).length}},
   regressions:JSON.parse(readFileSync(join(consumer,'regression-report.json'),'utf8')),
