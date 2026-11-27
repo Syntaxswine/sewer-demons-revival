@@ -38,7 +38,8 @@
         11,
         12,
         13,
-        14
+        14,
+        15
       ],
       "extras": {
         "authoringOriginXYH": [
@@ -100,6 +101,10 @@
     {
       "name": "a2-rear-endpoint-landing.5",
       "mesh": 12
+    },
+    {
+      "name": "a2-gullet-clearance-shell",
+      "mesh": 13
     }
   ],
   "meshes": [
@@ -282,6 +287,20 @@
           },
           "indices": 51,
           "material": 2
+        }
+      ]
+    },
+    {
+      "name": "a2-gullet-clearance-shell",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 52,
+            "NORMAL": 53,
+            "TEXCOORD_0": 54
+          },
+          "indices": 55,
+          "material": 6
         }
       ]
     }
@@ -728,6 +747,40 @@
       "componentType": 5125,
       "count": 6,
       "type": "SCALAR"
+    },
+    {
+      "bufferView": 52,
+      "componentType": 5126,
+      "count": 171,
+      "type": "VEC3",
+      "min": [
+        -1.649999976158142,
+        0.3499999940395355,
+        12.399999618530273
+      ],
+      "max": [
+        1.649999976158142,
+        3.979374885559082,
+        14.399999618530273
+      ]
+    },
+    {
+      "bufferView": 53,
+      "componentType": 5126,
+      "count": 171,
+      "type": "VEC3"
+    },
+    {
+      "bufferView": 54,
+      "componentType": 5126,
+      "count": 171,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 55,
+      "componentType": 5125,
+      "count": 864,
+      "type": "SCALAR"
     }
   ],
   "bufferViews": [
@@ -1042,12 +1095,36 @@
       "byteOffset": 1952,
       "byteLength": 24,
       "target": 34963
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 1976,
+      "byteLength": 2052,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4028,
+      "byteLength": 2052,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 6080,
+      "byteLength": 1368,
+      "target": 34962
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7448,
+      "byteLength": 3456,
+      "target": 34963
     }
   ],
   "buffers": [
     {
       "uri": "hellmouth-a2-correction.bin",
-      "byteLength": 1976
+      "byteLength": 10904
     }
   ],
   "materials": [
