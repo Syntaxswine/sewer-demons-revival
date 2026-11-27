@@ -1,0 +1,44 @@
+:: TheDrumStore [upper]
+<<corrupt "torso" "filth" 2>>
+A side chamber stacked with steel drums, most split and slumped, their contents
+long since wept across the floor in stains that have eaten the concrete down to
+bare rebar. The air in here is different the instant you cross the threshold —
+heavier, sweetish, with a chemical edge that sits on the tongue like the smell of a
+hospital gone wrong. Your eyes water. At the back of your sinuses, something faintly
+begins to itch, and to change.
+
+The drums go back further than your light: rank on rank of them into the dark, some
+upright and bulging, some folded flat where their seams let go, all of them bleeding
+into a single shared slick that has found the low corner of the floor and made a
+black pond there. The stencils have rotted to a few legible letters — a partial word,
+a hazard diamond bleached to a ghost, a lot-number — enough to know none of this was
+ever meant to be down here, that someone tipped it down a manhole one quiet night
+rather than pay to have it taken away honest, and that to breathe it is a slow
+mistake.
+
+You should not stay. You know you should not stay; the room itself is telling you, in
+the only language it has, that everything it touches it keeps. But the slick on the
+floor catches your lamp in oily rainbows, almost pretty, and the longer you stand the
+less your eyes water, which is not the room growing kinder. It is you growing used to
+it.
+
+<<if not $tarmanDealt>>
+Among the split drums something shifts that you took for another stain: a man who came down for the
+drums and stayed too long breathing them, gone slick and black-streaked, more of the leaked chemistry
+now than of himself. He has been stripping the dead who fell here, and he has their coin, and he will
+deal.
+<<linkreplace "Take the dead men's coin off the Tarman — your skin for their purse">><<nobr>><<set $tarmanDealt to true>><<set _c to random(14, 22)>><<run setup.gainCoins(_c)>>
+He pours it into your hands, warm from him, more than you have held down here — and as you lean in to
+take it the fumes come with it, into your eyes and your sinuses and the soft wet back of your throat,
+and something there that was holding out stops holding out. //Spends the same up there as down,// he
+says, sinking back among his drums, //if you get up there. I had a purse like that once.//
+//(+<<= _c>> coins)//
+<</nobr>><<corrupt "head" "filth" 22>><</linkreplace>>
+<<else>>
+The Tarman has gone back to being mostly tar, settled among the drums he is becoming a part of; he
+gave you the coin, and what's left of him has nothing else you would carry out.
+<</if>>
+
+<<link "Out, before you breathe more">><<goto "TheFatberg">><</link>>
+
+

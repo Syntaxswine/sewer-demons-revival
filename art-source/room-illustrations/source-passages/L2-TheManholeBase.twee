@@ -1,0 +1,39 @@
+:: TheManholeBase [upper]
+A manhole shaft climbs the far wall — a narrow brick chimney barely wider than your
+shoulders, rungs intact, and at the top of it, small and round and impossibly far,
+daylight. Real daylight, the grey of an overcast afternoon, so close your chest aches
+with it. You can smell it: cut grass, wet tarmac, rain on warm pavement, the whole
+ordinary world breathing down the shaft at you through a coin of sky.
+
+You climb. The rungs are sound, rust-furred but sound, and the daylight grows as you
+go — not much, the disc never gets large, but it gets near, near enough at the top
+that you could fit your eye to the gap at the cover's rim and watch a cloud go by. You
+get a hand to the cover and push, and push, and it does not move: tarred shut from
+above, or parked under three tons of something, or simply never meant to open for the
+likes of what comes up out of here.
+
+You climb back down, slower than you went up, the daylight shrinking to a coin again
+above you, and at the bottom you stand a moment in the dark with your face still
+turned up at it. The light watches you do it, and says nothing. It has watched a great
+many people do exactly this, you suspect, and it has never once let any of them
+through.
+
+<<if not $voiceHeard>>
+You are about to give it up when a sound stops you: a voice, on the world-side of the cover,
+close as a confessional — someone who works the surface, who heard you push.
+<<linkreplace "Put your mouth to the seam and call up through the cover">><<nobr>><<set $voiceHeard to true>>
+//Don't,// the voice says, before you can ask. //Don't push it. We tar them shut from up here on
+purpose — every cover on the network, since we worked out what comes up if we don't.// A pause; the
+scrape of someone not quite leaving. //We know what's down there. We've always known. We just decided
+it was cheaper to seal it in than to go down after it. You understand? Nobody's coming. There was
+never going to be anyone coming. That's the budget.// And the feet move off, unhurried, a person
+walking away from a drain.
+<</nobr>><<corrupt "head" "filth" 4>><</linkreplace>>
+<<else>>
+You put your ear to the seam again, but there is no one now — only the wind across the cover, or a
+voice so like the wind you can no longer be sure you aren't asking it to be there.
+<</if>>
+
+<<link "Back to the screening hall">><<goto "TheScreeningHall">><</link>>
+
+

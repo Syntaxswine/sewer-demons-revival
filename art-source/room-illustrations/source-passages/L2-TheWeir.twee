@@ -1,0 +1,43 @@
+:: TheWeir [upper]
+The main drops over a low concrete weir into a stilling basin, and the sound reaches
+you before the room does — a flat, ceaseless, throat-clearing roar, the noise of a
+great deal of bad water falling a short way forever. The water that goes over it is
+the colour of a bad bruise, foaming yellow-white where it breaks, and the foam does
+not pop the way honest foam pops; it heaps, and slides, and sails the basin in slow
+yellow rafts that go round and round and never reach a shore.
+
+Closer, the weir is a tidy thing in all this rot — poured straight, its crest still
+true, a painted scale-board bolted to the wall beside it where someone once read the
+flow off in honest feet and inches. The paint is gone to a few flaked numerals now,
+but the board is still there, still doing its mute job, gauging a grade nobody up top
+will ever come down to act on. The spray off the falling water hangs in your light as
+a fine sour mist, and settles on your skin, and does not wash off so much as soak in.
+
+Beyond the basin the pipe climbs — you can feel the air pulling that way, up toward a
+cold that isn't hell's cold, a draught with the faintest thread of the real world in
+it. The risers are up there. So is whatever the black valve is holding back, and the
+nearer you stand to the climb, the more clearly you understand that the one bars the
+other.
+
+<<if not $gaugerTalked>>
+A man in the rotted remains of a works jacket leans on the weir-rail, watching the foam break with
+the unbothered air of someone exactly where his job is.
+<<linkreplace "Ask him how long he's worked the weir">><<nobr>><<set $gaugerTalked to true>>
+//Foam's gone yellow again — that's the line off, up past the third manhole, and nobody coming to
+bleed it but me.// He says it the way a man says it's going to rain. //I mind the weir, the grade,
+the seized valve yonder they sent me down for. Honest works job. You get used to the smell faster than
+you'd credit — a week, maybe. After that it's just the air.// He nods at nothing in particular. //And
+that's when you've gone, friend. Not the day you came down. The day the stink quit reaching you. I'd
+say clock off, were I you. Only I never worked out how, and I held the keys.//
+<</nobr>><</linkreplace>>
+<<else>>
+He's watching the foam again, reading the grade, on a shift he can't get off; he nods, once, the way
+you nod at a man on the same job, and says no more.
+<</if>>
+
+<<link "Toward the risers — but the black valve bars the way">><<goto "TheBlackValve">><</link>>
+<<link "A valve-house, off the basin">><<goto "TheValvePuzzle">><</link>>
+<<link "A side sluice, half-choked">><<goto "TheSluice">><</link>>
+<<link "Back to the confluence">><<goto "Confluence">><</link>>
+
+
