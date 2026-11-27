@@ -102,7 +102,7 @@ walking guards and mid-route reload/resume. The first headless workflow is
 complete. A renderer/input workflow follows these gates.
 
 The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
-contains thirty selected ImageGen views across L1, L2 and L5. Each picture has its
+contains thirty-four selected ImageGen views across L1, L2 and L5. Each picture has its
 original description, full-resolution file, prompt and retained revisions.
 Portable HTML/ZIP review packs are exported under `output/art-review/`; the
 Artist continues through the nine-level queue. The
@@ -122,6 +122,8 @@ StreetStair, completing illustration coverage for all 22 L1 canonical entries,
 including shared-location views. The Artist continues with L2.
 [Batch eight](docs/reviews/2026-11-27-a3-batch-008.md) begins L2 with the
 blocked Risers, descending Siphon, flooded BlackValve and dry PumpRoom.
+[Batch nine](docs/reviews/2026-11-27-a3-batch-009.md) adds GritTrap,
+LostConduit, ValvePuzzle and the conditional unoccupied view of StallRow.
 
 ## Sources
 

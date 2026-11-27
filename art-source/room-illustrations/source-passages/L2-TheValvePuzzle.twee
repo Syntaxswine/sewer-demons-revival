@@ -1,0 +1,35 @@
+:: TheValvePuzzle [upper]
+The valve-house is a closet of seized iron, no wider than a coffin stood on end: a
+great wheel-valve furred orange with rust dominates the cramped dark, and around it
+the walls bristle with pipework, every run of it sweating, every joint of it weeping
+a slow rust-tea down into a drain you cannot see but can hear.
+
+When your light steadies you find the wheel is ringed by a maze of smaller cocks and
+bleeds, a dozen of them, each labelled on a little brass plate in a copperplate hand
+the damp has half-erased — OPEN FIRST, and an arrow; CAUTION; a sequence of numbers
+gone to green verdigris. Someone laid this out to be read by a calm man with time and
+a manual, and you are neither, and the man who was is long gone wherever the works men
+go.
+
+Turning the wheel cold would shear the spindle, you can see that much — it
+has to be done in order: bleed the pressure here, crack that cock, let the line sigh
+itself empty, then the wheel will turn. The house waits for you to get it right or to
+get it wrong, with the patience of iron, which has nothing else to do.
+
+<<if $valveClosed>>
+The wheel is shut. Somewhere downstream, you can hear the black gallery draining
+away into wherever such things go to wait.
+<<else>>
+<<linkreplace "Work the bleeds in order, then turn the wheel">>
+<<set $valveClosed to true>>
+The line sighs, shudders, and goes slack. Downstream, with a sound like a long
+slow swallow, the black gallery begins to drain. You have made the way up passable
+without paying for it in skin.
+<</linkreplace>>
+<</if>>
+
+<<link "Back to the weir">><<goto "TheWeir">><</link>>
+
+
+/* ---------- SNARES (bad ends) ---------- */
+

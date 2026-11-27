@@ -1,0 +1,40 @@
+:: TheLostConduit [upper]
+A conduit the flow abandoned — silted and dry-ish, the current long since rerouted
+somewhere upstream so that this run is left as a dead backwater, a pocket where things
+wash in on the rare high water and never wash back out. The air is still and dusty and
+oddly peaceful, the loudest thing in it the small grit-fall of silt settling that your
+footsteps disturb.
+
+The longer you stand the more the silt gives up its catch: shapes humped under the grey
+that the dim light slowly sorts into objects, the slow tide-line of everything the mains
+ever lost reaching this far and stopping. Half-buried in it — a maintenance kit, a coil
+of something, and the patient bones of a previous optimist, arranged just so where they
+came to rest. Worth a look, if your nerve holds.
+
+<<if $conduitLooted>>
+You've stripped it of anything that spends. The bones you leave where they lie.
+<<else>>
+Half-buried in the grey silt is coin, among a maintenance kit and a coil of something
+and the patient bones of a previous optimist — worth a search, if your nerve holds the
+trip back for it.
+<</if>>
+
+<<if not $optimistTalked>>
+One set of the bones is fresher than the rest — propped against the conduit wall as if it sat down to
+wait — and it is, you realize, still talking, cheerful, as your light finds it.
+<<linkreplace "Hear out the cheerful one">><<nobr>><<set $optimistTalked to true>>
+//Don't mind the bones,// it says, grinning, silt in the grin. //Previous fella. No head for the work,
+not like us. Me, I'm just topping off — found a dry run that cuts the whole berg out, straight up, no
+grease, no toll. Show you, even, soon as I've grabbed that last coil. Been meaning to. It's right
+there.// It does not move toward it. It has not, you suspect, moved toward anything in a very long
+time. //In and out, that's me. Always just leaving.//
+<</nobr>><</linkreplace>>
+<<else>>
+It's still going to grab that last coil any minute, the same grin, the same silt in it. The shortcut's
+still right there. It still doesn't move.
+<</if>>
+
+<<link "Back to the rat-run">><<goto "TheRatRun">><</link>>
+<<link "Toward the grit chamber">><<goto "GritChamber">><</link>>
+
+

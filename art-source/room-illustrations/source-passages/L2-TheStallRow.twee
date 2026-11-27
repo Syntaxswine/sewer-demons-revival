@@ -1,0 +1,67 @@
+:: TheStallRow [upper]
+The north pipe opens onto something that does not belong in a sewer: a row of
+lavatory stalls, white once, doors hanging, the porcelain inside crazed and brown.
+A maintenance crew must have used them, a lifetime ago. Most doors stand open on
+empty filth.
+
+Two are not like the rest. One, at the very end, is shut, and a slow tongue of black
+water spreads from under it. And one, partway along the row, has an eerie pink glow
+coming from inside it — steady, sourceless, the exact wrong colour for anywhere down here.
+
+The pink light pulls at you the way a lit window pulls at someone out in the cold. You could
+go down the row and look inside.
+<<linkreplace "Go to the pink-lit stall and look inside">>
+<<set _freeStall to (random(1, 100) lte 20)>>
+<<if not _freeStall>>
+Up close, the stall's door is pushed-to, not hanging open like the others, and the glow leaks
+around its edges in a thin warm seam — and there are feet under it, and the small private unhurried
+sounds of something using a latrine for its purpose. It's occupied. You are not the kind of fool who
+hauls open a glowing door in hell; the deep, it seems, queues for the privy like anything else. You
+could come back when it's free.
+<<elseif $magicKnown>>
+Up close, the stall stands open and empty, and the glow is rising straight up out of the toilet hole,
+warm and pink and steady, lighting a roll of paper on the bent wire arm. You carry the Word already;
+you know what that light is now. You tear off a few sheets for their honest first purpose, and the
+printed script lies dead under your hand, just paper, a joke the deep has stopped telling you.
+<<elseif setup.canReadGrimoire()>>
+Up close, the stall stands open and empty, and the glow is rising straight up out of the toilet hole —
+and lit by it, on the bent wire arm, a roll of toilet paper, and the paper is //printed//. Not a
+pattern. Writing — the same close wet not-language the deep cuts into its gates, and the pink light
+comes up //through// the script from the hole below, lighting it like something is reading along under
+the floor. A foot of scripture a sheet, hung in a privy at the end of the world, set exactly where a
+frightened animal would sit alone with nothing to do but read. You know this light, now; you know what
+it lights.
+
+<<linkreplace "Sit, and read the roll — one sheet, then the next">><<nobr>>
+<<run setup.learnMagic("grimoire")>>
+You sit, because that is what the stall is for and what the roll is for, and you read — a
+sheet, and the next, and the next — and reading it is mouthing it, and mouthing it is
+//speaking// it, and somewhere between one square of scripture and the next the words stop
+being on the paper and start being in you. The deep printed its book on the thing it knew a
+captive would pick up in an idle, undefended moment, and you have picked it up, and now the
+well is open behind your eyes, cold and full. You can speak the deep's tongue. You will pay
+for every sentence of it — but you can speak it. You pocket the rest of the roll. You may, you
+think, want to read ahead.
+//(you have learned the Word — Mana now shows in your kit; in a fight, the Cast action calls it)//
+<</nobr>><</linkreplace>>
+<<else>>
+Up close, the stall stands open and empty, and the glow is rising straight up out of the toilet hole,
+lighting a roll of paper on the bent wire arm. The light unsettles you — a toilet should not shine,
+least of all that colour — and the paper looks printed with something, a fault in the manufacture
+you'd guess, ink bled through the pulp. But a glowing hole in a hell-privy is exactly the kind of
+thing a person learns, very fast, not to investigate; you take what you need from the lit roll,
+keeping your eyes up, and back out. //(There is more to that pink light than you'll see on your own —
+a sharper eye, or a word from someone who knows what the glow means, might change that.)//
+<</if>>
+<</linkreplace>>
+
+The shut stall at the end you keep well clear of. Every privy is a place where a person is alone and
+undefended, and the old demons knew it best — the lurker of the latrine, the thing that takes you with
+your guard and your trousers both down. Whatever waits behind that shut door has waited longer than
+the sewer is old, for exactly one curious, solitary fool; to open it would, near as you can tell, be
+the last thing you ever did.
+<<link "Open the shut stall anyway — and meet what's been waiting">><<goto "EndingTakenStall">><</link>>
+
+<<link "Leave the stalls. Quickly.">><<goto "GritChamberCleared">><</link>>
+
+
