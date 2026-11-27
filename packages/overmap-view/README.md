@@ -67,7 +67,12 @@ retains the decision of whether to mark it visited in the same snapshot.
 
 The top-level `routes` contain only discovered directed routes with both
 endpoints discovered. Each has `routeId`, `fromPlaceId`, `toPlaceId`,
-`fromLevelId`, `toLevelId`, `kind`, `status`, `reason` and `canRequestTravel`.
+`fromLevelId`, `toLevelId`, `kind`, `label`, `status`, `reason` and `canRequestTravel`.
+`label` is `To <discovered destination label>`, using the same safe host-provided
+place lookup/fallback as the destination node. This applies to generated Revival
+corridors too: it never borrows a source choice label or parses an internal ID
+into player text. Hidden endpoints produce no route or label. Label changes
+remain quiet presentation changes at the same host revision.
 Cross-level links appear in each endpoint level's `routeIds`; no reverse link
 is invented. There are no frontier placeholders without a separate approved
 host projection. Missing availability means `unknown`, never `open`. Hidden
@@ -107,7 +112,10 @@ node --test tests/overmap-view/*.test.mjs
 git diff --check
 ```
 
-The semantic fixture is clearly labeled UI-only test data. It demonstrates the
-consumer boundary, not source parity, valid production maps, a viable campaign,
-installed Nautilus integration or measured performance. See the
-[U1 review packet](../../docs/ui/u1-review.md) for concrete validation/provenance.
+The semantic fixture is clearly labeled UI-only test data. Fixed C1 and accepted
+C2 generated artifacts also exercise the boundary. The
+[C2 review packet](../../docs/ui/u1-c2-review.md) records the current **71 passing
+tests**, exact provenance and live two-place host reproduction; the
+[initial U1 packet](../../docs/ui/u1-review.md) retains the C1 reference proof.
+Contract fixtures do not certify complete source parity, a playable nine-level
+campaign, installed Nautilus integration or measured performance.

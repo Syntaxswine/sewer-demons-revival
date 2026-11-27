@@ -41,7 +41,10 @@ existing coordination documents and need not be imported again. The existing
 root `npm test` script at C1 does not include the UI lane; its owner should add
 `tests/overmap-view/*.test.mjs` when integrating. Direct Node checks work now.
 
-## Validation on 2026-11-26
+## Initial U1 validation on 2026-11-26
+
+This records the original C1 proof. The later [C2 packet](u1-c2-review.md)
+binds the accepted procedural artifact and records the current 71-test suite.
 
 Node `v24.15.0`: **63 tests passed, 0 failed, 0 skipped**. Focused checks cover:
 
@@ -126,6 +129,6 @@ its own supported Node/browser matrix; the concrete checks above used Node 24.
 
 The current labels lookup is presentation-only and avoids imposing a new field
 on the shared manifest. Artist-approved material/palette refinements can enter
-the later skin assignment. A future fixed C2 artifact can be bound without changing
-story/generation authority in UI. All commands were short-lived; no preview
+the later skin assignment. The fixed [C2 artifact is now bound](u1-c2-review.md)
+without changing story/generation authority in UI. All commands were short-lived; no preview
 server, watcher or retained background helper was started.

@@ -1,0 +1,109 @@
+{
+  "fixtureVersion": 1,
+  "provenance": {
+    "kind": "Accepted C2 generated artifact; executable host proof limited to its two-place profile",
+    "producerCommit": "03e2d5f7f0b26da610ee650ef69328b4a4aa59b7",
+    "sourceHashes": {
+      "package.json": "505ce8b5fec9c1f4a45cc9c93263d32ab19280683c895a50a6c5368a92fd979e",
+      "source/catalogue.json": "c0b152abf7c14eb9a65d48301b86dcd3be1cee1a24b312ef0a5ff0e070120015",
+      "source/generation-policy.json": "8173ec56503e201db91902360a4889ae203e4238e1843ca1c2031ce725ab8b56",
+      "packages/campaign/index.mjs": "ab3354d4bde5842badead61943a3066f84a777ec70138d4c3d5cf69356727e83",
+      "packages/campaign/data.mjs": "844abc72a07ed6c4e171e6fbac2dab53f80ae0f67784f5e953515dd9e220cd37",
+      "packages/campaign/generation.mjs": "470bc8b541491074da8a4c0c162be5254ec7131dba2e12b8ede690ea1b993407",
+      "packages/campaign/feasibility.mjs": "198ef8b3e857b6944eceefbf95a9d6a1afefad01a888f267b0b72d855c54d8d2",
+      "packages/campaign/predicates.mjs": "9078f951b33795cb7e533349f92499f22d3f8cd258ca9c06765a45327f4b2304",
+      "packages/story/index.mjs": "6d23d5f0b68e8d9a688018601d2d30080a8af3bd0367c40a7ab99d1734e645b2",
+      "packages/story/first-slice.mjs": "4a01c53cf4bc2803870653e0b9d7f82755fb6cdd09a7a7c3a56271f4f8cefc67",
+      "source/evidence/c2-world.json": "f194a4cd336407339d021b5fc1c1a6087096c9c6cfaf7a724cb9b0d280dfbdcc",
+      "source/evidence/c2-connectors.json": "da819727ee8532b773d808bfed3d3e83891efe59d9bdcc19892ef1861a230d2b"
+    },
+    "producer": "generateCampaign",
+    "seed": "sewer-0",
+    "worldFile": "c2-world.json",
+    "connectorsFile": "c2-connectors.json",
+    "worldFileSha256": "f194a4cd336407339d021b5fc1c1a6087096c9c6cfaf7a724cb9b0d280dfbdcc",
+    "connectorsFileSha256": "da819727ee8532b773d808bfed3d3e83891efe59d9bdcc19892ef1861a230d2b",
+    "placeLabels": "UI test presentation of discovered endpoints; no source choice labels"
+  },
+  "initialSnapshot": {
+    "currentPlaceId": "place:Hellmouth",
+    "discoveredPlaceIds": [
+      "place:Hellmouth",
+      "place:TheArrivals"
+    ],
+    "discoveredRouteIds": [
+      "route:Hellmouth:exit:2"
+    ],
+    "routeStates": [
+      {
+        "routeId": "route:Hellmouth:exit:2",
+        "status": "open"
+      }
+    ],
+    "runId": "ui-c2-bridge-run",
+    "stateRevision": 0,
+    "visitedPlaceIds": [
+      "place:Hellmouth"
+    ],
+    "worldId": "world:4e8980d7b43b60c9dec1eccb235fbcaa940d96f91cb203e8d08bae3d0e85af3d"
+  },
+  "afterTravelSnapshot": {
+    "currentPlaceId": "place:TheArrivals",
+    "discoveredPlaceIds": [
+      "place:Hellmouth",
+      "place:TheArrivals"
+    ],
+    "discoveredRouteIds": [
+      "route:Hellmouth:exit:2",
+      "route:TheArrivals:exit:0",
+      "route:TheArrivals:exit:2"
+    ],
+    "routeStates": [
+      {
+        "routeId": "route:Hellmouth:exit:2",
+        "status": "open"
+      },
+      {
+        "routeId": "route:TheArrivals:exit:0",
+        "status": "open"
+      },
+      {
+        "reason": "Choose the first departure.",
+        "routeId": "route:TheArrivals:exit:2",
+        "status": "blocked"
+      }
+    ],
+    "runId": "ui-c2-bridge-run",
+    "stateRevision": 1,
+    "visitedPlaceIds": [
+      "place:Hellmouth",
+      "place:TheArrivals"
+    ],
+    "worldId": "world:4e8980d7b43b60c9dec1eccb235fbcaa940d96f91cb203e8d08bae3d0e85af3d"
+  },
+  "placeLabels": {
+    "place:Hellmouth": "The Hellmouth",
+    "place:TheArrivals": "Arrivals"
+  },
+  "travelIntent": {
+    "kind": "travel",
+    "commandId": "ui-c2-arrivals",
+    "runId": "ui-c2-bridge-run",
+    "worldId": "world:4e8980d7b43b60c9dec1eccb235fbcaa940d96f91cb203e8d08bae3d0e85af3d",
+    "stateRevision": 0,
+    "routeId": "route:Hellmouth:exit:2",
+    "fromPlaceId": "place:Hellmouth"
+  },
+  "hostEvidence": {
+    "committedRevision": 1,
+    "inspectionAndIntentQuiet": true,
+    "retryQuiet": true,
+    "staleCode": "STALE_COMMAND",
+    "invalidLoadCode": "INVALID_JSON",
+    "exactWorldAndStateRestoration": true,
+    "failedNewRunCode": "GENERATION_BUDGET",
+    "failedNewRunPreservesSave": true,
+    "explicitNewRunContextAdoption": true,
+    "oldRunIntentCode": "COMMAND_WORLD"
+  }
+}

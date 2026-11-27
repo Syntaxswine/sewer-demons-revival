@@ -98,7 +98,7 @@ test('preserves directed physical and cross-level story routes without inventing
   assert.equal(route(view, 'test-return').canRequestTravel, false);
   assert.deepEqual(route(view, 'test-transfer'), {
     routeId: 'test-transfer', fromPlaceId: 'test-place-5', toPlaceId: 'test-place-9',
-    fromLevelId: 'L5', toLevelId: 'L9', kind: 'story', status: 'unknown',
+    fromLevelId: 'L5', toLevelId: 'L9', kind: 'story', label: 'To Unvisited place', status: 'unknown',
     reason: 'You cannot tell where this leads.', canRequestTravel: false,
   });
   assert.ok(level(view, 'L9').routeIds.includes('test-transfer'));
