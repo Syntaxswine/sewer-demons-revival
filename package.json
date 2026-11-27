@@ -4,20 +4,22 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./hellmouth": {"types":"./packages/hellmouth/index.d.mts","import":"./packages/hellmouth/index.mjs"},
     "./campaign": {"types": "./packages/campaign/index.d.ts", "import": "./packages/campaign/index.mjs"},
     "./story": "./packages/story/index.mjs",
     "./campaign/nautilus": "./packages/campaign/nautilus-binding.mjs",
     "./overmap-view": {"types": "./packages/overmap-view/index.d.mts", "import": "./packages/overmap-view/index.mjs"}
   },
-  "files": ["packages/campaign/**", "packages/story/**", "packages/overmap-view/**", "source/catalogue.json", "source/generation-policy.json", "source/nautilus-selection.json", "source/adaptations.json", "source/NOTICE.md"],
+  "files": ["packages/hellmouth/**", "packages/campaign/**", "packages/story/**", "packages/overmap-view/**", "source/catalogue.json", "source/generation-policy.json", "source/nautilus-selection.json", "source/hellmouth-selection.json", "source/adaptations.json", "source/NOTICE.md"],
   "peerDependencies": {"@nautilus-engine/core": "0.10.0"},
   "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}},
   "engines": {"node": ">=22"},
   "scripts": {
     "check": "node tools/migration/check.mjs",
-    "test": "node --test tests/campaign/*.test.mjs tests/story/*.test.mjs tests/overmap-view/*.test.mjs",
+    "test": "node --test tests/campaign/*.test.mjs tests/story/*.test.mjs tests/overmap-view/*.test.mjs tests/hellmouth/*.test.mjs",
     "inventory": "node tools/migration/inventory.mjs",
     "report:generation": "node tools/migration/generation-report.mjs",
-    "test:installed": "node tools/migration/prove-installed.mjs"
+    "test:installed": "node tools/migration/prove-installed.mjs",
+    "test:hellmouth-kernel": "node --test tests/hellmouth/runtime-cases.mjs"
   }
 }
