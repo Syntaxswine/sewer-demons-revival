@@ -5,7 +5,7 @@ import {generateCampaign,routeIdFor} from '../campaign/index.mjs';
 import {createStoryHost,HELLMOUTH_STORY_PROFILE} from '../story/index.mjs';
 import {copy,digest,freeze,requireThat} from '../campaign/data.mjs';
 import selection from '../../source/nautilus-selection.json' with {type:'json'};
-import {NATIVE_PROFILE,BODY_PROFILE,MAX_SAVE_BYTES,MAX_RECEIPTS,fields,checkedCommand,crossedPortals,canReachAnchor,pathLength,distance} from './protocol.mjs';
+import {NATIVE_PROFILE,BODY_PROFILE,MAX_SAVE_BYTES,MAX_RECEIPTS,fields,checkedCommand,crossedPortals,canReachAnchor,pathLength,distance,pointIn} from './protocol.mjs';
 import {describePlace,unsupportedActions} from './presentation.mjs';
 const consumer={id:'revival-hellmouth-walk',contractVersion:1,
   schemas:[{id:'nautilus-extended-world',versions:[1]},{id:'nautilus-standard-interactions',versions:[1]}],
@@ -19,6 +19,9 @@ export function bindHellmouthDefinition(definition) {
   const fixed=freeze(copy(definition)), fixedWorld=openWorld(fixed.world);
   assertWorldCompatible(fixedWorld,consumer);
   const fixedInteractions=createInteractionState({worldId:fixedWorld.id,stairs:fixed.stairRoutes});
+  const fixedDefinitionDigest=digest(fixed),fixedWorldDigest=digest(fixedWorld);
+  const {revision:unusedRevision,...fixedStaticInteractions}=fixedInteractions;
+  const fixedInteractionDigest=digest(fixedStaticInteractions);
   const initialActor=createInteractionActor({id:'hellmouth-player',position:fixed.spawn.position,floorId:fixed.spawn.floorId,
     heightM:BODY_PROFILE.heightM,radiusM:BODY_PROFILE.radiusM,speedMps:BODY_PROFILE.speedMps});
   const bindingDigest=digest({definition:fixed,engineIdentity:selection.archiveSHA256});
@@ -28,8 +31,7 @@ export function bindHellmouthDefinition(definition) {
     fields(input,['world','interactions','actor'],'SCENE_FIELDS');
     const scene={world:openWorld(input.world),interactions:openInteractionState(input.interactions),actor:openInteractionActor(input.actor)};
     const {revision,...staticInteractions}=scene.interactions;
-    const {revision:initialRevision,...requiredInteractions}=fixedInteractions;
-    requireThat(digest(scene.world)===digest(fixedWorld) && digest(staticInteractions)===digest(requiredInteractions),'GEOMETRY_IDENTITY');
+    requireThat(digest(scene.world)===fixedWorldDigest && digest(staticInteractions)===fixedInteractionDigest,'GEOMETRY_IDENTITY');
     const {actor}=scene;
     requireThat(actor.id===initialActor.id && actor.heightM===BODY_PROFILE.heightM && actor.radiusM===BODY_PROFILE.radiusM && actor.speedMps===BODY_PROFILE.speedMps,'BODY_IDENTITY');
     const queries=queriesFor(scene);
@@ -55,6 +57,7 @@ export function bindHellmouthDefinition(definition) {
   queriesFor({world:fixedWorld,actor:initialActor}).validateBindings(fixedInteractions);
   checkedScene({world:fixedWorld,interactions:fixedInteractions,actor:initialActor});
   function matchingPlace(actor, placeId) {
+    if(fixed.regions) return fixed.regions.some(region=>region.placeId===placeId&&region.floorIds.includes(actor.floorId)&&region.bounds.some(bounds=>pointIn(actor.position,bounds)));
     // Half-spaces come from the accepted source boundaries, never the jaw seam.
     // At the exact shared plane either adjacent passage may own the feet.
     if(actor.floorId!==fixed.spawn.floorId || actor.traversal) return placeId==='place:TheThroat';
@@ -68,7 +71,7 @@ export function bindHellmouthDefinition(definition) {
     requireThat(Buffer.byteLength(JSON.stringify(value) || '')<=MAX_SAVE_BYTES,'SAVE_BUDGET');
     fields(value,['kind','schemaVersion','profile','engineIdentity','bindingDigest','definition','stateRevision','receipts','scene','storySave'],'SAVE_VERSION');
     requireThat(value.kind==='revival-hellmouth-native-save' && value.schemaVersion===1 && value.profile===NATIVE_PROFILE && value.engineIdentity===selection.archiveSHA256 && value.bindingDigest===bindingDigest,'SAVE_VERSION');
-    requireThat(digest(value.definition)===digest(fixed),'GEOMETRY_IDENTITY');
+    requireThat(digest(value.definition)===fixedDefinitionDigest,'GEOMETRY_IDENTITY');
     requireThat(Number.isSafeInteger(value.stateRevision) && value.stateRevision>=0 && Array.isArray(value.receipts) && value.receipts.length===value.stateRevision && value.receipts.length<=MAX_RECEIPTS,'RECEIPT_DATA');
     const story=storyHost(value.storySave), context=contextFor(story), ids=new Set();
     for(const [i,receipt] of value.receipts.entries()) {
@@ -98,6 +101,8 @@ export function bindHellmouthDefinition(definition) {
       actions.unshift({actionId:anchor.actionId,label:'Trace the script with your finger',status:reason?'blocked':'available',reason});
     }
     if(currentPlaceId==='place:TheThroat') {
+      for(const stair of fixed.unavailableStairs||[]) if(stair.floorIds.includes(actor.floorId))
+        actions.unshift({actionId:`stairs:${stair.id}`,label:stair.label,status:'unsupported',reason:stair.reason});
       for(const stairs of interactions.stairs) if([stairs.from.floorId,stairs.to.floorId].includes(actor.floorId)) {
         const preview=previewInteraction(interactions,actor,{targetId:stairs.id},queriesFor(retained.scene));
         actions.unshift({actionId:`stairs:${stairs.id}`,label:stairs.label,status:preview.ok?'available':'blocked',reason:preview.ok?null:'Move to the clear stair landing.'});
@@ -165,6 +170,7 @@ export function bindHellmouthDefinition(definition) {
               requireThat(learned.ok,learned.code || 'STORY_REFUSED'); events.push(...learned.events);
             } else if(actionId.startsWith('stairs:')) {
               requireThat(story.snapshot().currentPlaceId==='place:TheThroat','STAIR_PASSAGE');
+              requireThat(!(fixed.unavailableStairs||[]).some(stair=>`stairs:${stair.id}`===actionId),'STAIRS_UNAVAILABLE');
               const preview=previewInteraction(scene.interactions,scene.actor,{targetId:actionId.slice(7)},queries);
               requireThat(preview.ok,preview.code || 'STAIR_UNAVAILABLE');
               result=applyInteraction(scene.interactions,scene.actor,preview.command,queries);

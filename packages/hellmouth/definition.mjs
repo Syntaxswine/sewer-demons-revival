@@ -1,0 +1,13 @@
+import {readFileSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import selection from '../../source/hellmouth-selection.json' with {type:'json'};
+import {digest,freeze,requireThat} from '../campaign/data.mjs';
+import {compileSidecar} from './sidecar.mjs';
+const selected=selection.productionGeometry;
+requireThat(selected?.acceptance==='Architect accepted early flat authoring only','UNSELECTED_HELLMOUTH_GEOMETRY');
+const bytes=readFileSync(new URL('../../assets/rooms/hellmouth/traversal-v1.json',import.meta.url));
+requireThat(bytes.length===selected.sidecar.bytes&&createHash('sha256').update(bytes).digest('hex')===selected.sidecar.sha256,'SIDECAR_BYTE_IDENTITY');
+const definition=compileSidecar(JSON.parse(bytes),{sourceCommit:selected.commit,sidecarSHA256:selected.sidecar.sha256});
+requireThat(digest(definition)===selected.definitionDigest,'DEFINITION_IDENTITY');
+export const hellmouthDefinition=definition;
+export const hellmouthSelection=freeze(selection);
