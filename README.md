@@ -91,8 +91,11 @@ Artist authors traversal data from the accepted kit, Coder binds actual headless
 walking/story/saves, and UI builds the current-location/action projection. Its
 [walking contract](docs/contracts/hellmouth-walk-v1.md) keeps the first tests
 headless and records the physical/story boundary before native integration.
-The [early A2 flat-path packet](docs/reviews/2026-11-27-a2-flat.md) is accepted
-for C4 adoption; installed movement and stair clearance remain in progress.
+The [early A2 flat-path packet](docs/reviews/2026-11-27-a2-flat.md) and
+[C4 flat-map host](docs/reviews/2026-11-27-c4-flat.md) are accepted. The real
+Hellmouth hub, side Arrivals and rear Throat now connect physical walking to
+selected original story effects and complete saves through the installed core.
+Stair clearance and the current-location UI bridge remain in progress.
 
 ## Sources
 
