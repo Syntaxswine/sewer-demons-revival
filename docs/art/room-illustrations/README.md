@@ -116,3 +116,14 @@ gallery links and source/image files are checked programmatically. The Architect
 can open the delivered offline ZIP for the remaining visual layout review.
 
 Personal creative studies are kept separately and excluded from this packet.
+
+
+## Exact state excerpts
+
+When a room starts inside a story condition, its selected image record may name
+an exact `sourceDescriptionSelection` (original line span and illustrated-state
+label). The gallery preserves that prose, records the raw source-slice hash and
+keeps the full untouched passage beside it. It refuses out-of-passage spans and
+control macros inside prose excerpts. TheCleanPool's new/unwon picture uses
+original lines381–392; its won/fouled/used states remain the same place and are
+not silently combined into that description. Ordinary opening prose is unchanged.

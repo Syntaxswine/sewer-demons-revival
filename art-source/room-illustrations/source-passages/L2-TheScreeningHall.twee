@@ -1,0 +1,41 @@
+:: TheScreeningHall [upper]
+A long hall of bar-screens, most collapsed, where the flow was once combed of its
+solids. Now the screens comb it of nothing, and the solids walk. The floor is a
+grating over a void that breathes cold up at you, and along one wall a bank of
+warning-lights — all dead but one, which pulses a slow contaminated amber over
+everything, patient as a heartbeat.
+
+<<if not setup.has("pipe")>>
+One of the collapsed screens has shed a length of its steel — a rod of it, man-high, heavy and
+cold and blunt, the kind of thing that would stave a skull, or scatter something that hasn't got
+a skull to stave.
+<<linkreplace "Pry the screen-bar loose — a length of pipe">>
+<<acquire "pipe">>
+You work it free. It is a good honest weight in your hands, and the having of it changes how the
+dark feels, a little, in your favour.
+<</linkreplace>>
+<</if>>
+
+<<if $screeningGolemCleared>>
+The thing that stood up out of the screened sludge lies scattered back across the grating — so much
+spread filth again, already, slowly, patiently beginning to gather itself back toward the shape it
+briefly wore. You do not wait to watch it finish.
+<<else>>
+And then the solids walk. The sludge banked against the dead screens shifts, and gathers, and
+//stands// — a shit-golem, a sewage demon, the filth of the whole hall swirled up into one slow
+enormous will, far more than the sum of the muck that makes it. It hauls itself off the screens and
+comes for you, and you understand at a glance that a blade would only part it and let it close again.
+
+<<scentof "shitgolem">>
+<<link "Put the sewage demon down">>
+  <<run setup.startFight("shitgolem", "TheScreeningHallCleared")>>
+  <<goto "Combat">>
+<</link>>
+<</if>>
+
+<<link "The grit chamber, off the end">><<goto "GritChamber">><</link>>
+<<link "The grit trap, below the screens">><<goto "TheGritTrap">><</link>>
+<<link "A manhole, set in the far wall">><<goto "TheManholeBase">><</link>>
+<<link "Back to the confluence">><<goto "Confluence">><</link>>
+
+

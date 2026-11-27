@@ -91,6 +91,20 @@ def opening(body):
     return "\n\n".join(re.sub(r"\s+"," ",p).strip() for p in re.split(r"\n\s*\n",text) if p.strip())
 
 
+def description(p,selection=None):
+    """Optional exact prose span for an explicitly pictured conditional state."""
+    if selection is None:return opening(p["body"]),None
+    start=selection.get("startLine");end=selection.get("endLine")
+    if type(start) is not int or type(end) is not int or not p["startLine"]<start<=end<=p["endLine"]:raise ValueError("Description excerpt escapes original passage")
+    label=selection.get("label")
+    if not isinstance(label,str) or not label.strip():raise ValueError("Description excerpt needs its illustrated state label")
+    raw="".join(p["raw"].splitlines(keepends=True)[start-p["startLine"]:end-p["startLine"]+1])
+    if "<<" in raw or "[[" in raw or re.search(r"^:: ",raw,re.M):raise ValueError("Description excerpt contains a control macro or passage header")
+    text=opening(raw)
+    if not text:raise ValueError("Empty original prose excerpt")
+    return text,{"startLine":start,"endLine":end,"label":label,"sha256":sha(raw.encode("utf-8"))}
+
+
 def title(id):
     text=re.sub(r"(?<=[a-z])(?=[A-Z])"," ",id)
     return " ".join(word.lower() if i and word in {"Of","And","The","On","In","For"} else word for i,word in enumerate(text.split()))
@@ -138,6 +152,7 @@ def sync():
         r["captured"]={"imageSha256":sha(image.read_bytes()),"imageSize":{"width":width,"height":height},"promptSha256":sha(prompt.read_bytes()),"referenceImages":refs,"sourceFileSha256":p["sourceFileSha256"],"sourceGitBlob":p["gitBlob"]}
         dump(path,r)
         records.setdefault(id,[]).append({"version":r["version"],"path":r["imagePath"],"sha256":r["captured"]["imageSha256"],"dimensions":r["captured"]["imageSize"],"thumbnailPath":thumb,"thumbnailSha256":sha((ROOT/thumb).read_bytes()),"recordPath":path.relative_to(ROOT).as_posix(),"promptPath":prompt.relative_to(ROOT).as_posix(),"promptSha256":r["captured"]["promptSha256"],"qa":r["qa"],"reviewStatus":r["reviewStatus"],"reviewEvidence":r.get("reviewEvidence"),"kind":r["kind"],"physicalLocationId":r.get("physicalLocationId",id),"references":refs})
+        if r.get("sourceDescriptionSelection") is not None:records[id][-1]["sourceDescriptionSelection"]=r["sourceDescriptionSelection"]
     first=["Hellmouth","TheThroat","TheArrivals","TheIndenture"]
     ordered=sorted(cat["places"],key=lambda p:(0,first.index(p["contentId"])) if p["contentId"] in first else (int(p["levelId"][1:]),p["source"]["line"]))
     rooms=[]
@@ -152,10 +167,11 @@ def sync():
         snapshot=f"{ART}/source-passages/{place['levelId']}-{id}.twee"
         if selected:
             target=ROOT/snapshot;target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(p["raw"].encode("utf-8"))
-        description=opening(p["body"])
-        if selected and not description:raise ValueError("Selected room needs a curated source description: "+id)
+        prose,description_selection=description(p,selected.get("sourceDescriptionSelection") if selected else None)
+        if selected and not prose:raise ValueError("Selected room needs a curated source description: "+id)
         status=selected["reviewStatus"] if selected and selected["reviewStatus"] in {"ready-for-user-feedback","accepted-by-architect"} else "artist-reviewed-pending-architect" if selected else "queued-no-image"
-        rooms.append({"canonicalPlaceId":id,"title":title(id),"levelId":place["levelId"],"queueOrder":number,"passageIds":place["passageIds"],"source":{"commit":SOURCE,"path":place["source"]["path"],"span":{"startLine":p["startLine"],"endLine":p["endLine"]},"fileSha256":p["sourceFileSha256"],"gitBlob":p["gitBlob"],"passageSha256":sha(p["raw"].encode("utf-8")),"snapshotPath":snapshot if selected else None},"originalDescription":description,"disposition":disposition,"coverageStatus":status,"selectedVersion":selected["version"] if selected else None,"versions":versions})
+        rooms.append({"canonicalPlaceId":id,"title":title(id),"levelId":place["levelId"],"queueOrder":number,"passageIds":place["passageIds"],"source":{"commit":SOURCE,"path":place["source"]["path"],"span":{"startLine":p["startLine"],"endLine":p["endLine"]},"fileSha256":p["sourceFileSha256"],"gitBlob":p["gitBlob"],"passageSha256":sha(p["raw"].encode("utf-8")),"snapshotPath":snapshot if selected else None},"originalDescription":prose,"disposition":disposition,"coverageStatus":status,"selectedVersion":selected["version"] if selected else None,"versions":versions})
+        if description_selection:rooms[-1]["source"]["descriptionSelection"]=description_selection
     by={r["canonicalPlaceId"]:r for r in rooms};passage_dispositions=[]
     for p in cat["passages"]:
         c=p["classification"];canonical=p.get("contentId")
@@ -234,6 +250,9 @@ def build_gallery(manifest,folder,portable=False,commit=None,reader=None):
         caption='<p><code>'+escape(room["canonicalPlaceId"])+'</code> · '+room["levelId"]+' · version '+str(v["version"])+'</p><p class="badge pending">'+escape(v["reviewStatus"].replace("-"," "))+'</p><p>'+escape(disposition["reason"])+'</p>'
         source=room["source"]
         desc=''.join('<p>'+escape(p)+'</p>' for p in room["originalDescription"].split("\n\n"))
+        if source.get("descriptionSelection"):
+            excerpt=source["descriptionSelection"]
+            desc='<p class="caption">Illustrated source state: '+escape(excerpt["label"])+'. Exact prose lines '+str(excerpt["startLine"])+'–'+str(excerpt["endLine"])+'.</p>'+desc
         body=caption+'<div class="scene"><figure><a href="'+link(path,v["path"])+'"><img src="'+link(path,v["path"])+'" alt="'+escape(room["title"],quote=True)+'"></a><figcaption class="caption">Click image to open the full-resolution '+str(v["dimensions"]["width"])+' × '+str(v["dimensions"]["height"])+' file.</figcaption></figure><aside><h2>Original room description</h2><div class="source">'+desc+'</div><p class="caption">'+escape(source["path"])+', passage '+escape(room["canonicalPlaceId"])+', lines '+str(source["span"]["startLine"])+'–'+str(source["span"]["endLine"])+'. Original commit <code>'+SOURCE+'</code>. Formatting marks omitted; conditional/action text remains in the full original passage.</p><a href="'+link(path,source["snapshotPath"])+'">Full original passage</a></aside></div>'
         body+='<details><summary>Artist QA and incidental interpretation</summary><h3>Source fidelity</h3><ul>'+''.join('<li>'+escape(s)+'</li>' for s in v["qa"].get("strengths",[]))+'</ul><h3>Findings / limitations</h3><ul>'+''.join('<li>'+escape(s)+'</li>' for s in v["qa"].get("findings",[]))+'</ul><h3>Incidental interpretation</h3><ul>'+''.join('<li>'+escape(s)+'</li>' for s in v["qa"].get("incidentalInterpretation",[]))+'</ul></details>'
         body+='<details><summary>Exact prompt, spatial references and provenance</summary><p>Built-in ImageGen. Model identifier and seed were not returned; none are invented.</p><p><a href="'+link(path,v["promptPath"])+'">Exact prompt file</a> · <a href="'+link(path,v["recordPath"])+'">Generation/provenance record</a></p><pre>'+escape(read(v["promptPath"]).decode("utf-8"))+'</pre><ul>'+''.join('<li><a href="'+link(path,x["path"])+'">'+escape(x["path"])+'</a> · <code>'+x["sha256"]+'</code></li>' for x in v["references"])+'</ul></details>'
@@ -282,6 +301,9 @@ def validate_queue(m,cat,catalogue_bytes=None):
         if room["selectedVersion"] is not None:
             chosen=[v for v in room["versions"] if v["version"]==room["selectedVersion"]]
             if len(chosen)!=1 or chosen[0]["qa"]["status"]!="artist-selected" or chosen[0]["reviewStatus"]=="not-submitted":raise ValueError("Failed/unreviewed draft was presented as selected")
+            p=passages(room["source"]["path"])[room["canonicalPlaceId"]]
+            expected,excerpt=description(p,chosen[0].get("sourceDescriptionSelection"))
+            if room["originalDescription"]!=expected or room["source"].get("descriptionSelection")!=excerpt:raise ValueError("Gallery description differs from its exact original source prose")
         if room["canonicalPlaceId"]=="TheIndenture" and (room["disposition"]["kind"]!="co-located-counter-vignette" or room["disposition"]["physicalLocationId"]!="TheArrivals"):raise ValueError("Indenture is co-located at the Arrivals counter, not a fourth room")
         if room["canonicalPlaceId"]=="ExitShaft" and room["selectedVersion"] is not None and (room["disposition"]["kind"]!="co-located-ascent-vignette" or room["disposition"]["physicalLocationId"]!="Maintenance"):raise ValueError("ExitShaft is the rope-secured stage of the Maintenance ascent, not a separate shaft")
 
@@ -311,6 +333,14 @@ def check():
     reject("indenture-invented-as-fourth-room",lambda d:next(r for r in d["queue"] if r["canonicalPlaceId"]=="TheIndenture")["disposition"].update(kind="room",physicalLocationId="TheIndenture"))
     if next(r for r in m["queue"] if r["canonicalPlaceId"]=="ExitShaft")["selectedVersion"] is not None:
         reject("exitshaft-invented-as-separate-room",lambda d:next(r for r in d["queue"] if r["canonicalPlaceId"]=="ExitShaft")["disposition"].update(kind="room",physicalLocationId="ExitShaft"))
+    selected_pool=next(r for r in m["queue"] if r["canonicalPlaceId"]=="TheCleanPool")
+    if selected_pool["selectedVersion"] is not None:
+        def change_excerpt(d,**values):
+            room=next(r for r in d["queue"] if r["canonicalPlaceId"]=="TheCleanPool")
+            version=next(v for v in room["versions"] if v["version"]==room["selectedVersion"])
+            version["sourceDescriptionSelection"].update(**values)
+        reject("description-excerpt-outside-passage",lambda d:change_excerpt(d,endLine=447))
+        reject("description-excerpt-includes-control",lambda d:change_excerpt(d,startLine=380))
     images=0;selected=0
     for room in m["queue"]:
         for version in room["versions"]:
@@ -322,7 +352,8 @@ def check():
         if room["selectedVersion"] is not None:
             selected+=1;p=passages(room["source"]["path"])[room["canonicalPlaceId"]]
             if (ROOT/room["source"]["snapshotPath"]).read_bytes()!=p["raw"].encode("utf-8"):raise ValueError("Source passage snapshot changed")
-            if room["originalDescription"]!=opening(p["body"]):raise ValueError("Gallery description differs from original opening prose")
+            # validate_queue independently rechecks ordinary openings and any
+            # explicitly selected state excerpt against the fixed original.
             if room["disposition"]["kind"].startswith("co-located") and room["disposition"]["physicalLocationId"] not in {p["contentId"] for p in cat["places"]}:raise ValueError("Unbound co-location")
     links=check_links(ROOT/DOC,ROOT)
     receipt={"status":"passed","canonicalPlaces":187,"passageDispositions":245,"selectedIllustrations":selected,"retainedImageVersions":images,"queuedPlaces":187-selected,"localHtmlLinksVerified":links,"externalGalleryDependencies":0,"sourceCommit":SOURCE,"catalogueIdentity":{"policy":CATALOGUE_HASH_POLICY,"sha256":m["catalogueSha256"]},"catalogueLineEndingAndContentCases":eol_cases,"refusedCoverageMutations":refused,"scope":"Source/image/provenance/coverage/offline-link checks; visual QA remains recorded per image"}
