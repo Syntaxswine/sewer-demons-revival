@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "assetId": "sdr.hellmouth.a1",
+  "units": "metres",
+  "authoringAxes": "x right, y inward from sewer, h up",
+  "origin": [0, 0, 0],
+  "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+  "passageIds": ["Hellmouth", "TheThroat", "TheArrivals"],
+  "interpretation": "Compact jaw, throat and side waiting room. TheIndenture is an interaction at the Arrivals counter, not a fourth room. Dimensions are new artist proposals, not metres recovered from prose.",
+  "sampling": {"sourceRowsPerProductionRow": 3, "method": "Author dense parametric sculpture first; retain every third longitudinal row for production. Keep radial samples and endpoints. Source relief is small; major silhouette and physical dimensions are shared."},
+  "jaw": {"halfWidth": 3.55, "springHeight": 1.15, "archRise": 3.9, "browRadius": 0.46, "upperTeeth": 13, "lowerTeeth": 9},
+  "inlet": {"length": 6, "channelWidth": 2, "ledgeWidth": 1, "upstreamHeight": 0.65},
+  "throat": {"startY": 2.1, "backY": 11.6, "halfWidth": 2.8, "height": 4.1},
+  "arrivals": {"origin": [3.5, 3.5, 0], "width": 6.5, "length": 6.2},
+  "stairs": {"startY": 9.6, "landingY": 13, "flightWidth": 1.55, "stepCountPerFlight": 9, "stepRise": 0.15},
+  "materials": {"atlas": "assets/rooms/hellmouth/materials/painterly-atlas-v1.png", "paintRecipe": "art-source/hellmouth/materials/paint-source.json", "roughness": 0.92},
+  "prototypeOnly": true
+}

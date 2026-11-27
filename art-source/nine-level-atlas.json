@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+  "status": "Artist interpretation and modularity proposal; only the L5 kit has production geometry in A1. No accepted generator topology or runtime binding is implied.",
+  "levels": [
+    {
+      "levelId": "L1", "title": "The Storm Drains", "band": "sewer",
+      "register": "Rain almost reaches you. Municipal scale makes the lost ordinary world hurt.",
+      "palette": ["#a1adb0", "#546d70", "#b1a78e", "#343f43"], "motif": "grates",
+      "surfaces": "Cold grey concrete, rain-dark brick, zinc, silt and thin mica. Use daylight slashes and high-water brush marks.",
+      "parts": [
+        {"part": "Low culvert run and silt lip", "passageIds": ["TheCulvertRun", "TheGulley"], "class": "reusable-form"},
+        {"part": "Overhead street grate and rain shaft", "passageIds": ["TheGalleryOfGrates", "TheRainShaft"], "class": "reusable-form"},
+        {"part": "Dry instrument cell / dead gauge skin", "passageIds": ["TheGaugeHouse"], "class": "movable-place"},
+        {"part": "Catch sump with ordinary lost objects", "passageIds": ["TheStreetCatch"], "class": "movable-place"}
+      ],
+      "landmarks": [{"part": "Stepped church-scale overflow chamber", "passageIds": ["TheStormFront"]}, {"part": "Barred river outfall and clapping tide flap", "passageIds": ["TheRiverMouth", "TheTideFlap"]}],
+      "protectedBundles": [
+        {"id": "l1.escape-shaft", "passageIds": ["Maintenance", "ExitShaft"], "relation": "Shaft, missing reach and rope/iron escape anchors remain one local ascent."},
+        {"id": "l1.street-contact", "passageIds": ["TheGalleryOfGrates", "TheAreaGrate"], "relation": "The reachable street opening stays overhead at the gallery end; the helper is a story action, not an ordinary exit."},
+        {"id": "l1.cheese-bay", "passageIds": ["TheLarder", "TheCurdworks"], "relation": "Broken delivery pallet fronts the deeper rat curing bay."}
+      ],
+      "variation": "Rotate/translate whole drainage and escape bundles; alter eligible culvert lengths and side-cell placement. Preserve street above, river outside and shaft up. Source direction labels require explicit adaptation when rotated."
+    },
+    {
+      "levelId": "L2", "title": "The Trunk Mains", "band": "sewer",
+      "register": "Civic engineering overpowered by contamination; useful machines have become traps.",
+      "palette": ["#754439", "#9c6841", "#83905b", "#242e31"], "motif": "valve",
+      "surfaces": "Oxblood brick, rust, dusty pump castings, oily black liquid and grey-white grease. Paint labels, fasteners and corrosion shallowly.",
+      "parts": [
+        {"part": "Large brick main and split dry ledges", "passageIds": ["Confluence"], "class": "reusable-form"},
+        {"part": "Collapsed screen-rake and grating bay", "passageIds": ["GritChamber", "TheScreeningHall"], "class": "reusable-form"},
+        {"part": "Leaking drum side store", "passageIds": ["TheDrumStore"], "class": "movable-place"},
+        {"part": "Abandoned silt conduit", "passageIds": ["TheLostConduit"], "class": "movable-place"}
+      ],
+      "landmarks": [{"part": "Bus-sized rising-main fatberg", "passageIds": ["TheFatberg"]}, {"part": "Dry lift-pumps", "passageIds": ["ThePumpRoom"]}],
+      "protectedBundles": [
+        {"id": "l2.valve-system", "passageIds": ["TheWeir", "TheValvePuzzle", "TheBlackValve"], "relation": "Valve closet, flowing weir and poisoned ascent gallery retain their authored control/gate relationship; changing appearance never solves the valve."},
+        {"id": "l2.back-door-basin", "passageIds": ["ThePumpRoom", "TheBackflow"], "relation": "Tempting clear basin stays behind the pump room's far door."},
+        {"id": "l2.riser-blockage", "passageIds": ["TheRisers", "TheFatberg"], "relation": "The fatberg blocks the rising main; do not move its gate beside an unobstructed ascent."}
+      ],
+      "variation": "Rearrange eligible side stores and main branches around fixed machine/gate bundles. Keep the Confluence/Hellmouth identity even if its route is classified nonphysical. L2 is not a fixed metre elevation above L5."
+    },
+    {
+      "levelId": "L3", "title": "The Old Drains", "band": "sewer",
+      "register": "Older masonry becomes a record of a place that has begun to mean things.",
+      "palette": ["#8c8270", "#d0c5a7", "#6e7768", "#303637"], "motif": "old-arch",
+      "surfaces": "Oversized old brick, lime bloom, iron rust, root pale and dirty flowstone; recesses and coin fields are skins.",
+      "parts": [
+        {"part": "Uneven barrel vault and branching sump", "passageIds": ["TheSumpGalleries"], "class": "reusable-form"},
+        {"part": "Votive coin-mortar drain", "passageIds": ["TheVotiveDrain"], "class": "movable-place"},
+        {"part": "Letter-silt dead end", "passageIds": ["TheDeadLetterDrain"], "class": "movable-place"},
+        {"part": "Broken inverted siphon", "passageIds": ["TheBrokenSiphon"], "class": "reusable-form"}
+      ],
+      "landmarks": [{"part": "Many ancient drains emptying into a great sink", "passageIds": ["TheGreatSink"]}, {"part": "Pictorial inscription chamber", "passageIds": ["TheInscription"]}],
+      "protectedBundles": [
+        {"id": "l3.choke-control", "passageIds": ["TheChokedArch", "TheCounterweight", "TheLimeVault"], "relation": "Collapsed low choke, its counterweight mechanism and dry lime refuge remain a coherent local system."},
+        {"id": "l3.bone-weir", "passageIds": ["TheBoneWeir", "TheCrawl", "TheOldOutfall"], "relation": "Crawl stays behind the weir; false outfall stays visibly sealed, never becomes a generated escape."},
+        {"id": "l3.root-flowstone", "passageIds": ["TheInscription", "TheRootCellar", "TheDripstone"], "relation": "Incised masonry gives way to pale roots and accreted flowstone without losing the older-built/older-grown contrast."}
+      ],
+      "variation": "Rotate sink tributaries and place side-drain assemblies; stretch supported sump connectors. Preserve low poisonous choke, overhead roots and the actual descent relation of TheOlderStair."
+    },
+    {
+      "levelId": "L4", "title": "The Drowned Galleries", "band": "between",
+      "register": "Black water doubles a monumental architecture. Hospitality and rest are difficult to tell apart.",
+      "palette": ["#243e47", "#76949b", "#aeb7a2", "#171f26"], "motif": "reflection",
+      "surfaces": "Cool dressed stone, black mirrored flood, wet green-blue tile and pallid bone niches; retain quiet specular bands and painted niches.",
+      "parts": [
+        {"part": "Paired column walk", "passageIds": ["TheColonnade"], "class": "reusable-form"},
+        {"part": "Bone niche barrel vault", "passageIds": ["TheCatacomb"], "class": "reusable-form"},
+        {"part": "Drowned archive shelving", "passageIds": ["TheArchive"], "class": "movable-place"},
+        {"part": "Dry above-water supply cell", "passageIds": ["TheSumpVault"], "class": "movable-place"}
+      ],
+      "landmarks": [{"part": "Toppled half-submerged bell tower", "passageIds": ["TheBellChamber"]}, {"part": "Twelve seated silt-kings", "passageIds": ["TheSiltKings"]}, {"part": "Blue-tile sewer sento", "passageIds": ["TheBathhouse"]}],
+      "protectedBundles": [
+        {"id": "l4.black-crossing", "passageIds": ["TheReflectingHall", "TheTombIsland", "TheUndertow"], "relation": "Dry island lies across black water; current/snare stays distinguishable by host knowledge, not by a painted safe-water promise."},
+        {"id": "l4.altar-stair", "passageIds": ["TheDrownedChoir", "TheSunkenStair"], "relation": "Warm downward stair stays behind the drowned altar."},
+        {"id": "l4.bath-duel", "passageIds": ["TheBathhouse"], "relation": "Attendant/dish, clear-water spill and player bow space remain a later single interaction binding; art alone grants no cleansing."}
+      ],
+      "variation": "Vary column counts and eligible gallery lengths; move whole islands/altar/chamber bundles. Flood level and walkability require later providers. Reflection is presentation, not a duplicate place."
+    },
+    {
+      "levelId": "L5", "title": "The Hellmouth / Throat", "band": "between",
+      "register": "The sewer arrives at a literal mouth. The intake bureaucracy is as frightening as the jaw.",
+      "palette": ["#c7b58b", "#a45c58", "#754439", "#292a29"], "motif": "jaw",
+      "surfaces": "Fused ivory bone, dripstone, old brick, pink throat-stone and dirty grey burlap. Names, woodcut and sack seams are shallow painted skins.",
+      "parts": [
+        {"part": "Exterior brick inlet and dry ledges", "passageIds": ["Hellmouth"], "class": "reusable-form"},
+        {"part": "Bone collar / length-adjustable side connection", "passageIds": ["Hellmouth", "TheArrivals"], "class": "generated-connector-interpretation"},
+        {"part": "Hard bench, bone counter, sacks and open pen", "passageIds": ["TheArrivals", "TheIndenture"], "class": "reusable-form"}
+      ],
+      "landmarks": [{"part": "Jaw and inward-facing primer/register", "passageIds": ["Hellmouth"]}, {"part": "Bell-sized uvula and rear switchback", "passageIds": ["TheThroat"]}],
+      "protectedBundles": [
+        {"id": "l5.threshold", "passageIds": ["Hellmouth", "TheThroat", "TheArrivals"], "relation": "Sewer is outside and pours inward. Jaw -> throat -> stairs at its back. Arrivals remains aside, with an open escape from its pen. Name band faces inward and has a reachable inspection point."},
+        {"id": "l5.counter-choice", "passageIds": ["TheArrivals", "TheIndenture"], "relation": "Signing stays at the counter; work postings are story transfers to TheCageAct/TheBoilHouse, not new physical doors in this kit."}
+      ],
+      "variation": "Move and yaw the whole three-place bundle. Change exterior inlet length (4/6 m), side connector span (1.35/3.35 m) and prop wear, keeping room identities and protected relations. Do not permute three rooms, mirror the inscription or invent filler. The swallow is an action/ending, not a traversable fourth corridor."
+    },
+    {
+      "levelId": "L6", "title": "The Shambles", "band": "between",
+      "register": "Commerce and carnival; dirty backstage seams hold up a tempting warm spectacle.",
+      "palette": ["#b56c4f", "#b8a76c", "#785e71", "#292d30"], "motif": "canopy",
+      "surfaces": "Tanned canvas, maroon velvet, tar smoke, rusted brass and chipped fairground paint. Skin bunting seams and shallow rigging; retain real silhouette poles/rails.",
+      "parts": [
+        {"part": "Counter stall and striped awning", "passageIds": ["TheGames", "TheConfectioner"], "class": "reusable-form"},
+        {"part": "Closed quiet booth", "passageIds": ["TheQuietBooth"], "class": "movable-place"},
+        {"part": "Crate/slop backstage alley", "passageIds": ["TheBackAlleys"], "class": "reusable-form"},
+        {"part": "Still vat and smoke pocket", "passageIds": ["TheStill", "TheGuttering"], "class": "reusable-form"}
+      ],
+      "landmarks": [{"part": "Breathing cathedral-sized big top", "passageIds": ["TheBigTop"]}, {"part": "Open-air Hellmouth Inn at fire-arch", "passageIds": ["HellTavern"]}, {"part": "Living-mount carousel", "passageIds": ["TheCarousel"]}],
+      "protectedBundles": [
+        {"id": "l6.market-tavern-backway", "passageIds": ["HellMarket", "TheBackAlleys", "HellTavern"], "relation": "Back alleys connect market to tavern directly; do not replace this with a route through the mouth."},
+        {"id": "l6.show-backstage", "passageIds": ["TheBigTop", "TheStage", "TheGaff", "TheCageAct"], "relation": "Backstage and secret apparatus stay behind the show; cage work remains its local performance posting."},
+        {"id": "l6.still-smoke", "passageIds": ["TheStill", "TheGuttering"], "relation": "Smoke pools beyond the still; it is not a generic fog reskin for every route."}
+      ],
+      "variation": "Move stall clusters along eligible crooked midway segments, vary awnings and alley lengths. Keep show/backstage and market/tavern local topology. Painted flame is not a damage provider."
+    },
+    {
+      "levelId": "L7", "title": "The Belly of the Beast", "band": "hell",
+      "register": "An accreted living town; ordinary markets sell the inventory of bodies.",
+      "palette": ["#965b63", "#b38a79", "#d2c3a2", "#452d3a"], "motif": "ribs",
+      "surfaces": "Muted organ-coral, proud scar, grown white bone and grey dead tissue. Brush seams and small villi; keep large ribs and crossing depth in geometry.",
+      "parts": [
+        {"part": "Ribbed gut street", "passageIds": ["TheGutway", "TheGullet"], "class": "reusable-form"},
+        {"part": "Body-stock rack and market counter", "passageIds": ["TheMeatRow", "TheOrganTrove"], "class": "reusable-form"},
+        {"part": "Cold unfinished refuge cell", "passageIds": ["TheStillborn"], "class": "movable-place"},
+        {"part": "Holding pen and long trough", "passageIds": ["TheHolding"], "class": "reusable-form"}
+      ],
+      "landmarks": [{"part": "Railway-terminus scale cloaca", "passageIds": ["TheCloaca"]}, {"part": "House-sized face weeping from wall", "passageIds": ["TheWeepingWall"]}, {"part": "Living bone loom", "passageIds": ["TheBoneLoom"]}],
+      "protectedBundles": [
+        {"id": "l7.fragment-scar", "passageIds": ["TheSphincter", "TheNavel", "TheChute"], "relation": "Muscle gate protects the navel fragment; the Works chute keeps its distinct descent identity."},
+        {"id": "l7.dual-crossing", "passageIds": ["TheGapCrossing"], "relation": "High fused-bone bridge and low crevice are alternatives across the same tear. Do not separate them into unrelated generated hazards."},
+        {"id": "l7.dens-holding", "passageIds": ["TheBirthingDens", "TheBreeder", "TheHolding", "TheMolt"], "relation": "Breeder is grown into her cells; pens and molting pit branch from the dens, not arbitrary decorative stalls."}
+      ],
+      "variation": "Rearrange eligible street/rack/refuge assemblies and vary rib cadence. Keep fragments, muscle gates and paired crossing choices protected. Narrative L7 does not imply any particular h-coordinate."
+    },
+    {
+      "levelId": "L8", "title": "The Rendering Works", "band": "hell",
+      "register": "A rational factory for reduction. Candle-cream product is its most beautiful indictment.",
+      "palette": ["#bbaa83", "#c6c4a5", "#8a5d44", "#333a36"], "motif": "vat",
+      "surfaces": "Grease-dark iron, bone-white tallow, waxy cream cooling terraces and rust. Painted rivets, graded stamps and greasy glass keep shallow depth economical.",
+      "parts": [
+        {"part": "Hook rail and processing bank", "passageIds": ["TheLine", "TheHooks"], "class": "reusable-form"},
+        {"part": "Vat and stirring station", "passageIds": ["TheBoilHouse", "TheVat"], "class": "reusable-form"},
+        {"part": "Cold tallow rack/store", "passageIds": ["TheCooling", "TheTallowStore"], "class": "movable-place"},
+        {"part": "Candle dipping rack / soap tank", "passageIds": ["TheCandleWorks", "TheSoapVat"], "class": "reusable-form"}
+      ],
+      "landmarks": [{"part": "Cathedral of disassembly", "passageIds": ["TheKillingFloor"]}, {"part": "White-to-yellow stepped tallow falls", "passageIds": ["TheTallowFalls"]}, {"part": "Master vat / cold fragment", "passageIds": ["TheTallowHeart"]}],
+      "protectedBundles": [
+        {"id": "l8.press-heart", "passageIds": ["TheRenderLock", "TheTallowHeart", "TheTally"], "relation": "Press guards the master vat; foreman's ledgers/controls retain their authored gate meaning."},
+        {"id": "l8.alternate-crossing", "passageIds": ["TheForemansWalk", "TheVentControl", "TheConveyorFork", "TheColdStore"], "relation": "High gantry and lower belt/steam alternative remain one local crossing with actual control relation."},
+        {"id": "l8.vertical-process", "passageIds": ["TheIntake", "TheKillingFloor", "TheManway", "TheRunoff"], "relation": "Intake above process, staff manway up and hot runoff down remain directional process anchors; not arbitrary flat rooms."}
+      ],
+      "variation": "Vary eligible rack bays, service aisles and store placement around fixed press/control/crossing assemblies. Factory flow is visual context; art does not simulate machinery, fluids or clock costs."
+    },
+    {
+      "levelId": "L9", "title": "The Sulphur Deep", "band": "hell",
+      "register": "A bright canary bottom, not a red lava level. The poison grows its own baroque castle.",
+      "palette": ["#d9bd43", "#a88730", "#d5cfb1", "#3e4140"], "motif": "vents",
+      "surfaces": "Canary sulphur crust, ochre, pale gypsum, poisoned green acid and black cinder; broad scumbled mineral color stays readable in yellow haze.",
+      "parts": [
+        {"part": "Cold crust shelf and gypsum drift", "passageIds": ["TheCrust", "TheGypsumWalk"], "class": "reusable-form"},
+        {"part": "Lesser fluted fumarole", "passageIds": ["TheFumarole"], "class": "reusable-form"},
+        {"part": "Etched vitriol basin", "passageIds": ["TheVitriol"], "class": "reusable-form"},
+        {"part": "Tribute cache recess", "passageIds": ["TheTribute", "TheVentCache"], "class": "movable-place"}
+      ],
+      "landmarks": [{"part": "Nine vents in a rough ring", "passageIds": ["TheVentField", "TheNineVents"]}, {"part": "Canary-grown castle and pig throne", "passageIds": ["TheYellowHall", "TheThroneWard"]}, {"part": "Black burning tree", "passageIds": ["TheBurningTree"]}],
+      "protectedBundles": [
+        {"id": "l9.fire-castle", "passageIds": ["TheCastleGate", "TheYellowHall", "TheCourt", "TheThroneWard"], "relation": "Standing-fire gate guards castle/throne fragment. Never add an unguarded decorative wall gap as an alternative entrance."},
+        {"id": "l9.vent-ring", "passageIds": ["TheVentField", "TheNineVents", "TheVentMouth", "TheFumeCut", "TheVentCache"], "relation": "Exactly nine major breaths feed the ring; fume-cut and its cache retain the local two-vent cross-draught relationship."},
+        {"id": "l9.digger-lookout", "passageIds": ["TheCinderfall", "TheBurningTree"], "relation": "The digger's view/breadcrumb points across the Deep toward the burning tree; preserve the visual referent when relocating bundles."}
+      ],
+      "variation": "Rotate/translate whole castle and vent bundles; alter eligible outer crust routes and cache placement. Preserve nine major vents, bright canary identity and tree breadcrumb. No generic lava reskin."
+    }
+  ]
+}

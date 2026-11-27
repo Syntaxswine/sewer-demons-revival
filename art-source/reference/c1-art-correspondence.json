@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "catalogueCommit": "0c483f395ad3a5fc87c20c8caafda393b22ea358",
+  "catalogueBlob": "cf0d7c094c0397488c32286f733a9eb331cc5e62",
+  "catalogueSnapshot": "art-source/reference/c1-accepted-catalogue.json",
+  "catalogueSha256": "4cf03a505c47ab2c479652e5ca5c2e1ca96bfa575f16d5b96b6298110213d9de",
+  "status": "C1 catalogue accepted by Architect at this fixed identity. Correspondence retains semantic IDs; physical art binding still awaits A1 acceptance.",
+  "places": [
+    {
+      "contentId": "Hellmouth",
+      "levelId": "L5",
+      "passageIds": [
+        "Hellmouth"
+      ],
+      "tags": [
+        "threshold"
+      ],
+      "source": {
+        "path": "src/layer5-hellmouth.twee",
+        "line": 27
+      },
+      "requiredPorts": [
+        "Hellmouth:exit:0",
+        "Hellmouth:exit:1",
+        "Hellmouth:exit:2"
+      ]
+    },
+    {
+      "contentId": "TheArrivals",
+      "levelId": "L5",
+      "passageIds": [
+        "TheArrivals"
+      ],
+      "tags": [
+        "threshold"
+      ],
+      "source": {
+        "path": "src/layer5-hellmouth.twee",
+        "line": 204
+      },
+      "requiredPorts": [
+        "TheArrivals:exit:0",
+        "TheArrivals:exit:1",
+        "TheArrivals:exit:2"
+      ]
+    },
+    {
+      "contentId": "TheIndenture",
+      "levelId": "L5",
+      "passageIds": [
+        "TheIndenture"
+      ],
+      "tags": [
+        "threshold"
+      ],
+      "source": {
+        "path": "src/layer5-hellmouth.twee",
+        "line": 280
+      },
+      "requiredPorts": [
+        "TheIndenture:exit:0",
+        "TheIndenture:exit:1",
+        "TheIndenture:exit:2"
+      ]
+    },
+    {
+      "contentId": "TheThroat",
+      "levelId": "L5",
+      "passageIds": [
+        "TheThroat"
+      ],
+      "tags": [
+        "threshold"
+      ],
+      "source": {
+        "path": "src/layer5-hellmouth.twee",
+        "line": 160
+      },
+      "requiredPorts": [
+        "TheThroat:exit:0",
+        "TheThroat:exit:2"
+      ]
+    }
+  ],
+  "exits": [
+    {
+      "sourceExitId": "Hellmouth:exit:0",
+      "targetPassageId": "TheThroat",
+      "candidateKind": "physical",
+      "candidateClassification": "local-route",
+      "artPortOrAnchor": "jaw.throat"
+    },
+    {
+      "sourceExitId": "Hellmouth:exit:1",
+      "targetPassageId": "Confluence",
+      "candidateKind": "physical",
+      "candidateClassification": "cross-level-shortcut",
+      "artPortOrAnchor": "sewer.upstream"
+    },
+    {
+      "sourceExitId": "Hellmouth:exit:2",
+      "targetPassageId": "TheArrivals",
+      "candidateKind": "physical",
+      "candidateClassification": "local-route",
+      "artPortOrAnchor": "throat.side"
+    },
+    {
+      "sourceExitId": "Hellmouth:exit:3",
+      "targetPassageId": "EndingUnbound",
+      "candidateKind": "physical",
+      "candidateClassification": "story-system",
+      "artPortOrAnchor": "jaw.front-release"
+    },
+    {
+      "sourceExitId": "Hellmouth:exit:4",
+      "targetPassageId": "EndingSovereign",
+      "candidateKind": "physical",
+      "candidateClassification": "story-system",
+      "artPortOrAnchor": "jaw.front-release"
+    },
+    {
+      "sourceExitId": "TheThroat:exit:0",
+      "targetPassageId": "TheMidway",
+      "candidateKind": "physical",
+      "candidateClassification": "cross-level-shortcut",
+      "artPortOrAnchor": "stairs.shambles"
+    },
+    {
+      "sourceExitId": "TheThroat:exit:1",
+      "targetPassageId": "EndingSwallowed",
+      "candidateKind": "physical",
+      "candidateClassification": "story-system",
+      "artPortOrAnchor": "throat.swallow"
+    },
+    {
+      "sourceExitId": "TheThroat:exit:2",
+      "targetPassageId": "Hellmouth",
+      "candidateKind": "physical",
+      "candidateClassification": "local-route",
+      "artPortOrAnchor": "jaw.throat"
+    },
+    {
+      "sourceExitId": "TheArrivals:exit:0",
+      "targetPassageId": "Hellmouth",
+      "candidateKind": "physical",
+      "candidateClassification": "local-route",
+      "artPortOrAnchor": "arrivals.gate"
+    },
+    {
+      "sourceExitId": "TheArrivals:exit:1",
+      "targetPassageId": "TheIndenture",
+      "candidateKind": "physical",
+      "candidateClassification": "local-route",
+      "artPortOrAnchor": "arrivals.counter"
+    },
+    {
+      "sourceExitId": "TheArrivals:exit:2",
+      "targetPassageId": "Hellmouth",
+      "candidateKind": "physical",
+      "candidateClassification": "local-route",
+      "artPortOrAnchor": "arrivals.gate"
+    },
+    {
+      "sourceExitId": "TheIndenture:exit:0",
+      "targetPassageId": "TheCageAct",
+      "candidateKind": "story",
+      "candidateClassification": "cross-level-story-transfer",
+      "artPortOrAnchor": "arrivals.counter"
+    },
+    {
+      "sourceExitId": "TheIndenture:exit:1",
+      "targetPassageId": "TheBoilHouse",
+      "candidateKind": "story",
+      "candidateClassification": "cross-level-story-transfer",
+      "artPortOrAnchor": "arrivals.counter"
+    },
+    {
+      "sourceExitId": "TheIndenture:exit:2",
+      "targetPassageId": "TheArrivals",
+      "candidateKind": "physical",
+      "candidateClassification": "local-route",
+      "artPortOrAnchor": "arrivals.counter"
+    }
+  ],
+  "reviewDecision": "Catalogue lists TheIndenture as a distinct semantic place and calls its local transitions physical. A1 keeps its identity but proposes co-locating it at the Arrivals counter. Architect/Coder should settle whether this stays a distinct overmap place or a local action. No fourth physical room or posting corridor was added."
+}
