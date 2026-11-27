@@ -1,0 +1,31 @@
+:: TheBrokenSiphon [upper]
+The passage ends at a siphon that broke its back a long time ago — a great inverted
+U of pipe meant to carry the flow under some old obstruction, cracked now along its
+crown and silted solid, going nowhere, draining nothing. Someone sheltered here once
+and didn't leave: there is a nest of rotted cloth in the dry curve of it, and a tin
+cup, and the patient suggestion of a person who sat down in the one dry spot to wait
+out a thing that does not end.
+
+There is nothing here to take and nothing here to do but understand, a little
+better than you'd like, how a person ends up sitting down in the dark for good.
+
+<<if not $sitterTalked>>
+The nest is not quite empty. What sat down here is still here: a man the drains have begun to cure
+into something that keeps, hunched in the dry curve, the tin cup moving in a hand that remembers
+being a hand. He is no threat and no bargain. He has one thing to tell you.
+<<linkreplace "Crouch by the rag-nest; the cup-hand moves">><<nobr>><<set $sitterTalked to true>>
+//You're still going down, then,// he says, not unkindly. //I went down once. Met a thing in the
+wet — a polite sort of thing; it would have let me by — but my back wouldn't make the bow it wanted.
+The drains had set it crooked already. I couldn't bend like a person any more, so I came back up to
+the one dry spot and sat.// The cup turns and turns. //Mind that. Down in the deep the polite thing
+beats the strong thing — but only while you can still //be// polite. Stay bendable, friend. It's the
+last thing to go, and the one you'll wish you'd kept.//
+<</nobr>><</linkreplace>>
+<<else>>
+He has gone back to facing the dry pipe-wall, the cup still in his hand; he said his piece, and
+there is nothing in the broken siphon now but the patience that kept him.
+<</if>>
+
+<<link "Back to the overflow cistern">><<goto "TheCisternOverflow">><</link>>
+
+

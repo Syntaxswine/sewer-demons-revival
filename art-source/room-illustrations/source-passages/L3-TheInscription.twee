@@ -1,0 +1,46 @@
+:: TheInscription [upper]
+A chamber off the north mouth, and the walls of it are carved — not the city's
+stencilled hazard-script but real carving, cut deep by patient hands into the old
+stone, courses and courses of it from floor to vault. Up near the top, where your
+lamp barely reaches, it is recognisable: drains, levels, the honest diagram-language
+of people who built water-works and were proud of them. But the carving goes down
+the wall as the wall goes down in age, and as it descends it *changes*.
+
+<<if $corruption gte 35>>
+You can read the lower courses now. That is the thing you notice, and the thing you
+wish you hadn't: a month ago, a life ago, they'd have been only marks. Now they
+arrange themselves into sense as easily as your own alphabet, and the sense they
+make is an instruction, and some animal floor of you has already started, faintly,
+to obey.
+<<else>>
+The lowest courses are not engineering. They are not any language you know, and yet
+the longer your eye rests on them the less they look written and the more they look
+*grown* — as if down here, past a certain depth, the difference between a thing
+carved and a thing that crawled stopped mattering, and the wall simply records
+whatever the dark was thinking at that level. This is the hinge of the whole place.
+Above it: plumbing. Below it: intent.
+<</if>>
+
+<<if not $readerKnown>>
+A man stands with his nose almost to the lower courses, reading — a works-surveyor by the rotted
+look of him, come to catalogue the carving and stayed to read past the line where it stops being
+carving. The filth has tinged him the colour of the stone. He does not turn, but he knows you are
+there.
+<<linkreplace "Ask him what the lower courses say">><<nobr>><<set $readerKnown to true>>
+//It's a ledger,// he says, tracing a line you cannot read. //That's what they never grasp, up top:
+they think the filth just rots. It doesn't rot. It //agrees.// Every harmless ruin that ever washed
+down here puts its mark to the same page — a dead rat, a dropped coin, a man who sat down in the
+dark — and the marks add up to a thing none of them was: a will, bigger and meaner than the sum of
+its parts, pooled in the deep and reading back up the wall.// He glances at you at last, and there
+is stone in the glance. //You've started reading it too. That's the first mark you put to the page.//
+<</nobr>><<corrupt "head" "filth" 3>><</linkreplace>>
+<<else>>
+He has moved further down the wall, mouthing a lower line; he will not be drawn back up to where the
+courses still make the kind of sense a person can walk away from.
+<</if>>
+
+<<link "Deeper, where the walls run wet">><<goto "TheDripstone">><</link>>
+<<link "A root-broken cellar, off the side">><<goto "TheRootCellar">><</link>>
+<<link "Back to the great sink">><<goto "TheGreatSink">><</link>>
+
+
