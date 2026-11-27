@@ -1,0 +1,48 @@
+:: DeepHub [deep]
+<<corrupt "torso" "filth" 2>>
+<<nobr>>
+The water shallows onto a kind of plaza — a meeting of ways like the confluence
+far above, but wrong in the manner of a face with all the right features in
+slightly the wrong places. Lamps burn in wall-niches with a low wet light,
+though nothing here should burn, and the flames don't flicker in the moving air.
+<</nobr>>
+
+<<if $sealed>>
+You turn to find the stair you came down by, and it isn't there — only weeping
+wall where it was, and the longer you look the more certain you become that there
+was never a stair at all, that you have always been here. The lamps seem a little
+warmer for the thought.
+<<elseif $deepTurns gte setup.SEAL_WARN>>
+You can feel the place settling around you like silt over something dropped in
+still water. Every minute here, the way back up gets harder to picture. You
+should go *now*, while going is still a thing you want.
+<<else>>
+You should not stay here long. The place wants you to stay, and the wanting is
+patient, and it is the patience that should scare you.
+<</if>>
+
+<<link "A drowned gallery, lined with niches">><<goto "TheCatacomb">><</link>>
+<<link "Toward a cistern, where a voice is waiting">><<goto "Cistern">><</link>>
+<<link "A mirror-still hall, barring the deeper galleries">><<goto "TheReflectingHall">><</link>>
+<<link "A flooded colonnade, off the west of the plaza">><<goto "TheColonnade">><</link>>
+<<link "A side-sluice, where a relief-vault is said to hold dry stores">><<goto "TheSluiceFork">><</link>>
+<<link "A tiled passage off the plaza, warm with steam and the wrong-here smell of clean water">><<goto "TheBathhouse">><</link>>
+<<if $sealed>>
+To go searching the wall for the way up now would be to find, with your hands flat on the cold wet
+stone, that there is no way up and there is no wall-seam and there never was — and the place is so
+warm with the having of you that the finding would feel less like despair than like lying down. It
+would be the last thing you do down here as yourself.
+<<link "Search for the way up in earnest — and let the place keep you (an ending)">><<goto "EndingResident">><</link>>
+<<else>>
+<<link "Search the wall for the way back up">><<goto "DrownedHall">><</link>>
+<</if>>
+
+
+/* ---------- THE BATHHOUSE — the drowned sewer-sentō + the kappa (owner 2026-06-18) ----------
+   A bathhouse run by kappa, where the hospitality IS the drowning. Bested two ways: the BOW
+   (folklore — a kappa must bow back, which spills the water-dish that is its strength; gated by
+   composure, i.e. corruption < BOW_CORRUPTION_MAX — the deep in you locks simple courtesy) or by
+   FORCE (startFight → TheBathhouseCleared). Either way the spilled dish — the only clean water in
+   hell — cleanses you (setup.soothe). $kappaBested gates the encounter; $kappaBowed varies the
+   cleared prose. */
+

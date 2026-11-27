@@ -1,0 +1,97 @@
+:: TheBathhouse [deep]
+<<roomart "bathhouse">>
+<<nobr>>
+The steam-warm passage opens into a room that should not be down here, and is: a bathhouse. A real
+one — a sewer //sentō//, sunk into the drowned dark and kept, somehow, in working order. Duckboard
+underfoot, worn smooth by generations of bare wet feet. A wall of little wooden lockers for the things
+a guest takes off at the door. Low stools and hand-buckets at a washing-wall. And the baths: deep
+sunken tubs of standing black water, tiled in cracked blue, steaming gently — and the steam carries,
+wrongly, impossibly, the clean mineral smell of an actual hot spring, of the upper world, of //being
+clean//, so strong after everything the drains have worked into your skin that your knees go soft with
+the wanting of it.
+<</nobr>>
+
+<<if $kappaBested>>
+<<if $kappaBowed>>
+The attendant kneels where it folded, bowed empty, the spilled dish a dark wet star on the blue tile,
+and it will not look up at you — a kappa that has lost its water keeps the form of courtesy even in
+ruin. The other attendants have withdrawn to the corners and will not meet your eye. The baths steam
+on, ownerless, and the clean smell is only a smell now, no longer a hook.
+<<else>>
+The attendant lies where you put it down on the wet tile, its dish cracked and run dry. The other
+attendants have withdrawn to the far corners and will not come near you. The baths steam on,
+ownerless.
+<</if>>
+
+<<if not $bathhouseLooted>>
+Behind the attendant's station is its hoard — the magpie keep of a thing that has worked a bathhouse
+for an age and held onto what guests left behind, and what it could not bear to part with.
+<<linkreplace "Go through the attendant's hoard">><<nobr>>
+<<set $bathhouseLooted to true>>
+<<set _c to random(9, 16)>><<run setup.gainCoins(_c)>>
+<<set $hp to $maxhp>>
+A drift of cold coin — <<= _c>> of it, yours now. A few cucumbers, improbably fresh, and you eat one,
+because a kappa's cucumbers are the real thing and your body has forgotten the taste of a real thing,
+and it is so plainly, absurdly good that something in you almost breaks. And the bowed attendant, when
+you crouch by it, does the last courteous thing left to it: a kappa is a bonesetter in the old stories,
+a healer when it is beaten and made to be, and it lays its webbed cold hands on your hurts and puts them
+right, the way a host tends a guest, having no water left now to drown you with.
+//(+<<= _c>> coins, a real cucumber, and your hurts set right — vigor full)//
+<</nobr>><</linkreplace>>
+<<else>>
+You've been through the hoard. The cucumbers are eaten, the coin is yours, and the bowed attendant has
+nothing left to give but the shape of a bow.
+<</if>>
+
+<<link "Back out to the plaza">><<goto "DeepHub">><</link>>
+
+<<else>>
+And the attendants. They are small — child-sized, hunched — green-grey and webbed and beaked, with a
+shallow stone dish set into the crown of each skull, brimful of clear water that catches the lamplight
+when they tip their heads. //Kappa.// They move among the tubs with the noiseless practiced courtesy of
+staff who have worked one house a very long time, and when they see you one comes at once, and bows —
+low, correct, unhurried — and gestures, with every appearance of kindness, at the nearest steaming tub.
+
+You have spent enough of yourself down here to know what bath it means: the long one, the one you don't
+come back up from. A kappa attends a guest //into// the water, and draws something out of them under it,
+and keeps it. The clean smell is the bait — the cleanest, cruelest bait the deep has used on you yet.
+But the law of the house runs both ways, and you remember it: a guest who bows is bowed to, and a kappa,
+bowing, spills its dish.
+
+To bow back invokes the law the attendant cannot refuse — it //must// return the bow, and returning it
+tips the dish off its crown, and a kappa without its water is undone, all its drowning strength poured
+out on the tile. The catch is yours: a bow like that wants a body that still bends like a person's, a
+spine the deep hasn't set into something else.
+<<linkreplace "Bow to the attendant, low and proper, as a guest should">><<nobr>>
+<<if setup.composedEnoughToBow()>>
+<<set $kappaBested to true>><<set $kappaBowed to true>><<run setup.soothe(setup.DISH_CLEANSE)>>
+You bow — and it is a //real// bow, the body still remembering how, the back still willing — and the
+attendant's courtesy is a reflex far older than its hunger: it bows back, lower than you. The dish on
+its crown tips, and the clear water in it — real water, sky-water, rain that fell on the upper world
+and was carried down here a thimble at a time and hoarded against exactly this — pours out across the
+blue tile and over your bare feet, and the attendant folds in on itself with a small wet sound of pure
+dismay, all its strength gone out with the water. Where the clean rain runs over you, some of the deep
+washes off.
+//(the spilled dish-water washes some of the deep off you — corruption eased)//
+
+<<link "Step past the bowed attendant, into the quiet of the baths">><<goto "TheBathhouse">><</link>>
+<<else>>
+You go to bow — and you cannot. Not properly. The thing the deep has been making of you will not bend
+that way; what comes out of your body is a lurch, a crook-backed parody of a bow, and the attendant
+reads it instantly for what it is — not a guest but another of the deep's half-made things putting on
+airs — and the kindness goes out of its beaked face all at once. Its dish does not spill. It comes for
+you across the wet tile with no courtesy left in it at all.
+<<link "Then there's nothing for it but the hard way">><<run setup.startFight("kappa", "TheBathhouseCleared")>><<goto "Combat">><</link>>
+<</if>>
+<</nobr>><</linkreplace>>
+
+Or refuse the ritual outright — keep your guard up, your clothes on, and put the attendant down before
+it can work you anywhere near the water. A kappa out of its element is a small thing; a kappa in its
+own bathhouse, on its own wet tile, with its dish full on its head, is not the small thing it looks.
+<<scentof "kappa">>
+<<link "Refuse the bath — put the attendant down by force">><<run setup.startFight("kappa", "TheBathhouseCleared")>><<goto "Combat">><</link>>
+
+<<link "Keep your guard up and back out to the plaza, unattended">><<goto "DeepHub">><</link>>
+<</if>>
+
+

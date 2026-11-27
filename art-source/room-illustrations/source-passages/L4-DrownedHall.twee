@@ -1,0 +1,32 @@
+:: DrownedHall [deep]
+<<corrupt "torso" "filth" 3>>
+The stair down is older than the sewer above it — undressed stone, the treads
+worn into shallow bowls by feet that weren't yours. It lets you out into a
+flooded hall the brickwork upstairs gave no reason to expect: pillared, vaulted,
+far too large, the black water standing dead still and throwing back the dark
+like a polished floor.
+
+No machines here, no rats. The smell has changed too — under the sewage,
+something older and colder, the breath of a place sealed a very long time. Your
+reflection in the standing water holds steady when you move and lags a half-beat
+behind when you stop, and you decide not to look at it again.
+
+<<if $sealed>>
+The stair you came down by is not behind you anymore — only weeping wall where it
+was, and the longer you look the less certain you become that it was ever a stair.
+To press your hands to that wall and search it in earnest — to go looking for a way
+the place has so patiently convinced you never existed — would not be searching. It
+would be the moment you stop being someone who is leaving. There would be no coming
+back from it; it is, you understand, an ending.
+<<elseif $deepTurns gte setup.SEAL_WARN>>
+The stair behind you is harder to keep in mind than it should be.
+<</if>>
+
+<<link "Wade deeper, toward the pillared dark">><<goto "DeepHub">><</link>>
+<<if $sealed>>
+<<link "Search the wall in earnest — stop being someone who is leaving (an ending)">><<goto "EndingResident">><</link>>
+<<else>>
+<<link "Back up the old stair, into the drains">><<goto "TheOlderStair">><</link>>
+<</if>>
+
+

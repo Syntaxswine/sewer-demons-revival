@@ -102,7 +102,7 @@ walking guards and mid-route reload/resume. The first headless workflow is
 complete. A renderer/input workflow follows these gates.
 
 The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
-contains sixty-seven selected ImageGen views across L1, L2, L3 and L5. Each picture has its
+contains seventy-one selected ImageGen views across L1, L2, L3, L4 and L5. Each picture has its
 original description, full-resolution file, prompt and retained revisions.
 Portable HTML/ZIP review packs are exported under `output/art-review/`; the
 Artist continues through the nine-level queue. The
@@ -142,6 +142,8 @@ WarmSilt and the two initial creature encounters.
 add OldOutfall, Inscription, CisternOverflow, BrokenSiphon, TanneryDrain,
 RootCellar, Dripstone and SumpGalleries, completing all 20 L3 entries and their
 24 passage dispositions. L1, L2 and L3 are ready for review; the Artist continues L4.
+[Batch nineteen](docs/reviews/2026-11-27-a3-batch-019.md) begins L4 with
+DrownedHall, DeepHub, the corrected Bathhouse and ReflectingHall.
 
 ## Sources
 
