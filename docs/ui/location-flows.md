@@ -54,6 +54,8 @@ eligibility at commit. Nearby decorations do not automatically grant effects.
 +-------------------------------------------------------+
 ```
 
+The current flat C4 producer has no available real stair route. The pending-route
+panel describes the next tranche, not an enabled capability in this checkpoint.
 A supported stair action is an interaction supplied by the host. Only a later
 explicit advance-traversal request progresses it, in steps of at most .25 s.
 Opening/reopening this panel, loading a save, focusing a button and reading the
@@ -85,5 +87,6 @@ Only authoritative accepted events are presented, once. Receipt storage and
 event deduplication remain the host's responsibility.
 
 These are flow schematics, not rendered skins, browser/input accessibility
-measurements, camera choices or a playable workflow proof. The fixed C4 producer
-will supply the native story/pose/action bridge before those later checks.
+measurements, camera choices or a playable workflow proof. The fixed flat C4
+producer has supplied a real story/pose/action bridge; its final stair producer
+must supply actual traversal/restore evidence before those later checks.

@@ -88,8 +88,9 @@ The [initial U2 packet](u2-protocol-review.md) records the pure current-location
 projection, bounded walk/interaction/traversal intents and direct Node checks.
 The [module guide](../../packages/location-view/README.md) specifies the API;
 [location flow notes](location-flows.md) retain the painterly surface direction.
-The real fixed C4 producer bridge follows its delivery. No native map, engine,
-renderer, camera or browser workflow claim comes from UI protocol fixtures.
+The [flat C4 bridge](u2-flat-c4-review.md) now records the real installed
+producer proof; the final stair/restore bridge follows its fixed producer.
+UI protocol fixtures alone certify no native map, engine or rendered workflow.
 
 ## Review criteria for implemented UI
 

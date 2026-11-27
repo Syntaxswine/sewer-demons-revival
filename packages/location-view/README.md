@@ -97,7 +97,7 @@ during traversal. The host must recheck commit eligibility after every preview.
 The host owns context-first receipt checks, canonical idempotency, whole-save
 acceptance, range/collision/support, physical/story state, RNG and resources.
 An available preview or a well-formed intent is never permission to apply an
-effect locally. C4 will supply the live proof; protocol fixtures do not do so.
+effect locally. The [flat C4 bridge](../../docs/ui/u2-flat-c4-review.md) now supplies a live proof; real stair traversal remains pending.
 
 ## Validation and integration
 
@@ -109,12 +109,14 @@ npm run check
 npm test
 ```
 
-The initial checkpoint has **46 direct U2 tests** plus **116 passing existing
-root tests**. Root export/whitelist/test discovery remain with Coder/Architect;
+The initial checkpoint had 46 direct U2 tests. With the real flat C4 bridge,
+there are now **53 direct U2 tests** plus **116 passing existing root tests**. Root export/whitelist/test discovery remain with Coder/Architect;
 until integration, import this file directly and run the U2 command explicitly.
 The `index.d.mts` declarations describe UI-owned outputs; no TypeScript compiler
 or new runtime dependency is adopted.
 
 See the [initial U2 packet](../../docs/ui/u2-protocol-review.md) and
-[location flow notes](../../docs/ui/location-flows.md). No renderer, accepted
-physical map, real movement, installed-engine or C4 bridge claim is made here.
+[location flow notes](../../docs/ui/location-flows.md). Protocol fixtures alone
+make no renderer or full-stair claim. The separate
+[flat C4 packet](../../docs/ui/u2-flat-c4-review.md) records the actual installed
+map/host bridge; the runtime module itself still imports no SDK.
