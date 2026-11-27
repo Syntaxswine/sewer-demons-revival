@@ -1,0 +1,24 @@
+:: ThePumpRoom [upper]
+Off the sump there is a dry room — actually dry, the first dry floor since the
+sack — where the old lift-pumps sit cold and enormous under a film of honest dust
+instead of slime. The air is merely stale, not poisonous. The door still shuts.
+
+Deeper in, the room is a quiet cathedral of dead machinery: the pumps rise on their
+plinths in a row, painted a green that has only faded and not rotted, their great
+casings stencilled with serial numbers and a maker's name and the date of a last
+inspection that someone, once, was paid to come down and sign. A chair is tipped over
+by the control board. A jacket hangs on a hook. Whoever kept this room walked out of
+it one ordinary shift and was simply never replaced, and the dust has been settling,
+politely, undisturbed, ever since.
+
+You put your back to a machine that has not turned in fifty years and, for a
+little while, you are nobody's prey. The shaking in your hands settles. The
+shallow burns and the chemical stings stop mattering quite so much. You breathe.
+<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>
+
+<<link "A clean-looking basin, through the far door">><<goto "TheBackflow">><</link>>
+<<link "Back to the confluence">><<goto "Confluence">><</link>>
+
+
+/* ---------- CACHES / PUZZLE ---------- */
+
