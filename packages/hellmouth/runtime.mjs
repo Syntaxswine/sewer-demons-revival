@@ -34,6 +34,11 @@ export function bindHellmouthDefinition(definition) {
     requireThat(digest(scene.world)===fixedWorldDigest && digest(staticInteractions)===fixedInteractionDigest,'GEOMETRY_IDENTITY');
     const {actor}=scene;
     requireThat(actor.id===initialActor.id && actor.heightM===BODY_PROFILE.heightM && actor.radiusM===BODY_PROFILE.radiusM && actor.speedMps===BODY_PROFILE.speedMps,'BODY_IDENTITY');
+    for(const boundary of fixed.boundaries) if(actor.floorId===boundary.floorId) {
+      const signed=(actor.position.x-boundary.point.x)*boundary.normal.x+(actor.position.y-boundary.point.y)*boundary.normal.y;
+      const projected={...actor.position,x:actor.position.x-signed*boundary.normal.x,y:actor.position.y-signed*boundary.normal.y};
+      requireThat(!(signed*boundary.outwardDirection>1e-7&&pointIn(projected,boundary.bounds)),'UNSUPPORTED_DESTINATION_POSE');
+    }
     const queries=queriesFor(scene);
     if(!actor.traversal) {
       const landing={floorId:actor.floorId,position:actor.position};
@@ -149,13 +154,14 @@ export function bindHellmouthDefinition(definition) {
           if(command.kind==='walk') {
             // The unbuilt destination is a declared capability boundary, not
             // fabricated supporting ground or an invisible permanent wall.
-            if(!scene.actor.traversal) {
-              const {direction,seconds}=command.payload, step=scene.actor.speedMps*seconds;
-              const intended={x:before.x+direction.x*step,y:before.y+direction.y*step,h:before.h};
-              for(const {portal,direction:crossDirection} of crossedPortals(fixed.boundaries,before,intended,scene.actor.floorId))
-                requireThat(crossDirection!==portal.outwardDirection,'MAP_DESTINATION_UNSUPPORTED');
-            }
-            result=walkActor(scene.interactions,scene.actor,command.payload,queries);
+            // Use the SDK's actual displacement, including short vectors. The
+            // capability check runs before its supporting-floor/body queries.
+            const movementQueries={...queries,walk(value) {
+              for(const {portal,direction} of crossedPortals(fixed.boundaries,value.from,value.to,value.actor.floorId))
+                if(direction===portal.outwardDirection)return {ok:false,code:'MAP_DESTINATION_UNSUPPORTED',reason:'The passage beyond this map is not yet connected.'};
+              return queries.walk(value);
+            }};
+            result=walkActor(scene.interactions,scene.actor,command.payload,movementQueries);
           }
           else if(command.kind==='advance-traversal') {
             requireThat(scene.actor.traversal,'NOT_TRAVERSING');

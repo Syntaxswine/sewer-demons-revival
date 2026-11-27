@@ -50,7 +50,7 @@ if (manifest.name !== '@nautilus-engine/core' || provenance.source.commit !== pi
 const archives = join(task,'archives'); mkdirSync(archives);
 const coreTar = join(archives,basename(packed.file)); copyFileSync(packed.file,coreTar);
 const selection = {schemaVersion:1,repository:'https://github.com/Syntaxswine/nautilus-engine',commit:pin,tree,profile:'core',packageName:manifest.name,packageVersion:manifest.version,archiveSHA256:hash(coreTar),payloadSHA256:provenance.source.payloadSHA256,
-  publicImports:['@nautilus-engine/core/world','@nautilus-engine/core/interactions','@nautilus-engine/core/capabilities'],authority:'Revival retains story, overmap, life/profile state, RNG, clock, transactions and complete saves. The current physical binding is a semantic conformance fixture.'};
+  publicImports:['@nautilus-engine/core/world','@nautilus-engine/core/interactions','@nautilus-engine/core/capabilities'],authority:'Revival retains story, overmap, life/profile state, RNG, clock, transactions and complete saves. C3 is a separate semantic conformance fixture. Selected native Hellmouth bindings use accepted authored data and their separately recorded installed proofs.'};
 writeFileSync(join(root,'source/nautilus-selection.json'),JSON.stringify(selection,null,2)+'\n');
 const own = JSON.parse(npm(['pack','--ignore-scripts','--json','--pack-destination',archives],root))[0], ownTar = join(archives,own.filename);
 mkdirSync(consumer);
@@ -65,13 +65,17 @@ const hasHellmouth=JSON.parse(readFileSync(join(root,'source/hellmouth-selection
 if(hasHellmouth) {
   copyFileSync(join(root,'tools/migration/hellmouth-scenario.mjs'),join(consumer,'hellmouth-scenario.mjs'));
   copyFileSync(join(root,'tools/migration/installed-hellmouth.mjs'),join(consumer,'installed-hellmouth.mjs'));
-  console.log(run(process.execPath,['installed-hellmouth.mjs'],consumer).trim());
+  const finalGeometry=JSON.parse(readFileSync(join(root,'source/hellmouth-selection.json'),'utf8')).productionGeometry.enableStairs;
+  if(finalGeometry)copyFileSync(join(root,'source/evidence/c4-flat-save.json'),join(consumer,'previous-flat-save.json'));
+  console.log(run(process.execPath,['installed-hellmouth.mjs',...(finalGeometry?['--previous-flat-save','previous-flat-save.json']:[])],consumer).trim());
   const report=JSON.parse(readFileSync(join(consumer,'hellmouth-report.json'),'utf8'));
+  const prefix=report.scope==='flat-and-authored-stairs'?'c4-final':'c4-flat';
   report.archives={core:{sha256:hash(coreTar),bytes:readFileSync(coreTar).length},revival:{sha256:hash(ownTar),bytes:readFileSync(ownTar).length}};
   mkdirSync(join(root,'source/evidence'),{recursive:true});
-  writeFileSync(join(root,'source/evidence/c4-flat-installed.json'),JSON.stringify(report,null,2)+'\n');
-  for(const [from,to] of [['hellmouth-snapshots.json','c4-flat-snapshots.json'],['hellmouth-scenario-save.json','c4-flat-save.json'],['hellmouth-commands.json','c4-flat-commands.json']])
-    copyFileSync(join(consumer,from),join(root,'source/evidence',to));
+  writeFileSync(join(root,`source/evidence/${prefix}-installed.json`),JSON.stringify(report,null,2)+'\n');
+  for(const [from,suffix] of [['hellmouth-snapshots.json','snapshots'],['hellmouth-scenario-save.json','save'],['hellmouth-commands.json','commands']])
+    copyFileSync(join(consumer,from),join(root,'source/evidence',`${prefix}-${suffix}.json`));
+  if(existsSync(join(consumer,'hellmouth-stair-save.json')))copyFileSync(join(consumer,'hellmouth-stair-save.json'),join(root,'source/evidence',`${prefix}-stair-save.json`));
 }
 const proof = JSON.parse(readFileSync(join(consumer,'proof-report.json'),'utf8'));
 const evidence = {...proof,toolchain:{node:process.version,npm:npm(['--version'],root).trim()},archives:{core:{sha256:hash(coreTar),bytes:readFileSync(coreTar).length},revival:{sha256:hash(ownTar),bytes:readFileSync(ownTar).length}},

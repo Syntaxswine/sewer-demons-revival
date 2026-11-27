@@ -39,8 +39,8 @@ owns source/domain migration and constrained nine-level generation; Artist owns
 the source-linked modular location atlas and first Hellmouth kit; UI owns the
 headless overmap discovery/navigation projection and future interface design.
 
-Initial behavioral test batches run in Node, without an art or renderer
-dependency. They cover source/gates, real domain effects, commands/saves,
+Behavioral test batches run in Node without a DOM or renderer. They cover
+source/gates, real domain effects, commands/saves,
 generation and an installed public engine consumer. Accepted artwork then
 informs local physical maps; visual/input/playable review follows the relevant
 headless gates. See the [shared overmap boundary](docs/contracts/run-overmap-v1.md).
@@ -70,8 +70,8 @@ Camera, combat conversion, final cast and release platforms remain open.
 
 The [C3 acceptance record](docs/reviews/2026-11-26-c3-installed.md) documents the
 installed public dependency proof, complete compound save, run-bound commands
-and fixed scene validation. Its geometry is a semantic fixture; accepted room
-art and native physical maps remain separate work.
+and fixed scene validation. Its geometry is a semantic fixture. The native
+binding described below consumes the accepted Hellmouth art.
 
 The [U1 acceptance record](docs/reviews/2026-11-26-u1-overmap-ui.md) records the
 discovery-safe projection and actual C2 host bridge. Import it through
@@ -84,18 +84,21 @@ The [A1 acceptance record](docs/reviews/2026-11-26-a1-art.md),
 [Hellmouth handoff](docs/art/hellmouth-handoff.md) retain source-linked forms,
 painterly skins, editable sculpture and measured connection points. The
 [native assembly constraints](docs/contracts/native-assembly-v1.md) govern later
-physical binding; these assets do not yet provide walkable maps or collision.
+physical binding. A2 supplies their selected source-backed traversal data.
 
 The active next round is the [walkable Hellmouth project](docs/projects/hellmouth-walkable.md):
 Artist authors traversal data from the accepted kit, Coder binds actual headless
 walking/story/saves, and UI builds the current-location/action projection. Its
 [walking contract](docs/contracts/hellmouth-walk-v1.md) keeps the first tests
 headless and records the physical/story boundary before native integration.
-The [early A2 flat-path packet](docs/reviews/2026-11-27-a2-flat.md) and
-[C4 flat-map host](docs/reviews/2026-11-27-c4-flat.md) are accepted. The real
-Hellmouth hub, side Arrivals and rear Throat now connect physical walking to
-selected original story effects and complete saves through the installed core.
-Stair clearance and the current-location UI bridge remain in progress.
+The [complete A2 packet](docs/reviews/2026-11-27-a2-complete.md) and
+[C4 native host](docs/reviews/2026-11-27-c4-complete.md) are accepted. The real
+Hellmouth hub, side Arrivals and rear Throat connect physical walking to selected
+original story effects and complete saves. Both stair flights work in both
+directions with mid-route restore through the installed public core.
+The [current-location UI and flat bridge](docs/reviews/2026-11-27-u2-flat.md)
+are accepted at `sewer-demons-revival/location-view`; the final stair bridge
+is in review. A renderer/input workflow follows these headless gates.
 
 ## Sources
 

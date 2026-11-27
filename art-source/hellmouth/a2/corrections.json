@@ -53,11 +53,63 @@
         "y": 9.05,
         "h": -2.7
       }
+    },
+    {
+      "id": "a2-gullet-clearance-shell",
+      "replacesA1MeshId": "gullet-shadow-shell",
+      "nativeHReliefM": {
+        "longitudinalU": [
+          0,
+          0.125,
+          0.25,
+          0.375,
+          0.5,
+          0.625,
+          1
+        ],
+        "offsetH": [
+          0,
+          0.42,
+          0.34,
+          0.24,
+          0.16,
+          0.12,
+          0.12
+        ]
+      },
+      "reason": "A1's gullet edge intersects the standing-body envelope beside the first flight and over the middle landing. Relieve this single shell locally: maximum .42 m beside the last descending treads, tapering to .12 m at the landing/back. Retain all stair/floor heights, body size and other A1 components. This is an explicit A2 replacement; the A1 file is unchanged."
     }
   ],
-  "sourceTriangles": 78,
-  "productionTriangles": 26,
+  "sourceTriangles": 942,
+  "productionTriangles": 314,
   "productionFraction": 0.3333333333333333,
   "method": "Dense procedural source first, retain every third row. Existing A1 paint/UV atlas reused; no raster or model shrinking.",
-  "reviewStatus": "New A2 geometry for explicit review; does not alter accepted A1 files."
+  "reviewStatus": "New A2 geometry for explicit review; does not alter accepted A1 files.",
+  "renderAssembly": {
+    "entry": "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+    "unchangedA1Buffer": "assets/rooms/hellmouth/hellmouth-production.bin",
+    "correctionBuffer": "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+    "suppressMeshIds": [
+      "gullet-shadow-shell"
+    ],
+    "replacementMeshIds": [
+      "a2-gullet-clearance-shell"
+    ],
+    "addedMeshIds": [
+      "a2-primer-bone-cap.0",
+      "a2-primer-bone-cap.1",
+      "a2-primer-bone-cap.2",
+      "a2-primer-bone-cap.3",
+      "a2-primer-bone-cap.4",
+      "a2-primer-bone-cap.5",
+      "a2-primer-name-band",
+      "a2-rear-endpoint-landing.0",
+      "a2-rear-endpoint-landing.1",
+      "a2-rear-endpoint-landing.2",
+      "a2-rear-endpoint-landing.3",
+      "a2-rear-endpoint-landing.4",
+      "a2-rear-endpoint-landing.5"
+    ],
+    "rule": "Load the composed entry once. It suppresses the original node's mesh binding and includes the corrected shell and additions; do not also render the independent A1/correction scenes."
+  }
 }

@@ -43,6 +43,12 @@ anchors consistently, and retains it as immutable binding identity. No mirroring
 Snapshot poses are in that declared query-world metre frame. Narrative L5 is
 independent of native floor IDs/heights.
 
+The final A2 composed scene explicitly replaces `gullet-shadow-shell` with
+`a2-gullet-clearance-shell`; its active geometry and query proxies must agree.
+For the public SDK's strict monotonic route check, a path height within 1e-7 m
+of an explicit authored floor elevation may snap to that elevation. Record each
+adapter snap in binding identity and preserve the original sidecar bytes.
+
 ## Passage and action policy
 
 The story hub covers jaw, front throat and the side-room approach. A2 places the
@@ -69,6 +75,13 @@ Its unimplemented work bargains and swallow/cross-level endings stay unsupported
 Both stair flights may be walked without entering an unbuilt L6 map. Mark the
 unbound destination as a map capability refusal rather than inventing new prose,
 an L6 room, a permanent wall or a successful passage.
+
+Final A2 retains the Shambles source point at native y=8.50 and declares a
+body-centre stop at y=8.80 on the lower landing. Check the SDK's actual requested
+walk segment against that stop before support refusal, including short input
+vectors. Outward contact with the plane within 1e-7 m, including exact arrival,
+refuses conservatively. A valid on-plane restore and tangential/inward movement
+remain allowed. The stop grants no extra support or campaign transition.
 
 Primer learning requires the current passage, a supported approach from the
 inward side, physical reach and the original source eligibility at commit. Range

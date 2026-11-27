@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "C4 accepted early A2 flat authoring; stairs unavailable. Installed engine conformance is separately evidenced.",
+  "status": "C4 accepted final A2 authoring, including stairs; installed engine conformance is separately evidenced.",
   "nativeProfile": "hellmouth-authored-aabb-route-v1",
   "bodyProfile": {
     "id": "human-standing-175-v1",
@@ -38,16 +38,17 @@
     ]
   },
   "productionGeometry": {
-    "commit": "d1fc681f1b537e3cac7cac8d05bdea7dd18d1d0d",
-    "tree": "abb078711edefdc7feeb1cf00379643f87e8bbe0",
-    "acceptance": "Architect accepted early flat authoring only",
+    "commit": "ea68a3ea93f01449a15c028f5927c68b853bf56b",
+    "tree": "5b134d98064210dacf6252efff6f01d58cb05634",
+    "acceptance": "Architect accepted final A2 authoring",
+    "enableStairs": true,
     "sidecar": {
       "path": "assets/rooms/hellmouth/traversal-v1.json",
-      "sha256": "e4741ac88d961f13f5d5578750f3e46650a0481ef62ca8d3190f16fabf34f714",
-      "bytes": 910166,
-      "recordDigest": "9137b291b0606f76bfe4039dc926662fd9245ebedbbab51fad2158e184e2f993"
+      "sha256": "d5750d7f046d9cf6b3036dcaa114d81b86b15c54e6d3e8a4dfbbc9f4c0a013b8",
+      "bytes": 1261872,
+      "recordDigest": "9bd0415ce30967165991f074ea4b9236eb653b70efb6a37df857da44eb31242e"
     },
-    "definitionDigest": "256504f2ec84159258aba3c0f3a190ef204ff61d2b5365a9db974e6251cf7680",
+    "definitionDigest": "430bbb20893fcb5365cacfb348b970d26204cf52d6a0d4e8bf7a30a24cb8df76",
     "sourceFiles": [
       {
         "path": "assets/rooms/hellmouth/hellmouth-production.gltf",
@@ -71,17 +72,23 @@
       },
       {
         "path": "assets/rooms/hellmouth/hellmouth-a2-correction.gltf",
-        "sha256": "013b65c2e69e084cd65f97db0ec2169b228417428199aad7ea03a68fe04ab435",
+        "sha256": "f3ca4a6da467f5342abbb8c0d6ac9104d38e1c29a11013c831c97142d80e5f8b",
         "role": "a2-correction"
       },
       {
         "path": "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
-        "sha256": "99a76f171cb555dfe171d23bc3e3a49e0aaedc826312ecb7a2055d499d9136c9",
+        "sha256": "c836846f9e9e280bea57db05eb81e087cd504c274bd3a1cd38c5540b12886cf9",
         "role": "a2-correction"
+      },
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+        "sha256": "dc4bd8de3238e52d377a7bbea306728d3ad34138d6e5df806fc123f9b5b10be2",
+        "role": "active-composition"
       }
     ],
     "sourceMeshNames": [
       "a2-corrections",
+      "a2-gullet-clearance-shell",
       "a2-primer-bone-cap.0",
       "a2-primer-bone-cap.1",
       "a2-primer-bone-cap.2",
@@ -195,6 +202,7 @@
       "fused-lip-tooth-07",
       "fused-lip-tooth-08",
       "gullet-shadow-shell",
+      "hellmouth-a2-layout-a",
       "hellmouth-protected-bundle",
       "holding-pen-bar-6.00",
       "holding-pen-bar-6.35",
@@ -438,12 +446,42 @@
       "yawRadians": 0,
       "determinant": 1
     },
+    "sceneComposition": {
+      "nativeCoordinateTransform": "identity; C4 query-world translation is separate",
+      "omittedAcceptedMeshIds": [
+        "gullet-shadow-shell"
+      ],
+      "path": "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+      "replacementMeshIds": [
+        "a2-gullet-clearance-shell"
+      ]
+    },
+    "pathNormalization": [
+      {
+        "routeId": "stair.first",
+        "pointIndex": 18,
+        "floorId": "floor.hellmouth.stair-turn",
+        "originalHeightM": -1.350000023841858,
+        "queryArtHeightM": -1.35,
+        "deltaM": 2.3841857821338408e-8,
+        "toleranceM": 1e-7
+      },
+      {
+        "routeId": "stair.return",
+        "pointIndex": 18,
+        "floorId": "floor.hellmouth.stair-bottom",
+        "originalHeightM": -2.700000047683716,
+        "queryArtHeightM": -2.7,
+        "deltaM": 4.7683715642676816e-8,
+        "toleranceM": 1e-7
+      }
+    ],
     "counts": {
       "supports": 10,
-      "blockers": 1385,
+      "blockers": 1881,
       "passages": 2,
-      "enabledStairs": 0,
-      "unavailableStairs": 2
+      "enabledStairs": 2,
+      "unavailableStairs": 0
     }
   },
   "testGeometry": "tests/hellmouth/runtime-fixture.mjs is test-only, excluded from the package and never an A1/A2 geometry proof.",

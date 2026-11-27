@@ -1,0 +1,958 @@
+{
+  "schemaVersion": 1,
+  "ok": true,
+  "profile": "c4-actual-a2-stairs-public-package",
+  "scope": "flat-and-authored-stairs",
+  "context": {
+    "bindingDigest": "88c422368b2eada7b384a90e8166f732fe715ccc638b348506e636bd3ccbf6cf",
+    "bodyProfileId": "human-standing-175-v1",
+    "mapId": "hellmouth-a2-layout-a-v1",
+    "runId": "c4-final-a2",
+    "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e"
+  },
+  "art": {
+    "commit": "ea68a3ea93f01449a15c028f5927c68b853bf56b",
+    "tree": "5b134d98064210dacf6252efff6f01d58cb05634",
+    "acceptance": "Architect accepted final A2 authoring",
+    "enableStairs": true,
+    "sidecar": {
+      "path": "assets/rooms/hellmouth/traversal-v1.json",
+      "sha256": "d5750d7f046d9cf6b3036dcaa114d81b86b15c54e6d3e8a4dfbbc9f4c0a013b8",
+      "bytes": 1261872,
+      "recordDigest": "9bd0415ce30967165991f074ea4b9236eb653b70efb6a37df857da44eb31242e"
+    },
+    "definitionDigest": "430bbb20893fcb5365cacfb348b970d26204cf52d6a0d4e8bf7a30a24cb8df76",
+    "sourceFiles": [
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-production.gltf",
+        "sha256": "e8917910e74534eed9c86f6ae078c8624534dce6746a6b5455fe1fcdca9f3797",
+        "role": "accepted-a1"
+      },
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-production.bin",
+        "sha256": "b2304d9fc9ca76dbd7adcf1fd5e4101e065d58a62e4f12afc536a2587571bda6",
+        "role": "accepted-a1"
+      },
+      {
+        "path": "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+        "sha256": "3b1d15587f3bd827f034cdc62f531b43418f4685351025eaf38dc351831defc6",
+        "role": "accepted-a1"
+      },
+      {
+        "path": "assets/rooms/hellmouth/materials/detail-skins.png",
+        "sha256": "150de4c596a6ccf69d0b80b7b71c3880c8977b753c24f8ffd9c8034fa3b77c98",
+        "role": "accepted-a1"
+      },
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-a2-correction.gltf",
+        "sha256": "f3ca4a6da467f5342abbb8c0d6ac9104d38e1c29a11013c831c97142d80e5f8b",
+        "role": "a2-correction"
+      },
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+        "sha256": "c836846f9e9e280bea57db05eb81e087cd504c274bd3a1cd38c5540b12886cf9",
+        "role": "a2-correction"
+      },
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+        "sha256": "dc4bd8de3238e52d377a7bbea306728d3ad34138d6e5df806fc123f9b5b10be2",
+        "role": "active-composition"
+      }
+    ],
+    "sourceMeshNames": [
+      "a2-corrections",
+      "a2-gullet-clearance-shell",
+      "a2-primer-bone-cap.0",
+      "a2-primer-bone-cap.1",
+      "a2-primer-bone-cap.2",
+      "a2-primer-bone-cap.3",
+      "a2-primer-bone-cap.4",
+      "a2-primer-bone-cap.5",
+      "a2-primer-name-band",
+      "a2-rear-endpoint-landing.0",
+      "a2-rear-endpoint-landing.1",
+      "a2-rear-endpoint-landing.2",
+      "a2-rear-endpoint-landing.3",
+      "a2-rear-endpoint-landing.4",
+      "a2-rear-endpoint-landing.5",
+      "arrival-collar-floor.0",
+      "arrival-collar-floor.1",
+      "arrival-collar-floor.2",
+      "arrival-collar-floor.3",
+      "arrival-collar-floor.4",
+      "arrival-collar-floor.5",
+      "arrival-collar-jamb-3.68.0",
+      "arrival-collar-jamb-3.68.1",
+      "arrival-collar-jamb-3.68.2",
+      "arrival-collar-jamb-3.68.3",
+      "arrival-collar-jamb-3.68.4",
+      "arrival-collar-jamb-3.68.5",
+      "arrival-collar-jamb-5.8.0",
+      "arrival-collar-jamb-5.8.1",
+      "arrival-collar-jamb-5.8.2",
+      "arrival-collar-jamb-5.8.3",
+      "arrival-collar-jamb-5.8.4",
+      "arrival-collar-jamb-5.8.5",
+      "arrival-collar-lintel.0",
+      "arrival-collar-lintel.1",
+      "arrival-collar-lintel.2",
+      "arrival-collar-lintel.3",
+      "arrival-collar-lintel.4",
+      "arrival-collar-lintel.5",
+      "arrivals",
+      "bell-sized-uvula",
+      "bench-foot-0-4.37.0",
+      "bench-foot-0-4.37.1",
+      "bench-foot-0-4.37.2",
+      "bench-foot-0-4.37.3",
+      "bench-foot-0-4.37.4",
+      "bench-foot-0-4.37.5",
+      "bench-foot-0-5.97.0",
+      "bench-foot-0-5.97.1",
+      "bench-foot-0-5.97.2",
+      "bench-foot-0-5.97.3",
+      "bench-foot-0-5.97.4",
+      "bench-foot-0-5.97.5",
+      "bench-foot-1-7.0200000000000005.0",
+      "bench-foot-1-7.0200000000000005.1",
+      "bench-foot-1-7.0200000000000005.2",
+      "bench-foot-1-7.0200000000000005.3",
+      "bench-foot-1-7.0200000000000005.4",
+      "bench-foot-1-7.0200000000000005.5",
+      "bench-foot-1-8.620000000000001.0",
+      "bench-foot-1-8.620000000000001.1",
+      "bench-foot-1-8.620000000000001.2",
+      "bench-foot-1-8.620000000000001.3",
+      "bench-foot-1-8.620000000000001.4",
+      "bench-foot-1-8.620000000000001.5",
+      "bone-threshold-floor.0",
+      "bone-threshold-floor.1",
+      "bone-threshold-floor.2",
+      "bone-threshold-floor.3",
+      "bone-threshold-floor.4",
+      "bone-threshold-floor.5",
+      "central-swallow-approach.0",
+      "central-swallow-approach.1",
+      "central-swallow-approach.2",
+      "central-swallow-approach.3",
+      "central-swallow-approach.4",
+      "central-swallow-approach.5",
+      "collar",
+      "counter-ledge.0",
+      "counter-ledge.1",
+      "counter-ledge.2",
+      "counter-ledge.3",
+      "counter-ledge.4",
+      "counter-ledge.5",
+      "discarded-sack-0",
+      "discarded-sack-1",
+      "discarded-sack-2",
+      "discarded-sack-3",
+      "discarded-sack-4",
+      "discarded-sack-5",
+      "discarded-sack-6",
+      "dripstone-fang-00",
+      "dripstone-fang-01",
+      "dripstone-fang-02",
+      "dripstone-fang-03",
+      "dripstone-fang-04",
+      "dripstone-fang-05",
+      "dripstone-fang-06",
+      "dripstone-fang-07",
+      "dripstone-fang-08",
+      "dripstone-fang-09",
+      "dripstone-fang-10",
+      "dripstone-fang-11",
+      "dripstone-fang-12",
+      "fused-bone-brow",
+      "fused-lip-tooth-00",
+      "fused-lip-tooth-01",
+      "fused-lip-tooth-02",
+      "fused-lip-tooth-03",
+      "fused-lip-tooth-04",
+      "fused-lip-tooth-05",
+      "fused-lip-tooth-06",
+      "fused-lip-tooth-07",
+      "fused-lip-tooth-08",
+      "gullet-shadow-shell",
+      "hellmouth-a2-layout-a",
+      "hellmouth-protected-bundle",
+      "holding-pen-bar-6.00",
+      "holding-pen-bar-6.35",
+      "holding-pen-bar-6.70",
+      "holding-pen-bar-7.05",
+      "holding-pen-bar-7.40",
+      "holding-pen-bar-7.75",
+      "holding-pen-bar-8.10",
+      "holding-pen-bar-8.45",
+      "holding-pen-bar-8.80",
+      "holding-pen-bar-9.15",
+      "holding-pen-rail-0.28.0",
+      "holding-pen-rail-0.28.1",
+      "holding-pen-rail-0.28.2",
+      "holding-pen-rail-0.28.3",
+      "holding-pen-rail-0.28.4",
+      "holding-pen-rail-0.28.5",
+      "holding-pen-rail-1.35.0",
+      "holding-pen-rail-1.35.1",
+      "holding-pen-rail-1.35.2",
+      "holding-pen-rail-1.35.3",
+      "holding-pen-rail-1.35.4",
+      "holding-pen-rail-1.35.5",
+      "inlet",
+      "inlet-spandrel--1",
+      "inlet-spandrel-1",
+      "inlet-walk--1",
+      "inlet-walk-1",
+      "inside-woodcut",
+      "inward-name-register",
+      "jaw",
+      "jaw-root--1",
+      "jaw-root-1",
+      "ledger-same-register",
+      "lower-jaw-lip",
+      "municipal-brick-vault",
+      "open-ledger.0",
+      "open-ledger.1",
+      "open-ledger.2",
+      "open-ledger.3",
+      "open-ledger.4",
+      "open-ledger.5",
+      "painted-channel-ripples",
+      "pink-throat-vault-0",
+      "pink-throat-vault-1",
+      "pink-throat-vault-2",
+      "rear-stair-first-0.0",
+      "rear-stair-first-0.1",
+      "rear-stair-first-0.2",
+      "rear-stair-first-0.3",
+      "rear-stair-first-0.4",
+      "rear-stair-first-0.5",
+      "rear-stair-first-1.0",
+      "rear-stair-first-1.1",
+      "rear-stair-first-1.2",
+      "rear-stair-first-1.3",
+      "rear-stair-first-1.4",
+      "rear-stair-first-1.5",
+      "rear-stair-first-2.0",
+      "rear-stair-first-2.1",
+      "rear-stair-first-2.2",
+      "rear-stair-first-2.3",
+      "rear-stair-first-2.4",
+      "rear-stair-first-2.5",
+      "rear-stair-first-3.0",
+      "rear-stair-first-3.1",
+      "rear-stair-first-3.2",
+      "rear-stair-first-3.3",
+      "rear-stair-first-3.4",
+      "rear-stair-first-3.5",
+      "rear-stair-first-4.0",
+      "rear-stair-first-4.1",
+      "rear-stair-first-4.2",
+      "rear-stair-first-4.3",
+      "rear-stair-first-4.4",
+      "rear-stair-first-4.5",
+      "rear-stair-first-5.0",
+      "rear-stair-first-5.1",
+      "rear-stair-first-5.2",
+      "rear-stair-first-5.3",
+      "rear-stair-first-5.4",
+      "rear-stair-first-5.5",
+      "rear-stair-first-6.0",
+      "rear-stair-first-6.1",
+      "rear-stair-first-6.2",
+      "rear-stair-first-6.3",
+      "rear-stair-first-6.4",
+      "rear-stair-first-6.5",
+      "rear-stair-first-7.0",
+      "rear-stair-first-7.1",
+      "rear-stair-first-7.2",
+      "rear-stair-first-7.3",
+      "rear-stair-first-7.4",
+      "rear-stair-first-7.5",
+      "rear-stair-first-8.0",
+      "rear-stair-first-8.1",
+      "rear-stair-first-8.2",
+      "rear-stair-first-8.3",
+      "rear-stair-first-8.4",
+      "rear-stair-first-8.5",
+      "rear-stair-return-0.0",
+      "rear-stair-return-0.1",
+      "rear-stair-return-0.2",
+      "rear-stair-return-0.3",
+      "rear-stair-return-0.4",
+      "rear-stair-return-0.5",
+      "rear-stair-return-1.0",
+      "rear-stair-return-1.1",
+      "rear-stair-return-1.2",
+      "rear-stair-return-1.3",
+      "rear-stair-return-1.4",
+      "rear-stair-return-1.5",
+      "rear-stair-return-2.0",
+      "rear-stair-return-2.1",
+      "rear-stair-return-2.2",
+      "rear-stair-return-2.3",
+      "rear-stair-return-2.4",
+      "rear-stair-return-2.5",
+      "rear-stair-return-3.0",
+      "rear-stair-return-3.1",
+      "rear-stair-return-3.2",
+      "rear-stair-return-3.3",
+      "rear-stair-return-3.4",
+      "rear-stair-return-3.5",
+      "rear-stair-return-4.0",
+      "rear-stair-return-4.1",
+      "rear-stair-return-4.2",
+      "rear-stair-return-4.3",
+      "rear-stair-return-4.4",
+      "rear-stair-return-4.5",
+      "rear-stair-return-5.0",
+      "rear-stair-return-5.1",
+      "rear-stair-return-5.2",
+      "rear-stair-return-5.3",
+      "rear-stair-return-5.4",
+      "rear-stair-return-5.5",
+      "rear-stair-return-6.0",
+      "rear-stair-return-6.1",
+      "rear-stair-return-6.2",
+      "rear-stair-return-6.3",
+      "rear-stair-return-6.4",
+      "rear-stair-return-6.5",
+      "rear-stair-return-7.0",
+      "rear-stair-return-7.1",
+      "rear-stair-return-7.2",
+      "rear-stair-return-7.3",
+      "rear-stair-return-7.4",
+      "rear-stair-return-7.5",
+      "rear-stair-return-8.0",
+      "rear-stair-return-8.1",
+      "rear-stair-return-8.2",
+      "rear-stair-return-8.3",
+      "rear-stair-return-8.4",
+      "rear-stair-return-8.5",
+      "rear-switchback-landing.0",
+      "rear-switchback-landing.1",
+      "rear-switchback-landing.2",
+      "rear-switchback-landing.3",
+      "rear-switchback-landing.4",
+      "rear-switchback-landing.5",
+      "reckoning-counter.0",
+      "reckoning-counter.1",
+      "reckoning-counter.2",
+      "reckoning-counter.3",
+      "reckoning-counter.4",
+      "reckoning-counter.5",
+      "reckoning-gutter.0",
+      "reckoning-gutter.1",
+      "reckoning-gutter.2",
+      "reckoning-gutter.3",
+      "reckoning-gutter.4",
+      "reckoning-gutter.5",
+      "sewer-channel",
+      "soft-throat-floor",
+      "stairs",
+      "switchback-rail--1",
+      "switchback-rail-1",
+      "throat",
+      "throat-rib-0",
+      "throat-rib-1",
+      "throat-rib-2",
+      "throat-rib-3",
+      "throat-rib-4",
+      "uvula",
+      "uvula-stem",
+      "waiting-room-back.0",
+      "waiting-room-back.1",
+      "waiting-room-back.2",
+      "waiting-room-back.3",
+      "waiting-room-back.4",
+      "waiting-room-back.5",
+      "waiting-room-far-wall.0",
+      "waiting-room-far-wall.1",
+      "waiting-room-far-wall.2",
+      "waiting-room-far-wall.3",
+      "waiting-room-far-wall.4",
+      "waiting-room-far-wall.5",
+      "waiting-room-slab.0",
+      "waiting-room-slab.1",
+      "waiting-room-slab.2",
+      "waiting-room-slab.3",
+      "waiting-room-slab.4",
+      "waiting-room-slab.5",
+      "woodcut-bone-backing.0",
+      "woodcut-bone-backing.1",
+      "woodcut-bone-backing.2",
+      "woodcut-bone-backing.3",
+      "woodcut-bone-backing.4",
+      "woodcut-bone-backing.5",
+      "worn-bench-back-0.0",
+      "worn-bench-back-0.1",
+      "worn-bench-back-0.2",
+      "worn-bench-back-0.3",
+      "worn-bench-back-0.4",
+      "worn-bench-back-0.5",
+      "worn-bench-back-1.0",
+      "worn-bench-back-1.1",
+      "worn-bench-back-1.2",
+      "worn-bench-back-1.3",
+      "worn-bench-back-1.4",
+      "worn-bench-back-1.5",
+      "worn-bench-seat-0.0",
+      "worn-bench-seat-0.1",
+      "worn-bench-seat-0.2",
+      "worn-bench-seat-0.3",
+      "worn-bench-seat-0.4",
+      "worn-bench-seat-0.5",
+      "worn-bench-seat-1.0",
+      "worn-bench-seat-1.1",
+      "worn-bench-seat-1.2",
+      "worn-bench-seat-1.3",
+      "worn-bench-seat-1.4",
+      "worn-bench-seat-1.5"
+    ],
+    "rootTransform": {
+      "translation": {
+        "x": 8,
+        "y": 8,
+        "h": 4
+      },
+      "yawRadians": 0,
+      "determinant": 1
+    },
+    "sceneComposition": {
+      "nativeCoordinateTransform": "identity; C4 query-world translation is separate",
+      "omittedAcceptedMeshIds": [
+        "gullet-shadow-shell"
+      ],
+      "path": "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+      "replacementMeshIds": [
+        "a2-gullet-clearance-shell"
+      ]
+    },
+    "pathNormalization": [
+      {
+        "routeId": "stair.first",
+        "pointIndex": 18,
+        "floorId": "floor.hellmouth.stair-turn",
+        "originalHeightM": -1.350000023841858,
+        "queryArtHeightM": -1.35,
+        "deltaM": 2.3841857821338408e-8,
+        "toleranceM": 1e-7
+      },
+      {
+        "routeId": "stair.return",
+        "pointIndex": 18,
+        "floorId": "floor.hellmouth.stair-bottom",
+        "originalHeightM": -2.700000047683716,
+        "queryArtHeightM": -2.7,
+        "deltaM": 4.7683715642676816e-8,
+        "toleranceM": 1e-7
+      }
+    ],
+    "counts": {
+      "supports": 10,
+      "blockers": 1881,
+      "passages": 2,
+      "enabledStairs": 2,
+      "unavailableStairs": 0
+    }
+  },
+  "passed": 23,
+  "results": [
+    {
+      "name": "actual jaw to Arrivals commits one original injured entry/rest with native feet",
+      "ok": true,
+      "clock": 30,
+      "events": [
+        "room-entered",
+        "word-hint-heard",
+        "authored-rest"
+      ],
+      "saveBytes": 1434241
+    },
+    {
+      "name": "exact portal endpoint ownership survives reload, lingering and continued walking",
+      "ok": true,
+      "forwardEntries": 1,
+      "reverseEntries": 1,
+      "reloadQuiet": true
+    },
+    {
+      "name": "restore and crossing use the same portal tie tolerance",
+      "ok": true,
+      "toleranceM": 1e-7
+    },
+    {
+      "name": "first departure, rear round trip and later departure use original source IDs",
+      "ok": true,
+      "sourceExits": [
+        "route:Hellmouth:exit:2",
+        "route:TheArrivals:exit:0",
+        "route:Hellmouth:exit:0",
+        "route:TheThroat:exit:2",
+        "route:Hellmouth:exit:2",
+        "route:TheArrivals:exit:2"
+      ],
+      "clock": 55,
+      "enabledStairs": 2
+    },
+    {
+      "name": "actual inward primer approach rechecks eligibility and grants mana once",
+      "ok": true,
+      "localFeet": {
+        "x": -3.1500000000000004,
+        "y": 1.1500000000050008,
+        "h": -0.10000000000000009
+      },
+      "upperBodyOriginOffsetH": 1.45,
+      "reachM": 1.05,
+      "clock": 55,
+      "mana": 4
+    },
+    {
+      "name": "same physical primer point without source eligibility refuses without effects",
+      "ok": true,
+      "clock": 5
+    },
+    {
+      "name": "all three persistence failures roll back a real art-map passage crossing",
+      "ok": true,
+      "policies": [
+        "decline",
+        "throw",
+        "promise"
+      ]
+    },
+    {
+      "name": "original source-entry failure rolls back the same real physical move",
+      "ok": true,
+      "refusal": "LIFE_NUMBER"
+    },
+    {
+      "name": "old-run/world/map/binding commands refuse before a reused receipt",
+      "ok": true,
+      "foreignDimensions": 4
+    },
+    {
+      "name": "static geometry, region, body and stair injection refuse before persistence",
+      "ok": true,
+      "tamperCases": 7,
+      "persistenceWrites": 0
+    },
+    {
+      "name": "constructor and load share byte limits and refuse C3 prototype shapes",
+      "ok": true,
+      "oversizedBytes": 9561206
+    },
+    {
+      "name": "real holding-pen bars and counter block reachable standing-body walks",
+      "ok": true,
+      "sourceMeshes": [
+        "holding-pen-bar-6.00",
+        "counter-ledge"
+      ]
+    },
+    {
+      "name": "real bench blocks the reachable approach and grants no proximity healing",
+      "ok": true,
+      "sourceMesh": "worn-bench-seat-0",
+      "extraClock": 0
+    },
+    {
+      "name": "closed-world support refuses a centre-supported footprint over the unbound channel",
+      "ok": true,
+      "attemptedLocalCentre": {
+        "x": 0,
+        "y": 1.6,
+        "h": -0.1
+      },
+      "footprintMinY": 1.35,
+      "supportMinY": 1.52
+    },
+    {
+      "name": "public SDK sweep sees real far wall and overhead lintel; host preserves conformance body",
+      "ok": true,
+      "sourceMeshes": [
+        "waiting-room-far-wall",
+        "arrival-collar-lintel"
+      ],
+      "tallProbeHeightM": 2.8
+    },
+    {
+      "name": "actual installed first and return flights descend with mid-route restore",
+      "ok": true,
+      "clock": 60,
+      "bodyHeightM": 1.75,
+      "laneWidthM": 1,
+      "endpointQueries": "SDK validateBindings intact"
+    },
+    {
+      "name": "real y8.80 capability stop respects tiny, unit, tangent and short vectors",
+      "ok": true,
+      "sourceDestinationY": 8.5,
+      "safeCentreY": 8.8,
+      "marginM": 0.03,
+      "actualSDKDisplacement": true,
+      "noAddedWall": true
+    },
+    {
+      "name": "both real flights ascend after middle-landing walking with mid-route restore",
+      "ok": true,
+      "fourFlightRestores": true,
+      "stairClockCost": 0,
+      "finalClock": 65
+    },
+    {
+      "name": "in-flight path, progress, body, route and story/pose tampering refuse atomically",
+      "ok": true,
+      "tamperCases": 5
+    },
+    {
+      "name": "native event identity is run-bound and within-run start retries stay quiet",
+      "ok": true,
+      "eventIds": [
+        "hellmouth:87cb49a3346b01ffbcef471a8b807e86b67b0e5034a4ee47edecdc3724245736",
+        "hellmouth:ac5670dd3bf188f3b001fed17da9e62a85deb7abe4fa39a6f73b560bffdb5973"
+      ]
+    },
+    {
+      "name": "accepted earlier flat-map save explicitly refuses without replacing the final run",
+      "ok": true,
+      "refusal": "SAVE_VERSION",
+      "oldMapPreservedAsFixture": true
+    },
+    {
+      "name": "complete generated campaign/native/story save restores and inspection stays quiet",
+      "ok": true,
+      "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+      "saveBytes": 1497951,
+      "commandCount": 162
+    },
+    {
+      "name": "literal native-command replay reproduces the complete final save bytes",
+      "ok": true,
+      "commands": 162,
+      "completeSaveBytesEqual": true
+    }
+  ],
+  "limitations": [
+    "Conservative declared AABB support/collision and authored-route stairs, no mesh physics or implicit stepping/falling/fluids.",
+    "Selected original fragments without ambient encounters; no combat/resource/complete-clock proof.",
+    "No renderer or visual/input playability claim."
+  ],
+  "installedProof": {
+    "allResolvedFilesInsideConsumer": true,
+    "installedCoreFileHashesVerified": 463,
+    "privateEngineImportRefused": true,
+    "testFixturesExcluded": true,
+    "dom": false,
+    "renderer": false,
+    "imports": [
+      {
+        "specifier": "./hellmouth-scenario.mjs",
+        "from": "installed-hellmouth.mjs",
+        "file": "hellmouth-scenario.mjs"
+      },
+      {
+        "specifier": "sewer-demons-revival/hellmouth/nautilus",
+        "from": "hellmouth-scenario.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/nautilus.mjs"
+      },
+      {
+        "specifier": "./definition.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/nautilus.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs"
+      },
+      {
+        "specifier": "../../source/hellmouth-selection.json",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs",
+        "file": "node_modules/sewer-demons-revival/source/hellmouth-selection.json"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "../../source/catalogue.json",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/data.mjs",
+        "file": "node_modules/sewer-demons-revival/source/catalogue.json"
+      },
+      {
+        "specifier": "./sidecar.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/sidecar.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/sidecar.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./protocol.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/sidecar.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/protocol.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/protocol.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./runtime.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/nautilus.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs"
+      },
+      {
+        "specifier": "@nautilus-engine/core/world",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/index.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/state.js"
+      },
+      {
+        "specifier": "./validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/state.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "./parts-refusal.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/state.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/parts-refusal.js"
+      },
+      {
+        "specifier": "./queries.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/queries.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/state.js"
+      },
+      {
+        "specifier": "./validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "./legacy.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/legacy.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/legacy.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/state.js"
+      },
+      {
+        "specifier": "./validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/legacy.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "./validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "@nautilus-engine/core/interactions",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/index.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+      },
+      {
+        "specifier": "../world-core/validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/state.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "./queries.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/queries.js"
+      },
+      {
+        "specifier": "../world-core/index.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/index.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+      },
+      {
+        "specifier": "../traversal-core/index.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/traversal-core/index.js"
+      },
+      {
+        "specifier": "./actions.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/actions.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/actions.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+      },
+      {
+        "specifier": "./supported-travel.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/actions.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/supported-travel.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/supported-travel.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+      },
+      {
+        "specifier": "./supported-travel.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/supported-travel.js"
+      },
+      {
+        "specifier": "../campaign/index.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/index.mjs"
+      },
+      {
+        "specifier": "./data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./generation.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs"
+      },
+      {
+        "specifier": "../../source/generation-policy.json",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs",
+        "file": "node_modules/sewer-demons-revival/source/generation-policy.json"
+      },
+      {
+        "specifier": "./data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./feasibility.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs"
+      },
+      {
+        "specifier": "./data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./generation.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs"
+      },
+      {
+        "specifier": "./predicates.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/predicates.mjs"
+      },
+      {
+        "specifier": "./index.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/index.mjs"
+      },
+      {
+        "specifier": "../story/index.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/story/index.mjs"
+      },
+      {
+        "specifier": "../campaign/index.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/story/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/index.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/story/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./first-slice.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/story/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/story/first-slice.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/story/first-slice.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "../../source/nautilus-selection.json",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/source/nautilus-selection.json"
+      },
+      {
+        "specifier": "./protocol.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/protocol.mjs"
+      },
+      {
+        "specifier": "./presentation.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/presentation.mjs"
+      },
+      {
+        "specifier": "sewer-demons-revival/hellmouth",
+        "from": "hellmouth-scenario.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/index.mjs"
+      },
+      {
+        "specifier": "./protocol.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/protocol.mjs"
+      },
+      {
+        "specifier": "./definition.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs"
+      },
+      {
+        "specifier": "./sidecar.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/sidecar.mjs"
+      },
+      {
+        "specifier": "sewer-demons-revival/story",
+        "from": "hellmouth-scenario.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/story/index.mjs"
+      },
+      {
+        "specifier": "@nautilus-engine/core/interactions",
+        "from": "hellmouth-scenario.mjs",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/index.js"
+      }
+    ]
+  },
+  "archives": {
+    "core": {
+      "sha256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+      "bytes": 1927595
+    },
+    "revival": {
+      "sha256": "aaf45a140e50d703035a01ea4b5132b4ed4bb3a38184054c7e8daa5ccd8f427a",
+      "bytes": 244445
+    }
+  }
+}

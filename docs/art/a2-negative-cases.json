@@ -1,0 +1,161 @@
+{
+  "status": "passed",
+  "negativeCases": [
+    {
+      "id": "far-wall",
+      "position": {
+        "x": 9.75,
+        "y": 5.8,
+        "h": -0.1
+      },
+      "queryHeightM": 1.75,
+      "bodyRadiusM": 0.25,
+      "expected": "blocked",
+      "matchingBlockerIds": [
+        "blocker.waiting-room-far-wall"
+      ],
+      "note": "Declared standing body obstruction."
+    },
+    {
+      "id": "pen-bars-and-too-narrow-gaps",
+      "position": {
+        "x": 6.175,
+        "y": 6.8,
+        "h": -0.1
+      },
+      "queryHeightM": 1.75,
+      "bodyRadiusM": 0.25,
+      "expected": "blocked",
+      "matchingBlockerIds": [
+        "blocker.holding-pen-bar-6.00.row-000",
+        "blocker.holding-pen-bar-6.00.row-001",
+        "blocker.holding-pen-bar-6.00.row-002",
+        "blocker.holding-pen-bar-6.35.row-000",
+        "blocker.holding-pen-bar-6.35.row-001",
+        "blocker.holding-pen-bar-6.35.row-002"
+      ],
+      "note": "Declared standing body obstruction."
+    },
+    {
+      "id": "reckoning-counter",
+      "position": {
+        "x": 8.4,
+        "y": 4.2,
+        "h": -0.1
+      },
+      "queryHeightM": 1.75,
+      "bodyRadiusM": 0.25,
+      "expected": "blocked",
+      "matchingBlockerIds": [
+        "blocker.reckoning-counter"
+      ],
+      "note": "Declared standing body obstruction."
+    },
+    {
+      "id": "bench",
+      "position": {
+        "x": 5.1,
+        "y": 8.65,
+        "h": -0.1
+      },
+      "queryHeightM": 1.75,
+      "bodyRadiusM": 0.25,
+      "expected": "blocked",
+      "matchingBlockerIds": [
+        "blocker.worn-bench-seat-0"
+      ],
+      "note": "Declared standing body obstruction."
+    },
+    {
+      "id": "tall-body-at-side-lintel",
+      "position": {
+        "x": 3.1,
+        "y": 4.8,
+        "h": -0.1
+      },
+      "queryHeightM": 2.9,
+      "bodyRadiusM": 0.25,
+      "expected": "blocked",
+      "matchingBlockerIds": [
+        "blocker.arrival-collar-lintel"
+      ],
+      "note": "Tall/off-route probes are negative geometry queries, not accepted alternate actor profiles."
+    },
+    {
+      "id": "overhead-teeth-off-route-probe",
+      "position": {
+        "x": 0.0,
+        "y": 0.6,
+        "h": -0.1
+      },
+      "queryHeightM": 4.8,
+      "bodyRadiusM": 0.25,
+      "expected": "blocked",
+      "matchingBlockerIds": [
+        "blocker.dripstone-fang-06.row-002",
+        "blocker.dripstone-fang-06.row-003",
+        "blocker.dripstone-fang-06.row-004",
+        "blocker.dripstone-fang-06.row-005",
+        "blocker.dripstone-fang-06.row-006",
+        "blocker.dripstone-fang-06.row-007",
+        "blocker.dripstone-fang-06.row-008"
+      ],
+      "note": "Tall/off-route probes are negative geometry queries, not accepted alternate actor profiles."
+    },
+    {
+      "id": "jaw-floor-edge",
+      "position": {
+        "x": -3.45,
+        "y": 1.15,
+        "h": -0.1
+      },
+      "expected": "unsupported-footprint",
+      "uncoveredAreaM2": 0.07499999999999973
+    },
+    {
+      "id": "unbound-water",
+      "position": {
+        "x": 0.0,
+        "y": 1.1,
+        "h": -0.1
+      },
+      "expected": "unsupported-footprint",
+      "uncoveredAreaM2": 0.25
+    },
+    {
+      "id": "unfilled-stairwell",
+      "position": {
+        "x": 1.325,
+        "y": 10.6,
+        "h": -0.1
+      },
+      "expected": "unsupported-footprint",
+      "uncoveredAreaM2": 0.24999999999999822
+    },
+    {
+      "id": "primer-wrong-side",
+      "position": {
+        "x": -3.15,
+        "y": 0.1,
+        "h": -0.1
+      },
+      "signedInwardDistanceM": -0.504,
+      "expected": "refused by inward-side and support policy"
+    }
+  ],
+  "positiveOpenPenPath": {
+    "from": {
+      "x": 5.1,
+      "y": 4.8,
+      "h": -0.1
+    },
+    "to": {
+      "x": 5.1,
+      "y": 8.15,
+      "h": -0.1
+    },
+    "continuousSweepClear": true,
+    "wholeFootprintSupport": true
+  },
+  "limits": "Artist source/proxy evidence only. SDK refusal and host command/restore behavior belong to C4."
+}
