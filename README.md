@@ -54,7 +54,8 @@ Original directed routes, gate identities and inter-level endpoints are protecte
 C3 is also accepted: the pinned installed Nautilus core supplies real headless
 movement and door interactions around the retained story and generated world.
 U1 is accepted as a pure headless overmap projection with host-validated travel
-intents. The Artist's first kit is awaiting its own acceptance review.
+intents. A1 supplies the accepted nine-level art direction and measured Hellmouth
+kit as input for native map construction.
 
 The executable C1 policy covers selected source clock, hint/rest and inscription
 effects without ambient encounters. Its saved profile is explicit; it is not a
@@ -78,6 +79,13 @@ discovery-safe projection and actual C2 host bridge. Import it through
 [future interface flow](docs/ui/overmap-flows.md); rendered skins and input
 workflows remain a later tranche.
 
+The [A1 acceptance record](docs/reviews/2026-11-26-a1-art.md),
+[nine-level atlas](docs/art/nine-level-atlas.md) and
+[Hellmouth handoff](docs/art/hellmouth-handoff.md) retain source-linked forms,
+painterly skins, editable sculpture and measured connection points. The
+[native assembly constraints](docs/contracts/native-assembly-v1.md) govern later
+physical binding; these assets do not yet provide walkable maps or collision.
+
 ## Sources
 
 - [Original Twine game](https://github.com/Syntaxswine/sewer-demons)
@@ -100,3 +108,5 @@ installed engine binding, also run `npm run test:installed -- --core-archive PAT
 with the byte-verified selected core archive, or use `--engine-repo PATH` to pack
 the recorded exact source pin in a separate checkout. The component guide records
 the selection and commands. Visual/input checks follow native art and UI adoption.
+For art changes, run `python tools/art/check_art.py` with the documented Python
+requirements and inspect the affected views.

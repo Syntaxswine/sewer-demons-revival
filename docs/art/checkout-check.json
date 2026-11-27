@@ -1,0 +1,12 @@
+{
+  "status": "passed",
+  "method": "git -c core.autocrlf=true checkout-index of staged tree into a new isolated directory",
+  "exactFilesChecked": 81,
+  "scope": [
+    "art-source/**",
+    "assets/rooms/hellmouth/**",
+    "docs/art/**",
+    "tools/art/**"
+  ],
+  "result": "Every staged art file remained byte-identical after Git checkout with Windows line-ending conversion enabled."
+}

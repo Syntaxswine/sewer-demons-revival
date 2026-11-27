@@ -52,6 +52,9 @@
 - Changes to the optional installed Nautilus binding or its package proof also
   require `npm run test:installed` with the recorded byte-verified core archive
   or exact source pin. Package version alone does not establish its identity.
+- For changes to the accepted art packet, run `python tools/art/check_art.py`
+  with `tools/art/requirements.txt` and review affected views. Its geometry and
+  design ports do not certify collision, support, navigation or playable maps.
 - Commit only this task's files and push the current branch to its configured
   GitHub remote after checks pass. Never force-push without explicit user direction.
 - Do not push failed checks, unrelated files, secrets or an ambiguous destination.

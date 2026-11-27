@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "assetId": "sdr.hellmouth.a1",
+  "status": "Measured art proposal. Not a collision, support, navigation, permission or progression provider.",
+  "units": "metres",
+  "originXYH": [0, 0, 0],
+  "basis": {"x": "right viewed from the incoming sewer", "y": "inward toward the back of the throat", "h": "up"},
+  "glTFMapping": "authoring {x,y,h} -> glTF/Three {x,h,y}; positive authoring yaw is negative glTF Y rotation",
+  "narrativeLevelId": "L5",
+  "physicalFloorId": null,
+  "physicalFloorNote": "L5 is a narrative band. The physical datum here is the jaw lip; most floor tops are h=-0.10 m. A later host adapter supplies floor/support IDs.",
+  "protectedBundleId": "l5.threshold",
+  "physicalPlaces": [
+    {"artPlaceId": "jaw", "passageIds": ["Hellmouth"], "modules": ["inlet", "jaw"]},
+    {"artPlaceId": "throat", "passageIds": ["TheThroat"], "modules": ["throat", "stairs", "uvula"]},
+    {"artPlaceId": "arrivals", "passageIds": ["TheArrivals", "TheIndenture"], "modules": ["collar", "arrivals"], "note": "TheIndenture has a distinct source identity but occupies the Arrivals counter in this art interpretation."}
+  ],
+  "ports": [
+    {"portId": "sewer.upstream", "moduleId": "inlet", "positionXYH": [0, -6, 0.65], "outwardNormalXYH": [0, -1, 0], "openingWidthM": 5.7, "openingHeightM": 3.3, "dryLaneCentersX": [-1.52, 1.52], "dryLaneWidthM": 1, "channelWidthM": 2, "bindsPassageIds": ["Hellmouth", "Confluence"], "note": "Exterior sewer approach; visual connection endpoint only. The source cross-level shortcut must retain its identity; this art supplies no complete L2 shaft or adjacent-floor assumption."},
+    {"portId": "jaw.throat", "moduleId": "throat", "positionXYH": [0, 2.1, -0.1], "outwardNormalXYH": [0, -1, 0], "intendedCentralWidthM": 2, "intendedCentralHeightM": 2.1, "bindsPassageIds": ["Hellmouth", "TheThroat"], "note": "Design aperture, not a certified body clearance. Teeth remain real geometry."},
+    {"portId": "throat.side", "moduleId": "throat", "positionXYH": [2.45, 4.8, -0.1], "outwardNormalXYH": [1, 0, 0], "openingWidthM": 2, "openingHeightM": 2.6, "bindsPassageIds": ["Hellmouth", "TheArrivals"], "note": "Side connection is protected relative to the throat, not a separate source location."},
+    {"portId": "arrivals.gate", "moduleId": "arrivals", "positionXYH": [3.8, 4.8, -0.1], "outwardNormalXYH": [-1, 0, 0], "openingWidthM": 2, "openingHeightM": 2.6, "bindsPassageIds": ["TheArrivals", "Hellmouth"], "note": "Open holding-room way out. Gate permission and sneak-out effects belong to the story host."},
+    {"portId": "stairs.shambles", "moduleId": "stairs", "positionXYH": [1.325, 9.6, -2.7], "outwardNormalXYH": [0, -1, 0], "flightWidthM": 1.55, "visualRiserCount": 18, "visualRiserHeightM": 0.15, "bindsPassageIds": ["TheThroat", "TheMidway"], "note": "Second flight returns below the throat floor. Down endpoint only; no L6 room, certified traversal or landing support provider supplied."}
+  ],
+  "connectorPorts": [
+    {"portId": "collar.to-throat", "moduleId": "collar", "positionXYH": [2.45, 4.8, -0.1], "outwardNormalXYH": [-1, 0, 0], "matesWith": "throat.side"},
+    {"portId": "collar.to-arrivals", "moduleId": "collar", "positionXYH": [3.8, 4.8, -0.1], "outwardNormalXYH": [1, 0, 0], "matesWith": "arrivals.gate"}
+  ],
+  "anchors": [
+    {"anchorId": "jaw.front-release", "positionXYH": [0, 0.5, 0.1], "passageIds": ["Hellmouth", "EndingUnbound", "EndingSovereign"], "role": "Conditional story release at the front; no extra physical ending room."},
+    {"anchorId": "jaw.primer", "positionXYH": [-3.3, 0.49, 2.0], "passageIds": ["Hellmouth"], "role": "Reachable lower end of inward name band from fused lip/teeth. Larger upper band need not be touched in full."},
+    {"anchorId": "jaw.woodcut", "positionXYH": [-3.075, 0.605, 1.7], "passageIds": ["Hellmouth"], "role": "Inside-facing bone relief skin, readable only from within."},
+    {"anchorId": "throat.swallow", "positionXYH": [0, 11.65, 1.55], "passageIds": ["TheThroat", "EndingSwallowed"], "role": "Touch interaction, not an additional travel port."},
+    {"anchorId": "arrivals.counter", "positionXYH": [8.5, 4.2, 1.295], "passageIds": ["TheArrivals", "TheIndenture"], "role": "Ledger/choice and story postings to TheCageAct or TheBoilHouse; no physical posting doors."},
+    {"anchorId": "arrivals.rest", "positionXYH": [5.25, 8.7, 0.57], "passageIds": ["TheArrivals"], "role": "Bench art anchor; looking or sitting animation must not award healing by itself."},
+    {"anchorId": "arrivals.loot", "positionXYH": [8.3, 4.8, -0.085], "passageIds": ["TheArrivals"], "role": "Gutter loot presentation, no decorative coin awards."}
+  ],
+  "protectedRelations": [
+    "Exterior sewer feeds inward through jaw, not throat pretending to be sewer.",
+    "Throat follows jaw; descent begins at the back, not beside the front teeth.",
+    "Arrivals stays to one side, with open pen exit, hard benches, ledger and sack heap.",
+    "Name register and woodcut face the swallowed side; never mirror glyph artwork.",
+    "Uvula is a distinct touch snare above the rear approach; its dark is not a fourth room.",
+    "EndingUnbound and EndingSovereign belong at the mouth's front; no extra ending rooms."
+  ],
+  "permittedVariation": {
+    "wholeBundle": ["translation", "yaw rotation"],
+    "inletLengthM": [4, 6],
+    "sideConnectorSpanM": [1.35, 3.35],
+    "cosmetic": ["skin wear", "sack clustering within declared bay", "drip shapes without blocking declared design apertures"],
+    "prohibitedWithoutAdaptation": ["room permutation", "moving stairs to front", "mirroring name band", "turning story postings or swallow into physical connectors"]
+  },
+  "reviewSamples": [
+    {"sampleId": "artist-layout-a", "glTF": "hellmouth-production.gltf", "rootTranslationXYH": [0, 0, 0], "rootYawDegrees": 0, "inletLengthM": 6, "sideConnectorSpanM": 1.35},
+    {"sampleId": "artist-layout-b", "glTF": "hellmouth-layout-b.gltf", "rootTranslationXYH": [20, -4, 0], "rootYawDegrees": 90, "inletLengthM": 4, "sideConnectorSpanM": 3.35}
+  ],
+  "sampleLimitation": "Explicit artist samples demonstrate permitted geometric changes. These are not generated runs, repeatability tests or proofs of campaign seed variation."
+}
