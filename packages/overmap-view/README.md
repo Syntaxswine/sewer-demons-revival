@@ -1,13 +1,13 @@
 # Headless overmap presentation
 
 Pure ES module consumer of the [shared v1 boundary](../../docs/contracts/run-overmap-v1.md).
-Import `index.mjs` directly in Node; no root package configuration, dependencies,
+Import `sewer-demons-revival/overmap-view` or `index.mjs` directly in Node; no dependencies,
 DOM, renderer, filesystem, storage, clock or random source is needed.
 
 ## Public functions
 
 ```js
-import { projectOvermap, createTravelIntent } from './index.mjs';
+import { projectOvermap, createTravelIntent } from 'sewer-demons-revival/overmap-view';
 
 const result = projectOvermap(worldManifest, hostSnapshot, {
   acceptedView: previousView, // null on a host-accepted new run/load context

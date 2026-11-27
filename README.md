@@ -53,7 +53,8 @@ corridors vary on eight levels, with the compact Hellmouth assembly kept intact.
 Original directed routes, gate identities and inter-level endpoints are protected.
 C3 is also accepted: the pinned installed Nautilus core supplies real headless
 movement and door interactions around the retained story and generated world.
-Artist and UI deliverables are awaiting their own acceptance review.
+U1 is accepted as a pure headless overmap projection with host-validated travel
+intents. The Artist's first kit is awaiting its own acceptance review.
 
 The executable C1 policy covers selected source clock, hint/rest and inscription
 effects without ambient encounters. Its saved profile is explicit; it is not a
@@ -71,6 +72,12 @@ installed public dependency proof, complete compound save, run-bound commands
 and fixed scene validation. Its geometry is a semantic fixture; accepted room
 art and native physical maps remain separate work.
 
+The [U1 acceptance record](docs/reviews/2026-11-26-u1-overmap-ui.md) records the
+discovery-safe projection and actual C2 host bridge. Import it through
+`sewer-demons-revival/overmap-view`. Rust, mud and grime guide the
+[future interface flow](docs/ui/overmap-flows.md); rendered skins and input
+workflows remain a later tranche.
+
 ## Sources
 
 - [Original Twine game](https://github.com/Syntaxswine/sewer-demons)
@@ -86,7 +93,8 @@ See [AGENTS.md](AGENTS.md) for contributor boundaries and delivery rules.
 Run `npm run check` and `npm test` for the current headless foundation. The check
 verifies syntax, catalogue reproduction and immutable original source hashes;
 the tests cover source classification, seeded generation, the world contract
-and selected original story effects with command/save failure cases. Review task
+and selected original story effects with command/save failure cases, plus the
+discovery-safe UI projection and travel intents. Review task
 scope and relevant documentation links before delivery. For changes to the
 installed engine binding, also run `npm run test:installed -- --core-archive PATH`
 with the byte-verified selected core archive, or use `--engine-repo PATH` to pack
