@@ -1,0 +1,36 @@
+:: TheTanneryDrain [upper]
+<<corrupt "torso" "filth" 2>>
+A side-channel runs in from the west, and the stink of it stands in the air like a
+wall you have to walk through: the specific gut-deep reek of an old tannery's
+runoff, of hides and lime and the brown chemistry of turning skin into something
+that lasts. The works that fed it are long dust, but the drain remembers; the silt
+is the colour of old leather, and it has tanned the timbers and the rats and, you
+realise touching the rail, the rail, so that everything the channel touches goes
+slowly to hide.
+
+Your own hand, where it rested on the rail, smells of it now, and won't stop, and
+some cold forward part of you notes that this is how it works down here — not all
+at once, but a channel at a time, a touch at a time, the place curing you into
+something that will keep.
+
+<<if not $tannerCured>>
+A leathered remnant of the old tannery crew works the channel — skin gone to worked hide, hands like
+tool-handles — and offers, in the brown reek, to cure a patch of you the way the works cured
+everything it touched: toughened, lasting, rot-proof. It would keep, he says. It would last.
+<<link "Let him cure a patch of you proper — it'll keep">>
+<<set $tannerCured to true>><<corrupt "torso" "filth" 12>>
+<<goto "TheSumpGalleries">>
+<</link>>
+<<link "Keep your skin your own, and walk on">>
+<<soothe 4>>
+<<goto "TheGreatSink">>
+<</link>>
+<<else>>
+The cured patch of you creaks when you move, stiff and slick and not quite yours; the tanner has
+nothing more to give a hide already turned, and works the channel without looking up.
+
+<<link "On, into branching galleries">><<goto "TheSumpGalleries">><</link>>
+<<link "Back to the great sink">><<goto "TheGreatSink">><</link>>
+<</if>>
+
+

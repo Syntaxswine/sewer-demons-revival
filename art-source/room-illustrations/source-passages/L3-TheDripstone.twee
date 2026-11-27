@@ -1,0 +1,36 @@
+:: TheDripstone [deep]
+The walls run wet here, and the wet has built things — flowstone, the slow lime
+architecture of dripping water, sheets and columns and frozen cascades of stone
+poured one drop at a time across a span that makes the old masonry look new. Except
+the city's filth has fed it too, so the formations are not the clean amber of a cave
+but a marbled horror of grey and rust and a sick translucent yellow, and the water
+that built them still falls, drop by drop, ringing in the dark with a clarity that
+is almost, but not quite, a tune.
+
+You stand and listen longer than you mean to. The drip is random — you know the
+drip is random — but the part of you that has been down here too long keeps hearing
+the next note coming, and keeps being right, and that is a thing you decide, firmly,
+to stop noticing before you start humming along.
+
+<<if not $dripstoneHeard>>
+You have decided to stop noticing the not-quite-tune when you notice, under it, that the drip is
+keeping time with something — a voice, almost, part of the falling water, unhurried, and almost glad
+of you.
+<<linkreplace "The drip has a rhythm. Under the rhythm, almost, a voice — listen">><<nobr>><<set $dripstoneHeard to true>>
+//You hear it too. The next one, before it falls. Don't be ashamed — everyone hears it; that's not
+the trick.// The voice is the dripping, patient as stone. //The trick is the //relief.// The drip
+was a stranger, and now it isn't, and being right about a stranger feels like company down here —
+and company is the one thing the deep can't sell you, so it gives it away. Stay. Match it. It's so
+much easier than keeping your own count.// A drop falls, exactly when you knew it would. //And
+keeping your own count, friend, was the last thing you had that was yours.//
+<</nobr>><<corrupt "head" "filth" 3>><</linkreplace>>
+<<else>>
+The drip is only water again, or you have decided to hear it that way; the voice in it has nothing
+left to add, having told you already the one thing it knew.
+<</if>>
+
+<<link "Down, toward the sump galleries">><<goto "TheSumpGalleries">><</link>>
+<<link "Back to the chamber of carving">><<goto "TheInscription">><</link>>
+<<link "Back to the root-broken cellar">><<goto "TheRootCellar">><</link>>
+
+

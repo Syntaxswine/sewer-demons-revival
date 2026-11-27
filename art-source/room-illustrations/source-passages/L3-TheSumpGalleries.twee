@@ -1,0 +1,45 @@
+:: TheSumpGalleries [deep]
+The lowest reach of the old drains is a maze of sump-galleries, low brick tunnels
+that branch and rejoin and branch again with the logic of a thing that grew toward
+water rather than a thing that was drawn on paper. They all run very slightly
+downhill. Whichever way you turn, you can feel the floor tilting you, gently,
+patiently, toward the lower dark — toward the old stair and the flooded places
+under it — the way the whole of this layer tilts, the way everything down here
+tilts, toward the bottom of the world.
+
+<<if $sumpRatCleared>>
+In a blind side-bay the rat-men's den lies broken open, the shredded-rag bedding
+gone still and cooling, the drowned that lodged with them properly still at last
+in its seep. They denned at the bottom because the galleries all run down to them;
+the down-running dark is yours to walk alone now.
+<<else>>
+One blind side-bay is a den, and the things in it are the upright kind — rat-men,
+the mutagen finished in them, standing on their hind legs with their too-many-
+knuckled hands full of what they've dragged down here to gnaw. The biggest holds
+the mouth of the bay and does not rush you; the galleries all run downhill to this
+spot, and it knows it. Behind it, in the bedding, the dull gleam of things worth
+having. And behind //that//, where the bay dips to standing water, something else
+has come up the running dark to lodge among them — a drowned, sat quiet in the seep,
+tolerated the way the deep tolerates everything that washes in: it drained here, so
+it belongs here. It stands when the big one does.
+<</if>>
+
+<<if $deepTurns gte setup.SEAL_WARN and not $sealed>>
+You have been a long time in the branching now, and the galleries have begun to
+repeat — or you have — and the small downhill pull of the floor is starting to feel
+less like gravity and more like a hand at the small of your back.
+<</if>>
+
+<<if not $sumpRatCleared>>
+<<scentof `["ratman","drowned"]`>>
+<<link "Take the big rat-man, clear the den">>
+  <<run setup.startFight(["ratman", "drowned"], "TheSumpGalleriesCleared")>>
+  <<goto "Combat">>
+<</link>>
+<</if>>
+<<link "A bed of warm silt, in a side-bay">><<goto "TheWarmSilt">><</link>>
+<<link "The old stair, going down">><<goto "TheOlderStair">><</link>>
+<<link "Toward the dripstone chamber">><<goto "TheDripstone">><</link>>
+<<link "Back the way you came, west to the tannery drain">><<goto "TheTanneryDrain">><</link>>
+
+
