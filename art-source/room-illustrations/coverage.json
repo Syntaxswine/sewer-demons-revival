@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 20,
-    "queuedPlaces": 167,
+    "selectedIllustrations": 24,
+    "queuedPlaces": 163,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -1065,7 +1065,7 @@
         "physicalLocationId": "TheGalleryOfGrates",
         "reason": "The gallery's end where the roof lowers to reachable pavement iron; distinct source scene within that gallery, not another chamber."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -1096,8 +1096,13 @@
               "Exact bar spacing and street architecture"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "5345517fd03b42afcae06690da703822212a3361",
+            "reviewedCommit": "cadecb39ce16f8d4e72fea440b8fc9f43c6a1ceb"
+          },
           "kind": "co-located-grate-vignette",
           "physicalLocationId": "TheGalleryOfGrates",
           "references": []
@@ -1130,7 +1135,7 @@
         "physicalLocationId": "TheStormFront",
         "reason": "The side-channel fall into the overflow, illustrated as the overflow assembly's side-bay feature. Prose relation is retained; exact local dimensions are unbound."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 2,
       "versions": [
         {
@@ -1192,8 +1197,13 @@
               "Co-location within the overflow assembly is an art reading, not a physical map binding"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "5345517fd03b42afcae06690da703822212a3361",
+            "reviewedCommit": "cadecb39ce16f8d4e72fea440b8fc9f43c6a1ceb"
+          },
           "kind": "co-located-overflow-vignette",
           "physicalLocationId": "TheStormFront",
           "references": [
@@ -1232,7 +1242,7 @@
         "physicalLocationId": "TheRatDrift",
         "reason": "Slack-water bay off the culvert, initial one-living-rat state; cleared passage changes state, not room."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -1263,8 +1273,13 @@
               "Bay shape, approach lip and onward opening positions"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "5345517fd03b42afcae06690da703822212a3361",
+            "reviewedCommit": "cadecb39ce16f8d4e72fea440b8fc9f43c6a1ceb"
+          },
           "kind": "room",
           "physicalLocationId": "TheRatDrift",
           "references": []
@@ -1297,7 +1312,7 @@
         "physicalLocationId": "TheStormFront",
         "reason": "Large dry overflow vault with flood terraces and central channel; foamfall side feature, strainer, tide gate and return relationships remain."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -1328,8 +1343,13 @@
               "Incidental gate recesses, stairs, rails and masonry"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewer": "Architect",
+            "outcome": "Accepted review delivery after independent visual/source/archive checks; user feedback remains pending and no geometry/gameplay adopted",
+            "integrationCommit": "5345517fd03b42afcae06690da703822212a3361",
+            "reviewedCommit": "cadecb39ce16f8d4e72fea440b8fc9f43c6a1ceb"
+          },
           "kind": "room",
           "physicalLocationId": "TheStormFront",
           "references": []
@@ -1649,17 +1669,52 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "912bf6afafaab3fbe16c38af7f19965a81d25c1297b983097440c97e42248e07",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheCurdworks.twee"
       },
       "originalDescription": "Deeper than the pallet, where the heaped wax is oldest and the warm dark is warmest, the bay opens into a curing-cave the rats have made their whole life's work: rack on rack of wheels going quietly to their reward, rounds and truckles and great sweating drums of the stuff, some scavenged whole off the pallet and some — you slowly understand — built, pressed up out of God knows what the drains bring down and left to ripen in the reek. The rat-things tend it with an unhurried craft that is horrible precisely because it is craft: turning the wheels, washing the rinds in a grey trickle you do not look at too closely, easing back the wax to check the crawling life inside — because the good ones crawl, that is the whole art of it, and the curers are proud of the crawl. Your belly, traitor to the last, waters.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheCurdworks",
+        "reason": "Curing workshop deeper than Larder, with rack aisles, wash and skilled adult rat-curers; not a second delivery pallet."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/TheCurdworks-v1.png",
+          "sha256": "ec4c61cafff3e778d5da1e9ca91aeedd167ba1085062cddc7bbe46dd5f0c8bdd",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheCurdworks-v1.jpg",
+          "thumbnailSha256": "f81a59a8597c77a0192a0a1120717378aa46a6af86eb639e5fa16b41b8522160",
+          "recordPath": "art-source/room-illustrations/L1/TheCurdworks/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheCurdworks/v1.prompt.txt",
+          "promptSha256": "c63a6cf0177643df312aac60079d1152c0988c10297ad57ebd83fb532c6b248b",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Working rack aisles with sweating wheels and grey wash",
+              "Adult rat-curers turn and wash cheese with humanlike craft",
+              "Old curer appraises the viewer; opened rind has crawling life"
+            ],
+            "findings": [
+              "Workshop rather than Larder's single pallet/nest; no food/action outcome illustrated."
+            ],
+            "incidentalInterpretation": [
+              "Exact rack arrangement, curer clothing/anatomy and wax colours",
+              "Warm reflected light and plain wash hardware"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheCurdworks",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheTideFlap",
@@ -1679,17 +1734,52 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "aef52683c08f31d4b330e5a7d24a5765a6f18442193163751d69a8154c2f1ff1",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheTideFlap.twee"
       },
       "originalDescription": "A tide-gate hangs in the river-wall — a great iron flap, hinged at the top, built to let the drains empty at low water and clap shut against the river coming back. It is clapping now, slow and arrhythmic, boom and silence and boom, as the river outside breathes against it, and each time it gapes there is a half-second of wider grey light and colder air and the whole indifferent river-smell before it slams again.\n\nDrawn closer by the light, you see the gate properly: a single slab of riveted iron the size of a barn door, the hinge at the top weeping orange down a beard of old rust, the bottom edge worn bright where a hundred years of tide have ground it against the sill. The river works it from the far side, shouldering it open a hand's breadth and letting it fall, shouldering and letting fall, never a true rhythm, the muscle of a whole estuary leaning idly on a door. Cold comes off it in pulses. Each gape throws a wedge of grey daylight onto the wet floor and snatches it back.\n\nYou time it. You cannot help timing it. The gap is a hand's breadth and the iron is a ton and the river beyond it is January-cold and a mile wide, and it is, you make yourself admit, not a way out. It is just the closest the drains will let you put your eye to the open world.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheTideFlap",
+        "reason": "Enclosed river-wall approach to the single top-hinged flap; tiny bottom gape is not a useful exit."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/TheTideFlap-v1.png",
+          "sha256": "8657d66b91084c46d5f06988f479a77557cb34930cd10271ff4651564adbf117",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheTideFlap-v1.jpg",
+          "thumbnailSha256": "2a890c412ee7547c139a9272c0333a5d6a8e637e68070dc489d6656cf7e8cc1d",
+          "recordPath": "art-source/room-illustrations/L1/TheTideFlap/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheTideFlap/v1.prompt.txt",
+          "promptSha256": "edb743120a31edc64c65eb5ac3b1f9e737b89f07dc28629f5135be921b117b7b",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Single enormous riveted flap has clear horizontal TOP hinge",
+              "Bottom gap is only a thin cold daylight wedge",
+              "Grinning timer crouches near hinge and marks three-count"
+            ],
+            "findings": [
+              "Narrow side service ledge is incidental art interpretation to place the crouching figure near the source's top hinge; no extra route is asserted."
+            ],
+            "incidentalInterpretation": [
+              "Timer anatomy/clothes and three-count gesture",
+              "Service ledge, exact panel dimensions, hinge barrels and rivet pattern"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheTideFlap",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheRainShaft",
@@ -1709,17 +1799,51 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "710d7f72060468c7be37faf2b0e0b192800df73c42a71ba93fd00bca494acb66",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheRainShaft.twee"
       },
       "originalDescription": "It is raining up there, and the rain comes down the shaft — a vertical run to a roadside gulley far above, and the weather falling through it in a cold clean column, ringing on the brick, pooling sweet and almost drinkable at your feet.\n\nYou crane up into the fall of it. The shaft goes straight and true to a small grey square of day, and the rain comes down its whole length as a single unbroken thread, catching what light there is, so that the column seems lit from within — a rope of falling water you could almost climb with your eyes. It rings on the brick and beads on your face and runs down your neck, and it is cold the proper way, the clean way, the cold of weather and not of the deep, and the pool it makes at your feet is so nearly clear that you could believe, for a breath, the whole place might one day be rinsed back to honest water.\n\nYou stand in the fall of it with your face up and your mouth open and let the surface rain wash into you, the actual rain, water that was a cloud this morning, that has touched nothing of the deep, and for as long as you can hold your face to it you are clean, you are clean, you are being rained on like anyone, like a person standing at a bus stop in the world.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheRainShaft",
+        "reason": "Vertical rain-shaft and clean pool; distinct from the rung/rope escape flue. No new climbing capability."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/TheRainShaft-v1.png",
+          "sha256": "86aacce1c6c79d63e03b95facec6ae5d2070d396a384cac4eaed06b1f3fd0038",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheRainShaft-v1.jpg",
+          "thumbnailSha256": "8a4a4dcdf77a0284f2fbc7cf0b28117c94f9db9d06270d31df7e150a1e9c1410",
+          "recordPath": "art-source/room-illustrations/L1/TheRainShaft/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheRainShaft/v1.prompt.txt",
+          "promptSha256": "da0aae8e36c81e3a690c760a30560c0577390eb050d30761450dc6ee71b1f315",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Straight high brick shaft, small square sky grate and continuous fine rain",
+              "Nearly clear shallow pool and cold weather light",
+              "No rungs, rope or invented useful climb"
+            ],
+            "findings": [
+              "Distinct rain-shaft setting, not the Maintenance escape flue."
+            ],
+            "incidentalInterpretation": [
+              "Shaft proportions, pool rim and culvert mouth position"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheRainShaft",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheGalleryOfGrates",
@@ -1739,17 +1863,88 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "876607448c911081d0cd7b6e5754b4a658fb587c61d75d0495424ecbcda7f1be",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheGalleryOfGrates.twee"
       },
       "originalDescription": "A long straight gallery runs under a street, and its whole low roof is grates — gulley after gulley after pavement-grating, a ladder of grey daylight laid down the ceiling, and the city walking over all of it. You pass beneath shoes and prams and a dog that stops and looks down and is hauled on by its lead; beneath conversation, half-heard, about rent and weather and someone called Denise; beneath the entire ordinary surface of life, close enough to touch and as reachable as the moon.\n\nThe gallery runs on further than you can see, each grate laying its own barred rectangle of day across the wet floor so the whole length is striped light and dark, light and dark, like the inside of a thing's ribs. You walk it through alternating bands — into the day-stripe and the rain spits down on you and the talk overhead goes suddenly clear, out into the dark between and it all gives way to the drip and echo of the drain. The surface comes and goes over your head like a signal that won't quite hold.\n\nAnd it is never silent here, that is the worst of it: there is always a voice somewhere down the line, always a footstep on some grate ahead or behind, the city narrating itself to a listener it does not know it has — a whole warm bright human murmur, ceaseless, meant for no one, and you walking under all of it in the dark, the one in the audience.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheGalleryOfGrates",
+        "reason": "Long gallery under roof grates; AreaGrate is its low endpoint scene, not a separate room. No invented vertical end gate."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/TheGalleryOfGrates-v1.png",
+          "sha256": "e11d901ee2546a8573297bf5571f92da1e35d9768f87c65d9baa7e764ba3a5be",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheGalleryOfGrates-v1.jpg",
+          "thumbnailSha256": "4052584ae6a78effdf4a8d5796603bf1bc2a6e1a9362db2e52ffb558367c06de",
+          "recordPath": "art-source/room-illustrations/L1/TheGalleryOfGrates/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheGalleryOfGrates/v1.prompt.txt",
+          "promptSha256": "8086ae55abf4a2497119f4ab1464c256d4ec886eeb42ca8b739499c36b0243f6",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Long low straight gallery under repeated roof grates",
+              "Floor light bands and rain, shoes/pram/dog above iron"
+            ],
+            "findings": [
+              "Far end reads as a new vertical barred gate; remove that unsupported barrier before selection."
+            ],
+            "incidentalInterpretation": [
+              "Pedestrian fragments, dog/pram designs and exact beam layout"
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheGalleryOfGrates",
+          "references": []
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L1/TheGalleryOfGrates-v2.png",
+          "sha256": "bb59d9ad243385f7fa1e9d3dc448976dd45abefee5fdd89a783379df5d3d7f39",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheGalleryOfGrates-v2.jpg",
+          "thumbnailSha256": "3a221709225d7d1fa788b4db4e7da7af5579ff7c33e5adf5d6de6baa505ec848",
+          "recordPath": "art-source/room-illustrations/L1/TheGalleryOfGrates/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheGalleryOfGrates/v2.prompt.txt",
+          "promptSha256": "9d28343843355df9b84aeae13894f1f07742569932695bd97ca3808ead597dec",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Long low straight gallery under repeated roof grates",
+              "Floor light bands and rain, shoes/pram/dog above iron"
+            ],
+            "findings": [
+              "Far vertical gate removed; low passage continues into shadow with overhead endpoint light.",
+              "Street fragments stay above roof iron; no rescue, helper outcome or extra room is depicted."
+            ],
+            "incidentalInterpretation": [
+              "Pedestrian fragments, dog/pram designs and exact beam layout"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheGalleryOfGrates",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L1/TheGalleryOfGrates-v1.png",
+              "sha256": "e11d901ee2546a8573297bf5571f92da1e35d9768f87c65d9baa7e764ba3a5be"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheJunctionVault",
@@ -6766,7 +6961,7 @@
         "bodyDigest": "2876b3443d18427b45dccb65df0aaf285902836f25b6558f1f5787e8fa8c38ee"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheFoamfall",
@@ -6778,7 +6973,7 @@
         "bodyDigest": "4c8a8a493a7f81f77bdf2c53c22dffe395e495a62e4e3892842eeb10239b0132"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheRatDrift",
@@ -6790,7 +6985,7 @@
         "bodyDigest": "c9e05bc193e2bca8821a61ac0173f988d16cd81551f7717ebe40aed134ef7ec8"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheRatDriftCleared",
@@ -6802,7 +6997,7 @@
         "bodyDigest": "2de67af3522af6bfc4880487b52e0b8b6ee46b779ac750aa24266336db8237a9"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "artist-reviewed-pending-architect",
+      "imageCoverage": "ready-for-user-feedback",
       "artAssessment": {
         "sourceRead": true,
         "physicalLocationId": "TheRatDrift",
@@ -6820,7 +7015,7 @@
         "bodyDigest": "ba4377e04d051060f89d885828f07bd2da379823fe0cbdc7b6cecb5f66c0cf9c"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheRiverMouth",
@@ -6880,7 +7075,7 @@
         "bodyDigest": "df5563581e6a9c32442a7661c4ff3d81c07f067c3b5c94b9ba152bef8d41683f"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheTideFlap",
@@ -6892,7 +7087,7 @@
         "bodyDigest": "2437185eb25f591679d536f6290c1cb1f4d9942bc36364e3151702c19dd98864"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheRainShaft",
@@ -6904,7 +7099,7 @@
         "bodyDigest": "28c265049ac2abbf9438dd576958e8ba6e5a681ff073b8e98107172fcd307b7d"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheGalleryOfGrates",
@@ -6916,7 +7111,7 @@
         "bodyDigest": "fd581a5f72ee0f8eff576f7072c9b6bf77ef3e92cb6114081756f8cf1e852e29"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheJunctionVault",

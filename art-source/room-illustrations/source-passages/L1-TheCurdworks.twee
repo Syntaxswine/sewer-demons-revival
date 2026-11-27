@@ -1,0 +1,56 @@
+:: TheCurdworks [upper]
+Deeper than the pallet, where the heaped wax is oldest and the warm dark is warmest, the bay opens into a
+curing-cave the rats have made their whole life's work: rack on rack of wheels going quietly to their
+reward, rounds and truckles and great sweating drums of the stuff, some scavenged whole off the pallet and
+some — you slowly understand — //built//, pressed up out of God knows what the drains bring down and left
+to ripen in the reek. The rat-things tend it with an unhurried craft that is horrible precisely because it
+//is// craft: turning the wheels, washing the rinds in a grey trickle you do not look at too closely,
+easing back the wax to check the crawling life inside — because the good ones //crawl//, that is the whole
+art of it, and the curers are proud of the crawl. Your belly, traitor to the last, waters.
+
+<<if not $curdmasterHeard>>
+An old curer straightens off a rack — grey almost all the way over, deft-fingered, patient — and looks you
+over the way it looks over a wheel not yet ready.
+<<linkreplace "Hear the old curer out">><<nobr>><<set $curdmasterHeard to true>>
+//Steady work, this,// it says, the words furred and close. //Turning, washing, tending. Wants doing
+right, takes a lifetime to learn doing right, and the pay//— a dry whiskered laugh —//the pay's nothing.
+Coin's for topside, for them as still spend it. Down here there's no coin. There's only the //wheel//.// It
+taps a ripening round, fond. //So that's how a body's paid here: in what we make. Take your keep in the
+cheese and you'll never want, and you'll never leave, and you'll never once mind — I didn't. Started
+turning wheels for a night's keep. Look at me now. I //am// the keep. Good, aren't I. Ready right through.//
+<</nobr>><</linkreplace>>
+<<else>>
+The old curer gives you the nod of a thing you tend the racks beside now, and goes back to the turning; the
+work does not say it twice.
+<</if>>
+
+There is work here for anyone who can stand the reek and hasn't the coin to be proud. What you take for it
+is your own affair.
+
+<<linkreplace "Turn the wheels — light work, hands up out of the wash">><<nobr>>
+<<set _s to setup.cheeseShift("light")>>
+You go down the racks giving the ripening rounds their quarter-turn each, the way you are shown, and it is
+honest and it is nothing, and you come away <<if _s.coin gt 0>><<= _s.coin>> coin<<if _s.coin neq 1>>s<</if>> the better<<else>>with a coin that curdles to rubbish before you can pocket it<</if>> and only a little of the cave soaked into you where you weren't watching.
+//(<<= _s.rat>> rat worked into you; <<if _s.coin gt 0>>+<<= _s.coin>> coin<<else>>no coin kept<</if>>)//
+<</nobr>><</linkreplace>>
+
+<<linkreplace "Wash the rinds — hands deep in the wash, down among the crawling">><<nobr>>
+<<set _s to setup.cheeseShift("hard")>>
+You work the bad end of it — hands in the grey wash to the wrist, easing wax back off the crawling rounds,
+breathing what lifts off them for hours — and it gets into you the way the work always does, under the
+nails and into the skin and somewhere behind that, and you come up <<if _s.coin gt 0>><<= _s.coin>> coin<<if _s.coin neq 1>>s<</if>> the better<<else>>with a fist of coin that rots to rubbish before you can spend it<</if>> and wearing more of the cave than you walked in with.
+//(<<= _s.rat>> rat worked deep into you; <<if _s.coin gt 0>>+<<= _s.coin>> coin<<else>>no coin kept<</if>>)//
+<</nobr>><</linkreplace>>
+
+<<linkreplace "Take your wage in the wheel — coin's for topside">><<nobr>>
+<<set _s to setup.cheeseShift("inkind")>>
+You work the shift and take your keep the way the curers do — a cured round broken off warm and eaten down
+crouched among them, crawling and all, and it is rich and it is animal and it is the //best// part of the
+day, and you understand, chewing, exactly why not one of them ever climbed back up the culvert. You pocket
+<<if _s.coin gt 0>>a single coin besides<<else>>no coin — there wasn't any, there never is<</if>>, and carry the rest of your wage out inside you.
+//(the work: <<= _s.rat>> rat into you. the wage: a whole wheel — +<<= _s.ration.heal>> vigor<<if _s.ration.mana gt 0>>, +<<= _s.ration.mana>> mana<</if>>; <<= _s.ration.bite>> rat worked deeper, and the cheese's hold set <<if setup.dominantAddiction() is "cheese">>hard — it is the loudest thing in you now<<else>>deeper<</if>>)//
+<</nobr>><</linkreplace>>
+
+<<link "Back to the pallet">><<goto "TheLarder">><</link>>
+
+
