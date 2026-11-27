@@ -36,8 +36,8 @@ color. Decoration must preserve clear controls, stable hit areas and readable
 feedback. Keep skin artwork separate from text and interaction behavior so
 the presentation can adapt to the chosen input methods and display sizes.
 
-The first [title-screen mockup](title-screen-mockup.md) now explores painterly
-rusted iron, mud and grime in the no-save state. Its image, exact generation
+The user-approved [title-screen mockup](title-screen-mockup.md) establishes
+painterly rusted iron, mud and grime in the no-save state. Its image, exact generation
 prompt and provenance are retained for visual review; interactive menus and
 production skins remain a later implementation.
 

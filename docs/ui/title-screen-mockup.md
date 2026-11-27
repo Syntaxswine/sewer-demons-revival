@@ -7,6 +7,9 @@ inventory panels and opened sacks. The screen uses battered iron plates,
 flaking orange-brown rust, caked mud, blackened runoff and stained sewer brick.
 Quieter dark centers keep lettering separate from the strongest surface wear.
 
+The user approved this title-screen visual direction on 2026-11-27 ("perfect").
+The generated image is unchanged.
+
 This is the no-save state from the [title flow](overmap-flows.md):
 Continue journey is unavailable with the written reason No saved journey.
 New journey has focus through both a bone-colored pointer and an inset ochre
