@@ -4,6 +4,12 @@ A revival of **Sewer Demons**, built on selected Nautilus Engine components.
 The title is provisional. This repository begins a new project; the earlier
 Twine game and 2D tactics adaptation remain independent source references.
 
+Each new game will generate a complete campaign with a fresh overmap for all
+nine levels. Source-linked places, routes and eligible encounters will be
+arranged under declared story and progression constraints. The original layer
+identities, meaningful landmarks and consequences remain the content foundation.
+See the [nine-level migration brief](docs/projects/nine-level-migration.md).
+
 The intended production sequence is:
 
 1. Recover the existing location descriptions and their passage connections.
@@ -27,15 +33,21 @@ the finished project.
 
 ## Current checkpoint
 
-Repository and Architect workspace setup, with the [Nautilus primer received](docs/nautilus-primer.md).
-The engine team's reviewed starting reference is recorded; game code, donor
-assets and an engine dependency have not been imported. Consumer acceptance and
-dependency selection belong to the first implementation task. Existing Nautilus
-consumers can demonstrate integration patterns.
+The [Nautilus primer is received](docs/nautilus-primer.md), and the first migration
+projects are assigned to the existing Coder, Artist and UI builders. The Coder
+owns source/domain migration and constrained nine-level generation; Artist owns
+the source-linked modular location atlas and first Hellmouth kit; UI owns the
+headless overmap discovery/navigation projection and future interface design.
 
-The next content task will be an inventory of the original descriptions and
-connections, followed by a bounded first location brief. Presentation, camera,
-combat, simulation detail and release platforms remain open decisions.
+Initial behavioral test batches run in Node, without an art or renderer
+dependency. They cover source/gates, real domain effects, commands/saves,
+generation and an installed public engine consumer. Accepted artwork then
+informs local physical maps; visual/input/playable review follows the relevant
+headless gates. See the [shared overmap boundary](docs/contracts/run-overmap-v1.md).
+
+These are dispatched projects, not completed runtime adoption. The Architect
+branch currently contains coordination and source-reference documentation.
+Camera, combat conversion, final cast and release platforms remain open.
 
 ## Sources
 
