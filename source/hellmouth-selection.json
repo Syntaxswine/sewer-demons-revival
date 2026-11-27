@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "status": "C4 independent foundation; test-only geometry. Production A2 geometry is not selected or certified by this checkpoint.",
+  "nativeProfile": "hellmouth-authored-aabb-route-v1",
+  "bodyProfile": {"id":"human-standing-175-v1","heightM":1.75,"radiusM":0.25,"speedMps":2.4},
+  "engine": {
+    "commit": "5d19e6198b25e14ef98caf8dbad04ba739f96506",
+    "tree": "4504277cc6576a7c425c1c6668aa82041403c4bc",
+    "package": "@nautilus-engine/core@0.10.0",
+    "archiveSHA256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+    "publicImports": ["@nautilus-engine/core/world","@nautilus-engine/core/interactions"]
+  },
+  "story": {
+    "profile": "sewer-hellmouth-arrivals-throat-selected-fragments-no-ambient-v1",
+    "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+    "sourcePath": "src/layer5-hellmouth.twee",
+    "adopted": ["Selected original entry-clock fragment for Hellmouth, TheArrivals and TheThroat", "Arrivals authored hint, HP-only rest/healing and first/later departure", "Original inscription eligibility rechecked at commit and one-time mana learning grant"],
+    "unsupported": ["Ambient eligibility and RNG rolls", "Beadle and Throat voice conversations", "Swallow and other endings", "Indenture work bargains", "L2/L6 destination geometry", "Transformation and work-curse state", "Complete campaign resource/combat/clock guarantees"]
+  },
+  "productionGeometry": null,
+  "testGeometry": "tests/hellmouth/runtime-fixture.mjs is test-only, excluded from the package and never an A1/A2 geometry proof.",
+  "queryPolicy": "Public legacy-box-stop-v1: conservative swept square whole-footprint support and upright body/head AABB sweeps. Public authored-route stairs with SDK validateBindings intact. Flat route approach/departure segments avoid intersecting a landing's own top panel. No mesh collider, implicit step solver, fall or fluid simulation."
+}

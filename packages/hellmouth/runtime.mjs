@@ -1,0 +1,195 @@
+// Optional consumer of the exact reviewed public package. No DOM/art decoder.
+import {openWorld,assertWorldCompatible} from '@nautilus-engine/core/world';
+import {createInteractionState,openInteractionState,createInteractionActor,openInteractionActor,createInteractionQueries,previewInteraction,applyInteraction,walkActor,advanceTraversal} from '@nautilus-engine/core/interactions';
+import {generateCampaign,routeIdFor} from '../campaign/index.mjs';
+import {createStoryHost,HELLMOUTH_STORY_PROFILE} from '../story/index.mjs';
+import {copy,digest,freeze,requireThat} from '../campaign/data.mjs';
+import selection from '../../source/nautilus-selection.json' with {type:'json'};
+import {NATIVE_PROFILE,BODY_PROFILE,MAX_SAVE_BYTES,MAX_RECEIPTS,fields,checkedCommand,crossedPortals,canReachAnchor,pathLength,distance} from './protocol.mjs';
+import {describePlace,unsupportedActions} from './presentation.mjs';
+const consumer={id:'revival-hellmouth-walk',contractVersion:1,
+  schemas:[{id:'nautilus-extended-world',versions:[1]},{id:'nautilus-standard-interactions',versions:[1]}],
+  capabilities:['nautilus-extended-height-v1','nautilus-world-aabb-v1','nautilus-standard-interactions-v1'].map(id=>({id,versions:[1]}))};
+const storyHost = saved => createStoryHost({saved,storyProfile:HELLMOUTH_STORY_PROFILE});
+const resultEvents = error => ({ok:false,code:error.code || 'HELLMOUTH_REFUSED',events:[]});
+
+// Internal factory: production calls it with the fixed accepted definition only.
+// Test-only schema fixtures do not become a selectable production map profile.
+export function bindHellmouthDefinition(definition) {
+  const fixed=freeze(copy(definition)), fixedWorld=openWorld(fixed.world);
+  assertWorldCompatible(fixedWorld,consumer);
+  const fixedInteractions=createInteractionState({worldId:fixedWorld.id,stairs:fixed.stairRoutes});
+  const initialActor=createInteractionActor({id:'hellmouth-player',position:fixed.spawn.position,floorId:fixed.spawn.floorId,
+    heightM:BODY_PROFILE.heightM,radiusM:BODY_PROFILE.radiusM,speedMps:BODY_PROFILE.speedMps});
+  const bindingDigest=digest({definition:fixed,engineIdentity:selection.archiveSHA256});
+  function contextFor(story) {const snapshot=story.snapshot();return {runId:snapshot.runId,worldId:snapshot.worldId,mapId:fixed.mapId,bindingDigest,bodyProfileId:BODY_PROFILE.id};}
+  const queriesFor = scene => createInteractionQueries(scene.world,{actors:()=>[scene.actor]});
+  function checkedScene(input) {
+    fields(input,['world','interactions','actor'],'SCENE_FIELDS');
+    const scene={world:openWorld(input.world),interactions:openInteractionState(input.interactions),actor:openInteractionActor(input.actor)};
+    const {revision,...staticInteractions}=scene.interactions;
+    const {revision:initialRevision,...requiredInteractions}=fixedInteractions;
+    requireThat(digest(scene.world)===digest(fixedWorld) && digest(staticInteractions)===digest(requiredInteractions),'GEOMETRY_IDENTITY');
+    const {actor}=scene;
+    requireThat(actor.id===initialActor.id && actor.heightM===BODY_PROFILE.heightM && actor.radiusM===BODY_PROFILE.radiusM && actor.speedMps===BODY_PROFILE.speedMps,'BODY_IDENTITY');
+    const queries=queriesFor(scene);
+    if(!actor.traversal) {
+      const landing={floorId:actor.floorId,position:actor.position};
+      requireThat(queries.landing({actor,landing}).ok && queries.sweep({state:scene.interactions,actor,from:actor.position,to:actor.position}).ok,'INVALID_SAVED_CONTACT');
+    } else {
+      const travel=actor.traversal, stairs=scene.interactions.stairs.find(route=>route.id===travel.stairId);
+      requireThat(stairs,'MISSING_ROUTE');
+      // The SDK checks exact authored path, floor, progress interpolation, body
+      // dimensions and current sweep. Restore additionally checks the complete
+      // retained approach/path, not only the next millimetre of movement.
+      const from=travel.direction===1?stairs.from:stairs.to, to=travel.direction===1?stairs.to:stairs.from;
+      const startActor={...actor,position:travel.path[0],traversal:null};
+      requireThat(queries.landing({actor,landing:from}).ok && queries.landing({actor,landing:to}).ok &&
+        queries.walk({state:scene.interactions,actor:startActor,from:travel.path[0],to:from.position}).ok,'INVALID_SAVED_ROUTE');
+      for(let i=1;i<travel.path.length;i++) requireThat(queries.sweep({state:scene.interactions,actor,from:travel.path[i-1],to:travel.path[i]}).ok,'INVALID_SAVED_ROUTE');
+      requireThat(advanceTraversal(scene.interactions,actor,{seconds:1e-10},queries).ok,'INVALID_SAVED_ROUTE');
+    }
+    return scene;
+  }
+  // Fixed geometry correspondence/landing validation is done once per binding.
+  queriesFor({world:fixedWorld,actor:initialActor}).validateBindings(fixedInteractions);
+  checkedScene({world:fixedWorld,interactions:fixedInteractions,actor:initialActor});
+  function matchingPlace(actor, placeId) {
+    // Half-spaces come from the accepted source boundaries, never the jaw seam.
+    // At the exact shared plane either adjacent passage may own the feet.
+    if(actor.floorId!==fixed.spawn.floorId || actor.traversal) return placeId==='place:TheThroat';
+    const signed=portal=>(actor.position.x-portal.point.x)*portal.normal.x+(actor.position.y-portal.point.y)*portal.normal.y;
+    const side=fixed.passages.find(p=>p.positivePlaceId==='place:TheArrivals'), rear=fixed.passages.find(p=>p.positivePlaceId==='place:TheThroat');
+    if(placeId==='place:TheArrivals') return signed(side)>=-1e-7;
+    if(placeId==='place:TheThroat') return signed(rear)>=-1e-7 && signed(side)<=1e-7;
+    return placeId==='place:Hellmouth' && signed(side)<=1e-7 && signed(rear)<=1e-7;
+  }
+  function checkedSave(value) {
+    requireThat(Buffer.byteLength(JSON.stringify(value) || '')<=MAX_SAVE_BYTES,'SAVE_BUDGET');
+    fields(value,['kind','schemaVersion','profile','engineIdentity','bindingDigest','definition','stateRevision','receipts','scene','storySave'],'SAVE_VERSION');
+    requireThat(value.kind==='revival-hellmouth-native-save' && value.schemaVersion===1 && value.profile===NATIVE_PROFILE && value.engineIdentity===selection.archiveSHA256 && value.bindingDigest===bindingDigest,'SAVE_VERSION');
+    requireThat(digest(value.definition)===digest(fixed),'GEOMETRY_IDENTITY');
+    requireThat(Number.isSafeInteger(value.stateRevision) && value.stateRevision>=0 && Array.isArray(value.receipts) && value.receipts.length===value.stateRevision && value.receipts.length<=MAX_RECEIPTS,'RECEIPT_DATA');
+    const story=storyHost(value.storySave), context=contextFor(story), ids=new Set();
+    for(const [i,receipt] of value.receipts.entries()) {
+      fields(receipt,['commandId','command','revision'],'RECEIPT_DATA');
+      const command=checkedCommand(receipt.command,context);
+      requireThat(command.stateRevision===i && receipt.revision===i+1 && receipt.commandId===command.commandId && !ids.has(command.commandId),'RECEIPT_DATA');
+      ids.add(command.commandId);
+    }
+    const scene=checkedScene(value.scene);
+    requireThat(scene.actor.revision<=value.stateRevision && scene.interactions.revision<=2*value.stateRevision && story.snapshot().stateRevision<=value.stateRevision,'STATE_REVISIONS');
+    requireThat(matchingPlace(scene.actor,story.snapshot().currentPlaceId),'PASSAGE_POSE_MISMATCH');
+    return copy({...value,scene});
+  }
+  function decode(text) {
+    requireThat(typeof text==='string' && Buffer.byteLength(text)<=MAX_SAVE_BYTES,'SAVE_BUDGET');
+    let value;try {value=JSON.parse(text);} catch {requireThat(false,'INVALID_JSON');}
+    return checkedSave(value);
+  }
+  function actionsFor(retained,story) {
+    const {actor,interactions}=retained.scene, currentPlaceId=story.snapshot().currentPlaceId;
+    if(actor.traversal) return [];
+    const actions=copy(unsupportedActions[currentPlaceId] || []);
+    if(currentPlaceId==='place:Hellmouth') {
+      const anchor=fixed.anchors.find(item=>item.actionId==='Hellmouth:learn-inscription');
+      const life=story.inspect().state.life;
+      const reason=life.magicKnown?'You already know the Word.':!canReachAnchor(actor,anchor)?'Stand beneath the inward script to reach it.':!story.previewInscription().available?'You cannot yet make sense of the script.':null;
+      actions.unshift({actionId:anchor.actionId,label:'Trace the script with your finger',status:reason?'blocked':'available',reason});
+    }
+    if(currentPlaceId==='place:TheThroat') {
+      for(const stairs of interactions.stairs) if([stairs.from.floorId,stairs.to.floorId].includes(actor.floorId)) {
+        const preview=previewInteraction(interactions,actor,{targetId:stairs.id},queriesFor(retained.scene));
+        actions.unshift({actionId:`stairs:${stairs.id}`,label:stairs.label,status:preview.ok?'available':'blocked',reason:preview.ok?null:'Move to the clear stair landing.'});
+      }
+      if(fixed.boundaries.some(boundary=>boundary.actionId==='TheThroat:exit:0' && distance(actor.position,boundary.point)<=1.5))
+        actions.push({actionId:'TheThroat:exit:0',label:'Continue into the Shambles',status:'unsupported',reason:'The passage beyond this map is not yet connected.'});
+    }
+    return actions;
+  }
+  return function createBoundHost({world,seed,runId,life,saved,persist=()=>true}={}) {
+    let retained=saved===undefined?checkedSave({kind:'revival-hellmouth-native-save',schemaVersion:1,profile:NATIVE_PROFILE,engineIdentity:selection.archiveSHA256,bindingDigest,definition:fixed,stateRevision:0,receipts:[],
+      scene:{world:fixedWorld,interactions:fixedInteractions,actor:initialActor},storySave:createStoryHost({world:world || generateCampaign({seed}),runId,life,storyProfile:HELLMOUTH_STORY_PROFILE}).save()}):decode(saved);
+    let committing=false;
+    function accept(candidate) {
+      requireThat(!committing,'REENTRANT_COMMIT'); const next=checkedSave(candidate), text=JSON.stringify(next);
+      committing=true;
+      try {requireThat(persist({expected:digest(retained),save:text})===true,'COMMIT_DECLINED');retained=next;} finally {committing=false;}
+    }
+    function innerCommand(story,outer,index,fields) {
+      const snap=story.snapshot();
+      return {commandId:`c4:${digest({commandId:outer.commandId,runId:outer.runId,worldId:outer.worldId,mapId:outer.mapId,bindingDigest,index})}`,
+        runId:snap.runId,worldId:snap.worldId,stateRevision:snap.stateRevision,fromPlaceId:snap.currentPlaceId,...fields};
+    }
+    return Object.freeze({
+      inspect() {return freeze(copy({...retained,story:storyHost(retained.storySave).inspect()}));},
+      save() {return JSON.stringify(retained);},
+      snapshot() {
+        const story=storyHost(retained.storySave), snap=story.snapshot(), actor=retained.scene.actor, traversal=actor.traversal;
+        return freeze(copy({schemaVersion:1,context:contextFor(story),stateRevision:retained.stateRevision,storyRevision:snap.stateRevision,currentPlaceId:snap.currentPlaceId,
+          pose:{position:actor.position,floorId:actor.floorId,motion:traversal?'traversing':'idle',traversal:traversal?{routeId:traversal.stairId,direction:traversal.direction,distanceM:traversal.distanceM,totalLengthM:pathLength(traversal.path)}:null},
+          story:describePlace(snap.currentPlaceId),actions:actionsFor(retained,story)}));
+      },
+      load(text) {try {requireThat(!committing,'REENTRANT_COMMIT');accept(decode(text));return {ok:true,events:[]};} catch(error) {return resultEvents(error);}},
+      dispatch(input) {
+        try {
+          requireThat(!committing,'REENTRANT_COMMIT');
+          const story=storyHost(retained.storySave), context=contextFor(story), command=checkedCommand(input,context);
+          const receipt=retained.receipts.find(item=>item.commandId===command.commandId);
+          if(receipt) {requireThat(digest(command)===digest(receipt.command),'COMMAND_ID_COLLISION');return {ok:true,retry:true,stateRevision:receipt.revision,events:[]};}
+          requireThat(command.stateRevision===retained.stateRevision,'STALE_COMMAND');
+          requireThat(retained.receipts.length<MAX_RECEIPTS,'RECEIPT_BUDGET');
+          const next=copy(retained), scene=next.scene, queries=queriesFor(scene), before=copy(scene.actor.position);
+          let result,events=[];
+          if(command.kind==='walk') {
+            // The unbuilt destination is a declared capability boundary, not
+            // fabricated supporting ground or an invisible permanent wall.
+            if(!scene.actor.traversal) {
+              const {direction,seconds}=command.payload, step=scene.actor.speedMps*seconds;
+              const intended={x:before.x+direction.x*step,y:before.y+direction.y*step,h:before.h};
+              for(const {portal,direction:crossDirection} of crossedPortals(fixed.boundaries,before,intended,scene.actor.floorId))
+                requireThat(crossDirection!==portal.outwardDirection,'MAP_DESTINATION_UNSUPPORTED');
+            }
+            result=walkActor(scene.interactions,scene.actor,command.payload,queries);
+          }
+          else if(command.kind==='advance-traversal') {
+            requireThat(scene.actor.traversal,'NOT_TRAVERSING');
+            result=advanceTraversal(scene.interactions,scene.actor,command.payload,queries);
+          } else {
+            const actionId=command.payload.actionId;
+            requireThat(!scene.actor.traversal,'IN_TRANSIT');
+            if(actionId==='Hellmouth:learn-inscription') {
+              const anchor=fixed.anchors.find(item=>item.actionId===actionId);
+              requireThat(story.snapshot().currentPlaceId==='place:Hellmouth' && canReachAnchor(scene.actor,anchor),'ANCHOR_NOT_REACHED');
+              const learned=story.dispatch(innerCommand(story,command,0,{kind:'action',actionId}));
+              requireThat(learned.ok,learned.code || 'STORY_REFUSED'); events.push(...learned.events);
+            } else if(actionId.startsWith('stairs:')) {
+              requireThat(story.snapshot().currentPlaceId==='place:TheThroat','STAIR_PASSAGE');
+              const preview=previewInteraction(scene.interactions,scene.actor,{targetId:actionId.slice(7)},queries);
+              requireThat(preview.ok,preview.code || 'STAIR_UNAVAILABLE');
+              result=applyInteraction(scene.interactions,scene.actor,preview.command,queries);
+            } else requireThat(false,'UNSUPPORTED_STORY_EFFECT');
+          }
+          if(result) {
+            requireThat(result.ok,result.code || 'MOVEMENT_REFUSED'); scene.actor=result.actor;scene.interactions=result.state;
+            events.push(...result.events.map((event,index)=>({...event,eventId:`hellmouth:${digest({...context,commandId:command.commandId,index})}`})));
+            const crossings=crossedPortals([...fixed.passages,...fixed.boundaries],before,scene.actor.position,retained.scene.actor.floorId);
+            for(const [index,{portal,direction}] of crossings.entries()) {
+              if(portal.unsupported) {
+                requireThat(direction!==portal.outwardDirection,'MAP_DESTINATION_UNSUPPORTED');continue;
+              }
+              const fromPlaceId=direction===1?portal.negativePlaceId:portal.positivePlaceId;
+              if(story.snapshot().currentPlaceId!==fromPlaceId) continue;
+              const exitId=direction===1?portal.forwardExitId:portal.backExitIds.find(id=>id!=='TheArrivals:exit:0' || !story.inspect().state.life.sneakedOut);
+              const entered=story.dispatch(innerCommand(story,command,index,{kind:'travel',routeId:routeIdFor(exitId)}));
+              requireThat(entered.ok,entered.code || 'STORY_REFUSED');events.push(...entered.events);
+            }
+          }
+          next.storySave=story.save();next.stateRevision++;next.receipts.push({commandId:command.commandId,command,revision:next.stateRevision});
+          accept(next);
+          return freeze({ok:true,stateRevision:retained.stateRevision,events});
+        } catch(error) {return resultEvents(error);}
+      }
+    });
+  };
+}

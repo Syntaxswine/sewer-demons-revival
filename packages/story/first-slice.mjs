@@ -2,6 +2,11 @@
 // See source/adaptations.json. No renderer or wall-clock authority lives here.
 import {copy, requireThat} from '../campaign/data.mjs';
 export const STORY_PROFILE = 'sewer-hellmouth-arrivals-selected-fragments-no-ambient-v1';
+export const HELLMOUTH_STORY_PROFILE = 'sewer-hellmouth-arrivals-throat-selected-fragments-no-ambient-v1';
+export function storyPlaces(profile) {
+  requireThat([STORY_PROFILE, HELLMOUTH_STORY_PROFILE].includes(profile), 'UNSUPPORTED_STORY_PROFILE');
+  return profile === HELLMOUTH_STORY_PROFILE ? ['Hellmouth', 'TheArrivals', 'TheThroat'] : ['Hellmouth', 'TheArrivals'];
+}
 export const SEAL_LIMIT = 440;
 export const REST_TIME = 4;
 const stats = ['str', 'dex', 'con', 'int', 'wis', 'cha'];
@@ -36,8 +41,8 @@ export function validateLife(life) {
 export const abilityMod = score => Math.floor((score - 10) / 2);
 export const canReadInscription = life => life.heardOfWord || 10 + abilityMod(life.scores.wis) >= 11;
 export const maxMana = life => life.magicKnown ? (life.level || 1) * 4 + Math.floor(Math.max(0, Math.min(100, life.corruption || 0)) / 10) : 0;
-export function enterPlace(life, contentId) {
-  requireThat(['Hellmouth','TheArrivals'].includes(contentId), 'UNSUPPORTED_STORY_PLACE');
+export function enterPlace(life, contentId, profile = STORY_PROFILE) {
+  requireThat(storyPlaces(profile).includes(contentId), 'UNSUPPORTED_STORY_PLACE');
   const next = copy(life), events = [];
   next.deepTurns += 5; // Selected original clock fragment; ambient encounter rolls are not adopted.
   next.sealed = next.deepTurns >= SEAL_LIMIT;
