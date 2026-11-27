@@ -51,8 +51,9 @@ catalogue classifies 245 passages into 187 places, preserving state variants and
 reporting 42 unresolved exits. Placement varies on every level; eligible optional
 corridors vary on eight levels, with the compact Hellmouth assembly kept intact.
 Original directed routes, gate identities and inter-level endpoints are protected.
-C3 will prove the installed public Nautilus closure. Artist and UI work continues
-in parallel.
+C3 is also accepted: the pinned installed Nautilus core supplies real headless
+movement and door interactions around the retained story and generated world.
+Artist and UI deliverables are awaiting their own acceptance review.
 
 The executable C1 policy covers selected source clock, hint/rest and inscription
 effects without ambient encounters. Its saved profile is explicit; it is not a
@@ -64,6 +65,11 @@ complete original campaign or entry/RNG proof. See the
 overmap result. Structural and abstract dependency checks do not establish a
 complete playable campaign, resource/clock viability or physical navigation.
 Camera, combat conversion, final cast and release platforms remain open.
+
+The [C3 acceptance record](docs/reviews/2026-11-26-c3-installed.md) documents the
+installed public dependency proof, complete compound save, run-bound commands
+and fixed scene validation. Its geometry is a semantic fixture; accepted room
+art and native physical maps remain separate work.
 
 ## Sources
 
@@ -81,5 +87,8 @@ Run `npm run check` and `npm test` for the current headless foundation. The chec
 verifies syntax, catalogue reproduction and immutable original source hashes;
 the tests cover source classification, seeded generation, the world contract
 and selected original story effects with command/save failure cases. Review task
-scope and relevant documentation links before delivery. Installed-engine and visual/input checks
-belong to the later checkpoints that adopt those boundaries.
+scope and relevant documentation links before delivery. For changes to the
+installed engine binding, also run `npm run test:installed -- --core-archive PATH`
+with the byte-verified selected core archive, or use `--engine-repo PATH` to pack
+the recorded exact source pin in a separate checkout. The component guide records
+the selection and commands. Visual/input checks follow native art and UI adoption.

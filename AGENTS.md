@@ -49,6 +49,9 @@
   relevant results. Initial behavioral batches are headless; installed-engine,
   visual/input and playable checks follow when their boundaries are adopted.
   Preserve source bytes, review task scope and check affected documentation links.
+- Changes to the optional installed Nautilus binding or its package proof also
+  require `npm run test:installed` with the recorded byte-verified core archive
+  or exact source pin. Package version alone does not establish its identity.
 - Commit only this task's files and push the current branch to its configured
   GitHub remote after checks pass. Never force-push without explicit user direction.
 - Do not push failed checks, unrelated files, secrets or an ambiguous destination.
