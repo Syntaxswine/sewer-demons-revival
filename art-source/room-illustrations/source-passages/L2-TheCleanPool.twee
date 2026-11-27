@@ -1,0 +1,67 @@
+:: TheCleanPool [upper]
+<<if $cleanPool == "new">>
+Off the rising-main gallery, where a cracked storm-inlet lets a thread of upper water down before
+the mains can get to it, a pool has gathered in a basin of clean concrete — and it is //clear//.
+Actually clear. The first clear water you have seen since the rain-shaft, holding the grey daylight
+from above like something remembered, smelling of nothing, of rain, of the world. After everything
+you have waded and breathed and been made to drink, the sight of it goes through you like grief.
+
+You are not the only one who has found it. Across the basin the sludge of the mains is moving —
+gathering, banking, hauling itself up off the floor in the slow swirl you have learned to dread:
+shit-golems, two of them, sensing the clean the way rot senses a wound, sludging toward the basin to
+//reclaim// it, to fold it back into the foul. It is a race, and you both arrived at once. If you
+can put them down before they reach the water, the pool stays clean, and yours. If they get to it
+first, it will be just one more thing the deep has spoiled.
+
+<<scentof `["shitgolem","shitgolem"]`>>
+<<link "Get between the golems and the water — fight for the pool">>
+  <<set $cleanPool to "fouled">>
+  <<run setup.startFight(["shitgolem", "shitgolem"], "TheCleanPoolWon")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Hang back — you are in no shape to take two of them">>
+  <<set $cleanPool to "fouled">>
+  <<goto "TheCleanPool">>
+<</link>>
+<<link "Back to the risers">><<goto "TheRisers">><</link>>
+
+<<elseif $cleanPool == "won">>
+The basin is yours. The two golems lie scattered back across the gallery floor as the loose filth
+they were, already beginning their patient gather, but they will not reconvene before you are done
+here — and the pool, between them and you, stayed //clean//. It holds the daylight, clear to the
+concrete at its bottom, and it is the one uncorrupted thing in all the miles you have come.
+
+<<if not $cleanPoolUsed>>
+<<linkreplace "Kneel, and wash the deep off you in the clear water">>
+<<run setup.soothe(30)>><<set $cleanPoolUsed to true>>
+You kneel, and cup it, and pour it over your head and your arms and the back of your neck, and it is
+cold and clean and it //takes//. The grime lifts; the grey sloughs; the crawling under your skin
+quiets and recedes, washed thin and carried off down the cracked drain — not all of it, the deepest
+of it has set too far to rinse, but more than you dared hope, more than anything down here was ever
+supposed to give back. You come up dripping and lighter and very nearly yourself, and for one whole
+breath you are clean.
+<</linkreplace>>
+<<else>>
+You have washed here already; the basin is drawn down to a clean, ordinary nothing now, and what it
+took off you, it took for good. There is no second washing. You did not expect there to be.
+<</if>>
+<<link "Back to the risers">><<goto "TheRisers">><</link>>
+
+<<else>>
+The golems reached it first. By the time you got between them they were already in the basin, slumped
+and dissolving into it on purpose, giving the clean water back the filth it had briefly escaped — and
+now the pool is the colour of the mains again, a grey swirling broth with the daylight curdled out of
+it, and the rot-smell rising off it where, a moment ago, there was rain. It is fouled. Of course it is.
+The deep does not let a clean thing stay.
+
+<<linkreplace "Drink anyway — you are so thirsty, and it was almost clean">>
+<<set _seg to setup.SEGMENTS.random()>><<set _amt to random(12, 18)>><<corrupt _seg "filth" _amt>>
+You drink, because the memory of how clear it was is stronger than the sight of what it is now, and it
+is the deep itself going down — thick and grey and patient — and it does not slake anything. It only
+adds to you, settles its swirl into one more part of you, the fouled pool finding, like everything
+down here, one more thing to be the inside of.
+<</linkreplace>>
+<<link "Leave the fouled water">><<goto "TheRisers">><</link>>
+<</if>>
+
+

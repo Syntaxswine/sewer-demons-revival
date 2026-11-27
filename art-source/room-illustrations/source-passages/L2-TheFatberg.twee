@@ -1,0 +1,43 @@
+:: TheFatberg [upper]
+<<roomart "fatberg">>
+The rising main — the last climb before the storm drains and the grey daylight above
+them — is throttled all the way shut by a fatberg the size of a bus: a grey-white reef
+of congealed grease and wet-wipes and the slow geology of everything the city flushed
+and forgot, packed wall to wall, sealing the way up. It sweats a clear oil that pools
+and catches your lamp. Set into it like a fly in old amber is the wet bulk of the thing
+that has made it home.
+
+<<if $fatbergBurned>>
+Where the fatberg was there is now a charred and dripping hole, burned clean through, the
+grease gone to greasy smoke and the way up open at last. Cold rain-smell pours down through it.
+
+<<link "Up through the burned-out main, into the storm drains">><<goto "TheCatchbasin">><</link>>
+<<elseif setup.has("brand")>>
+The whole reef is grease, and grease burns — and the branch in your fist is a fire that lasts.
+You could set it to the berg, and not stop to wonder what burning a bus-sized plug of flammable
+filth in a closed pipe does to the air in a closed pipe.
+
+<<linkreplace "Set the branch that never stops burning to the fatberg">>
+<<set $fatbergBurned to true>>
+You touch the cold blue branch to the sweating grease and the grease takes it the way grease
+takes a flame — all at once, with a soft enormous //whump// that pulls the air from your lungs
+and a heat that drives you back down the gallery — and the fatberg burns. It burns a long, filthy,
+roaring while, eating the bus-sized plug down to a charred and dripping hole, and when it finally
+dies back there is a way up where there was none, and rain-smell coming down it, and the branch
+in your fist burning on exactly as before, undiminished, already cool again in your hand.
+
+<<link "Up through the burned-out main, into the storm drains">><<goto "TheCatchbasin">><</link>>
+<</linkreplace>>
+<<else>>
+You set your shoulder to it and it gives nothing; you claw at it and come away foul to the elbow.
+It is packed wall to wall and it is not moving. The grease would //burn// — you can smell exactly
+how it would burn — if you had a fire that would last long enough to catch it. You don't. Not yet.
+Nothing you've found down here holds a flame for more than a breath.
+<</if>>
+
+<<link "The narrow gut, into the fatberg">><<goto "Gut">><</link>>
+<<link "A drum-store, off the side passage">><<goto "TheDrumStore">><</link>>
+<<link "Back down to the risers">><<goto "TheRisers">><</link>>
+<<link "Back to the confluence">><<goto "Confluence">><</link>>
+
+
