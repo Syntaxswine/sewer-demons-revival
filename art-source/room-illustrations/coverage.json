@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 8,
-    "queuedPlaces": 179,
+    "selectedIllustrations": 12,
+    "queuedPlaces": 175,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -757,17 +757,52 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "1c8d210f0e8aae1b4fdb0025ce32436035f40136faba404c614bb780d6f6bec8",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheGaugeHouse.twee"
       },
       "originalDescription": "Off the catch-basin there is a gauge-house — a dry brick cell where the city once kept its instruments to measure the storm-water, to know its own floods. The gear is long dead, the dial-glasses crazed, the paper charts furred to felt, but the roof holds and the floor is dry and a high slot of a window lets in a clean blade of daylight that falls across a bench worn smooth by the backs of men who sat here out of the rain, a hundred years ago, doing an honest and forgotten job.\n\nCloser to, the cell gives up its small archaeology. A tin mug, gone to a single rust-coloured stain on the bench. A coat-hook with a green shred of someone's coat still on it. A tide of pencilled tallies up one doorpost — rainfalls counted, shifts served, the patient bookkeeping of men who measured the water and went home to dry beds. Nobody died in here. That, more than the dry floor, is what makes it feel safe: this was a room where the worst that happened was weather.\n\nYou sit where they sat. The light is real and the quiet is real and for the length of a held breath you are just a person out of the weather, waiting for a shift to end. The shaking settles. The small surface part of you, the part that still remembers being expected somewhere, sits up a little.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheGaugeHouse",
+        "reason": "Separate dry worker cell off the catch-basin, with back utility hatch to TheJunctionVault. No death or supernatural occupant is invented."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/TheGaugeHouse-v1.png",
+          "sha256": "a925a91220cd69e502ec3589b26946eba6fef348d8e97edc9e37f35843cd1635",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheGaugeHouse-v1.jpg",
+          "thumbnailSha256": "8ffea9be7dd0fe378b7f87d00da1af1ec7456ceeed749561fbcc4251be16a466",
+          "recordPath": "art-source/room-illustrations/L1/TheGaugeHouse/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheGaugeHouse/v1.prompt.txt",
+          "promptSha256": "0486524f03bf6dfded627a26f070d6886f2cb903bf1222da7fd6a2a37e77e53d",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Dry brick refuge, bench and clean high-window daylight",
+              "Dead gauges and paper-chart gear, pencil tallies and green cloth at coat-hook",
+              "Catch-basin approach and modest back utility hatch"
+            ],
+            "findings": [
+              "No literal mug survives: its rust trace is subtle rather than a focal object."
+            ],
+            "incidentalInterpretation": [
+              "Exact cell proportions, back-hatch position and gauge arrangement",
+              "Additional plain municipal bench/work-table hardware and weathering"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheGaugeHouse",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheStreetCatch",
@@ -787,17 +822,52 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "3d952060d5ce190cab7b747db3e23f48d1124dd5555a87321f82fc255a411fc9",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheStreetCatch.twee"
       },
       "originalDescription": "A street-catch — the sump under a kerbside gulley, where everything the gutters swallow comes to rest before the storm-water carries it on: a sediment of the ordinary world, grey and sodden and heartbreaking. Bottle-caps. A child's barrette. Keys. The swollen ghost of a paperback. And coins, of course, the city's small change, washed down out of the bright economy overhead into this dark one.\n\nOverhead the gulley-mouth makes a small skylight of the kerb, and through the bars of it the surface comes down in pieces — a wash of grit, a sweet-wrapper turning slowly on the standing water, the smell of wet pavement and somebody's dropped chips going to rot. You stand in the soft column of it. The catch is no bigger than a coffin and shaped a little like one, and you have the strange sense of looking up out of a grave that the city is, with no malice, busily filling.\n\nThe sediment goes down further than your hand will reach, layer on patient layer, the whole strata of small lost things compacting toward the bottom — and that, you understand, is the deal the surface offers everything that slips its grip: not the river, not the sea, just this, a slow grey settling in the dark under the kerb, worth less every year, never quite gone.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheStreetCatch",
+        "reason": "Small kerbside sump connecting catch-basin and silt-gulley; its coffin comparison is shape/scale, not a literal grave."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/TheStreetCatch-v1.png",
+          "sha256": "1bf2847928ca9cae3db915e3fb898e46d3443d96425a522de833b6813d438357",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheStreetCatch-v1.jpg",
+          "thumbnailSha256": "bd89929b27351f5657bc3859991bf6c28a9b2c2234ffc362969df12d46fc9f9e",
+          "recordPath": "art-source/room-illustrations/L1/TheStreetCatch/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheStreetCatch/v1.prompt.txt",
+          "promptSha256": "b22ead96a62afa6aaaea15655987c251958deed6032ccf6011e35753fe59e5a2",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Cramped street sump with small barred kerb skylight",
+              "Keys, child's barrette, coins, bottle caps and swollen paperback remain ordinary lost objects",
+              "Low connected drain openings, standing water and silt"
+            ],
+            "findings": [
+              "Unlooted room state. Sediment depth beyond hand reach is suggested rather than measured."
+            ],
+            "incidentalInterpretation": [
+              "Exact sump geometry and drain-mouth positions",
+              "Shapes/colours of barrette, wrapper, keys and illegible book cover"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheStreetCatch",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheGulley",
@@ -817,17 +887,52 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "b93ce71f43fbf0d60878d556fd24dc8547e5ba3b0d817f6f84666baad9f817df",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheGulley.twee"
       },
       "originalDescription": "A long silt-gulley runs off the catch, shin-deep in the soft grey paste the storm- water drops when it slows: a slick of the city's sheddings, cigarette-ends and grit and the mica-glitter of a million ground-down things, and here and there the duller glint of something that was worth more before the gutter had it.\n\nEach step in is a small theft of effort — the paste closes over your foot with a slow suck and gives it back grudging, and the wading sets the surface of the silt to shifting, a sluggish grey weather that releases as it stirs the flat sweet chemical smell of everything dissolved and resettled, road-tar and detergent and the ghost of a thousand drains. The walls run close and low. The light from the catch behind you thins to nothing a dozen paces in.\n\nIt is very quiet down the gulley, the quiet of a place where the water has stopped hurrying and the city has stopped reaching, and the silt lies in long undisturbed drifts that show, when you read them, the slow set of the slowing flow — and the soft suggestion, the longer you stand still in it, that you are reading your own forecast, that this is simply where things go when at last they no longer have the current to keep moving.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheGulley",
+        "reason": "Long low silt-filled passage between TheStreetCatch and TheCulvertRun; no dry bypass is invented."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/TheGulley-v1.png",
+          "sha256": "439feff51eb7b86cf25e171b9a9528e8fed28c69b86cd6aa736f7aa0ca322f0f",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheGulley-v1.jpg",
+          "thumbnailSha256": "77de173b1d4f0ca6640678093f9006c76d20b788b3adcbf8a3927645ee5adbf6",
+          "recordPath": "art-source/room-illustrations/L1/TheGulley/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheGulley/v1.prompt.txt",
+          "promptSha256": "2e0b4cc78d6be794935da9ceda9b45e2f52911199d5f58c3f9e72355e06144dd",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Close low passage recedes into shadow",
+              "Heavy grey silt paste with drift forms, footsteps and small embedded refuse",
+              "Rear daylight fades and no dry path bypasses the silt"
+            ],
+            "findings": [
+              "Shin-deep effort is an illustrated impression, not a measured support or clearance claim."
+            ],
+            "incidentalInterpretation": [
+              "Footprints introduce a recent unnamed traveller without adding an inhabitant",
+              "Exact tunnel section, masonry mix and direction of the far bend"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheGulley",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheStrainer",
@@ -847,17 +952,52 @@
         "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
         "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
         "passageSha256": "cb0ad1dfe032694b8a51de86bfd7e2bdd6be7f43bc6c231e426341e1cf5a5695",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheStrainer.twee"
       },
       "originalDescription": "A trash-screen bars the channel here — a rake of iron bars set across the flow to comb out the big debris before it reaches the river, and a century of combings have built against it a sodden wall of branch and bottle and bin-bag and worse, dammed so tight the storm-water has worried a new way around through a side-cut. Wedged in the trash, just out of reach, are things the current was carrying that someone might once have wanted back.\n\nUp close the wall is a cross-section, a core sample driven through the city's whole recent history: down at the waterline it is black and slick and anaerobic, gone to a peat that is barely things any more, and it lightens as it climbs, through compacted strata of carrier-bag and cigarette-packet and the bleached labels of brands that no longer exist, to a fresh untidy crust of this season's litter at the top, still bright, still recognisable, not yet taught what the rest below it has learned.\n\nThe flow finds its way around through the side-cut with a thin continuous trickle, the only moving thing in the chamber, and the screen stands against the dammed weight of decades without complaint — a thing built to stop the world's refuse going out to the river, doing its one job so faithfully it has become the very wall it was set to drain.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheStrainer",
+        "reason": "Blocked trash-screen chamber between overflow and river-mouth; a source-described side-cut remains the thin flowing bypass."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L1/TheStrainer-v1.png",
+          "sha256": "736ef20080cc610582a303554f82e12516c532f3c605c9007eccc629c5c74283",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L1-TheStrainer-v1.jpg",
+          "thumbnailSha256": "f05c6d584526917cfa4e87cfc197b869b87551f2d58b89ca800d13fb0ee6c835",
+          "recordPath": "art-source/room-illustrations/L1/TheStrainer/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L1/TheStrainer/v1.prompt.txt",
+          "promptSha256": "7ea540880a5253dd4d77cc0b73f88f127523427e26ea8513cb40bf348d9da039",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Rust iron rake supports the compacted refuse wall",
+              "Black waterline peat, faded middle debris and fresher top litter read as strata",
+              "Side-cut with fine trickle remains legible toward a distant barred opening"
+            ],
+            "findings": [
+              "Recoverable items are incidental ordinary objects; their positions do not define pickup geometry."
+            ],
+            "incidentalInterpretation": [
+              "Exact screen tilt, channel width and side-cut placement",
+              "Cup, bottles, ball and bags as representative ordinary refuse without readable brands"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheStrainer",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheAreaGrate",
@@ -6187,7 +6327,7 @@
         "bodyDigest": "9e151d319f84987fd16fb3b9ecca02147bb0c610ca197a13a674bf4355e6e59b"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheStreetCatch",
@@ -6199,7 +6339,7 @@
         "bodyDigest": "607d33b6dd489e580d9b8526066ff171a86335807ec6ed7aa8fc35f14a56f98d"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheGulley",
@@ -6211,7 +6351,7 @@
         "bodyDigest": "05f7b813cee4df9795c5eb6ecb54f514ddd0092c46f89a5201326cfaffe714f0"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheStrainer",
@@ -6223,7 +6363,7 @@
         "bodyDigest": "f3422d1b043aa408a2bd1d90ad77787b6d2d37b407449ebd07392b970cde477d"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheAreaGrate",

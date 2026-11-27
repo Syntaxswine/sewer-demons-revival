@@ -1,0 +1,27 @@
+:: TheGaugeHouse [upper]
+Off the catch-basin there is a gauge-house — a dry brick cell where the city once
+kept its instruments to measure the storm-water, to know its own floods. The gear
+is long dead, the dial-glasses crazed, the paper charts furred to felt, but the
+roof holds and the floor is dry and a high slot of a window lets in a clean blade
+of daylight that falls across a bench worn smooth by the backs of men who sat here
+out of the rain, a hundred years ago, doing an honest and forgotten job.
+
+Closer to, the cell gives up its small archaeology. A tin mug, gone to a single
+rust-coloured stain on the bench. A coat-hook with a green shred of someone's coat
+still on it. A tide of pencilled tallies up one doorpost — rainfalls counted, shifts
+served, the patient bookkeeping of men who measured the water and went home to dry
+beds. Nobody died in here. That, more than the dry floor, is what makes it feel safe:
+this was a room where the worst that happened was weather.
+
+You sit where they sat. The light is real and the quiet is real and for the length
+of a held breath you are just a person out of the weather, waiting for a shift to
+end. The shaking settles. The small surface part of you, the part that still
+remembers being expected somewhere, sits up a little.
+<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>
+
+<<link "A utility vault, through the back hatch">><<goto "TheJunctionVault">><</link>>
+<<link "Back to the catch-basin">><<goto "TheCatchbasin">><</link>>
+
+
+/* ---------- CACHES / PUZZLE ---------- */
+
