@@ -1,0 +1,33 @@
+:: TheChokedArch [upper]
+The way up runs under a great arch that has half come down — a fall of ancient
+brick choking the passage to a low squeeze, and worse, a pocket of something heavy
+and invisible has settled into the low place the way cold settles into a cellar.
+Your lamp gutters and shrinks as you near it. The air there is dead; one breath of
+it at the bottom of the squeeze and your head goes light and the dark crowds in at
+the edges of your sight.
+
+<<if $archCleared>>
+But the choke is breathing now — you worked the old counterweight upstream, and
+the sluice it governs has lifted the standing level just enough to flush the dead
+air out of the low place and float you over the worst of the fall. The squeeze is
+passable, and almost clean.
+
+<<link "Through, and up the corkscrew stair">><<goto "TheCorkscrew">><</link>>
+<<else>>
+There's a counterweight-house off to the side — the old mechanism that once
+governed the sluices through here. Work it right and you might vent the choke and
+raise the water to carry you over. Or you can simply go down into the dead air and
+force the squeeze, and breathe what's pooled there, and pay for it.
+
+<<link "To the counterweight-house, to work the old mechanism">><<goto "TheCounterweight">><</link>>
+<<set _tlbl to "Force the squeeze through the dead air (" + setup.tollTag("head", "filth", 12) + ")">><<link _tlbl>>
+  <<corrupt "head" "filth" 12>>
+  <<goto "TheCorkscrew">>
+<</link>>
+<</if>>
+<<link "A dry vault, off the side">><<goto "TheLimeVault">><</link>>
+<<link "Back to the great sink">><<goto "TheGreatSink">><</link>>
+
+
+/* ---------- CACHES / PUZZLE ---------- */
+

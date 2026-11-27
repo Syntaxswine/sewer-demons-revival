@@ -1,0 +1,39 @@
+:: TheGreatSink [upper]
+<<nobr>>
+The old stair lets you out at the lip of a basin so wide your lamp can't find
+the far side of it — a great sink where a dozen ancient drains all empty at once,
+their mouths ringed around the dark like the bells of so many drowned trumpets.
+The brick here is not the city's brick. It is older, bigger, set without mortar by
+hands that knew a thing about water the city forgot, and the water knows it: it
+moves through here slow and deliberate, the way a thing moves through a house it
+owns.
+<</nobr>>
+
+<<if $corruption gte 70>>
+You stand at the rim and feel, distinctly, welcomed. That is the worst of it —
+not that the place is wrong, but that the wrongness has started to feel like the
+shape of a key turning in you, finding the matching shape already cut.
+<<elseif $corruption gte 35>>
+The chemical sting of the mains above is gone from the air down here, and you find
+you miss it: it was at least a thing you understood. What's replaced it has no
+smell you can name and no name you'd want to say aloud in the dark.
+<<else>>
+This is older than the sewer, and the sewer was old. You have the sudden, useless
+certainty that the city above is the new thing, the thin recent crust, and that
+this — the patient water, the lightless mouths — is what was always really here.
+<</if>>
+
+The drains run off in every direction, going up toward a cold you can almost
+remember and down toward one you'd rather not.
+
+<<link "Toward the way back up — but an arch has come down across it">><<goto "TheChokedArch">><</link>>
+<<link "An older stair still, winding down">><<goto "TheOlderStair">><</link>>
+<<link "A side-drain, hung with offerings">><<goto "TheVotiveDrain">><</link>>
+<<link "A weir, choked pale with debris">><<goto "TheBoneWeir">><</link>>
+<<link "A chamber of old carving, off the north mouth">><<goto "TheInscription">><</link>>
+<<link "A stinking side-channel, off west">><<goto "TheTanneryDrain">><</link>>
+<<link "Back up the worn stair, toward the trunk mains">><<goto "TheSiphon">><</link>>
+
+
+/* ---------- ASCENT / DESCENT ---------- */
+
