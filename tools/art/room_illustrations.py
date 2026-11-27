@@ -25,9 +25,19 @@ ART="art-source/room-illustrations"
 DOC="docs/art/room-illustrations"
 SOURCE="0f3451fc69956d68219d75f6c40928527c88e0ae"
 BASE="dabd1eed94409a02de012f4f13ac131fd68ff7a3"
+CATALOGUE_HASH_POLICY="generated-catalogue-crlf-to-lf-v1"
 
 
 def sha(data):return hashlib.sha256(data).hexdigest()
+
+
+def catalogue_sha(data):
+    """Generated catalogue identity accepts LF/CRLF, following C1 inventory policy.
+
+    Only CRLF pairs become LF. All other bytes, whitespace, content and BOMs
+    remain significant. This policy never applies to Twine, prompts or images.
+    """
+    return sha(data.replace(b"\r\n",b"\n"))
 
 
 def dump(path,data):
@@ -150,7 +160,7 @@ def sync():
         elif c=="ending":disposition="ending/action outcome; no invented standalone physical room"
         else:disposition="system/action/return/support passage; no invented standalone physical room"
         passage_dispositions.append({"passageId":p["passageId"],"sourceClassification":c,"canonicalPlaceId":canonical,"source":p["source"],"coverageDisposition":disposition,"imageCoverage":by[canonical]["coverageStatus"] if canonical in by else "no-room-image-required-by-this-classification"})
-    manifest={"schemaVersion":1,"assignmentCommit":BASE,"originalSourceCommit":SOURCE,"cataloguePath":"source/catalogue.json","catalogueSha256":sha((ROOT/"source/catalogue.json").read_bytes()),"format":{"aspectRatio":"3:2","generation":"built-in image_gen, one call per asset/revision","presentation":"static offline HTML; no account, CDN, build or server"},"counts":{"canonicalPlaces":187,"allPassageDispositions":len(passage_dispositions),"selectedIllustrations":sum(r["selectedVersion"] is not None for r in rooms),"queuedPlaces":sum(r["selectedVersion"] is None for r in rooms),"totalPhysicalRooms":"not asserted before individual source reading; canonical place count is not a physical-room count"},"levels":cat["levels"],"queue":rooms,"passageDispositions":passage_dispositions,"limits":["Finished environment illustrations, not replacement geometry or map adoption","State/action/ending identities do not create extra rooms","Exact model/seed metadata is unavailable unless actually returned by the built-in tool","Artist QA and Architect acceptance are separate"]}
+    manifest={"schemaVersion":1,"assignmentCommit":BASE,"originalSourceCommit":SOURCE,"cataloguePath":"source/catalogue.json","catalogueHashPolicy":CATALOGUE_HASH_POLICY,"catalogueSha256":catalogue_sha((ROOT/"source/catalogue.json").read_bytes()),"format":{"aspectRatio":"3:2","generation":"built-in image_gen, one call per asset/revision","presentation":"static offline HTML; no account, CDN, build or server"},"counts":{"canonicalPlaces":187,"allPassageDispositions":len(passage_dispositions),"selectedIllustrations":sum(r["selectedVersion"] is not None for r in rooms),"queuedPlaces":sum(r["selectedVersion"] is None for r in rooms),"totalPhysicalRooms":"not asserted before individual source reading; canonical place count is not a physical-room count"},"levels":cat["levels"],"queue":rooms,"passageDispositions":passage_dispositions,"limits":["Finished environment illustrations, not replacement geometry or map adoption","State/action/ending identities do not create extra rooms","Exact model/seed metadata is unavailable unless actually returned by the built-in tool","Artist QA and Architect acceptance are separate"]}
     dump(ROOT/ART/"coverage.json",manifest)
     build_gallery(manifest,ROOT/DOC)
     return manifest
@@ -253,8 +263,10 @@ def check_links(folder,allowed_root):
     return count
 
 
-def validate_queue(m,cat):
-    if m["catalogueSha256"]!=sha((ROOT/"source/catalogue.json").read_bytes()):raise ValueError("Catalogue changed")
+def validate_queue(m,cat,catalogue_bytes=None):
+    if m.get("catalogueHashPolicy")!=CATALOGUE_HASH_POLICY:raise ValueError("Unsupported catalogue hash policy")
+    raw=(ROOT/"source/catalogue.json").read_bytes() if catalogue_bytes is None else catalogue_bytes
+    if m["catalogueSha256"]!=catalogue_sha(raw):raise ValueError("Catalogue changed")
     if {r["canonicalPlaceId"] for r in m["queue"]}!={p["contentId"] for p in cat["places"]} or len(m["queue"])!=187:raise ValueError("Canonical place queue is incomplete")
     if {p["passageId"] for p in m["passageDispositions"]}!={p["passageId"] for p in cat["passages"]} or len(m["passageDispositions"])!=245:raise ValueError("Passage dispositions are incomplete")
     for room in m["queue"]:
@@ -267,6 +279,16 @@ def validate_queue(m,cat):
 def check():
     m=load(ROOT/ART/"coverage.json");cat=load(ROOT/"source/catalogue.json")
     validate_queue(m,cat)
+    raw_lf=(ROOT/"source/catalogue.json").read_bytes().replace(b"\r\n",b"\n")
+    eol_cases=[]
+    for label,raw in [("LF",raw_lf),("CRLF",raw_lf.replace(b"\n",b"\r\n"))]:
+        validate_queue(m,json.loads(raw),raw);eol_cases.append({"case":label,"result":"accepted"})
+    needle=b'"title": "The Storm Drains"'
+    if needle not in raw_lf:raise ValueError("Catalogue content-mutation fixture missing")
+    changed=raw_lf.replace(needle,b'"title": "The Storm Drains changed"',1)
+    try:validate_queue(m,json.loads(changed),changed)
+    except ValueError as error:eol_cases.append({"case":"actual catalogue title changed","result":"refused","reason":str(error)})
+    else:raise AssertionError("Changed catalogue content accepted")
     refused=[]
     def reject(name,change):
         bad=copy.deepcopy(m);change(bad)
@@ -291,7 +313,7 @@ def check():
             if room["originalDescription"]!=opening(p["body"]):raise ValueError("Gallery description differs from original opening prose")
             if room["disposition"]["kind"].startswith("co-located") and room["disposition"]["physicalLocationId"] not in {p["contentId"] for p in cat["places"]}:raise ValueError("Unbound co-location")
     links=check_links(ROOT/DOC,ROOT)
-    receipt={"status":"passed","canonicalPlaces":187,"passageDispositions":245,"selectedIllustrations":selected,"retainedImageVersions":images,"queuedPlaces":187-selected,"localHtmlLinksVerified":links,"externalGalleryDependencies":0,"sourceCommit":SOURCE,"refusedCoverageMutations":refused,"scope":"Source/image/provenance/coverage/offline-link checks; visual QA remains recorded per image"}
+    receipt={"status":"passed","canonicalPlaces":187,"passageDispositions":245,"selectedIllustrations":selected,"retainedImageVersions":images,"queuedPlaces":187-selected,"localHtmlLinksVerified":links,"externalGalleryDependencies":0,"sourceCommit":SOURCE,"catalogueIdentity":{"policy":CATALOGUE_HASH_POLICY,"sha256":m["catalogueSha256"]},"catalogueLineEndingAndContentCases":eol_cases,"refusedCoverageMutations":refused,"scope":"Source/image/provenance/coverage/offline-link checks; visual QA remains recorded per image"}
     dump(ROOT/DOC/"check-results.json",receipt)
     return receipt
 

@@ -1,0 +1,34 @@
+{
+  "status": "passed",
+  "baseCommit": "70f9e2a159c71241b83c061f8b5ea37fc3e0f77a",
+  "method": "Exact git -c core.autocrlf=false archive; bounded tool/derived-metadata correction only",
+  "generatedCatalogueHashPolicy": "generated-catalogue-crlf-to-lf-v1",
+  "normalizedCatalogueSha256": "c0b152abf7c14eb9a65d48301b86dcd3be1cee1a24b312ef0a5ff0e070120015",
+  "beforeCorrection": {
+    "LFArchive": "refused with Catalogue changed"
+  },
+  "afterCorrection": {
+    "actualLFFile": "accepted",
+    "actualCRLFFile": "accepted",
+    "actualTitleContentChange": "refused with Catalogue changed",
+    "LFAndCRLFCheckReceiptsByteIdentical": true
+  },
+  "originalByteClassesUnchanged": {
+    "generatedImageFiles": 6,
+    "exactPromptFiles": 6,
+    "sourcePassageSnapshots": 4,
+    "originalTwineFiles": 16,
+    "originalReferencePacketFiles": 17
+  },
+  "inProgressL1FilesPreservedOutsideCorrection": 12,
+  "workingCanonicalCatalogueUntouched": true,
+  "changedExistingTaskPaths": [
+    "art-source/room-illustrations/coverage.json",
+    "docs/art/room-illustrations/README.md",
+    "docs/art/room-illustrations/check-results.json",
+    "docs/art/room-illustrations/reproduction-check.json",
+    "tools/art/room_illustrations.py"
+  ],
+  "imageGenerationCalls": 0,
+  "scope": "Generated-catalogue line endings only; no normalization of Twine, images, prompts or other hashes"
+}

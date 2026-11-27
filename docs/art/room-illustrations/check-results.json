@@ -8,6 +8,25 @@
   "localHtmlLinksVerified": 256,
   "externalGalleryDependencies": 0,
   "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+  "catalogueIdentity": {
+    "policy": "generated-catalogue-crlf-to-lf-v1",
+    "sha256": "c0b152abf7c14eb9a65d48301b86dcd3be1cee1a24b312ef0a5ff0e070120015"
+  },
+  "catalogueLineEndingAndContentCases": [
+    {
+      "case": "LF",
+      "result": "accepted"
+    },
+    {
+      "case": "CRLF",
+      "result": "accepted"
+    },
+    {
+      "case": "actual catalogue title changed",
+      "result": "refused",
+      "reason": "Catalogue changed"
+    }
+  ],
   "refusedCoverageMutations": [
     {
       "case": "missing-canonical-place",

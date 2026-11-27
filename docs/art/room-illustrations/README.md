@@ -99,6 +99,14 @@ coverage/metadata, source snapshots, thumbnails and static HTML byte for byte
 from the saved images and source. It does not replay ImageGen. The original
 source byte captures are verified against recorded SHA-256 and Git blob identities.
 
+Generated catalogue identity uses the explicit policy
+`generated-catalogue-crlf-to-lf-v1`: convert CRLF pairs to LF before SHA-256,
+matching the existing C1 inventory check. Other bytes, formatting and content
+remain significant. Twine, images, prompts and reference hashes remain exact
+byte identities. The [portability proof](catalogue-portability-check.json)
+reproduces the original Git-archive failure, accepts both actual LF and CRLF
+catalogue files, and refuses a real catalogue title change.
+
 The in-app browser rejected `file://` navigation under its URL security policy.
 Automated browser visual review is therefore **pending**. No alternate browser
 or serving workaround was used. The individual images were visually reviewed;
