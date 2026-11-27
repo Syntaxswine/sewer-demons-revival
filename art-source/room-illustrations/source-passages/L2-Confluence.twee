@@ -1,0 +1,40 @@
+:: Confluence [upper]
+<<nobr>>
+The throat of the hellmouth lets you out into something that almost passes for
+ordinary: the trunk mains, brick-arched and mortared, the great pipes the city
+laid when it still believed in carrying its waste politely away. But the water
+here runs a colour no honest water runs — a thin chemical green that foams where
+it falls — and the rust has eaten through the iron to something underneath that
+weeps. A rat watches you from a ledge. It has too many eyes, and it is not
+troubled that you noticed.
+<</nobr>>
+
+<<if $corruption gte 70>>
+You have stopped minding the smell, and the part of you that has started to find
+it almost comfortable is the only thing down here that still frightens you.
+<<elseif $corruption gte 35>>
+There's a taste of metal and ammonia at the back of your throat that wasn't there
+when you came down, and a rash on your forearm you don't remember earning.
+<<else>>
+This is the way up — it must be. The air moves, and moving air means a surface
+somewhere above. You try not to touch the walls.
+<</if>>
+
+The mains branch off in every direction, with the logic of a thing that grew
+rather than a thing that was planned.
+
+<<if $deepTurns gte setup.SEAL_WARN and not $sealed>>
+And you have been turning in them longer than getting out should take. The
+branches are starting to repeat — or you are — and that is worse than any smell.
+You should pick a way up and *commit* to it, while the choosing is still yours.
+<</if>>
+
+<<link "The screening hall, where the rakes are">><<goto "TheScreeningHall">><</link>>
+<<link "Up the south main, to the fatberg that chokes the way out">><<goto "TheFatberg">><</link>>
+<<link "A low rat-run off the east wall">><<goto "TheRatRun">><</link>>
+<<link "Toward the weir and the risers — the way up">><<goto "TheWeir">><</link>>
+<<link "A dry pump-room, off the sump">><<goto "ThePumpRoom">><</link>>
+<<link "Down the worn stair, into the lower dark">><<goto "TheSiphon">><</link>>
+<<link "Back down the throat, toward the hellmouth">><<goto "Hellmouth">><</link>>
+
+

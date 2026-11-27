@@ -1,0 +1,39 @@
+:: Gut [upper]
+<<set $metTallow to true>>
+<<nobr>>
+The passage narrows to a wet throat of brick, low enough that you go in stooped, the
+walls pressing close and warm and faintly sticky, until you are less walking a tunnel
+than swallowed into one. Half-blocking the throat ahead is a fatberg — a vast pale
+boulder of congealed grease and the city's flushed sins, sweating, faintly sweet,
+glistening where your lamp finds it.
+
+Up close the berg is not a single mass but a slow accretion, layer on greasy layer,
+and things are set into it like fruit in a terrible suet: a comb, a doll's arm, a
+phone, a wedding ring, a hand — and one of the pale lumps, you understand with a lurch,
+is breathing. It is wedged into the grease and indistinguishable from it at first,
+and then it opens an eye in the suet and the suet is its face. Tallow: a Gorger, one of
+the things that grow on what the world discards.
+
+It does not stir to threaten you; it has no need. It fills the throat ahead the way the
+berg fills the pipe, settled and enormous and patient, and the warmth you took for the
+tunnel's is coming off it, the slow body-heat of a thing that does nothing but
+digest. It does not want your secrets. It wants meat, and it has so much to give in
+trade.
+<</nobr>>
+
+//Hungry?// it asks, kindly. //Cold? I can make you hard to kill. Costs only a
+little of what you're made of.//
+
+<<link "Take the ward — let Tallow render a piece of you into armor">>
+  <<set $hasWard to true>>
+  <<corrupt "armR" "filth" 25>>
+  <<goto "TheFatberg">>
+<</link>>
+<<link "Refuse Tallow outright">>
+  <<soothe 6>>
+  <<goto "TheFatberg">>
+<</link>>
+
+
+/* ---------- HUB + the grit-chamber fight (moved here from core) ---------- */
+
