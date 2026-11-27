@@ -1,0 +1,246 @@
+{
+  "schemaVersion": 1,
+  "status": "early-flat-feasibility-passed",
+  "mapId": "hellmouth-a2-layout-a-v1",
+  "supports": [
+    {
+      "supportId": "support.jaw.dry-crossbar",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "bone-threshold-floor.1"
+      ]
+    },
+    {
+      "supportId": "support.jaw.primer-wing",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "bone-threshold-floor.1"
+      ]
+    },
+    {
+      "supportId": "support.front-throat",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "soft-throat-floor"
+      ]
+    },
+    {
+      "supportId": "support.jaw-throat-seam",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "bone-threshold-floor.1",
+        "soft-throat-floor"
+      ]
+    },
+    {
+      "supportId": "support.side-approach",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "soft-throat-floor",
+        "arrival-collar-floor.1"
+      ]
+    },
+    {
+      "supportId": "support.arrivals-seam",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "arrival-collar-floor.1",
+        "waiting-room-slab.1"
+      ]
+    },
+    {
+      "supportId": "support.arrivals",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "waiting-room-slab.1"
+      ]
+    },
+    {
+      "supportId": "support.rear.top-landing",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "soft-throat-floor"
+      ]
+    },
+    {
+      "supportId": "support.rear.turn-landing",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "rear-switchback-landing.1"
+      ]
+    },
+    {
+      "supportId": "support.rear.lower-landing",
+      "uncoveredAreaM2": 0,
+      "sourceMeshIds": [
+        "a2-rear-endpoint-landing.1"
+      ]
+    }
+  ],
+  "paths": [
+    {
+      "id": "path.jaw-arrivals",
+      "points": [
+        [
+          0,
+          2.08,
+          -0.1
+        ],
+        [
+          0,
+          4.8,
+          -0.1
+        ],
+        [
+          5.1,
+          4.8,
+          -0.1
+        ]
+      ],
+      "expectedCrossings": [
+        "passage.hub-arrivals"
+      ],
+      "wholeFootprintContinuousSupport": true,
+      "conservativeAABBSweepClear": true
+    },
+    {
+      "id": "path.rear-approach",
+      "points": [
+        [
+          5.1,
+          4.8,
+          -0.1
+        ],
+        [
+          0,
+          4.8,
+          -0.1
+        ],
+        [
+          0,
+          9.1,
+          -0.1
+        ]
+      ],
+      "expectedCrossings": [
+        "passage.hub-arrivals",
+        "passage.hub-rear-throat"
+      ],
+      "wholeFootprintContinuousSupport": true,
+      "conservativeAABBSweepClear": true
+    },
+    {
+      "id": "path.inward-primer",
+      "points": [
+        [
+          0,
+          2.08,
+          -0.1
+        ],
+        [
+          0,
+          1.8,
+          -0.1
+        ],
+        [
+          -3.15,
+          1.8,
+          -0.1
+        ],
+        [
+          -3.15,
+          1.15,
+          -0.1
+        ]
+      ],
+      "expectedCrossings": [],
+      "wholeFootprintContinuousSupport": true,
+      "conservativeAABBSweepClear": true
+    }
+  ],
+  "stairEndpointSupport": [
+    {
+      "routeId": "stair.first",
+      "endpoint": "from",
+      "supportId": "support.rear.top-landing",
+      "floorId": "floor.hellmouth.flat",
+      "queryWidthM": 1.0,
+      "position": {
+        "x": -1.325,
+        "y": 9.05,
+        "h": -0.1
+      },
+      "uncoveredAreaM2": 0,
+      "sdkProviderNotExecuted": true
+    },
+    {
+      "routeId": "stair.first",
+      "endpoint": "to",
+      "supportId": "support.rear.turn-landing",
+      "floorId": "floor.hellmouth.stair-turn",
+      "queryWidthM": 1.0,
+      "position": {
+        "x": -1.325,
+        "y": 13.6,
+        "h": -1.35
+      },
+      "uncoveredAreaM2": 0,
+      "sdkProviderNotExecuted": true
+    },
+    {
+      "routeId": "stair.return",
+      "endpoint": "from",
+      "supportId": "support.rear.turn-landing",
+      "floorId": "floor.hellmouth.stair-turn",
+      "queryWidthM": 1.0,
+      "position": {
+        "x": 1.325,
+        "y": 13.6,
+        "h": -1.35
+      },
+      "uncoveredAreaM2": 0,
+      "sdkProviderNotExecuted": true
+    },
+    {
+      "routeId": "stair.return",
+      "endpoint": "to",
+      "supportId": "support.rear.lower-landing",
+      "floorId": "floor.hellmouth.stair-bottom",
+      "queryWidthM": 1.0,
+      "position": {
+        "x": 1.325,
+        "y": 9.05,
+        "h": -2.7
+      },
+      "uncoveredAreaM2": 0,
+      "sdkProviderNotExecuted": true
+    }
+  ],
+  "primer": {
+    "standingPosition": {
+      "x": -3.15,
+      "y": 1.15,
+      "h": -0.1
+    },
+    "upperBodyInteractionOrigin": {
+      "x": -3.15,
+      "y": 1.15,
+      "h": 1.3499999999999999
+    },
+    "contactPoint": {
+      "x": -3.3,
+      "y": 0.604,
+      "h": 2.16
+    },
+    "distanceM": 0.9882894312902473,
+    "reachM": 1.05,
+    "a1ReferenceRetained": true,
+    "correctApproachSide": "positive native y, toward inward face"
+  },
+  "notProved": [
+    "SDK motion/collision/support",
+    "stair sweeps/headroom/traversal or restore",
+    "complete story crossing/save implementation",
+    "rendered or playable scene"
+  ]
+}
