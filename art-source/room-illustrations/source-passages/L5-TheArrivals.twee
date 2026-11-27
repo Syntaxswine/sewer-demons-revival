@@ -1,0 +1,76 @@
+:: TheArrivals [threshold]
+To one side of the throat the mouth does its bookkeeping, and holds what it has not yet
+sorted. It is a waiting-room — and that is the horror of it: after the belly and the
+works and the drowned dark, a cold bone lobby with worn benches and bad light, a clerkish
+thing with too many eyes turning the pages of a ledger, and a holding-pen of the
+newly-taken. People. Just people, recently of the surface, sacked and dropped and not yet
+sorted, sitting where you sat in the first hour, wearing the look you must have worn — the
+not-yet-comprehending look, the still-arguing look, the look of someone certain there has
+been a mistake and that it will shortly be corrected.
+
+One of them has your build, and a wedding ring, and your exact expression of an hour ago,
+and he says //they'll sort it out, they have to, this is a mistake//, and there is no
+answer you can give him that is not a worse thing to do than silence. Against the far wall
+a heap of the burlap sacks is mounded — the kind that came down over your own head,
+discarded once their contents are reckoned and sorted — and one of them is yours. You know
+the stain on it. You do not go through it; you cannot bear to learn what of yours the
+reckoning kept.
+
+Another of the held ones is further along than the wedding-ring man — quieter, calmer, gone
+a kind of grey at the edges — and they are not arguing with anyone. They are looking up at the
+arch over the throat, at the incised names, and //reading them//, softly, a few at a time, in a
+language that hurts your back teeth to hear. When they notice you listening they smile, almost
+kindly, and tell you: it can be learned. The gate is a primer; the deep set it there so its catch
+could teach themselves to speak, in the long wait to be sorted. //You only have to let your eye
+stop sliding off it,// they say, //and the rest comes. It came to me.// And they go back to
+reading, and you understand, watching the grey creep at their edges, exactly what it cost them.
+<<set $heardOfWord to true>>
+
+For the length of a few breaths, though, you are simply in a waiting-room, the way you
+waited in a hundred of them in the clean cold world — for a number to be called, for a
+door to open, for the next ordinary dreadful thing — and the plain ordinariness of it,
+hard benches and bad light, is almost unbearably restful. You sit, and breathe, and let
+the threshold hold you a while without, for once, sorting you.
+<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>
+
+<<if $arrivalsLooted>>
+You've already swept the spilled coin from the station gutters — the loose change that
+falls out of pockets when a body is upended and emptied. The clerk-thing did not look up.
+The phones in the sack-heap you leave; they are dead, all of them, no signal at the bottom
+of a mouth, and the keys are to doors a hundred people are still, perhaps, expected to walk
+through.
+<<else>>
+<<linkreplace "Sweep the spilled coin from the reckoning floor">>
+<<set _c to random(6, 10)>><<set _got to setup.gainCoins(_c)>><<set $arrivalsLooted to true>>
+<<if _got gt 0>><<= _got>> coins — the loose change<<else>>The loose change<</if>> of other people's arrivals, swept from the gutters of the
+station and the straw of the pen and the burlap drift.<<if _got lte 0>> It curdles to rubbish in your fist as you gather it — worth nothing to a hand cursed as yours.<</if>> There must have been a moment, you
+realize, <<if _got gt 0>>pocketing it<<else>>sweeping it up<</if>> — upside down in the sack, emptied onto this floor — when your own
+pockets gave up their change to this same gutter; and somewhere a later traveller will
+pocket that, and this is simply how the threshold keeps its accounts.
+<</linkreplace>>
+<</if>>
+
+<<if not $workCursed and not $sneakedOut>>
+There are two ways out of the waiting-room, and the clerk-thing's too-many eyes are on you
+to see which you'll take. The pen's far gate stands open onto the throat of the mouth and
+the wide wrong world beyond — unsorted, unassigned, *yours*, if you can walk through it
+before anyone decides you're theirs. And there is the other way: the line the rest of them
+will be marched along when their numbers are called, the sorting, the *processing* — and a
+post at the end of it, somewhere down in the works of the place, with a roof and a routine
+and the deep's own promise that nothing down here ever truly dies on the job. You could
+volunteer. People do. It is so much easier than running.
+
+<<link "Slip out the open gate, into the mouth — stay nobody's property">>
+  <<set $sneakedOut to true>><<goto "Hellmouth">>
+<</link>>
+<<link "Step into the line — let them process you, give yourself a post">><<goto "TheIndenture">><</link>>
+<<else>>
+<<link "Back to the front of the mouth">><<goto "Hellmouth">><</link>>
+<</if>>
+
+
+/* ---------- THE INDENTURE — willing acceptance of the work-curse (§C) ----------
+   Reached only from TheArrivals' fork. WILLING → you PICK your post (owner). Signing
+   sets the curse + a first shift owed and transfers you to the station's floor (cage=L6,
+   vats=L8). No commitment until you sign — backing out returns to the fork intact. */
+

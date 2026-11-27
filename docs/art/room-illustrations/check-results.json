@@ -1,0 +1,49 @@
+{
+  "status": "passed",
+  "canonicalPlaces": 187,
+  "passageDispositions": 245,
+  "selectedIllustrations": 4,
+  "retainedImageVersions": 6,
+  "queuedPlaces": 183,
+  "localHtmlLinksVerified": 256,
+  "externalGalleryDependencies": 0,
+  "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+  "catalogueIdentity": {
+    "policy": "generated-catalogue-crlf-to-lf-v1",
+    "sha256": "c0b152abf7c14eb9a65d48301b86dcd3be1cee1a24b312ef0a5ff0e070120015"
+  },
+  "catalogueLineEndingAndContentCases": [
+    {
+      "case": "LF",
+      "result": "accepted"
+    },
+    {
+      "case": "CRLF",
+      "result": "accepted"
+    },
+    {
+      "case": "actual catalogue title changed",
+      "result": "refused",
+      "reason": "Catalogue changed"
+    }
+  ],
+  "refusedCoverageMutations": [
+    {
+      "case": "missing-canonical-place",
+      "reason": "Canonical place queue is incomplete"
+    },
+    {
+      "case": "variant-invented-as-extra-room",
+      "reason": "Canonical place queue is incomplete"
+    },
+    {
+      "case": "failed-draft-marked-selected",
+      "reason": "Failed/unreviewed draft was presented as selected"
+    },
+    {
+      "case": "indenture-invented-as-fourth-room",
+      "reason": "Indenture is co-located at the Arrivals counter, not a fourth room"
+    }
+  ],
+  "scope": "Source/image/provenance/coverage/offline-link checks; visual QA remains recorded per image"
+}
