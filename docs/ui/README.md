@@ -21,6 +21,13 @@ and soot-dark recesses with visible brush texture. These are UI interpretations
 of the user's direction; individual assets still need review. Let accepted game
 art refine the palette and atmosphere.
 
+On 2026-11-27 the user suggested the bottom-right burlap swatch in the
+[accepted material atlas](../../assets/rooms/hellmouth/materials/painterly-atlas-v1.png)
+for an inventory background or the interior revealed when opening a sack.
+Keep this as a candidate material direction for those interfaces. Explore
+cloth folds, stitched edges and grime in the seams, with quieter weave beneath
+items and labels. Inventory and sack behavior still follow adopted gameplay.
+
 Keep labels crisp and readable over quieter areas within the dirty surfaces.
 Concentrate the strongest texture at edges and seams. Distinguish focus,
 selection, pressed and disabled states through shape or emphasis as well as
