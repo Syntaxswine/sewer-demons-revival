@@ -178,3 +178,40 @@ clock feasibility remain outside this profile. No engine/editor/donor applicatio
 is copied into Revival's source runtime. Disposable snapshots, installed packages
 and caches are removed even on failure; exact small archives stay in ignored
 task output for deliberate replay. No helper/server remains running.
+
+### C3 binding correction: profile and save version 2
+
+`revival-installed-semantic-fixture-v2` uses outer save version 2. Prototype v1
+saves refuse with `INSTALLED_SAVE_VERSION`; no implicit migration is provided.
+The inner story profile and shared v1 overmap/UI fields are unchanged.
+
+Every outer physical or story command now includes `runId` and generated
+`worldId` from `host.snapshot()`, alongside `commandId`, `revision`, `kind` and
+`payload`. The host validates that context before receipt lookup or staging;
+revision equality alone cannot authorize an input queued for another loaded run.
+Saved receipts must carry the same retained story context. Context-free prototype
+commands refuse explicitly. Physical presentation IDs hash the run/world/command/
+event tuple; source story events keep C1's committed event IDs unchanged.
+
+The fixed fixture pins its required actor identity/body/speed and all static
+door definitions, counts, IDs and geometry, as well as the existing static world.
+Supported actor position/revision and door open/locked state remain mutable.
+Missing/redefined interactions or actors refuse before persistence; loading
+cannot remove the gate or change the player's body. There is no stair/traversal
+extension in this profile.
+
+Constructor restoration and `load` use one decoder: an 8,000,000-byte UTF-8 limit
+is checked before JSON parsing, followed by the same envelope, story, receipt,
+scene and contact validation. Prepared live candidates have the same serialized
+budget before acceptance. Invalid restores preserve the accepted record and do
+not invoke persistence.
+
+The installed proof now runs `installed-regressions.mjs` against the real packed
+public consumer. Sixteen cases cover independently changed run/world context,
+event separation and quiet retries, missing/changed/extra scene bindings, actor
+identity/body, supported dynamic states, receipt context, legacy refusal, the
+exact budget boundary and the review-sized oversized receipt. Historical
+pre-correction failures are labelled in `source/evidence/c3-regressions-baseline.json`;
+the current passing result is `c3-regressions.json` and is embedded in the
+installed proof report. These are bounded C3 corrections, separate from the
+self-directed experiment and the accepted C1/C2 behavior.
