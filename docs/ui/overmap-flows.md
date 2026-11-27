@@ -19,6 +19,10 @@ surfaces are visible behind disabled choices too, with readable reason text.
 
 ## 1. Title, continue and new game
 
+A [first visual mockup](title-screen-mockup.md) shows the no-save state in
+painterly rusted iron, mud and grime. Burlap stays with inventory and sacks.
+The wireframes below continue to define the intended behavior.
+
 ```text
 +-------------------------------------------------------+
 |             SEWER DEMONS REVIVAL                      |

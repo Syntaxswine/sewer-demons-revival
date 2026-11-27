@@ -24,9 +24,10 @@ art refine the palette and atmosphere.
 On 2026-11-27 the user suggested the bottom-right burlap swatch in the
 [accepted material atlas](../../assets/rooms/hellmouth/materials/painterly-atlas-v1.png)
 for an inventory background or the interior revealed when opening a sack.
-Keep this as a candidate material direction for those interfaces. Explore
-cloth folds, stitched edges and grime in the seams, with quieter weave beneath
-items and labels. Inventory and sack behavior still follow adopted gameplay.
+The user subsequently reserved burlap for inventory panels and opened-sack
+interiors; keep it off the title screen and main-menu surfaces. Explore cloth
+folds, stitched edges and grime in the seams, with quieter weave beneath items
+and labels. Inventory and sack behavior still follow adopted gameplay.
 
 Keep labels crisp and readable over quieter areas within the dirty surfaces.
 Concentrate the strongest texture at edges and seams. Distinguish focus,
@@ -34,6 +35,11 @@ selection, pressed and disabled states through shape or emphasis as well as
 color. Decoration must preserve clear controls, stable hit areas and readable
 feedback. Keep skin artwork separate from text and interaction behavior so
 the presentation can adapt to the chosen input methods and display sizes.
+
+The first [title-screen mockup](title-screen-mockup.md) now explores painterly
+rusted iron, mud and grime in the no-save state. Its image, exact generation
+prompt and provenance are retained for visual review; interactive menus and
+production skins remain a later implementation.
 
 Menus, pause/settings, save/load, gameplay controls, interaction prompts and
 result/refusal feedback belong to the UI role as the game needs them. Additional
