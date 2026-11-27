@@ -48,3 +48,20 @@ selection, import or proof that arbitrary narrative graphs fit that format.
 The next self-directed step is a tiny standalone executable of the graph recipe.
 Any game-facing proposal first needs the Architect's accepted scope and the
 Nautilus primer. No donor files or running services were created by this study.
+
+## Standalone executable
+
+The self-directed block on 2026-11-26 turned the paper recipe into
+`tools/migration/experiments/pipe-loops.mjs`, with no campaign/content/engine
+imports. A shuffled Kruskal pass builds the tree; distinct spare edges add an
+exact requested number of independent cycles. The request rejects if the grid
+cannot supply it. The random spanning-tree distribution is not claimed uniform.
+
+`node tools/migration/experiments/pipe-loops-probe.mjs` independently checks 96
+size/seed/loop cases for reachability, Manhattan adjacency, duplicate edges,
+exact cycle count and replay. The adjacent SVG is an original code-generated
+diagram: green is the tree, ochre marks its eight extra passages. This is a
+separate toy and illustration, outside the runtime package and accepted game
+content. It does not adopt a procedural map policy or physical sewer layout.
+
+[View the diagram](pipe-loops.svg).
