@@ -102,7 +102,7 @@ walking guards and mid-route reload/resume. The first headless workflow is
 complete. A renderer/input workflow follows these gates.
 
 The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
-contains forty-six selected ImageGen views across L1, L2 and L5. Each picture has its
+contains forty-seven selected ImageGen views across L1, L2 and L5. Each picture has its
 original description, full-resolution file, prompt and retained revisions.
 Portable HTML/ZIP review packs are exported under `output/art-review/`; the
 Artist continues through the nine-level queue. The
@@ -119,7 +119,7 @@ the drowned SubwayBreach, low CulvertRun and the Cantor's Larder.
 top-hinged TideFlap, RainShaft and GalleryOfGrates.
 [Batch seven](docs/reviews/2026-11-27-a3-batch-007.md) adds JunctionVault and
 StreetStair, completing illustration coverage for all 22 L1 canonical entries,
-including shared-location views. The Artist continues with L2.
+including shared-location views.
 [Batch eight](docs/reviews/2026-11-27-a3-batch-008.md) begins L2 with the
 blocked Risers, descending Siphon, flooded BlackValve and dry PumpRoom.
 [Batch nine](docs/reviews/2026-11-27-a3-batch-009.md) adds GritTrap,
@@ -129,7 +129,10 @@ ScreeningHall, the new-state CleanPool and the unburned Fatberg.
 [Batch eleven](docs/reviews/2026-11-27-a3-batch-011.md) adds DrumStore,
 Weir, ManholeBase and the low RatRun crawl.
 [Batch twelve](docs/reviews/2026-11-27-a3-batch-012.md) adds RatKing,
-Sluice, the close Gut encounter and Confluence. GritChamber remains to close L2.
+Sluice, the close Gut encounter and Confluence.
+[Batch thirteen](docs/reviews/2026-11-27-a3-batch-013.md) adds GritChamber,
+completing illustration coverage for all 21 L2 canonical entries and their
+26 passage dispositions. L1 and L2 are ready for review; the Artist continues L3.
 
 ## Sources
 

@@ -1,0 +1,28 @@
+:: GritChamber [upper]
+The chamber opens around a dead machine — the screen-rake that once dragged the
+solids from the flow, its long corroded screw seized in a trough of grey sludge
+that steams faintly and should not, at this temperature, be steaming at all. The
+rake's teeth are hung with a beard of rag and root and something that has begun,
+very slowly, to grow back toward the light of your lamp.
+
+<<if not $gritRatCleared>>
+Something the size of a dog has made a nest in the gearbox, and as your light
+finds it, it comes out — a demon rat, hairless and wet and swollen wrong, with
+too many eyes and far too much interest in you.
+
+<<scentof "rat">>
+<<link "Fight the rat in the gearbox">>
+  <<run setup.startFight("rat", "GritChamberCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Back to the screening hall">><<goto "TheScreeningHall">><</link>>
+<<else>>
+The gearbox nest is quiet now, its tenant dealt with. Pipes run off the chamber
+in every direction, stencilled with hazard-labels too furred with grime to read.
+
+<<link "A row of maintenance stalls, off the north pipe">><<goto "TheStallRow">><</link>>
+<<link "A flooded conduit, off the south pipe">><<goto "TheLostConduit">><</link>>
+<<link "Back to the screening hall">><<goto "TheScreeningHall">><</link>>
+<</if>>
+
+
