@@ -45,18 +45,24 @@ generation and an installed public engine consumer. Accepted artwork then
 informs local physical maps; visual/input/playable review follows the relevant
 headless gates. See the [shared overmap boundary](docs/contracts/run-overmap-v1.md).
 
-C1 is accepted on the Architect branch: a source-backed nine-level reference
-world and a headless Hellmouth/Arrivals story-and-save proof. The catalogue
-classifies 245 passages into 187 places, preserving state variants and reporting
-42 unresolved exits. The current producer retains authored connectivity and
-layout; procedural rearrangement is C2 work in progress. C3 will prove the
-installed public Nautilus closure. Artist and UI work continues in parallel.
+C1 and C2 are accepted on the Architect branch: the headless Hellmouth/Arrivals
+story-and-save proof and constrained seeded overmaps for all nine levels. The
+catalogue classifies 245 passages into 187 places, preserving state variants and
+reporting 42 unresolved exits. Placement varies on every level; eligible optional
+corridors vary on eight levels, with the compact Hellmouth assembly kept intact.
+Original directed routes, gate identities and inter-level endpoints are protected.
+C3 will prove the installed public Nautilus closure. Artist and UI work continues
+in parallel.
 
 The executable C1 policy covers selected source clock, hint/rest and inscription
 effects without ambient encounters. Its saved profile is explicit; it is not a
 complete original campaign or entry/RNG proof. See the
 [component guide](packages/campaign/README.md) and
-[C1 acceptance record](docs/reviews/2026-11-26-c1-headless.md).
+[C1 acceptance record](docs/reviews/2026-11-26-c1-headless.md). The
+[C2 acceptance record](docs/reviews/2026-11-26-c2-overmaps.md) and
+[concrete generated world](source/evidence/c2-world.json) document the current
+overmap result. Structural and abstract dependency checks do not establish a
+complete playable campaign, resource/clock viability or physical navigation.
 Camera, combat conversion, final cast and release platforms remain open.
 
 ## Sources
@@ -73,7 +79,7 @@ See [AGENTS.md](AGENTS.md) for contributor boundaries and delivery rules.
 
 Run `npm run check` and `npm test` for the current headless foundation. The check
 verifies syntax, catalogue reproduction and immutable original source hashes;
-the tests cover source classification, the world contract and selected original
-story effects with command/save failure cases. Review task scope and relevant
-documentation links before delivery. Installed-engine and visual/input checks
+the tests cover source classification, seeded generation, the world contract
+and selected original story effects with command/save failure cases. Review task
+scope and relevant documentation links before delivery. Installed-engine and visual/input checks
 belong to the later checkpoints that adopt those boundaries.
