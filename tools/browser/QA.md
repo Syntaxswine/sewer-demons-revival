@@ -131,7 +131,11 @@ it multiplies active-path distance change by authored direction. Public C5 path
 distance increases in both directions, with direction retained separately. The
 generator records a real reverse advance probe, and the preliminary failed browser
 result is preserved. Do not suppress that failure or change native traversal to
-fit the test. UI owns the bounded correction and subsequent mode replay.
+fit the test. The separately accepted UI correction
+`d69a6303508b6aa0c476107742cea413787e352b` is now adopted. Its six focused
+headless cases check active-path increase with unchanged route/direction for both
+flights and directions, and refuse stalls/decreases/identity changes. Actual browser
+mode reruns still follow the tooling review; the historical failure remains intact.
 
 ## Lighting and current limits
 
@@ -151,7 +155,7 @@ Ray tests do not certify pixels, lighting or physical support. Artist's interpre
 is consistent with the unclosed prototype void; retain that darkness.
 
 Actual new32-degree top and recomputed mid-flight views, both phone sizes, primer
-action mode, reverse-driver correction and final A4 lighting acceptance remain open.
+action mode, corrected reverse-driver browser replay and final A4 lighting acceptance remain open.
 Preliminary actual browser frames showed a modest sidewall improvement, with no
 invented geometry. Browser screenshot export stalled despite API timeouts; its
 attempted transfer UI was removed. No capture file, modified image or fake scene is
