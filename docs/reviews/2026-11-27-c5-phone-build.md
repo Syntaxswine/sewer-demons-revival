@@ -139,3 +139,21 @@ two-pointer movement/look, browser IndexedDB round trips, actual interaction rea
 camera framing and browser stair/pause/restore still require live review. Physical
 phone hardware remains an additional practical check. No preview server is retained
 by this checkpoint.
+
+## C5.1 camera checkpoint correction
+
+After the fixed C5 browser review, camera-only changes now mark the checkpoint
+unsaved, notify the UI and count as input for pause checkpoints. Completion of a
+pending save and initial checkpoint discovery compare both the complete native
+save and camera look before claiming that the current state is saved. Completion
+of an earlier camera save explicitly reports that newer changes remain unsaved.
+Read-only inspection, zero/invalid look and an untouched initial page still leave
+existing Continue data alone. Native authority, binding, geometry and engine pins
+are unchanged.
+
+Three focused actual-core session regressions cover look-only status/notification,
+look during a pending save, and pause saving without overwriting untouched Continue
+data (ten session cases total). The emitted portable browser closure also checks a
+look-only pause checkpoint with unchanged native state. The correction requires
+source checks, regular tests, affected session tests, production build and portable
+closure; the unchanged full engine replay need not be repeated.

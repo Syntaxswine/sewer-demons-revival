@@ -64,7 +64,10 @@ try {
   assert.notEqual(session.nativeSave(),before);session.resetInputs();
   assert.equal((await session.saveCheckpoint()).ok,true);const accepted=record.nativeSave;
   session.move({x:0,y:1});assert.equal(session.step(.1).ok,true);
-  assert.equal((await session.loadCheckpoint()).ok,true);assert.equal(session.nativeSave(),accepted);assert.equal(session.step(.1),null);session.dispose();
+  assert.equal((await session.loadCheckpoint()).ok,true);assert.equal(session.nativeSave(),accepted);assert.equal(session.step(.1),null);
+  session.lookBy({dx:25,dy:-10});assert.equal(session.nativeSave(),accepted);assert.equal(session.read().checkpoint.status,'unsaved');
+  session.setPaused('story',true);assert.equal((await session.saveCheckpoint()).ok,true);
+  assert.equal(record.nativeSave,accepted);assert.deepEqual(record.look,session.read().look);assert.equal(session.read().checkpoint.status,'saved');session.dispose();
   const reference=option('--reference-dir');
   const names=['c5-sliding-final-save.json','c5-sliding-snapshots.json','c5-phone-producer.json'];
   if(reference)for(const name of names)assert.deepEqual(readFileSync(join(out,name)),readFileSync(resolve(root,reference,name)));
@@ -72,7 +75,7 @@ try {
     resolvedModules:resolved.size,nodeRuntimeFallbacks:0,sourceFallbacks:0,cameraBasisCases,
     scenarioGroups:4,actualMapCommands:162,midRouteRestores:4,
     comparedInstalledOutputs:reference?names:[],
-    session:{acceptedMovement:true,completeCheckpoint:true,quietRestore:true},
+    session:{acceptedMovement:true,completeCheckpoint:true,quietRestore:true,lookOnlyPauseCheckpoint:true},
     scope:'Emitted browser module closure executed headlessly. No browser, WebGL, layout, touch or IndexedDB claim.'};
   writeFileSync(join(out,'closure-report.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report,null,2));
 } finally {hooks.deregister();}
