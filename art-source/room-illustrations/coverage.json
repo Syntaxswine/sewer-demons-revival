@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 141,
-    "queuedPlaces": 46,
+    "selectedIllustrations": 142,
+    "queuedPlaces": 45,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -11373,17 +11373,58 @@
         "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
         "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
         "passageSha256": "0f14e8f53e8ef2b62498debaa6738759284c93165275f6fb0432b3fd23a0e479",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheFleshcutter.twee"
       },
       "originalDescription": "The stall is hung with the things the surgeon has cut off other people — gauntlets with the hands still in them, rings on swollen fingers, a coat that twitches when you look away — each one a curse somebody paid him to be rid of, and each one a reminder that he keeps his work, and that taking a thing off you is not the same as leaving you whole. Look longer and the wares stop being a trophy wall and start being a record: here is a man unmade a piece at a time, a relief carved out of other people's worst bargains, and every freed customer left this stall lighter and walked off short of something they never got to choose. The surgeon stands at the heart of it, more whole than anything he sells, and the difference between him and his stock is the toll, taken in scars, that made the stock. He looks up from his strop with the patience of someone who is never short of customers. You've something on you that won't come off, he says, not a question. I can help with that. I always leave a little of myself in the work, mind — the deep likes a cut of every cut. You'll walk out lighter. You won't walk out clean.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "co-located-curse-surgeon-stall",
+        "physicalLocationId": "TheMeatRow",
+        "reason": "Original MeatRow explicitly places the surgeon's stall at the row's end. Distinct canonical encounter, co-located shop detail with one whole patient surgeon at his strop among kept curse-wares. No independent chamber, same-NPC identification with Surgery/TallyBoy, performed removal or native inventory/effect."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L7/TheFleshcutter-v1.png",
+          "sha256": "eb4682753f3f80e93853c02c631daedd9428763edf5f421552fccb4d8c6da68a",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L7-TheFleshcutter-v1.jpg",
+          "thumbnailSha256": "58981ebc0c978dd2f7e3acce2a117b31934d0ed25301176b44bac64cb049bb03",
+          "recordPath": "art-source/room-illustrations/L7/TheFleshcutter/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L7/TheFleshcutter/v1.prompt.txt",
+          "promptSha256": "8522f8f262584ce02a08626572f662a67073d9a1b3b7aaf329ec90bab912b728",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "One composed adult surgeon looks up from a clearly visible leather strop, visibly whole amid the retained curse-wares.",
+              "Hanging gauntlets retain intact visible hands, several old rings sit on swollen finger forms, and a heavy asymmetric coat fills the other side of the stall.",
+              "The grown coral-rose stall ribs, amber light and peripheral row aisle continue the selected MeatRow setting without copying its many-eared TallyBoy or tray vendors."
+            ],
+            "findings": [
+              "Initial encounter before any curse removal, payment, scar/stat change or item grant; no customer or procedure is shown.",
+              "Distinct canonical encounter physically at the end of TheMeatRow. A stall detail, not an independent chamber or an identification with TheSurgery's ivory many-handed Cutter.",
+              "Still illustration can suggest the coat's unease through folds but does not demonstrate a literal twitch or looking-away trigger."
+            ],
+            "incidentalInterpretation": [
+              "Exact face, age, costume, stock count/design, rings, hanging arrangement, honing knife, bowl/tin/cloth, lamp and stall/aisle dimensions are art readings; no native cast/rig, inventory, physical stock mechanics or geometry binding."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "co-located-curse-surgeon-stall",
+          "physicalLocationId": "TheMeatRow",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L7/TheMeatRow-v1.png",
+              "sha256": "25a9699823841d6d9815b16b60e9f05717c20547b71190da4c5ca0c5cc5b482c"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheIntake",
@@ -14921,7 +14962,21 @@
         "bodyDigest": "92181e6e916ed50c45ffd2ef2c36b03151f9b0320f551822945940bff82458c0"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": {
+        "physicalLocationId": "TheMeatRow",
+        "pictureStatus": "initial-curse-surgeon-offer-at-row-end",
+        "reading": "Original TheMeatRow line251 explicitly places this surgeon's stall at the end of its row; TheFleshcutter retains a distinct canonical passage ID with its only source return to MeatRow. Co-located detail uses MeatRow as setting/material reference, not as this surgeon's NPC identity. Whole patient surgeon at strop among retained cursed gauntlets/hands, rings/fingers and uneasy coat, before cursedEquipped conditional results, payment or cutCurse effects. No surgery, customer wound, exact price/scar/stat, native inventory/cast/rig or independent room is supplied.",
+        "relatedLocationSource": {
+          "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "sourceFile": "src/layer7-belly.twee",
+          "sourcePassageId": "TheMeatRow",
+          "sourceSpan": {
+            "startLine": 251,
+            "endLine": 251
+          }
+        }
+      }
     },
     {
       "passageId": "EndingMolt",

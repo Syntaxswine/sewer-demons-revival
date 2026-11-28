@@ -1,0 +1,42 @@
+:: TheFleshcutter [hell]
+<<nobr>>
+The stall is hung with the things the surgeon has cut off other people — gauntlets with the hands
+still in them, rings on swollen fingers, a coat that twitches when you look away — each one a curse
+somebody paid him to be rid of, and each one a reminder that he keeps his work, and that taking a
+thing off you is not the same as leaving you whole. Look longer and the wares stop being a trophy
+wall and start being a record: here is a man unmade a piece at a time, a relief carved out of other
+people's worst bargains, and every freed customer left this stall lighter and walked off short of
+something they never got to choose. The surgeon stands at the heart of it, more whole than anything
+he sells, and the difference between him and his stock is the toll, taken in scars, that made the
+stock. He looks up from his strop with the patience of someone who is never short of customers. //You've something on you that won't come off,// he says,
+not a question. //I can help with that. I always leave a little of myself in the work, mind — the
+deep likes a cut of every cut. You'll walk out lighter. You won't walk out clean.//
+<</nobr>>
+
+<<set _cursed to setup.cursedEquipped()>>
+<<if _cursed.length is 0>>
+//Nothing on you my knives would know what to do with,// he says, almost disappointed. //Come back
+when something's got its hooks in you proper.//
+<<else>>
+<<for _cid range _cursed>>
+<<capture _cid>>
+<<set _clbl to "Let him cut off the " + setup.items[_cid].name + " (" + setup.UNCURSE_COST + " coins, and a scar)">>
+<<if $coins gte setup.UNCURSE_COST>>
+<<linkreplace _clbl>>
+<<set $coins to $coins - setup.UNCURSE_COST>>
+<<set _scars to setup.cutCurse(_cid)>>
+He works fast, and it goes on hurting after he's done. The <<= setup.items[_cid].name>> comes away in
+his hand — and what it leaves behind is its own kind of curse, the deep's cut of the cut: //<<= _scars.map(function (s) { return setup.scarLabel(s); }).join("; ")>>//.
+<</linkreplace>>
+<<else>>
+(He'll take the <<= setup.items[_cid].name>> off you for <<= setup.UNCURSE_COST>> coins and a scar; you are short of coin.)
+<</if>>
+<</capture>>
+<</for>>
+<</if>>
+
+<<link "Back to the meat-row">><<goto "TheMeatRow">><</link>>
+
+
+/* ---------- LAYER-7 BAD END ---------- */
+
