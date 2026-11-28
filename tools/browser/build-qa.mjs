@@ -3,18 +3,18 @@
 import assert from 'node:assert/strict';
 import {registerHooks} from 'node:module';
 import {createHash} from 'node:crypto';
-import {readFileSync,writeFileSync,mkdirSync,readdirSync,existsSync,realpathSync,rmSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdirSync,readdirSync,existsSync,rmSync} from 'node:fs';
 import {resolve,join,dirname,sep,relative} from 'node:path';
 import {fileURLToPath,pathToFileURL} from 'node:url';
+import {qaOutputPaths,readPacket} from './packets.mjs';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..');
 const option=name=>process.argv.includes(name)?process.argv[process.argv.indexOf(name)+1]:undefined;
-const site=realpathSync(resolve(root,option('--site')||'dist/hellmouth-playtest')),out=resolve(root,option('--out')||'tmp/c5-qa'),marker=out+'.qa.json';
-assert.ok(site.startsWith(realpathSync(root)+sep)&&out.startsWith(root+sep)&&['tmp','dist'].includes(relative(root,out).split(sep)[0])&&site!==out&&!site.startsWith(out+sep)&&!out.startsWith(site+sep));
-const sha=bytes=>createHash('sha256').update(bytes).digest('hex'),audit=JSON.parse(readFileSync(site+'.audit.json'));
+const {site,out,marker}=qaOutputPaths(root,resolve(root,option('--site')||'dist/hellmouth-playtest'),resolve(root,option('--out')||'tmp/c5-qa'));
+const sha=bytes=>createHash('sha256').update(bytes).digest('hex'),{audit,files:productionFiles}=readPacket(root,site,'sdr-phone-build');
 assert.equal(audit.kind,'sdr-phone-build');assert.equal(audit.scope,'phone-playtest');
-for(const file of audit.files){const bytes=readFileSync(join(site,file.path));assert.equal(bytes.length,file.bytes);assert.equal(sha(bytes),file.sha256);}
-assert.equal(audit.siteSHA256,sha(JSON.stringify(audit.files)));
-if(existsSync(out)) {assert.equal(JSON.parse(readFileSync(marker)).kind,'sdr-phone-qa');const target=realpathSync(out);assert.ok(target.startsWith(realpathSync(root)+sep)&&target!==site);rmSync(target,{recursive:true,force:true});}
+for(const value of Object.values(audit.imports))assert.ok(value.startsWith('./')&&productionFiles.has(value.slice(2)),'QA_IMPORT_OUTSIDE_PACKET');
+qaOutputPaths(root,site,out); // Revalidate every output/marker ancestor before mutation.
+if(existsSync(out))rmSync(out,{recursive:true,force:true});
 mkdirSync(join(out,'starts'),{recursive:true});
 writeFileSync(marker,JSON.stringify({kind:'sdr-phone-qa',status:'incomplete'}));
 const siteURL=pathToFileURL(site+sep).href,aliases={...audit.imports};let fallbacks=0;

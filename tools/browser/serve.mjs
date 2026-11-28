@@ -1,17 +1,23 @@
 // Loopback-only static preview. GET/HEAD, finite lifetime, graceful owned stop.
 import http from 'node:http';
-import {createHash} from 'node:crypto';
-import {readFileSync,writeFileSync,mkdirSync,realpathSync,readdirSync,existsSync} from 'node:fs';
+import {writeFileSync,mkdirSync,existsSync,lstatSync} from 'node:fs';
 import {resolve,join,dirname,extname,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
+import {ownedPath,disjointPaths,readPacket} from './packets.mjs';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..'),option=name=>process.argv.includes(name)?process.argv[process.argv.indexOf(name)+1]:null;
-const folder=realpathSync(resolve(root,option('--root')||'dist/hellmouth-playtest')),ttl=Number(option('--ttl-seconds')||900),port=Number(option('--port')??4174),basePath=option('--base-path')||'/';
-const audit=JSON.parse(readFileSync(folder+'.audit.json')),qa=option('--qa-root')?realpathSync(resolve(root,option('--qa-root'))):null;
+const folder=resolve(root,option('--root')||'dist/hellmouth-playtest'),ttl=Number(option('--ttl-seconds')||900),port=Number(option('--port')??4174),basePath=option('--base-path')||'/';
+const qa=option('--qa-root')?resolve(root,option('--qa-root')):null;
 const stopFile=option('--stop-file')?resolve(root,option('--stop-file')):null,recordFile=resolve(root,option('--record')||'tmp/c5-preview-helper.json');
-if(!folder.startsWith(realpathSync(root)+sep)||audit.kind!=='sdr-phone-build'||!Number.isFinite(ttl)||ttl<1||ttl>86400||!Number.isInteger(port)||port<0||port>65535||!/^\/(?:[A-Za-z0-9_-]+\/)*$/.test(basePath)||!recordFile.startsWith(join(root,'tmp')+sep)||stopFile&&(!stopFile.startsWith(join(root,'tmp')+sep)||existsSync(stopFile)))throw Error('PREVIEW_CONFIGURATION');
-const mounts=[{prefix:basePath,folder,files:new Set()}];
-if(qa){const report=JSON.parse(readFileSync(qa+'.qa.json'));if(!qa.startsWith(realpathSync(root)+sep)||qa===folder||report.kind!=='sdr-phone-qa'||report.productionPacketSHA256!==audit.siteSHA256)throw Error('QA_PACKET_IDENTITY');for(const file of report.files){const bytes=readFileSync(join(qa,file.path));if(bytes.length!==file.bytes||createHash('sha256').update(bytes).digest('hex')!==file.sha256)throw Error('QA_PAYLOAD_IDENTITY');}mounts.unshift({prefix:basePath+'__qa/',folder:qa,files:new Set()});}
-for(const mount of mounts){const walk=path=>{for(const entry of readdirSync(path,{withFileTypes:true})){const file=join(path,entry.name);if(entry.isSymbolicLink())throw Error('PREVIEW_SYMLINK');if(entry.isDirectory())walk(file);else mount.files.add(realpathSync(file));}};walk(mount.folder);}
+if(!Number.isFinite(ttl)||ttl<1||ttl>86400||!Number.isInteger(port)||port<0||port>65535||!/^\/(?:[A-Za-z0-9_-]+\/)*$/.test(basePath)||!recordFile.startsWith(join(root,'tmp')+sep)||stopFile&&(!stopFile.startsWith(join(root,'tmp')+sep)||existsSync(stopFile)))throw Error('PREVIEW_CONFIGURATION');
+const production=readPacket(root,folder,'sdr-phone-build'),audit=production.audit,mounts=[{prefix:basePath,...production}];
+if(qa){const packet=readPacket(root,qa,'sdr-phone-qa');for(const a of [folder,production.auditFile])for(const b of [qa,packet.auditFile])if(!disjointPaths(a,b))throw Error('QA_PACKET_OVERLAP');if(packet.audit.productionPacketSHA256!==audit.siteSHA256)throw Error('QA_PACKET_IDENTITY');mounts.unshift({prefix:basePath+'__qa/',...packet});}
+// Private lifecycle files must never alias an audited packet or each other.
+for(const path of [recordFile,stopFile].filter(Boolean)) {
+  ownedPath(root,path);
+  if(existsSync(path)&&!lstatSync(path).isFile())throw Error('PREVIEW_RECORD_FILE');
+  for(const mount of mounts)for(const input of [mount.folder,mount.auditFile])if(!disjointPaths(path,input))throw Error('PREVIEW_RECORD_OVERLAP');
+}
+if(stopFile&&!disjointPaths(recordFile,stopFile))throw Error('PREVIEW_RECORD_OVERLAP');
 const startedAt=new Date().toISOString(),expiresAt=new Date(Date.now()+ttl*1000).toISOString(),types={'.html':'text/html; charset=utf-8','.mjs':'text/javascript; charset=utf-8','.js':'text/javascript; charset=utf-8','.json':'application/json; charset=utf-8','.gltf':'model/gltf+json','.bin':'application/octet-stream','.png':'image/png','.css':'text/css; charset=utf-8','.md':'text/plain; charset=utf-8','.txt':'text/plain; charset=utf-8'};
 let stopping=false,timer,killTimer,stopPoll;
 const server=http.createServer((request,response)=>{
@@ -21,9 +27,9 @@ const server=http.createServer((request,response)=>{
     const url=new URL(request.url,'http://127.0.0.1');
     if(url.pathname==='/__health'){response.setHeader('Content-Type','application/json');response.end(JSON.stringify({kind:'sdr-phone-preview',pid:process.pid,startedAt,expiresAt}));return;}
     const mount=mounts.find(item=>url.pathname.startsWith(item.prefix));if(!mount){response.writeHead(404);response.end('Not found');return;}
-    const path='/'+decodeURIComponent(url.pathname.slice(mount.prefix.length)),file=resolve(mount.folder,'.'+(path==='/'?'/index.html':path));
-    if(!file.startsWith(mount.folder+sep)||!mount.files.has(file)){response.writeHead(404);response.end('Not found');return;}
-    response.setHeader('Content-Type',types[extname(file)]||'application/octet-stream');const bytes=readFileSync(file);response.setHeader('Content-Length',bytes.length);response.writeHead(200);response.end(request.method==='HEAD'?undefined:bytes);
+    const path=decodeURIComponent(url.pathname.slice(mount.prefix.length))||'index.html',bytes=mount.files.get(path);
+    if(!bytes){response.writeHead(404);response.end('Not found');return;}
+    response.setHeader('Content-Type',types[extname(path)]||'application/octet-stream');response.setHeader('Content-Length',bytes.length);response.writeHead(200);response.end(request.method==='HEAD'?undefined:bytes);
   }catch{response.writeHead(400);response.end('Invalid request');}
 });
 function stop(reason) {
