@@ -112,3 +112,104 @@ immutable source/inventory and accepted A2 checks. The browser entry point
 imports headlessly, seven affected documentation links resolve, and
 `git diff --check` passes. Root export/whitelist/discovery are intentionally
 left to Coder/Architect. The U2 runtime/types and shared contract are unchanged.
+
+## C5 capture review and U3.1 browser driver
+
+Reviewed five fixed C5 captures from producer
+`dc1a3174713ef57fa13e120d62a5bd75174982d4`, published artifact
+`2888d098140ca12c8ff87580b90ba984e1f10bea` (site SHA256
+`bda574bf18a39e4c7382bb1879a0f9230c0f332848de5bcaa8edf0ab9935e844`).
+The captures supplied by Architect show no blocking text clipping or control
+intersection: the movement pad and action rail remain separate, the story body
+is readable at both portrait sizes, and its return button is visible. This is
+visual inspection of fixed images, not a new measurement or interactive run.
+The reported 52-pixel targets and 16-pixel prose were measured by Architect;
+U3.1 measures its own mounted DOM when run. No chrome correction was required.
+Look-only saved-status behavior remains Coder's C5.1 work.
+
+| Reviewed capture | SHA256 |
+| --- | --- |
+| hellmouth-start-390.jpg | `06d32c352a956f88de7051aa271687d3d02d948967c8703378e8a278f71a515a` |
+| story-390.jpg | `bd6c090e2c2e1721da06fc7b3394861cdb466352fd6fcea0a709064443a02c0a` |
+| story-360.jpg | `f3c42c10d51fa59a2008b6acc675a497084cd5bea647bd0dffcc09bf44851b31` |
+| settled-360.jpg | `a46d9f72669b55dbcc2775cda64df3bd3046cc473696658e9f623e6b4c9c9477` |
+| look-360.jpg | `45027ef6bd57fa7adb4f4c89348113522ccaee3f322c363c2b466c403db637c8` |
+
+U3.1 starts at fixed `2656bcf1e9049144b704d19db18d5733e219a6ea` on
+`codex/ui-u31-browser`. The accepted U3 runtime and U2 files are unchanged.
+[tests/phone-ui/browser-live.mjs](../../tests/phone-ui/browser-live.mjs) exports
+an inert-on-import, browser-native driver for Coder's separate production-excluded
+real C5 QA harness:
+
+```js
+import {runPhoneBrowserChecks} from './tests/phone-ui/browser-live.mjs';
+// Call only from the visible, labelled QA button. Disable competing QA controls
+// until it settles. The harness owns fixture selection, restore and app lifetime.
+const result = await runPhoneBrowserChecks({
+  root, viewport, read: () => app.read(), report: entry => showQaReport(entry),
+  mode: 'walk',       // 'walk' | 'traversal' | 'action'
+  vector: {x: 0, y: 1}, // camera-relative pad direction, length .25 through 1
+  // actionId: an explicitly selected current available offer (action mode only)
+  // signal: AbortSignal, timeoutMs: 1800, quietMs: 350
+});
+```
+
+`report` receives `{name,status:'passed'|'failed',message?}` after each check,
+then `{status:'complete',result}` after cleanup. The returned result contains
+`kind:'u3-live-browser-checks-v1'`, mode, counts, checks, measurements, scope and
+limitations. It does not expose or call a host, save/load function, simulation
+step or mutable app controller. It reads only the supplied `app.read()` result
+and mounted DOM. Reporting failures cannot retain its gestures. Concurrent runs
+on one root are refused. No test starts on import or registers a page global.
+
+Run each mode at **390x844 and 360x800** against restored real-map fixtures:
+
+- `walk`: idle, unpaused, clear footing for several ordinary updates in the
+  chosen camera-relative direction. Checks simultaneous movement/look, independent
+  right cancellation, movement cancellation, lost-capture handler cleanup and
+  Story pause/plain text/focus/resume. Movement must actually occur before a
+  release can pass; an obstructed fixture fails with an explanatory message.
+- `traversal`: a complete decoded mid-route fixture with enough route remaining
+  for several short holds. Checks quiet inspection, host-signed progress,
+  pointer-cancel/lost-capture release, held-pad continuation and Story pause.
+  It neither chooses a direction nor teleports/loads a route. A near-landing
+  fixture can fail its progress precondition; restore a suitable mid-route save.
+- `action`: an idle fixture with a host-offered available action and a movement
+  vector that keeps it available over two ordinary updates (for example the
+  original primer fixture prepared by Coder). Verifies stable button identity,
+  a current moving offer, accepted revision change and no second activation from
+  a compatibility click. Missing/blocked/out-of-range offers are never bypassed.
+
+All modes check actual CSS target rectangles (at least 48px), root bounds,
+separate thumb/action regions, borrowed canvas/chrome preservation and quiet
+input after cleanup. Held IDs are retired on failure/cancellation as well as
+success. Polls are bounded to 400–3000ms each; quiet samples to 250–1000ms; the
+run has a 25-second guard. An AbortSignal cancels at the next bounded poll/sample.
+The driver releases only its own IDs and closes only Story opened by its run.
+Do not interact with the tested controls while a run is active.
+
+These are **untrusted synthetic PointerEvents in a real browser**, driving real
+C5 handlers and inspecting the actual host's accepted effects. They do not prove
+physical two-finger input, browser hit testing, native pointer capture, OS
+background/visibility behavior, a notched-device safe area or phone FPS. Existing
+46 headless lifecycle cases retain their narrower scope. Fixed screenshots cover
+real scene composition separately. Coder owns the real world/renderer and replay
+fixture provenance, isolated in-memory checkpoints, common save decoder and
+production build exclusion. Run the driver only in that QA harness; never add it
+to the production site. No QA preview, alternate world or test page was
+started for this checkpoint. An earlier stateless draft was preserved locally
+and was not run or delivered.
+
+This U3.1 checkpoint is the **test driver**, not a completed browser acceptance
+result. Its actual real-map mode results remain pending the fixed Coder harness.
+
+U3.1 delivery validation at the fixed starting tree: `node --check
+ tests/phone-ui/browser-live.mjs` and inert import/invalid-boundary probes pass;
+`npm run check` passes; `npm test` passes **260/260**, including the unchanged
+46 phone lifecycle cases. All five local documentation links resolve and
+`git diff --check` passes. `npm pack --dry-run --json --ignore-scripts` lists
+57 payload files and excludes every `tests/phone-ui/` path. This verifies package
+exclusion; the separate QA build and production-site audit remain Coder's scope.
+No optional installed binding, accepted art, runtime, root build or public-site
+configuration changed. No helper was launched or retained. Browser-mode result
+counts must be recorded from the supplied real C5 harness before acceptance.
