@@ -1,0 +1,39 @@
+:: TheVitriol [hell]
+Pools of standing vitriol pock the low ground — sulphuric water collected clear and green and
+faintly steaming in basins of its own etching, the runoff of the vents condensed to acid, so
+pure and still and inviting-looking that the crust around each pool is white with the bones
+of things that mistook it for water.
+
+The bones tell the whole story if you read them, and you cannot help reading them: they ring
+each pool in a tidemark, the small and the large, the four-legged and the two-, all of them
+gone to clean white lime where the acid finished what the thirst began, all of them reaching
+the same direction, toward the same green stillness, in the same last attitude of a thing
+lowering its face to drink. The pools steam on, untroubled, every one of them as clear and
+flat and lovely as the first cool water you ever wanted.
+
+You are thirsty. You have been thirsty for what feels like a geological age. You look at the
+clear green pools and the white bone rims and you do not drink, and the not-drinking is one
+more small victory in a place that grants no large ones.
+
+<<if not $vitriolTalked>>
+A man crouches at the rim of the nearest pool, white to the elbows with the lime-bones of others who
+drank — thirst-mad, and yet not drinking; he cannot stop watching the clear green water, and he has, it
+turns out, learned the one thing worth learning down here by the simple method of having survived it.
+<<linkreplace "Ask the rimmed man how he is still here">><<nobr>><<set $vitriolTalked to true>>
+//Didn't drink,// he croaks. //That's the whole trick of staying, down here — not drinking.// He works
+his cracked mouth. //You'll be for the castle. Everyone's for the castle. And you'll have seen the gate
+— that curtain of sulphur-fire — and reckoned there's nothing for it but to burn through and pay in your
+own skin.// He shakes his head, slow. //There's another road. The vents lay //cold// ones — where two of
+their breaths lean together, the crust runs cold and bears weight, a bridge the fire never crosses. Go
+read the crust at the nine throats //before// you pay the gate. I didn't, the once it mattered. Look at
+the once it mattered.//
+<</nobr>><</linkreplace>>
+<<else>>
+The bone-rimmer has gone back to not-drinking, white hands folded at the green water's edge; he told you
+the road, and will not be drawn out of his thirst again.
+<</if>>
+
+<<link "Toward a cinderfall">><<goto "TheCinderfall">><</link>>
+<<link "Back across the fuming field">><<goto "TheSolfatara">><</link>>
+
+

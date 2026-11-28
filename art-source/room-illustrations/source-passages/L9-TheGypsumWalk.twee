@@ -1,0 +1,39 @@
+:: TheGypsumWalk [hell]
+A walk of gypsum runs from the cold shelf out toward the castle — the softer mineral the
+vents also throw, pale and satiny and almost soothing underfoot after the brittle treachery
+of the sulphur crust, laid in long drifts like dirty snow.
+
+It gives underfoot the way snow gives, a soft crunch and a little yielding, and after a hundred
+yards of it your shoulders come down off your ears for the first time since you reached the
+bottom. The drifts are heaped and rounded and faintly luminous, the satiny grey-white of old
+plaster, and the breath of the vents barely reaches here, so that the air is merely stale rather
+than wounding, and the roar is far enough off to be almost a hush. You could believe, for a few
+steps, that you were somewhere that meant you no harm.
+
+It is the one stretch of the Deep that does not actively threaten you, and so of course you do
+not trust it, and walk it with your eyes down and your nerves up, waiting for the trick, which
+is that there is no trick, which is its own kind of unnerving in a place where everything else
+is one.
+
+<<if not $gypsumKnown>>
+A mild, slow thing kneels in the gypsum drifts, eating the soft pale mineral by the handful, content as
+nothing else in the Deep is content — the one soul here that found the harmless stretch and simply
+stopped.
+<<linkreplace "Ask the eater why he stopped">><<nobr>><<set $gypsumKnown to true>>
+//Why'd I stop?// He considers it, mouth working the chalk. //Why'd I keep //going?// There's the gate,
+the castle, the lord, the long climb — and there's //this:// a whole drift of it, soft and quiet, asking
+nothing.// He scoops another handful. //That's the thing nobody tells you about the bottom — it doesn't
+need a //gate// to keep you. Most don't. It just feeds your wanting till the wanting's all that's left,
+and then a man'll stop anywhere there's enough to want at hand. I'm the lord's larder, same as everyone;
+I'm just the part that's stopped minding being kept. Warm crust. Soft snow. The next handful. You'll see
+how reasonable it gets.//
+<</nobr>><<corrupt "head" "pig" 4>><</linkreplace>>
+<<else>>
+The eater has shuffled a yard down the drift, mouth still working the pale mineral, and does not notice
+you came back; the next handful is the whole of his horizon now, and it is enough.
+<</if>>
+
+<<link "Across a stretch of canary crust">><<goto "TheCanaryCrust">><</link>>
+<<link "Back to the cold shelf">><<goto "TheCrust">><</link>>
+
+

@@ -1,0 +1,61 @@
+:: TheCinderfall [hell]
+<<roomart "digger">>
+The far edge of the Deep, where the yellow gives out against a wall of old cinder — the slag
+and clinker of the vents' oldest workings, heaped and fused into a black cliff that is, after
+all the canary brightness, almost restful to the eye. There is no way on here. The Deep ends
+against this black wall the way the world ends against the Deep: abruptly, without ceremony,
+a thing simply stopping because there is nothing past it. You have reached, you realize,
+standing at the cinder-wall, the actual bottom. There is no further down. The only direction
+left, from the lowest place there is, is the long way back up.
+
+And there is someone here, at the bottom, working — because of course there is; there is no place
+so low that the deep has not found labour for it. Against the black cinder-wall a figure is
+shovelling the old slag, lifting it and turning it and setting it down a yard from where it was,
+with a flat-bladed shovel and the unhurried completeness of a body that has done a thing so long
+that the doing is the whole of what's left of it. He is green, and soft, and broad in the face,
+with the wet patient eyes of something amphibian — a man grown //down// into a frog the way a rat
+grows up into a rat-man — and he wears a dented tin hat against nothing, and a labourer's apron
+gone stiff and grey, and he does not stop when you come crunching across the cinders, because feet
+coming and going stopped being news to him a very long time ago.
+
+<<if not $diggerTalked>>
+He hasn't looked up. You could leave him to it. Or you could do the thing nobody down here does
+for anybody, and stop, and speak to him.
+<<linkreplace "Stop, and speak to the old digger">>
+He straightens — it costs him something — and looks at you, and there is no fear in the look and no
+hope in it either, only a flat tired recognition: one labourer clocking another.
+
+//You signed too, then,// he says. Not a question. //Everybody signs. You swear blind you won't,
+right up to the part where you do.// He works his wide mouth at the cinder-air. //I dug trenches up
+top, in the war. Then I died in one — went over and came down, and there wasn't even a join in it,
+just trench and then trench. Been digging ever since. Somewhere along the way I stopped being able
+to tell which trench is which, or that there was ever meant to be a difference.//
+
+He looks at you a beat too long. //Have we…? No. No.// He shakes the dented hat. //Everyone looks
+the same down here, after a while.//
+
+And then he does the one kindness he has left to do: he leans on the shovel and tips the hat out
+across the whole black bottom of the Deep, toward the single moving light a long way off — the one
+warm thing in all that yellow and dark.
+
+//Watch out for that tree over there,// he says. //The fire on it never goes out, and it'll burn
+through anything. And I mean //anything// — clog, gate, wall, the bottom of a kettle, the back of
+your own hand if you're fool enough to test it.// He sets the shovel to the slag again. //If you've
+still got somewhere you're set on getting //to,// and something's gone and got in the way of it —
+well. Now you know where there's a fire that won't be stopped.//
+<<set $diggerTalked to true>>
+<</linkreplace>>
+<<else>>
+The old digger has gone back into the rhythm of the shovel and will not be drawn out of it again;
+he said his piece, and tipped his hat at the far burning tree, and that was the whole of what he
+had to give. The slag-wall takes the sound of the shovel and gives nothing back.
+<</if>>
+
+<<link "Back toward the standing vitriol">><<goto "TheVitriol">><</link>>
+
+
+/* ---------- CLEAN-VS-DIRTY FORK: the fume-cut (gas-mask) — owner 2026-06-07 ----------
+   Two ways to the tribute-niche: the GUARDED high cold-crust ledge (a pig-demon holds it — fight OR
+   pay) or the DISCREET low fume-cut straight across the vent-breath (clean with the oilskin hood,
+   else the bad air burns its way into you). New optional pocket; loops back to the vent-field. */
+
