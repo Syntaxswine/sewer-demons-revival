@@ -1,0 +1,539 @@
+{
+  "kind": "sdr-read-only-view-rays",
+  "siteSHA256": "ca993217f901933421e63a3d7a58ed0f54225d33573f836f125ee983dd578656",
+  "sourceCommit": "2656bcf1e9049144b704d19db18d5733e219a6ea",
+  "sourceDirty": true,
+  "qaManifestSHA256": "3f14af9f0cf6b8561c06862a2ddbf862fb0e5b4943a59bef45b3fcb7277e2c73",
+  "viewInputs": [
+    {
+      "id": "rear-throat",
+      "pose": {
+        "floorId": "floor.hellmouth.flat",
+        "motion": "idle",
+        "position": {
+          "h": 3.9,
+          "x": 8,
+          "y": 17.09999999999
+        },
+        "traversal": null
+      },
+      "look": {
+        "yaw": 0,
+        "pitch": -0.25
+      }
+    },
+    {
+      "id": "top-landing",
+      "pose": {
+        "floorId": "floor.hellmouth.flat",
+        "motion": "idle",
+        "position": {
+          "h": 3.9,
+          "x": 6.675,
+          "y": 17.050000000005
+        },
+        "traversal": null
+      },
+      "look": {
+        "yaw": 0,
+        "pitch": -0.5
+      }
+    },
+    {
+      "id": "first-down-mid-route",
+      "pose": {
+        "floorId": "floor.hellmouth.flat",
+        "motion": "traversing",
+        "position": {
+          "h": 3.8499999940395355,
+          "x": 6.675,
+          "y": 18.216148346389502
+        },
+        "traversal": {
+          "direction": 1,
+          "distanceM": 1.2,
+          "routeId": "stair.first",
+          "totalLengthM": 5.634471323736075
+        }
+      },
+      "look": {
+        "yaw": 0,
+        "pitch": -0.45
+      }
+    },
+    {
+      "id": "first-down-arrived",
+      "pose": {
+        "floorId": "floor.hellmouth.stair-turn",
+        "motion": "idle",
+        "position": {
+          "h": 2.65,
+          "x": 6.675,
+          "y": 21.6
+        },
+        "traversal": null
+      },
+      "look": {
+        "yaw": 1.5707963267948966,
+        "pitch": -0.3
+      }
+    },
+    {
+      "id": "return-down-mid-route",
+      "pose": {
+        "floorId": "floor.hellmouth.stair-turn",
+        "motion": "traversing",
+        "position": {
+          "h": 2.5,
+          "x": 9.325,
+          "y": 20.531327459529216
+        },
+        "traversal": {
+          "direction": 1,
+          "distanceM": 1.2,
+          "routeId": "stair.return",
+          "totalLengthM": 5.731947135562921
+        }
+      },
+      "look": {
+        "yaw": 3.141592653589793,
+        "pitch": -0.45
+      }
+    },
+    {
+      "id": "lower-safe-stop",
+      "pose": {
+        "floorId": "floor.hellmouth.stair-bottom",
+        "motion": "idle",
+        "position": {
+          "h": 1.2999999999999998,
+          "x": 9.325,
+          "y": 16.80001
+        },
+        "traversal": null
+      },
+      "look": {
+        "yaw": 3.141592653589793,
+        "pitch": -0.45
+      }
+    }
+  ],
+  "projection": {
+    "width": 390,
+    "height": 844,
+    "fov": 70,
+    "eyeHeightM": 1.6,
+    "nearM": 0.04
+  },
+  "scope": "Actual source mesh rays; no pixels, lighting, physics or altered production materials are certified. Double-side is a diagnostic only.",
+  "results": [
+    {
+      "start": "rear-throat",
+      "screenX": 0.5,
+      "screenY": 0.3,
+      "authoredSideHit": {
+        "distanceM": 2.4991922590326165,
+        "mesh": "bell-sized-uvula",
+        "sourceNode": 211,
+        "sourceName": "bell-sized-uvula",
+        "material": "throat",
+        "point": [
+          8,
+          5.557690431779292,
+          19.598526317980202
+        ]
+      },
+      "diagnosticBothSidesHit": {
+        "distanceM": 2.4991922590326165,
+        "mesh": "bell-sized-uvula",
+        "sourceNode": 211,
+        "sourceName": "bell-sized-uvula",
+        "material": "throat",
+        "point": [
+          8,
+          5.557690431779292,
+          19.598526317980202
+        ]
+      }
+    },
+    {
+      "start": "rear-throat",
+      "screenX": 0.5,
+      "screenY": 0.4,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "rear-throat",
+      "screenX": 0.5,
+      "screenY": 0.5,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "rear-throat",
+      "screenX": 0.5,
+      "screenY": 0.6,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "rear-throat",
+      "screenX": 0.5,
+      "screenY": 0.7,
+      "authoredSideHit": {
+        "distanceM": 3.202846810717641,
+        "mesh": "central-swallow-approach.1",
+        "sourceNode": 60,
+        "sourceName": "central-swallow-approach.1",
+        "material": "throat",
+        "point": [
+          8,
+          3.899999998509884,
+          19.874568018286865
+        ]
+      },
+      "diagnosticBothSidesHit": {
+        "distanceM": 3.202846810717641,
+        "mesh": "central-swallow-approach.1",
+        "sourceNode": 60,
+        "sourceName": "central-swallow-approach.1",
+        "material": "throat",
+        "point": [
+          8,
+          3.899999998509884,
+          19.874568018286865
+        ]
+      }
+    },
+    {
+      "start": "top-landing",
+      "screenX": 0.5,
+      "screenY": 0.3,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "top-landing",
+      "screenX": 0.5,
+      "screenY": 0.4,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "top-landing",
+      "screenX": 0.5,
+      "screenY": 0.5,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "top-landing",
+      "screenX": 0.5,
+      "screenY": 0.6,
+      "authoredSideHit": {
+        "distanceM": 4.7778490844868005,
+        "mesh": "rear-stair-first-8.1",
+        "sourceNode": 191,
+        "sourceName": "rear-stair-first-8.1",
+        "material": "throat",
+        "point": [
+          6.675,
+          2.6499999761581416,
+          20.88475445605988
+        ]
+      },
+      "diagnosticBothSidesHit": {
+        "distanceM": 4.7778490844868005,
+        "mesh": "rear-stair-first-8.1",
+        "sourceNode": 191,
+        "sourceName": "rear-stair-first-8.1",
+        "material": "throat",
+        "point": [
+          6.675,
+          2.6499999761581416,
+          20.88475445605988
+        ]
+      }
+    },
+    {
+      "start": "top-landing",
+      "screenX": 0.5,
+      "screenY": 0.7,
+      "authoredSideHit": {
+        "distanceM": 3.221893227091232,
+        "mesh": "rear-stair-first-4.1",
+        "sourceNode": 143,
+        "sourceName": "rear-stair-first-4.1",
+        "material": "throat",
+        "point": [
+          6.675,
+          3.25,
+          19.35609973045387
+        ]
+      },
+      "diagnosticBothSidesHit": {
+        "distanceM": 3.221893227091232,
+        "mesh": "rear-stair-first-4.1",
+        "sourceNode": 143,
+        "sourceName": "rear-stair-first-4.1",
+        "material": "throat",
+        "point": [
+          6.675,
+          3.25,
+          19.35609973045387
+        ]
+      }
+    },
+    {
+      "start": "first-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.3,
+      "authoredSideHit": {
+        "distanceM": 3.7581563854545497,
+        "mesh": "a2-gullet-clearance-shell",
+        "sourceNode": 348,
+        "sourceName": "a2-gullet-clearance-shell",
+        "material": "shadow",
+        "point": [
+          6.675,
+          4.788591161837415,
+          21.915645308709898
+        ]
+      },
+      "diagnosticBothSidesHit": {
+        "distanceM": 3.7581563854545497,
+        "mesh": "a2-gullet-clearance-shell",
+        "sourceNode": 348,
+        "sourceName": "a2-gullet-clearance-shell",
+        "material": "shadow",
+        "point": [
+          6.675,
+          4.788591161837415,
+          21.915645308709898
+        ]
+      }
+    },
+    {
+      "start": "first-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.4,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "first-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.5,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "first-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.6,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "first-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.7,
+      "authoredSideHit": {
+        "distanceM": 4.23151617632242,
+        "mesh": "rear-switchback-landing.1",
+        "sourceNode": 203,
+        "sourceName": "rear-switchback-landing.1",
+        "material": "throat",
+        "point": [
+          6.675,
+          2.649999976158142,
+          21.38880166031186
+        ]
+      },
+      "diagnosticBothSidesHit": {
+        "distanceM": 4.23151617632242,
+        "mesh": "rear-switchback-landing.1",
+        "sourceNode": 203,
+        "sourceName": "rear-switchback-landing.1",
+        "material": "throat",
+        "point": [
+          6.675,
+          2.649999976158142,
+          21.38880166031186
+        ]
+      }
+    },
+    {
+      "start": "first-down-arrived",
+      "screenX": 0.5,
+      "screenY": 0.3,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "first-down-arrived",
+      "screenX": 0.5,
+      "screenY": 0.4,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "first-down-arrived",
+      "screenX": 0.5,
+      "screenY": 0.5,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "first-down-arrived",
+      "screenX": 0.5,
+      "screenY": 0.6,
+      "authoredSideHit": {
+        "distanceM": 3.7633051923316976,
+        "mesh": "rear-switchback-landing.1",
+        "sourceNode": 203,
+        "sourceName": "rear-switchback-landing.1",
+        "material": "throat",
+        "point": [
+          10.081239259702226,
+          2.649999976158142,
+          21.6
+        ]
+      },
+      "diagnosticBothSidesHit": {
+        "distanceM": 3.7633051923316976,
+        "mesh": "rear-switchback-landing.1",
+        "sourceNode": 203,
+        "sourceName": "rear-switchback-landing.1",
+        "material": "throat",
+        "point": [
+          10.081239259702226,
+          2.649999976158142,
+          21.6
+        ]
+      }
+    },
+    {
+      "start": "first-down-arrived",
+      "screenX": 0.5,
+      "screenY": 0.7,
+      "authoredSideHit": {
+        "distanceM": 2.950792007438972,
+        "mesh": "rear-switchback-landing.1",
+        "sourceNode": 203,
+        "sourceName": "rear-switchback-landing.1",
+        "material": "throat",
+        "point": [
+          9.15434938943098,
+          2.649999976158142,
+          21.6
+        ]
+      },
+      "diagnosticBothSidesHit": {
+        "distanceM": 2.950792007438972,
+        "mesh": "rear-switchback-landing.1",
+        "sourceNode": 203,
+        "sourceName": "rear-switchback-landing.1",
+        "material": "throat",
+        "point": [
+          9.15434938943098,
+          2.649999976158142,
+          21.6
+        ]
+      }
+    },
+    {
+      "start": "return-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.3,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "return-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.4,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "return-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.5,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "return-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.6,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "return-down-mid-route",
+      "screenX": 0.5,
+      "screenY": 0.7,
+      "authoredSideHit": {
+        "distanceM": 4.23151622136135,
+        "mesh": "a2-rear-endpoint-landing.1",
+        "sourceNode": 343,
+        "sourceName": "a2-rear-endpoint-landing.1",
+        "material": "throat",
+        "point": [
+          9.325,
+          1.2999999523162842,
+          17.358674111838134
+        ]
+      },
+      "diagnosticBothSidesHit": {
+        "distanceM": 4.23151622136135,
+        "mesh": "a2-rear-endpoint-landing.1",
+        "sourceNode": 343,
+        "sourceName": "a2-rear-endpoint-landing.1",
+        "material": "throat",
+        "point": [
+          9.325,
+          1.2999999523162842,
+          17.358674111838134
+        ]
+      }
+    },
+    {
+      "start": "lower-safe-stop",
+      "screenX": 0.5,
+      "screenY": 0.3,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "lower-safe-stop",
+      "screenX": 0.5,
+      "screenY": 0.4,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "lower-safe-stop",
+      "screenX": 0.5,
+      "screenY": 0.5,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "lower-safe-stop",
+      "screenX": 0.5,
+      "screenY": 0.6,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    },
+    {
+      "start": "lower-safe-stop",
+      "screenX": 0.5,
+      "screenY": 0.7,
+      "authoredSideHit": null,
+      "diagnosticBothSidesHit": null
+    }
+  ]
+}

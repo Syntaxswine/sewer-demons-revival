@@ -3,10 +3,19 @@ import {ROOT_TRANSFORM} from 'sewer-demons-revival/hellmouth';
 import {CAMERA_PROFILE,cameraFrame} from './camera-math.mjs';
 import {assembleStaticGltf} from './gltf.mjs';
 
-export async function createHellmouthRenderer({canvas,assets,baseURL,signal}) {
+export async function createHellmouthRenderer({canvas,assets,baseURL,signal,rearFill=true}) {
+  if(typeof rearFill!=='boolean')throw Error('SCENE_LIGHT_PROFILE');
   const renderer=new T.WebGLRenderer({canvas,antialias:true,alpha:false,powerPreference:'low-power'}),scene=new T.Scene(),camera=new T.PerspectiveCamera(CAMERA_PROFILE.verticalFovDeg,1,CAMERA_PROFILE.nearM,CAMERA_PROFILE.farM);
   renderer.outputColorSpace=T.SRGBColorSpace;renderer.toneMapping=T.ACESFilmicToneMapping;renderer.toneMappingExposure=1.2;
   scene.background=new T.Color(0x15120f);scene.add(new T.HemisphereLight(0xffe7c1,0x756556,2.5));const light=new T.DirectionalLight(0xffe3bc,2.4);light.position.set(-3,6,-2);scene.add(light);
+  // Local visibility fill, not new authored lamps or geometry. The original
+  // foreground/key/exposure stay fixed; finite reach keeps the jaw unchanged.
+  const rearLights=rearFill?[
+    {art:{x:0,y:9.4,h:1.05},intensity:5,distance:4.5},
+    {art:{x:0,y:13.25,h:.1},intensity:5,distance:4.5},
+    {art:{x:1.325,y:10.25,h:-1.05},intensity:4,distance:3.75}
+  ]:[];
+  for(const fill of rearLights){const point=new T.PointLight(0xe0e0db,fill.intensity,fill.distance,2),t=ROOT_TRANSFORM.translation;point.position.set(fill.art.x+t.x,fill.art.h+t.h,fill.art.y+t.y);scene.add(point);}
   const textures=[],bitmaps=[],requests=[];let assembly=null,retired=false;
   const abort=()=>{if(signal?.aborted)throw Error('SCENE_PREPARATION_CANCELLED');};
   const dispose=()=>{if(retired)return;retired=true;assembly?.root.removeFromParent();assembly?.dispose();for(const t of textures)t.dispose();for(const b of bitmaps)b.close();renderer.dispose();renderer.forceContextLoss();scene.clear();};
@@ -41,7 +50,7 @@ export async function createHellmouthRenderer({canvas,assets,baseURL,signal}) {
         if(canvas.width!==Math.floor(width*ratio)||canvas.height!==Math.floor(height*ratio))renderer.setSize(width,height,false);
         camera.aspect=width/height;camera.updateProjectionMatrix();const frame=cameraFrame(queryPosition,look);camera.position.set(frame.eye.x,frame.eye.y,frame.eye.z);camera.lookAt(frame.target.x,frame.target.y,frame.target.z);renderer.render(scene,camera);
       },
-      inspect:()=>({threeRevision:T.REVISION,meshes:assembly.meshCount,nodes:assembly.nodeCount,requests:[...requests],gulletShadowMeshes:assembly.shadowMeshes,clearanceShellInstances:assembly.clearanceShellInstances,frame:'query-world-three-x-h-y',sceneTranslation:{x:8,y:4,z:8},projection:{fov:camera.fov,aspect:camera.aspect,near:camera.near,eyeHeightM:CAMERA_PROFILE.eyeHeightM},drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles}),
+      inspect:()=>({threeRevision:T.REVISION,meshes:assembly.meshCount,nodes:assembly.nodeCount,requests:[...requests],gulletShadowMeshes:assembly.shadowMeshes,clearanceShellInstances:assembly.clearanceShellInstances,frame:'query-world-three-x-h-y',sceneTranslation:{x:8,y:4,z:8},projection:{fov:camera.fov,aspect:camera.aspect,near:camera.near,eyeHeightM:CAMERA_PROFILE.eyeHeightM},lighting:{rearFill,exposure:1.2,hemisphereIntensity:2.5,keyIntensity:2.4,rearLights:rearLights.map(fill=>({...fill,art:{...fill.art}}))},drawCalls:renderer.info.render.calls,triangles:renderer.info.render.triangles}),
       dispose
     });
   } catch(error) {dispose();throw error;}

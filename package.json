@@ -30,6 +30,7 @@
     "test:hellmouth-sliding-map": "node tools/migration/sliding-scenario.mjs --out tmp/c5-sliding",
     "test:phone-host": "node --test tests/hellmouth/session-cases.mjs",
     "build:phone": "node tools/browser/build.mjs",
+    "build:phone-qa": "node tools/browser/build-qa.mjs",
     "test:phone-closure": "node tools/browser/prove-closure.mjs",
     "dev:phone": "node tools/browser/serve.mjs",
     "test:hellmouth-flat": "node tools/migration/hellmouth-scenario.mjs --out tmp/hellmouth-flat --previous-flat-save source/evidence/c4-flat-save.json",
