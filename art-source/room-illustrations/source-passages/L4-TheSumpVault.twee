@@ -1,0 +1,30 @@
+:: TheSumpVault [deep]
+<<nobr>>
+The vault is exactly the small mercy the marks promised: a dry stone cell above the waterline, its
+shelves still holding what someone stored against a flood that came anyway and never left. Cold,
+quiet, and — for the deep — almost safe.
+<</nobr>>
+
+<<nobr>>
+It takes a moment to credit the dryness. After so long with the black water in your boots the floor
+here is just stone, plain dry stone, and the sound has gone with the water — no drip, no lap, only your
+own breath off the close walls. A stub of tallow sits hardened in a dish by the door, a folded blanket
+gone stiff on a low cot, the leavings of a works-hand who meant to wait the flood out in here and, by
+the orderly look of the place, simply never had the chance to leave.
+<</nobr>>
+
+<<if not $sumpVaultLooted>>
+<<set $sumpVaultLooted to true>>
+<<set _g to setup.gainCoins(random(8, 14))>>
+You sweep <<= _g>> cold coin<<if _g neq 1>>s<</if>> from a tin, and a wad of grave-moss salve from a
+shelf, into your pack.
+<<run $inventory.push("salve")>>
+<<else>>
+The shelves are bare now; you have already had what they held.
+<</if>>
+
+<<link "Back out, to the plaza">><<goto "DeepHub">><</link>>
+
+
+/* ---------- LAYER-4 BAD END ---------- */
+

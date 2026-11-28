@@ -1,0 +1,46 @@
+:: TheDeepWell [deep]
+A well, sunk in the chapel floor, ringed with the same worn flowstone and brimming
+to its lip with water blacker than any you have come through yet — so black it does
+not read as water at all but as a hole cut clean through the world, a round of pure
+absence the lamp will not light and your eye keeps sliding off.
+
+You crouch at the rim and sound it the old way. You drop a coin and wait for the
+strike and never hear it — not a splash, not a click, nothing, the coin simply gone
+into the down. You drop a second and lean to listen, and that is the mistake, because
+the listening *pulls,* a slow steady draw up out of the throat of the thing, and you
+understand all at once that a well like this is only an undertow stood on its end, and
+the down of it is very patient and very deep and has, plainly, all the time there is.
+
+The drowned galleries drain to here. You can feel it now that you're over it — the
+whole flooded floor of the deep tilting some imperceptible degree toward this one
+round mouth, the colonnade and the chapel and the bell-tower all leaning their water
+slowly this way. Everything drains to here. And eventually, the certainty rises in
+you cold and sure as the cold off the water, so will you.
+
+<<if $glutFelled>>
+The well is only a well now. Whatever had gathered itself in the dark at the bottom
+of it is scattered through the water, parted and sinking and unmaking, and the black
+surface lies flat and stupid and drains, at last, like plain water drains. You can
+lean over it and hear, very far down, the small ordinary sound of a coin striking
+stone.
+<<else>>
+And something, far down, is listening back. You feel it the way you feel a held
+breath in a dark room — a vast slow attention gathering itself out of the settled
+filth of a thousand drained years, the muck of everything that ever washed down to
+here remembering, all at once, that it is more than muck. The water domes. It is
+going to come up whether you call it or not; the only choice the well leaves you is
+whether to be leaning over it when it does. Already something smaller is over the lip
+ahead of it — a lesser golem, shed off the great one's skirts as it rises, the way a
+wave throws spray before the weight of it arrives. Nothing that size comes up alone.
+
+<<scentof `["glut","shitgolem"]`>>
+<<link "Wake what's down there — meet it on your feet">>
+  <<run setup.startFight(["glut", "shitgolem"], "TheDeepWellCleared")>>
+  <<goto "Combat">>
+<</link>>
+<</if>>
+
+<<link "Step back from the well">><<goto "TheSunkenChapel">><</link>>
+<<link "Toward the weeping arch">><<goto "TheWeepingArch">><</link>>
+
+
