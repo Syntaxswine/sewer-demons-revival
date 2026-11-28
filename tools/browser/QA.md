@@ -37,7 +37,7 @@ browser modules to generate the replay starts. `tmp/c5-qa/` is a separate packet
 `tmp/c5-qa.qa.json` is its external allowlist, bound to the production packet SHA.
 It cannot be an ancestor, child or alias of the production folder. The public
 build still emits 90 files and rejects QA/tests/tools/fixtures/reports. Neither QA
-packet nor its 19 complete saves belongs in the Pages deployment tree.
+packet nor its 20 complete saves belongs in the Pages deployment tree.
 
 Both builders check every existing output/marker ancestor before mutation and
 refuse junctions, symlinks, hard-linked marker files and nested output aliases.
@@ -101,6 +101,23 @@ landings and the lower safe stop. The lower stop branches from accepted prefix12
 with one declared real SDK walk to local y8.80001; no native state is edited.
 The inward lower-stop view uses that identical save with a different camera preset.
 
+`primer-eligible` remains the unchanged canonical r70 checkpoint for stationary
+learning and frames; `primer-learned` remains its learned counterpart. They default
+to Inspect/manual mode, which sends no synthetic events. Return to real controls
+and tap the actual offered action for stationary learning.
+
+For moving Action checks choose **primer moving action**. It branches from the
+same prefix70 using two declared real SDK walks: -0.065m in query x, then +0.045m
+in query y, ending around (4.785,9.195,3.9) at r72. Its visible camera-relative
+vector is (0.25,0.05), with the unchanged primer camera preset. The generated
+`movingActionProbe` executes the actual emitted input model, session and public SDK:
+the driver's48px offset with the real52px stick radius, three0.1s movement ticks,
+and a pending action released against the latest offer. All three current offers
+remain available, including the spare tick beyond the driver's two updates.
+The stale initial offer refuses without mutation; the current release learns once
+at r76, grants4mana, and restores exactly through the common decoder. This is a
+headless fixture suitability check, not a new real-DOM result or unlimited reach.
+
 Camera presets are labelled presentation choices. Top and mid-flight presets aim
 at the actual supported destination pose in the accepted producer, using the
 unchanged 1.60m eye. The top downward angle is about32 degrees; mid-flight angles
@@ -121,7 +138,7 @@ Open QA requests cancellation. Results retain failures, measurements and limitat
 in a visible read-only JSON record, with a standard JSON-download button.
 
 Use an idle clear-footing start for Walk, a genuine mid-route start for Traversal,
-and the eligible primer plus a small sideways vector for Action. The loader offers
+and the separately labelled moving-action primer for Action. The loader offers
 those mode/vector defaults visibly. Run at both390x844 and360x800 CSS viewports.
 These are untrusted synthetic PointerEvents in a real browser, not physical touch,
 trusted native pointer capture, hit testing, device safe areas or phone-speed proof.
@@ -134,8 +151,9 @@ result is preserved. Do not suppress that failure or change native traversal to
 fit the test. The separately accepted UI correction
 `d69a6303508b6aa0c476107742cea413787e352b` is now adopted. Its six focused
 headless cases check active-path increase with unchanged route/direction for both
-flights and directions, and refuse stalls/decreases/identity changes. Actual browser
-mode reruns still follow the tooling review; the historical failure remains intact.
+flights and directions, and refuse stalls/decreases/identity changes. The historical
+reverse failure remains intact; subsequent390x844 root runs pass Walk6/6 and all
+four flight/direction fixtures5/5 each.
 
 ## Lighting and current limits
 
@@ -154,8 +172,19 @@ visual rays in the sampled views, including a diagnostic two-sided comparison.
 Ray tests do not certify pixels, lighting or physical support. Artist's interpretation
 is consistent with the unclosed prototype void; retain that darkness.
 
-Actual new32-degree top and recomputed mid-flight views, both phone sizes, primer
-action mode, corrected reverse-driver browser replay and final A4 lighting acceptance remain open.
+The [root390x844 record](../../source/evidence/c5-2-root-390-synthetic.json)
+preserves all six returned runs as original JSON bytes (SHA256
+`35b2cf6782eab9191b9bbc0041679d77e84565a52097b6f5905b00cecde82680`).
+Alongside the passed Walk and four route cases, canonical primer Action2passed/
+1failed before activation because two ordinary movement updates left the narrow
+approach area. Cleanup passed. The separate moving start fixes the fixture choice;
+it does not widen native reach or change the UI driver.
+
+Actual new32-degree top and recomputed mid-flight views,360x800 checks, stationary
+primer learning, the new moving-start DOM replay and final A4 lighting acceptance
+remain open. The QA launcher now sits mid-left and hides while actual Story/Menu
+panels are visible; close those panels normally before opening QA again. That keeps
+the Story title/prose free of test chrome. Its caption identifies fixedd69a630.
 Preliminary actual browser frames showed a modest sidewall improvement, with no
 invented geometry. Browser screenshot export stalled despite API timeouts; its
 attempted transfer UI was removed. No capture file, modified image or fake scene is

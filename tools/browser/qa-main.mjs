@@ -13,6 +13,8 @@ function memory(initial=null){let value=initial,closed=false;return {read:async(
 const report=message=>{status.textContent=message;};
 function openPanel(){if(app&&!app.read().paused){stage.querySelector('[data-phone-control="menu"]')?.click();openedMenu=true;}stage.inert=true;panel.hidden=false;$('qa-open').setAttribute('aria-expanded','true');update();}
 function closePanel(){stage.inert=false;panel.hidden=true;$('qa-open').setAttribute('aria-expanded','false');if(openedMenu){openedMenu=false;stage.querySelector('[data-phone-control="resume"]')?.click();}stage.querySelector('canvas')?.focus({preventScroll:true});}
+function checkMode(){ $('qa-run-pointers').disabled=$('qa-mode').value==='inspect'; }
+$('qa-mode').addEventListener('change',checkMode);
 function update(){
   if(!app?.read)return;const state=app.read(),scene=app.inspect(),rect=stage.querySelector('canvas').getBoundingClientRect();
   lastReport={kind:'sdr-actual-browser-qa',productionSourceCommit:manifest.productionSourceCommit,productionSourceDirty:manifest.productionSourceDirty,productionPacketSHA256:manifest.productionPacketSHA256,
@@ -36,9 +38,10 @@ $('qa-load-start').addEventListener('click',()=>operation(async()=>{
   const record=validateCheckpoint(JSON.parse(new TextDecoder().decode(bytes)));loaded=`${entry.id}; ${entry.source.kind}; ${entry.source.commandCount} accepted prefix commands; run ${entry.context.runId}`;
   await app.saveCheckpoint();store.replace(record);const result=await app.loadCheckpoint();if(!result.ok)throw Error('QA_COMMON_DECODER: '+result.code);
   const actual=Array.from(new Uint8Array(await crypto.subtle.digest('SHA-256',new TextEncoder().encode(app.nativeSave()))),b=>b.toString(16).padStart(2,'0')).join('');if(actual!==entry.nativeSaveSHA256)throw Error('QA_RESTORE_BYTES');
-  if(entry.id.startsWith('primer-')){$('qa-mode').value='action';$('qa-vector-x').value='.25';$('qa-vector-y').value='0';}
+  if(entry.syntheticCheck){$('qa-mode').value=entry.syntheticCheck.mode;$('qa-vector-x').value=String(entry.syntheticCheck.vector.x);$('qa-vector-y').value=String(entry.syntheticCheck.vector.y);$('qa-action-id').value=entry.syntheticCheck.actionId;}
+  else if(entry.id.startsWith('primer-')){$('qa-mode').value='inspect';$('qa-vector-x').value='0';$('qa-vector-y').value='0';}
   else {$('qa-mode').value=entry.pose.motion==='traversing'?'traversal':'walk';$('qa-vector-x').value='0';$('qa-vector-y').value='1';}
-  report('Loaded genuine replay checkpoint through the common decoder; complete native save SHA256 matches. Camera is a labelled presentation preset.');
+  checkMode();report('Loaded genuine replay checkpoint through the common decoder; complete native save SHA256 matches. Camera is a labelled presentation preset.'+(entry.syntheticCheck?' Moving Action defaults have a headless two-tick plus spare-tick reach check.':entry.id.startsWith('primer-')?' Stationary primer start: use the real controls to learn or inspect. Select primer moving action for synthetic Action checks.':''));
 }));
 $('qa-apply-light').addEventListener('click',()=>operation(async()=>{const state=app.read(),record=checkpointRecord(app.nativeSave(),state.look);await mount(record);report('Same complete native state and camera restored; only local rear fill changed.');}));
 function download(bytes,type,name){const url=URL.createObjectURL(new Blob([bytes],{type})),a=document.createElement('a');a.href=url;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(url),1000);}
@@ -46,6 +49,7 @@ $('qa-report').addEventListener('click',()=>{update();download(JSON.stringify(la
 $('qa-export-results').addEventListener('click',()=>download(JSON.stringify(syntheticRuns,null,2)+'\n','application/json','hellmouth-synthetic-results.json'));
 $('qa-run-pointers').addEventListener('click',()=>operation(async()=>{
   const mode=$('qa-mode').value,vector={x:Number($('qa-vector-x').value),y:Number($('qa-vector-y').value)},actionId=mode==='action'?$('qa-action-id').value:undefined;
+  if(mode==='inspect'){report('Inspect mode runs no synthetic events. Return to real controls for stationary story interactions.');return;}
   const before=app.read();closePanel();runController=new AbortController();const entries=[];
   try{const result=await runPhoneBrowserChecks({root:stage,viewport:stage.querySelector('canvas'),read:()=>app.read(),mode,vector,actionId,signal:runController.signal,report:entry=>entries.push(entry)});
     syntheticRuns.push({fixtureLabel:loaded,mode,vector,viewport:{width:innerWidth,height:innerHeight},before,after:app.read(),result});
