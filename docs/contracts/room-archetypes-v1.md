@@ -70,8 +70,20 @@ subset and preserve geometry/proxy correspondence.
 
 Ports have `portId`, `kind` (`walk`, `authored-route`, `capability-boundary`),
 `position`, outward unit horizontal normal, `clearWidthM`, `clearHeightM` and
-`supportId` where applicable. Name source-route eligibility separately; a generic
-port does not create a story exit. Anchor records have `anchorId`, `role`,
+`supportId` where applicable. A walking/route port also names its inward
+`approachAnchorId`. The mating plane is the outer edge of the authored
+threshold/apron collar. Each instance owns its collar to that plane; compatible
+collars butt at the seam without positive-volume overlap. No automatic trimming,
+cap deletion or wall cutting is permitted. The contact plane is not an isolated
+landing centre: the inward anchor must have a full declared lane-width support
+square within its own shell, accounting for wall clearance. A 1 m lane therefore
+needs at least 0.5 m setback from an unsupported outer edge. Assembled seam
+clearance/support uses the actual combined geometry and an explicit common
+physical-floor mapping. An unmatched port remains unbound. Later authored stair
+routes use supported inward endpoint anchors and intact SDK `validateBindings`.
+
+Name source-route eligibility separately; a generic port or geometric seam
+does not create a story exit or its trigger. Anchor records have `anchorId`, `role`,
 `position` and `supportId`; roles include `standing`, `story`, `encounter`,
 `landmark` and `item-reserved`. An anchor's reach and intended future role are
 data, not proof of an implemented action or an item supply.
