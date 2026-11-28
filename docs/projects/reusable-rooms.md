@@ -20,6 +20,11 @@ work. Read fixed Git objects, never another builder's in-progress checkout.
 
 ## Sequence and acceptance
 
+The [early C6 authoring schema](../reviews/2026-11-28-c6-schema.md) is accepted
+for A5/U4 coordination. It supplies concrete types and a labelled local geometry
+example, not a production library or complete assembler. The actual A5 shell
+and full C6.1 source/assembly validation remain separate pending checkpoints.
+
 A5.1 and C6.1 proceed in parallel; Coder publishes concrete types early, Artist
 publishes a fixed small catalogue/sidecar example early, and UI adapts only to
 those reviewed boundaries. Builders can propose a routine data refinement
