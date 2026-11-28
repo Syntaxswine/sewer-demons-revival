@@ -47,3 +47,11 @@ staging. Never force-push. Configure native Pages branch publication from
 Keep checks, manifests, Git metadata and logs outside that tree. After pushing,
 verify the Pages build, its commit identity, project-prefix asset loads and the
 actual phone workflow. A prepared packet alone is not a deployed playtest.
+
+Preserve the reviewed bytes through Git staging too. Windows line-ending filters
+must not change the packet. The first publications wrote raw blobs with
+`git hash-object --stdin` and an explicit index, then re-read every blob from
+the completed Git tree and compared its length/SHA-256 before pushing. Keep a
+normal parent for subsequent artifact commits and verify the expected remote
+head; the initial artifact branch alone has no parent. Publication receipts and
+restart sources remain outside the hosted tree.
