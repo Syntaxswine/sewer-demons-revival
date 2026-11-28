@@ -103,6 +103,8 @@ complete. A renderer/input workflow follows these gates.
 The next assigned milestone is the [portrait phone playtest](docs/contracts/phone-playtest-v1.md):
 first-person rendering, touch movement/look and deliberate wall sliding. Browser
 and phone-workflow acceptance are pending implementation.
+The accepted [phone composition recipe](docs/art/a4-phone-composition.md) records
+the exact native scene and camera frame; actual runtime-frame review remains pending.
 
 The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
 contains eighty-seven selected ImageGen views across L1, L2, L3, L4 and L5. Each picture has its
