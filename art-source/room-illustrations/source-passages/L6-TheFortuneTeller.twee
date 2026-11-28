@@ -1,0 +1,59 @@
+:: TheFortuneTeller [carnival]
+The fortune-teller's tent is hung with the usual velvet and stars, the cloth heavy enough
+to swallow the midway's noise to a hush the moment the flap falls behind you, and the teller
+inside is the usual shrouded shape over the usual clouded glass, a beckoning hand and a low
+//sit, sit, give me your hand.// Everything about it is the cheap stock-in-trade of every
+fairground seer you have ever walked past and not believed.
+
+<<if setup.isDim()>>
+<<if $fortuneClue>>
+The shrouded shape turns your way and finds you, still, beyond its reach — the one mark it cannot
+frighten — and there is nothing more it can do for a mind like yours. It gave you the one true thing
+that would fit, and it fit, and that is the whole of its trade with you. //Mind the fat,// it says, the
+candle gutters, and the seance is over.
+<<else>>
+You give it your hand, and it reads your past back to you — the night by the drain, the sack coming
+down, the long way down after — surgically, the way it reads everyone. And then it turns your palm to
+the candle to tell you the rest, the part that has not happened yet, and the patter drops out of its
+voice, and gently, exactly, it begins to tell you how this ends.
+
+And it slides off you like water off oilcloth. You hear the words. You cannot make them into a shape.
+A future is a thing you hold in the mind and turn over, and there is less and less of your mind to turn
+it in, so the worst news a soul could be handed simply will not go in — it beads on the surface of you
+and runs off and is gone. The teller stops. The shroud turns your way, and for the first time the
+terrible gentleness is for *itself*: it has met the one mark it cannot frighten, and that frightens
+*it*, a little, in whatever it keeps where a heart would go.
+
+Then it does the thing it does for no one with the wit left to be wounded by knowing. It leans close
+and gives you, in place of the doom, the one true thing small enough to stick — shaped plain and slow
+to fit what is left of you. //The way up is sealed over with fat,// it says, //and fat takes a fire.
+Carry one up. That much you can hold.// And you can. It is small enough. It stays.
+<<set $fortuneClue to true>>
+<</if>>
+<<else>>
+You give it your hand because that is what the tent is for, expecting the patter — the tall
+dark warnings, the soft flattering nothings — and instead it tells you your fortune *right*.
+Not vaguely right; not flatteringly right. Specifically, surgically right: about the night
+by the drain and the sack coming down and the long way down after, about the bargains and
+the marks, about things you have told no one because there has been no one to tell, named
+back to you in order.
+
+Then it turns your palm to the candlelight, and goes quiet, and the patter drops out of its
+voice entirely. And it tells you the rest — the part that hasn't happened yet — in a voice
+gone suddenly, terribly gentle, the way you'd gentle your voice for someone you had bad news
+for. You take your hand back fast. Not fast enough. Not nearly fast enough to un-hear how
+this is likely to end.
+
+<<linkreplace "Turn your palm back. Ask to hear the rest.">>
+<<corrupt "head" "pig" 4>>
+You give it your hand again and it tells you the rest, all of it, the exact shape of how this ends,
+and the knowing goes into you and cannot be un-known — and the worst of it is the small relief that
+comes with it, the relief of a thing decided, a part of you glad to stop fighting a finish it can
+finally see.
+<</linkreplace>>
+<</if>>
+
+<<link "On, to a puppet show">><<goto "ThePuppetShow">><</link>>
+<<link "Back to the carousel">><<goto "TheCarousel">><</link>>
+
+
