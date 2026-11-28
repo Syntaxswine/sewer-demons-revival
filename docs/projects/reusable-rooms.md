@@ -1,0 +1,80 @@
+# Reusable rooms for the nine levels
+
+Authorized on 2026-11-28: turn accepted illustrations into reusable room
+archetypes for all nine procedural levels, preserve the story connections and
+keep the first tests headless. Room-specific special items are a later pass.
+The [shared contract](../contracts/room-archetypes-v1.md) defines the boundary.
+
+The baseline combines Architect `5abc046b05354d0d4aee57249a0e4279375541c8`
+with the complete accepted art selection from Artist
+`99a453321b27103f3a2c590e74ccb62502a57869`. Builders start new task branches
+at the published coordination commit; preserve previous branches and personal
+work. Read fixed Git objects, never another builder's in-progress checkout.
+
+| Project | Accountable builder and owned paths | First reviewable result |
+| --- | --- | --- |
+| A5 room forms | Artist: `art-source/room-archetypes/**`, `assets/room-archetypes/**`, `docs/art/room-archetypes/**`, `tools/art/room-archetypes/**` | A5.1 source-linked classification of all 187 entries, nine visual families, protected relations and proposed compact form catalogue. A5.2 three to six measured reusable forms with editable sources, hashed geometry/support/port sidecars and a small review pack. |
+| C6 assembly | Coder: `packages/room-library/**`, `tests/room-library/**`, `tools/room-library/**`, `source/room-library/**`; additive root package/test wiring | C6.1 concrete immutable types, validator and honest headless fixture assembly. C6.2 actual accepted A5 library plus seeded campaign binding, preserved source ledger and explicit unbound cases. C6.3 one installed public SDK route proof after headless acceptance. |
+| U4 review | UI: `packages/room-review/**`, `tests/room-review/**`, `tools/room-review/**`, `docs/ui/room-review/**` | U4.1 pure Node projection against agreed fixtures/types; U4.2 self-contained static report of actual accepted producer artifacts with per-level/form/source/port diagnostics and seed comparisons. |
+| Shared decisions | Architect: this brief, `docs/contracts/**`, input selection and acceptance records | Publish the starting commit, settle interface conflicts, independently review fixed checkpoints and integrate only accepted task changes. |
+
+## Sequence and acceptance
+
+A5.1 and C6.1 proceed in parallel; Coder publishes concrete types early, Artist
+publishes a fixed small catalogue/sidecar example early, and UI adapts only to
+those reviewed boundaries. Builders can propose a routine data refinement
+together, but shared meaning changes come back to Architect before adoption.
+Keep shared/root package configuration in Coder's lane for this tranche.
+
+A5.1 must account for all canonical entries and 245 passage dispositions without
+equating pictures to separate physical rooms. Give every archetype an exact
+selected image/source reference. Classify exceptional landmarks, unsupported
+bodies/hazards and protected native kits explicitly. At least one form should
+serve multiple genuine source locations; do not force incompatible rooms into
+one family for a quota. Select the initial three to six forms for useful reuse
+and source fidelity, not unique item or character production. Nine material
+families are required; nine complete physical kits are not the first checkpoint.
+
+C6.1 preserves the C2 world artifact and its current generation/save policy.
+The assembler produces a separate native candidate with its own identity and
+bounded attempts. Include structured diagnostics for every source/generated
+route; gated/story-only/co-located/unresolved cases cannot disappear or become
+ordinary open corridors. Initial test fixtures must be clearly labelled and
+must not be mistaken for accepted A5 geometry. Default game/runtime profiles
+and the current public Hellmouth preview are unchanged.
+
+C6.2 uses actual fixed A5 data. Report all nine narrative levels even where a
+special room remains unbound. Demonstrate repeatability and placement variation
+across a fixed seed set, proper transforms, full-footprint support/clearance,
+protected bundles and failed-generation/load preservation. Prove real geometric
+paths for the adopted subset; a connected abstract graph is insufficient.
+Room-specific items and their behavior are absent; reserved placement anchors
+remain empty. Existing source item requirements are retained as semantics.
+
+U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
+coverage, source identity, co-location and deterministic ordering headlessly.
+Its later offline report should let the user inspect a form, its reference art,
+which locations use it, local ports/supports and why a route is unbound. Keep
+debug knowledge out of the player overmap. No browser UI, renderer or deployment
+dependency is required for the first tests.
+
+Each builder returns an early fixed checkpoint before broadening scope: exact
+commit/branch, owned files, concrete public artifacts/types, commands and test
+counts, limitations and helper cleanup. Architect returns reproducible defects
+to the owning builder. Useful optional improvements stay separate. Do not repeat
+unchanged installed/visual suites unless the adopted boundary changes.
+
+## Design choice
+
+Prefer a small form library with source-specific bindings and protected bundles.
+This preserves story accuracy while allowing fresh placement. It should reduce
+duplicate authoring and geometry payload, but that is an expectation until
+measured; builders report form/instance counts, geometry bytes and generation
+work rather than claiming phone performance. The visual aim remains the accepted
+painterly progression from municipal drains to drowned halls, carnival, living
+town, industry and mineral depth. A generic box reskinned nine times is not an
+accepted interpretation of those differences.
+
+Standing protected self-directed time and voluntary Studio apartments continue.
+Keep personal output and approximate allocation notes outside game deliverables.
+No additional publishing, engine pin update or other-game change is assigned.

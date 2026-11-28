@@ -1,0 +1,21 @@
+:: TheCooling [hell]
+A cooling-room, off the heat of the floor: rack on rack of set tallow, the product
+resting, gone from boiling-white to a cold candle-cream, the air for once not wet and not
+reeking but merely cold and faintly waxy, almost clean. Nothing renders here. Nothing
+boils or screams or moves. The Gorgers don't come — there is no work in a room where the
+work is already done — and so it is, of all the unlikely places, safe: a cold larder at
+the heart of the abattoir, where you can put your back to a rack of the finished and be,
+for a moment, not next.
+
+You sit in the waxy cold and let the floor's heat sweat out of you and the ringing leave
+your ears. The set tallow at your back holds the cold like stone. You try not to read the
+labels on the racks, and you don't, and that small refusal is the most of yourself you
+have managed to keep in hours.
+<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>
+
+<<link "Through to the tallow-store">><<goto "TheTallowStore">><</link>>
+<<link "Back to the killing-floor">><<goto "TheKillingFloor">><</link>>
+
+
+/* ---------- CACHES ---------- */
+

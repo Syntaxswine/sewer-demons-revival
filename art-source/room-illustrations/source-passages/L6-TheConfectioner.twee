@@ -1,0 +1,30 @@
+:: TheConfectioner [carnival]
+A confectioner's cart stands in the alley-mouth, all spun sugar and bright paper twists and
+a little brass bell, the cheeriest small thing you have seen since the teeth — and therefore
+the one you are most afraid of, because you cannot place a single thing it sells. The sweets
+are heaped in colours that don't occur, pulled and folded and dusted, glistening under a
+striped awning, and the smell coming off the cart is sweet enough to ache.
+
+Closer, the trade reveals itself: the cart's whole custom is the children that are not
+children, who throng it sticky-handed and delighted, coins clutched in fists, faces upturned,
+and the confectioner serving them tirelessly, twist after twist, with the bottomless patience
+of someone who has all the time there is. None of the grown things buy here. Only the small
+ones. Only the ones easiest to please.
+
+//Try a little something,// the confectioner says, catching you looking, and holds out a
+twist of something that smells of nothing you have ever smelled and everything you have ever
+wanted. //First one's always free.// A pause, a paper-dry little smile. //That's how we get
+you.// It laughs, to show it's a joke. It is not entirely a joke.
+
+<<linkreplace "Take the free sample — first one's free">>
+<<set _h to random(2, 5)>><<set $hp to Math.min($maxhp, $hp + _h)>><<set _amt to random(4, 8)>><<corrupt "torso" "pig" _amt>>
+You take the twist of impossible colour and eat it, and it is the best thing you have ever tasted —
+it tastes of being a child and being safe and being home — and it does you good (<<= _h>> vigor) the
+way a thing this sweet shouldn't, and under the sweetness, settling in for the long stay, is the
+carnival itself, taken willingly, first one free and the rest already paid for.
+<</linkreplace>>
+
+<<link "Through to the back alleys">><<goto "TheBackAlleys">><</link>>
+<<link "Back to the butcher's stall">><<goto "TheButchersStall">><</link>>
+
+

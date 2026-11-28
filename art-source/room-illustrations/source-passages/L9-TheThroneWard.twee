@@ -1,0 +1,40 @@
+:: TheThroneWard [hell]
+The throne-ward is the heart of the yellow castle, and on a throne grown of vent-breath and
+crowned in canary crystal sits the lord of the pigs — vast past the scale of the boar that
+took you, vast as the act of taking itself, a sow-and-boar-and-neither thing of such
+enormous and patient appetite that the whole farm of hell, the belly and the works and the
+surface harvest, is simply its larder. It does not rise. It has no need. It only turns on you
+a regard as old and incurious as weather, and into the bone of its own armrest, half-grown
+over, is set the third fragment — the last third of the Sigil, kept here at the bottom like a
+splinter the whole body of hell has tried for an age to wall off.
+
+//Little harvest,// the lord says, in a voice you feel in the sulphur-crust under your feet.
+//You came all the way down. So few do. Take the cold mark if you like — it was never ours,
+it only itches — or stay, and be more than harvest. I am old. I could use an heir who knows
+the way to the surface, where the farm grows thickest.//
+
+<<if $sigil.includes("sigil_deep")>>
+The socket in the armrest is empty, the proud yellow crystal already creeping to close it.
+You have all three. The lord watches you hold them, and does not stop you, and that — you
+understand, backing away — is the most frightening thing it could possibly do.
+<<else>>
+<<link "Cut the third fragment from the lord's own throne">>
+  <<set $sigil.push("sigil_deep")>>
+  <<corrupt "armR" "pig" 5>>
+  <<goto "TheThroneWard">>
+<</link>>
+<<link "Take the other offer. Stay. Be the lord's heir.">><<goto "EndingHeir">><</link>>
+<</if>>
+
+<<if $sigil.includes("sigil_deep")>>
+<<if setup.hasSigil()>>
+Three. The Sigil is whole, and pulls toward the long way up and out — toward the front door
+of hell, the mouth, where a whole mark could make the teeth stand aside.
+
+<</if>>
+<</if>>
+<<link "Back out through the castle gate">><<goto "TheCastleGate">><</link>>
+
+
+/* ---------- REST ---------- */
+

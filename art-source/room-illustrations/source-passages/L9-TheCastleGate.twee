@@ -1,0 +1,31 @@
+:: TheCastleGate [hell]
+The way into the castle is a gate of standing fire — a curtain of burning sulphur drawn
+across the only breach in the yellow walls, blue-hearted and roaring, throwing a heat that
+crisps the hairs of your arm from a body's length back. To walk through it as you are is to
+burn. But the crust is treacherous everywhere here, thin in places over the vents' heat, and
+somewhere in the field there is a way the crust runs thick and safe right up under the fire,
+a cold bridge through the hot gate, if you know where the vents have laid it.
+
+<<if $crustBridge>>
+You found it at the vents — the cold seam, the thick crust-tongue that runs in under the
+flame where a vent's draught holds the fire up off the ground. You go in low and fast along
+it, through the roaring blue, into the castle, and come up the far side singed and whole.
+
+<<link "Into the castle, toward the throne">><<goto "TheThroneWard">><</link>>
+<<else>>
+You can't cross the fire safely without the crust-seam, and you haven't found it. Or you can
+simply walk through the standing flame and let it take its price of you — burn through and
+arrive in the castle cooked and lessened but *there*.
+
+<<set _tlbl to "Walk through the sulphur-fire (" + setup.tollTag("torso", "pig", 26) + ")">><<link _tlbl>>
+  <<corrupt "torso" "pig" 26>>
+  <<goto "TheThroneWard">>
+<</link>>
+<<link "Go find the crust-bridge among the vents">><<goto "TheNineVents">><</link>>
+<</if>>
+<<link "A great yellow hall, along the wall">><<goto "TheYellowHall">><</link>>
+<<link "Back to the field of vents">><<goto "TheVentField">><</link>>
+
+
+/* ---------- THE THRONE / FRAGMENT 3 / the lord's offer ---------- */
+

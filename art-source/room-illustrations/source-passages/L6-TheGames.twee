@@ -1,0 +1,50 @@
+:: TheGames [carnival]
+A row of games runs down one side of the midway, stall after lit stall, each one a barker
+and a counter and a feat — ring the bell, hook the duck, guess which cup the soul is under
+— and the whole row is a wall of noise and colour and invitation, the barkers' calls
+overlapping into one long pleading sales-roar, *try it, try it, only a coin, anyone can
+win.*
+
+Walk the row and the feats sort themselves into the kind you can already feel are crooked:
+the bell rigged too high, the ducks weighted, the cups quicker than any hand watching them.
+They are all rigged, of course — that is the honest part of the carnival, the part that
+plays fair about cheating. And hung overhead, swaying on their hooks above every stall, are
+the prizes: gaudy, worthless, plush nothings in colours that don't occur, dangling just out
+of reach.
+
+And the trap is not the rigging — you can see the rigging — the trap is that you //want//
+one. Some garish stuffed thing up there has caught your eye and will not let it go, and you
+stand at the counter knowing exactly how the game is cheated and find, with a small cold
+alarm, that you would still genuinely like to win it, that you are already reaching for a
+coin to lose.
+
+<<if setup.isDim()>>
+A tout starts in on you — the lucky-one patter, the steered eye, the whole warm rigged routine — and you
+watch his mouth make its shapes and do not follow where they are going, and he sees that you do not, and
+the pitch dies in him halfway. He looks you over, recalculating, and jerks a thumb down the row at the
+duck-pond and the ring-toss, the slow bright games they keep for children and the very drunk. //Those are
+more your speed, friend,// he says, not unkindly. //No shame in it.// There is a little shame in it. You
+are too far down, now, to be the one who collects it.
+<<elseif not $wheelToutHeard>>
+A barker between shows clocks you and starts talking like you're already partners — a tout, by the shine
+of him, working the row for the wheel turning at its end.
+<<linkreplace "Let the tout talk you toward the wheel">><<nobr>><<set $wheelToutHeard to true>>
+//You've the look of a lucky one — I can always tell.// He steers your eye to the great wheel at the
+row's end. //That wheel //pays,// friend, don't let the long faces fool you. I watched a man clear forty
+on a single spin not an hour past and walk out of here a prince. Go on — put a coin down while the
+luck's standing this close to you.// He does not mention the brake the barker's hand never leaves; he
+does not mention what the //other// kind of bet — the one where you've no coin and stake //yourself// —
+takes off a man when it loses. His own pockets, you notice, don't jingle. And he does not, himself, go
+and spin it.
+<</nobr>><</linkreplace>>
+<<else>>
+The tout's still working the row, still sure your luck's in, still steering every fresh face toward the
+wheel he never plays. His pockets are as empty as when you met him.
+<</if>>
+
+<<link "A wheel of fortune, spinning slow">><<goto "TheWheel">><</link>>
+<<link "A menagerie of caged attractions">><<goto "TheMenagerie">><</link>>
+<<link "Off at the row's edge, a man throwing bones into the gutter">><<goto "TheGutterBones">><</link>>
+<<link "Back to the midway">><<goto "TheMidway">><</link>>
+
+

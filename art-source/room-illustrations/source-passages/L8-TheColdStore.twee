@@ -1,0 +1,28 @@
+:: TheColdStore [hell]
+<<nobr>>
+The cold-store is a still, cool room stacked with set tallow in grey blocks, and among the blocks the
+oddments the line never got around to rendering — including a little coin, pocketed by some hand the
+works has long since used up.
+
+The cold here is the deepest you've felt in hell, and the quietest. The blocks are stacked
+to the roof in dim grey aisles, each one true-cornered and stamped, the breath of the boil
+finally gone out of the air so that for once you can hear your own movement — your feet, your
+heart, the small sounds of a thing still running. The oddments turned up between the stacks
+are the litter of a hundred such hands: a buckle, a button, a coin gone green at the edge,
+the indigestible bits the process passed over and nobody came back for, because the works
+only ever comes back for what pays.
+<</nobr>>
+
+<<if not $coldStoreLooted>>
+<<set $coldStoreLooted to true>>
+<<set _g to setup.gainCoins(random(14, 20))>>
+You work <<= _g>> cold coin<<if _g neq 1>>s<</if>> out from between the tallow blocks.
+<<else>>
+The store is stripped now; only the grey blocks remain.
+<</if>>
+
+<<link "Back along the catwalk">><<goto "TheForemansWalk">><</link>>
+
+
+/* ---------- LAYER-8 BAD END ---------- */
+

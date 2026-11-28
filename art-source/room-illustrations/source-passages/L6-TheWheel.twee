@@ -1,0 +1,71 @@
+:: TheWheel [carnival]
+/* NOTE (builder): mechanics are in setup.spinWheel / setup.WHEEL (sewer-demons.twee);
+   this prose is serviceable but PLACEHOLDER — owner intends to write the wheel-option
+   copy. Outcomes: jackpot (big coins), win, push, lose, nick (pig corruption), and the
+   curse / "asking for trouble" self-bet. Keep the kinds; rewrite the flavour freely. */
+A great wheel of fortune turns slow at the row's end, its rim painted in prizes and
+penalties, a barker's hand resting on the brake you are not supposed to notice.
+//Round you go,// it says, //small stake, big return, everyone's a winner who plays
+long enough.// It pays out just often enough to keep you turning it — that is the whole
+trick, and knowing the trick has never once been enough to stop anybody.
+
+<<if $wheelPlayed>>You know the wheel now, and the wheel knows you, and neither piece of
+knowing has ever helped a soul step back from the felt.<</if>>
+
+You have <span class="k-coins"><<= $coins>> coin<<if $coins neq 1>>s<</if>></span>.
+
+<<if $coins gte setup.WHEEL_STAKE>>
+<<linkreplace "Stake four coins and spin the wheel">>
+<<set $coins to $coins - setup.WHEEL_STAKE>><<set $wheelPlayed to true>>
+<<set _r to setup.spinWheel("coin")>>
+<<switch _r.kind>>
+<<case "jackpot">>The rim comes down on the painted sunburst at the very top — the prize
+nobody believes is real until it is — and the barker counts out <<= _r.coins>> coins onto
+the felt with a face that has gone, very slightly, sick.<<if _r.got lte 0>> You sweep them up and they curdle to rubbish in your fist — the curse on you eats the whole improbable win, and the barker's sick look eases into something like relief.<</if>> //Beginner's luck,// it manages.
+//Quit while you're ahead, eh?// You should. You already know you won't.
+<<case "win">>The wheel clicks down on a prize, and the barker pays <<= _r.coins>> coins
+with a showman's flourish and a look that says //come back.//<<if _r.got lte 0>> The coins rot to rubbish in your palm as you gather them; the curse leaves you the flourish and nothing else.<</if>> You won. That is how it starts.
+<<case "push">>The wheel clicks down on a blank and the barker rakes your stake off the
+felt without quite meeting your eye. //Ooh. Go again? Win it back?// You lost the bet, and
+nothing more — which is exactly how it keeps you spending the next one.
+<<case "lose">>The wheel clicks down on a penalty, and the barker takes its due — not just
+the coin it rakes off the felt, but the other thing, a small bright sliver of you palmed off
+the rim as smoothly as a card. Where its shadow crossed you, something under the skin shifts,
+and answers, and a little of you is the wheel's now.
+<<case "curse">>The wheel clicks down on a mark you have no word for, and the barker leans in
+quick and breathes something into your open mouth — a small wet syllable that settles under
+your tongue and //stays//. <<if _r.alreadyCursed>>It nestles in beside the one already there,
+and the two of them get comfortable.<<else>>//That one's on the house,// it grins. From now
+on, every so often, your mouth will not say the thing you meant to say.<</if>>
+<</switch>>
+<</linkreplace>>
+<<else>>
+//(You haven't the four coins the wheel asks to play it straight.)//
+<</if>>
+
+<<linkreplace "Put yourself on the wheel instead — the barker calls it 'asking for trouble'">>
+<<set $wheelPlayed to true>><<set _r to setup.spinWheel("trouble")>>
+<<switch _r.kind>>
+<<case "jackpot">>You stake the only thing you brought down here that's worth anything, and
+the wheel — against every law of a rigged thing — comes down on the sunburst. <<= _r.coins>>
+coins. The barker pays it like a man paying a ransom, fast and without joy, and the whole row
+goes quiet watching, because the house is not supposed to lose the big one and everyone saw it.<<if _r.got lte 0>> Then the coins curdle to rubbish in your hands in front of all of them, the curse taking back what the house lost, and the row lets out a low ugly laugh.<</if>>
+<<case "win">>The wheel throws you a bone — <<= _r.coins>> coins, a consolation that feels, for
+one bright second, like getting away with something. You did not get away with anything.<<if _r.got lte 0>> The coins prove it, going to rubbish in your fist before you've closed it.<</if>>
+<<case "lose">>The wheel takes a small bite — it never wanted your coin — just a little of you,
+palmed off the rim as smoothly as a card. Where its shadow crossed you, something under the skin
+answers, and goes over to the wheel's side of the felt.
+<<case "transform">>The wheel takes a deep bite, and it is not coin it takes. Where the rim's shadow
+falls across you the flesh answers it, eagerly, the way the whole carnival has been waiting for
+you to let it — and a real part of you goes over to the wheel's side of the felt for good.
+<<case "curse">>The wheel comes down on the sign with no name, and the barker breathes the small
+wet word into your mouth. <<if _r.alreadyCursed>>It settles in beside its twin.<<else>>From now
+on your mouth does not always say what you mean — and that, the barker's grin says, was always
+the real game.<</if>>
+<</switch>>
+<</linkreplace>>
+
+<<link "On, to a lost-and-found">><<goto "TheLostAndFound">><</link>>
+<<link "Back to the games">><<goto "TheGames">><</link>>
+
+

@@ -1,0 +1,128 @@
+:: TheCageAct [carnival]
+<<if $pressedReturn>>
+They march you up the menagerie row and a barker-overseer points you at an empty cage without a word
+of its usual patter — this isn't a sale, it's a shift. //One turn,// it conveys, with a jerk of the
+head. //Then you're nobody's problem but your own again.// No contract, no binding; just the work,
+and the deep's small cut of you for doing it.
+
+<<linkreplace "Do the turn they marched you here for">>
+<<set _ps to setup.doPressedShift()>>
+You climb in and give them their oddity — lurch, gibber, the whole sad show — and the part wears a
+little more <<= _ps.cls>> into you before the crowd thins and the overseer waves you off. Pressed
+work never pays a coin; it only takes its degree of you. Then they turn you loose.
+
+<<link "Back to it">><<set _to to $pressedReturn>><<set $pressedReturn to "">><<goto _to>><</link>>
+<</linkreplace>>
+<<else>>
+A barker — striped and enormous and warm as a bath — has clocked you for exactly what you are and
+steers you, all fellowship and easy confidence, toward an empty cage at the back of the menagerie
+row. //Here's the thing, friend,// it says. //Crowd loves an oddity, and you've got the look.//
+
+<<if $corruption gte 70>>
+It looks you over the way a butcher looks at a good carcass — frank, appreciative, unhurried.
+//Half a wonder already, you are,// it says, almost tender. //Wasted out there walking around like a
+paying customer. Get in where you belong. Give 'em a turn. Pocket the coin.//
+<<elseif $corruption gte 35>>
+//More than half-there, that look,// it says, taking you in. //The deep's well into you now — anyone
+can see it; you'll barely need the paint. Get in, give 'em a turn, pocket the coin.//
+<<else>>
+//Half-there already,// it says, //a smudge of the deep still on you, new as you are. Get in, give
+'em a turn, pocket the coin.//
+<</if>>
+
+//No tricks. Well —// it grins //— one trick. Looking the part. And I can help you with that.//
+
+<<if $workOwed and $workStation == "cage">>
+But there is no //talking you into// it tonight, and you both know it. You are signed to this
+cage; the binding brought you back here the moment the world put you down, the way it always
+will, and the barker is less a tempter now than an overseer with a warm voice. The menagerie
+row's gate will not open for you — you can feel the curse holding it, patient and absolute —
+until you have given them their turn. A shift is owed. The deep keeps its books.
+
+<<linkreplace "Climb in and work off the shift you owe">>
+<<set _s to setup.doShift()>><<set _pay to (setup.wearing("motley") ? random(6, 10) : random(3, 6))>><<set _got to setup.gainCoins(_pay)>>
+<<if $corruption gte 70>>
+You climb in and do not so much perform as //stand there//, and it is enough, because there is
+so little acting left to do — you ARE most of what they came to see. The crowd shudders happily
+and throws coin; the barker has stopped coaching you, because there is nothing left to coach.
+<<elseif $corruption gte 35>>
+You climb in and find you don't have to ham it the way you did the first time. The lurch comes on
+its own now; the gibber sits easier in your throat than your own voice has lately. The crowd loves
+it, and the line between working the part and being it gets harder to find than it was last shift.
+<<else>>
+You climb in and give them their oddity — you lurch and gibber and //play// the thing they came to
+see — and the crowd loves it and throws coin, and the part wears its groove a little deeper into you.
+<</if>>
+You came out <<if _got gt 0>><<= _got>> coin<<if _got neq 1>>s<</if>> richer<<else>>with a fistful of coin that curdles to rubbish before you can spend it<</if>>, and the debt, for this return, is
+paid; you feel the curse on the gate ease, and the row opens to you again — until the next time the
+world knocks you down and the binding reels you back in.
+<<if _s and _s.leather>>
+
+And there is this. You have put in your shifts now, and the deep keeps its books both ways: the
+barker fetches you a suit of tanned leathers from a hook in the back — //work gear//, it would say,
+if it said anything — and waves off your surprise. They are real armour, broken-in and yours.
+//(You've worked the cage <<= _s.shifts>> times — free leather armour issued.)//
+<</if>>
+
+<<link "Climb out of the cage, back to the stage">><<goto "TheStage">><</link>>
+<<link "Out to the big top">><<goto "TheBigTop">><</link>>
+<</linkreplace>>
+<<else>>
+<<if setup.wearing("motley")>>
+You are wearing the motley — the patched, parti-coloured fool's suit the barker fits its oddities
+in. It is warmer than it was, and harder to find the edge of.
+<<elseif setup.has("motley")>>
+<<linkreplace "Put the motley back on">>
+<<run setup.equip("motley")>>
+You pull the patched motley back on, and it settles against you like it never came off — because in
+the ways that matter, the barker would say, it didn't.
+<</linkreplace>>
+<<else>>
+<<linkreplace "Let the barker fit you for the part — take the motley">>
+<<corrupt "torso" "pig" 14>><<run setup.equip("motley")>>
+The barker dresses you with its own huge gentle hands — a motley off a hook, the patched
+parti-coloured suit they put on fools and fairground freaks, pieced from a hundred acts that wore it
+before you and still warm from the last — and it does not so much go //on// as go //in//, the cloth
+settling against you and then under you, and when the barker turns the cage's little mirror to you,
+you look — genuinely, convincingly — //odd//. //There he is,// it beams. //Now you'll pull a proper crowd.//
+<</linkreplace>>
+<</if>>
+
+A turn in the cage is always there for the taking. How much of a show you make of it — and how much
+of the part you let take root — is your own to decide; the crowd pays for what it's given, and it
+gives most for the costume.
+
+<<linkreplace "Give them a quick caper — a lurch, a gibber, enough to shake a coin loose">>
+<<set _seg to setup.SEGMENTS.random()>><<set _amt to random(2, 4)>><<corrupt _seg "pig" _amt>>
+<<set _pay to random(3, 5)>><<set _got to setup.gainCoins(_pay)>>
+You give them the cheap version — a lurch, a gibber, the bare minimum that reads as oddity — and a
+thin crowd throws a thin scatter of coin, <<if _got gt 0>><<= _got>> of it,<<else>>which rots to rubbish the moment you scoop it up,<</if>> and only a little of the part sets its
+hook. Barely working; barely worth it. //Barely// is the trap the place is built on.
+<</linkreplace>>
+
+<<if setup.wearing("motley")>>
+<<linkreplace "Work the crowd in the motley — really sell the oddity, pull a proper house">>
+<<set _seg to setup.SEGMENTS.random()>><<set _amt to random(6, 10)>><<corrupt _seg "pig" _amt>>
+<<set _pay to random(9, 14)>><<set _got to setup.gainCoins(_pay)>>
+<<if $corruption gte 60>>
+In the motley you barely perform at all — you simply //are// it, and the cage is only a frame around a
+thing the crowd already half-recognises. They press to the bars and shudder and rain coin<<if _got gt 0>>, <<= _got>>
+of it,<<else>> — but it curdles to rubbish in your hands,<</if>> and the barker has stopped coaching you between turns, because there is nothing left in you to
+coach. The costume is warmer every time, and harder to find the edge of, and one of these turns there
+will be no edge left to find.
+<<else>>
+You work it properly this time, the way the costume lets you — the full lurching gibbering show, the
+crowd pressed to the bars and loving it, coin coming down like weather. <<if _got gt 0>>You pocket <<= _got>>, the
+easiest money in hell,<<else>>You pocket what comes down, but it curdles to rubbish before you can spend it,<</if>> and the part wears its groove that much deeper for the selling of it; the
+motley goes a little further in, glad, as ever, of the room.
+<</if>>
+<</linkreplace>>
+<<else>>
+Without the motley the crowd only ever gets the cheap version — a proper house wants the costume on
+you, and the costume, you are beginning to grasp, wants rather more of you than the cloth.
+<</if>>
+
+<<link "Climb out of the cage, back to the stage">><<goto "TheStage">><</link>>
+<<link "Out to the big top">><<goto "TheBigTop">><</link>>
+<</if>>
+<</if>>

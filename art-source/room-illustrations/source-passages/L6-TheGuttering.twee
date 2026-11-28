@@ -1,0 +1,50 @@
+:: TheGuttering [carnival]
+<<roomart "guttering">>
+Past the still the passage does not end so much as //thin//. The cooked-off vapour from the vats and the
+swept-up smoke of the fair and something colder that rises straight off the muck all come here to pool,
+because air has its low places same as water, and this is one. It hangs waist-deep and slow, and here and
+there a pale light moves in it — not a fire, nothing so warm; a cold marsh-glow, the kind that sits over a
+bog or a fresh grave, that drifts off when you look at it and is somewhere else when you look back.
+
+You have been thinking of the smoke as //weather//. It is not weather. Where it pools thickest it has
+gathered itself up on end, and it is standing, and it is shaped — near enough a person, held in an outline
+out of habit, coming apart a little at every edge and drawing itself back. It notices you. When it speaks it
+speaks with more than one voice, none of them quite in time, and what it says is //we//.
+
+<<if $gutteringCleared>>
+The shape you scattered has not reformed — not here, not yet — but the haze it was has not gone anywhere
+either; it hangs where it always hangs, waiting for enough of itself. A pale wisp or two still drift the low
+air, incurious now. You can breathe it, if the glow is what you have come to want. Nothing here will stop
+you.
+
+<<if setup.craving() is "smoke">>
+<<linkreplace "Draw a long pull of the pooled glow">><<nobr>>
+<<set _r to setup.drawSmoke()>>
+You breathe it deep, here at the source, and the ache eases and the fear eases and a little more of you goes
+out with the exhale to hang in the room with the rest, and does not come back, and you do not mind, which is
+how you know it is working.
+//(+<<= _r.heal>> vigor; <<= _r.total>> of you diffused thin across <<= _r.n>> parts — no limb turns, you just go vaguer)//
+<</nobr>><</linkreplace>>
+<</if>>
+
+<<link "Back to the still">><<goto "TheStill">><</link>>
+<<else>>
+<<linkreplace "Draw a pull of the glow it offers — colleague to colleague">><<nobr>>
+<<set _r to setup.drawSmoke()>>
+It is not all threat. It moves the pale light toward you the way the barkers pass their smoke, //share-and-share//,
+and you take it because it would be rude not to, and the ache eases, and the part of you that was afraid eases,
+and thins, and joins the rest of it hanging in the air. //We//, it says, pleased, as if you have agreed to
+something.
+//(+<<= _r.heal>> vigor; <<= _r.total>> of you spread thin across <<= _r.n>> parts)//
+<</nobr>><</linkreplace>>
+
+The shape waits, patient as weather, for you to stop being one thing. You can put it off — scatter it, and buy
+yourself the walk back up the stair still singular — or you can turn and go while you are still the one turning.
+
+<<link "Scatter it — swing through the shape before it draws you in">>
+<<run setup.startFight(["shadowperson", "smokewisp", "smokewisp"], "TheGutteringCleared")>>
+<<goto "Combat">>
+<</link>>
+<<link "Back to the still while you are still the one deciding">><<goto "TheStill">><</link>>
+<</if>>
+

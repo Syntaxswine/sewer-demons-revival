@@ -1,0 +1,104 @@
+:: TheGutterBones [carnival]
+/* NOTE (builder): mechanics are setup.castBones / setup.BONES_TABLE (sewer-demons.twee).
+   The chalked board below IS the published table — keep its numbers in sync with BONES_TABLE
+   and the coin line with setup.BONES_PRICE (10). INT moves via $statMods; the witless floor
+   is setup.WITLESS_INT (3). owner spec 2026-06-27. */
+<<if $bonesThrown is 0>>
+At the very edge of the row, past the last stall's light, a man is crouched over the
+gutter-grate where all the carnival's runoff goes down. Not a stall. No canvas, no prizes,
+no patter — just him, and a chalked square of kerb, and a cup of bones he tips and tips into
+the muck.
+
+The bones are old and yellow and have too many sides — knuckles off something that had
+knuckles to spare. On the kerb beside them a price is chalked up plain as a butcher's board:
+what each face takes, what each face gives. He does not look up at you. He does not call you
+lucky. That is the new thing here, the thing the wheel's barker never managed — there is no
+pitch, because the bones do not need one. The odds are posted. Read them and crouch down, or
+don't.
+
+And you read them, and understand them completely, and feel the same small cold pull you felt
+under the dangling prizes — because the bones are honest about being a robbery, and being
+robbed in the open is somehow worse, and because what they want is not in your pocket. They
+want the thing that did the reading. Somewhere a careful part of you is already working the
+sum. A louder part has crouched down without asking it.
+<<else>>
+You stay crouched at the kerb. The bone-man waits, patient as the grate.
+
+<<if setup.isDim()>>
+He looks at you now. He did not before — there was nothing in it for him then — but he looks at you now the way a man looks at a thing he has already won: mildly, briefly, without much interest, and goes back to tipping his cup.
+<</if>>
+
+<<if $bonesLast>>
+<<if $bonesLast.coins gt 0>>
+The bones come up on the eight. The bone-man counts ten coins out of his cup into your hand —
+the first time he's looked at you — and something almost like a smile crosses him, and is gone.
+<<if $bonesLast.got gt 0>>You won. You can feel, already, how much you would like to win again.<<else>>Then the coins curdle to rubbish in your palm — the curse on you eats them where you stand — and the bone-man's almost-smile widens, because a win you cannot keep is the best kind, for him.<</if>>
+<<elseif $bonesLast.dint is -3>>
+The bones come up on the one. The bone-man chalks a long mark on the kerb and three things go
+out of you at once — you feel them go, like names you'll never get back — and the gutter takes
+them down with the rest of the runoff. The world is, very slightly, simpler than it was. You do
+not entirely notice. That is how you know it worked.
+<<elseif $bonesLast.dint is -1>>
+The bones come up low. The bone-man chalks a short mark, and a single small thing slides out of
+you and down the grate — a word, a way you had of seeing — gone so quietly you have to take its
+absence on faith. He tips the cup again. He has all night.
+<<elseif $bonesLast.dint is 1>>
+The bones come up kind. Something settles back into you, cool and clarifying, a little of
+yourself returned — and having it back feels so good, so much like winning, that you have
+already forgotten it was yours to begin with. Go again. You'll be ahead in no time.
+<<elseif $bonesLast.dint is 3>>
+The bones come up on the twelve. Three bright pieces of mind drop back into you at once and for
+a moment you are sharper than you have been since they took you — sharp enough to see exactly
+what this is, and sharp enough, therefore, to feel precisely how badly you want to throw again.
+<<else>>
+The bones come up in the middle. The bone-man chalks nothing, takes nothing, gives nothing,
+tips the cup again. The gutter's patience is the whole machine: it does not need to win this
+throw. It only needs you crouched here for the next one.
+<</if>>
+<</if>>
+<</if>>
+
+Chalked on the wet kerb, in a hand that has written it many times:
+//one// — the bones take three of your wits.
+//two to five// — they take one.
+//six, seven// — they let you be.
+//eight// — ten coins, and the bone-man almost smiles.
+//nine to eleven// — they give one back.
+//twelve// — they give three.
+
+<<if not $bonesAppraised>>
+<<linkreplace "Stop, and do the arithmetic before you throw">><<nobr>><<set $bonesAppraised to true>>
+<<if setup.statCheck("int", 11)>>
+You make yourself stand and count it properly. The taking-faces outnumber the giving-faces by
+one — four that cost you against three that pay you back — so over enough throws the gutter
+wins your mind a sliver at a time, slow and sure, and the lone coin-face is only bait to keep
+you crouched while it does. Ten coins a wit, and the gutter always collects. You could walk now,
+clear-eyed — and that clear-eyedness is the most expensive thing you still own down here.
+<<else>>
+You try to hold the faces in your head and they slide. There's a coin on the eight — you keep
+landing on that, the coin — and the rest is just marks in chalk, and the marks say
+give-and-take, give-and-take, and it looks, the more you stare, like a game a careful man could
+come out of ahead. It looks like that. It is not like that.
+<</if>>
+<</nobr>><</linkreplace>>
+<</if>>
+
+Your wits stand at <<= $scores.int>>.
+<<if $scores.int lt setup.WITLESS_INT>>
+You are at the bottom of yourself now. The bones cannot take three wits you no longer have — so
+the next time they come up asking for three, they will reach past the wits that aren't there and
+take the rest of you instead. You can throw, if you like. You can always throw. The gutter is
+patient either way.
+<<elseif $scores.int lte (setup.WITLESS_INT + 3)>>
+There is not much of you left to throw. You can feel how little — a thinness behind the eyes, a
+word you reached for just now and didn't find. A few more bad casts and there will be nothing
+left here the bones can be paid in but you.
+<</if>>
+
+<<link "Crouch down and throw the bones">>
+<<set $bonesLast to setup.castBones()>>
+<<if $bonesLast.witless>><<goto "EndingWitless">><<else>><<goto "TheGutterBones">><</if>>
+<</link>>
+<<link "Stand up, keep what wits you have, and go back to the games">><<goto "TheGames">><</link>>
+
+

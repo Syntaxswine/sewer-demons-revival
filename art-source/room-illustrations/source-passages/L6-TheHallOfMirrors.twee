@@ -1,0 +1,56 @@
+:: TheHallOfMirrors [carnival]
+A hall of mirrors stands at the end of the attractions, and you go in because everyone
+goes in, and the door swings shut on the carnival behind you and there is only glass: walls
+of it, corridors of it, a cold silver maze that throws your own dim shape back at you from
+every angle at once and gives you no way to tell which dark gap is a turn and which is just
+another version of you, waiting.
+
+You work deeper in with your hands out, and the glass does to you what carnival glass does
+— makes you tall, makes you small, makes you wide and warped and wrong, a hundred ruined
+yous sliding along beside you as you go. It is the oldest trick in any fair and you know it
+for one, and still the multiplying does its slow work on the nerves: somewhere in here is
+the way out, and somewhere in here are only more of you, and you are losing track of which
+reflection is the real you doing the walking.
+
+<<if setup.isDim()>>
+And then you find the one that has stopped copying. It holds still when you move; it smiles when
+you don't; it beckons, and pours warmth at you through the silver, and mouths something slow and
+coaxing — an offer, shaped careful and tempting against the glass. You watch it make the offer
+and you do not understand the offer. There is no thread in you for it to pull on; the bargain
+needs a mind to land in and finds the house empty. The smile curdles. It mouths the thing again,
+slower, as though slowness were the trouble, and you scratch yourself and look at the ceiling,
+and at last it gives you up in plain disgust — flicks something small and bright out through the
+silver at you, the way you'd toss a coin to be rid of a beggar, and turns its back to wait for a
+sharper mark.
+<<set _flick to 5 + random(0, 4)>><<set _got to setup.gainCoins(_flick)>>
+You gather what it flicked off the cold floor<<if _got gt 0>> — <<= _got>> coins<<else>>, though the coins curdle to rubbish in your fist<</if>>, and blunder on out, no lighter than you
+came in — which, in this hall, where everyone leaves a little of themselves grinning in the
+glass, is the same as walking out a winner.
+
+<<link "Out the far door, none the wiser, none the lighter">>
+  <<goto "ThePuppetShow">>
+<</link>>
+<<else>>
+And then you find the one that has stopped copying. It holds still when you move. It smiles
+when you don't. It is, you realize, the version of you the Shambles would prefer — relaxed,
+unhurried, *staying* — and it beckons from the glass with enormous warmth, offering to swap,
+to let you be the easy reflected one for a while and it the tired one doing the walking.
+
+<<linkreplace "Press your hand to the glass. Trade places, just for a rest.">>
+<<corrupt "head" "pig" 24>>
+You press your palm to the cold glass and the reflection presses back, and something
+passes through the silver the wrong way — and you keep your side of the mirror, you keep
+walking, you keep being the tired one, but lighter now by exactly the weight the
+reflection took, a portion of you left grinning in the glass for the next mark to meet,
+wearing your face, having your rest.
+<</linkreplace>>
+
+<<link "Find the way out of the mirrors">>
+  <<soothe 4>>
+  <<goto "ThePuppetShow">>
+<</link>>
+<</if>>
+
+
+/* ---------- COMBAT ---------- */
+

@@ -1,0 +1,34 @@
+:: TheCourt [hell]
+The court of the pigs is a wallowing hall of the lord's get — boars and sows of the first
+rank, the overseers of the harvest, lounging in the brimstone heat the way courtiers lounge,
+sprawled across crust-couches of yellow stone in a fug of pork and sulphur thick enough to
+chew.
+
+These are not the working pigs of the floors above. The change has run further in them, the
+boar-shape gone fat and lordly and unhurried, tusks scrolled and yellowed with age, small eyes
+set in folds of brimstone-glazed fat that follow you across the hall without the bodies
+bothering to move. They have nowhere to be and nothing to do but oversee, and overseeing, just
+now, means watching the thing that walked in. They take an interest in you that the working
+pigs above never did, because down here you are not staff and not error but *trespass*, a
+harvest-thing walking the throne-ward as if it had business there.
+
+The interest sharpens. A stillness goes through the wallow, the lazy courtier-sprawl tightening
+into something that has decided. One of the great boars heaves up to deal with the insult of you.
+
+<<if $courtCleared>>
+The boar you put down lies where the court drew back from it, and the rest watch you with a
+wary, recalculating stillness — a harvest-thing that kills a courtier is a new sum they do
+not have a column for. The way on, deeper into the castle, is open.
+
+<<link "On, toward the yellow hall">><<goto "TheYellowHall">><</link>>
+<<link "Back toward the tribute-heap">><<goto "TheTribute">><</link>>
+<<else>>
+<<scentof "pigdemon">>
+<<link "Meet the court boar — settle it the way you settled the sty">>
+  <<run setup.startFight("pigdemon", "TheCourtCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Withdraw from the court, while it merely watches">><<goto "TheTribute">><</link>>
+<</if>>
+
+

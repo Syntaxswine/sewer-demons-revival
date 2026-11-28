@@ -1,0 +1,39 @@
+:: TheGreaseTrap [hell]
+A grease-trap, where the Works catch what even hell won't waste — a sunken stone tank
+choked with the cooled and congealed unrenderable, the scum and the float, a grey-white
+geology of the parts the process couldn't drive an oil out of.
+
+You crouch at the rim and the geology resolves. It is bones, mostly, but not only — there
+are buttons in it, and teeth, and the small hard insoluble objects a life accretes and a
+rendering cannot melt, all of it set into the congealed grease like flies in amber, sorted
+by nothing, simply settled where it stopped being worth the cost of recovering. The surface
+does not move. Nothing tends this place. It is the one corner of the Works where the patient
+machinery has admitted defeat and walked away, and the quiet of that admission sits on the
+cold trap like a lid.
+
+The trap is the Works' honest confession: that for all the talk of refining, of product,
+of nothing wasted, there is always a remainder, always a part that won't reduce, and that
+the part that won't reduce is the part that was a person, and that hell throws it in a trap
+and forgets it.
+
+<<if not $remainderKnown>>
+In the grey-white geology of the float, one shape is still a person — the part of someone the process
+could not drive an oil out of, settled here and forgotten, and still, faintly, able to speak.
+<<linkreplace "Find the shape in the float that is still a person">><<nobr>><<set $remainderKnown to true>>
+//There's always a remainder,// it says, from the cold scum. //That's the thing they don't put on the
+brochure. They'll render you down — tallow, candle, soap, the lot — and there's always a part that won't
+//go,// that won't reduce, that stays itself in the trap when all the rest's been sold. And do you know
+what that part //is?// It's the part that was a //person.// The unrenderable bit. The bit that was
+//you.//// A long, thinning pause. //That's why the mark in the master vat never boiled down either, they
+say. Same kind of thing as me. Older than rendering. Can't be taken in.// Quieter still. //Remember me.
+That's all. Just — remember there was a me.//
+<</nobr>><<corrupt "head" "filth" 3>><</linkreplace>>
+<<else>>
+The shape in the float is a little more reduced than last time, its voice thinner, and it asks nothing of
+you now but the thing it asked before: that there was, once, a me, and that you remember it.
+<</if>>
+
+<<link "Toward the runoff sluice">><<goto "TheRunoff">><</link>>
+<<link "Back to the soap-vat">><<goto "TheSoapVat">><</link>>
+
+

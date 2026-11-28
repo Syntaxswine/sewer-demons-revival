@@ -1,0 +1,30 @@
+:: TheTallyBoy [hell]
+A vendor at the very end of the row leans toward you, in no hurry to cut — a slow patient thing built
+from the overstock, missing pieces it keeps replacing from its own wares, and running a sideline the
+others don't: it trades in what it overhears, across the long economy of taking people apart.
+
+Close up, you can see how it's made. It is more seam than self — a torso off one
+donor, an arm off another, a jaw it must have liked the look of and fitted on crooked,
+and ears it has too many of, ranked up the side of its head like a thing that wanted to
+hear everything that ever got said over a cutting-table. That is the sideline. It stands
+here at the quiet end of the row where the talk drifts to, and it keeps every word the
+way the other vendors keep the parts, and it will spend a little of the hoard on you if
+you let it.
+
+<<if not $meatRowTipped>>
+<<linkreplace "Stand by the vendor and let it talk">><<nobr>><<set $meatRowTipped to true>><<corrupt "head" "pig" 1>>
+//You'll be going down, sooner or later. They all do.// It weighs you with its eyes, idly, the way
+you'd weigh a cut. //Word among the stalls is there's a fire at the very bottom — a tree that burns and
+burns and is never the less for it, and the flame off it goes through //anything.// Clog, gate, the fat
+that seals the high pipes, the lot. If a body wanted //out// badly enough to go all the way //down//
+first.// It leans closer, almost fond. //I do like a face like yours. Already thinking which shelf I'd
+put each part of you on. The eyes go quick. Eyes always go quick.//
+<</nobr>><</linkreplace>>
+<<else>>
+The vendor has gone back to restocking itself from its own wares, and has nothing new for you — only
+that idle, sorting look, still deciding which shelf your eyes would go on.
+<</if>>
+
+<<link "Back along the meat-row">><<goto "TheMeatRow">><</link>>
+
+

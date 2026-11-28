@@ -1,0 +1,30 @@
+:: TheBurningTree [hell]
+Out past the vents, alone on a shelf of bare yellow crust, there is a tree.
+
+It should not be here — nothing grows in the Deep, nothing green has ever grown anywhere in
+hell — and it is not green: it is black, and bare, and burning, every branch and twig of it
+sheathed in a steady sulphur-blue flame that does not flicker and does not spread and does not,
+you understand as you stand and watch, *consume*. The tree does not blacken further. The fire
+does not gutter. It has been burning, exactly this way, since before the castle, and it will be
+burning when the castle is dust — a fire that lasts, which is the one thing the bottom of hell
+has that the long climb back up could ever want.
+
+<<if setup.has("brand")>>
+You have already taken your branch. It burns in your fist, steady and weightless and cold to
+hold, and lights your way without warming it.
+<<else>>
+<<linkreplace "Break off a branch">>
+<<acquire "brand">>
+You set your hand to the lowest limb and it comes away easy, with a sound like a held breath
+let go, and the break does not gutter — the branch burns on in your fist exactly as it burned
+on the tree, steady sulphur-blue, weightless, cold to hold and hot enough, you suspect, to melt
+through anything that ever clogged a drain. The tree seals the wound with a creak and burns on,
+undiminished, the way it has, you somehow know, for every soul that ever needed a fire to climb by.
+<</linkreplace>>
+<</if>>
+
+<<link "Back to the field of vents">><<goto "TheVentField">><</link>>
+
+
+/* ---------- GATE (guards the throne / fragment 3) ---------- */
+

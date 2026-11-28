@@ -1,0 +1,45 @@
+:: TheFumeCut [hell]
+<<nobr>>
+Between two of the roaring vents a cut runs low across the crust, a trough scoured where the two
+breaths cross and scour, and the air down in it shimmers and warps like the air over a hot road.
+Past it, on the far side, something glitters.
+
+It resolves as you study it: a tribute-niche, a pocket in the crust where sulphur has grown a
+yellow rind over offerings the pig-things left their lord — coin and worse, never collected,
+glinting through the rind in the up-glow, cold and untouched a body's-length and one bad breath
+away. There are two ways to it, and you can see them both from here. The high way around is a
+cold-crust ledge, safe from the fumes; but a pig-demon lounges on it, picking its tusks, and the
+only way past it is past it. The low way is the cut itself — straight through where the two vents
+breathe across each other, a wall of shimmering chemical air you could walk if you didn't mind
+what one lungful of it does.
+<</nobr>>
+
+<<if $ventCacheLooted>>
+You've taken the niche already; the pig-demon has wandered off, the fume-cut breathes on, empty.
+<<link "Across to the tribute-niche">><<goto "TheVentCache">><</link>>
+<<else>>
+//The price of each way is plain from here: the pig-demon wants a real fight, or ''24 coins'' to let you by; and the fume-cut would burn ''about 18 pig'' of bad air into your head<<if setup.has("gasmask")>> — but the hood takes that for you<</if>>.//
+
+<<scentof "pigdemon">>
+<<link "The guarded way — put the pig-demon down and take the high ledge">>
+  <<run setup.startFight("pigdemon", "TheVentCache")>><<goto "Combat">>
+<</link>>
+<<if $coins gte 24>>
+<<link "The guarded way — buy the pig-demon's leave (24 coins), cross high and clean">>
+  <<set $coins to $coins - 24>><<goto "TheVentCache">>
+<</link>>
+<<else>>(The pig-demon will move for 24 coins; you are short.)<</if>>
+<<if setup.has("gasmask")>>
+<<link "The discreet way — walk the fume-cut (the hood takes the bad air)">>
+  <<goto "TheVentCache">>
+<</link>>
+<<else>>
+<<set _tlbl to "The discreet way — walk the fume-cut bare-faced (" + setup.tollTag("head", "pig", 18) + ")">><<link _tlbl>>
+  <<corrupt "head" "pig" 18>>
+  <<goto "TheVentCache">>
+<</link>>
+<</if>>
+<</if>>
+<<link "Back to the field of vents">><<goto "TheVentField">><</link>>
+
+

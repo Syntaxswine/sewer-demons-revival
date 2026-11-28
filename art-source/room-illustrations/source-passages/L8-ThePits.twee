@@ -1,0 +1,36 @@
+:: ThePits [hell]
+Below the line the floor opens on the pits — where the intake that isn't ready for the
+line is held, a sunken holding-pen of the raw and the unwilling, and where one of the
+Gorgers has come down to cull the pen of anything that's stopped being worth the trouble of
+processing.
+
+The grating you stand on is the lid of it. Through the squares of iron the pen seethes
+faintly in the dark below, a slow pale shifting of the held and the waiting, packed the way
+livestock pack against a wall — not fighting, past fighting, only pressing instinctively away
+from the low end where the culling happens. There is a smell up through the grate of the raw
+material before the heat gets to it, which is worse, somehow, than the rendered: the smell of
+the thing still entire, still a thing, an hour or a day from the line.
+
+It is up to its elbows in the work when your weight on the grating turns its great pale head,
+and it considers you, and decides — the way they all decide — that a thing walking loose on
+the killing-floor is either staff or an error, and that it is, on balance, easier to render
+an error than to check. Below it a grafted works the pen-floor, sorting the cull into piles
+with more hands than the job needs — the pits keep an assembler the way the line keeps a
+knife — and at the gorger's grunt it stops sorting and starts climbing.
+
+<<if $pitGorgerCleared>>
+The Gorger you put down lies among the intake it was culling, indistinguishable now, raw
+material at last, its grafted sorter gone back to parts beside it. The pits are quiet. Whatever was held here that could climb has climbed;
+what's left does not look up.
+
+<<link "Back up to the line">><<goto "TheLine">><</link>>
+<<else>>
+<<scentof `["gorger","grafted"]`>>
+<<link "Put the Gorger down before it sorts you">>
+  <<run setup.startFight(["gorger", "grafted"], "ThePitsCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Back up to the line, off the grating">><<goto "TheLine">><</link>>
+<</if>>
+
+

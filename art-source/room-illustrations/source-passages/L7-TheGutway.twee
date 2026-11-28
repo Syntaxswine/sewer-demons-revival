@@ -1,0 +1,41 @@
+:: TheGutway [hell]
+The gutway is the belly's main drag, and it is exactly what it sounds like: a great
+ribbed intestinal tube of a street, peristaltic, the walls slick and rhythmically
+working, moving you gently along whether you walk or not the way a gut moves what's in
+it.
+
+There is a traffic, and you join it without deciding to. Other things move the
+gutway — hunched shapes, hauling shapes, a sow-thing going broad and slow down the
+middle — and none of them walk, exactly; they let the wall's slow squeeze pass them
+along and only steer, and you find your own feet have learned the trick already, planting
+to ride the contraction and not fight it. It is restful. That is the horror of it: how
+quickly the body agrees to be moved. The heads in the lining watch you learn it with the
+mild incuriosity of the long-digested, fixtures who rode this same current down once and
+stopped where they were set.
+
+The floor is soft. You try not to think about where a gut's traffic is, in the end,
+always going.
+
+<<if not $lampTalked>>
+One of the heads grown into the lining — a streetlamp-head, watching the traffic — tracks you as you
+pass, works its jaw, and turns out to have something to say to a thing still walking.
+<<linkreplace "One of the streetlamp-heads in the lining tracks you — let it speak">><<nobr>><<set $lampTalked to true>>
+//Don't gawp, you'll hold up the line.// It works its jaw, unbothered. //I'm a fixture. Streetlamp. I
+watch the traffic past and I don't ask where it's headed — I already know, and so do you, and there's
+no overtime in saying it aloud. You'll stop smelling it first; that's how it starts. One shift the
+reek's the whole world, the next it's just the air — and that's not the air changed, son. That's you
+grown //in.// I never felt the wall come up round me. I was busy. There's always something wants
+minding, down a gut.//
+<</nobr>><<corrupt "head" "filth" 2>><</linkreplace>>
+<<else>>
+The head has gone back to watching the traffic and will not be drawn; it said its piece about the
+shift, and a fixture does not repeat itself.
+<</if>>
+
+<<link "A sty, where the pig-things breed">><<goto "TheSty">><</link>>
+<<link "A loom of living bone">><<goto "TheBoneLoom">><</link>>
+<<link "A passage lined with waving villi">><<goto "TheVilli">><</link>>
+<<link "A swollen, throbbing chamber — an abscess">><<goto "TheAbscess">><</link>>
+<<link "Back to the cloaca">><<goto "TheCloaca">><</link>>
+
+

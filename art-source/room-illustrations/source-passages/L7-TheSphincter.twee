@@ -1,0 +1,42 @@
+:: TheSphincter [hell]
+The passage to the belly's heart is shut by a sphincter — a ring of dense pale
+muscle clenched tight as a fist across the way, weeping a clear slime, flexing
+minutely as if dreaming. Through the pinhole at its centre comes a deeper red light
+and the sense of something held in the middle of all this flesh that the flesh has
+grown around to protect. The fragment is in there. You can feel it the way you feel
+a tooth that is about to ache.
+
+<<if $sphincterOpened and not $sphincterWord>>
+The sphincter hangs slack and gaping now, worked loose from the muscle side — you came
+up through it once from below, from the red Works under the heart, and a one-way muscle
+once made to give does not easily learn to clench again. The clean wet road into the
+heart stands open, and stays open.
+
+<<link "Through, into the belly's heart">><<goto "TheNavel">><</link>>
+<<elseif $sphincterWord>>
+You have the privy-shrine's word now — the low wet syllable the belly uses to make
+a body open willingly — and you say it, and the sphincter hears it, and shudders, and
+//dilates//, slow and total and obscene, opening you a clean wet road into the heart it
+was keeping.
+
+<<link "Through, into the belly's heart">><<goto "TheNavel">><</link>>
+<<else>>
+It will not open for asking, and you do not have the word. You can force it — drive
+through the clenched muscle by main strength while it grips and works against you,
+and pay for the passage in skin and in something less replaceable — or go and learn
+the way to make it open on its own. (A sphincter only fights what comes //in//; force it
+this once and it will not close behind you.)
+
+<<set _tlbl to "Force through the clenched muscle (" + setup.tollTag("torso", "filth", 22) + ")">><<link _tlbl>>
+  <<corrupt "torso" "filth" 22>>
+  <<set $sphincterOpened to true>>
+  <<goto "TheNavel">>
+<</link>>
+<<link "Go and find the word that opens it">><<goto "ThePrivyShrine">><</link>>
+<</if>>
+<<link "Back to the privy-shrine">><<goto "ThePrivyShrine">><</link>>
+<<link "A chute drops out of the floor here, down into a red industrial roar">><<goto "TheChute">><</link>>
+
+
+/* ---------- THE SIGIL-FRAGMENT ---------- */
+

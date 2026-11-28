@@ -1,0 +1,42 @@
+:: TheSolfatara [hell]
+A solfatara — a field where the ground itself fumes, ten thousand small mouths exhaling
+sulphur, the crust between them painted in the impossible mineral colours the chemistry
+throws: canary and ochre and a poisoned green and the white of pure sublimate, a garden of
+brimstone laid out as far as the haze allows, beautiful and lethal and absolutely silent
+under the distant roar of the great vents.
+
+Picking through it, you learn to read the ground by colour. The canary is fresh sublimate, the
+ochre is older and crustier, the poisoned green marks where a copper sweat has bled up through,
+the chalk-white is the pure stuff laid down thickest — and each one fumes its own faint reek,
+so that crossing the field is crossing through bands of differently-flavoured poison, the nose
+sorting them out long after it should have given up and gone numb. Nothing grows here. Everything
+is mineral. The only motion is the slow exhalation of the ten thousand mouths, and the only thing
+that moves on purpose is you.
+
+It is the chemical bottom the poisoned top of the whole descent was always draining toward, and
+standing in it you feel the circle close: the foam on the storm-drains and the burning here are
+the same substance, the same wrong, met at last at both ends.
+
+<<if not $colourmanTalked>>
+A man kneels in the colours, working them with his hands — grinding, sorting, the way a tradesman works
+a material he knows in his bones — and looks up, unbothered, glad of someone to talk shop to in a place
+where nothing grows and no one stays to chat.
+<<linkreplace "Ask the man on his knees in the colours what he's at">><<nobr>><<set $colourmanTalked to true>>
+//Orpiment, this one — king's-yellow, we called it; ground it for the gilders.// He rubs a thumb across
+the crust, fond. //Lovely colour. Killed three of us I could name, and it never once //looked// like it
+would. Realgar there, the red. The green's a copper thing. Forty year I ground the lot, bare-handed,
+because the mask fogged and the foreman paid by the batch.// He shrugs. //You'll have stopped smelling
+the brimstone by now. No? You will. That's the trade — first the colour gets in your nose, then it
+//is// your nose, and the day you can't smell the poison is the day the poison can't tell you from
+itself. I work better since. Hands don't shake, when there's nothing left in you to be afraid of.//
+<</nobr>><<corrupt "head" "pig" 2>><</linkreplace>>
+<<else>>
+He's back at the colours and won't be drawn off them; he said his piece about the yellow, and there's a
+whole floor of it wants minding.
+<</if>>
+
+<<link "Toward pools of standing vitriol">><<goto "TheVitriol">><</link>>
+<<link "Across a stretch of canary crust">><<goto "TheCanaryCrust">><</link>>
+<<link "Back to the field of vents">><<goto "TheVentField">><</link>>
+
+

@@ -1,0 +1,48 @@
+:: TheGapCrossing [hell]
+<<set $gapDest to "TheVilli">>
+<<set _origin to "TheVilli">>
+<<nobr>>
+The gut-wall has torn clean through here, a ragged gap dropping away into red dark, and the only ways
+across are two. High up, a bridge of fused bone arches the span — and from the far end of it comes a
+wet, many-jointed shifting, the warden-things the belly keeps to mind its crossings, and they have
+heard you come. Low down, where the gap all but pinches shut, a crevice runs wall-to-wall through the
+belly's slow seepage, and the reek that breathes up out of it is everything the gut could never
+finish: thick and old and patient, and it would be into every seam of you before you were halfway.
+<</nobr>>
+
+<<if not $hollowLooted>>
+<<linkreplace "(Pick the soft coin from a gland at the torn lip)">>
+<<set $hollowLooted to true>><<set _g to setup.gainCoins(random(12, 18))>>
+You glean <<= _g>> soft-edged coin<<if _g neq 1>>s<</if>> from the lip — stores the gut swallowed whole and never rendered down.
+<</linkreplace>>
+<</if>>
+
+''The high way — the bone-bridge.'' You can hear the creatures up ahead.
+<<if $gapCleared>>
+The wardens you broke lie scattered the length of the span; the bridge is yours now, and quiet.
+<<link "Cross the bone-bridge and back along the villi">><<goto $gapDest>><</link>>
+<<else>>
+//They'll have a fight, or a toll — ''18 coins'' to be let over.//
+<<scentof "grafted">>
+<<link "Break the wardens and take the bridge">>
+  <<run setup.startFight("grafted", "TheGapCleared")>><<goto "Combat">>
+<</link>>
+<<if $coins gte 18>>
+<<link "Toss them ''18 coins'' and cross unbothered">>
+  <<set $coins to $coins - 18>><<goto $gapDest>>
+<</link>>
+<<else>>(They rattle a cup: 18 coins to cross. You are short.)<</if>>
+<</if>>
+
+''The low way — the crevice.'' Filthy, choked with seepage; it would corrupt you to take it.
+<<if setup.has("rope")>>
+<<link "Swing the clean gap on your rope (the filth stays below you)">><<goto $gapDest>><</link>>
+<<else>>
+<<set _tlbl to "Squeeze the filth-choked crevice (" + setup.tollTag("torso", "filth", 16) + ")">><<link _tlbl>>
+  <<corrupt "torso" "filth" 16>><<goto $gapDest>>
+<</link>>
+<</if>>
+
+<<link "Step back from the gap">><<goto _origin>><</link>>
+
+

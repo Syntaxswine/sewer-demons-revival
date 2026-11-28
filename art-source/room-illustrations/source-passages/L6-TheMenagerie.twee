@@ -1,0 +1,36 @@
+:: TheMenagerie [carnival]
+The menagerie is the carnival's zoo: a long aisle of cages under a sagging canopy, the
+captured and the bred and the merely enormous pacing their bars, two-headed things and
+boneless things and things that are only a wet shifting in the straw — paced lively for
+the crowd by barkers who jab them through the bars with poles when their misery threatens
+to bore. The smell is the one thing here the barkers can't paint over: cage-stink,
+dung and fear and old straw.
+
+Walk the aisle and the inmates track you, every captive head turning to follow the one
+visitor who is not, yet, on the wrong side of a bar — and partway down the row you see why
+the others have gone tense. One cage stands open. Its bar is sprung, its straw scattered out
+across the aisle, its door swinging on a slow creak, and whatever was in it is no longer in
+it.
+
+It is loose among the cages: a rat-man, one of the upright kind from the deep belly, hauled
+up here to be an exhibit and plainly unimpressed by the career change. It is between you and
+the way you came, and it has stopped its pacing, and it has fixed on you — the nearest soft
+thing in the whole menagerie that isn't behind bars.
+
+<<if $menagerieCleared>>
+The escaped exhibit lies where you put it down, and a barker is already dragging it back
+toward its cage by the heels, grumbling, to be a wonder again whether it wants to or not.
+The menagerie pages on, lively, behind its bars.
+
+<<link "On, to the carousel">><<goto "TheCarousel">><</link>>
+<<link "Back to the games">><<goto "TheGames">><</link>>
+<<else>>
+<<scentof "ratman">>
+<<link "Put the loose exhibit down before it reaches you">>
+  <<run setup.startFight("ratman", "TheMenagerieCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Back to the games, away from the loose cage">><<goto "TheGames">><</link>>
+<</if>>
+
+

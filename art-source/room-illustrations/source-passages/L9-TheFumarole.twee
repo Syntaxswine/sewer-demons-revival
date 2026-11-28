@@ -1,0 +1,39 @@
+:: TheFumarole [hell]
+A single fumarole stands apart from the nine — a lesser vent, but old, its throat built up
+over an age into a tall fluted chimney of yellow crust, exhaling a steady soft column you
+could almost mistake for something gentle.
+
+Up close it is the loveliest thing in the Deep, and the most modest: a slim yellow spire
+twice your height, fluted like a cathedral pillar, its crust grown so fine and translucent
+that the up-glow shines through it the colour of weak tea, and from its crown a column of
+breath that does not roar but *sighs*, rising soft and straight into the dark. After the nine
+great mouths it feels almost domestic, almost like a hearth, almost like something built for
+company.
+
+You warm yourself at the edge of its breath, because you are cold in your bones in a way the
+heat does not reach, and the warmth is real and the breath is poison and you have, by now, made
+your peace with wanting things that are both.
+
+<<if not $hasWarmHide>>
+Another soul is already here at the fumarole's edge, warming itself — but it has been here longer, and
+the heat has grown //into// it: a glazed crust of yellow over its chest where the breath has played the
+longest. It shifts to make room, companionable, and offers to show you how to take the warmth for keeps —
+a hide that holds the vent's heat, so the bone-cold of the Deep never finds you again.
+<<link "Let the breath grow its warmth into you, for keeps">>
+<<set $hasWarmHide to true>><<corrupt "torso" "pig" 18>>
+<<goto "TheVentMouth">>
+<</link>>
+<<link "Step back from the breath — keep your own cold">>
+<<soothe 5>>
+<<goto "TheNineVents">>
+<</link>>
+<<else>>
+The Warmer has nothing left to teach you — the warmth is grown into you now, a glaze of it over your
+chest, and the cold of the Deep keeps its distance the way it keeps its distance from the Warmer. It
+nods you on, and goes back to its breath.
+
+<<link "To the lip of a venting throat">><<goto "TheVentMouth">><</link>>
+<<link "Back among the nine vents">><<goto "TheNineVents">><</link>>
+<</if>>
+
+

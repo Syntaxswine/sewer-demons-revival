@@ -1,0 +1,20 @@
+:: TheVentControl [hell]
+<<nobr>>
+A control station off the catwalk: a panel of greased levers and a single great duct-vent wheel,
+labelled in the works' patient hand. Throw it and the rendering-steam that crosses the conveyor down
+the line gets carried off up the flue instead — for the floor's sake, not yours, but it works the
+same either way.
+<</nobr>>
+
+<<if $ductVented>>
+The duct-vent is already open; you can hear the steam going up the flue where it used to cross the belt.
+<<else>>
+<<link "Throw the duct-vent lever">>
+  <<set $ductVented to true>>
+  The wheel fights you, then gives, and somewhere down the line the steam stops jetting sideways and
+  goes where it's told. The conveyor crossing will be cool now.
+<</link>>
+<</if>>
+<<link "Back along the catwalk">><<goto "TheForemansWalk">><</link>>
+
+

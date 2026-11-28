@@ -1,0 +1,37 @@
+:: TheKillingFloor [hell]
+<<nobr>>
+The floor of the Works is a cathedral of disassembly: a vast hot hall under a roof lost
+in steam, the air a solid wet wall of tallow-stink and scorched hair, and everywhere the
+patient machinery of reduction — chains of hooks, banks of vats, the long line where
+what comes in whole goes out as product.
+
+Walk a little way onto it and the cathedral resolves into a shop floor. The far walls
+draw back into haze rather than ending; the chains overhead sort themselves into circuits,
+this one feeding the vats, that one hauling the line, a third returning empty for the next
+load. Underfoot the stone runs to gutters, and the gutters run hot, and everything slopes,
+gently, toward the same low places, so that even the floor is part of the process — built,
+like the rest of it, to make sure nothing of value stays where it falls.
+
+The Gorgers work it, fat pale tireless things that grew on discards and now process them,
+and they do not look up as you pass, because a thing that walks with purpose reads, to them,
+as staff, and a thing that walks as if it belongs is the one thing the Works are not
+equipped to render.
+<</nobr>>
+
+<<if $corruption gte 70>>
+You walk it like staff. That is the horror you carry out of this room: that the way to
+survive the killing-floor is to move like you work here, and that you can, that some part
+of you has learned the gait, and that the Gorgers' incurious acceptance of you feels less
+like a trick you're playing and more like a homecoming.
+<</if>>
+
+<<link "Up a service climb, back toward the belly">><<goto "TheManway">><</link>>
+<<link "Along the disassembly line">><<goto "TheLine">><</link>>
+<<link "The foreman's office, up an iron stair">><<goto "TheTally">><</link>>
+<<link "A cooling-room, where the tallow sets">><<goto "TheCooling">><</link>>
+<<link "The boil-house, where the vats run">><<goto "TheBoilHouse">><</link>>
+<<link "A runoff sluice, draining lower still">><<goto "TheRunoff">><</link>>
+
+
+/* ---------- ASCENT / DESCENT ---------- */
+

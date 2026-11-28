@@ -1,0 +1,39 @@
+:: TheHooks [hell]
+A holding-bank of hooks, where the work hangs waiting its turn on the line — a slow forest
+of the suspended, turning gently in the heat-draught, patient, processed-elsewhere into
+silence, waiting with the terrible passivity of meat for the chain to come and carry them
+on.
+
+The forest goes back further than the light. They hang in ranks, evenly spaced, each on its
+own hook on its own length of chain, so that the whole bank turns together when a draught
+moves through it, a slow synchronized rotation like a field of strange pale wheat. They do
+not crowd. They do not reach. Whatever was done to them upstream was done well enough that
+they have stopped wanting anything, and the stillness of that — a roomful of the patient,
+none of them trying to leave — is heavier on you than any amount of screaming would be.
+
+You move through them carefully, parting them like a bead curtain, and you do not look at
+faces, because some of the hanging work still has them, and some of those are still, very
+slowly, changing expression.
+
+<<if not $hooksSpoke>>
+One face among the hanging work is still changing expression — slowly, lucidly, in the gaps between the
+chain's hauls — and as you part the bodies it finds you with its eyes, and works its mouth, wanting the
+last of its words spent on something still walking.
+<<linkreplace "Stop at the one face still changing">><<nobr>><<set $hooksSpoke to true>>
+//Going down?// it manages. //Course you are. Listen — the rendered talk, on the hooks; nothing else to
+do but talk — and they all say the same of the //last// piece. The one the vat couldn't boil down. It
+went //further// — rode the runoff out the bottom of the Works and down into the yellow light, the
+sulphur, the floor of everything.// The chain shudders; it has a moment more. //If you're hunting the
+cold mark that walks a soul out the front — and I think you are — that's where the last of it waits. Down
+the runoff. All the way down. Past where I'm going.//
+<</nobr>><<corrupt "head" "filth" 2>><</linkreplace>>
+<<else>>
+The chain has hauled it one station on; the face is gone now, smoothed to the terrible passivity of the
+rest, and it cannot speak, and you would not want to hear what it would say if it could.
+<</if>>
+
+<<link "To a renderer that does bespoke work">><<goto "TheWard">><</link>>
+<<link "Toward a fall of molten tallow">><<goto "TheTallowFalls">><</link>>
+<<link "Back to the line">><<goto "TheLine">><</link>>
+
+

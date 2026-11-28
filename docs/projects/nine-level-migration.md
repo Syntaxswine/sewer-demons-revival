@@ -4,6 +4,10 @@ Authorized by the user on 2026-11-26: begin migration, hand bounded projects to
 the existing Coder, Artist and UI builders, and generate a fresh overmap for each
 of the nine levels each game. This advances the existing project and source pins.
 
+The current follow-on tranche is [reusable room archetypes](reusable-rooms.md),
+authorized on 2026-11-28 after completion of the source-linked illustration set.
+The original C1-C3/A1/U1 assignments below remain the foundation history.
+
 ## Outcome and generation policy
 
 A new run assembles one complete campaign containing nine level overmaps. An

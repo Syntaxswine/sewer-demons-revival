@@ -1,0 +1,39 @@
+:: TheCandleWorks [hell]
+The candle-works, where the better grade of tallow becomes light: a long room of dipping-
+racks and molds, ten thousand candles hung to set, pale and patient, each one a portion of
+somebody rendered down to the part that burns. This is where the Shambles' lamps come from,
+and the not-children's jingle, and the warm domestic glow of every hearth in hell. The
+wicks, you notice and wish you hadn't, are hair. The coin is here because everything's coin
+is here: tipped into the trade, fallen in the dipping, glinting in the trays of cooling
+fat.
+
+<<if $candleWorksLooted>>
+You've gleaned the trays already. The candles you leave hanging, ten thousand patient lights
+waiting to be lit in the homes of hell, and you take nothing of them but the knowing, which is
+more than enough.
+<<else>>
+The coin is here because everything's coin is here: tipped into the trade, fallen in the
+dipping, glinting in the trays of cooling fat — for whoever's willing to put an arm into what
+they pour the candles from.
+<</if>>
+
+<<if not $dipperTalked>>
+A dipper works a rack near the molds, lowering frames of wicks into the fat and lifting them set, and
+does not look up — a tradesman at his trade, with the unbothered hands of a man who has done this a very
+long time.
+<<linkreplace "Ask the dipper about the work">><<nobr>><<set $dipperTalked to true>>
+//Mind your sleeve on the rack — they're still soft.// He lifts a fresh row, pale and dripping. //Forty
+year I dipped, up top. Good clean trade, candle-dipping; you'd not think it'd come to this. But it's the
+//same trade,// see — that's the joke of it. Same dip, same set, same count. Only the stock changed, and
+the stock was never my department.// He sets the frame to cool. //Wick's hair. Aye. You get so you don't
+see it. That's the bit that gets you in the end — not the seeing. The //not.//
+<</nobr>><<corrupt "head" "filth" 3>><</linkreplace>>
+<<else>>
+The dipper has gone back into the count and will not be drawn out of it; he said his piece between two
+rows, and the rows do not stop.
+<</if>>
+
+<<link "On, to a vat of soap">><<goto "TheSoapVat">><</link>>
+<<link "Back to the tallow-store">><<goto "TheTallowStore">><</link>>
+
+

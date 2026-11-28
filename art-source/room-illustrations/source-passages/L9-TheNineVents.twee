@@ -1,0 +1,35 @@
+:: TheNineVents [hell]
+Up close the nine vents are not nine holes but nine *mouths*, each roaring its column of
+yellow heat, each rimmed in the slow lacework of crust its own breath builds, and walking
+among them is walking through the lungs of the bottom of the world — deafening, blinding,
+the heat-haze bending everything, the ground thrumming.
+
+In the thick of them you lose your bearings entirely. The columns of breath bend the air so
+that the castle swims and doubles and the far walls run like wet paint; the roar comes from
+everywhere and nowhere; the crust under you trembles with the force of nine throats venting the
+fundament, and there is a long bad moment where you cannot tell which way you came in or which
+of the nine you are standing nearest. This is where the unwary blunder onto the thin places and
+go down without a sound the roar would carry.
+
+But the vents also lay the only safe roads in the Deep. Where two columns lean their draughts
+together, the heat cancels in the gap between them and the crust there freezes thick and cold
+and load-bearing — a pale seam running true through all that bending haze, a road a careful eye
+can trace if it knows to look for cold instead of safety, for the place the fire leaves alone.
+
+<<if not $crustBridge>>
+<<linkreplace "Read the vents; trace the cold seam toward the castle gate">>
+<<set $crustBridge to true>>
+You watch the nine breaths long enough to learn their crossing, and there it is: a thick cold
+tongue of crust running in under the very gate of fire, held safe by a vent's up-draught. You
+have the bridge through the burning gate now, if you want it.
+<</linkreplace>>
+<<else>>
+You have already traced the cold seam to the gate. The vents roar on, indifferent to having
+shown you the one safe road across their own field.
+<</if>>
+
+<<link "Toward a single great fumarole">><<goto "TheFumarole">><</link>>
+<<link "To the lip of a venting throat">><<goto "TheVentMouth">><</link>>
+<<link "Back to the field's edge">><<goto "TheVentField">><</link>>
+
+
