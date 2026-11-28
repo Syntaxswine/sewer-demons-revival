@@ -1,0 +1,29 @@
+:: TheStillborn [hell]
+Off the cloaca there is a room the belly failed to finish — a chamber of grown
+flesh that died half-made, gone cold and grey and inert, the only dead tissue in a
+place that is otherwise horribly, comprehensively alive. Nothing breeds here. Nothing
+flexes or weeps or breathes. After the peristaltic warmth of everything else it is a
+profound relief: a stillness, a coldness, a place the living slum has given up on and
+left alone, the way a body walls off a thing it cannot use.
+
+As your eyes settle you can read what it was trying to be. Everything here is a
+beginning that stopped — a ribbed start of wall that meant to go on breathing and
+didn't; the grey suggestion of a mouth or a valve that never opened and never will; a
+floor part-way to becoming the soft working floor of everywhere else and caught instead
+at the texture of cold tallow. The belly started to make this room and then, for some
+reason, lost interest, and the half-made thing has held still ever since, waiting to be
+either finished or unmade, and getting neither.
+
+You sit against a cold grey wall that was almost an organ and never quite became one,
+and the not-breathing of the room lets you remember how to breathe on your own
+rhythm again, instead of the belly's. The shaking eases. In the one dead room in the
+living dark, you are, briefly, the only thing with a pulse, and for once that is a
+comfort.
+<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>
+
+<<link "A loom of bone, through the cold arch">><<goto "TheBoneLoom">><</link>>
+<<link "Back to the cloaca">><<goto "TheCloaca">><</link>>
+
+
+/* ---------- CACHES ---------- */
+

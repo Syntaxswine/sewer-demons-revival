@@ -1,0 +1,39 @@
+:: TheNavel [hell]
+The heart of the belly is a navel — a deep, knotted pucker of scar at the centre
+of all the grown flesh, where the whole living slum is tied off, where it was joined
+once to whatever bore it and then cut loose to grow down here on its own. And set
+into the scar, half-swallowed by the proud flesh that has tried for an age to wall
+it off and failed, is a thing that does not belong to the body at all: a fragment of
+cold incised bone, a third of a mark, a piece of a sigil older than hell and hateful
+to it, which is exactly why the flesh has spent so long trying and failing to digest
+it.
+
+<<if $sigil.includes("sigil_warrens")>>
+The socket where it sat is closing over already, the proud flesh folding in to forget
+the wound. You have what you came for. You did not know, until you held it, that you
+had come for anything but out.
+<<else>>
+You know it on sight, the way the body around it knows it: the first piece of the
+Unbinding Sigil, the mark that does not free you from hell by climbing but by
+*un-belonging* — the thing that, whole, could let a person walk out the front not as
+a demon and not as prey but simply as a thing hell has no claim on. One third. The
+flesh has kept it like a splinter it couldn't push out. You can.
+
+<<link "Cut the first fragment free of the wall of meat">>
+  <<set $sigil.push("sigil_warrens")>>
+  <<corrupt "torso" "filth" 4>>
+  <<goto "TheNavel">>
+<</link>>
+<</if>>
+
+<<if $sigil.includes("sigil_warrens")>>
+Two more fragments lie deeper — one in the Rendering Works below, one in the Sulphur
+Deep at the bottom of everything. Three, and the sigil is whole, and the front door
+of hell is just a door.
+
+<</if>>
+<<link "Back out through the sphincter">><<goto "TheSphincter">><</link>>
+
+
+/* ---------- REST ---------- */
+
