@@ -100,6 +100,15 @@ Camera look changes neither the host body nor its pose/heading semantics.
 Walk input is camera-relative on the horizontal plane. Render/RAF may interpolate
 accepted motion; it may not spend resources, enter passages or advance stairs.
 
+C5 may add optional `HostResult.motion` carrying detached/frozen actual solver
+segments, full context and the new outer revision after acceptance. The path must
+be contiguous from the previous confirmed pose to the new one. Refusals and
+idempotent retries emit no motion. The renderer checks matching context/revision,
+follows the accepted piecewise path and clears it on load, new run, pause or
+disposal. It must not blend an endpoint chord through a corner. Stairs remain
+confirmed-only until their actual route subsegments are available. Snapshot v1,
+native intents, U2 and legacy C4 results remain unchanged.
+
 ## Shared phone UI API
 
 UI publishes `mountPhoneUi` from `packages/phone-ui/browser.mjs`:
@@ -157,6 +166,14 @@ campaign to storage for every rendered frame. Clearly report whether a checkpoin
 was saved; failed storage preserves the earlier valid checkpoint and current
 accepted session. Load uses the common bounded decoder and invalid input preserves
 the current session. Do not claim crash-durable movement on every step.
+
+The bounded C5 phone profile may retain 12,288 complete command receipts with
+the unchanged 8,000,000-byte save guard; legacy C4 retains 4,096. Bind this capacity
+into C5 identity and explicitly refuse the earlier prototype binding. The phone
+clock starts at 0.1-second movement steps, giving a nominal 20m28.8s of continuous
+accepted movement before other actions and finite budgets are counted. Prove an
+actual long session, boundary refusal, reload, old retries and oversized-ID save
+refusal; a conservative byte estimate alone is insufficient.
 
 First gates are headless: actual SDK slide/corner/support/ceiling cases; a bent
 path crossing missed by its endpoint chord; atomic source failure; unavailable
