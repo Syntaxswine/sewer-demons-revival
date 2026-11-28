@@ -1,0 +1,43 @@
+:: TheLatrine [hell]
+The great latrine of hell, and it is the bottom of the bathroom horror the whole
+descent has been climbing down into: a vast vaulted reeking hall of stalls without
+number, every one a threshold, every one occupied or worse waiting to be, where the
+damned and the demons both come to be alone with the oldest and most undefended of the
+body's businesses, and where the thing that has waited at the privy since before there
+were privies — since the first person squatted alone in the dark and felt watched — is
+not one lurker in one stall but the whole room, patient, ankle-deep, attending.
+
+You step in and the scale of it undoes you a little. The stalls go back past the lamp's
+reach in row on row on row, partitions of grown bone slick to the touch, each doorway a
+black mouth and some of them not empty — a shape hunched and busy here, a stillness there
+that is worse than busy — and the floor between them is awash, ankle-deep and warm, and
+moving, very slightly, against the direction you walk, as if the whole reeking flood were
+one slow body turning to keep its face to you. There is no clean tile to stand on. There
+is no spot the room is not. To be in here at all is to be in it.
+
+The Šulak's cathedral. You keep your guard up and your business brief and you do not,
+under any circumstances, choose a stall.
+
+<<if not $sulakHeard>>
+And the whole room speaks. Not one voice from one stall: the room itself, ankle-deep and patient, the
+thing that has attended every undefended moment since the first one, addressing you out of all the
+stalls at once.
+<<linkreplace "Stand still, and let the room speak to you">><<nobr>><<set $sulakHeard to true>>
+//I am not in a stall,// it says, from everywhere. //That is the mistake they all make, looking for me
+in one. I am the //attending.// I have stood at the threshold of every person who ever crouched alone in
+the dark and felt the back of their own neck prickle — that prickle is me; it always was.// The reek
+thickens, almost gentle. //You hold your guard so //tight,// fresh thing. It must be exhausting, being
+watched and minding it. The ones who last down here are the ones who stop minding — who let themselves
+be seen at their most undefended and feel nothing, because there is nothing left in them to defend.
+You'll get there. Everyone gets there. I am very patient, and you will be alone in the dark a great many
+times before the end.//
+<</nobr>><<corrupt "head" "filth" 3>><</linkreplace>>
+<<else>>
+The room attends you still, ankle-deep and patient, and says no more — it said the one thing it had to
+say, which was that it has all the time there is, and you do not.
+<</if>>
+
+<<link "Toward a sty, where the pig-things wallow">><<goto "TheSty">><</link>>
+<<link "Back to the privy-shrine">><<goto "ThePrivyShrine">><</link>>
+
+

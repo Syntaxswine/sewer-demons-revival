@@ -1,0 +1,50 @@
+:: TheWeepingWall [hell]
+A wall that weeps — not water, the way the drains wept, but the body's whole sorry
+catalogue of fluids, sweating and seeping and slowly running from a face the size of a
+house grown into the belly's flesh, eyes shut, mouth working soundlessly around the
+endless wet labour of producing the wet.
+
+You come close, into the run of it, and the face resolves out of the wall it is — a brow
+a man could lie down on, a closed eye the size of a door, cheeks runnelled and channelled
+by an age of their own weeping, the salt of it crusted white along the gutters it has worn
+into the meat below. Underfoot the floor goes from damp to wet to wading as you near it,
+the whole catalogue draining down off the great face and pooling and running on to feed
+the gutway, the dens, the latrine — every wet room in the belly fed from this one shut-eyed
+weeping. It is, you think, where the moisture of the whole belly comes from — one vast grown
+gland, crying the slum into being, the way the drowned galleries far above wept themselves
+out of one stone face.
+
+The same grief, you think. The same water. Wept and drained and digested and wept again,
+all the way down.
+
+<<if not $wallHeard>>
+The mouth in the great face is working — not soundlessly now, you realize, leaning close, but around
+words, almost: a confession ground out under the endless wet labour, as if the face would tell you the
+thing it weeps, if only you put your ear to it.
+<<linkreplace "Lean close to the working mouth and listen">><<nobr>><<set $wallHeard to true>>
+//Mine,// it weeps. //All of it, mine. The galleries up above — the stone face that wept them — that
+was me too, further up, younger. They //made// me to do it: to cry the slum into being, the sweat and
+the seep and the wet a place like this runs on. And I cannot stop. I have tried to stop. There is no
+stopping a thing you were //grown// to do.// The wet runs faster down its carved cheek. //The same
+water, friend. Up there I weep it out, and it drains down, and they drink it back, and it comes to me to
+be wept again — all the way down, and round, forever. You're wading in my grief. And soon enough you'll
+be a part of how it goes round.//
+<</nobr>><<corrupt "head" "filth" 2>><</linkreplace>>
+<<else>>
+You already heard what it had to say, and wish the sound would leave your ear; the mouth works on,
+soundless again, weeping the one grief it was grown to weep.
+<</if>>
+
+<<link "Back to the loom of bone">><<goto "TheBoneLoom">><</link>>
+<<link "Back to the abscess">><<goto "TheAbscess">><</link>>
+<<link "A well of shed teeth, through a gap in the meat">><<goto "TheToothWell">><</link>>
+
+
+/* ---------- THE GAP-CROSSING: a tear in the gut-wall, a spur off the villi passage (owner
+   2026-06-08; 2026-06-16 redesign — was a two-way span between the gutway and the dens, now reached
+   only from TheVilli). Two ways across the tear, BOTH told on entry: the HIGH bone-bridge (fight the
+   wardens once and the span is clear and free forever after, or pay their toll each time until you
+   do) and the LOW crevice (filthy, corrupts you each crossing — unless you've a rope to swing the
+   clean gap instead). Every way out returns you to the villi ($gapDest/_origin = TheVilli). A
+   one-time coin stash sits in a gland at the torn lip. $gapCleared = the wardens are dead for the run. */
+
