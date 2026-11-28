@@ -1,0 +1,39 @@
+:: TheLostAndFound [carnival]
+A lost-and-found booth, piled to its roof with everything the carnival's visitors put
+down and didn't pick back up — coats and bags and shoes and spectacles and, in a jar
+on the counter, the small valuables, the rings and watches and coin, kept honestly for
+owners who, the booth's keeper says with a sympathetic tilt, do so rarely come back to
+claim them. You may help yourself, it says. Finders keepers. It's not as if, it does
+not say, the losers are using them.
+
+<<if $lostFoundLooted>>
+You've taken the loose coin from the jar. The coats and the shoes you leave, and try
+not to size them, and do, a little, despite yourself.
+<<else>>
+In the jar on the counter sits the small unclaimed change, the rings and watches and
+coin of owners who do so rarely come back — yours for the taking, the keeper says,
+finders keepers, whenever the thought of it brings you back to the booth.
+<</if>>
+
+<<if not $keeperTalked>>
+The keeper minds the booth with a patient, sympathetic air, and because it has inventoried everyone
+who ever passed through the Shambles and set something down, it has — it will tell you, if you ask —
+the one story it owns of a thing that came back to claim, and walked back out.
+<<linkreplace "Ask the keeper if anyone ever comes back to claim">><<nobr>><<set $keeperTalked to true>>
+//Once,// it says, pleased to be asked. //Only the once. Came in carrying //fire// — a branch off the
+one tree that burns away down at the bottom of everything and is never the less for it, the tree the
+diggers won't go near. He'd broken a piece off and brought it //up,// and it burned in his fist the
+whole way and never went out and never burned him.// The keeper tilts its head. //And up top, where the
+fat sits across the pipes and seals the way out — he set the fire to it, and the fat //went,// and so
+did he. Out and gone. The only one.// A sympathetic little sigh. //Left his coil of rope, mind. They
+always leave something.//
+<</nobr>><</linkreplace>>
+<<else>>
+The keeper has told you the one good story it has, and goes back to sorting the coats nobody will
+claim — sizing them, gently, against the day you might.
+<</if>>
+
+<<link "On, to a vendor's till">><<goto "TheTill">><</link>>
+<<link "Back to the wheel">><<goto "TheWheel">><</link>>
+
+

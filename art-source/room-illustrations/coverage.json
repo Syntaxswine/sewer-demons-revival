@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 102,
-    "queuedPlaces": 85,
+    "selectedIllustrations": 106,
+    "queuedPlaces": 81,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -8274,17 +8274,57 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "39efbf2aa2fff9e1512f619a4f270e72ee1fffdd096bde85fb39d1e08fdbe23b",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheGames.twee"
       },
       "originalDescription": "A row of games runs down one side of the midway, stall after lit stall, each one a barker and a counter and a feat — ring the bell, hook the duck, guess which cup the soul is under — and the whole row is a wall of noise and colour and invitation, the barkers' calls overlapping into one long pleading sales-roar, try it, try it, only a coin, anyone can win.\n\nWalk the row and the feats sort themselves into the kind you can already feel are crooked: the bell rigged too high, the ducks weighted, the cups quicker than any hand watching them. They are all rigged, of course — that is the honest part of the carnival, the part that plays fair about cheating. And hung overhead, swaying on their hooks above every stall, are the prizes: gaudy, worthless, plush nothings in colours that don't occur, dangling just out of reach.\n\nAnd the trap is not the rigging — you can see the rigging — the trap is that you want one. Some garish stuffed thing up there has caught your eye and will not let it go, and you stand at the counter knowing exactly how the game is cheated and find, with a small cold alarm, that you would still genuinely like to win it, that you are already reaching for a coin to lose.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "protected-games-row",
+        "physicalLocationId": "TheGames",
+        "reason": "One side of the Midway holds a connected row of repeated stalls/prizes. Its far-end wheel, marginal gutter game and menagerie approach retain separate passage identities; this is not an invented enclosed hall or one independent room per stall."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheGames-v1.png",
+          "sha256": "14b44e40116e2f30d00872bbda6cf6fbb4d52f86c57d502c820fa8b7f121b774",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheGames-v1.jpg",
+          "thumbnailSha256": "bf79145d00202d3b17d9e68cb1045135112cbcd477191722c6dcde153c236dea",
+          "recordPath": "art-source/room-illustrations/L6/TheGames/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheGames/v1.prompt.txt",
+          "promptSha256": "43731d3670bac5db12aba02784513bc65fa1d0f6237015897f1d5b077eb0ac59",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "One receding side of the public aisle holds cups, duck pond and high-bell games, each with a barker.",
+              "Hooked garish plush prizes dominate above the counters; the wheel appears at the row's far end.",
+              "Warm rust/mud/canvas materials continue the Shambles palette."
+            ],
+            "findings": [
+              "Duck weighting is partly obscured and no distinct soul glow is visible under the cups; the picture does not certify individual cheating mechanisms.",
+              "The warm adult cast echoes the reference; exact identities are not adopted."
+            ],
+            "incidentalInterpretation": [
+              "Stall arrangement, lantern strings, plush designs, costumes, game machinery and tentative side approach."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "protected-games-row",
+          "physicalLocationId": "TheGames",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheWheel",
@@ -8304,17 +8344,57 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "abaf05167fc782d37e0db62714619f523c3ee58b4c2d2cb94b47fb298ba9b2cd",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheWheel.twee"
       },
       "originalDescription": "A great wheel of fortune turns slow at the row's end, its rim painted in prizes and penalties, a barker's hand resting on the brake you are not supposed to notice. Round you go, it says, small stake, big return, everyone's a winner who plays long enough. It pays out just often enough to keep you turning it — that is the whole trick, and knowing the trick has never once been enough to stop anybody.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "games-row-attraction",
+        "physicalLocationId": "TheWheel",
+        "reason": "Named fortune-wheel site at the end of TheGames row, with the brake barker, back-row relation and continuation to lost-and-found retained. Exact native assembly/enclosure remains unbound."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheWheel-v1.png",
+          "sha256": "e49d31050569c0bba99ae0adab3cec2d3e1345c154eaefe96c94c34fe657804c",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheWheel-v1.jpg",
+          "thumbnailSha256": "32319993ed3abc6b326c0955110b5fdfb04dfa054479a720abffcb381a225248",
+          "recordPath": "art-source/room-illustrations/L6/TheWheel/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheWheel/v1.prompt.txt",
+          "promptSha256": "6b510d6b6e48fb2951b41ee15b1c3604d99871f306a50601ed390516632e0988",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "One great painted wheel, felt counter and one barker, with hand resting on a visible lever/contact shoe.",
+              "The games row recedes behind the attraction; initial invitation before any visible wager.",
+              "Prizes and penalties coexist as pictorial rim markings."
+            ],
+            "findings": [
+              "Original passage explicitly calls its option copy placeholder; this illustration leaves that prose and all outcome kinds unchanged.",
+              "Brake construction and wheel symbols are a physical interpretation, not a calibrated mechanism or probability table."
+            ],
+            "incidentalInterpretation": [
+              "Barker appearance, wheel diameter, symbol positions, framing, counter objects and approach alignment."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "games-row-attraction",
+          "physicalLocationId": "TheWheel",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheGutterBones",
@@ -8334,17 +8414,111 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "7ea71c2eeb2207ecb9b4951bdd5160504bfd38dbe7f328f8fa76148afa42c7f8",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheGutterBones.twee",
+        "descriptionSelection": {
+          "startLine": 936,
+          "endLine": 952,
+          "label": "Initial bone-man encounter before any throw; full passage retains the posted table and later outcomes",
+          "sha256": "45ff3110811121c4d971d97dc0c272194b82eb7808392ec1e2774cc29e94582a"
+        }
       },
-      "originalDescription": "",
+      "originalDescription": "At the very edge of the row, past the last stall's light, a man is crouched over the gutter-grate where all the carnival's runoff goes down. Not a stall. No canvas, no prizes, no patter — just him, and a chalked square of kerb, and a cup of bones he tips and tips into the muck.\n\nThe bones are old and yellow and have too many sides — knuckles off something that had knuckles to spare. On the kerb beside them a price is chalked up plain as a butcher's board: what each face takes, what each face gives. He does not look up at you. He does not call you lucky. That is the new thing here, the thing the wheel's barker never managed — there is no pitch, because the bones do not need one. The odds are posted. Read them and crouch down, or don't.\n\nAnd you read them, and understand them completely, and feel the same small cold pull you felt under the dangling prizes — because the bones are honest about being a robbery, and being robbed in the open is somehow worse, and because what they want is not in your pocket. They want the thing that did the reading. Somewhere a careful part of you is already working the sum. A louder part has crouched down without asking it.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "games-row-edge-encounter",
+        "physicalLocationId": "TheGutterBones",
+        "reason": "Gutter-grate/kerb encounter beyond the last stall light, not a canvas booth. The initial bone-man and EndingWitless share this site; the ending adds no physical room."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheGutterBones-v1.png",
+          "sha256": "73d0165712203555210cdf5fbe2b0885a9a77b2b4ce8b99ecc0796fe72aa1db5",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheGutterBones-v1.jpg",
+          "thumbnailSha256": "0fcd8e08bf81fa2c8da03915be558c69f8ba4631117a0eec892b79a44ee6a5f3",
+          "recordPath": "art-source/room-illustrations/L6/TheGutterBones/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheGutterBones/v1.prompt.txt",
+          "promptSha256": "4b029d05a94ea9c6abf984dc39c695dd80548c6470d819d09b99900b0d962d5b",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "One crouched man looks down over runoff grate and chalk square beyond the stall lights.",
+              "Six chalk outcome rows preserve the original numerical groups and effects.",
+              "Old irregular yellow knucklebones appear on the kerb."
+            ],
+            "findings": [
+              "The cup pours a visible liquid stream rather than knucklebones into muck. Targeted ImageGen correction required; v1 remains unselected."
+            ],
+            "incidentalInterpretation": [
+              "Man's face/clothes, terraced stone kerb, ivy, exact grate and bone forms, lighting distance."
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "games-row-edge-encounter",
+          "physicalLocationId": "TheGutterBones",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ],
+          "sourceDescriptionSelection": {
+            "startLine": 936,
+            "endLine": 952,
+            "label": "Initial bone-man encounter before any throw; full passage retains the posted table and later outcomes"
+          }
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L6/TheGutterBones-v2.png",
+          "sha256": "d9865651df10e7e891788a4fda1512f32cce031fc01700241b84b92219fc2c26",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheGutterBones-v2.jpg",
+          "thumbnailSha256": "a13682a1d4d451091af6beeaf6f93dae5c290307de015abc9dad9e3d73d24d50",
+          "recordPath": "art-source/room-illustrations/L6/TheGutterBones/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheGutterBones/v2.prompt.txt",
+          "promptSha256": "aae823724a89ba020c99dfe6e449300f24fcfb4f2ee65e7db5f9a2aa883d53fe",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "One man crouches looking down at the gutter, apart from the bright stalls.",
+              "Cup now tips solid irregular yellow knucklebones toward the grate; the false liquid stream is removed.",
+              "All six chalk rows remain correct: 1/-3 wits; 2–5/-1; 6–7/0; 8/10 coins; 9–11/+1; 12/+3."
+            ],
+            "findings": [
+              "This is the initial encounter, without player wager, payout or EndingWitless body/outcome.",
+              "The chalk table is a painterly rendering of original prose, not adopted UI, odds implementation or verified cast mechanics."
+            ],
+            "incidentalInterpretation": [
+              "Bone-man appearance, lobed bone forms, stone kerb slope, ivy, cup/grate construction, exact light distance."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "games-row-edge-encounter",
+          "physicalLocationId": "TheGutterBones",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheGutterBones-v1.png",
+              "sha256": "73d0165712203555210cdf5fbe2b0885a9a77b2b4ce8b99ecc0796fe72aa1db5"
+            }
+          ],
+          "sourceDescriptionSelection": {
+            "startLine": 936,
+            "endLine": 952,
+            "label": "Initial bone-man encounter before any throw; full passage retains the posted table and later outcomes"
+          }
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheLostAndFound",
@@ -8364,17 +8538,57 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "a3fb42ca9db84aba8eab7dbcd261534de7036069f9bd82ca6b8ed748be25e9f5",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheLostAndFound.twee"
       },
       "originalDescription": "A lost-and-found booth, piled to its roof with everything the carnival's visitors put down and didn't pick back up — coats and bags and shoes and spectacles and, in a jar on the counter, the small valuables, the rings and watches and coin, kept honestly for owners who, the booth's keeper says with a sympathetic tilt, do so rarely come back to claim them. You may help yourself, it says. Finders keepers. It's not as if, it does not say, the losers are using them.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "carnival-booth",
+        "physicalLocationId": "TheLostAndFound",
+        "reason": "A low lost-property booth after the wheel and before the till. One keeper and one jar, illustrated before coin collection or the optional escape anecdote; no separate anecdote location is invented here."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheLostAndFound-v1.png",
+          "sha256": "09e15c2d5862cc9bc9413320f510ef4d120842cb6974111d8aa3e8b489c41cd0",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheLostAndFound-v1.jpg",
+          "thumbnailSha256": "b815078e6283e2915d96e0e3a512f8978489619f1a5155c756c3e8f416e486a3",
+          "recordPath": "art-source/room-illustrations/L6/TheLostAndFound/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheLostAndFound/v1.prompt.txt",
+          "promptSha256": "b531fd72bf0815867f015a08be9eb90b5700f8e84ee377ea5b2b6d738a5b733c",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Low booth filled to the roof with coats, bags, shoes and spectacles.",
+              "Clear counter jar visibly holds rings, watches and loose coins before collection.",
+              "One patient sympathetic keeper; wheel remains a small back-approach cue."
+            ],
+            "findings": [
+              "Keeper appearance and the intact jar are an initial-scene interpretation; no item availability, count or accepted encounter body follows.",
+              "The escape anecdote is not staged and no rope, burning branch or escape effect is granted."
+            ],
+            "incidentalInterpretation": [
+              "Keeper face/gender/clothing, roof/shelf construction, quantity and forms of belongings, wheel/aisle alignment."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "carnival-booth",
+          "physicalLocationId": "TheLostAndFound",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheTill",
@@ -12356,7 +12570,7 @@
         "bodyDigest": "b8899659c9905b86cdb24d776c7ca69eca694232277b319bafeaff1f3dff6d49"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheWheel",
@@ -12368,7 +12582,8 @@
         "bodyDigest": "20d64453a6ef6034ec32f18f27af63335de1ea2759033733176163f49d06605d"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Original passage includes a builder note that option flavour is placeholder. Full original bytes and all coin/self-bet outcome identities are retained; the initial wheel illustration neither rewrites the option copy nor adopts prize probabilities, corruption, transformation or curse effects."
     },
     {
       "passageId": "TheGutterBones",
@@ -12380,7 +12595,7 @@
         "bodyDigest": "ef7bed873822f1a5a4a3dbe8a9e211e4769c610f16f6136bc33af79df818abcf"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "EndingWitless",
@@ -12392,7 +12607,8 @@
         "bodyDigest": "dc1ce9981862f51b2c2f52d1d371f54e61abd369cace5f0a6b2a598392b89400"
       },
       "coverageDisposition": "ending/action outcome; no invented standalone physical room",
-      "imageCoverage": "no-room-image-required-by-this-classification"
+      "imageCoverage": "no-room-image-required-by-this-classification",
+      "artAssessment": "Original ending/action at TheGutterBones, after repeated wit losses; no distinct physical room. The initial illustration deliberately excludes the spent player, final chalk mark and achieved ending. No stat/body/ending capability is adopted."
     },
     {
       "passageId": "TheLostAndFound",
@@ -12404,7 +12620,8 @@
         "bodyDigest": "7ffae09bf14f22bc24e3b8e3b3ab16a75b7b9d86220b7a1847ae827636cbd78b"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial unlooted booth illustration. The keeper's optional single-escape anecdote remains source text, without staged flashback, safe fire, rope supply, looted coins or new branch capability. Physical whereabouts/layout of the later burning tree are not inferred from this picture."
     },
     {
       "passageId": "TheTill",
