@@ -1,0 +1,68 @@
+:: HellMarket [carnival]
+<<nobr>>
+The market is a riot of stalls under a low ceiling of living smoke. Things with
+too many joints haggle over things you don't have names for; a butcher's stall
+sells cuts you recognize and wish you didn't; somewhere a choir of children that
+are not children is singing a jingle for somebody's brand of lamp oil. Down here
+they trade in coins, mostly — little cold discs stamped with a face that follows
+you. But the best stock has a different price, and the merchants are always,
+always happy to take it.
+<</nobr>>
+
+A merchant the shape of a folded coat leans across its counter. //First time?//
+it says. //You've the look of someone who wants to leave. Everyone who wants to
+leave needs rope. Funny how that works.//
+
+<<if setup.has("rope")>>
+You already have the coil of rope looped over your shoulder.
+<<else>>
+<<if $coins gte 5>>
+<<link "Buy the coil of rope (5 coins)">><<set $coins to $coins - 5>><<acquire "rope">><<goto "HellMarket">><</link>>
+<</if>>
+<<set _tlbl to "Buy the rope with a piece of yourself instead (" + setup.tollTag("torso", "pig", 20) + ")">><<link _tlbl>><<corrupt "torso" "pig" 20>><<acquire "rope">><<goto "HellMarket">><</link>>
+<<if $coins lt 5>>//Short on coin?// the merchant smiles. //I'll always take the other thing. It's a foolish trade. I do love a foolish trade.//<</if>>
+<</if>>
+
+<<if not setup.has("hook")>>
+<<if $coins gte 8>>
+<<link "Buy a rusted gaff — a weapon (8 coins)">><<set $coins to $coins - 8>><<acquire "hook">><<goto "HellMarket">><</link>>
+<<else>>(A rusted gaff hangs on a hook: 8 coins.)<</if>>
+<</if>>
+
+<<if not setup.has("leathers")>>
+<<if $coins gte 8>>
+<<link "Buy tanned leathers — armor (8 coins)">><<set $coins to $coins - 8>><<acquire "leathers">><<goto "HellMarket">><</link>>
+<<else>>(A suit of tanned leathers, of indeterminate origin: 8 coins.)<</if>>
+<</if>>
+
+<<if not setup.has("knife")>>
+<<set _tlbl to "Take the flensing knife — it costs only something of you (" + setup.tollTag("torso", "pig", 30) + ")">><<link _tlbl>><<corrupt "torso" "pig" 30>><<acquire "knife">><<goto "HellMarket">><</link>>
+<</if>>
+
+/* grave-moss salve — a stackable combat consumable (Items button). Direct push, not
+   <<acquire>>, so you can carry more than one. */
+<<if $coins gte 4>>
+<<link "Buy a wad of grave-moss salve — heals you mid-fight (4 coins)">><<set $coins to $coins - 4>><<run $inventory.push("salve")>><<goto "HellMarket">><</link>>
+<<else>>(A wad of pale grave-moss salve, for your hurts in a fight: 4 coins.)<</if>>
+
+/* per-hazard pass-clean tools — for the dirty shortcuts down below (waders/gas-mask). */
+<<if not setup.has("waders")>>
+<<if $coins gte 10>><<link "Buy rubber waders — for wading the foul ways (10 coins)">><<set $coins to $coins - 10>><<acquire "waders">><<goto "HellMarket">><</link>>
+<<else>>(Chest-high rubber waders, perished but whole: 10 coins.)<</if>>
+<</if>>
+<<if not setup.has("gasmask")>>
+<<if $coins gte 12>><<link "Buy an oilskin hood — for the bad-air ways (12 coins)">><<set $coins to $coins - 12>><<acquire "gasmask">><<goto "HellMarket">><</link>>
+<<else>>(A hooded oilskin with glass eyes, for foul air: 12 coins.)<</if>>
+<</if>>
+
+A little further on, two larger stalls do steadier trade: a smith's, hung with
+edged and blunt iron, and a trinket-monger's table glittering with rings and charms.
+
+<<link "Browse the smith's stall — weapons and armour">><<goto "TheSmithStall">><</link>>
+<<link "Pick over the trinket-monger's table — rings, charms, boots">><<goto "TheTrinketStall">><</link>>
+
+<<link "Slip down a back alley to the tavern">><<goto "TheBackAlleys">><</link>>
+<<link "Down a wet stair behind the stalls, deeper — into the belly">><<goto "TheGullet">><</link>>
+<<link "Out to the midway">><<goto "TheMidway">><</link>>
+
+
