@@ -1,0 +1,40 @@
+:: TheConveyorFork [hell]
+<<nobr>>
+The conveyor runs out across the floor toward a cold-store stacked with set tallow and, among it,
+unrendered oddments worth taking. Above the belt a gantry crosses dry and clear — but a gorger has
+set itself up there as a kind of foreman, and won't have you on its gantry for free. The other way
+is the belt itself, low through the rendering-steam that jets across it from the boil below: walkable,
+if the steam weren't live. There's a duct-vent control back off the catwalk that would carry the
+steam away — <<if $ductVented>>and you've thrown it; the belt runs cool and clear now.<<else>>but you
+haven't touched it, and the steam still renders everything that crosses.<</if>>
+<</nobr>>
+
+<<if $coldStoreLooted>>
+You've been through; the gorger's gone back to the line, the cold-store stands open and emptied.
+<<link "Across to the cold-store">><<goto "TheColdStore">><</link>>
+<<else>>
+//The price of each way is clear from here: the gorger-foreman wants a real fight, or ''22 coins'' for the gantry; and the belt would render ''about 18 filth'' of live steam into your torso<<if $ductVented>> — but you've vented it, and it runs cool now<<else>> — unless you throw the duct-vent lever, back off the catwalk<</if>>.//
+
+<<scentof "gorger">>
+<<link "The guarded way — pull the gorger off its gantry and cross dry">>
+  <<run setup.startFight("gorger", "TheColdStore")>><<goto "Combat">>
+<</link>>
+<<if $coins gte 22>>
+<<link "The guarded way — pay the gorger-foreman its 22 coins, cross the gantry">>
+  <<set $coins to $coins - 22>><<goto "TheColdStore">>
+<</link>>
+<<else>>(The gorger wants 22 coins for the gantry; you are short.)<</if>>
+<<if $ductVented>>
+<<link "The discreet way — walk the belt (the steam's vented, it runs cool)">>
+  <<goto "TheColdStore">>
+<</link>>
+<<else>>
+<<set _tlbl to "The discreet way — cross the belt through the live steam (" + setup.tollTag("torso", "filth", 18) + ")">><<link _tlbl>>
+  <<corrupt "torso" "filth" 18>>
+  <<goto "TheColdStore">>
+<</link>>
+<</if>>
+<</if>>
+<<link "Back along the catwalk">><<goto "TheForemansWalk">><</link>>
+
+

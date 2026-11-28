@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 162,
-    "queuedPlaces": 25,
+    "selectedIllustrations": 165,
+    "queuedPlaces": 22,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -13157,17 +13157,92 @@
         "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
         "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
         "passageSha256": "4b9ee527d9c86e58d3e84cd4b288a1bfbfa764650ab5adf5f035181199e98095",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheConveyorFork.twee"
       },
       "originalDescription": "The conveyor runs out across the floor toward a cold-store stacked with set tallow and, among it, unrendered oddments worth taking. Above the belt a gantry crosses dry and clear — but a gorger has set itself up there as a kind of foreman, and won't have you on its gantry for free. The other way is the belt itself, low through the rendering-steam that jets across it from the boil below: walkable, if the steam weren't live. There's a duct-vent control back off the catwalk that would carry the steam away —",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "guarded-gantry-and-steam-belt",
+        "physicalLocationId": "TheConveyorFork",
+        "reason": "Initial unvented, unlooted two-way crossing: one guarded high dry gantry and lower live-steam belt toward the same ColdStore. Duct control remains back off the catwalk in its own station. Lower belt endpoint geometry is obscured/unbound; no third bypass, payment/combat/filth or cleared-route outcome adopted. Later looted/absent-guard branch is the same place."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L8/TheConveyorFork-v1.png",
+          "sha256": "16fd993aca4051e5beb4290ca601ff97cad771f9fe0c6c2a8405eb5df8303fa0",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheConveyorFork-v1.jpg",
+          "thumbnailSha256": "59faab9be8b6cd0d4d09f044b130fcf5ebce4628568f0c1177b815e2bd81b7d5",
+          "recordPath": "art-source/room-illustrations/L8/TheConveyorFork/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheConveyorFork/v1.prompt.txt",
+          "promptSha256": "eb55c98b41d55398348bc0956a0efbddb0a6ce059f00e8a65f63bab0d88f5a1a",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "One guarded high dry span is distinct from the lower live-steam conveyor; shared distant store threshold remains visible."
+            ],
+            "findings": [
+              "Distant ColdStore goods look like wooden crates or wrapped parcels instead of the source's stamped grey set-tallow blocks; retained for comparison, not selected."
+            ],
+            "incidentalInterpretation": [
+              "Physical span, guard anatomy, belt machinery and steam placement are illustrative. The lower belt's final approach is obscured rather than measured."
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "guarded-gantry-and-steam-belt",
+          "physicalLocationId": "TheConveyorFork",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheForemansWalk-v1.png",
+              "sha256": "76e1faebe5e65c8304927f2a4d8aea8a00371ba5453a21f3ff4ae1542e0840d9"
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L8/TheConveyorFork-v2.png",
+          "sha256": "bd1bc16bdc4e033b2ec8dc9ee9bfa6c9d109c7c72a17fec104d25ec042fdd4fe",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheConveyorFork-v2.jpg",
+          "thumbnailSha256": "87950f44c28f77c257861d965597fbc17981f91bdadad0f6c75c57758ad6c4ec",
+          "recordPath": "art-source/room-illustrations/L8/TheConveyorFork/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheConveyorFork/v2.prompt.txt",
+          "promptSha256": "297793f8f6db9906a9598805584751ecfa61484e0158d97f39209861c6fe3007",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "The far store now contains solid grey stamped blocks; guarded high dry gantry and live-steam lower belt retain their source contrast.",
+              "The same distant store threshold serves the illustrated two-way crossing; no local duct control or clean third bypass is supplied."
+            ],
+            "findings": [
+              "The lower belt's final landing/arrival disappears beyond the frame. This illustration does not establish its endpoint geometry or usable native route."
+            ],
+            "incidentalInterpretation": [
+              "Guard form, spans, stamps, machinery and lighting are art readings. Foreground spoked wheel belongs to belt machinery, not the separate duct-vent control.",
+              "The edit request names the provider's original v1 path. The project reference is a byte-identical retained copy, not a different input."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "guarded-gantry-and-steam-belt",
+          "physicalLocationId": "TheConveyorFork",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheConveyorFork-v1.png",
+              "sha256": "16fd993aca4051e5beb4290ca601ff97cad771f9fe0c6c2a8405eb5df8303fa0"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheVentControl",
@@ -13187,17 +13262,94 @@
         "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
         "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
         "passageSha256": "55114b956e33e6dab8f82ce29c3c60bc1fb61286e9e4d18b999298fa588bdfbc",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheVentControl.twee"
       },
       "originalDescription": "A control station off the catwalk: a panel of greased levers and a single great duct-vent wheel, labelled in the works' patient hand. Throw it and the rendering-steam that crosses the conveyor down the line gets carried off up the flue instead — for the floor's sake, not yours, but it works the same either way.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "off-catwalk-duct-control",
+        "physicalLocationId": "TheVentControl",
+        "reason": "Separate off-catwalk station with greased levers and one great duct-vent wheel, initial not vented. Only DUCT VENT wording is retained as artist text; minor plates are unreadable, not invented named functions. No diverted plume, operated control, native linkage or solved crossing adopted. Sole source return stays ForemansWalk."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L8/TheVentControl-v1.png",
+          "sha256": "12f560a2a268b371af2c7aa963cf8e932644e127a7eaac0aa5f268b8caf9a8fb",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheVentControl-v1.jpg",
+          "thumbnailSha256": "d4cc9019b6eb26d3e950b56ab29848904e6dbdefe5152728d7f118044b51ab5d",
+          "recordPath": "art-source/room-illustrations/L8/TheVentControl/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheVentControl/v1.prompt.txt",
+          "promptSha256": "7b9a826071787d99858111fdc679391f395c6a59f7142a7170faa3b9146912d2",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "A separate side station holds the great wheel and greased lever panel."
+            ],
+            "findings": [
+              "Generated specific Intake/Mix/RenderFeed/LineBypass lever labels and explanatory arrows invent control functions.",
+              "Visible plume beside the flue can imply the already-vented outcome; initial pre-action state needs no such diverted flow."
+            ],
+            "incidentalInterpretation": [
+              "DUCT VENT wording itself is an art choice; the source only describes patient handwriting."
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "off-catwalk-duct-control",
+          "physicalLocationId": "TheVentControl",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheForemansWalk-v1.png",
+              "sha256": "76e1faebe5e65c8304927f2a4d8aea8a00371ba5453a21f3ff4ae1542e0840d9"
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L8/TheVentControl-v2.png",
+          "sha256": "b28735e0c2fbae9f254fa669117b50c22e72d967683ed68d7f29fc5a6d757043",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheVentControl-v2.jpg",
+          "thumbnailSha256": "4c39715c7e7f5ca53003cc68a9cf45bce4316cfffb1c67032daef2a883183172",
+          "recordPath": "art-source/room-illustrations/L8/TheVentControl/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheVentControl/v2.prompt.txt",
+          "promptSha256": "1a26385e2414924bacb09f33b5c685e81cbd3f781d065913d687fd81ceaaa49f",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Separate off-catwalk panel, greased levers and one great duct wheel remain intact.",
+              "Specific invented lever functions/instruction chart are removed or unreadable; no diverted plume is shown at the flue."
+            ],
+            "findings": [
+              "Minor lever plates retain unreadable paint marks; no specific function, mapping, flow or solved crossing is certified."
+            ],
+            "incidentalInterpretation": [
+              "Visible DUCT VENT wording is an artist-selected diegetic label, not exact original text. Duct linkage, access shape and fixture dimensions remain illustrative.",
+              "The original passage calls the choice a lever while describing the wheel fighting/giving; both levers and wheel are retained without rewriting the source.",
+              "The edit uses original provider v1; the linked retained copy matches its bytes."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "off-catwalk-duct-control",
+          "physicalLocationId": "TheVentControl",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheVentControl-v1.png",
+              "sha256": "12f560a2a268b371af2c7aa963cf8e932644e127a7eaac0aa5f268b8caf9a8fb"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheColdStore",
@@ -13217,17 +13369,56 @@
         "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
         "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
         "passageSha256": "693c80948c64a194a39c281e390ee58647033d17cd563bfb232010a5abe9ed7a",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheColdStore.twee"
       },
       "originalDescription": "The cold-store is a still, cool room stacked with set tallow in grey blocks, and among the blocks the oddments the line never got around to rendering — including a little coin, pocketed by some hand the works has long since used up.\n\nThe cold here is the deepest you've felt in hell, and the quietest. The blocks are stacked to the roof in dim grey aisles, each one true-cornered and stamped, the breath of the boil finally gone out of the air so that for once you can hear your own movement — your feet, your heart, the small sounds of a thing still running. The oddments turned up between the stacks are the litter of a hundred such hands: a buckle, a button, a coin gone green at the edge, the indigestible bits the process passed over and nobody came back for, because the works only ever comes back for what pays.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "roof-high-grey-tallow-store",
+        "physicalLocationId": "TheColdStore",
+        "reason": "First-entry description of roof-high true-cornered stamped grey set-tallow blocks and ungleaned oddments: buckle, button and green-edge coin. Original automatic coldStoreLooted/coin grant immediately follows that description and remains intact, not optionalized. Later stripped stock is the same place. Stamp motifs, stock count, racks and aisle geometry are illustration choices."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L8/TheColdStore-v1.png",
+          "sha256": "74a3c6a04246b10155a04a3c45a257ec155a1188088b22dabeced613c0e7a0b9",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheColdStore-v1.jpg",
+          "thumbnailSha256": "ccb9b3ed98ba7d24854613070128c0015427041fff6860ef8308815245c149af",
+          "recordPath": "art-source/room-illustrations/L8/TheColdStore/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheColdStore/v1.prompt.txt",
+          "promptSha256": "d3293e44aef286f4cb6e9560b40d93894446ecf13e2551c453f40f7a1a627978",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "True-cornered grey set-tallow blocks fill dim roof-high aisles, distinct from Cooling's cream slabs.",
+              "Buckle, button and green-edge coin are visible among the lower blocks before the original automatic first-entry collection."
+            ],
+            "findings": [
+              "The selected instant precedes the original code's automatic coldStoreLooted and coin grant; the picture does not convert that behavior into an optional action."
+            ],
+            "incidentalInterpretation": [
+              "Decorative star/sun stamps, exact block count, aisle dimensions and old rack construction are illustration choices, not a new sigil, stock list or physical map.",
+              "Cold air and the source's emotional associations are visual atmosphere, not physiological or gameplay proof."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "roof-high-grey-tallow-store",
+          "physicalLocationId": "TheColdStore",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheCooling-v2.png",
+              "sha256": "b76cfb44d7bb31ec5fcbaabbc7605a06574de5cbcac218add6fbf89bf8f0b997"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheBrimstoneShore",
@@ -16432,7 +16623,8 @@
         "bodyDigest": "086384cd86ff5581ff96561405f5d4dbbe47774c209ea10161f49d9e10087a72"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial unvented, unlooted two-way crossing: one guarded high dry gantry and lower live-steam belt toward the same ColdStore. Duct control remains back off the catwalk in its own station. Lower belt endpoint geometry is obscured/unbound; no third bypass, payment/combat/filth or cleared-route outcome adopted. Later looted/absent-guard branch is the same place."
     },
     {
       "passageId": "TheVentControl",
@@ -16444,7 +16636,8 @@
         "bodyDigest": "3cd56f2813a354bb50487168f70ed44323940095dc497dd6895fcd6d9512fb0f"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Separate off-catwalk station with greased levers and one great duct-vent wheel, initial not vented. Only DUCT VENT wording is retained as artist text; minor plates are unreadable, not invented named functions. No diverted plume, operated control, native linkage or solved crossing adopted. Sole source return stays ForemansWalk."
     },
     {
       "passageId": "TheColdStore",
@@ -16456,7 +16649,8 @@
         "bodyDigest": "0d30970d92d38c591fd4a88076e0b775ef4373e886d52aa2ff4b3399f42a1a5d"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "First-entry description of roof-high true-cornered stamped grey set-tallow blocks and ungleaned oddments: buckle, button and green-edge coin. Original automatic coldStoreLooted/coin grant immediately follows that description and remains intact, not optionalized. Later stripped stock is the same place. Stamp motifs, stock count, racks and aisle geometry are illustration choices."
     },
     {
       "passageId": "EndingRendered",
