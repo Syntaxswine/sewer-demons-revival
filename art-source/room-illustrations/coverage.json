@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 94,
-    "queuedPlaces": 93,
+    "selectedIllustrations": 98,
+    "queuedPlaces": 89,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -7588,17 +7588,51 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "258d391d4f2029218482a2d2429e267485ba29a76109fe81031eb2fefcac32ec",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-HellTavern.twee"
       },
       "originalDescription": "The Hellmouth Inn keeps no walls worth the name — a long open-air bar thrown up under a leaning roof at the very lip of a fire-arch, where a thread of the mouth's own flame pours out across the cobbles and never once goes cold. Demons hunch along the rail on low stools, easy as men after a shift; a castle's black teeth stand against the burning sky behind them. Over the door hangs the sign.\n\nA burning mouth ringed with faces — the grinning and the damned crowded shoulder to shoulder around the same hole — and under it, in a hand that tried for cheerful, the Hellmouth Inn. Up close it is loud and warm and almost — almost — like one above: a fire, a bar, patrons hunched over cups, an entertainer in the corner doing something with its own ribcage that draws scattered applause. You could almost forget where you are, which is of course exactly what the place is for. A barkeep slides you a cup you do not drink — a big soft-spoken fellow in a stained apron you find you'd sooner not look at head-on, something wrong about his eyes, or about how many of them seem to be on you at once.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "open-air-tavern",
+        "physicalLocationId": "HellTavern",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/HellTavern-v1.png",
+          "sha256": "3e72c8665910dab4c21d34ad34c9e77cc594d2514ecdf81cc37a7da5fdf6283e",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-HellTavern-v1.jpg",
+          "thumbnailSha256": "6ba3678be2d897338bc2737c48d1e39579bc1ad87b7d1432fde1ad3f70ea8af6",
+          "recordPath": "art-source/room-illustrations/L6/HellTavern/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/HellTavern/v1.prompt.txt",
+          "promptSha256": "b9007a5fd803a8901a25a35ef2b60503cb27433c6fa6f00172e495d9068da5b3",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Long open-sided bar beneath leaning roof at a fire arch, with distant black castle teeth",
+              "Source mouth-and-faces sign with Hellmouth Inn lettering",
+              "One obliquely viewed fly-faced apron barkeep, undrunk cup, low-stool patrons, ribcage entertainer and live scrap-rat with bettors"
+            ],
+            "findings": [
+              "Initial scene before drinking/work/contest/fight. Fire at the left threshold is partly cropped; exact cobble-flow and all lighting are illustration, not a flame hazard. The detailed counter encounter remains the same barkeep/tavern."
+            ],
+            "incidentalInterpretation": [
+              "Roof/arch/castle/sign designs, barkeep/compound eyes/clothes, patrons, skeletal performer, rat form, bar dimensions and backway placement"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "open-air-tavern",
+          "physicalLocationId": "HellTavern",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheFlyOnTheWall",
@@ -7618,17 +7652,67 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "1f3e1c19da35464d0c0b127a49f29b9563dea3c5e634dee8c8f8423248e6ffdd",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheFlyOnTheWall.twee",
+        "descriptionSelection": {
+          "startLine": 388,
+          "endLine": 400,
+          "label": "Ordinary initial counter encounter before tipping",
+          "sha256": "cabf35199cc7c324aedd5177b081dd90eed8d9eb271937b85d80ccd375e141bd"
+        }
       },
-      "originalDescription": "",
+      "originalDescription": "You let yourself look straight at the barkeep at last, and the barkeep looks back with everything he has. The face you'd been not-looking-at is a fly's: two great wet domes of eye, each one a thousand smaller eyes, every facet holding its own little copy of you and the fire and the room. He sets down the glass he is forever polishing, folds two delicate hands on the marble, and when he speaks it is without a mouth — a sound that arrives behind your ears rather than in them.\n\nI am the fly on the wall, he says, not unkindly. Every wall. I have sat on all of them, in this place and the deeper ones, and a fly sees a great deal that reckons itself unwatched. He sets the clean glass down in front of you and folds two delicate hands, in no hurry at all. But I am a barkeep before I am an oracle, friend, and a barkeep talks to a man who's bought something and left a little for the help. Stand us a round; leave a coin on the bar for the fly. Then we're friends — and friends talk.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "tavern-counter-encounter",
+        "physicalLocationId": "HellTavern",
+        "reason": "The same HellTavern barkeep viewed straight at the same marble counter; distinct source encounter identity, not another room or second bartender. Ordinary initial branch, before tipping/information."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheFlyOnTheWall-v1.png",
+          "sha256": "3322741f052a213e272fe79966ec0a168fdf12b6952b48823aacb6e0038b8f89",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheFlyOnTheWall-v1.jpg",
+          "thumbnailSha256": "f74e1905d3373f050236dbee7df90aef363880e4b7e5cfdaf3d67fc677308b4b",
+          "recordPath": "art-source/room-illustrations/L6/TheFlyOnTheWall/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheFlyOnTheWall/v1.prompt.txt",
+          "promptSha256": "c9f539550aaf36b0dbf648987e78be6a37002d54c4fcae4b8db19cdee14ac19a",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Same broad apron barkeep, marble and open-air tavern identity as the wide picture",
+              "Two compound domes carry repeated fire/bar glints; mouthless face, folded hands and set-down clean glass",
+              "Separate counter close scene preserves TheFlyOnTheWall identity within HellTavern"
+            ],
+            "findings": [
+              "Initial ordinary branch before tipping or buying information; no word/grimoire effect. Exact facets/reflections, hands and appearance are art interpretation, not player/character rig or source-action adoption."
+            ],
+            "incidentalInterpretation": [
+              "Barkeep anatomy, reflected tiny shapes, counter/glass/taps and framing"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "tavern-counter-encounter",
+          "physicalLocationId": "HellTavern",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/HellTavern-v1.png",
+              "sha256": "3e72c8665910dab4c21d34ad34c9e77cc594d2514ecdf81cc37a7da5fdf6283e"
+            }
+          ],
+          "sourceDescriptionSelection": {
+            "startLine": 388,
+            "endLine": 400,
+            "label": "Ordinary initial counter encounter before tipping"
+          }
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheBackAlleys",
@@ -7648,17 +7732,93 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "434a879d1d895c9abefaaf965eab84f50c864a88c4eec8d177d35282530f5153",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheBackAlleys.twee"
       },
       "originalDescription": "Behind the lit stalls the Shambles show their working: a warren of back alleys where the carnival keeps what it doesn't put on display — the crates and the slop and the off-duty barkers smoking something that glows, the seams and stitches of the fairground, the place the fun is assembled and the place it is, afterward, swept up. The alleys link the market and the tavern the short way, away from the midway's press, and they are quieter, and the quiet is worse, because out here you can hear the carnival the way you hear a slaughterhouse from the car park: as a sound a happy place should not, underneath, be making.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheBackAlleys",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheBackAlleys-v1.png",
+          "sha256": "7cc213299cf9f3d0a4ec4a57218abfb7c59d537d7d76693b0226ba7388637b45",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheBackAlleys-v1.jpg",
+          "thumbnailSha256": "df84454f4fdad9fcfeeac0bbabfa3a65b4afcf372f8b724b56353da8077db820",
+          "recordPath": "art-source/room-illustrations/L6/TheBackAlleys/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheBackAlleys/v1.prompt.txt",
+          "promptSha256": "4057857dd1e313449e77214e97ff33399440d5c6478d0104310b50ff48fe41ec",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Patched awning backs/stitches, crates/slop, three off-duty adult barkers with small cool glowing smoke",
+              "Quiet through-route and covered cart edge, no pooled smoke den or body effect"
+            ],
+            "findings": [
+              "The small near stair climbs toward a raised booth opening instead of descending below alley level. Replace with a floor-opening descent, preserving the level market–tavern backway."
+            ],
+            "incidentalInterpretation": [
+              "Barkers/clothes/pipes, cart/awnings/crates, alley turns and light"
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheBackAlleys",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/HellMarket-v2.png",
+              "sha256": "8a32f982b30781403e33cd8b9634ffa87bd852ad59b76a6580ed8646df1c7e2f"
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L6/TheBackAlleys-v2.png",
+          "sha256": "a0bbeec803c3bc36501c7a73d4e65e52425f5d5c2af37373e9b3110e102b1203",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheBackAlleys-v2.jpg",
+          "thumbnailSha256": "56af243e65868dbe24325c7d98cbb52cfa965f12b94392a73e4e2416bcc509b9",
+          "recordPath": "art-source/room-illustrations/L6/TheBackAlleys/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheBackAlleys/v2.prompt.txt",
+          "promptSha256": "996c0496e08122e9ff4b9a21df02df3e7788fc93c7c4ce420c432b9c0ed3976e",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Patched backs/stitches, crates/slop and three adult off-duty barkers with cool pipe glow retained",
+              "Small wet floor-opening stair drops below paving; broad level through-path remains separate",
+              "Covered cart and warm bar approach stay background hints"
+            ],
+            "findings": [
+              "Initial offer, no visitor smoke/healing/identity outcome. Direct market–tavern backway retained; exact turns/widths and lower relationship of market Gullet link to alley still link remain unbound, no invented junction or room."
+            ],
+            "incidentalInterpretation": [
+              "Barkers/pipes, cart/crates/stitches, alley/stair/rail shapes and lighting"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheBackAlleys",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheBackAlleys-v1.png",
+              "sha256": "7cc213299cf9f3d0a4ec4a57218abfb7c59d537d7d76693b0226ba7388637b45"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheStill",
@@ -7678,17 +7838,51 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "3e899652dbc23412645cacc726b67841fc0a89405458b75064d6b600ae3938d3",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheStill.twee"
       },
       "originalDescription": "Down the wet stair the noise of the fair thins to nothing and a different sound takes over: a slow tarry drip, and under it a low animal seethe, like a pot forgetting it was ever water. This is where the sewer is cooked. Vast bellied vats sweat along the walls, fed by pipes that come straight up out of the muck, and the deep's own filth turns over in them slow and brown and, God help you, ripe — and somewhere in the heat a thin bright thread of it is running off a coil into a jar, clear as guilt, which is the brew the taps upstairs pour warm to men who came in for the one. The stillmen work it half-sunk and unhurried, big bloated things gone the colour of what they tend, and the reek is a physical weight, and it is not, quite, entirely awful, and the not-quite is the part that costs.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheStill",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheStill-v1.png",
+          "sha256": "ce779549b2f2ffacd7f66f4d207304a5d57b053649064bf396d94f9b0aed5f6f",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheStill-v1.jpg",
+          "thumbnailSha256": "6598014311f98ff00b17f3bfa29dd349874cc9740bea1356254746469e45427c",
+          "recordPath": "art-source/room-illustrations/L6/TheStill/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheStill/v1.prompt.txt",
+          "promptSha256": "8a871d8e9799679a8c655e790b7490a8d61acef4b5144b4125e03413ba528e8b",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Sweating bellied vats, risers from muck, slow brown mash and a clear bright coil-to-jar stream",
+              "Three half-sunk brown-grey clothed stillmen; one considers the newcomer while the others work",
+              "Return stair climbs toward carnival warmth; other fumes approach leaves destination unseen"
+            ],
+            "findings": [
+              "Initial encounter before a shift/wage/drink; no coin, brew consumption or vice effects. Local steam is not TheGuttering's smoke-person/wisps. Exact plumbing/materials and worker bodies are illustrative."
+            ],
+            "incidentalInterpretation": [
+              "Vat/coil/jar design, flow/thread width, worker appearance/count, muck level, pipes and room/stair positions"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheStill",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheGuttering",
@@ -11781,7 +11975,7 @@
         "bodyDigest": "ef2f563fcc36e04fa807a5bd0fcdad310dd56a48a6689255acb82dd13c0591c1"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheFlyOnTheWall",
@@ -11793,7 +11987,7 @@
         "bodyDigest": "70e48874359b1229d99c717fec7e02ff3cf1780df86068ae2ae5b0f29f356af4"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheDrinkingContest",
@@ -11805,7 +11999,12 @@
         "bodyDigest": "bb9b39b9664a4caeaa1243bcb9211680b0b573522ccc8d866a9a9b303bb46ae3"
       },
       "coverageDisposition": "system/action/return/support passage; no invented standalone physical room",
-      "imageCoverage": "no-room-image-required-by-this-classification"
+      "imageCoverage": "no-room-image-required-by-this-classification",
+      "artAssessment": {
+        "physicalLocationId": "HellTavern",
+        "pictureStatus": "action-outcome-not-separately-illustrated",
+        "reading": "Win/loss text at the same tavern rail, not a new physical room. Selected wide tavern and initial barkeep close scene depict no contest challenger, drinking result, winnings, dose or body effect. Original action identity/effects retained unchanged."
+      }
     },
     {
       "passageId": "TheBackAlleys",
@@ -11817,7 +12016,7 @@
         "bodyDigest": "c14fed9086b08c8864e670b65122cc2fe25a9eaba9950f87d52771f449f8dd22"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheStill",
@@ -11829,7 +12028,7 @@
         "bodyDigest": "b0e1b9565197608f96b1039d788b22da60ff694584f114464286a8e353231f0f"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheGuttering",

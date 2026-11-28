@@ -1,0 +1,107 @@
+:: TheFlyOnTheWall [carnival]
+<<roomart "flybartender">>
+<<if setup.isSimple()>>
+You look straight at the barkeep and the barkeep is a fly — a big one, all eyes — and your
+mouth comes open looking at it and does not, quite, close again.
+
+//Oh,// he says, and it arrives behind your ears, and it is gentle, and the gentleness is the
+worst thing in the room. //Oh, friend. Right down to the floor, you've gone.// He sets his glass
+aside slow, the way a man moves slow near a thing that spooks easy. //Keep your coin. There's no
+trade to be had with what's left of you, and I haven't the heart to take it for nothing.//
+
+He leans on his folded hands and talks small, because small is the size of what you can hold now.
+//The big mouth. That you were carried in by. The marks cut over it.// He waits, after each piece,
+to watch it land. //They are //words.// You could //learn// them. Go and stand under them — that's
+all — go and stand under the words.// Something that is almost sorrow crosses a few hundred facets
+at once, because he can see, even as he says it, that it has already gone out of you like water
+through a grate. //...Aye. Never mind, friend. Drink your drink. The drink's the part that stays.//
+
+<<link "Drink the drink, and go">><<goto "HellTavern">><</link>>
+<<else>>
+You let yourself look straight at the barkeep at last, and the barkeep looks back with
+everything he has. The face you'd been not-looking-at is a fly's: two great wet domes of
+eye, each one a thousand smaller eyes, every facet holding its own little copy of you and
+the fire and the room. He sets down the glass he is forever polishing, folds two delicate
+hands on the marble, and when he speaks it is without a mouth — a sound that arrives behind
+your ears rather than in them.
+
+//I am the fly on the wall,// he says, not unkindly. //Every wall. I have sat on all of
+them, in this place and the deeper ones, and a fly sees a great deal that reckons itself
+unwatched.// He sets the clean glass down in front of you and folds two delicate hands, in
+no hurry at all. //But I am a barkeep before I am an oracle, friend, and a barkeep talks to
+a man who's bought something and left a little for the help. Stand us a round; leave a coin
+on the bar for the fly. Then we're friends — and friends talk.//
+
+<<if $flyTipped>>
+You have stood him his round and left a coin under the saucer, and it has bought you the
+full warm weight of his attention: he leans in on his folded hands, friendly now, and waits
+for the question.
+
+<<if not $heardOfGrimoire>>
+<<linkreplace "Ask what's worth knowing down the stall row">>
+<<set $heardOfGrimoire to true>>
+//The privy,// he says, and a ripple of amusement crosses a few hundred facets at once.
+//The shut stall, the one nobody is ever in — the one with the pink light coming up out of
+the hole like a sunrise pointed the wrong way. There's a book in there. //Was// a book. It's
+bog-roll now, but the words are still good words, the kind a person could //learn// from, if
+a person could catch the stall open and could read what's printed on it. Two of the regulars
+were on about it not an hour past, right where you're sitting.//
+<</linkreplace>>
+<</if>>
+
+<<if not $heardOfWord>>
+<<linkreplace "Ask about the mouth you were carried in through">>
+<<set $heardOfWord to true>>
+//The arch,// he says. //All those names cut into the stone over the throat. Everyone takes
+them for a tally — the roll of every poor soul the mouth has ever swallowed. And it //is//
+that. But a list is a thing that was //written//, friend, and a thing that was written can be
+//read//, and reading it the right way is the oldest trick there is down here. The daylight
+never taught you a word like that one. The dark will, if you go back and stand under it like
+you mean to.//
+<</linkreplace>>
+<</if>>
+
+<<linkreplace "Ask what he sees when he looks at you">>
+A thousand small copies of you turn the question over at once.
+<<if setup.isDim()>>
+//I see there's less of you home than there was,// he says, gentle as anything, and means it
+kindly, which is the worse for it. //No judgement in it — but you came in for the talking,
+friend, and the talking's mostly wasted on you now; it goes in and finds no one to keep it.
+That's the cruel little mercy of going simple: you won't fret the loss, because fretting's the
+first thing to go. Drink your drink. The drink still lands.//
+<<else>>
+//I see how much of the room you've got on you already,// he says, gentle as anything. //It's
+no judgement — we've all got the room on us; that's what a room like this is //for//. I only
+mean: you came in to be served, and you're halfway to being a regular, and you never felt the
+turn. Nobody ever does. That is the one good use of a fly on the wall — to tell you the wall is
+nearer than it looks.//
+<</if>>
+<</linkreplace>>
+
+<<else>>
+
+<<if $coins gte 2>>
+He waits, all those eyes patient and pleasant, until you do the small expected thing.
+<<link "Buy a round, and tuck a coin under his saucer for the fly">>
+<<set $coins to $coins - 2>><<set $flyTipped to true>><<corrupt "torso" "pig" 2>>
+<<goto "TheFlyOnTheWall">>
+<</link>>
+<<else>>
+He waits, pleasant and patient, until it becomes plain you have nothing on you to spend —
+and then, not unkindly, he turns back to polishing his glass. A fly keeps his walls for
+paying friends; come back with a coin or two in your pocket and he will talk.
+<</if>>
+
+<</if>>
+
+<<link "Thank him, and turn back to the bar">><<goto "HellTavern">><</link>>
+<</if>>
+
+
+/* ---------- THE DRINKING CONTEST (the sewer-brew con — owner 2026-07-20) ----------
+   An EASY con check with an INVERTED payoff: win and you drank a whole contest to do it (purse
+   + the big dose, brew rules you fastest); lose and you only had the one measure (no coin, a
+   smaller forfeit). The better you hold your drink, the harder you are hooked — the coin is the
+   bait. setup.drinkingContest() does the check + both doses (setup.drinkBrew) + the purse. EV
+   verified a sucker's game, not a coin faucet (docs/COMBAT.md "The drinking contest"). */
+
