@@ -1,0 +1,109 @@
+:: HellTavern [carnival]
+<<roomart "HellmouthInnOutside">>
+The Hellmouth Inn keeps no walls worth the name — a long open-air bar thrown up under
+a leaning roof at the very lip of a fire-arch, where a thread of the mouth's own flame
+pours out across the cobbles and never once goes cold. Demons hunch along the rail on
+low stools, easy as men after a shift; a castle's black teeth stand against the burning
+sky behind them. Over the door hangs the sign.
+<<roomart "HellmouthInnLogo">>
+A burning mouth ringed with faces — the grinning and the damned crowded shoulder to
+shoulder around the same hole — and under it, in a hand that tried for cheerful, **the
+Hellmouth Inn**. Up close it is loud and warm and almost — almost — like one above:
+a fire, a bar, patrons hunched over cups, an entertainer in the corner doing something
+with its own ribcage that draws scattered applause. You could almost forget where you
+are, which is of course exactly what the place is for. A barkeep slides you a cup you do
+not drink — a big soft-spoken fellow in a stained apron you find you'd sooner not look at
+head-on, something wrong about his eyes, or about how many of them seem to be on you at once.
+
+<<linkreplace "Drink the cup the barkeep slid you, just this once">>
+<<corrupt "torso" "pig" 6>>
+You drink. It is warm and it is good and it tastes of the tavern itself, of somewhere-you-belong,
+and it goes down easy and stays down, and a little of the room takes up quiet residence in you,
+glad to be home.
+<</linkreplace>>
+
+Behind the free cup the barkeep slides every soul that stops here, the taps pour something the
+house actually charges for — a cloudy, low, evil-smelling measure the regulars call //sewer-brew//,
+drawn (they say) off a still somewhere down in the wet, where the deep cooks its own water into
+something a body will pay to swallow. It is not for belonging. It is for the nerve it puts in a gut
+that hasn't any, and the way it makes the floor stop tilting for a while; and the men hunched over it
+have the look of men who came in for the one and are three years into the barrel.
+<<if $coins gte setup.SEWERBREW_PRICE>>
+<<linkreplace "Buy a measure of sewer-brew (3 coins)">>
+<<set $coins to $coins - setup.SEWERBREW_PRICE>><<set _b to setup.drinkBrew()>><<nobr>>
+You put your coin down on the wet wood and drink the thing off. It is vile, and it is warm, and it goes
+off in your chest like a small brown sun — and for the length of that warmth the nerve comes back into
+you and the room holds level and you understand exactly why a man would sell his back for the next one.
+Then something oily and patient takes the moment's measure of you in return, and settles in where the
+nerve had been.
+//(+<<= _b.heal>> vigor<<if _b.mana gt 0>>, +<<= _b.mana>> mana<</if>>; <<= _b.bite>> filth worked into your gut, and the want of it set a notch deeper)//
+<</nobr>><</linkreplace>>
+<<else>>
+//(a measure costs <<= setup.SEWERBREW_PRICE>> coin, and your purse is too light for even the one — this time.)//
+<</if>>
+
+The barkeep doesn't move on to the next patron. He stays in front of you, polishing a glass
+that is already clean, all that wrong attention angled your way, plainly willing — plainly
+//wanting// — to talk.
+<<link "Look at him straight, and have a word">><<goto "TheFlyOnTheWall">><</link>>
+
+The barkeep tips his head at the taps and the crowded room, and the offer is plain
+enough without a mouth to make it: there is always a turn to be had behind the bar. How hard you
+work it — and how much of yourself you let the room have — is your own affair, and the coin scales,
+the way coin always does, with what you're willing to spend to earn it.
+
+<<linkreplace "Keep your head down — pour, serve, say little">>
+<<set _seg to setup.SEGMENTS.random()>><<set _amt to random(2, 4)>><<corrupt _seg "pig" _amt>>
+<<set _pay to random(3, 5)>><<set _got to setup.gainCoins(_pay)>>
+You work the quiet end of the bar with your eyes down, pulling the warm cup and sliding it on
+without catching a single gaze, and the shift passes over you light — <<if _got gt 0>><<= _got>> coin<<if _got neq 1>>s<</if>><<else>>coin that curdles to rubbish in your grip before you can pocket it<</if>>
+and only a little of the room soaking in where you weren't watching. Honest work, near enough; the
+//near enough// is the part that costs.
+<</linkreplace>>
+
+<<linkreplace "Work the difficult ones — the regulars nobody else will serve">>
+<<set _seg to setup.SEGMENTS.random()>><<set _amt to random(4, 7)>><<corrupt _seg "pig" _amt>>
+<<set _pay to random(7, 11)>><<set _got to setup.gainCoins(_pay)>>
+There are customers the other hands leave alone — the ones that want the cup poured a particular
+wrong way, that lean in too close and ask you things, that tip well precisely because they know
+what the closeness costs you. You serve them, and you are good at it, and you come away
+<<if _got gt 0>><<= _got>> coin<<if _got neq 1>>s<</if>> richer<<else>>with a fist of coin that rots to rubbish before you can spend it<</if>> and wearing more of the room than you'd like, the
+belonging gone a little deeper in for every regular you learned to keep happy.
+<</linkreplace>>
+
+<<linkreplace "Drink with the patrons — stop serving them and start being one">>
+<<set _amt to random(9, 14)>><<corrupt "torso" "pig" _amt>>
+<<set _pay to random(12, 18)>><<set _got to setup.gainCoins(_pay)>>
+You come round the bar and sit down on the wrong side of it and drink with them, cup for cup, and
+it is the easiest and warmest thing you have done since the sack came down — and the worst, because
+they //love// you for it, fold you into the round like you were always theirs, and tip like family,
+because for an hour you were. You pocket <<if _got gt 0>><<= _got>> coin<<if _got neq 1>>s<</if>><<else>>a fistful that curdles to rubbish in your pocket<</if>> and a great warm
+slug of the tavern besides, and when you stand the floor is a half-step further off than it was, and
+you are a half-step further in.
+<</linkreplace>>
+
+<<if setup.contestOffered()>>
+Down the rail a big bloated thing with the still's own reek baked into its apron has been watching you
+drink, and now it slaps the wet wood and shows you a grin with too many teeth in it and pushes a full
+measure across to sit beside yours. It doesn't need a mouth to make the wager plain: cup for cup, you and
+it, and the coin of every soul at the rail riding on whoever's still sitting up at the end. They think
+they know how this goes — the mark never holds his drink. They are already laughing, already counting it.
+<<link "Take the wager — match it cup for cup for coin">><<goto "TheDrinkingContest">><</link>>
+<</if>>
+
+In the back, where the floor is sticky and the light is bad, a demon rat the size
+of a dog is worrying at a heap of scraps, and a circle of patrons is laying bets.
+//Coin for anyone who'll put the vermin down,// the barkeep says, without a mouth.
+//They breed in the walls. We're none of us fond of them.//
+
+<<scentof "rat">>
+<<link "Take the fight — put down the rat for coin">>
+  <<run setup.startFight("rat", "HellTavern")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Slip down a back alley to the market">><<goto "TheBackAlleys">><</link>>
+<<link "Out to the midway">><<goto "TheMidway">><</link>>
+
+
+/* ---------- THE FLY ON THE WALL (the barkeep, up close — info broker) ---------- */
+

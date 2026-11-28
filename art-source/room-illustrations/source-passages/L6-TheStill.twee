@@ -1,0 +1,70 @@
+:: TheStill [carnival]
+Down the wet stair the noise of the fair thins to nothing and a different sound takes over: a slow
+tarry //drip//, and under it a low animal seethe, like a pot forgetting it was ever water. This is
+where the sewer is cooked. Vast bellied vats sweat along the walls, fed by pipes that come straight up
+out of the muck, and the deep's own filth turns over in them slow and brown and, God help you, //ripe//
+— and somewhere in the heat a thin bright thread of it is running off a coil into a jar, clear as guilt,
+which is the brew the taps upstairs pour warm to men who came in for the one. The stillmen work it
+half-sunk and unhurried, big bloated things gone the colour of what they tend, and the reek is a
+physical weight, and it is not, quite, entirely awful, and the //not-quite// is the part that costs.
+
+<<if not $stillmanHeard>>
+One of the stillmen straightens off a vat and considers you with the patience of a thing that has
+watched a great many marks come down this stair.
+<<linkreplace "Hear the stillman out">><<nobr>><<set $stillmanHeard to true>>
+//Work's honest enough,// it says, and its voice comes up bubbling. //Hard, and wet, and it don't pay
+much — coin's for them upstairs, the market and the wheel; down here we're where the money //isn't//.//
+It tips the running jar, fond. //But we never run short of the //one// thing. So we pay a man in what we
+//make//. Take your night's keep in the drink and you'll not go without — that's the offer, and it's a
+fair one, and//— it shows you a wet grey grin —//every last one of us took it. You start taking your wage
+in the barrel, and one day you look up and you're the barrel, and you don't mind, because the barrel
+doesn't.//
+<</nobr>><</linkreplace>>
+<<else>>
+The stillman gives you the nod of a thing you work beside now, and turns back to the coil; the shift
+doesn't say it twice.
+<</if>>
+
+There is work here for anyone with a strong enough stomach and few enough choices. What you take for it
+is your own affair.
+
+<<linkreplace "Carry water to the mash — light work, keep your head up out of the reek">><<nobr>>
+<<set _s to setup.stillShift("light")>>
+You haul and pour and keep your face turned from the worst of it, and it is honest and it is nothing, and
+you come away <<if _s.coin gt 0>><<= _s.coin>> coin<<if _s.coin neq 1>>s<</if>> the better<<else>>with a coin that curdles to rubbish before you can pocket it<</if>> and only a little of the wet soaked into you where you weren't watching.
+//(<<= _s.filth>> filth worked into you; <<if _s.coin gt 0>>+<<= _s.coin>> coin<<else>>no coin kept<</if>>)//
+<</nobr>><</linkreplace>>
+
+<<linkreplace "Work the fumes — draw the spirit off the mash, down in the heat">><<nobr>>
+<<set _s to setup.stillShift("hard")>>
+You go down into the heat where the coil runs and you breathe what comes off the mash for hours, and it
+gets into you the way weather gets into a wall, and you come up <<if _s.coin gt 0>><<= _s.coin>> coin<<if _s.coin neq 1>>s<</if>> the better<<else>>with a fist of coin that rots to rubbish before you can spend it<</if>> and wearing more of the still than you walked in with.
+//(<<= _s.filth>> filth worked deep into you; <<if _s.coin gt 0>>+<<= _s.coin>> coin<<else>>no coin kept<</if>>)//
+<</nobr>><</linkreplace>>
+
+<<linkreplace "Take your wage in the drink — coin's for them upstairs">><<nobr>>
+<<set _s to setup.stillShift("inkind")>>
+You work the shift and take your keep the way the stillmen do — in the jar, straight off the coil, still
+warm from the mash. It goes down evil and easy and puts the nerve back in you, and it is the //best//
+part of the day and you understand, drinking it, exactly why not one of them ever left. You pocket
+<<if _s.coin gt 0>>a single coin besides<<else>>no coin — there wasn't any, there never is<</if>>, and carry the rest of your wage out inside you.
+//(the work: <<= _s.filth>> filth into you. the wage: +<<= _s.ration.heal>> vigor<<if _s.ration.mana gt 0>>, +<<= _s.ration.mana>> mana<</if>>; <<= _s.ration.bite>> filth into your gut, and the brew's hook set <<if setup.dominantAddiction() is "brew">>hard — it is the loudest thing in you now<<else>>deeper<</if>>)//
+<</nobr>><</linkreplace>>
+
+<<link "Back up the wet stair to the alleys">><<goto "TheBackAlleys">><</link>>
+<<link "Follow the fumes the other way, where the air goes to gather">><<goto "TheGuttering">><</link>>
+
+
+/* ---------- THE GUTTERING (the smoke creatures' den — owner 2026-07-20; Phase 0 of the FOURTH class,
+   docs/HANDOFF-SMOKE-CREATURES.md) ----------
+   Past the still, the dead-end where the cooked-off vapour and the fair's swept-up smoke and the
+   marsh-light off the muck all pool and thicken — the "off-cuts of the air". Here the aggregate stands
+   up: the SHADOW-PERSON (a person-shape of smoke, soot, and flies, speaking as WE) trailing SMOKE-WISPS
+   (ignis fatuus, the glow that says this-way). Their combat signature is IDENTITY DAMAGE (idmg) — they
+   barely tear flesh but every touch takes a little of what you ARE; the chorus move takes from several
+   segments at once (a miniature of the un-built Phase-3 plurality horror). Built class FILTH for now.
+   Payoff-tie: this is also a faucet for the smoke VICE (draw the glow here). You cannot KILL smoke, only
+   SCATTER it — the cleared lander says so (it thins for now; the haze, and the vice, remain). Grounded:
+   ignis fatuus = luminous swamp-gas off decomposition (cool/pale, mechanism genuinely disputed — no NPC
+   "explains" it); the "we" = siphonophore/colonial-organism biology (many zooids, one animal). */
+

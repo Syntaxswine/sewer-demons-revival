@@ -1,0 +1,52 @@
+:: TheBackAlleys [carnival]
+Behind the lit stalls the Shambles show their working: a warren of back alleys
+where the carnival keeps what it doesn't put on display — the crates and the slop
+and the off-duty barkers smoking something that glows, the seams and stitches of the
+fairground, the place the fun is assembled and the place it is, afterward, swept up.
+The alleys link the market and the tavern the short way, away from the midway's
+press, and they are quieter, and the quiet is worse, because out here you can hear
+the carnival the way you hear a slaughterhouse from the car park: as a sound a happy
+place should not, underneath, be making.
+
+<<linkreplace "Share the off-duty barkers' glowing smoke">><<nobr>>
+<<set _r to setup.drawSmoke()>>
+You take the offered draw because it would be rude not to, and the off-duty barkers grin and make room,
+colleagues already. The glow is cool going down, pale and slow, nothing like a fire — a marsh-light you can
+breathe — and it does not go to your head so much as to your //edges//, which soften. The ache eases. The
+part of you that was minding all this eases too, and does not entirely come back, gone out thin with the
+smoke to hang in the room with everyone else's, so that for a moment you cannot say where you stop and the
+shift begins, and it is a warm and colleague-ly feeling and you do not mind it, which is the thing you
+should have minded.
+//(the glow eases you and diffuses you: +<<= _r.heal>> vigor, <<= _r.total>> of you spread thin across <<= _r.n>> parts — no limb turns, you just go a little less //one thing//)//
+<</nobr>><</linkreplace>>
+
+<<if not $alleyHand>>
+One of the off-duty barkers tips his glowing smoke at you, friendly, colleague to colleague, and seems
+to want a word more than to share a light.
+<<linkreplace "Hear out the off-duty barker">><<nobr>><<set $alleyHand to true>>
+//Don't mind us — this is just where they build it, and where they sweep it up after. Every fair's got
+a back of house, and this is ours.// He draws on the glow without looking at it. //I came down a mark,
+same as you. Owed a night's keep, so I took a night barking a stall. Just the one. You only ever take
+the one.// A shrug, easy, professional. //Now I'm on the rota. Couldn't tell you which half of what I
+say is still me and which half's the patter — stopped being able to tell, is the thing. You stop
+minding, and then you stop being the one who'd have minded.// He nods toward the wet stair behind the
+market, where the off-cuts go. //Down's where it all ends up, anyhow. No hurry.//
+<</nobr>><</linkreplace>>
+<<else>>
+He's back at the smoke, working a knot out of the next stall's patter; he gives you a colleague's nod
+and nothing more — the shift doesn't talk twice.
+<</if>>
+
+<<link "Through to the market">><<goto "HellMarket">><</link>>
+<<link "Through to the tavern">><<goto "HellTavern">><</link>>
+<<link "Past a confectioner's cart">><<goto "TheConfectioner">><</link>>
+<<link "Down the wet stair, where the off-cuts go">><<goto "TheStill">><</link>>
+
+
+/* ---------- THE STILL (the filth JOB — owner 2026-07-20) ----------
+   The distillery that makes the sewer-brew (the tavern's bought filth drink). Pairs the filth
+   FOOD with its LABOR — grueling, poorly paid in coin, and paying its wages in the DRINK
+   (payment-in-kind: work the vice's source, get hooked on the vice). setup.stillShift(mode) does
+   the corruption/coin/ration; the in-kind wage feeds the brew addiction (dominance → withdrawal).
+   Seeded by the TheBackAlleys alley-hand's "down's where it all ends up". */
+
