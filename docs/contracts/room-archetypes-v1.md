@@ -37,6 +37,18 @@ v1 campaign is an input, preserved byte-for-byte; physical assembly is a separat
 artifact. Its identity includes actual placements, bindings, limits and all
 selected geometry. A seed alone is not a restorable assembly.
 
+`catalogueDigest` is the existing campaign `CONTENT_DIGEST`: the canonical
+semantic digest of `source/catalogue.json`, not a self-hash of the design file.
+It is distinct from the catalogue's recorded LF-normalized byte SHA256. The
+input ledger carries both identities. `libraryId` binds the complete normalized
+design and geometry; an optional separate original design-body hash must be
+named `designDigest`, with its hashing policy explicit.
+
+The design catalogue also carries `materialProfiles`, exactly nine records
+`{levelId, profileId, label, roles}` with unique L1-L9 identity. These preserve
+the level-specific silhouette/material roles rather than implying nine copies
+of the same geometry. Coder publishes the bounded representation of `roles`.
+
 ## Authoring and reuse
 
 Each archetype has `archetypeId`, `revision`, `levelIds`,
