@@ -6,7 +6,7 @@ is `4203a9e8bc465c92ca585d8cd8295c559701432a`. Later illustration and memo chang
 leave that runtime/native asset selection unchanged. Builders can retain their
 fresh branches at that baseline and cherry-pick this contract separately.
 
-The outcome is a local, reviewable portrait-phone playtest: walk the accepted
+The outcome is a reviewable portrait-phone playtest: walk the accepted
 Hellmouth, Arrivals and rear Throat, slide along ordinary walls, use the original
 primer interaction, traverse both stair flights and inspect source-linked story.
 The nine-level generated campaign stays retained; other physical levels and
@@ -193,4 +193,26 @@ Use a loopback preview with reproducible start/stop commands. Any preview retain
 for user review must have source/config/restart records, verified PID/creation
 time, registration with the user's helper lifecycle utility and a real automatic
 shutdown deadline of at most 24 hours unless the user asks otherwise. Stop
-unneeded helpers and verify port release. No public deployment is included.
+unneeded helpers and verify port release.
+
+## Authorized Pages preview
+
+The user's later request explicitly adds a GitHub Pages preview and repeatable
+browser testing tools. GitHub returned HTTP 422 when Pages was requested on the
+private game repository: the current plan does not support it there. Architect
+created the separate public `Syntaxswine/sewer-demons-preview` repository for the
+audited prebuilt browser artifact. The game source repository remains private.
+
+Architect owns Pages settings, the preview publication branch and `tools/pages/`.
+Coder retains the browser producer, project-subpath checks, dependency audit and
+test tools under `tools/browser/`. Publish only the fixed reviewed reachable
+runtime/data, five selected native art resources and required notices. Keep
+external hash reports, source snapshots, SDK archives, private photos, personal
+work, machine paths and credentials outside the deployed tree. Do not put a
+personal GitHub token into Actions. Prebuilt branch publication needs no private
+engine build credential on GitHub runners.
+
+The intended URL is `https://syntaxswine.github.io/sewer-demons-preview/`.
+Verify the exact Pages commit/build and real project-prefix asset loads before
+reporting the playtest as live. This authorization does not waive the headless,
+installed-public-package, phone-input or actual-map acceptance gates above.
