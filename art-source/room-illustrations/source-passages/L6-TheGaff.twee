@@ -1,0 +1,42 @@
+:: TheGaff [carnival]
+The gaff — carnival cant for the secret of a trick — is the room behind the room,
+where the Shambles keep how it's done: the rigged wheels with their hidden brakes,
+the two-way mirrors, the cold-reading scripts, the jars of what the freak-show's
+wonders are grown from, the whole apparatus of a fairground that runs, like every
+fairground, on knowing exactly what a tired and hopeful mark wants and selling it to
+them at a markup. It should be reassuring, seeing the strings. It isn't. The strings
+go somewhere, and you follow one with your eye, and it goes into the dark overhead and
+does not, anywhere you can see, come down.
+
+<<linkreplace "Follow the string up into the dark, as far as your eye will go">>
+<<corrupt "head" "pig" 4>>
+You follow the string up past the rigging into the dark where it never comes down, and the dark
+notices you noticing and looks back, with an attention almost fond, and you feel yourself filed
+somewhere, catalogued, //expected// — and you bring your eyes down fast, and they bring a little of
+the dark down with them.
+<</linkreplace>>
+
+<<if not $knowsTheGaff>>
+A grease-handed mechanic tends the rigging back here, and clocks you as someone who has seen the
+strings — and offers, one professional to a promising amateur, to let you in on the trade properly: a
+worker's eye, a knack for never being the mark again. The apparatus only trusts what it has made part
+of itself, it says. It would cost you a real piece of you. But you would never be played again.
+<<link "Let it show you the working — become staff, near enough">>
+<<set $knowsTheGaff to true>><<corrupt "armR" "pig" 25>>
+<<goto "TheButchersStall">>
+<</link>>
+<<link "Keep your hands your own, and walk out a mark">>
+<<soothe 6>>
+<<goto "TheStage">>
+<</link>>
+<<else>>
+The mechanic gives you the nod it gives the staff now — you're one of the working, near enough, and the
+games will never quite fully take you for a mark again. It goes back to the rigging.
+
+<<link "Out to the butcher's stall">><<goto "TheButchersStall">><</link>>
+<<link "Back to the stage">><<goto "TheStage">><</link>>
+<</if>>
+
+
+/* ---------- GAMES + CACHES ---------- */
+
