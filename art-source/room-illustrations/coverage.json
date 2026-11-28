@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 87,
-    "queuedPlaces": 100,
+    "selectedIllustrations": 90,
+    "queuedPlaces": 97,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -6990,17 +6990,67 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "57e9c63a322101c6f51815e77a019507c777e2a221c3b285d1e6128229fee7b5",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheDeepWell.twee",
+        "descriptionSelection": {
+          "startLine": 864,
+          "endLine": 871,
+          "label": "Initial uncleared gathering: the Glut and its lesser golem",
+          "sha256": "27486c649e91690aa899fc78a9aab31b70c6e6b4528a51244cb709dbe198bfc3"
+        }
       },
-      "originalDescription": "A well, sunk in the chapel floor, ringed with the same worn flowstone and brimming to its lip with water blacker than any you have come through yet — so black it does not read as water at all but as a hole cut clean through the world, a round of pure absence the lamp will not light and your eye keeps sliding off.\n\nYou crouch at the rim and sound it the old way. You drop a coin and wait for the strike and never hear it — not a splash, not a click, nothing, the coin simply gone into the down. You drop a second and lean to listen, and that is the mistake, because the listening pulls, a slow steady draw up out of the throat of the thing, and you understand all at once that a well like this is only an undertow stood on its end, and the down of it is very patient and very deep and has, plainly, all the time there is.\n\nThe drowned galleries drain to here. You can feel it now that you're over it — the whole flooded floor of the deep tilting some imperceptible degree toward this one round mouth, the colonnade and the chapel and the bell-tower all leaning their water slowly this way. Everything drains to here. And eventually, the certainty rises in you cold and sure as the cold off the water, so will you.",
+      "originalDescription": "And something, far down, is listening back. You feel it the way you feel a held breath in a dark room — a vast slow attention gathering itself out of the settled filth of a thousand drained years, the muck of everything that ever washed down to here remembering, all at once, that it is more than muck. The water domes. It is going to come up whether you call it or not; the only choice the well leaves you is whether to be leaning over it when it does. Already something smaller is over the lip ahead of it — a lesser golem, shed off the great one's skirts as it rises, the way a wave throws spray before the weight of it arrives. Nothing that size comes up alone.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheDeepWell",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheDeepWell-v1.png",
+          "sha256": "bd68bffa2a8ea75d520f2a34a20559548cad0ed6615e466803b11dba82603413",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheDeepWell-v1.jpg",
+          "thumbnailSha256": "dc7bf514b86180be52c40e38ee4d1df00b2020dbe63741ba7b7f4edbd54d07ec",
+          "recordPath": "art-source/room-illustrations/L4/TheDeepWell/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheDeepWell/v1.prompt.txt",
+          "promptSha256": "d502a8c3ec3dfcc2ba3aa741b561054ff3fe7529a17df01f987122c53c4cba75",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Same flowstone floor-well in the chapel, with pews/niches behind",
+              "One heavy black doming mass gathers while one smaller golem comes over the near lip",
+              "No visible bottom, loot pile, maul or cleared result"
+            ],
+            "findings": [
+              "The two gathering forms are interpretive depictions, not adopted combat bodies. The selected exact paragraph is the initial uncleared state, distinct from the earlier quiet wide chapel view and later cleared variant."
+            ],
+            "incidentalInterpretation": [
+              "Well dimensions, black-water shine, gathering stage, golem anatomy and relative positions"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheDeepWell",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L4/TheSunkenChapel-v2.png",
+              "sha256": "4025e53681f288f5326fa5c377e14856e51ee61a38ca403008d9e04c7129e98e"
+            }
+          ],
+          "sourceDescriptionSelection": {
+            "startLine": 864,
+            "endLine": 871,
+            "label": "Initial uncleared gathering: the Glut and its lesser golem"
+          }
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheSluiceFork",
@@ -7020,17 +7070,51 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "a5b4e29e009378f626c450251b306dcd11c38f7afec0ef7fca44663dc1a9d345",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheSluiceFork.twee"
       },
       "originalDescription": "A relief-sluice opens off the plaza, a low brick throat where the standing water gives way at last to water that moves — a slow black current drawing off into the dark, the first thing down here that has anywhere it would rather be. Somewhere past it the niche-marks promise a maintenance vault the flood never reached, with dry stores still on its shelves.\n\nThere are two ways to it, and the sluice lays them out for you plain. A narrow iron catwalk runs above the water, dry and sound and railed for working men — but a drowned man stands on it, hip-deep where it dips, turned to face you, and does not stand aside; he has the patience of a thing with nowhere else it needs to be and all the time not to be there. And below the catwalk the sluice itself runs full and black and unhurried, deep enough to wade, and you could simply go that way, down into the moving dark and past him entirely — if you fancy what wading a current this old would put into you.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheSluiceFork",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheSluiceFork-v1.png",
+          "sha256": "a6521af5ee8bf322d4bb3700e9f54356c9f7e9563de207cc0eea4f071a73889e",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheSluiceFork-v1.jpg",
+          "thumbnailSha256": "25b4e76e7142c53a1e7d3fcf8732ede71e8f4a39d736af5617daa631630f1c89",
+          "recordPath": "art-source/room-illustrations/L4/TheSluiceFork/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheSluiceFork/v1.prompt.txt",
+          "promptSha256": "215d4ac861c1aef0dd1b78024fbeb9a3e81fa04bf84b547f6a74e645a4a8844e",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Sound railed iron route with dry stretches and one locally drowned dip",
+              "Exactly one waiting drowned man stands hip-deep on the dipped section",
+              "Moving lower black sluice remains an open wade past him"
+            ],
+            "findings": [
+              "The source's local dip is preserved; the dry-passage action is not a certified physical cleanliness/clearance proof. No payment, fight, passed guard, supplied waders or arrival effect is painted."
+            ],
+            "incidentalInterpretation": [
+              "Dip length/depth, rails, guard appearance, current strength, marks and approach positions"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheSluiceFork",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheSumpVault",
@@ -7050,17 +7134,87 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "cf2acc77253af36976684caf5fabc276b07e4796d649db4b275227049c7cf3b4",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheSumpVault.twee"
       },
       "originalDescription": "The vault is exactly the small mercy the marks promised: a dry stone cell above the waterline, its shelves still holding what someone stored against a flood that came anyway and never left. Cold, quiet, and — for the deep — almost safe.\n\nIt takes a moment to credit the dryness. After so long with the black water in your boots the floor here is just stone, plain dry stone, and the sound has gone with the water — no drip, no lap, only your own breath off the close walls. A stub of tallow sits hardened in a dish by the door, a folded blanket gone stiff on a low cot, the leavings of a works-hand who meant to wait the flood out in here and, by the orderly look of the place, simply never had the chance to leave.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheSumpVault",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheSumpVault-v1.png",
+          "sha256": "27eefdd71bfbc43c4b3d1478982f3576f1215464de847aa29f3430f4bffdbac3",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheSumpVault-v1.jpg",
+          "thumbnailSha256": "f70c2036b4a4e589e523507c26691be945cf794b611f1c2ce886e3af6c81f8ee",
+          "recordPath": "art-source/room-illustrations/L4/TheSumpVault/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheSumpVault/v1.prompt.txt",
+          "promptSha256": "99a68378eb468a6f3af0a40cc0727e239c0a5ff00ab218e84da180066bc79bce",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Plain dry stone floor above outside flood, low cot/stiff folded blanket, orderly uncollected stores"
+            ],
+            "findings": [
+              "A flame was added to the old hardened tallow stub. Remove the flame and keep the hardened remnant with off-camera illumination."
+            ],
+            "incidentalInterpretation": [
+              "Closed unlabelled vessels/chests and hanging cloth are unspecified stores, not new item supplies; exact furnishings and doorway heights"
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheSumpVault",
+          "references": []
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L4/TheSumpVault-v2.png",
+          "sha256": "bfabc48039c41e165ba5988cb2fa6d17c105524494d03c7d985ebecac5a5eb73",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheSumpVault-v2.jpg",
+          "thumbnailSha256": "ec5dfe75f945bfb3100e05ac4cbeb4bc71891e694ae7d4612152c2f8251a4195",
+          "recordPath": "art-source/room-illustrations/L4/TheSumpVault/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheSumpVault/v2.prompt.txt",
+          "promptSha256": "350b681ccaf9a85967dbf6d69a3beaa94eca36a4309e4645b088d98d6e8cded4",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Plain dry floor above the outside flood, low cot with stiff folded blanket",
+              "Hardened tallow stub is unlit in its dish by the door",
+              "Tin and modest moss salve remain on orderly shelves before taking"
+            ],
+            "findings": [
+              "Closed unlabelled vessels/chests and hanging cloth are unspecified stores, not new item supplies. No reward, rest, healing or route capability is adopted."
+            ],
+            "incidentalInterpretation": [
+              "Cot, blanket, shelf/tin/dish designs, unspecified closed stores, salve appearance, off-camera illumination and threshold elevation"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheSumpVault",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L4/TheSumpVault-v1.png",
+              "sha256": "27eefdd71bfbc43c4b3d1478982f3576f1215464de847aa29f3430f4bffdbac3"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheMidway",
@@ -11215,7 +11369,7 @@
         "bodyDigest": "ba4bf41c85db5369ea1ffa5b5e23d4412ca157be27e6f8b3553be8115e1d0f1b"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheDeepWellCleared",
@@ -11227,7 +11381,12 @@
         "bodyDigest": "714d3e3935190cb672c46fae20d9b9bbf15ecc06fb67ab8a05efd6f4307143ce"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": {
+        "physicalLocationId": "TheDeepWell",
+        "pictureStatus": "not-separately-illustrated",
+        "reading": "Same chapel floor-well after combat. Selected picture shows the initial black gathering Glut plus one lesser golem, with no scattered outcome, returned coins or golem-breaker maul; no separate room or reward acquisition picture."
+      }
     },
     {
       "passageId": "TheSluiceFork",
@@ -11239,7 +11398,7 @@
         "bodyDigest": "2cff4540f0d04011a1cf82e9a47b15d52a7457bb8c1a3eead5691cb674e12508"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheSumpVault",
@@ -11251,7 +11410,7 @@
         "bodyDigest": "7f93b612b6fe7309b6e1649341a1852cd96028c21a87a5ebe1c673711fb90870"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "EndingUndertow",

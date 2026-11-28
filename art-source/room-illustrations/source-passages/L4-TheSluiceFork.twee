@@ -1,0 +1,47 @@
+:: TheSluiceFork [deep]
+<<nobr>>
+A relief-sluice opens off the plaza, a low brick throat where the standing water gives way at last to
+water that *moves* — a slow black current drawing off into the dark, the first thing down here that has
+anywhere it would rather be. Somewhere past it the niche-marks promise a maintenance vault the flood
+never reached, with dry stores still on its shelves.
+<</nobr>>
+
+<<nobr>>
+There are two ways to it, and the sluice lays them out for you plain. A narrow iron catwalk runs above
+the water, dry and sound and railed for working men — but a drowned man stands on it, hip-deep where it
+dips, turned to face you, and does not stand aside; he has the patience of a thing with nowhere else it
+needs to be and all the time not to be there. And below the catwalk the sluice itself runs full and
+black and unhurried, deep enough to wade, and you could simply go that way, down into the moving dark
+and past him entirely — if you fancy what wading a current this old would put into you.
+<</nobr>>
+
+<<if $sumpVaultLooted>>
+You have already been through to the vault; the way is known now, the drowned gone back to its
+waiting, the water as it was.
+<<link "Through to the relief-vault">><<goto "TheSumpVault">><</link>>
+<<else>>
+//You can read the price of each way from where you stand: the drowned wants a real fight, or ''12 coins'' to stand aside; and the sluice would put ''about 16 filth'' into your legs<<if setup.has("waders")>> — but your waders turn that aside<</if>>.//
+
+<<scentof "drowned">>
+<<link "The guarded way — put the drowned man down and take the catwalk">>
+  <<run setup.startFight("drowned", "TheSumpVault")>><<goto "Combat">>
+<</link>>
+<<if $coins gte 12>>
+<<link "The guarded way — pay the drowned its toll (12 coins), pass dry">>
+  <<set $coins to $coins - 12>><<goto "TheSumpVault">>
+<</link>>
+<<else>>(The drowned will let you by for 12 coins; you are short.)<</if>>
+<<if setup.has("waders")>>
+<<link "The discreet way — wade the sluice (your waders keep it off you)">>
+  <<goto "TheSumpVault">>
+<</link>>
+<<else>>
+<<set _tlbl to "The discreet way — wade the black sluice (" + setup.tollTag("legL", "filth", 16) + ")">><<link _tlbl>>
+  <<corrupt "legL" "filth" 16>>
+  <<goto "TheSumpVault">>
+<</link>>
+<</if>>
+<</if>>
+<<link "Back to the plaza of lamps">><<goto "DeepHub">><</link>>
+
+
