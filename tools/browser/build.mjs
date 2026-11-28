@@ -7,11 +7,13 @@ import {resolve,join,dirname,basename,relative,sep,extname} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {tmpdir} from 'node:os';
 import {moduleReferences} from './modules.mjs';
+import {outputPaths} from './packets.mjs';
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..'),option=name=>process.argv.includes(name)?process.argv[process.argv.indexOf(name)+1]:null;
 const fixture=process.argv.includes('--renderer-fixture'),out=resolve(root,option('--out')||'dist/hellmouth-playtest');
 const auditFile=out+'.audit.json';
-if(!out.startsWith(root+sep)||out===root||!['dist','tmp'].includes(relative(root,out).split(sep)[0]))throw Error('PHONE_OUTPUT_OWNERSHIP');
 const coreArchive=resolve(option('--core-archive')||'tmp/installed-archives-sdr-proof-XWGBdW/nautilus-engine-core-0.10.0.tgz'),rendererArchive=resolve(option('--renderer-archive')||'tmp/phone-archives/nautilus-engine-renderer-0.10.0.tgz');
+const checkOutput=()=>outputPaths(root,out,{kind:'sdr-phone-build',suffix:'.audit.json',inputs:[coreArchive,rendererArchive],allowEmpty:true});
+checkOutput();
 const selectedCore=JSON.parse(readFileSync(join(root,'source/nautilus-selection.json'))),selectedRenderer=JSON.parse(readFileSync(join(root,'source/renderer-selection.json')));
 const sha=bytes=>createHash('sha256').update(bytes).digest('hex');
 for(const [file,selection] of [[coreArchive,selectedCore],[rendererArchive,selectedRenderer]])if(sha(readFileSync(file))!==selection.archiveSHA256)throw Error('PHONE_ARCHIVE_IDENTITY');
@@ -37,10 +39,8 @@ try {
   // Executed public exports in the independent consumer; no temporary export
   // overlays or private engine imports are installed for this preparation.
   run(process.execPath,['--input-type=module','-e',`import fs from 'node:fs';import {hellmouthDefinition as d,hellmouthSelection as s} from 'sewer-demons-revival/hellmouth';import {compileWorld} from '@nautilus-engine/core/world';import * as T from '@nautilus-engine/renderer/render-effects/three';if(T.REVISION!=='180')throw Error('THREE_IDENTITY');compileWorld(d.world);fs.writeFileSync('compiled-definition.json',JSON.stringify(d));fs.writeFileSync('definition-selection.json',JSON.stringify(s));`]);
-  if(existsSync(out)) {
-    const marker=existsSync(auditFile)?auditFile:join(out,'build-report.json');if(readdirSync(out).length&&(!existsSync(marker)||JSON.parse(readFileSync(marker)).kind!=='sdr-phone-build'))throw Error('UNOWNED_PHONE_OUTPUT');
-    const checked=realpathSync(out);if(!checked.startsWith(realpathSync(root)+sep))throw Error('PHONE_OUTPUT_ESCAPE');rmSync(checked,{recursive:true,force:true});
-  }
+  checkOutput(); // Check canonical ancestors and the sibling audit before deletion.
+  if(existsSync(out))rmSync(out,{recursive:true,force:true});
   mkdirSync(out,{recursive:true});
   writeFileSync(auditFile,JSON.stringify({kind:'sdr-phone-build',scope:'incomplete',outputFolder:relative(root,out)}));
   const sources=[],seen=new Set(),imports={},adaptations=[];

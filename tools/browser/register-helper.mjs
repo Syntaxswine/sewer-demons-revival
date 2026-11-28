@@ -10,7 +10,7 @@ const record=JSON.parse(readFileSync(recordFile)),restart=record.restart;
 const health=await (await fetch(`http://127.0.0.1:${record.port}/__health`,{signal:AbortSignal.timeout(3000)})).json();
 if(health.kind!=='sdr-phone-preview'||health.pid!==record.pid||health.startedAt!==record.startTime||health.expiresAt!==record.expiresAt||!restart.stopFile)throw Error('HELPER_LIVE_IDENTITY');
 const audit=JSON.parse(readFileSync(restart.root+'.audit.json')),qa=restart.qaRoot?JSON.parse(readFileSync(restart.qaRoot+'.qa.json')):null;
-const sources=[recordFile,'package.json','tools/browser/serve.mjs','tools/browser/register-helper.mjs','tools/browser/build.mjs','tools/browser/build-qa.mjs','tools/browser/qa-main.mjs','tools/browser/qa.html','tests/phone-ui/browser-live.mjs',restart.root+'.audit.json',...audit.files.map(f=>join(restart.root,f.path)),...(qa?[restart.qaRoot+'.qa.json',...qa.files.map(f=>join(restart.qaRoot,f.path))]:[])].map(p=>resolve(root,p));
+const sources=[recordFile,'package.json','tools/browser/serve.mjs','tools/browser/packets.mjs','tools/browser/register-helper.mjs','tools/browser/build.mjs','tools/browser/build-qa.mjs','tools/browser/qa-main.mjs','tools/browser/qa.html','tests/phone-ui/browser-live.mjs',restart.root+'.audit.json',...audit.files.map(f=>join(restart.root,f.path)),...(qa?[restart.qaRoot+'.qa.json',...qa.files.map(f=>join(restart.qaRoot,f.path))]:[])].map(p=>resolve(root,p));
 // CPython's Windows file APIs need extended notation for the two long license
 // paths. This changes path spelling only; preserve still hashes original bytes.
 const sourceFiles=[...new Set(sources)].map(p=>process.platform==='win32'&&p.length>=250&&!p.startsWith('\\\\?\\')?'\\\\?\\'+p:p);

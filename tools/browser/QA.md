@@ -39,6 +39,14 @@ It cannot be an ancestor, child or alias of the production folder. The public
 build still emits 90 files and rejects QA/tests/tools/fixtures/reports. Neither QA
 packet nor its 19 complete saves belongs in the Pages deployment tree.
 
+Both builders check every existing output/marker ancestor before mutation and
+refuse junctions, symlinks, hard-linked marker files and nested output aliases.
+They require an owned sibling marker before replacing nonempty output. The QA
+output and its marker must be disjoint from the production folder and its audit;
+production output must also be disjoint from its input archives. Bare `tmp/` and
+`dist/` are never output targets. These are local task-directory checks, not a
+concurrent untrusted-writer filesystem sandbox.
+
 Start a short-lived loopback server with a fresh helper directory for each lifetime:
 
 ```text
@@ -54,6 +62,14 @@ both packets, runtime requirements and restart arguments. Registration JSON and
 the authoritative process creation identity stay in the ignored helper directory.
 Windows extended path notation preserves the two deeply nested license files.
 
+Before listening or writing a helper record, the server validates normalized
+portable audit paths, packet digests/totals, exact on-disk file sets and every
+listed byte count/hash on both mounts. Aliases, extra files, missing files and
+changed bytes refuse startup. It retains the verified bytes in memory and serves
+only those entries, so later disk changes cannot enter a running preview. Restart
+deliberately after a rebuild. Private record/stop paths must also be separate from
+the packets and audits.
+
 The server serves GET/HEAD from the fixed file whitelists only. It enforces its
 deadline and supports the registered private stop file plus SIGINT/SIGTERM.
 Create the recorded stop file to end QA, then verify process identity/exited state,
@@ -61,6 +77,14 @@ the shutdown receipt and released port. A restart is deliberate, with a fresh
 directory/marker, fresh deadline and new registration; no command is automatically
 replayed. Keep the browser hidden unless a user asks to watch. Respect any browser
 stop/takeover boundary; this page does not bypass it.
+
+`node --test tests/hellmouth/browser-packets.test.mjs` exercises the actual CLIs
+against disposable toy packets. Its one HTTP helper belongs to that test's exact
+child-process handle, has a 15-second deadline, receives its private stop file in
+`finally`, and checks exit plus port release. Inputs and nonsecret receipts stay
+under ignored `tmp/browser-packets-test-*` for diagnosis; test junctions are removed.
+Windows execution requires permission to create junctions/hard links and connect
+to loopback. A sandbox denial is a failed run, never a silently skipped case.
 
 ## Authentic fixture starts
 
