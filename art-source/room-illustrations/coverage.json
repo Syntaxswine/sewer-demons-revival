@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 71,
-    "queuedPlaces": 116,
+    "selectedIllustrations": 79,
+    "queuedPlaces": 108,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -5307,7 +5307,7 @@
         "physicalLocationId": "DrownedHall",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -5336,8 +5336,13 @@
               "Blue-green tile bands, pillar/vault design, stair proportions and mounted lantern"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewer": "Architect",
+            "reviewedCommit": "23f98659129268f685aed5a0e676c75cd7fcc928",
+            "integrationCommit": "7ca3d45122e3abcaaa58d75e1812440d995d547c",
+            "outcome": "Accepted as a user-review delivery; final user art approval pending; no native geometry or gameplay adoption."
+          },
           "kind": "room",
           "physicalLocationId": "DrownedHall",
           "references": []
@@ -5370,7 +5375,7 @@
         "physicalLocationId": "DeepHub",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -5399,8 +5404,13 @@
               "Exact arch/column arrangement, paving, steps, upper cold light and side-sluice design"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewer": "Architect",
+            "reviewedCommit": "23f98659129268f685aed5a0e676c75cd7fcc928",
+            "integrationCommit": "7ca3d45122e3abcaaa58d75e1812440d995d547c",
+            "outcome": "Accepted as a user-review delivery; final user art approval pending; no native geometry or gameplay adoption."
+          },
           "kind": "room",
           "physicalLocationId": "DeepHub",
           "references": []
@@ -5440,7 +5450,7 @@
         "physicalLocationId": "TheBathhouse",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 2,
       "versions": [
         {
@@ -5502,8 +5512,13 @@
               "Tile flowers, aprons, dish integration/shape, creature anatomy/count, lamps and exact facility layout"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewer": "Architect",
+            "reviewedCommit": "23f98659129268f685aed5a0e676c75cd7fcc928",
+            "integrationCommit": "7ca3d45122e3abcaaa58d75e1812440d995d547c",
+            "outcome": "Accepted as a user-review delivery; final user art approval pending; no native geometry or gameplay adoption."
+          },
           "kind": "room",
           "physicalLocationId": "TheBathhouse",
           "references": [
@@ -5546,7 +5561,7 @@
         "physicalLocationId": "TheReflectingHall",
         "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "artist-reviewed-pending-architect",
+      "coverageStatus": "ready-for-user-feedback",
       "selectedVersion": 1,
       "versions": [
         {
@@ -5576,8 +5591,13 @@
               "Tomb markers, columns/tile/capitals, near platform and exact side positions"
             ]
           },
-          "reviewStatus": "pending-architect-review",
-          "reviewEvidence": null,
+          "reviewStatus": "ready-for-user-feedback",
+          "reviewEvidence": {
+            "reviewer": "Architect",
+            "reviewedCommit": "23f98659129268f685aed5a0e676c75cd7fcc928",
+            "integrationCommit": "7ca3d45122e3abcaaa58d75e1812440d995d547c",
+            "outcome": "Accepted as a user-review delivery; final user art approval pending; no native geometry or gameplay adoption."
+          },
           "kind": "room",
           "physicalLocationId": "TheReflectingHall",
           "references": []
@@ -5602,17 +5622,50 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "04edb1081e37dbc0dc7568efea34ff5df404ad4344dcb67fc58129e860d2ca3c",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheStillFont.twee"
       },
       "originalDescription": "A side-chamber off the reflecting hall, and at its centre a font — a wide shallow basin of the same black water, raised on a plinth carved with the worn figures of people kneeling to look into it. Whoever built this place came here to read the water. The trick declares itself as you lean in: your reflection in the font moves first. Lift your hand and the reflection has already lifted its own; the water runs a half-beat ahead of the world, and shows you what your body is about to do.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheStillFont",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheStillFont-v1.png",
+          "sha256": "720da2c76f0bcea070fefb5e5f07387ac4e9ae114632d56c16e8ade866e8435a",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheStillFont-v1.jpg",
+          "thumbnailSha256": "8acc6f1758c5753a66688694e4cd1211b18097d81dfbc4ce51436709df720729",
+          "recordPath": "art-source/room-illustrations/L4/TheStillFont/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheStillFont/v1.prompt.txt",
+          "promptSha256": "515e3e63f97f7fc6f3bbf9a7d5b7311cac5f9b64e83ad432f8503422235d4f28",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Wide black reading-water basin on a relief-carved plinth",
+              "Kneeling figures remain stone relief and edgewise lip-coins remain present"
+            ],
+            "findings": [
+              "Unlearned/unlooted state. Faint hand-like water image is a reflection interpretation; no physical arm, causeway plan or granted skill."
+            ],
+            "incidentalInterpretation": [
+              "Basin/plinth dimensions, relief count, lamp, arches and water depth"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheStillFont",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheReliquary",
@@ -5632,17 +5685,50 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "e21b4c0ad0a4c555d2ff54e4434273395fc0145041cfbdd56e645e46f9517b8e",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheReliquary.twee"
       },
       "originalDescription": "A drowned vestry, its cupboards burst, their contents settled across the floor under a hand's depth of still water: a litter of the holy and the looted, chalices gone green, a reliquary box sprung open on a bone too long to be a finger, votive coin by the fistful. The water magnifies it all and makes it waver, so that reaching for a coin you grasp twice before you close on it, as if the water keeps a copy of everything, and is reluctant to give the copy up.\n\nWading further in, the room sorts itself out of the murk. The cupboards weren't burst by violence — their doors hang open the slow way, hinges given up to rot, nothing knocked, everything simply settled where it sank when the standing-water came up under it. Vestments float collar-down, their threads unravelling into the dark in long pale strands. A censer lies tipped on its side, still half-full of ash that the water hasn't been able to dissolve in all this time, and you find you have been moving softly, the way you move past a thing that is sleeping rather than a thing that is dead.\n\nIt is the orderliness that gets under you, in the end. Looted vestries are ransacked; this one was disrobed, gently, by water with nowhere to be, item by item laid down where it wanted to lie. The bone in the sprung box points off into the deeper dark like a finger that knows the way, and you understand that nothing was stolen from here, only kept — that this is less a robbed room than a furnished one, set out and waiting, with a place on the floor still clear for whatever the flood sees fit to lay down next.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheReliquary",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheReliquary-v1.png",
+          "sha256": "8d12c923443c81e358ab286ee856802811fa4940cdaefa024f2ffbcc630a02d5",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheReliquary-v1.jpg",
+          "thumbnailSha256": "0dbc9c59d57cab3bc84466049199214ac64b34f663a3dedfc5deb89d83d20457",
+          "recordPath": "art-source/room-illustrations/L4/TheReliquary/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheReliquary/v1.prompt.txt",
+          "promptSha256": "7e0c402b1ea5511f94f9dfa40ba9e6076c93bfcbdccaf845ac99b0f4ae17438f",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Slack cupboard doors and quietly settled vestments in shallow water",
+              "Green chalices, open long-bone box, tipped ash censer and uncollected votive coin"
+            ],
+            "findings": [
+              "No violent ransacking, collection or moving inhabitant. Water refraction is illustrative, not two physical copies."
+            ],
+            "incidentalInterpretation": [
+              "Vessel/vestment designs, object placement, bone size and lamp"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheReliquary",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheSiltKings",
@@ -5662,17 +5748,111 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "44c77170845b2e83da4463d3b253c000e636272d490ffa85788fb3a6218a919b",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheSiltKings.twee"
       },
       "originalDescription": "Twelve thrones, or twelve chairs grand enough to pass for thrones, set in a ring half-drowned, and in each a seated shape of silt and bone wearing the rotted last of its finery. The silt-kings. They sat down here in their dignity at some flood or other and let the water make the rest of the decision, and the water, being patient, dressed them in itself. Grave-goods glint in their laps and at their feet: the coin you put on the eyes of the dead, to pay the ferryman, to pay something.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheSiltKings",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheSiltKings-v1.png",
+          "sha256": "a3d247dbb785a77c33fcd27d16bd7ac701873386c4e86064e2bcdcc732894188",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheSiltKings-v1.jpg",
+          "thumbnailSha256": "137676d44527d0f9948c0f624a45ee22ac876c04e57c7596f578a3c906c249f2",
+          "recordPath": "art-source/room-illustrations/L4/TheSiltKings/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheSiltKings/v1.prompt.txt",
+          "promptSha256": "9a2ac7da97ae4be4901245fdb11123f7c3eadbd243ecb1122e50098b0bbef91f",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Exactly twelve grand chairs and twelve seated silt/bone figures in a closed ring",
+              "Rotted finery, half-drowned lower chairs and uncollected grave-goods"
+            ],
+            "findings": [
+              "Artist count:far arc6, right2, near2, left2. One slight turned/raised head is a presence cue before speech; no dialogue/loot/combat outcome."
+            ],
+            "incidentalInterpretation": [
+              "Throne/circlet/finery designs, bone/silt exposure, coin placement and the two side approaches"
+            ],
+            "visualCountEvidence": {
+              "requiredChairs": 12,
+              "observedChairs": 12,
+              "requiredSeatedFigures": 12,
+              "observedSeatedFigures": 12,
+              "method": "Artist visual count around the ring, from far-left clockwise; approximate image-pixel figure centres, not native geometry",
+              "imagePixels": [
+                1536,
+                1024
+              ],
+              "centres": [
+                [
+                  208,
+                  330
+                ],
+                [
+                  430,
+                  250
+                ],
+                [
+                  622,
+                  230
+                ],
+                [
+                  868,
+                  240
+                ],
+                [
+                  1090,
+                  280
+                ],
+                [
+                  1280,
+                  330
+                ],
+                [
+                  1390,
+                  460
+                ],
+                [
+                  1210,
+                  650
+                ],
+                [
+                  900,
+                  760
+                ],
+                [
+                  540,
+                  750
+                ],
+                [
+                  280,
+                  630
+                ],
+                [
+                  130,
+                  480
+                ]
+              ]
+            }
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheSiltKings",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheTombIsland",
@@ -5692,17 +5872,99 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "59e0647185ef9febc2a46cbb4c760bd24a4e533a7d4b603b284c34c8df4e94b7",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheTombIsland.twee",
+        "descriptionSelection": {
+          "startLine": 374,
+          "endLine": 376,
+          "label": "initial fresh-dead company / before conversation or rest outcome",
+          "sha256": "3f64ff7bf68eba8063f018cfd809b778d610a448121ab58b353630462a65da86"
+        }
       },
-      "originalDescription": "Across the black water there is, impossibly, dry land — a raised island of old tombstone and dressed slab, lifted just clear of the flood, where the dead were laid before the water rose to take the rest. And these dead are only dead. That is the whole comfort of the place, and after the drowned galleries it is an enormous one: properly dead, decently dead, going nowhere, wanting nothing, the first honest corpses you've met down here.\n\nYou sit among them with your back to a slab worn nameless, and the lamp's small warmth and the simple finished deadness of your company let something in you unclench. The water laps the island's edge and does not climb it. For a little while, on the one dry stone in the drowned dark, you are only the living thing in a room of the safely dead, and that is enough.",
+      "originalDescription": "One of the dead is fresher than the rest — laid here before the water quite finished it, and still, just, able to talk; and when you sit it turns its head, unhurried, glad of the company, and asks nothing of you but to be heard.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheTombIsland",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheTombIsland-v1.png",
+          "sha256": "57b59c81f5ff39608b49c09389a0669c4d2dd2fc053e2585455e358c0fe0130c",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheTombIsland-v1.jpg",
+          "thumbnailSha256": "af463e54293217f18659dfa762db8de92b61ab5686739c92b9a6f351a59975b5",
+          "recordPath": "art-source/room-illustrations/L4/TheTombIsland/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheTombIsland/v1.prompt.txt",
+          "promptSha256": "f90857b3c2e06d247c9c39a084ee4023a561ecbed8c0453981351a3a003fa260",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Dry raised slabs surrounded by black flood, quiet dead and a sitting place",
+              "No visible crossing bridge or causeway"
+            ],
+            "findings": [
+              "Fresher figure reads comfortably healthy/asleep. Revise to frail pallid almost-dead company; remove invented barred side approach and prominent background shrine."
+            ],
+            "incidentalInterpretation": [
+              "Age/appearance of fresh dead, tomb count/markers, lamp and background architecture"
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheTombIsland",
+          "references": []
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L4/TheTombIsland-v2.png",
+          "sha256": "06111a05607da7d6f6924a7b65fe4a7250bdfb15749ca4c5efd4be374aadb464",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheTombIsland-v2.jpg",
+          "thumbnailSha256": "0e0fb698f8fc1aabfa6b88c65aff1f7d7e914ea75d9b0e2ab5932498d45b0864",
+          "recordPath": "art-source/room-illustrations/L4/TheTombIsland/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheTombIsland/v2.prompt.txt",
+          "promptSha256": "552cfbeac61c0e4e567a245c7263d2ba37a1b34231bb17ff19e15cd63cf2389b",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Raised dry slabs remain separated from distant galleries by black flood",
+              "Quiet wrapped/old dead with one frail pallid adult fresh-dead figure",
+              "Invented barred gate and prominent shrine replaced by plain shadowed stone approaches"
+            ],
+            "findings": [
+              "Before conversation or rest outcome. Fresh-dead age/appearance is an art reading; no healthy host, attack, healing or revealed causeway."
+            ],
+            "incidentalInterpretation": [
+              "Body age/appearance, number/placement of remains, marker shapes, lamp, columns and precise side approaches"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheTombIsland",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L4/TheTombIsland-v1.png",
+              "sha256": "57b59c81f5ff39608b49c09389a0669c4d2dd2fc053e2585455e358c0fe0130c"
+            }
+          ],
+          "sourceDescriptionSelection": {
+            "startLine": 374,
+            "endLine": 376,
+            "label": "initial fresh-dead company / before conversation or rest outcome"
+          }
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheUndertow",
@@ -5722,17 +5984,50 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "7146cfc414765d1a0b156d6dbe9d5d2f3706201d125f1c8c37c82f879afa6f69",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheUndertow.twee"
       },
       "originalDescription": "The side-channel looks like all the others — black, still, patient — until you are beside it and feel the pull: a current where there should be none, a slow steady draw toward a dark mouth where the water goes down and does not, by any sign, come back up. Things turn slowly on the surface above the drain of it: a shoe, a pale splayed hand of root, a circle of bubbles rising in no hurry from something far below that is still, faintly, letting out its air.\n\nThe pull is gentle. That is its whole craft. It does not snatch; it invites, the way a slope invites a tired man to sit, and the water is so smooth and the going- down would be so easy, and the part of you that is tired — and you are so tired — leans toward it before the rest of you can vote.\n\nWhat rises off the dark mouth is not a sound so much as the idea of one — the long sucking note a drain makes far away, felt in the soles of your feet through the stone, steady as a thing breathing in and never quite breathing back out. You catch yourself counting the slow turn of the shoe on the surface, the unhurried climb of the bubbles, the way you'd count something to fall asleep to. The draw has already taught your weight to lean. All it is waiting on now is for you to agree that the leaning was your own idea.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "side-channel-snare",
+        "physicalLocationId": "TheUndertow",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheUndertow-v1.png",
+          "sha256": "8157e24dc332dd2f665dc17321ca56af200ed6ffb58645f270906ce857cc9d09",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheUndertow-v1.jpg",
+          "thumbnailSha256": "09c2b4240dfc88e29298ee1a6a54c473b2558f8653ddfd7dab6b694a3481286b",
+          "recordPath": "art-source/room-illustrations/L4/TheUndertow/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheUndertow/v1.prompt.txt",
+          "promptSha256": "a6520c8aaf4a4876411ee790b8c0e8c5b467ec9bbc581b0354be2fc7955794c0",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Quiet black channel and low dark mouth without a dramatic whirlpool",
+              "Empty shoe, splayed woody root and small bubble circle"
+            ],
+            "findings": [
+              "Before leaning/drowning. Root is pictured at the edge rather than proved drifting; a still illustration cannot certify current or safe water."
+            ],
+            "incidentalInterpretation": [
+              "Root attachment, mouth/channel dimensions, lamp and near edge"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "side-channel-snare",
+          "physicalLocationId": "TheUndertow",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheReflection",
@@ -5752,17 +6047,50 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "ed3acba14359526765f4391fddf7a86ab8e0acb35c21eef75a38cb038653e07c",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheReflection.twee"
       },
       "originalDescription": "At the colonnade's end the water widens into a still pool, black and broad and perfectly without ripple, the kind of stillness you have learned down here to read as a held breath. The last pillars give out into it. There is no far wall you can find — only the pool, and the dark standing on the pool, and the cold coming off it in a slow sheet that touches your face like the open door of a cellar.\n\nThen the dark across the pool resolves, and on the far side of it, where there is no bank for anyone to stand on, you are standing — your reflection, but freed of any surface to be cast on, the half-beat-late you out for a walk of its own. It looks better than you feel. It is not tired. It is not afraid. It is not filthy. It regards you across the black water with an expression of enormous, patient sympathy, and it lifts one clean hand and beckons, and when it speaks the voice is yours from before all this.\n\nYou've carried it far enough, it says, kindly. Let me take a turn at being the one who's frightened. You can be the one in the water for a while. The water is restful. Look how rested I am.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "terminal-pool-encounter",
+        "physicalLocationId": "TheReflection",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheReflection-v1.png",
+          "sha256": "7bc825ee76520b3ae4e138669a46260c60e543819483e5ebb149358005b89a62",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheReflection-v1.jpg",
+          "thumbnailSha256": "4e66eb9944307bda85b88b33eb333ffc25d81541d8c7eb34466f1062851b8d30",
+          "recordPath": "art-source/room-illustrations/L4/TheReflection/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheReflection/v1.prompt.txt",
+          "promptSha256": "374479e5cb65cb725d5414edae5742093c07bc0e38d7d4d8665b581f5e0941d3",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Last colonnade pillars open onto a broad pool with no visible far wall/bank",
+              "One clean patient adult double beckons from the impossible far water"
+            ],
+            "findings": [
+              "Provisional adult appearance represents the source's freed reflection, not an adopted player model or separate resident. No touch/exchange/crossing."
+            ],
+            "incidentalInterpretation": [
+              "Double likeness/clothing, exact scale, pillars, lamp and near paving"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "terminal-pool-encounter",
+          "physicalLocationId": "TheReflection",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheDrownedChoir",
@@ -5783,17 +6111,89 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "4f56416d9fea92e7ac59eb054843f90df352f6eb09b7fce8e716b228f00e0e0b",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheDrownedChoir.twee"
       },
       "originalDescription": "A flooded chancel where the niches do not hold bones but bodies — the drowned, near-whole, kept by the cold black water in the soft grey way water keeps a thing it isn't finished with. They are arranged facing a drowned altar, kneeling, ranked like a choir, and as your lamp moves across them their heads turn to follow it, slow and sodden, water running from the hinges of their jaws.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "room",
+        "physicalLocationId": "TheDrownedChoir",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheDrownedChoir-v1.png",
+          "sha256": "fe56e774903baa1a9750fd656939960e0ad8f045e82d677e47b6560dd7b43d6a",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheDrownedChoir-v1.jpg",
+          "thumbnailSha256": "ad140655a877f7d7e9f73e2db4272df330258e5f18172be89133e2ca07d19469",
+          "recordPath": "art-source/room-illustrations/L4/TheDrownedChoir/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheDrownedChoir/v1.prompt.txt",
+          "promptSha256": "c2dce5ff15488ecd9cecca0c36d3587e3b4c1e6f6299eb3f486cb8fb0d328b00",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Near-whole drowned bodies kneel toward a plain flooded altar",
+              "Exactly one has unfolded and approaches the light; others remain kneeling",
+              "Small red stair hint stays behind the altar"
+            ],
+            "findings": [
+              "Initial uncleared state, no defeated body or granted deeper route. A close stair view will resolve its descent/flood refusal.",
+              "Small red riser lines behind the altar read as climbing rather than descending; superseded by v2's low wet red hint. Original image/request preserved."
+            ],
+            "incidentalInterpretation": [
+              "Drowned appearance/count/clothes, niches/kneelers, altar shape and chancel proportions"
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheDrownedChoir",
+          "references": []
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L4/TheDrownedChoir-v2.png",
+          "sha256": "7783e07f629ad0faf1de3319a1fcd3bbc2541edec865fc9151bd02a491b93b69",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheDrownedChoir-v2.jpg",
+          "thumbnailSha256": "584ad9a5933c51aa140a3862d14089e3868fbbcdb8a5792d6a02cdd8e10516b5",
+          "recordPath": "art-source/room-illustrations/L4/TheDrownedChoir/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheDrownedChoir/v2.prompt.txt",
+          "promptSha256": "97b48dae90c45963f9a5308dc2d009394c2bb99291d3201f0dc7d2890fa2cd6c",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Exactly one standing drowned approaches while the others kneel toward the altar",
+              "The red hint remains behind the altar without climbing riser lines"
+            ],
+            "findings": [
+              "Initial uncleared state; no defeated body, cleared route or movement proof. The closer threshold view will show the flooded descent."
+            ],
+            "incidentalInterpretation": [
+              "Drowned anatomy/count/clothes, niches/kneelers, altar design, red recess and room proportions"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "room",
+          "physicalLocationId": "TheDrownedChoir",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L4/TheDrownedChoir-v1.png",
+              "sha256": "fe56e774903baa1a9750fd656939960e0ad8f045e82d677e47b6560dd7b43d6a"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheSunkenStair",
@@ -5813,17 +6213,92 @@
         "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
         "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
         "passageSha256": "cb6d4fb9f4680493a92547b18c5a9e5cd478b4ff255146ac630a113d06ac9258",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheSunkenStair.twee"
       },
       "originalDescription": "Behind the drowned choir's altar the floor opens on a stair going down — and this is a different down. The drowned galleries are cold; this is warm, a wet animal warmth that breathes up the stairwell along with a light that is not lamp-light and not daylight but a low sullen red, like the inside of something. The water that sheets down these steps is the first warm water you have touched since the sack came down, and the smell that rises with it is sulphur, and under the sulphur, cooking.\n\nA few treads down, where the red light pools, the stonework changes hands. The galleries above were built — dressed, jointed, laid by people. This is not laid. The walls of the stairwell are smooth the way a gullet is smooth, run with the same warm wet that beads on them and slides, and the treads underfoot stop being treads and start being the suggestion of treads, ridges in something that was never quite cut by a tool. You have the strong, low, animal sense of having reached the place where the made world ends and is replaced by the grown one.\n\nThis is the way into the true deep — past the mortal sewer entirely, down into the hell the drowned galleries only drain toward. But the stair is flooded to the arch a few treads down, a drowned throat of red-lit water with no air at the bottom of it that you could find, and you are not ready, and some animal certainty tells you that you will not get a second guess down there. Not yet. Not like this.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "flooded-descent-threshold",
+        "physicalLocationId": "TheSunkenStair",
+        "reason": "Artist read source and declared the scene kind in the selected image record."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L4/TheSunkenStair-v1.png",
+          "sha256": "5111fa7fca9fdf5659b5b60868c4ec7aaae79d0bc6dd0e6efb2c74ec577aa715",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheSunkenStair-v1.jpg",
+          "thumbnailSha256": "7807a8f07ce43e656df24ff414e35aa6b6dc88f31ee1c60a415141ba5d914965",
+          "recordPath": "art-source/room-illustrations/L4/TheSunkenStair/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheSunkenStair/v1.prompt.txt",
+          "promptSha256": "7523de67b9600d883653ec223be7baf34e24a1a0f3c91626140c99341236c786",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Downward short stair and cold altar corner give way to warm grown surfaces"
+            ],
+            "findings": [
+              "Arch reads as an open red gullet/portal with no explicit horizontal flood covering its crown. Revise before selection."
+            ],
+            "incidentalInterpretation": [
+              "Step/wall forms, altar corner, red material and exact viewpoint"
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "flooded-descent-threshold",
+          "physicalLocationId": "TheSunkenStair",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L4/TheDrownedChoir-v2.png",
+              "sha256": "7783e07f629ad0faf1de3319a1fcd3bbc2541edec865fc9151bd02a491b93b69"
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L4/TheSunkenStair-v2.png",
+          "sha256": "62054118ffeb25df923c3148b686dd75802f49004c847abb00e4f80192a9e934",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L4-TheSunkenStair-v2.jpg",
+          "thumbnailSha256": "22d8ee5a06e2fbe7c28179ddb735562dd77b29d8c65e8e855a5a2f26774580f8",
+          "recordPath": "art-source/room-illustrations/L4/TheSunkenStair/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L4/TheSunkenStair/v2.prompt.txt",
+          "promptSha256": "98916221aa4992b10da7c8c3735cedbf838933b13c574807c97e2409de0b02a3",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "High downward view shows a short upper stair entering a broad horizontal flood",
+              "The lower arch is faintly submerged below the continuous water level, without an air-filled onward opening",
+              "A cold upper altar corner keeps the approach behind the choir altar"
+            ],
+            "findings": [
+              "The lower grown transition is partly obscured by opaque red-lit water. This depicts the source's flooded refusal, with no air/destination or movement capability adopted."
+            ],
+            "incidentalInterpretation": [
+              "Stair and arch proportions, altar corner, water colour/level depiction, submerged grown-wall shapes and illumination"
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "flooded-descent-threshold",
+          "physicalLocationId": "TheSunkenStair",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L4/TheSunkenStair-v1.png",
+              "sha256": "5111fa7fca9fdf5659b5b60868c4ec7aaae79d0bc6dd0e6efb2c74ec577aa715"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "Cistern",
@@ -10035,7 +10510,7 @@
         "bodyDigest": "3bd7c3a0fe70bbe3033c5475770e8f4448af9f5bd750e4a3996213cfaa2d186b"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "DeepHub",
@@ -10047,7 +10522,7 @@
         "bodyDigest": "6c346baf04be765036fae28d4aedac5b1d80f291e5258be639980963e63dde7b"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheBathhouse",
@@ -10059,7 +10534,7 @@
         "bodyDigest": "032434f1709368762c0c34d2458813269974bb54f364b05f71b9e498b55024e6"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheBathhouseCleared",
@@ -10071,7 +10546,7 @@
         "bodyDigest": "858fc5d59a409317d7f161a77d3ec9b7a721bf7c5253ab4345db361d27e300fb"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "artist-reviewed-pending-architect",
+      "imageCoverage": "ready-for-user-feedback",
       "artAssessment": {
         "physicalLocationId": "TheBathhouse",
         "pictureStatus": "not-separately-illustrated",
@@ -10088,7 +10563,7 @@
         "bodyDigest": "3b8f87bc0c9429c088332b83c71421b5e13c611900912cb96923b3014644e728"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "artist-reviewed-pending-architect"
+      "imageCoverage": "ready-for-user-feedback"
     },
     {
       "passageId": "TheStillFont",
@@ -10100,7 +10575,7 @@
         "bodyDigest": "e0fa359af8d3d88af60f10a2bac8f07077a8f15b689607bff7f88dc522900eb2"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheReliquary",
@@ -10112,7 +10587,7 @@
         "bodyDigest": "6663c4151a853325a2c72ab23ffa337b8a02b012ffd936e3e0a77e0720a1d81c"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheSiltKings",
@@ -10124,7 +10599,7 @@
         "bodyDigest": "47f0d8319d0d210b3948a99a8e6817319e6a858312725d0c5c1e33d4ad6049a4"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheTombIsland",
@@ -10136,7 +10611,7 @@
         "bodyDigest": "f40456c3a1ddfa12a8be42efeff3cd98fa3a357c19412511a070468733d0e68d"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheUndertow",
@@ -10148,7 +10623,7 @@
         "bodyDigest": "62b117f7e7459585d117573274e27ebecd94721c21c6654ed4e3d1b3c9e0137a"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheReflection",
@@ -10160,7 +10635,7 @@
         "bodyDigest": "b1446452e8bee38433ecee608d83e63a6e0bbf8f40cd1570a3fa24f6b9088d5f"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheDrownedChoir",
@@ -10172,7 +10647,7 @@
         "bodyDigest": "66a84e7269bfda18ad8a4ec1322a7800166d11542e81f92cf1e83c6dff896772"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheDrownedChoirCleared",
@@ -10184,7 +10659,12 @@
         "bodyDigest": "72d9b5166beaaee645210caa7e10499307aebacf69f80410a309145197a0818f"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": {
+        "physicalLocationId": "TheDrownedChoir",
+        "pictureStatus": "not-separately-illustrated",
+        "reading": "Same chancel after the guardian fight. Selected picture keeps one approaching drowned with the others kneeling; no defeated guardian, cleared altar stair, looting or movement grant is depicted."
+      }
     },
     {
       "passageId": "TheSunkenStair",
@@ -10196,7 +10676,7 @@
         "bodyDigest": "ac0ed19f060ff849f7fb2a4b026c302fc61157a38ca91daa71a1cac67bee6ce9"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "Cistern",
@@ -10352,7 +10832,12 @@
         "bodyDigest": "00b5c32866ac9821d0717d9996b47a3e0f0848760fcf8b13984dda106b2164ab"
       },
       "coverageDisposition": "ending/action outcome; no invented standalone physical room",
-      "imageCoverage": "no-room-image-required-by-this-classification"
+      "imageCoverage": "no-room-image-required-by-this-classification",
+      "artAssessment": {
+        "physicalLocationId": "TheUndertow",
+        "pictureStatus": "outcome-not-separately-illustrated",
+        "reading": "The draw-down ending belongs to the same side channel. Selected picture depicts the gentle initial water with shoe/root/bubbles; it shows no drowning, separate room or accessible onward destination."
+      }
     },
     {
       "passageId": "Hellmouth",

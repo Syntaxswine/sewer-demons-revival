@@ -1,0 +1,31 @@
+:: TheDrownedChoir [deep]
+A flooded chancel where the niches do not hold bones but *bodies* — the drowned,
+near-whole, kept by the cold black water in the soft grey way water keeps a thing
+it isn't finished with. They are arranged facing a drowned altar, kneeling, ranked
+like a choir, and as your lamp moves across them their heads turn to follow it, slow
+and sodden, water running from the hinges of their jaws.
+
+<<if $drownedChoirCleared>>
+The one that rose lies broken on the chancel step, properly drowned at last, and
+the rest of the choir kneels on, facing their altar, declining to notice you. You
+have the measure of them now: they only rise for the lamp, and only one at a time,
+as if there are rules even here.
+
+<<link "Past the choir, to the sunken stair">><<goto "TheSunkenStair">><</link>>
+<<link "Back to the ossuary">><<goto "TheCatacomb">><</link>>
+<<else>>
+One of them stands — unfolds, rather, joint by waterlogged joint — and steps down
+off its kneeler into the flood, and comes for the light with its drowned hands out
+and its drowned mouth working around water instead of air. The drowned. It does not
+hurry. Nothing down here hurries. But it is between you and the deeper dark, and it
+means to keep you here, in the cold, in the choir, kneeling.
+
+<<scentof "drowned">>
+<<link "Put the drowned thing back down">>
+  <<run setup.startFight("drowned", "TheDrownedChoirCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Back to the ossuary, away from the altar">><<goto "TheCatacomb">><</link>>
+<</if>>
+
+

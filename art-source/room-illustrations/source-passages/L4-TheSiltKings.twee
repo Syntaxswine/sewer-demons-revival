@@ -1,0 +1,40 @@
+:: TheSiltKings [deep]
+Twelve thrones, or twelve chairs grand enough to pass for thrones, set in a ring
+half-drowned, and in each a seated shape of silt and bone wearing the rotted last
+of its finery. The silt-kings. They sat down here in their dignity at some flood or
+other and let the water make the rest of the decision, and the water, being
+patient, dressed them in itself. Grave-goods glint in their laps and at their feet:
+the coin you put on the eyes of the dead, to pay the ferryman, to pay *something*.
+
+<<if $siltKingsLooted>>
+The kings keep their thrones. You've taken the toll-coin from their laps; the eyes
+you left covered. Some debts you don't want to be the one to call in.
+<<else>>
+Grave-goods glint in the kings' laps and at their feet — the toll-coin you put on the
+eyes of the dead, to pay the ferryman, to pay //something// — there for whoever has the
+nerve to come back and lift it from the lap of a king.
+<</if>>
+
+<<if not $kingSpoke>>
+Eleven of the kings are only silt. The twelfth, when your lamp crosses it, still has something behind
+the sockets — a fading dignity that turns its head a fraction, at a cost you can see, and considers you
+the way a thing that has watched everything the deep keeps might consider a living guest.
+<<linkreplace "Address the one king that still seems to be in there">><<nobr>><<set $kingSpoke to true>>
+//Going down to the well, are you,// it says, the voice a settling of silt. //They all do.// The jaw
+works. //Mind, then. What's in the well doesn't //cut// — it //gathers.// Put an edge to it and the
+edge only parts it, and it closes again behind, patient, and comes on. You don't cut a thing like
+that. You //scatter// it. Bring something blunt and heavy — or bring nothing, and if you've nothing,
+don't go down.// The dignity settles back into the silt. //That was the last of my breath. Spend
+yours better than I spent mine.//
+<</nobr>><</linkreplace>>
+<<else>>
+The king has settled back into the silt, the brief light behind its sockets gone out; the warning was
+the last of its breath, and the ring keeps its long patience without it.
+<</if>>
+
+<<link "Toward a chamber where a bell hangs">><<goto "TheBellChamber">><</link>>
+<<link "Back to the sunken chapel">><<goto "TheSunkenChapel">><</link>>
+
+
+/* ---------- REST ---------- */
+

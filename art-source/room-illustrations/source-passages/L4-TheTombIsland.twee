@@ -1,0 +1,39 @@
+:: TheTombIsland [deep]
+Across the black water there is, impossibly, dry land — a raised island of old
+tombstone and dressed slab, lifted just clear of the flood, where the dead were
+laid before the water rose to take the rest. And these dead are only dead. That is
+the whole comfort of the place, and after the drowned galleries it is an enormous
+one: properly dead, decently dead, going nowhere, wanting nothing, the first honest
+corpses you've met down here.
+
+You sit among them with your back to a slab worn nameless, and the lamp's small
+warmth and the simple finished deadness of your company let something in you
+unclench. The water laps the island's edge and does not climb it. For a little
+while, on the one dry stone in the drowned dark, you are only the living thing in a
+room of the safely dead, and that is enough.
+<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>
+
+<<if not $tombDeadKnown>>
+One of the dead is fresher than the rest — laid here before the water quite finished it, and still,
+just, able to talk; and when you sit it turns its head, unhurried, glad of the company, and asks
+nothing of you but to be heard.
+<<linkreplace "Ask the fresh one what kind of place this is">><<nobr>><<set $tombDeadKnown to true>>
+//A patient one,// it says. //That's all. People think the deep //kills.// It doesn't kill. Killing's
+a thing you do when you're afraid the thing'll get away — and the deep has never once been afraid of
+that.// The water laps the island and does not climb it. //It //keeps.// That's the whole of it. The
+dirt drains down to feed, and the demons get to //be,// and the rest of us get kept — in the niches,
+in the silt, on the dry stone — and being kept //is// the winning, friend. There's no second thing it
+wants. You're being kept right now. You just haven't noticed you stopped leaving.//
+<</nobr>><<corrupt "head" "filth" 6>><</linkreplace>>
+<<else>>
+The fresh one notices what the galleries have started to make of you, and is kind about it, and says
+nothing more — there is nothing to say to a thing that is, like everyone here, only being kept.
+<</if>>
+
+<<link "Toward a sunken chapel">><<goto "TheSunkenChapel">><</link>>
+<<link "A flooded vestry, off the slabs">><<goto "TheReliquary">><</link>>
+<<link "Back across the causeway to the reflecting hall">><<goto "TheReflectingHall">><</link>>
+
+
+/* ---------- SNARES (bad ends) ---------- */
+
