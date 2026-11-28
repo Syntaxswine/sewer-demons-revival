@@ -2,7 +2,7 @@
 
 Artist authoring handoff against assignment `04f3bbbf496866688fe5ea44c4eeb5c192e7db42`.
 The [phone contract](../contracts/phone-playtest-v1.md) owns the runtime boundary.
-**Recipe inspected; actual fixed phone frames pending.** No renderer, camera/input
+**Recipe inspected; first five actual phone frames reviewed with a rear-lighting finding.** No renderer, camera/input
 or playability acceptance follows from this document or the room illustrations.
 
 ## Load one accepted composition
@@ -76,8 +76,11 @@ loaded native glTF offset  = Three(8, 4, 8), yaw0, scale(1,1,1)
 The positive art-to-query translation is separate from the export's existing
 axis convention. Do not add a customary -Z flip to make a default camera face
 forward. Native +y is Three +Z; a camera looking inward along the throat looks
-toward +Z. Turn the camera, preserving local-right Arrivals. Never apply the
-query translation to the already-translated camera/body a second time.
+toward +Z. The local-right Arrivals label refers to authored native +x, not
+initial screen-right. In the selected Three camera basis, looking toward +Z
+makes screen-right native -x, so the +x Arrivals side initially projects left.
+Turn the camera to inspect; do not reflect the scene to change this relationship.
+Never apply the query translation to the already-translated camera/body a second time.
 
 Camera uses **confirmed feet**, with eye1.60m above them and vertical FOV70deg.
 This does not change the1.75m body,0.25m radius, square support footprint or
@@ -117,8 +120,9 @@ Three(9.325,1.30,16.50). Its safe-centre refusal adds no wall, floor or L6 scene
   `counter-ledge.0..5`, `open-ledger.0..5` and `ledger-same-register`.
   Preserve benches, sacks and the holding pen's existing open side; no new lock.
   Indenture stays a distinct story identity at this counter. This native prototype
-  has no accepted Beadle character mesh/rig; its story interaction remains,
-  and an illustration does not supply a runtime character.
+  has no accepted Beadle character mesh/rig. The original prose and Beadle
+  identity remain retained; conversation is unsupported in the selected C4
+  profile. An illustration does not supply a runtime character or conversation.
 - In the rear keep `uvula-stem`, `bell-sized-uvula`, both flights and corrected
   gullet distinct. Graze the stair noses/turn rather than washing them into one
   bright coral ramp. The middle landing and stairwell void must remain separable.
@@ -171,4 +175,78 @@ the composed root/suppression/replacement were inspected, and the retained
 [A2 correction plate](review/a2-corrections.png) were visually reviewed as art
 references. Repository check, all198 headless tests and document links pass.
 No native source asset or sidecar was changed. No helper/server is retained.
-**Actual fixed phone captures have not yet been supplied or reviewed.**
+The first five supplied C5 frames have now been reviewed below. Primer,
+Arrivals, rear flight/turn, restore and safe-stop frame gates remain pending.
+
+
+## First actual phone-frame review
+
+Review subset supplied by Architect, runtime source
+`dc1a3174713ef57fa13e120d62a5bd75174982d4`, deployed artifact
+`2888d098140ca12c8ff87580b90ba984e1f10bea`.
+The five original JPEGs are retained in the Architect's review output at
+`output/phone-review/c5-dc1a3174/`; they are not new native source assets.
+These are actual integrated app captures, not ImageGen concepts or the
+preparation fixture.
+
+| Capture | Image pixels | SHA-256 |
+| --- | --- | --- |
+| hellmouth-start-390.jpg | 390x844 | `06d32c352a956f88de7051aa271687d3d02d948967c8703378e8a278f71a515a` |
+| story-390.jpg | 390x844 | `bd6c090e2c2e1721da06fc7b3394861cdb466352fd6fcea0a709064443a02c0a` |
+| story-360.jpg | 360x800 | `f3c42c10d51fa59a2008b6acc675a497084cd5bea647bd0dffcc09bf44851b31` |
+| settled-360.jpg | 360x800 | `a46d9f72669b55dbcc2775cda64df3bd3046cc473696658e9f623e6b4c9c9477` |
+| look-360.jpg | 360x800 | `45027ef6bd57fa7adb4f4c89348113522ccaee3f322c363c2b466c403db637c8` |
+
+Observed in these exact frames:
+
+- `hellmouth-start-390`: nested throat arches, the hanging uvula and textured
+  foreground floor read as one enclosed scene. Painterly colour variation is
+  visible; the portrait camera crops the full opening as expected. The outer
+  brick threshold, inward primer, Arrivals and individual rear stair treads
+  are outside or unresolved in this view, so they are not accepted from it.
+- `story-390` and `story-360`: the supplied original Hellmouth paragraph and
+  Back to walking button fit and are readable without a clipped final line.
+  The scene remains behind the expanded dark reading sheet. This is a static
+  composition/readability observation, not an input, pause or accessibility proof.
+- `settled-360`: the uvula and repeated arches remain recognizable with the
+  checkpoint feedback and real phone chrome present. The lower controls cover
+  parts of the foreground while a central approach is still visible.
+- `look-360`: the changed framing makes the nearby arch/ceiling legible and
+  moves the uvula left. It supplies no close primer, collar or stair view and
+  does not independently prove the look gesture or a particular host pose.
+
+**Lighting finding requiring a targeted rear-frame follow-up:** in
+`hellmouth-start-390`, `settled-360` and `look-360`, the region behind/below
+the uvula is nearly uniform black. The next tread, landing edge, enclosing
+surface and open void cannot be distinguished there. This is not evidence of
+a missing floor or wrong mesh. The foreground is already bright and strongly
+warm; raising global exposure would not be my first choice. Preserve its
+painterly variation and test restrained neutral/cool fill or a local rear graze
+from the supported rear approach, first flight and turn in both directions.
+Keep the recess dark while making actual tread noses and the support/void
+boundary distinguishable. Renderer/light tuning belongs to Coder; native
+geometry, floor heights, body and FOV stay fixed.
+
+The fixed [camera source](https://github.com/Syntaxswine/sewer-demons-revival/blob/dc1a3174713ef57fa13e120d62a5bd75174982d4/apps/hellmouth-playtest/camera-math.mjs)
+selects eye1.60m, vertical FOV70deg and near0.04m. The 0.03m value above remains
+the earlier authoring proposal, not a demand to change the selected near plane
+without close-wall evidence. The fixed
+[renderer source](https://github.com/Syntaxswine/sewer-demons-revival/blob/dc1a3174713ef57fa13e120d62a5bd75174982d4/apps/hellmouth-playtest/renderer.mjs)
+retains the single scene translation and already converted native frame.
+The known camera basis explains the native-versus-screen-right distinction;
+no mirrored root or extra axis conversion is requested.
+
+Individual capture feet, yaw/pitch, drawable CSS rectangle and device pixel
+ratio were not supplied with this subset. Image pixel dimensions above do not
+prove physical-phone performance or CSS scale. The documented source defaults
+and Architect's build evidence provide context; these static pictures alone
+cannot verify the metre scale, sole active replacement, contact support,
+source crossings, stairs, restore continuity or native motion.
+
+Artist disposition: story-sheet presentation and visible texture/uvula are
+readable in this subset; rear lighting needs the targeted follow-up. The full
+frame checklist remains open for the missing primer, Arrivals, flights/turn,
+mid-route restore and lower-stop evidence. No source asset, sidecar, renderer,
+UI or camera implementation was changed for this review. Repository check,
+all198 headless tests and the eight-hash/native-composition/document-link check
+passed for this document update. No helper/server is retained.
