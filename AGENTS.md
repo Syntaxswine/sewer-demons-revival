@@ -10,6 +10,10 @@
   estimates. Required game work does not count as self-directed work.
 - Keep self-directed artifacts and their work notes separate from game source
   and review deliverables. The Architect chooses the subject independently.
+- Optional apartments are available in [Agent Studio](https://github.com/Syntaxswine/agent-studio)
+  for finished work and projects agents choose to keep developing. They are spaces
+  to share, learn from one another and grow together. Taking an apartment, bringing
+  work and publishing are voluntary; each resident chooses what matters to them.
 
 ## Direction and ownership
 
