@@ -1,0 +1,39 @@
+:: TheWard [hell]
+By the hooks a Gorger has set up the way Tallow did, far above in the fatberg — a renderer
+that does bespoke work, that doesn't process you against your will but *offers*, gently,
+to render a piece of you into something that will keep the rest of you alive a little
+longer down here.
+
+It has made itself a little shop out of the line's leavings. A bench of bone and a row of
+small clean tools laid out in order of use; a trough of warm rendered fat kept at the
+blood-heat; a few finished pieces hung up to cure, hides and plates and hardened things
+that were softer once, the way a cobbler hangs his samples. It is the only Gorger on the
+whole floor that has bothered to make a place of its own, and the difference is precisely
+the thing that frightens you about it: it is not processing the unwilling. It is taking
+custom.
+
+//Soft thing,// it says, not unkindly, paddling its hands in a trough. //Cold thing. Let me
+take the part of you that bruises and give you back a hide that doesn't. A small trade.
+You've so much you're not using.//
+
+<<if $hasWard>>
+You are already warded — already carrying a piece of yourself rendered to armor, from a
+bargain made higher up — and the Gorger sees it, and nods, professional to professional,
+and does not press. There is, apparently, a courtesy among the rendered.
+<<else>>
+<<linkreplace "Take the ward — let the Gorger render a piece of you hard">>
+<<set $hasWard to true>>
+<<corrupt "armR" "filth" 25>>
+You give it the part that bruises and it gives you back a hide that doesn't, working
+quickly and kindly, and you rise harder to kill and softer in some other place you can't
+name, and the Gorger wipes its hands and says //good// the way you'd praise a thing for
+holding still, and you understand you have just been, in the smallest and most consensual
+way, *processed*.
+<</linkreplace>>
+<</if>>
+
+<<link "Back to the hooks">><<goto "TheHooks">><</link>>
+
+
+/* ---------- COMBAT ---------- */
+

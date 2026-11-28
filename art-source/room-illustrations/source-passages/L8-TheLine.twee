@@ -1,0 +1,43 @@
+:: TheLine [hell]
+The disassembly line: the long spine of the Works, where what comes in whole is taken
+methodically to pieces by a sequence of stations, each Gorger at its post performing its
+one practised cut as the chain hauls the work past, the whole thing running with the awful
+unhurried competence of any line anywhere, of any honest factory turning raw stuff into
+goods.
+
+The further down it you look the less is left. You can read the whole process off it like a
+chart: entire at the head of the line, and then a station gone, and then another, each
+Gorger taking only its own portion and passing the rest on without interest, so that a body
+travels the chain shedding itself a cut at a time until what reaches the tail is barely an
+outline of what arrived. The cuts are not savage. That is the thing the eye keeps insisting
+on and the mind keeps refusing: they are *neat*, each one square and considered, a tradesman's
+work, the same cut a thousand thousand times until it is no longer a cut at all but a habit
+of the hands.
+
+The only difference, and it is no difference at all, is the raw stuff. You walk beside the
+chain the wrong way, against the direction of the process, which is the one direction the
+Works are not built to handle, and it is the only thing keeping you off the hooks.
+
+<<if not $lineWalkerHeard>>
+One of the suspended, half onto a hook already, turns toward you as you pass against the chain — slow,
+serene, in no distress, and seeming to want to tell you something while it still can.
+<<linkreplace "One of the suspended turns toward you, and seems about to speak">><<nobr>><<set $lineWalkerHeard to true>>
+//You're doing it right, you know — going the wrong way down the line. It's the only thing that keeps
+them reading you as staff.// It turns, gently, on the slow hook. //I did it the longest time. You'd be
+surprised how long. And then one shift my legs just — //agreed// with the chain. That's all it was. Not
+a choice; I'd have sworn to my last breath I'd never //choose// it. Just a morning the walking-against
+weighed more than the being-carried, and the place is so very patient, and the hook comes round on its
+own.// A small, kind smile. //You won't feel the turn. Nobody does. You'll only notice you've stopped
+walking //against,// and how much lighter that is.//
+<</nobr>><<corrupt "head" "filth" 4>><</linkreplace>>
+<<else>>
+She has turned back the way the hook is turning her, serene, finished with you; the chain hauls her on a
+little further than last time.
+<</if>>
+
+<<link "Down into the holding-pits">><<goto "ThePits">><</link>>
+<<link "A bank of hooks, off the line">><<goto "TheHooks">><</link>>
+<<link "A vat standing open, beside the line">><<goto "TheVat">><</link>>
+<<link "Back to the killing-floor">><<goto "TheKillingFloor">><</link>>
+
+
