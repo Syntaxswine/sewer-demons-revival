@@ -4,6 +4,11 @@
 import {byteLength} from './platform.mjs';
 import {CAMERA_PROFILE} from './camera-math.mjs';
 const requireValue=(condition,code)=>{if(!condition)throw Error(code);};
+// The app borrows these capabilities, not the supplied service's lifetime.
+export function borrowCheckpointStore(store) {
+  requireValue(store&&typeof store.read==='function'&&typeof store.write==='function','PHONE_STORE_BINDINGS');
+  return Object.freeze({read:()=>store.read(),write:record=>store.write(record)});
+}
 export function checkpointRecord(nativeSave,look,savedAt=new Date().toISOString()) {
   requireValue(typeof nativeSave==='string'&&byteLength(nativeSave)<=8_000_000,'CHECKPOINT_BUDGET');
   requireValue(look&&Number.isFinite(look.yaw)&&Math.abs(look.yaw)<=Math.PI+1e-9&&Number.isFinite(look.pitch)&&Math.abs(look.pitch)<=CAMERA_PROFILE.pitchLimitRad,'CHECKPOINT_CAMERA');

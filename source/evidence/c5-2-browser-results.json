@@ -1,0 +1,212 @@
+{
+  "schemaVersion": 1,
+  "kind": "c5-2-preliminary-browser-observations",
+  "productionSourceCommit": "2656bcf1e9049144b704d19db18d5733e219a6ea",
+  "productionSourceDirty": true,
+  "productionPacketSHA256": "ca993217f901933421e63a3d7a58ed0f54225d33573f836f125ee983dd578656",
+  "qaPacketSHA256": "2072b95814c1a6eb859245925487ed7ab1f87245e3857971d989e963f92e5324",
+  "uiDriverCommit": "c181c1b2446309c661e45b1bf8f67f5bec625e93",
+  "capture": "Complete driver result objects transcribed from returned CUA tool text. Surrounding before/after wrapper was not exported.",
+  "limitations": [
+    "Development packet observations, not final fixed-checkpoint browser acceptance.",
+    "360x800 and action mode remain pending.",
+    "Inline preliminary screenshots were seen; filesystem capture export did not complete."
+  ],
+  "observations": [
+    {
+      "fixture": "initial",
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "walk",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 6,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "simultaneous move/look; cancelling look leaves movement live; pointer-up stops",
+            "status": "passed"
+          },
+          {
+            "name": "cancelling movement leaves right look independent and body quiet",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture handler retires real movement",
+            "status": "passed"
+          },
+          {
+            "name": "Story pause, plain prose, focus and no revived two-pointer input",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Trace the script with your fingerStand beneath the inward script to reach it.",
+              "width": 173,
+              "height": 94.75
+            },
+            {
+              "label": "Back into the mortal sewerThe passage beyond this map is not yet connected.",
+              "width": 173,
+              "height": 94.75
+            }
+          ],
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixture": "first-down-mid-route",
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 5,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; signed hold progress cancels cleanly",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture retires stair hold; held move uses the pending route",
+            "status": "passed"
+          },
+          {
+            "name": "Story pauses pending-route hold and resumes without advancing",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 173,
+              "height": 60.375
+            }
+          ],
+          "traversal": {
+            "direction": 1,
+            "beforeM": 1.2,
+            "afterM": 1.44
+          },
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixture": "return-up-mid-route",
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 2,
+        "failed": 1,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; signed hold progress cancels cleanly",
+            "status": "failed",
+            "message": "Stair progress disagrees with its host direction."
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 173,
+              "height": 60.375
+            }
+          ]
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    }
+  ]
+}

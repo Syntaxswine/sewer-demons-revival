@@ -1,0 +1,21 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Hellmouth — isolated browser QA</title>
+<style>
+html,body{margin:0;height:100%;overflow:hidden;background:#15120f;color:#eee5cf;font:14px/1.4 system-ui}#stage{position:fixed;inset:0;overflow:hidden}canvas{display:block;width:100%;height:100%;touch-action:none}
+#qa-open{position:fixed;top:82px;left:10px;z-index:30;background:#1d302f;color:#e6e7dd;border:1px solid #bbab7b;border-radius:6px;min-height:48px;padding:8px}
+#qa-panel{position:fixed;inset:4px;z-index:40;background:#172321f5;border:1px solid #bbaa7b;border-radius:8px;padding:12px;overflow:auto;overscroll-behavior:contain}#qa-panel[hidden]{display:none}#qa-panel h1{font-size:19px;margin:0 0 8px}#qa-panel p{margin:8px 0}#qa-panel label{display:block;margin:10px 0 4px}#qa-panel button,#qa-panel select,#qa-panel input{font:inherit;min-height:48px;max-width:100%;padding:7px;margin:4px 0;box-sizing:border-box}#qa-panel select{width:100%}#qa-panel button{background:#31463b;color:#fff;border:1px solid #bbaa7b;border-radius:5px}#qa-panel pre{white-space:pre-wrap;overflow-wrap:anywhere;font:12px/1.4 monospace;background:#0b1413;padding:8px}#qa-panel textarea{width:100%;height:70px}#qa-panel :focus-visible,#qa-open:focus-visible{outline:3px solid #f7d58c}#qa-status{white-space:pre-wrap}
+</style><script type="importmap">QA_IMPORT_MAP</script></head><body>
+<main id="stage"></main><button id="qa-open" aria-expanded="false" aria-controls="qa-panel">Open QA controls</button>
+<section id="qa-panel" role="dialog" aria-label="QA controls" aria-modal="true" hidden>
+<h1>Isolated Hellmouth browser QA</h1><p>Test tooling only. This mounts the real app, host and accepted A2. Checkpoints stay in memory. Replay starts are complete source-command saves, not evidence that these controls walked there.</p>
+<button id="qa-close">Back to real controls</button>
+<label for="qa-start">Accepted replay start</label><select id="qa-start"></select><button id="qa-load-start">Load selected replay start</button>
+<label><input id="qa-rear-fill" type="checkbox" checked> Neutral local rear fill (unchecked = original lighting)</label><button id="qa-apply-light">Reload same state with selected lighting</button>
+<p id="qa-status" role="status">Preparing actual app…</p>
+<h2>Read-only live inspector</h2><pre id="qa-inspector" aria-label="Read-only app inspector"></pre><button id="qa-report">Download current state report</button>
+<section id="qa-pointer-tests"><h2>Synthetic DOM pointer checks</h2><p>Fixed U3.1 c181c1b. Synthetic dispatch checks handlers/layout, not trusted physical multi-touch or native capture. Run only with clear footing or a suitable mid-route/action start.</p>
+<label for="qa-mode">Synthetic check mode</label><select id="qa-mode"><option value="walk">Walk</option><option value="traversal">Traversal</option><option value="action">Action</option></select>
+<label for="qa-vector-x">Camera-relative movement right</label><input id="qa-vector-x" type="number" min="-1" max="1" step=".05" value="0">
+<label for="qa-vector-y">Camera-relative movement forward</label><input id="qa-vector-y" type="number" min="-1" max="1" step=".05" value="1">
+<label for="qa-action-id">Offered action ID (action mode only)</label><input id="qa-action-id" value="Hellmouth:learn-inscription">
+<button id="qa-run-pointers">Run labelled synthetic DOM checks</button><p>The real controls are uncovered during the bounded run. Open QA cancels it. Failed cases are retained.</p><pre id="qa-results" aria-label="Synthetic DOM results">No synthetic run yet.</pre><button id="qa-export-results">Download synthetic result records</button></section>
+</section><script type="module" src="./main.mjs"></script></body></html>

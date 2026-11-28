@@ -1,8 +1,14 @@
 # Hellmouth phone playtest
 
-`mountHellmouthPlaytest({root, assetManifestURL})` is the app entry. It borrows a
+`mountHellmouthPlaytest({root, assetManifestURL, checkpointStore, rearFill})` is the app entry. It borrows a
 positioned root, creates its canvas and the accepted phone UI, and returns
-`read()`, `nativeSave()`, `inspect()` and `dispose()`. The native host remains
+`read()`, `nativeSave()`, `inspect()`, `saveCheckpoint()`, `loadCheckpoint()` and
+`dispose()`. Omit `checkpointStore` for the app-owned IndexedDB default. A supplied
+store's read/write capabilities are borrowed; the app never closes that service.
+The checkpoint methods retain the session's disposal guards and common native
+decoder. `rearFill` defaults to the candidate local neutral lighting; false keeps
+the original foreground/key profile for comparison. Neither profile changes
+global exposure, source art or native physics. The native host remains
 the authority for feet, source entries, interaction eligibility and stairs.
 No default engine world or player rig is started.
 
@@ -78,3 +84,5 @@ policy. Pages removes the need for a permanent local preview.
 
 Full phone visual/input acceptance remains separate from these headless and
 package gates. See [the checkpoint report](../../docs/reviews/2026-11-27-c5-phone-build.md).
+The [isolated QA instructions](../../tools/browser/QA.md) describe source-replayed
+fixture starts, the read-only inspector and the pending lighting/browser gates.
