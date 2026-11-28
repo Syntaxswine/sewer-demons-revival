@@ -1,0 +1,39 @@
+:: Gallery [deep]
+<<set $metUnderstudy to true>>
+<<nobr>>
+White tile, most of it fallen. What's left is a washroom, or was — a long mirrored
+wall above a run of cracked basins, the kind of room built for people to come and
+look at themselves in. The flood took the floor and half the tiles with it; the
+rest hang on in patches, glazed grey-green, gleaming wetly where the lamp finds
+them.
+
+It's the mirror you can't leave alone. In the cracked shards still seated along the
+wall, your reflection is a half-step late — and worse, broken across the breaks, so
+that each fragment carries a different slice of you doing a slightly different thing,
+a face assembled out of mismatched moments, none of them quite now. The Understudy
+lives here — a Wearer, the class of demon that covets faces. It has been practising
+in the glass for a long time, and as your lamp comes up it is trying on yours,
+badly, and smiling with it.
+<<if $corruption gte 70>>
+
+//We're nearly the same size now,// it says. //It would barely be a lie.//
+<<else>>
+
+//You're so tired of being you,// it says. //Let me carry it a while.//
+<</if>>
+<</nobr>>
+
+<<link "Let the Understudy take your face for safe passage">>
+  <<set $gaveUpFace to true>>
+  <<set $foundRealExit to true>>
+  <<corrupt "head" "filth" 45>>
+  <<goto "DeepHub">>
+<</link>>
+<<link "Smash the mirror-shards — refuse to be worn">>
+  <<soothe 10>>
+  <<goto "DeepHub">>
+<</link>>
+
+
+/* ---------- ATMOSPHERE / FILLER ---------- */
+
