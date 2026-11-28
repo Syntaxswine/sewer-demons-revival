@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 106,
-    "queuedPlaces": 81,
+    "selectedIllustrations": 110,
+    "queuedPlaces": 77,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -8608,17 +8608,57 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "0124e23f74072a463ace4045e0bbebcff23725b27644fad8e65efa3f88c99a89",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheTill.twee"
       },
       "originalDescription": "A vendor has stepped away from its stall — the cotton-candy spinner, or the thing that sells the candy that is not cotton — and left the till sitting open, a square of dull gleam in the carnival glare, the one careless thing in a place that careless-seems on purpose. The spinning-drum still turns, abandoned, winding sugar into the air over an empty counter.\n\nCome up to it and the drawer is full: the day's takings just lying there, the cold coin of a hundred small carnival pleasures bought and half-regretted, stacked loose and uncounted where any passing hand could close on it. The vendor is nowhere. The next stall's barker has his back turned. The crowd flows past without a single face angling your way.\n\nNobody is watching. Nobody, in the Shambles, ever seems to be watching — and standing here over the open drawer with the easy coin an arm's-length off, you have learned by now that nobody watching is not at all the same thing, down here, as not being seen.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "carnival-vendor-stall",
+        "physicalLocationId": "TheTill",
+        "reason": "Unattended sugar-spinning vendor stall between lost-and-found and the quiet booth, initial open/unlooted till. No shared physical identity with the later Confectioner is assumed."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheTill-v1.png",
+          "sha256": "c7fd1374f366df4e7fd14104b48431598d38fa1b81c3cb42a22d748bd0f426eb",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheTill-v1.jpg",
+          "thumbnailSha256": "fd657dd2ff24889e8b479025bdbd89a5c0985d91d70de625870cce3c60abe453",
+          "recordPath": "art-source/room-illustrations/L6/TheTill/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheTill/v1.prompt.txt",
+          "promptSha256": "48cdbde204fdadecd7b51468a07dfd8c95ec9c960edc8e8ea60cd7f81c2f71a1",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Open drawer retains loose cold coins; the primary sugar-spinner counter is unmanned.",
+              "Fine sugar strands rise over the abandoned turning drum; the neighboring barker faces away.",
+              "Adult crowd passes without facing the till; no player hand or looting outcome."
+            ],
+            "findings": [
+              "The adjacent back-turned barker is a neighboring stall worker, not a returned till vendor.",
+              "No co-location with the later Confectioner is assumed."
+            ],
+            "incidentalInterpretation": [
+              "Spinner mechanism, bowl/tools, coin types/count, vendor-stall construction, crowd appearances and aisle layout."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "carnival-vendor-stall",
+          "physicalLocationId": "TheTill",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheQuietBooth",
@@ -8638,17 +8678,57 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "8209cac06cd317e4228bf2ef890083053de77cd3d239c0bc37ab90b9d44eb08c",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheQuietBooth.twee"
       },
       "originalDescription": "At the midway's edge there is a booth that has closed — shutters down, lamp dark, the barker gone wherever barkers go, a pocket of stillness in the carnival's roar. You duck into its awning-shadow and the noise drops to a muffled surf, and for the first time since the teeth you are not being sold to, not being shown a wonder, not being invited to step inside or spin again or join the show. Just a person in a doorway, out of the lights, while the fair goes on without them.\n\nIn the shade you can finally see the carnival sidelong instead of head-on, and from here the lit row looks smaller, tireder, the bunting frayed, the colours cheaper — a thing run by exhausted hands for exhausted reasons, the way every fair looks from behind. The booth at your back is just boards and dust and an old chalked price-list nobody will read tonight. Nothing here wants anything from you. It is so quiet you can hear your own breath.\n\nYou sit on the booth's step and breathe, and the carnival's pull eases its hand off you, finger by finger, and you remember that the fun was never free and never yours and never the point. The rest steadies you. It is the most valuable thing in the Shambles precisely because it is the one thing nobody here is trying to sell.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "midway-edge-refuge",
+        "physicalLocationId": "TheQuietBooth",
+        "reason": "Closed booth seen from the outside awning/doorway shadow and step at Midway edge. Shutters stay down and no extra interior or back exit is invented; source rest remains at this same site."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheQuietBooth-v1.png",
+          "sha256": "fcfdcfe445fbf32bc5de8665c21e6d8c23e20e4f5e1294edc0e7dfdbceef2314",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheQuietBooth-v1.jpg",
+          "thumbnailSha256": "fb79e0675701cbbcc42f3449b05e97740e6a53f61d5105c5307b6578b441d3a3",
+          "recordPath": "art-source/room-illustrations/L6/TheQuietBooth/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheQuietBooth/v1.prompt.txt",
+          "promptSha256": "14cf09d504eebf2595e9fc1efcfb13e218925d5f7e7c81bb6bf0c77b60fed2d5",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Down shutter, dark lamp, dusty boards and old unreadable chalk list frame a vacant low step.",
+              "The bright fair is seen sidelong from under the awning and feels smaller/tireder.",
+              "No barker, lit interior or extra back exit appears."
+            ],
+            "findings": [
+              "The source entry/rest effects remain original text; the picture does not prove healing, rest duration or a gameplay capability.",
+              "Faux chalk strokes carry no reliable new prices or names."
+            ],
+            "incidentalInterpretation": [
+              "Booth paint, broad step proportions, chalkboard mounting, crate, hanging fringe and exact street view."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "midway-edge-refuge",
+          "physicalLocationId": "TheQuietBooth",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheFreakShow",
@@ -8668,17 +8748,96 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "d442182d0c0969f59ef3e08101d6d1833d007250ae96d073b159a3bf14268731",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheFreakShow.twee"
       },
       "originalDescription": "The sideshow tent is smaller and closer than the big top, lit a deep warm red that closes around you like a held breath, and the ringmaster's voice draws you through the flap — the wonders, the marvels, the human curiosities, step inside, you've earned it. The red light and the low ceiling and the velvet make of the whole tent one long throat, and you go down it the way you go down everything in the Shambles: because it is easier than not.\n\nAlong the throat, on their little stages, behind their little ropes, are the exhibits — and walking the row you see what each one is. Every wonder is a person remade into a marvel, a body edited into an attraction, and every one of them is content: each one waves to the crowd with whatever it has left to wave, each one settled, each one having found — the placards explain, in a cheerful hand — a kind of peace in being looked at instead of hunted. They are not in pain. That is the worst thing about them. They look relieved.\n\nAnd there is an empty stage at the end of the row. There is a placard on it, blank, waiting for a name. There is, you understand too slowly, room for one more wonder — the row was built with the gap in it, has been holding the gap open this whole time — and you have come so far, and you are so tired of being a mark and not a marvel.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "protected-sideshow-tent",
+        "physicalLocationId": "TheFreakShow",
+        "reason": "Low red sideshow tent connected back to BigTop; occupied roped platforms and the waiting blank end stage remain one protected local row. EndingExhibit happens on that same waiting stage, not another room."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheFreakShow-v1.png",
+          "sha256": "9d29a48def833edbf9d422731443778eff25f6339fa84bcccdd998a5137dc818",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheFreakShow-v1.jpg",
+          "thumbnailSha256": "81149091e3fc91511af6021833addfef1e360713f12b1003afc84edd18720325",
+          "recordPath": "art-source/room-illustrations/L6/TheFreakShow/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheFreakShow/v1.prompt.txt",
+          "promptSha256": "3730c59b3ee6756c0645468dbbdf7ca79742c5668277f6e0114623664e7b23d8",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Low red-velvet tent reads as one long intimate throat with three occupied platforms and a waiting empty end stage.",
+              "Remade adults look settled/relieved and wave, without injury or transformation in progress.",
+              "One completely blank placard marks the empty end platform."
+            ],
+            "findings": [
+              "All three occupied exhibit placards were also left blank; source says their cheerful writing explains the exhibits. Correct those three while keeping the final waiting placard blank."
+            ],
+            "incidentalInterpretation": [
+              "Three remade bodies, exact count, appearances, clothes, platform forms, lighting and rope arrangement."
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "protected-sideshow-tent",
+          "physicalLocationId": "TheFreakShow",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L6/TheFreakShow-v2.png",
+          "sha256": "1505106732f3bc7b687858d6c79bc7f7b3d4b10f523d879f7947806a61cff4be",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheFreakShow-v2.jpg",
+          "thumbnailSha256": "91d0543eb5a35cfb6bc0acb0f73c800cc4a956cc860b3921054c7d34351b6302",
+          "recordPath": "art-source/room-illustrations/L6/TheFreakShow/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheFreakShow/v2.prompt.txt",
+          "promptSha256": "462e9139500204831cf211241353aa3a91d2c639c6e83abd5fe63d4ce7770b34",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Three occupied small platforms carry content/relieved remade adults behind ropes in one low red-velvet tent.",
+              "The occupied placards now carry cheerful-looking cursive strokes; the final waiting placard remains blank and its stage empty.",
+              "Initial scene retains free aisle, unseen ringmaster voice and return toward BigTop; no new entry onto the waiting platform."
+            ],
+            "findings": [
+              "Placard strokes are deliberately unreliable faux handwriting, not authoritative names or newly written source descriptions.",
+              "Exact three exhibit bodies/count/costumes are incidental interpretations of unspecified remade people, not adopted source cast/rigs.",
+              "No EndingExhibit editing/name/ending or movement capability is shown."
+            ],
+            "incidentalInterpretation": [
+              "Branching hands, folded limbs, broad rippled form, faces/clothes, red/amber lamps, stages, rope posts and room dimensions."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "protected-sideshow-tent",
+          "physicalLocationId": "TheFreakShow",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheFreakShow-v1.png",
+              "sha256": "9d29a48def833edbf9d422731443778eff25f6339fa84bcccdd998a5137dc818"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheHallOfMirrors",
@@ -8698,17 +8857,57 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "9b96b525b1e4d50c7867418febe183213db114aed5400fac73f7d5f0d943fe8f",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheHallOfMirrors.twee"
       },
       "originalDescription": "A hall of mirrors stands at the end of the attractions, and you go in because everyone goes in, and the door swings shut on the carnival behind you and there is only glass: walls of it, corridors of it, a cold silver maze that throws your own dim shape back at you from every angle at once and gives you no way to tell which dark gap is a turn and which is just another version of you, waiting.\n\nYou work deeper in with your hands out, and the glass does to you what carnival glass does — makes you tall, makes you small, makes you wide and warped and wrong, a hundred ruined yous sliding along beside you as you go. It is the oldest trick in any fair and you know it for one, and still the multiplying does its slow work on the nerves: somewhere in here is the way out, and somewhere in here are only more of you, and you are losing track of which reflection is the real you doing the walking.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "mirror-maze-attraction",
+        "physicalLocationId": "TheHallOfMirrors",
+        "reason": "One cold glass maze with one visitor multiplied in warped mirrors. Initial maze, later noncopying reflection, dim/non-dim bargain branches and far exit preserve their passage relations without new physical NPCs or extra outcome rooms."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheHallOfMirrors-v1.png",
+          "sha256": "1ca3934bf17b9039c8bdf5bcb5686ea6301da2aaad3092e6172e28f5c56cc14f",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheHallOfMirrors-v1.jpg",
+          "thumbnailSha256": "1c60f1febf72bc8bcf67956fcb3154b80fd14a7686a36cb8aad59cd47ce0e31e",
+          "recordPath": "art-source/room-illustrations/L6/TheHallOfMirrors/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheHallOfMirrors/v1.prompt.txt",
+          "promptSha256": "59c260ef5174619770e15764c2825433c51215a2fa21e3923435730b90b650a1",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Cold silver glass offers branching apparent corridors and distorted tall/wide/warped images of one dim visitor.",
+              "First-person hands and all repeated forms are an anonymous visitor/reflection reading; main physical foreground aisle stays empty.",
+              "Aged maroon/brass framing links the local cold interior back to Shambles craftsmanship."
+            ],
+            "findings": [
+              "Initial maze phase before a reflection stops copying; no bargain, gifted coin, corruption or completed exit is depicted.",
+              "Reflections are a painterly interpretation, not ray tracing, mapped corridor geometry or a cast of new NPCs."
+            ],
+            "incidentalInterpretation": [
+              "Anonymous older adult hands/coat, exact mirror warp/count, floor mosaic and reflectivity, lamps and uncertain passage plan."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "mirror-maze-attraction",
+          "physicalLocationId": "TheHallOfMirrors",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheMenagerie",
@@ -12633,7 +12832,7 @@
         "bodyDigest": "d5ddd3d5114df2a4ddceef92232dae65da3215fa1e0916ab57210036b7bd06e3"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheQuietBooth",
@@ -12645,7 +12844,8 @@
         "bodyDigest": "1e6cf215a21246e96da1ca5330ac6d5b7a7ec3cdfaab3a9268e565f014b5b7e9"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "The picture shows the unoccupied outside step/awning shadow of the closed booth. Original automatic rest/heal/time source remains fully preserved, without an art-certified gameplay effect, new rest interior or supplied equipment."
     },
     {
       "passageId": "TheFreakShow",
@@ -12657,7 +12857,7 @@
         "bodyDigest": "f930019b5b763b3cc384c199a25a12a2824b76ce17fadae25184683d0159a7d1"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheHallOfMirrors",
@@ -12669,7 +12869,8 @@
         "bodyDigest": "7e47f67d554f278f6ba10bb4d489f2f32239640d3d7fd6a2e4b863cc2057f706"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial glass-maze illustration before the stopped-copying reflection. Dim and ordinary bargain/corruption/coin/refusal branches stay textual events in the same canonical place; no distinct double NPC, reflection realm or completed far-door escape is adopted."
     },
     {
       "passageId": "TheMenagerie",
@@ -12765,7 +12966,8 @@
         "bodyDigest": "da5754410fe6a5bb5da628666078531d2cd84f60eda1b5f67a6595c32db2fe7e"
       },
       "coverageDisposition": "ending/action outcome; no invented standalone physical room",
-      "imageCoverage": "no-room-image-required-by-this-classification"
+      "imageCoverage": "no-room-image-required-by-this-classification",
+      "artAssessment": "Original ending/action at the existing TheFreakShow empty stage. The initial scene keeps that stage/placard empty and retains the ending's voice, body editing, naming and permanent acceptance as unpictured source events; no new physical room, character rig or achieved outcome."
     },
     {
       "passageId": "TheCageAct",
