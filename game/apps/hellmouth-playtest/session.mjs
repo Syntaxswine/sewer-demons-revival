@@ -7,6 +7,7 @@ import {checkpointRecord,validateCheckpoint} from './checkpoint.mjs';
 const contextKeys=['runId','worldId','mapId','bindingDigest','bodyProfileId'];
 const sameContext=(a,b)=>a&&b&&contextKeys.every(key=>a[key]===b[key]);
 const samePoint=(a,b)=>['x','y','h'].every(key=>a[key]===b[key]);
+const sameLook=(a,b)=>a&&b&&a.yaw===b.yaw&&a.pitch===b.pitch;
 const refusal=(code)=>({ok:false,code,events:[]});
 const messages={MAP_DESTINATION_UNSUPPORTED:'The passage beyond this map is not yet connected.',NO_SUPPORT:'There is no clear footing that way.',BLOCKED:'The way is blocked.',RECEIPT_BUDGET:'This playtest session has reached its limit. Save before starting a new journey.',SAVE_BUDGET:'This playtest session has reached its save limit. Your last checkpoint is still available.'};
 export function createPhoneSession({createHost,checkpoints,seed=randomUUID(),runId=randomUUID(),life,startPaused=false,onChange=()=>{},onResetInputs=()=>{},yieldForPaint=()=>Promise.resolve()}={}) {
@@ -16,6 +17,7 @@ export function createPhoneSession({createHost,checkpoints,seed=randomUUID(),run
   const nonce=randomUUID().replaceAll('-','').slice(0,8),pauses=new Set(startPaused?['preparing']:[]);
   function project(){const result=projectLocation(host.snapshot());if(!result.ok)throw Error('PHONE_HOST_VIEW');return result.view;}view=project();
   const state=()=>Object.freeze({look:Object.freeze({...look}),feedback,paused:pauses.size>0,checkpoint:Object.freeze({available:!!lastCheckpoint,status:checkpointStatus})});
+  const checkpointMatches=record=>record&&record.nativeSave===host.save()&&sameLook(record.look,look);
   function notify(meta={}){if(retired)return;try{onChange(view,state(),meta);}catch{feedback='The display could not be refreshed.';}}
   function resetInputs(){move={x:0,y:0};traverseLease=null;blocked=null;try{onResetInputs();}catch{}}
   function freshOffer(offer){return offer&&offer.stateRevision===view.stateRevision&&sameContext(offer.context,view.context);}
@@ -36,11 +38,11 @@ export function createPhoneSession({createHost,checkpoints,seed=randomUUID(),run
   async function saveCheckpoint() {
     if(retired)return refusal('DISPOSED');
     const record=checkpointRecord(host.save(),look);
-    if(pendingSave&&pendingSave.record.nativeSave===record.nativeSave&&JSON.stringify(pendingSave.record.look)===JSON.stringify(record.look))return pendingSave.promise;
+    if(pendingSave&&pendingSave.record.nativeSave===record.nativeSave&&sameLook(pendingSave.record.look,record.look))return pendingSave.promise;
     checkpointStatus='unsaved';feedback='Saving checkpoint…';notify();
     const pending={record,promise:null};
     let writing;try{writing=checkpoints.write(record);}catch(error){writing=Promise.reject(error);}
-    pending.promise=Promise.resolve(writing).then(()=>{lastCheckpoint=record;checkpointStatus=host.save()===record.nativeSave?'saved':'unsaved';feedback='Checkpoint saved.';notify();return {ok:true,events:[]};},()=>{checkpointStatus='error';feedback='The checkpoint could not be saved. Your current journey is still here.';notify();return refusal('CHECKPOINT_WRITE');}).finally(()=>{if(pendingSave===pending)pendingSave=null;});
+    pending.promise=Promise.resolve(writing).then(()=>{lastCheckpoint=record;checkpointStatus=checkpointMatches(record)?'saved':'unsaved';feedback=checkpointStatus==='saved'?'Checkpoint saved.':'Checkpoint saved. New changes are unsaved.';notify();return {ok:true,events:[]};},()=>{checkpointStatus='error';feedback='The checkpoint could not be saved. Your current journey is still here.';notify();return refusal('CHECKPOINT_WRITE');}).finally(()=>{if(pendingSave===pending)pendingSave=null;});
     pendingSave=pending;return pending.promise;
   }
   function beginOperation(){const token=++operation;pauses.add('operation');resetInputs();return token;}
@@ -65,14 +67,14 @@ export function createPhoneSession({createHost,checkpoints,seed=randomUUID(),run
     }catch{feedback='A new journey could not be prepared. Your current one is still here.';return refusal('NEW_RUN_FAILED');}
     finally{finishOperation(token);}
   }
-  const ready=(async()=>{try{const found=await checkpoints.read();if(retired)return;if(found&&!lastCheckpoint)lastCheckpoint=validateCheckpoint(found);if(checkpointStatus!=='error')checkpointStatus=lastCheckpoint?.nativeSave===host.save()?'saved':'unsaved';notify();}catch{checkpointStatus='error';feedback='Checkpoint storage is unavailable.';notify();}})();
+  const ready=(async()=>{try{const found=await checkpoints.read();if(retired)return;if(found&&!lastCheckpoint)lastCheckpoint=validateCheckpoint(found);if(checkpointStatus!=='error')checkpointStatus=checkpointMatches(lastCheckpoint)?'saved':'unsaved';notify();}catch{checkpointStatus='error';feedback='Checkpoint storage is unavailable.';notify();}})();
   const session={
     ready,read:()=>Object.freeze({view,...state()}),nativeSave:()=>host.save(),
     move(vector) {
       if(retired||!vector||!Number.isFinite(vector.x)||!Number.isFinite(vector.y)||Math.hypot(vector.x,vector.y)>1.000001)return false;
       const next=pauses.size?{x:0,y:0}:{x:vector.x,y:vector.y};if(next.x!==move.x||next.y!==move.y)blocked=null;move=next;return true;
     },
-    lookBy(delta) {if(retired||pauses.size)return false;const next=lookFrom(look,delta);if(next.yaw!==look.yaw)blocked=null;look=next;return true;},
+    lookBy(delta) {if(retired||pauses.size)return false;const next=lookFrom(look,delta);if(!sameLook(next,look)){if(next.yaw!==look.yaw)blocked=null;look=next;hasInput=true;checkpointStatus='unsaved';feedback=null;notify();}return true;},
     traverse({held,view:offered}) {
       if(!held){traverseLease=null;blocked=null;return true;}
       if(retired||pauses.size||!freshOffer(offered)||!view.canAdvanceTraversal)return false;
