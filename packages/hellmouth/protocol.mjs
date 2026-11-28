@@ -1,5 +1,6 @@
 import {copy, requireThat} from '../campaign/data.mjs';
 export const NATIVE_PROFILE = 'hellmouth-authored-aabb-route-v1';
+export const SLIDING_NATIVE_PROFILE = 'hellmouth-authored-disc-slide-route-v1';
 export const BODY_PROFILE = Object.freeze({id:'human-standing-175-v1',heightM:1.75,radiusM:0.25,speedMps:2.4});
 export const MAX_SAVE_BYTES = 8_000_000;
 export const MAX_RECEIPTS = 4096;

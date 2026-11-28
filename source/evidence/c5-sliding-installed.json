@@ -1,0 +1,461 @@
+{
+  "schemaVersion": 1,
+  "profile": "hellmouth-authored-disc-slide-route-v1",
+  "corePin": "5d19e6198b25e14ef98caf8dbad04ba739f96506",
+  "geometry": {
+    "commit": "ea68a3ea93f01449a15c028f5927c68b853bf56b",
+    "sidecarSHA256": "d5750d7f046d9cf6b3036dcaa114d81b86b15c54e6d3e8a4dfbbc9f4c0a013b8",
+    "recordDigest": "9bd0415ce30967165991f074ea4b9236eb653b70efb6a37df857da44eb31242e",
+    "files": [
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-production.gltf",
+        "role": "accepted-a1",
+        "sha256": "e8917910e74534eed9c86f6ae078c8624534dce6746a6b5455fe1fcdca9f3797"
+      },
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-production.bin",
+        "role": "accepted-a1",
+        "sha256": "b2304d9fc9ca76dbd7adcf1fd5e4101e065d58a62e4f12afc536a2587571bda6"
+      },
+      {
+        "path": "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+        "role": "accepted-a1",
+        "sha256": "3b1d15587f3bd827f034cdc62f531b43418f4685351025eaf38dc351831defc6"
+      },
+      {
+        "path": "assets/rooms/hellmouth/materials/detail-skins.png",
+        "role": "accepted-a1",
+        "sha256": "150de4c596a6ccf69d0b80b7b71c3880c8977b753c24f8ffd9c8034fa3b77c98"
+      },
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-a2-correction.gltf",
+        "role": "a2-correction",
+        "sha256": "f3ca4a6da467f5342abbb8c0d6ac9104d38e1c29a11013c831c97142d80e5f8b"
+      },
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+        "role": "a2-correction",
+        "sha256": "c836846f9e9e280bea57db05eb81e087cd504c274bd3a1cd38c5540b12886cf9"
+      },
+      {
+        "path": "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+        "role": "active-composition",
+        "sha256": "dc4bd8de3238e52d377a7bbea306728d3ad34138d6e5df806fc123f9b5b10be2"
+      }
+    ],
+    "sceneComposition": {
+      "nativeCoordinateTransform": "identity; C4 query-world translation is separate",
+      "omittedAcceptedMeshIds": [
+        "gullet-shadow-shell"
+      ],
+      "path": "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+      "replacementMeshIds": [
+        "a2-gullet-clearance-shell"
+      ]
+    },
+    "pathNormalization": [
+      {
+        "routeId": "stair.first",
+        "pointIndex": 18,
+        "floorId": "floor.hellmouth.stair-turn",
+        "originalHeightM": -1.350000023841858,
+        "queryArtHeightM": -1.35,
+        "deltaM": 2.3841857821338408e-8,
+        "toleranceM": 1e-7
+      },
+      {
+        "routeId": "stair.return",
+        "pointIndex": 18,
+        "floorId": "floor.hellmouth.stair-bottom",
+        "originalHeightM": -2.700000047683716,
+        "queryArtHeightM": -2.7,
+        "deltaM": 4.7683715642676816e-8,
+        "toleranceM": 1e-7
+      }
+    ]
+  },
+  "results": [
+    {
+      "name": "complete actual A2 source/stair recipe with all four mid-route restores",
+      "ok": true,
+      "commands": 162,
+      "clock": 65,
+      "restores": [
+        "stair.first:1",
+        "stair.return:1",
+        "stair.return:-1",
+        "stair.first:-1"
+      ]
+    },
+    {
+      "name": "actual bench glancing slide exactly matches public SDK contact/endpoint",
+      "ok": true,
+      "distanceM": 0.5208529093333321,
+      "position": {
+        "x": 4.561813557333334,
+        "y": 8.247999399999998,
+        "h": -0.10000000000000009
+      },
+      "contacts": [
+        {
+          "id": "blocker.worn-bench-seat-0",
+          "time": 0.6888888888888832,
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "initialOverlap": false
+        }
+      ]
+    },
+    {
+      "name": "actual lower safe stop refuses tiny, short-vector, large and exact-edge outward contact before missing support",
+      "ok": true,
+      "cases": 5
+    },
+    {
+      "name": "legacy and sliding profile saves/commands cannot cross binding identity",
+      "ok": true
+    }
+  ],
+  "installedProof": {
+    "allResolvedFilesInsideConsumer": true,
+    "installedCoreFileHashesVerified": 463,
+    "privateEngineImportRefused": true,
+    "testFixturesExcluded": true,
+    "dom": false,
+    "renderer": false,
+    "imports": [
+      {
+        "specifier": "./sliding-scenario.mjs",
+        "from": "installed-hellmouth.mjs",
+        "file": "sliding-scenario.mjs"
+      },
+      {
+        "specifier": "sewer-demons-revival/hellmouth/nautilus",
+        "from": "sliding-scenario.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/nautilus.mjs"
+      },
+      {
+        "specifier": "./definition.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/nautilus.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs"
+      },
+      {
+        "specifier": "../../source/hellmouth-selection.json",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs",
+        "file": "node_modules/sewer-demons-revival/source/hellmouth-selection.json"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "../../source/catalogue.json",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/data.mjs",
+        "file": "node_modules/sewer-demons-revival/source/catalogue.json"
+      },
+      {
+        "specifier": "./sidecar.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/sidecar.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/sidecar.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./protocol.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/sidecar.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/protocol.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/protocol.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./runtime.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/nautilus.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs"
+      },
+      {
+        "specifier": "@nautilus-engine/core/world",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/index.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/state.js"
+      },
+      {
+        "specifier": "./validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/state.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "./parts-refusal.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/state.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/parts-refusal.js"
+      },
+      {
+        "specifier": "./queries.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/queries.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/state.js"
+      },
+      {
+        "specifier": "./validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "./legacy.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/legacy.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/legacy.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/state.js"
+      },
+      {
+        "specifier": "./validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/legacy.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "./validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/world-core/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "@nautilus-engine/core/interactions",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/index.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+      },
+      {
+        "specifier": "../world-core/validation.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/state.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/validation.js"
+      },
+      {
+        "specifier": "./queries.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/queries.js"
+      },
+      {
+        "specifier": "../world-core/index.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/index.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+      },
+      {
+        "specifier": "../traversal-core/index.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/queries.js",
+        "file": "node_modules/@nautilus-engine/core/packages/traversal-core/index.js"
+      },
+      {
+        "specifier": "./actions.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/actions.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/actions.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+      },
+      {
+        "specifier": "./supported-travel.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/actions.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/supported-travel.js"
+      },
+      {
+        "specifier": "./state.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/supported-travel.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/state.js"
+      },
+      {
+        "specifier": "./supported-travel.js",
+        "from": "node_modules/@nautilus-engine/core/packages/interactions/index.js",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/supported-travel.js"
+      },
+      {
+        "specifier": "../campaign/index.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/index.mjs"
+      },
+      {
+        "specifier": "./data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./generation.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs"
+      },
+      {
+        "specifier": "../../source/generation-policy.json",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs",
+        "file": "node_modules/sewer-demons-revival/source/generation-policy.json"
+      },
+      {
+        "specifier": "./data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./feasibility.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs"
+      },
+      {
+        "specifier": "./data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./generation.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/generation.mjs"
+      },
+      {
+        "specifier": "./predicates.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/predicates.mjs"
+      },
+      {
+        "specifier": "./index.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/campaign/feasibility.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/index.mjs"
+      },
+      {
+        "specifier": "../story/index.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/story/index.mjs"
+      },
+      {
+        "specifier": "../campaign/index.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/story/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/index.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/story/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "./first-slice.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/story/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/story/first-slice.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/story/first-slice.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "../campaign/data.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/campaign/data.mjs"
+      },
+      {
+        "specifier": "../../source/nautilus-selection.json",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/source/nautilus-selection.json"
+      },
+      {
+        "specifier": "./protocol.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/protocol.mjs"
+      },
+      {
+        "specifier": "./presentation.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/presentation.mjs"
+      },
+      {
+        "specifier": "./sliding.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/runtime.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/sliding.mjs"
+      },
+      {
+        "specifier": "@nautilus-engine/core/world",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/sliding.mjs",
+        "file": "node_modules/@nautilus-engine/core/packages/world-core/index.js"
+      },
+      {
+        "specifier": "@nautilus-engine/core/interactions",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/sliding.mjs",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/index.js"
+      },
+      {
+        "specifier": "@nautilus-engine/core/traversal",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/sliding.mjs",
+        "file": "node_modules/@nautilus-engine/core/packages/traversal-core/index.js"
+      },
+      {
+        "specifier": "./protocol.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/sliding.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/protocol.mjs"
+      },
+      {
+        "specifier": "sewer-demons-revival/hellmouth",
+        "from": "sliding-scenario.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/index.mjs"
+      },
+      {
+        "specifier": "./protocol.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/protocol.mjs"
+      },
+      {
+        "specifier": "./definition.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/definition.mjs"
+      },
+      {
+        "specifier": "./sidecar.mjs",
+        "from": "node_modules/sewer-demons-revival/packages/hellmouth/index.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/hellmouth/sidecar.mjs"
+      },
+      {
+        "specifier": "sewer-demons-revival/story",
+        "from": "sliding-scenario.mjs",
+        "file": "node_modules/sewer-demons-revival/packages/story/index.mjs"
+      },
+      {
+        "specifier": "@nautilus-engine/core/interactions",
+        "from": "sliding-scenario.mjs",
+        "file": "node_modules/@nautilus-engine/core/packages/interactions/index.js"
+      }
+    ]
+  },
+  "archives": {
+    "core": {
+      "sha256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+      "bytes": 1927595
+    },
+    "revival": {
+      "sha256": "ccc531850e86da373e970b6e1700168ecc04198ea8386038b1fecb00f1e2a9c4",
+      "bytes": 247083
+    }
+  }
+}
