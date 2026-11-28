@@ -1,0 +1,48 @@
+:: ThePrivyShrine [hell]
+A shrine, and it is a privy — or a privy, and it is a shrine; down here the
+distinction the surface insists on has rotted away, and what's left is the truth the
+old religions knew and were too polite to keep: that the place where the body voids
+itself is a holy place, a threshold, where a person is most alone and most undefended
+and most easily met by the things that wait at thresholds.
+
+A pig-snouted idol squats over a hole that goes down forever, slick and venerated, and
+the faithful have worn the floor smooth coming here to be unguarded on purpose, in
+worship. You come close and the idol is worse than crude — it is //attentive//. The snout
+is canted down toward the hole and the worn place before it, where a kneeler would kneel,
+and the eyes have been polished to a shine by the press of foreheads, by everyone who has
+ever bowed here and put their brow to the cold pig-face to ask it the favour. It does not
+look like a thing that is prayed to. It looks like a thing that is //confided in//, that
+leans in over the hole the way a confessor leans, to be near the part of you that is too
+ashamed to speak above a whisper.
+
+The smell is the privy's own and the floor is the shrine's own, and kneeling here, you
+understand, is the price of the question — that the idol teaches nothing to a person
+standing up with their guard intact, only to one who has come down to the worn place and
+agreed, first, to be seen.
+
+<<if $sphincterWord>>
+You have what the shrine teaches. The low wet syllable sits in your mouth like a bad
+tooth, and you would spit it out if it weren't the only key you have to the belly's
+heart.
+<<elseif not setup.inuredEnough()>>
+You kneel where the unguarded knelt — and you cannot do the rest of it. What the idol
+asks is a loosening, a permission, a deliberate unguarding of the most defended part of
+you, and the fresh animal you still mostly are refuses it outright: it clenches, it
+recoils, it keeps its one last human dignity by main force. Not yet. The threshold will
+still be here when a little more of you has stopped minding.
+<<else>>
+<<linkreplace "Kneel at the idol. Learn what the threshold teaches.">>
+<<set $sphincterWord to true>><<corrupt "head" "filth" 3>>
+You kneel where the unguarded knelt, in the smell of the holy privy, and the idol
+teaches you the way it teaches everyone: not in words but in a loosening, a permission,
+the low wet syllable the body says when it agrees to open. You will be able to make the
+sphincter dilate now. You will also, you understand, never quite be able to un-know the
+sound your own body makes when it agrees to open, which is the idol's real and patient
+point.
+<</linkreplace>>
+<</if>>
+
+<<link "Toward the sphincter, and the belly's heart">><<goto "TheSphincter">><</link>>
+<<link "Toward the great latrine">><<goto "TheLatrine">><</link>>
+
+

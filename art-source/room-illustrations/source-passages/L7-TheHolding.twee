@@ -1,0 +1,36 @@
+:: TheHolding [hell]
+Past the dens the cells give way to something worse for being so ordinary: a long low run of pens, pen
+after pen of the //kept//. These are the taken who did not get off the line — penned close and fed fat,
+patient and pink and going quietly to meat, some still with enough face left to look at you as you pass
+and some well past that. A trough runs the length of it, and the grey-pink mash in it is the same the
+farrow suckle at, and the smell of it reaches right into the back of your throat and //pulls//, because a
+part of you — you feel exactly where it sits, and how much of you it is now — has stopped asking what a
+thing is before it wants to eat it. This is what the breeder meant. //You'll keep, a while.// This is the
+keeping, and here is the larder they keep you on.
+
+<<if setup.slopCompelled()>>
+The trough pulls at you the way it pulls at them, and you are already leaning toward it before you have
+decided to, and the pen-boars down the run have lifted their heads — not with alarm, there is never any
+alarm here, but with the mild proprietary interest of a thing that has just watched a stray wander in
+among the stock and begin, visibly, to want its dinner. Cross to it and you will not be a hand who came
+to work. You will be a thing that came to feed, and they know precisely what is done with those.
+<<link "Drift to the trough — you were never going to do otherwise">><<goto "TheHoldingKept">><</link>>
+<<link "Tear yourself away, while a piece of you still wants to">><<goto "TheBirthingDens">><</link>>
+<<else>>
+There is nothing here to stop you eating. That is the whole horror of the place — not a threat but an
+//invitation//: the trough left open, the mash free, the pens patient. You are hungry. You are always
+hungry down here, and the surface is a long way up, and it is //right there//, warm and rich and asking
+nothing, and no one would blame you, and that is exactly the point of it.
+
+<<linkreplace "Eat from the trough — it is free, and God, you are hungry">><<nobr>>
+<<set _r to setup.eatSlop()>>
+You get down and you eat, and it is warm and it is rich and it is the best thing you have had since the
+sack came down, and it is //good//, and the good has teeth: you feel it settle and take, feel a little
+more of you go over to the soft pink patience of the pens even as the ache in your belly lets go.
+//(+<<= _r.heal>> vigor, <<= _r.bite>> pig worked into you<<if _r.compelled>>; you are mostly theirs now — the trough will not trouble to ask next time<</if>>)//
+<</nobr>><</linkreplace>>
+
+<<link "Back out of the pens, to the birthing dens">><<goto "TheBirthingDens">><</link>>
+<</if>>
+
+

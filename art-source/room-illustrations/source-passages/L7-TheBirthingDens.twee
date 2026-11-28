@@ -1,0 +1,39 @@
+:: TheBirthingDens [hell]
+The dens, where the belly makes more of itself: a honeycomb of warm wet cells,
+each holding a labour in progress, the walls translucent and lit from within by the
+slow luminous business of things being grown that should not be growing. You do not
+look closely. You have learned, down here, the great survival skill of not looking
+closely, and you deploy it now with everything you have, and still you come away
+knowing more than you wanted about how the meat-row is restocked, and where the
+solitary go who are taken off the surface and not seen again.
+
+<<if setup.has("overalls")>>
+You have a sty-hand's overalls now — heavy filth-stiff canvas off a dens hook. Worn, with the right
+walk, they read to a boar as one more hand come to muck out, not as a thing to fetch.
+<<else>>
+The farrow go unfed when the sows are deep in labour, and a slop-trough stands at the end of the
+row, and the work wants doing whether or not you are the one to do it. The hands who do it wear
+heavy canvas overalls against the muck, hung on a hook by the trough — and put in a shift and a set
+is as good as yours, which is worth more than it looks: a boar can't tell a thing that wears them
+and works from one of its own.
+
+<<linkreplace "Pull a hand's overalls off the hook and work the dens — slop the trough, muck the cells">>
+<<set _seg to setup.SEGMENTS.random()>><<set _amt to random(6, 10)>><<corrupt _seg "pig" _amt>>
+<<run setup.acquire("overalls")>>
+You go down the row with the trough and the muck-rake and do the work — feed the blind grub-pale
+farrow that surge and suckle at the slop and at your hands and would take the hands too if the slop
+ran out, fork out the spent cells, haul off what the sows are done with. It is a long shift and it
+goes into you the way the work always does, the sty settling a degree deeper under the skin. But the
+overalls are yours off the hook now, and you have learned the thing they teach: a boar does not
+watch a body that's working. It watches a body that's lost. Wear these and move like you've a trough
+to get to, and it lets you by.
+<</linkreplace>>
+<</if>>
+
+<<link "The breeder, vast among the cells, turns her head toward you">><<goto "TheBreeder">><</link>>
+<<link "A molting-pit, warm and inviting">><<goto "TheMolt">><</link>>
+<<link "A sty, where the pig-things breed and wallow">><<goto "TheSty">><</link>>
+<<link "Deeper in, to the holding pens, where the kept are fattened">><<goto "TheHolding">><</link>>
+<<link "Back along the villi">><<goto "TheVilli">><</link>>
+
+

@@ -1,0 +1,59 @@
+:: TheBreeder [hell]
+<<nobr>>
+The breeder is the largest living thing in the belly that isn't the belly itself — a
+vast pale sow-demon half-grown into the wall of cells she tends, so wide and so settled
+that you take her at first for another organ of the place, until the great head comes
+round and the small clever eyes find you. She is ringed with farrow and with the
+half-finished: things in the translucent cells at every stage of being made, and she
+tends them all with the slow, absent tenderness of someone who has done this work
+forever and is good at it. She is not angry that you're here. Nothing about you rates
+anger. You are simply not yet finished, and she has a great deal of finishing to do.
+<</nobr>>
+
+<<if $bredKnown>>
+//Back again, half-thing,// she says, not unkindly. //Still loose. Still mostly your own.
+You'll keep, a while. They mostly keep, a while.//
+<<else>>
+//Fresh,// she says, the way you'd say it of fruit, and breathes you in, and seems
+satisfied. //Off the surface, and not long off it. Don't fret — everyone comes down a
+stranger and goes up nobody. I'll not rush you. Rushing spoils the meat.//
+<</if>>
+
+<<if not $bredKnown>>
+<<linkreplace "Ask what becomes of the ones taken off the surface and never seen again.">>
+<<set $bredKnown to true>><<corrupt "head" "pig" 3>>
+
+//Becomes?// She seems pleased you asked, the way the proud are pleased. //They come here.
+All of them, in the end, come here. We take them apart kindly and we put them back
+together useful — a boar to fetch the next ones, a sow to grow them, a hundredweight of
+good cut for the row, a wall where a wall was wanted. Nothing's wasted. Nothing's even
+''lost''; it's only ''rearranged''.// She says it the way the surface says a person has
+gone to a better place, and means it just as much.
+
+You understand, with a cold that goes all the way down, that this was meant to be yours:
+the sack, the sty, the slow patient table here in the warm — that you were not snatched
+by a monster but //harvested// by a process, and that the only thing that has happened,
+the only thing, is that you got off the line early.
+<</linkreplace>>
+<<else>>
+You already know what she does here, and wish, in the front of your skull where her
+words have settled and will not leave, that you did not.
+<</if>>
+
+<<linkreplace "Ask if she knows the one that took you.">>
+She knows them the way a farmer knows which dog works which field. //The boars den down
+the gutway, in the sty,// she says, nodding her great head toward it. //If one of mine
+fetched you, it'll be there, and it won't recall you any better than the spade recalls
+the dirt. Don't take it personal. They don't take ''anything'' personal. That's what
+makes them so good at the fetching.//
+<</linkreplace>>
+
+<<link "Back away, slow, the way you back from a sow with farrow">><<goto "TheBirthingDens">><</link>>
+
+
+/* ---------- THE HOLDING PENS (pig-slop, the pig FOOD + the fattening CAPTURE — owner 2026-07-20) ----------
+   Where the taken are kept and fattened (the Breeder's "you'll keep, a while"). The trough is the pig
+   vice: setup.eatSlop (heal bait / pig cost / feeds the slop addiction). Below the compulsion you eat by
+   CHOICE; at pigLimbs>=3 (slopCompelled) the trough draws you and the pen-boars pen you — TheHoldingKept
+   (setup.pennedFatten). Leans on the dens' farrow/trough + the Breeder's harvest. */
+
