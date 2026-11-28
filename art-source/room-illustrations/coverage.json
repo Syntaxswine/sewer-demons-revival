@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 146,
-    "queuedPlaces": 41,
+    "selectedIllustrations": 150,
+    "queuedPlaces": 37,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -11795,17 +11795,93 @@
         "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
         "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
         "passageSha256": "f0717f2518912f86e9f6871296e2de50ca354635711e4346f4748da84b0d2d33",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheRenderLock.twee"
       },
       "originalDescription": "The fragment is in the heart of the process, in the master vat, and the way to it runs between the plates of the great press — the render-lock, where the line's load is crushed and the oils driven off, two house-sized faces of grooved iron that close, and pause, and open, and close, on the relentless timing of the machine. To go through is to time the pause and cross the bed of the press while it gapes. Mistime it and you become, very quickly and very thoroughly, product.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "press-gate",
+        "physicalLocationId": "TheRenderLock",
+        "reason": "Two immense opposed grooved iron faces guard the master vat through the press bed. Selected v2 corrects the distant closed boiler to an open pale vat glimpse; no side bypass, stopped-line action, measured safe gap or timing provider."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L8/TheRenderLock-v1.png",
+          "sha256": "83762cc5171793c96f7a0b745a0fdcf1ea2a65640949abcfe6b47f4a3d1732d5",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheRenderLock-v1.jpg",
+          "thumbnailSha256": "493d7e3ff4a715505c5d8c58fd7c917bd543ee5e228dcc9efcc692cdfa059ba9",
+          "recordPath": "art-source/room-illustrations/L8/TheRenderLock/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheRenderLock/v1.prompt.txt",
+          "promptSha256": "82f194602922669b34b31dce5f2cbf2ffd2f32a1d8621d206263a07c9c2cfc91",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Both enormous opposed grooved work faces, heavy reciprocating supports and empty press bed establish the source's press gate."
+            ],
+            "findings": [
+              "The distant vessel glimpsed through the press reads as a closed domed boiler, inconsistent with the open brim-full master vat. Retained failed draft, not selected."
+            ],
+            "incidentalInterpretation": [
+              "No machine timing, safe gap, stopped-line state or geometry/stock capability."
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "press-gate",
+          "physicalLocationId": "TheRenderLock",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheKillingFloor-v1.png",
+              "sha256": "7861259c956129d91af17628a0a8cbf14f0fa42641cbcce2cf7f4fd0eceffadd"
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L8/TheRenderLock-v2.png",
+          "sha256": "59935b69e84253ad1667678de15c6758158426d25eeda02e8b2de5f74dcfd2b7",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheRenderLock-v2.jpg",
+          "thumbnailSha256": "ca2341666b804d2b15ca7139a0a8c138bdd089f6b7f6cdde6857a138ac6ddb01",
+          "recordPath": "art-source/room-illustrations/L8/TheRenderLock/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheRenderLock/v2.prompt.txt",
+          "promptSha256": "2864d7c28c9c8c5bec602c438292c24cc7bd25faeaa03ae9147d7f7b27e2463e",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "The same two house-scale grooved iron work faces guard the only bed toward the master vat, with heavy guides, shafts and greasy drainage.",
+              "Bounded correction replaces the distant closed boiler with a small open pale vat-surface/rim glimpse through the press gap.",
+              "Empty approach/bed and partly parted faces read as one initial-cycle instant, without depicting crushing, a victim or completed crossing."
+            ],
+            "findings": [
+              "The still-image phase is not proof the machine is running/stopped or safe to traverse. Initial lineStilled=false reading is declared; no lever action or permanent dead-open state is adopted.",
+              "The remote white glimpse is not a full measured vat room; its complete picture follows separately."
+            ],
+            "incidentalInterpretation": [
+              "Plate/guide mechanism, piston design, gap, oil paths, remote vat glimpse, approach positions and light are interpretive; no native machine, timing, navigation/support or fluids."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "press-gate",
+          "physicalLocationId": "TheRenderLock",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheRenderLock-v1.png",
+              "sha256": "83762cc5171793c96f7a0b745a0fdcf1ea2a65640949abcfe6b47f4a3d1732d5"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheTallowHeart",
@@ -11825,17 +11901,61 @@
         "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
         "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
         "passageSha256": "cb184fd8d2b4dc94cdd73e1472afb621ca2c96fbe3bf88b9a3472bd9ae39bbbb",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheTallowHeart.twee"
       },
       "originalDescription": "The master vat is the size of a chapel and full to the brim with rendered fat, white and still and faintly luminous, the distillate of more bodies than you will let yourself estimate — and floating at its centre, held up by the very thing it refuses to dissolve in, is the second fragment. A third of a sigil, cold incised bone, riding the tallow like a splinter the whole vast process of reduction could not break down, because the mark is older than rendering, older than hell's industry, and the Works have boiled around it for an age and failed to take it in.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "master-vat-fragment",
+        "physicalLocationId": "TheTallowHeart",
+        "reason": "Chapel-scale open master vat, brim-full of still faintly luminous white tallow, holds one undissolved cold incised bone fragment. Source return is through the press. Distinct second fragment, initial before pickup; exact mark/geometry/reachability unadopted."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L8/TheTallowHeart-v1.png",
+          "sha256": "3117ec378237375f491c2ace0c9175fec3860282b3734dc788f48fd17b0fc886",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheTallowHeart-v1.jpg",
+          "thumbnailSha256": "89af0ad2640cc783d5202d5082127630f4351bd331aceca2ce5a5ffc27e372ad",
+          "recordPath": "art-source/room-illustrations/L8/TheTallowHeart/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheTallowHeart/v1.prompt.txt",
+          "promptSha256": "5c6937434b72a5841bbfd1058eba33d244e5ed86a39b5414ddc0ee6ec859613c",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "One immense open iron vat is brim-full of quiet pale luminous tallow, with one small undissolved incised bone fragment at the centre.",
+              "The old bone/incision family relates to the Navel fragment reference while this remains the distinct second fragment and industrial location.",
+              "The press can be seen on the only rear approach, preserving the guarded-master-vat relation without adding a second door."
+            ],
+            "findings": [
+              "Initial before pickup, empty-socket closing, completed sigil or corruption/inventory effects.",
+              "Still broad surface with only restrained fragment/edge surface marks; surrounding steam is ambient process illustration, not evidence the master vat boils."
+            ],
+            "incidentalInterpretation": [
+              "Basin/room/fragment dimensions, precise mark/fragment shape, rim/walkway/pipe design and lighting remain art choices. No canonical glyph, reachability, physical fluid/luminescence or native geometry/stock adoption."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "master-vat-fragment",
+          "physicalLocationId": "TheTallowHeart",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheRenderLock-v2.png",
+              "sha256": "59935b69e84253ad1667678de15c6758158426d25eeda02e8b2de5f74dcfd2b7"
+            },
+            {
+              "path": "assets/illustrations/rooms/L7/TheNavel-v1.png",
+              "sha256": "7efbafe04dd3c137dc73c1bf9f0028b7211d14254549823a854d8064ffa774ce"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheTally",
@@ -11855,17 +11975,57 @@
         "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
         "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
         "passageSha256": "496a90b20498330f884af6e8e34b60f903707ac5419d3f5b4a6a9b766fbb6963",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheTally.twee"
       },
       "originalDescription": "The foreman's office overlooks the floor through a wall of grease-filmed glass: a high iron room of ledgers and levers, where a Gorger fatter and stiller than the rest keeps the tally — the count of what comes in and what goes out, written in a neat dead hand in books that go back further than the city you came from. The great lever-bank along one wall runs the line, the press, the whole reciprocating process, and the foreman attends it with the bored competence of a thing that has run this shift since before shifts.\n\nThe longer you stand in it the more the office gives up. The ledgers are honest documents — columns ruled and balanced and carried forward, intake against output, every soul that came down the chute entered and totted and reconciled to the last unrenderable ounce. The glass films the floor below to a grey dumb-show, the screaming gone out of it, the abattoir reduced to figures moving between columns, and you catch your own eye running down the open page out of old habit, the way you would check a receipt. That is the horror the office keeps: somewhere in a book like this, in the same dead-neat hand, on a line not yet ruled, there waits a space the width of you — your weight in, your tallow out, the remainder filed under waste — and the foreman will enter it when the time comes without once looking up, because to the books you were never a person to be wronged, only a figure they had not yet had occasion to carry forward.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "foreman-control-office",
+        "physicalLocationId": "TheTally",
+        "reason": "High grease-glazed iron ledger office and lever-bank overlooking the main floor. One fatter still foreman accounts without looking up. Initial running process before master-lever action; not TallyBoy, Tallow or Beadle, no native controller/cast."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L8/TheTally-v1.png",
+          "sha256": "1bd4a65dd8d21d30a13ac99dc8477fbf193760174c2bd9642607ac6eac554517",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheTally-v1.jpg",
+          "thumbnailSha256": "d3ef837e6dc38b6db5f0a4ae96f56ebc7cf1ae3f6aa70ddcec62f15cc1dd7e35",
+          "recordPath": "art-source/room-illustrations/L8/TheTally/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheTally/v1.prompt.txt",
+          "promptSha256": "0181d3d06f0aedefd903dad9fe07328260cc5d72c53462b3bb1efc4e360af4db",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "The fatter still foreman looks down at an open ruled ledger, pen in hand, with old bound books surrounding him.",
+              "A substantial lever-bank occupies one wall; no hand touches it and no stopped-line reaction is shown.",
+              "Grease-streaked glazed iron mullions overlook smaller workers/process below, preserving the high office's separation from the main floor."
+            ],
+            "findings": [
+              "Initial bored accounting before reading/throwing the master lever and being noticed. No confusion, shutdown, press state grant or effect.",
+              "Ruled columns and ink look like writing/accounting without adopting readable source names, actual figures or a literal person-shaped blank. Glass retains filtered grey/amber factory shapes, not a surface window."
+            ],
+            "incidentalInterpretation": [
+              "Foreman face/body/clothes, exact script, lever count/configuration, office elevation/geometry, glass opacity and lights are illustrative; no actor rig, real ledger data, control UI or machine-state contract."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "foreman-control-office",
+          "physicalLocationId": "TheTally",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheKillingFloor-v1.png",
+              "sha256": "7861259c956129d91af17628a0a8cbf14f0fa42641cbcce2cf7f4fd0eceffadd"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheCooling",
@@ -11885,17 +12045,93 @@
         "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
         "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
         "passageSha256": "8c22838d3bbf1b9462269fd87cd0762931c7cec084b4f9ffffe99897793f87f8",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheCooling.twee"
       },
       "originalDescription": "A cooling-room, off the heat of the floor: rack on rack of set tallow, the product resting, gone from boiling-white to a cold candle-cream, the air for once not wet and not reeking but merely cold and faintly waxy, almost clean. Nothing renders here. Nothing boils or screams or moves. The Gorgers don't come — there is no work in a room where the work is already done — and so it is, of all the unlikely places, safe: a cold larder at the heart of the abattoir, where you can put your back to a rack of the finished and be, for a moment, not next.\n\nYou sit in the waxy cold and let the floor's heat sweat out of you and the ringing leave your ears. The set tallow at your back holds the cold like stone. You try not to read the labels on the racks, and you don't, and that small refusal is the most of yourself you have managed to keep in hours.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "cold-tallow-refuge",
+        "physicalLocationId": "TheCooling",
+        "reason": "Dry empty cold larder of set candle-cream tallow on racks. Selected v2 adds unreadable old rack tags while preserving the quiet unoccupied floor; no worker, boil, steam, daylight/surface exit or executed rest/healing."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L8/TheCooling-v1.png",
+          "sha256": "f737edb1dd5c20909b1e04bd14aa3284d7a8e71862170756c56cfe2ac7913925",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheCooling-v1.jpg",
+          "thumbnailSha256": "19c802cf18227c6cac163025e1fa89710cb1a34dcfa51cd14ffe6b70f70732af",
+          "recordPath": "art-source/room-illustrations/L8/TheCooling/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheCooling/v1.prompt.txt",
+          "promptSha256": "77bbe5c0b3041eafb13cdd33c0ab293ad35cf340ab3b8a18a9210be826a791f7",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Empty dry room, cold candle-cream set tallow on iron racks and unoccupied floor establish the quiet refuge."
+            ],
+            "findings": [
+              "The explicit rack-label cue is not visible in v1. Retained unselected before a bounded tag addition."
+            ],
+            "incidentalInterpretation": [
+              "No rest/healing, stock, safe-floor or native geometry adoption."
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "cold-tallow-refuge",
+          "physicalLocationId": "TheCooling",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheKillingFloor-v1.png",
+              "sha256": "7861259c956129d91af17628a0a8cbf14f0fa42641cbcce2cf7f4fd0eceffadd"
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L8/TheCooling-v2.png",
+          "sha256": "b76cfb44d7bb31ec5fcbaabbc7605a06574de5cbcac218add6fbf89bf8f0b997",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L8-TheCooling-v2.jpg",
+          "thumbnailSha256": "02f2e5555c9f6719126d7396ed7f0a7d3b76299a130331463ba42fba8f60d868",
+          "recordPath": "art-source/room-illustrations/L8/TheCooling/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L8/TheCooling/v2.prompt.txt",
+          "promptSha256": "4cea7ba04b15254f13c8715799f805532bc7ddd9cedfa92879144ed62a270f35",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Same dry empty still room, solid candle-cream tallow and tall ordered racks, with no workers, boiling or wet floor glare.",
+              "Bounded v2 adds small old rack tags on near/receding shelves, with their contents unresolved, preserving the source's refusal to read them.",
+              "Clear unoccupied floor beside the racks and almost-clean cool-grey light contrast with the active Works without adding a cozy furnished refuge."
+            ],
+            "findings": [
+              "Initial empty-room illustration, not an executed sit/rest, healing or elapsed-time result.",
+              "Tags are a source cue, not new legible names, numbers, pricing or inventory. Cool practical illumination supplies no daylight/surface opening."
+            ],
+            "incidentalInterpretation": [
+              "Tallow slab molds/stock count, rack/aisle dimensions, tag placement/material and lamp/color choices remain illustrative. No actual cold/heat physiology, stock, certified safe floor or navigation."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "cold-tallow-refuge",
+          "physicalLocationId": "TheCooling",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L8/TheCooling-v1.png",
+              "sha256": "f737edb1dd5c20909b1e04bd14aa3284d7a8e71862170756c56cfe2ac7913925"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheTallowStore",
@@ -15300,7 +15536,8 @@
         "bodyDigest": "d03497dc8a07c4b11e5c60fad02e18b1565c805b34f9de04dc1b3c284b00b99a"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial running-cycle interpretation, with two house-sized grooved opposed faces partly gaping over the only press bed to the master vat. v1 failed for a distant closed boiler; v2 corrects only that glimpse to a broad open pale vat surface/rim. A still image does not prove running/stopped state, timing, safe crossing or an engine machine. The original Tally lineStilled action and conditional remain unchanged."
     },
     {
       "passageId": "TheTallowHeart",
@@ -15312,7 +15549,20 @@
         "bodyDigest": "a79d3b524ecab1b913a76df2f4158ab0c9ec294c336af986f9fe9da9aa7a9d15"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": {
+        "pictureStatus": "initial-single-second-fragment-before-pickup",
+        "reading": "One small cold incised bone fragment floats at the centre of quiet white tallow in the open brim-full master vat. Viewed RenderLock v2 supplies industrial/press relation, Navel v1 the ancient bone/incision family. This is a distinct fragment and site, not the same physical bone/socket or a whole sigil. Exact mark/shape, basin/room scale and remote press arrangement are art readings. No pickup, inventory, closing-over socket, completed sigil, corruption, actual buoyancy/luminescence or native reachability.",
+        "relatedMaterialSource": {
+          "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "sourceFile": "src/layer7-belly.twee",
+          "sourcePassageId": "TheNavel",
+          "sourceSpan": {
+            "startLine": 150,
+            "endLine": 188
+          }
+        }
+      }
     },
     {
       "passageId": "TheTally",
@@ -15324,7 +15574,8 @@
         "bodyDigest": "25c3d39472bc2e0a404e1219e6a15fd8da361f28e5d752389f5b42b104e8907a"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial high office before lineStilled. Foreman looks down at ruled accounting and old books, with his pen on the page and no hand on the lever bank. Grease-filmed glass reduces the active floor below to filtered grey/amber forms. Writing is visual ink/columns, not original numerical records or a canonical lever diagram. No master-lever throw, noticing turn, confused workers, stopped press or corruption effect. Distinct narrative foreman, without merging TallyBoy/Tallow/Beadle or adopting a cast rig."
     },
     {
       "passageId": "TheCooling",
@@ -15336,7 +15587,8 @@
         "bodyDigest": "c098a3ee8706c588d93466d9b974fa48e8f69ddee2b76b88ce081ca75d683b35"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial empty dry still rack room, cold set candle-cream tallow and a quiet place beside the rack. v1 lacked visible label cue; v2 adds restrained old rack tags with contents unresolved, retaining the source refusal to read. No stock grant, actual cold/heat simulation, performed rest/healing/time change, employee, new surface opening or native safe-floor certification."
     },
     {
       "passageId": "TheTallowStore",

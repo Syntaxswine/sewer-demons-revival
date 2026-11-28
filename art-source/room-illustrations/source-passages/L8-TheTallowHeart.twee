@@ -1,0 +1,37 @@
+:: TheTallowHeart [hell]
+The master vat is the size of a chapel and full to the brim with rendered fat, white and
+still and faintly luminous, the distillate of more bodies than you will let yourself
+estimate — and floating at its centre, held up by the very thing it refuses to dissolve
+in, is the second fragment. A third of a sigil, cold incised bone, riding the tallow like
+a splinter the whole vast process of reduction could not break down, because the mark is
+older than rendering, older than hell's industry, and the Works have boiled around it for
+an age and failed to take it in.
+
+<<if $sigil.includes("sigil_rendering")>>
+The vat closes white and smooth over the place you reached into it. The Works will go on
+refining, and will go on failing to refine the one thing that was ever worth refining out
+of all that reduced and rendered grief. You have it. Two.
+<<else>>
+<<link "Reach into the tallow and lift the second fragment free">>
+  <<set $sigil.push("sigil_rendering")>>
+  <<corrupt "armR" "filth" 4>>
+  <<goto "TheTallowHeart">>
+<</link>>
+<</if>>
+
+<<if $sigil.includes("sigil_rendering")>>
+<<if setup.hasSigil()>>
+And that is three. The Unbinding Sigil is whole — you can feel the pieces of it pulling
+toward each other in your kit, hateful to everything around them, eager to be a door.
+<<else>>
+One more lies at the bottom of everything, in the Sulphur Deep, in the canary-yellow light
+below the runoff. Two of three. The mark grows heavier and colder and more *certain* the
+more of it you carry.
+<</if>>
+
+<</if>>
+<<link "Back through the press">><<goto "TheRenderLock">><</link>>
+
+
+/* ---------- THE FOREMAN'S OFFICE (gate key) ---------- */
+

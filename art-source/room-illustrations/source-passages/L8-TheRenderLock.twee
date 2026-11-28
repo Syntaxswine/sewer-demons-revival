@@ -1,0 +1,32 @@
+:: TheRenderLock [hell]
+The fragment is in the heart of the process, in the master vat, and the way to it runs
+between the plates of the great press — the render-lock, where the line's load is crushed
+and the oils driven off, two house-sized faces of grooved iron that close, and pause, and
+open, and close, on the relentless timing of the machine. To go through is to time the
+pause and cross the bed of the press while it gapes. Mistime it and you become, very
+quickly and very thoroughly, product.
+
+<<if $lineStilled>>
+But you stilled the line at the foreman's tally, and the press hangs open and dead, its
+plates gaping on a stopped machine, the bed of it a safe dark road into the master vat.
+You cross between the iron faces and they do not close.
+
+<<link "Through the dead press, into the master vat">><<goto "TheTallowHeart">><</link>>
+<<else>>
+The press runs, and runs, and the pause is just long enough for a brave fool and just
+short enough to kill a slow one. You can time it and cross the running bed — and trust
+your legs against the machine — or go up to the foreman's office and find the way to
+still the line.
+
+<<set _tlbl to "Time the press and cross the running bed (" + setup.tollTag("legL", "filth", 24) + ")">><<link _tlbl>>
+  <<corrupt "legL" "filth" 24>>
+  <<goto "TheTallowHeart">>
+<</link>>
+<<link "Up to the foreman's office, to still the line">><<goto "TheTally">><</link>>
+<</if>>
+<<link "Back to the foreman's office">><<goto "TheTally">><</link>>
+<<link "Back to the killing-floor">><<goto "TheKillingFloor">><</link>>
+
+
+/* ---------- THE SIGIL-FRAGMENT ---------- */
+

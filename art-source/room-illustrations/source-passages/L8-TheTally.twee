@@ -1,0 +1,43 @@
+:: TheTally [hell]
+The foreman's office overlooks the floor through a wall of grease-filmed glass: a high
+iron room of ledgers and levers, where a Gorger fatter and stiller than the rest keeps
+the tally — the count of what comes in and what goes out, written in a neat dead hand in
+books that go back further than the city you came from. The great lever-bank along one
+wall runs the line, the press, the whole reciprocating process, and the foreman attends
+it with the bored competence of a thing that has run this shift since before shifts.
+
+The longer you stand in it the more the office gives up. The ledgers are honest
+documents — columns ruled and balanced and carried forward, intake against output,
+every soul that came down the chute entered and totted and reconciled to the last
+unrenderable ounce. The glass films the floor below to a grey dumb-show, the screaming
+gone out of it, the abattoir reduced to figures moving between columns, and you catch
+your own eye running down the open page out of old habit, the way you would check a
+receipt. That is the horror the office keeps: somewhere in a book like this, in the
+same dead-neat hand, on a line not yet ruled, there waits a space the width of you —
+your weight in, your tallow out, the remainder filed under waste — and the foreman will
+enter it when the time comes without once looking up, because to the books you were
+never a person to be wronged, only a figure they had not yet had occasion to carry forward.
+
+<<if $lineStilled>>
+The line is stilled at your hand, the master lever thrown, the floor below gone quiet and
+the Gorgers standing about it confused, a shift interrupted for the first time in an age.
+The foreman has not moved. It is, you think, waiting to see what you imagine happens next.
+<<else>>
+<<linkreplace "Read the tally; learn the lever that stops the press">>
+<<set $lineStilled to true>><<corrupt "head" "filth" 2>>
+You read enough of the dead neat hand to find it: the master lever, the one that stills
+the line and gapes the press dead-open. You throw it. Below, the great machine sighs to a
+stop, and the silence that follows is the loudest thing in hell, and the foreman turns its
+patient head to look at you with an interest you would much rather it didn't have. You have
+your road to the vat. You have also, the foreman's look makes clear, been *noticed* by the
+management.
+<</linkreplace>>
+<</if>>
+
+<<link "To the render-lock, and the master vat">><<goto "TheRenderLock">><</link>>
+<<link "Out onto the foreman's catwalk">><<goto "TheForemansWalk">><</link>>
+<<link "Back to the killing-floor">><<goto "TheKillingFloor">><</link>>
+
+
+/* ---------- REST ---------- */
+
