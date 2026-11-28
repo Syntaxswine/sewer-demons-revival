@@ -1,0 +1,40 @@
+:: TheColonnade [deep]
+A processional walk of paired pillars marching off into the flooded dark, two ranks
+of them stepping away from your lamp into a black you can't see the end of. The
+water is shin-deep and warm at the edges where it shouldn't be warm at all, and the
+pillars go down into it without a base you can find, as if they were always meant to
+stand in water and the flood only came to meet them.
+
+It's the capitals that pull your eye up. Each one is carved with a procession of its
+own — figures bearing burdens down toward water — and the same scene on every
+capital, except not the same: pillar by pillar the burden rides a little heavier and
+the bearers stoop a little lower, so that walking the colonnade you are reading a
+sentence about going down, written by people who went down, one carved word a pillar.
+You find yourself walking slower to keep your place in it, and the deeper you read
+the lower the little figures bow, until the last of them are folded nearly double
+around a weight the carving never troubles to name.
+
+<<if not $pilgrimHeard>>
+A hunched figure paces the pillars, and falls eagerly into step beside you the moment your lamp finds
+it, full of the warmth of a man who has been alone with his own story far too long.
+<<linkreplace "Hear out the eager pilgrim">><<nobr>><<set $pilgrimHeard to true>>
+//A pilgrim, same as yourself — I can tell; you've the walk of a man come down //on purpose.// I gave
+up a throne for this road. A wife. Several wives. Walked in past the easy ways, because the hard way's
+the only honest one — and these carvings, that bent one's near enough my own likeness; they must have
+known I'd come.// He leans in, confiding. //Between two of the devout: I know the dry way out. The real
+one, kept for them as walked it right. Come along a little further and I'll put you on it.// The dry
+way, you note, is more colonnade; there is always more colonnade. And the capitals over both your heads
+show only the burden getting heavier and the bearers bending lower, and not one of them is reaching for
+a way out.
+<</nobr>><</linkreplace>>
+<<else>>
+The pilgrim has found someone further down the pillars to be a pilgrim at — you can hear it carrying
+off the stone, a different kingdom given up for the road this time. He has stopped meeting your eye;
+you both know the dry way out didn't pan out, and neither of you is going to be the one to say so.
+<</if>>
+
+<<link "Toward a still pool, at the colonnade's end">><<goto "TheReflection">><</link>>
+<<link "A font-chamber, off the side">><<goto "TheStillFont">><</link>>
+<<link "Back to the plaza of lamps">><<goto "DeepHub">><</link>>
+
+

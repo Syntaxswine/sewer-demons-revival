@@ -1,0 +1,43 @@
+:: TheArchive [deep]
+A drowned archive — racks of it marching back into the dark, rank on rank, more than
+your lamp can hold at once. Ledgers and rolls and pigeonholed scrolls, all of it
+swollen to grey pulp, all of it shelved still in the order someone shelved it, a
+whole library standing patient under water.
+
+The water itself, you realise as you wade in, is the archive now. The ink has long
+since bled out of every page and into the flood, so that the room is faintly,
+permanently clouded — a held suspension of everything that was ever written here,
+dissolved and turning slowly in the lamp-light, drifting between the racks in pale
+threads you could almost mistake for words if you let your eyes go soft. You breathe
+it. You wade through it. Whatever was set down in this place is in the water now, and
+the water is in you.
+
+The Whisperer's trade, you think, was kept somewhere like this once: all the small
+private names, all the things people would rather not, written down by something
+patient and filed against the day it would be useful to know them — and not lost when
+the flood came, only loosed, only made into the medium itself, so that the deep need
+never look a thing up again. It simply knows. It has been drinking its own ledgers
+for years.
+
+<<if not $scrivenerTold>>
+A waterlogged shape is still seated at a rack, working through the dissolved ledgers with sodden,
+patient fingers — the filing-hand that wrote the names down before ever the Whisperer traded them. It
+does not threaten. It offers, instead, to read you the one entry still legible.
+<<linkreplace "Let it read you the one legible entry">><<nobr>><<set $scrivenerTold to true>><<if not $heardOfWord>><<set $heardOfWord to true>><</if>>
+It draws a swollen finger down a page that is mostly water, and what it reads you is not a name but a
+fact: that the deep //writes.// That all of this — the ledgers, the names cut over the gates, the close
+wet script the dark keeps — was //written,// and a thing that was written can be //read,// by anyone
+patient enough to stop being frightened of it. //The great arch you came down through,// it says, //the
+jaw of fused bone, all those names over the throat — that's no tally, child. That's a primer. Go back
+and stand under it like you mean to read it, and it will read back.//
+<</nobr>><</linkreplace>>
+<<else>>
+It has gone back to its filing; the ink it read you has already bled back into the water, and the rack
+keeps its patience, filing against a day that has, for it, already come.
+<</if>>
+
+<<link "Through to the flooded vestry">><<goto "TheReliquary">><</link>>
+<<link "Toward a weeping arch">><<goto "TheWeepingArch">><</link>>
+<<link "Back to the bell-chamber">><<goto "TheBellChamber">><</link>>
+
+

@@ -1,0 +1,45 @@
+:: TheSunkenChapel [deep]
+A chapel to nothing the surface would recognise. You come in at the back, where a
+nave should be, and the lamp shows it to you in pieces out of the dark: the altar a
+slab of the same seeping flowstone as the deep drains, the pews drowned and ranked
+and still, the figure above the altar long since dissolved to a suggestion, a lean
+wet smear with too many arms folded in patience over a congregation it has clearly
+sat with for a very long time.
+
+Going up the flooded aisle, the place keeps its appointments around you. The pews
+are barnacled along their tops with a pale freshwater growth, soft and blind, that
+has taken the shape of the wood and gone on living past it. Drowned hymn-boards still
+carry their numbers, swollen illegible. The kneelers are worn through to the stone in
+two pale ovals each, the way only knees wear a thing, by people who knelt and knelt
+and meant it. You realise you have lowered your voice, the way you do in a church,
+the way you do in a place that is *being used.*
+
+And that is the unbearable part — not that the place is godless, but that it is the
+opposite: that it is some god's, and the god kept its appointments, and the drowned
+in the niches are not its victims but its *congregation,* sat patient in their rows,
+faces to the altar, waiting on a service that down here has plainly never been called
+off.
+
+<<if not $communicantHeard>>
+A wet shape kneels in the back pew, head bowed to the dissolved figure above the altar, and does not
+break off its devotions when you enter — but it speaks, when you draw near, in the easy voice of
+someone who has made his peace and would like to share it.
+<<linkreplace "A kneeler in the back pew lifts its head — speak to it">><<nobr>><<set $communicantHeard to true>>
+//They told it wrong, up top — that this place //takes// you. It doesn't take. Taking would mean it
+wanted you somewhere you weren't.// It does not turn its head. //No. You walk in on your own two feet,
+and you find it warm, and you find it kept, and you kneel — because your knees are tired and the god's
+so patient — and that's the whole of it. Nobody drowned me, friend. I sat down. The water only saw to
+the rest, the way water does: it finds the lowest part of you, and it fills it.// A pause, almost
+gentle. //Sit. You'll find you already want to.//
+<</nobr>><<corrupt "head" "filth" 4>><</linkreplace>>
+<<else>>
+The communicant has gone back to facing its god, lips moving on a service with no word in it but
+//stay;// it said the only thing it had, and it was an invitation, and you are still standing, which
+is its own kind of answer.
+<</if>>
+
+<<link "Toward an island of dry tombs">><<goto "TheTombIsland">><</link>>
+<<link "A ring of half-drowned thrones">><<goto "TheSiltKings">><</link>>
+<<link "A black well, sunk in the chapel floor">><<goto "TheDeepWell">><</link>>
+
+

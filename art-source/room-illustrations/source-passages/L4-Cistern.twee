@@ -1,0 +1,37 @@
+:: Cistern [deep]
+<<set $metTheWhisperer to true>>
+<<nobr>>
+The cistern is black glass to the knees, a wide round room walled in slick weeping
+brick that climbs past the lamp's reach into nothing. The sound is the first wrong
+thing — every drip and every wade of your own feet comes back off the curved walls
+doubled, the echo arriving a half-beat behind, so that you seem to be sharing the
+room with someone who moves exactly as you do, just late.
+
+Wading toward the centre, you make out the high-water marks: ring on pale ring up
+the brick, a hundred floods' worth, the cistern filled and drawn down and filled
+again over years you cannot count, and on every ring the same dark tide-line of
+whatever the water left when it sank. Something is folded in the far corner — a
+smear of wet shadow, two patient lights. The Whisperer. It knows your name, the
+private one.
+<<if $corruption gte 35>>
+
+//There you are,// it says, almost fond. //I knew you'd come back to me.//
+<<else>>
+
+//I know a shortcut up,// it says. //I'll trade you. A small thing. You'll hardly miss it.//
+<</if>>
+<</nobr>>
+
+<<link "Take its bargain — let it mark you for the way out">>
+  <<set $tookTheBargain to true>>
+  <<set $foundRealExit to true>>
+  <<corrupt "head" "filth" 35>>
+  <<goto "DeepHub">>
+<</link>>
+<<link "Refuse. Wade back out.">>
+  <<set $refusedTheWhisperer to true>>
+  <<soothe 8>>
+  <<goto "DeepHub">>
+<</link>>
+
+

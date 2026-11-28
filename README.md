@@ -102,7 +102,7 @@ walking guards and mid-route reload/resume. The first headless workflow is
 complete. A renderer/input workflow follows these gates.
 
 The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
-contains seventy-nine selected ImageGen views across L1, L2, L3, L4 and L5. Each picture has its
+contains eighty-seven selected ImageGen views across L1, L2, L3, L4 and L5. Each picture has its
 original description, full-resolution file, prompt and retained revisions.
 Portable HTML/ZIP review packs are exported under `output/art-review/`; the
 Artist continues through the nine-level queue. The
@@ -148,6 +148,9 @@ DrownedHall, DeepHub, the corrected Bathhouse and ReflectingHall.
 add StillFont, Reliquary, the twelve SiltKings, TombIsland, Undertow, the beckoning
 Reflection, DrownedChoir and the fully flooded SunkenStair. L4 now covers 12 of
 its 23 canonical entries.
+[Combined batches twenty-two and twenty-three](docs/reviews/2026-11-27-a3-batches-022-023.md)
+add Cistern, Gallery, Catacomb, Colonnade, BellChamber, SunkenChapel, Archive
+and WeepingArch, bringing L4 to 20 of 23 canonical entries.
 
 ## Sources
 

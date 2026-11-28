@@ -1,0 +1,46 @@
+:: TheWeepingArch [deep]
+An arch of black stone spans the passage ahead, and the wall around it is wet — not
+seeping, not damp, but *running,* a whole face of stone in motion under the lamp,
+sheeted top to bottom with a film of water that should have no business being up
+there. There is no far side that should hold water higher than this. And yet the arch
+weeps, a steady sheet running down off its keystone and pooling at your feet to join
+the flood you stand in.
+
+Step under it and look up, and the carving resolves out of the wet: the arch's face
+is a *face,* vast and worn near to smooth, brow and lidded eyes and a long patient
+mouth, the whole drowned galleries running out of its eyes a drop at a time. The
+water beads in the carved sockets and spills and tracks down the cheeks in the exact
+worn channels a thousand years of weeping have cut, so that you cannot tell whether
+the mason carved a weeping face or the weeping wore the face into the stone.
+
+You could believe, standing in the drip of it, that the entire deep is this one slow
+grief — that the water you have waded through all this long way is the same water,
+going round and round: wept out of these eyes, drained back down through the
+galleries, lifted somehow, and wept out again. The floods, the kept dead, you in the
+middle of it — all of it just the inside of a single enormous sorrow, crying quietly
+to itself in the dark since long before there were people to drown in it.
+
+<<if not $sluicemanHeard>>
+A man in a wet leather apron sits under the arch with a bucket between his boots, dipping it and tipping
+it back into the flood to no result he seems to expect or want — a works hand, by the look, on a shift
+that has plainly not ended in a very long while.
+<<linkreplace "Have a word with the man and his bucket">><<nobr>><<set $sluicemanHeard to true>>
+//Don't gawp at the face, it's only a head-tank weeping its overflow — every system's got to weep
+somewhere.// He tips the pail without looking. //Same water the whole way down, mind; I've watched it
+go round long enough to know my own bucketful by sight. I came down on a relief shift — double-time,
+they said, six weeks below the old drains and back up by the saint's day. That were the bargain.
+Nobody mentioned the //up-by// part again, and after a while you stop bringing it up yourself, on
+account of it sounds like complaining and there's no one down here to complain to that isn't also on
+shift.// He works his shoulder, the way a man does at the end of a long one. //You're not the relief,
+are you. No. They never send the relief.//
+<</nobr>><</linkreplace>>
+<<else>>
+The sluiceman has the bucket going again, fill and tip and fill, and only nods when you come back — a
+man on shift to a man passing through, with no more to say, because the saying isn't in the job and the
+job is all that's left of him.
+<</if>>
+
+<<link "Toward a black well in the chapel floor">><<goto "TheDeepWell">><</link>>
+<<link "Back to the drowned archive">><<goto "TheArchive">><</link>>
+
+
