@@ -23,6 +23,7 @@ export interface HellmouthHost {
 }
 export interface HostOptions {world?:RunOvermap;seed?:string;runId?:string;life?:Record<string,unknown>;saved?:string;persist?:(candidate:{expected:string;save:string})=>boolean}
 export const NATIVE_PROFILE:'hellmouth-authored-aabb-route-v1';
+export const SLIDING_NATIVE_PROFILE:'hellmouth-authored-disc-slide-route-v1';
 export const BODY_PROFILE:Readonly<{id:'human-standing-175-v1';heightM:1.75;radiusM:0.25;speedMps:2.4}>;
 export const ROOT_TRANSFORM:Readonly<{translation:Point;yawRadians:0;determinant:1}>;
 export function toQueryPoint(point:Point):Point;

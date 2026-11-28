@@ -15,7 +15,8 @@ registerHooks({resolve(specifier,context,next) {
   return result;
 }});
 assert.equal(typeof globalThis.window,'undefined');assert.equal(typeof globalThis.document,'undefined');
-await import('./hellmouth-scenario.mjs');
+const sliding=process.argv.includes('--sliding');
+await import(sliding?'./sliding-scenario.mjs':'./hellmouth-scenario.mjs');
 await assert.rejects(import('@nautilus-engine/core/packages/interactions/index.js'),{code:'ERR_PACKAGE_PATH_NOT_EXPORTED'});
 const coreRoot=resolve('node_modules/@nautilus-engine/core'),gameRoot=resolve('node_modules/sewer-demons-revival');
 const core=JSON.parse(readFileSync(resolve(coreRoot,'package.json'),'utf8')),provenance=JSON.parse(readFileSync(resolve(coreRoot,'package-provenance.json'),'utf8'));
@@ -27,8 +28,9 @@ for(const record of provenance.files) {
 assert.equal(existsSync(resolve(gameRoot,'tests/hellmouth/runtime-fixture.mjs')),false);
 assert.ok(imports.every(record=>!record.file.includes('three.module')&&!record.file.includes('three.core')));
 const engineImports=imports.filter(record=>record.from?.startsWith('node_modules/sewer-demons-revival/')&&record.specifier.startsWith('@nautilus-engine/'));
-assert.deepEqual([...new Set(engineImports.map(record=>record.specifier))].sort(),['@nautilus-engine/core/interactions','@nautilus-engine/core/world']);
-const report=JSON.parse(readFileSync('hellmouth-report.json','utf8'));
+assert.deepEqual([...new Set(engineImports.map(record=>record.specifier))].sort(),['@nautilus-engine/core/interactions','@nautilus-engine/core/traversal','@nautilus-engine/core/world']);
+const reportFile=sliding?'c5-sliding-report.json':'hellmouth-report.json';
+const report=JSON.parse(readFileSync(reportFile,'utf8'));
 report.installedProof={allResolvedFilesInsideConsumer:true,installedCoreFileHashesVerified:provenance.files.length,privateEngineImportRefused:true,testFixturesExcluded:true,dom:false,renderer:false,imports};
-writeFileSync('hellmouth-report.json',JSON.stringify(report,null,2)+'\n');
+writeFileSync(reportFile,JSON.stringify(report,null,2)+'\n');
 console.log(`Installed actual-map closure: ${imports.length} local resolutions audited; ${provenance.files.length} core hashes verified.`);

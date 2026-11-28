@@ -5,8 +5,9 @@ import {generateCampaign,routeIdFor} from '../campaign/index.mjs';
 import {createStoryHost,HELLMOUTH_STORY_PROFILE} from '../story/index.mjs';
 import {copy,digest,freeze,requireThat} from '../campaign/data.mjs';
 import selection from '../../source/nautilus-selection.json' with {type:'json'};
-import {NATIVE_PROFILE,BODY_PROFILE,MAX_SAVE_BYTES,MAX_RECEIPTS,fields,checkedCommand,crossedPortals,canReachAnchor,pathLength,distance,pointIn} from './protocol.mjs';
+import {NATIVE_PROFILE,SLIDING_NATIVE_PROFILE,BODY_PROFILE,MAX_SAVE_BYTES,MAX_RECEIPTS,fields,checkedCommand,crossedPortals,canReachAnchor,pathLength,distance,pointIn} from './protocol.mjs';
 import {describePlace,unsupportedActions} from './presentation.mjs';
+import {SLIDING_PROFILE,createHellmouthSlidingQueries} from './sliding.mjs';
 const consumer={id:'revival-hellmouth-walk',contractVersion:1,
   schemas:[{id:'nautilus-extended-world',versions:[1]},{id:'nautilus-standard-interactions',versions:[1]}],
   capabilities:['nautilus-extended-height-v1','nautilus-world-aabb-v1','nautilus-standard-interactions-v1'].map(id=>({id,versions:[1]}))};
@@ -15,7 +16,9 @@ const resultEvents = error => ({ok:false,code:error.code || 'HELLMOUTH_REFUSED',
 
 // Internal factory: production calls it with the fixed accepted definition only.
 // Test-only schema fixtures do not become a selectable production map profile.
-export function bindHellmouthDefinition(definition) {
+export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-stop-v1'}={}) {
+  requireThat(['legacy-box-stop-v1',SLIDING_PROFILE].includes(movementProfile),'MOVEMENT_PROFILE_UNSUPPORTED');
+  const sliding=movementProfile===SLIDING_PROFILE,profile=sliding?SLIDING_NATIVE_PROFILE:NATIVE_PROFILE;
   const fixed=freeze(copy(definition)), fixedWorld=openWorld(fixed.world);
   assertWorldCompatible(fixedWorld,consumer);
   const fixedInteractions=createInteractionState({worldId:fixedWorld.id,stairs:fixed.stairRoutes});
@@ -24,9 +27,10 @@ export function bindHellmouthDefinition(definition) {
   const fixedInteractionDigest=digest(fixedStaticInteractions);
   const initialActor=createInteractionActor({id:'hellmouth-player',position:fixed.spawn.position,floorId:fixed.spawn.floorId,
     heightM:BODY_PROFILE.heightM,radiusM:BODY_PROFILE.radiusM,speedMps:BODY_PROFILE.speedMps});
-  const bindingDigest=digest({definition:fixed,engineIdentity:selection.archiveSHA256});
+  const bindingDigest=digest({definition:fixed,engineIdentity:selection.archiveSHA256,...(sliding?{movementProfile,sourceCrossings:'accepted-segments-v1'}:{})});
   function contextFor(story) {const snapshot=story.snapshot();return {runId:snapshot.runId,worldId:snapshot.worldId,mapId:fixed.mapId,bindingDigest,bodyProfileId:BODY_PROFILE.id};}
-  const queriesFor = scene => createInteractionQueries(scene.world,{actors:()=>[scene.actor]});
+  const slidingQueries=sliding?createHellmouthSlidingQueries(fixedWorld,fixed.boundaries):null;
+  const queriesFor = scene => slidingQueries || createInteractionQueries(scene.world,{actors:()=>[scene.actor]});
   function checkedScene(input) {
     fields(input,['world','interactions','actor'],'SCENE_FIELDS');
     const scene={world:openWorld(input.world),interactions:openInteractionState(input.interactions),actor:openInteractionActor(input.actor)};
@@ -42,7 +46,7 @@ export function bindHellmouthDefinition(definition) {
     const queries=queriesFor(scene);
     if(!actor.traversal) {
       const landing={floorId:actor.floorId,position:actor.position};
-      requireThat(queries.landing({actor,landing}).ok && queries.sweep({state:scene.interactions,actor,from:actor.position,to:actor.position}).ok,'INVALID_SAVED_CONTACT');
+      requireThat(queries.landing({actor,landing}).ok && (sliding?queries.move({state:scene.interactions,actor,from:actor.position,to:actor.position}):queries.sweep({state:scene.interactions,actor,from:actor.position,to:actor.position})).ok,'INVALID_SAVED_CONTACT');
     } else {
       const travel=actor.traversal, stairs=scene.interactions.stairs.find(route=>route.id===travel.stairId);
       requireThat(stairs,'MISSING_ROUTE');
@@ -75,7 +79,7 @@ export function bindHellmouthDefinition(definition) {
   function checkedSave(value) {
     requireThat(Buffer.byteLength(JSON.stringify(value) || '')<=MAX_SAVE_BYTES,'SAVE_BUDGET');
     fields(value,['kind','schemaVersion','profile','engineIdentity','bindingDigest','definition','stateRevision','receipts','scene','storySave'],'SAVE_VERSION');
-    requireThat(value.kind==='revival-hellmouth-native-save' && value.schemaVersion===1 && value.profile===NATIVE_PROFILE && value.engineIdentity===selection.archiveSHA256 && value.bindingDigest===bindingDigest,'SAVE_VERSION');
+    requireThat(value.kind==='revival-hellmouth-native-save' && value.schemaVersion===1 && value.profile===profile && value.engineIdentity===selection.archiveSHA256 && value.bindingDigest===bindingDigest,'SAVE_VERSION');
     requireThat(digest(value.definition)===fixedDefinitionDigest,'GEOMETRY_IDENTITY');
     requireThat(Number.isSafeInteger(value.stateRevision) && value.stateRevision>=0 && Array.isArray(value.receipts) && value.receipts.length===value.stateRevision && value.receipts.length<=MAX_RECEIPTS,'RECEIPT_DATA');
     const story=storyHost(value.storySave), context=contextFor(story), ids=new Set();
@@ -118,7 +122,7 @@ export function bindHellmouthDefinition(definition) {
     return actions;
   }
   return function createBoundHost({world,seed,runId,life,saved,persist=()=>true}={}) {
-    let retained=saved===undefined?checkedSave({kind:'revival-hellmouth-native-save',schemaVersion:1,profile:NATIVE_PROFILE,engineIdentity:selection.archiveSHA256,bindingDigest,definition:fixed,stateRevision:0,receipts:[],
+    let retained=saved===undefined?checkedSave({kind:'revival-hellmouth-native-save',schemaVersion:1,profile,engineIdentity:selection.archiveSHA256,bindingDigest,definition:fixed,stateRevision:0,receipts:[],
       scene:{world:fixedWorld,interactions:fixedInteractions,actor:initialActor},storySave:createStoryHost({world:world || generateCampaign({seed}),runId,life,storyProfile:HELLMOUTH_STORY_PROFILE}).save()}):decode(saved);
     let committing=false;
     function accept(candidate) {
@@ -150,13 +154,15 @@ export function bindHellmouthDefinition(definition) {
           requireThat(command.stateRevision===retained.stateRevision,'STALE_COMMAND');
           requireThat(retained.receipts.length<MAX_RECEIPTS,'RECEIPT_BUDGET');
           const next=copy(retained), scene=next.scene, queries=queriesFor(scene), before=copy(scene.actor.position);
-          let result,events=[];
+          let result,events=[],walkSegments=null;
           if(command.kind==='walk') {
             // The unbuilt destination is a declared capability boundary, not
             // fabricated supporting ground or an invisible permanent wall.
             // Use the SDK's actual displacement, including short vectors. The
             // capability check runs before its supporting-floor/body queries.
-            const movementQueries={...queries,walk(value) {
+            const movementQueries=sliding?{...queries,move(value) {
+              const moved=queries.move(value);if(moved.ok)walkSegments=moved.segments;return moved;
+            }}:{...queries,walk(value) {
               for(const {portal,direction} of crossedPortals(fixed.boundaries,value.from,value.to,value.actor.floorId))
                 if(direction===portal.outwardDirection)return {ok:false,code:'MAP_DESTINATION_UNSUPPORTED',reason:'The passage beyond this map is not yet connected.'};
               return queries.walk(value);
@@ -185,7 +191,9 @@ export function bindHellmouthDefinition(definition) {
           if(result) {
             requireThat(result.ok,result.code || 'MOVEMENT_REFUSED'); scene.actor=result.actor;scene.interactions=result.state;
             events.push(...result.events.map((event,index)=>({...event,eventId:`hellmouth:${digest({...context,commandId:command.commandId,index})}`})));
-            const crossings=crossedPortals([...fixed.passages,...fixed.boundaries],before,scene.actor.position,retained.scene.actor.floorId);
+            const segments=walkSegments || [{from:before,to:scene.actor.position}];
+            const crossings=segments.flatMap(segment=>crossedPortals([...fixed.passages,...fixed.boundaries],segment.from,segment.to,retained.scene.actor.floorId));
+            requireThat(crossings.length<=8,'PASSAGE_CROSSING_BUDGET');
             for(const [index,{portal,direction}] of crossings.entries()) {
               if(portal.unsupported) {
                 requireThat(direction!==portal.outwardDirection,'MAP_DESTINATION_UNSUPPORTED');continue;

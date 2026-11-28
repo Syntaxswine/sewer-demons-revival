@@ -5,6 +5,9 @@ import {resolve,join,dirname,sep,basename} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {tmpdir} from 'node:os';
 const root = resolve(dirname(fileURLToPath(import.meta.url)),'../..');
+const evidenceOption=process.argv.indexOf('--evidence-dir');
+const evidenceRoot=evidenceOption<0?join(root,'source/evidence'):resolve(process.argv[evidenceOption+1]);
+mkdirSync(evidenceRoot,{recursive:true});
 const option = process.argv.indexOf('--engine-repo');
 const reuseOption = process.argv.indexOf('--core-archive');
 if ((option < 0 || !process.argv[option+1]) && reuseOption < 0) throw Error('Supply --engine-repo PATH or --core-archive PATH for a previously verified exact archive.');
@@ -50,7 +53,7 @@ if (manifest.name !== '@nautilus-engine/core' || provenance.source.commit !== pi
 const archives = join(task,'archives'); mkdirSync(archives);
 const coreTar = join(archives,basename(packed.file)); copyFileSync(packed.file,coreTar);
 const selection = {schemaVersion:1,repository:'https://github.com/Syntaxswine/nautilus-engine',commit:pin,tree,profile:'core',packageName:manifest.name,packageVersion:manifest.version,archiveSHA256:hash(coreTar),payloadSHA256:provenance.source.payloadSHA256,
-  publicImports:['@nautilus-engine/core/world','@nautilus-engine/core/interactions','@nautilus-engine/core/capabilities'],authority:'Revival retains story, overmap, life/profile state, RNG, clock, transactions and complete saves. C3 is a separate semantic conformance fixture. Selected native Hellmouth bindings use accepted authored data and their separately recorded installed proofs.'};
+  publicImports:['@nautilus-engine/core/world','@nautilus-engine/core/interactions','@nautilus-engine/core/capabilities','@nautilus-engine/core/traversal'],authority:'Revival retains story, overmap, life/profile state, RNG, clock, transactions and complete saves. C3 is a separate semantic conformance fixture. Selected native Hellmouth bindings use accepted authored data and their separately recorded installed proofs.'};
 writeFileSync(join(root,'source/nautilus-selection.json'),JSON.stringify(selection,null,2)+'\n');
 const own = JSON.parse(npm(['pack','--ignore-scripts','--json','--pack-destination',archives],root))[0], ownTar = join(archives,own.filename);
 mkdirSync(consumer);
@@ -60,7 +63,7 @@ copyFileSync(join(root,'tools/migration/installed-consumer.mjs'),join(consumer,'
 console.log(run(process.execPath,['proof.mjs'],consumer).trim());
 copyFileSync(join(root,'tools/migration/installed-regressions.mjs'),join(consumer,'regressions.mjs'));
 try {console.log(run(process.execPath,['regressions.mjs'],consumer).trim());}
-finally {if(existsSync(join(consumer,'regression-report.json'))){mkdirSync(join(root,'source/evidence'),{recursive:true});copyFileSync(join(consumer,'regression-report.json'),join(root,'source/evidence/c3-regressions.json'));}}
+finally {if(existsSync(join(consumer,'regression-report.json')))copyFileSync(join(consumer,'regression-report.json'),join(evidenceRoot,'c3-regressions.json'));}
 const hasHellmouth=JSON.parse(readFileSync(join(root,'source/hellmouth-selection.json'),'utf8')).productionGeometry!==null;
 if(hasHellmouth) {
   copyFileSync(join(root,'tools/migration/hellmouth-scenario.mjs'),join(consumer,'hellmouth-scenario.mjs'));
@@ -71,20 +74,27 @@ if(hasHellmouth) {
   const report=JSON.parse(readFileSync(join(consumer,'hellmouth-report.json'),'utf8'));
   const prefix=report.scope==='flat-and-authored-stairs'?'c4-final':'c4-flat';
   report.archives={core:{sha256:hash(coreTar),bytes:readFileSync(coreTar).length},revival:{sha256:hash(ownTar),bytes:readFileSync(ownTar).length}};
-  mkdirSync(join(root,'source/evidence'),{recursive:true});
-  writeFileSync(join(root,`source/evidence/${prefix}-installed.json`),JSON.stringify(report,null,2)+'\n');
+  writeFileSync(join(evidenceRoot,`${prefix}-installed.json`),JSON.stringify(report,null,2)+'\n');
   for(const [from,suffix] of [['hellmouth-snapshots.json','snapshots'],['hellmouth-scenario-save.json','save'],['hellmouth-commands.json','commands']])
-    copyFileSync(join(consumer,from),join(root,'source/evidence',`${prefix}-${suffix}.json`));
-  if(existsSync(join(consumer,'hellmouth-stair-save.json')))copyFileSync(join(consumer,'hellmouth-stair-save.json'),join(root,'source/evidence',`${prefix}-stair-save.json`));
+    copyFileSync(join(consumer,from),join(evidenceRoot,`${prefix}-${suffix}.json`));
+  if(existsSync(join(consumer,'hellmouth-stair-save.json')))copyFileSync(join(consumer,'hellmouth-stair-save.json'),join(evidenceRoot,`${prefix}-stair-save.json`));
+  if(finalGeometry) {
+    copyFileSync(join(root,'tools/migration/sliding-scenario.mjs'),join(consumer,'sliding-scenario.mjs'));
+    copyFileSync(join(root,'source/evidence/c4-final-commands.json'),join(consumer,'c4-final-commands.json'));
+    console.log(run(process.execPath,['installed-hellmouth.mjs','--sliding','--recipe','c4-final-commands.json'],consumer).trim());
+    const slidingReport=JSON.parse(readFileSync(join(consumer,'c5-sliding-report.json'),'utf8'));
+    slidingReport.archives=report.archives;
+    writeFileSync(join(evidenceRoot,'c5-sliding-installed.json'),JSON.stringify(slidingReport,null,2)+'\n');
+    copyFileSync(join(consumer,'c5-sliding-snapshots.json'),join(evidenceRoot,'c5-sliding-snapshots.json'));
+  }
 }
 const proof = JSON.parse(readFileSync(join(consumer,'proof-report.json'),'utf8'));
 const evidence = {...proof,toolchain:{node:process.version,npm:npm(['--version'],root).trim()},archives:{core:{sha256:hash(coreTar),bytes:readFileSync(coreTar).length},revival:{sha256:hash(ownTar),bytes:readFileSync(ownTar).length}},
   regressions:JSON.parse(readFileSync(join(consumer,'regression-report.json'),'utf8')),
   provenance:{source:provenance.source,fileCount:provenance.files.length,manifestExports:Object.keys(manifest.exports)},sourceMutation:'Donor Git objects read only; packing used a separate task-owned clone.',limitations:['Semantic fixture, not accepted production geometry/art.', 'Selected first-slice/no-ambient story profile only.', 'No complete campaign combat/resource/clock proof or persistent disk store.']};
-mkdirSync(join(root,'source/evidence'),{recursive:true});
-writeFileSync(join(root,'source/evidence/c3-installed.json'),JSON.stringify(evidence,null,2)+'\n');
-copyFileSync(join(stage,'package.json'),join(root,'source/evidence/nautilus-core-manifest.json'));
-copyFileSync(join(stage,'package-provenance.json'),join(root,'source/evidence/nautilus-core-provenance.json'));
+writeFileSync(join(evidenceRoot,'c3-installed.json'),JSON.stringify(evidence,null,2)+'\n');
+copyFileSync(join(stage,'package.json'),join(evidenceRoot,'nautilus-core-manifest.json'));
+copyFileSync(join(stage,'package-provenance.json'),join(evidenceRoot,'nautilus-core-provenance.json'));
 const retainedArchives = join(root,'tmp',`installed-archives-${basename(task)}`);
 mkdirSync(retainedArchives,{recursive:true});
 copyFileSync(coreTar,join(retainedArchives,basename(coreTar)));

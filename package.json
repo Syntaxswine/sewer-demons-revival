@@ -23,6 +23,8 @@
     "report:generation": "node tools/migration/generation-report.mjs",
     "test:installed": "node tools/migration/prove-installed.mjs",
     "test:hellmouth-kernel": "node --test tests/hellmouth/runtime-cases.mjs",
+    "test:hellmouth-sliding": "node --test tests/hellmouth/sliding-cases.mjs",
+    "test:hellmouth-sliding-map": "node tools/migration/sliding-scenario.mjs --out tmp/c5-sliding",
     "test:hellmouth-flat": "node tools/migration/hellmouth-scenario.mjs --out tmp/hellmouth-flat --previous-flat-save source/evidence/c4-flat-save.json",
     "test:hellmouth": "node tools/migration/hellmouth-scenario.mjs --out tmp/hellmouth-final --previous-flat-save source/evidence/c4-flat-save.json"
   }
