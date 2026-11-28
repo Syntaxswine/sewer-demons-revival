@@ -1,0 +1,5877 @@
+{
+  "schemaVersion": 1,
+  "kind": "sdr-architect-c52-browser-review",
+  "reviewer": "Architect",
+  "runtimeSources": [
+    "6a485a7f3904c56c231a45b36063935e10439966",
+    "83890135984b5a21cd0fdda186453f130e7691d2"
+  ],
+  "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+  "finalQaPacketSHA256": "047cdcc89ab535c55f6dc3dae50b65c49f212bd8259d5df1bbd4f0f9b9b6c399",
+  "artistReviewCommit": "1adc3479b86f58618d6de9f18c03967d566016da",
+  "viewports": [
+    {
+      "width": 390,
+      "height": 844
+    },
+    {
+      "width": 360,
+      "height": 800
+    }
+  ],
+  "currentSyntheticMatrix": "At both sizes: Walk6/6; each of four traversal directions5/5; corrected moving Action3/3. Twelve current runs pass. One earlier action-fixture failure is preserved.",
+  "original390Runs": [
+    {
+      "fixtureLabel": "return-up-mid-route; accepted-command-prefix; 127 accepted prefix commands; run c4-final-a2",
+      "mode": "traversal",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 127,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 9.325,
+              "y": 18.084725050956386,
+              "h": 1.4887742461806353
+            },
+            "floorId": "floor.hellmouth.stair-bottom",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.return",
+              "direction": -1,
+              "distanceM": 1.2,
+              "totalLengthM": 5.73194713553792
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 0,
+          "pitch": -0.12417709516652126
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 130,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 9.325,
+              "y": 18.57601762148736,
+              "h": 1.75
+            },
+            "floorId": "floor.hellmouth.stair-bottom",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.return",
+              "direction": -1,
+              "distanceM": 1.92,
+              "totalLengthM": 5.73194713553792
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": -0.036000000000000004,
+          "pitch": -0.10017709516652126
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 5,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture retires stair hold; held move uses the pending route",
+            "status": "passed"
+          },
+          {
+            "name": "Story pauses pending-route hold and resumes without advancing",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 173,
+              "height": 60.375
+            }
+          ],
+          "traversal": {
+            "direction": -1,
+            "beforeM": 1.2,
+            "afterM": 1.44
+          },
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "primer-eligible; accepted-command-prefix; 70 accepted prefix commands; run c4-final-a2",
+      "mode": "action",
+      "vector": {
+        "x": 0.25,
+        "y": 0
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 70,
+          "storyRevision": 6,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 4.85,
+              "y": 9.150000000005,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "available",
+              "reason": null
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": -2.8734818705199663,
+          "pitch": 0.8552113334772214
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 72,
+          "storyRevision": 6,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 4.956811788397065,
+              "y": 9.120656102093719,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "blocked",
+              "reason": "Stand beneath the inward script to reach it."
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": -2.8734818705199663,
+          "pitch": 0.8552113334772214
+        },
+        "feedback": null,
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "unsaved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "action",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 2,
+        "failed": 1,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "available action uses latest moving offer, stable node and one activation",
+            "status": "failed",
+            "message": "The fixture moved out of action range; reload with a suitable vector."
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Trace the script with your finger",
+              "width": 173,
+              "height": 58.375
+            },
+            {
+              "label": "Back into the mortal sewerThe passage beyond this map is not yet connected.",
+              "width": 173,
+              "height": 94.75
+            }
+          ]
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "initial; accepted-command-prefix; 0 accepted prefix commands; run c4-final-a2",
+      "mode": "walk",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 0,
+          "storyRevision": 0,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 8,
+              "y": 10.08,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "blocked",
+              "reason": "Stand beneath the inward script to reach it."
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 4,
+          "storyRevision": 0,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 7.960142022530329,
+              "y": 10.965149242226245,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "blocked",
+              "reason": "Stand beneath the inward script to reach it."
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": -0.10800000000000001,
+          "pitch": 0.024
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "walk",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 6,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "simultaneous move/look; cancelling look leaves movement live; pointer-up stops",
+            "status": "passed"
+          },
+          {
+            "name": "cancelling movement leaves right look independent and body quiet",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture handler retires real movement",
+            "status": "passed"
+          },
+          {
+            "name": "Story pause, plain prose, focus and no revived two-pointer input",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Trace the script with your fingerStand beneath the inward script to reach it.",
+              "width": 173,
+              "height": 94.75
+            },
+            {
+              "label": "Back into the mortal sewerThe passage beyond this map is not yet connected.",
+              "width": 173,
+              "height": 94.75
+            }
+          ],
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "first-down-mid-route; accepted-command-prefix; 100 accepted prefix commands; run c4-final-a2",
+      "mode": "traversal",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 100,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 6.675,
+              "y": 18.216148346389502,
+              "h": 3.8499999940395355
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.first",
+              "direction": 1,
+              "distanceM": 1.2,
+              "totalLengthM": 5.634471323736075
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 0,
+          "pitch": -0.6912616869395732
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 103,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 6.675,
+              "y": 18.6734934451056,
+              "h": 3.550000011920929
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.first",
+              "direction": 1,
+              "distanceM": 1.92,
+              "totalLengthM": 5.634471323736075
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": -0.036000000000000004,
+          "pitch": -0.6672616869395732
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 5,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture retires stair hold; held move uses the pending route",
+            "status": "passed"
+          },
+          {
+            "name": "Story pauses pending-route hold and resumes without advancing",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 173,
+              "height": 60.375
+            }
+          ],
+          "traversal": {
+            "direction": 1,
+            "beforeM": 1.2,
+            "afterM": 1.44
+          },
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "return-down-mid-route; accepted-command-prefix; 116 accepted prefix commands; run c4-final-a2",
+      "mode": "traversal",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 116,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 9.325,
+              "y": 20.531327459529216,
+              "h": 2.5
+            },
+            "floorId": "floor.hellmouth.stair-turn",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.return",
+              "direction": 1,
+              "distanceM": 1.2,
+              "totalLengthM": 5.731947135562921
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.6773518744832867
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 119,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 9.325,
+              "y": 19.98239274474829,
+              "h": 2.3046121243891893
+            },
+            "floorId": "floor.hellmouth.stair-turn",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.return",
+              "direction": 1,
+              "distanceM": 1.92,
+              "totalLengthM": 5.731947135562921
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 3.105592653589793,
+          "pitch": -0.6533518744832867
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 5,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture retires stair hold; held move uses the pending route",
+            "status": "passed"
+          },
+          {
+            "name": "Story pauses pending-route hold and resumes without advancing",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 173,
+              "height": 60.375
+            }
+          ],
+          "traversal": {
+            "direction": 1,
+            "beforeM": 1.2,
+            "afterM": 1.44
+          },
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "first-up-mid-route; accepted-command-prefix; 143 accepted prefix commands; run c4-final-a2",
+      "mode": "traversal",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 143,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 6.675,
+              "y": 20.531327412263792,
+              "h": 2.799999952316284
+            },
+            "floorId": "floor.hellmouth.stair-turn",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.first",
+              "direction": -1,
+              "distanceM": 1.2,
+              "totalLengthM": 5.634471323756076
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.1426478701305184
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 146,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 6.675,
+              "y": 20.073982402170373,
+              "h": 3.100000023841858
+            },
+            "floorId": "floor.hellmouth.stair-turn",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.first",
+              "direction": -1,
+              "distanceM": 1.92,
+              "totalLengthM": 5.634471323756076
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 3.105592653589793,
+          "pitch": -0.11864787013051842
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 5,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture retires stair hold; held move uses the pending route",
+            "status": "passed"
+          },
+          {
+            "name": "Story pauses pending-route hold and resumes without advancing",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 173,
+              "height": 60.375
+            }
+          ],
+          "traversal": {
+            "direction": -1,
+            "beforeM": 1.2,
+            "afterM": 1.44
+          },
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    }
+  ],
+  "narrow360Runs": [
+    {
+      "fixtureLabel": "initial; accepted-command-prefix; 0 accepted prefix commands; run c4-final-a2",
+      "mode": "walk",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 0,
+          "storyRevision": 0,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 8,
+              "y": 10.08,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "blocked",
+              "reason": "Stand beneath the inward script to reach it."
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": 0,
+          "pitch": 0
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 4,
+          "storyRevision": 0,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 7.960142022530329,
+              "y": 10.965149242226245,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "blocked",
+              "reason": "Stand beneath the inward script to reach it."
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": -0.10800000000000001,
+          "pitch": 0.024
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "walk",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 6,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "simultaneous move/look; cancelling look leaves movement live; pointer-up stops",
+            "status": "passed"
+          },
+          {
+            "name": "cancelling movement leaves right look independent and body quiet",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture handler retires real movement",
+            "status": "passed"
+          },
+          {
+            "name": "Story pause, plain prose, focus and no revived two-pointer input",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 52,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 55.75,
+              "height": 52
+            },
+            {
+              "label": "Trace the script with your fingerStand beneath the inward script to reach it.",
+              "width": 162,
+              "height": 94.75
+            },
+            {
+              "label": "Back into the mortal sewerThe passage beyond this map is not yet connected.",
+              "width": 162,
+              "height": 110.9375
+            }
+          ],
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "first-down-mid-route; accepted-command-prefix; 100 accepted prefix commands; run c4-final-a2",
+      "mode": "traversal",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 100,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 6.675,
+              "y": 18.216148346389502,
+              "h": 3.8499999940395355
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.first",
+              "direction": 1,
+              "distanceM": 1.2,
+              "totalLengthM": 5.634471323736075
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 0,
+          "pitch": -0.6912616869395732
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 103,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 6.675,
+              "y": 18.6734934451056,
+              "h": 3.550000011920929
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.first",
+              "direction": 1,
+              "distanceM": 1.92,
+              "totalLengthM": 5.634471323736075
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": -0.036000000000000004,
+          "pitch": -0.6672616869395732
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 5,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture retires stair hold; held move uses the pending route",
+            "status": "passed"
+          },
+          {
+            "name": "Story pauses pending-route hold and resumes without advancing",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 52,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 55.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 162,
+              "height": 78.5625
+            }
+          ],
+          "traversal": {
+            "direction": 1,
+            "beforeM": 1.2,
+            "afterM": 1.44
+          },
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "return-down-mid-route; accepted-command-prefix; 116 accepted prefix commands; run c4-final-a2",
+      "mode": "traversal",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 116,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 9.325,
+              "y": 20.531327459529216,
+              "h": 2.5
+            },
+            "floorId": "floor.hellmouth.stair-turn",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.return",
+              "direction": 1,
+              "distanceM": 1.2,
+              "totalLengthM": 5.731947135562921
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.6773518744832867
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 119,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 9.325,
+              "y": 19.98239274474829,
+              "h": 2.3046121243891893
+            },
+            "floorId": "floor.hellmouth.stair-turn",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.return",
+              "direction": 1,
+              "distanceM": 1.92,
+              "totalLengthM": 5.731947135562921
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 3.105592653589793,
+          "pitch": -0.6533518744832867
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 5,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture retires stair hold; held move uses the pending route",
+            "status": "passed"
+          },
+          {
+            "name": "Story pauses pending-route hold and resumes without advancing",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 52,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 55.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 162,
+              "height": 78.5625
+            }
+          ],
+          "traversal": {
+            "direction": 1,
+            "beforeM": 1.2,
+            "afterM": 1.44
+          },
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "return-up-mid-route; accepted-command-prefix; 127 accepted prefix commands; run c4-final-a2",
+      "mode": "traversal",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 127,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 9.325,
+              "y": 18.084725050956386,
+              "h": 1.4887742461806353
+            },
+            "floorId": "floor.hellmouth.stair-bottom",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.return",
+              "direction": -1,
+              "distanceM": 1.2,
+              "totalLengthM": 5.73194713553792
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 0,
+          "pitch": -0.12417709516652126
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 130,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 9.325,
+              "y": 18.57601762148736,
+              "h": 1.75
+            },
+            "floorId": "floor.hellmouth.stair-bottom",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.return",
+              "direction": -1,
+              "distanceM": 1.92,
+              "totalLengthM": 5.73194713553792
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": -0.036000000000000004,
+          "pitch": -0.10017709516652126
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 5,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture retires stair hold; held move uses the pending route",
+            "status": "passed"
+          },
+          {
+            "name": "Story pauses pending-route hold and resumes without advancing",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 52,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 55.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 162,
+              "height": 78.5625
+            }
+          ],
+          "traversal": {
+            "direction": -1,
+            "beforeM": 1.2,
+            "afterM": 1.44
+          },
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "first-up-mid-route; accepted-command-prefix; 143 accepted prefix commands; run c4-final-a2",
+      "mode": "traversal",
+      "vector": {
+        "x": 0,
+        "y": 1
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 143,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 6.675,
+              "y": 20.531327412263792,
+              "h": 2.799999952316284
+            },
+            "floorId": "floor.hellmouth.stair-turn",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.first",
+              "direction": -1,
+              "distanceM": 1.2,
+              "totalLengthM": 5.634471323756076
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.1426478701305184
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 146,
+          "storyRevision": 9,
+          "currentPlaceId": "place:TheThroat",
+          "pose": {
+            "position": {
+              "x": 6.675,
+              "y": 20.073982402170373,
+              "h": 3.100000023841858
+            },
+            "floorId": "floor.hellmouth.stair-turn",
+            "motion": "traversing",
+            "traversal": {
+              "routeId": "stair.first",
+              "direction": -1,
+              "distanceM": 1.92,
+              "totalLengthM": 5.634471323756076
+            }
+          },
+          "story": {
+            "passageId": "TheThroat",
+            "title": "The Throat",
+            "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+          },
+          "actions": [],
+          "canWalk": false,
+          "canAdvanceTraversal": true
+        },
+        "look": {
+          "yaw": 3.105592653589793,
+          "pitch": -0.11864787013051842
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "traversal",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 5,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+            "status": "passed"
+          },
+          {
+            "name": "lost-capture retires stair hold; held move uses the pending route",
+            "status": "passed"
+          },
+          {
+            "name": "Story pauses pending-route hold and resumes without advancing",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 52,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 55.75,
+              "height": 52
+            },
+            {
+              "label": "Hold to continue stairsRelease to pause · 21%",
+              "width": 162,
+              "height": 78.5625
+            }
+          ],
+          "traversal": {
+            "direction": -1,
+            "beforeM": 1.2,
+            "afterM": 1.44
+          },
+          "story": {
+            "fontSize": "16px",
+            "closeHeight": 52
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    }
+  ],
+  "correctedMovingActionRuns": [
+    {
+      "fixtureLabel": "primer-moving-action; accepted-prefix-plus-declared-walks; 70 accepted prefix commands; run c4-final-a2",
+      "mode": "action",
+      "vector": {
+        "x": 0.25,
+        "y": 0.05
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 72,
+          "storyRevision": 6,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 4.784999999999999,
+              "y": 9.195000000005,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "available",
+              "reason": null
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": -2.8734818705199663,
+          "pitch": 0.8552113334772214
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 75,
+          "storyRevision": 7,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 4.885943008814809,
+              "y": 9.144293744414307,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "blocked",
+              "reason": "You already know the Word."
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": -2.8734818705199663,
+          "pitch": 0.8552113334772214
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "action",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 3,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "available action uses latest moving offer, stable node and one activation",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 360,
+            "height": 800
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 52,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 55.75,
+              "height": 52
+            },
+            {
+              "label": "Trace the script with your finger",
+              "width": 162,
+              "height": 58.375
+            },
+            {
+              "label": "Back into the mortal sewerThe passage beyond this map is not yet connected.",
+              "width": 162,
+              "height": 110.9375
+            }
+          ],
+          "action": {
+            "label": "Trace the script with your finger",
+            "movingRevision": 74,
+            "activatedRevision": 75
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    },
+    {
+      "fixtureLabel": "primer-moving-action; accepted-prefix-plus-declared-walks; 70 accepted prefix commands; run c4-final-a2",
+      "mode": "action",
+      "vector": {
+        "x": 0.25,
+        "y": 0.05
+      },
+      "viewport": {
+        "width": 390,
+        "height": 844
+      },
+      "before": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 72,
+          "storyRevision": 6,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 4.784999999999999,
+              "y": 9.195000000005,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "available",
+              "reason": null
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": -2.8734818705199663,
+          "pitch": 0.8552113334772214
+        },
+        "feedback": "Checkpoint continued.",
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "after": {
+        "view": {
+          "viewVersion": 1,
+          "schemaVersion": 1,
+          "context": {
+            "runId": "c4-final-a2",
+            "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+            "mapId": "hellmouth-a2-layout-a-v1",
+            "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+            "bodyProfileId": "human-standing-175-v1"
+          },
+          "stateRevision": 75,
+          "storyRevision": 7,
+          "currentPlaceId": "place:Hellmouth",
+          "pose": {
+            "position": {
+              "x": 4.885943008814809,
+              "y": 9.144293744414307,
+              "h": 3.9
+            },
+            "floorId": "floor.hellmouth.flat",
+            "motion": "idle",
+            "traversal": null
+          },
+          "story": {
+            "passageId": "Hellmouth",
+            "title": "Hellmouth",
+            "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+          },
+          "actions": [
+            {
+              "actionId": "Hellmouth:learn-inscription",
+              "label": "Trace the script with your finger",
+              "status": "blocked",
+              "reason": "You already know the Word."
+            },
+            {
+              "actionId": "Hellmouth:exit:1",
+              "label": "Back into the mortal sewer",
+              "status": "unsupported",
+              "reason": "The passage beyond this map is not yet connected."
+            }
+          ],
+          "canWalk": true,
+          "canAdvanceTraversal": false
+        },
+        "look": {
+          "yaw": -2.8734818705199663,
+          "pitch": 0.8552113334772214
+        },
+        "feedback": "Checkpoint saved.",
+        "paused": false,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        }
+      },
+      "result": {
+        "kind": "u3-live-browser-checks-v1",
+        "mode": "action",
+        "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+        "passed": 3,
+        "failed": 0,
+        "checks": [
+          {
+            "name": "mounted real app and CSS target/layout preconditions",
+            "status": "passed"
+          },
+          {
+            "name": "available action uses latest moving offer, stable node and one activation",
+            "status": "passed"
+          },
+          {
+            "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+            "status": "passed"
+          }
+        ],
+        "measurements": {
+          "viewport": {
+            "width": 390,
+            "height": 844
+          },
+          "targets": [
+            {
+              "label": "Story",
+              "width": 56,
+              "height": 52
+            },
+            {
+              "label": "Menu",
+              "width": 57.75,
+              "height": 52
+            },
+            {
+              "label": "Trace the script with your finger",
+              "width": 173,
+              "height": 58.375
+            },
+            {
+              "label": "Back into the mortal sewerThe passage beyond this map is not yet connected.",
+              "width": 173,
+              "height": 94.75
+            }
+          ],
+          "action": {
+            "label": "Trace the script with your finger",
+            "movingRevision": 74,
+            "activatedRevision": 75
+          }
+        },
+        "limitations": [
+          "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+          "No real visibility/background, device notch or physical-phone performance proof.",
+          "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+        ]
+      }
+    }
+  ],
+  "stationaryPrimer": {
+    "before": {
+      "kind": "sdr-actual-browser-qa",
+      "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+      "productionSourceDirty": false,
+      "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+      "fixtureLabel": "primer-eligible; accepted-command-prefix; 70 accepted prefix commands; run c4-final-a2",
+      "storage": "isolated memory (no production IndexedDB)",
+      "sourcePlace": "place:Hellmouth",
+      "sourcePassage": "Hellmouth",
+      "context": {
+        "runId": "c4-final-a2",
+        "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+        "mapId": "hellmouth-a2-layout-a-v1",
+        "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+        "bodyProfileId": "human-standing-175-v1"
+      },
+      "stateRevision": 70,
+      "storyRevision": 6,
+      "nativePose": {
+        "position": {
+          "x": 4.85,
+          "y": 9.150000000005,
+          "h": 3.9
+        },
+        "floorId": "floor.hellmouth.flat",
+        "motion": "idle",
+        "traversal": null
+      },
+      "cameraLook": {
+        "yaw": -2.8734818705199663,
+        "pitch": 0.8552113334772214
+      },
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      },
+      "feedback": "Checkpoint continued.",
+      "scene": {
+        "threeRevision": "180",
+        "meshes": 338,
+        "nodes": 349,
+        "requests": [
+          "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+          "assets/rooms/hellmouth/hellmouth-production.bin",
+          "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+          "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+          "assets/rooms/hellmouth/materials/detail-skins.png"
+        ],
+        "gulletShadowMeshes": 0,
+        "clearanceShellInstances": 1,
+        "frame": "query-world-three-x-h-y",
+        "sceneTranslation": {
+          "x": 8,
+          "y": 4,
+          "z": 8
+        },
+        "projection": {
+          "fov": 70,
+          "aspect": 0.45,
+          "near": 0.04,
+          "eyeHeightM": 1.6
+        },
+        "lighting": {
+          "rearFill": true,
+          "exposure": 1.2,
+          "hemisphereIntensity": 2.5,
+          "keyIntensity": 2.4,
+          "rearLights": [
+            {
+              "art": {
+                "x": 0,
+                "y": 9.4,
+                "h": 1.05
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 0,
+                "y": 13.25,
+                "h": 0.1
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 1.325,
+                "y": 10.25,
+                "h": -1.05
+              },
+              "intensity": 4,
+              "distance": 3.75
+            }
+          ]
+        },
+        "drawCalls": 34,
+        "triangles": 4672
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "drawable": {
+        "width": 360,
+        "height": 800
+      },
+      "devicePixelRatio": 1
+    },
+    "after": {
+      "kind": "sdr-actual-browser-qa",
+      "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+      "productionSourceDirty": false,
+      "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+      "fixtureLabel": "primer-eligible; accepted-command-prefix; 70 accepted prefix commands; run c4-final-a2",
+      "storage": "isolated memory (no production IndexedDB)",
+      "sourcePlace": "place:Hellmouth",
+      "sourcePassage": "Hellmouth",
+      "context": {
+        "runId": "c4-final-a2",
+        "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+        "mapId": "hellmouth-a2-layout-a-v1",
+        "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+        "bodyProfileId": "human-standing-175-v1"
+      },
+      "stateRevision": 71,
+      "storyRevision": 7,
+      "nativePose": {
+        "position": {
+          "x": 4.85,
+          "y": 9.150000000005,
+          "h": 3.9
+        },
+        "floorId": "floor.hellmouth.flat",
+        "motion": "idle",
+        "traversal": null
+      },
+      "cameraLook": {
+        "yaw": -2.8734818705199663,
+        "pitch": 0.8552113334772214
+      },
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      },
+      "feedback": "Checkpoint saved.",
+      "scene": {
+        "threeRevision": "180",
+        "meshes": 338,
+        "nodes": 349,
+        "requests": [
+          "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+          "assets/rooms/hellmouth/hellmouth-production.bin",
+          "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+          "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+          "assets/rooms/hellmouth/materials/detail-skins.png"
+        ],
+        "gulletShadowMeshes": 0,
+        "clearanceShellInstances": 1,
+        "frame": "query-world-three-x-h-y",
+        "sceneTranslation": {
+          "x": 8,
+          "y": 4,
+          "z": 8
+        },
+        "projection": {
+          "fov": 70,
+          "aspect": 0.45,
+          "near": 0.04,
+          "eyeHeightM": 1.6
+        },
+        "lighting": {
+          "rearFill": true,
+          "exposure": 1.2,
+          "hemisphereIntensity": 2.5,
+          "keyIntensity": 2.4,
+          "rearLights": [
+            {
+              "art": {
+                "x": 0,
+                "y": 9.4,
+                "h": 1.05
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 0,
+                "y": 13.25,
+                "h": 0.1
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 1.325,
+                "y": 10.25,
+                "h": -1.05
+              },
+              "intensity": 4,
+              "distance": 3.75
+            }
+          ]
+        },
+        "drawCalls": 34,
+        "triangles": 4672
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "drawable": {
+        "width": 360,
+        "height": 800
+      },
+      "devicePixelRatio": 1
+    },
+    "activation": "native browser button click; stationary accepted replay footing"
+  },
+  "nativeCompletedFlights": [
+    {
+      "fixture": "first-down-mid-route",
+      "after": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "first-down-mid-route; accepted-command-prefix; 100 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 119,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 6.675,
+            "y": 21.6,
+            "h": 2.65
+          },
+          "floorId": "floor.hellmouth.stair-turn",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 0,
+          "pitch": -0.6912616869395732
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint saved.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+            "assets/rooms/hellmouth/materials/detail-skins.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 6,
+          "triangles": 298
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "fixture": "return-down-mid-route",
+      "after": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "return-down-mid-route; accepted-command-prefix; 116 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 135,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 9.325,
+            "y": 17.05,
+            "h": 1.2999999999999998
+          },
+          "floorId": "floor.hellmouth.stair-bottom",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.6773518744832867
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint saved.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+            "assets/rooms/hellmouth/materials/detail-skins.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 22,
+          "triangles": 2974
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "fixture": "return-up-mid-route",
+      "after": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "return-up-mid-route; accepted-command-prefix; 127 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 146,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 9.325,
+            "y": 21.6,
+            "h": 2.65
+          },
+          "floorId": "floor.hellmouth.stair-turn",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 0,
+          "pitch": -0.12417709516652126
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint saved.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+            "assets/rooms/hellmouth/materials/detail-skins.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 5,
+          "triangles": 296
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "fixture": "first-up-mid-route",
+      "after": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "first-up-mid-route; accepted-command-prefix; 143 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 162,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 6.675,
+            "y": 17.05,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.1426478701305184
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint saved.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+            "assets/rooms/hellmouth/materials/detail-skins.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 59,
+          "triangles": 9222
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    }
+  ],
+  "manualMidrouteCheckpoint": {
+    "before": {
+      "kind": "sdr-actual-browser-qa",
+      "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+      "productionSourceDirty": false,
+      "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+      "fixtureLabel": "first-down-mid-route; accepted-command-prefix; 100 accepted prefix commands; run c4-final-a2",
+      "storage": "isolated memory (no production IndexedDB)",
+      "sourcePlace": "place:TheThroat",
+      "sourcePassage": "TheThroat",
+      "context": {
+        "runId": "c4-final-a2",
+        "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+        "mapId": "hellmouth-a2-layout-a-v1",
+        "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+        "bodyProfileId": "human-standing-175-v1"
+      },
+      "stateRevision": 100,
+      "storyRevision": 9,
+      "nativePose": {
+        "position": {
+          "x": 6.675,
+          "y": 18.216148346389502,
+          "h": 3.8499999940395355
+        },
+        "floorId": "floor.hellmouth.flat",
+        "motion": "traversing",
+        "traversal": {
+          "routeId": "stair.first",
+          "direction": 1,
+          "distanceM": 1.2,
+          "totalLengthM": 5.634471323736075
+        }
+      },
+      "cameraLook": {
+        "yaw": 0,
+        "pitch": -0.6912616869395732
+      },
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      },
+      "feedback": "Checkpoint continued.",
+      "scene": {
+        "threeRevision": "180",
+        "meshes": 338,
+        "nodes": 349,
+        "requests": [
+          "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+          "assets/rooms/hellmouth/hellmouth-production.bin",
+          "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+          "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+          "assets/rooms/hellmouth/materials/detail-skins.png"
+        ],
+        "gulletShadowMeshes": 0,
+        "clearanceShellInstances": 1,
+        "frame": "query-world-three-x-h-y",
+        "sceneTranslation": {
+          "x": 8,
+          "y": 4,
+          "z": 8
+        },
+        "projection": {
+          "fov": 70,
+          "aspect": 0.45,
+          "near": 0.04,
+          "eyeHeightM": 1.6
+        },
+        "lighting": {
+          "rearFill": true,
+          "exposure": 1.2,
+          "hemisphereIntensity": 2.5,
+          "keyIntensity": 2.4,
+          "rearLights": [
+            {
+              "art": {
+                "x": 0,
+                "y": 9.4,
+                "h": 1.05
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 0,
+                "y": 13.25,
+                "h": 0.1
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 1.325,
+                "y": 10.25,
+                "h": -1.05
+              },
+              "intensity": 4,
+              "distance": 3.75
+            }
+          ]
+        },
+        "drawCalls": 59,
+        "triangles": 2170
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "drawable": {
+        "width": 360,
+        "height": 800
+      },
+      "devicePixelRatio": 1
+    },
+    "after": {
+      "kind": "sdr-actual-browser-qa",
+      "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+      "productionSourceDirty": false,
+      "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+      "fixtureLabel": "first-down-mid-route; accepted-command-prefix; 100 accepted prefix commands; run c4-final-a2",
+      "storage": "isolated memory (no production IndexedDB)",
+      "sourcePlace": "place:TheThroat",
+      "sourcePassage": "TheThroat",
+      "context": {
+        "runId": "c4-final-a2",
+        "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+        "mapId": "hellmouth-a2-layout-a-v1",
+        "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+        "bodyProfileId": "human-standing-175-v1"
+      },
+      "stateRevision": 100,
+      "storyRevision": 9,
+      "nativePose": {
+        "position": {
+          "x": 6.675,
+          "y": 18.216148346389502,
+          "h": 3.8499999940395355
+        },
+        "floorId": "floor.hellmouth.flat",
+        "motion": "traversing",
+        "traversal": {
+          "routeId": "stair.first",
+          "direction": 1,
+          "distanceM": 1.2,
+          "totalLengthM": 5.634471323736075
+        }
+      },
+      "cameraLook": {
+        "yaw": 0,
+        "pitch": -0.6912616869395732
+      },
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      },
+      "feedback": "Checkpoint continued.",
+      "scene": {
+        "threeRevision": "180",
+        "meshes": 338,
+        "nodes": 349,
+        "requests": [
+          "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+          "assets/rooms/hellmouth/hellmouth-production.bin",
+          "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+          "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+          "assets/rooms/hellmouth/materials/detail-skins.png"
+        ],
+        "gulletShadowMeshes": 0,
+        "clearanceShellInstances": 1,
+        "frame": "query-world-three-x-h-y",
+        "sceneTranslation": {
+          "x": 8,
+          "y": 4,
+          "z": 8
+        },
+        "projection": {
+          "fov": 70,
+          "aspect": 0.45,
+          "near": 0.04,
+          "eyeHeightM": 1.6
+        },
+        "lighting": {
+          "rearFill": true,
+          "exposure": 1.2,
+          "hemisphereIntensity": 2.5,
+          "keyIntensity": 2.4,
+          "rearLights": [
+            {
+              "art": {
+                "x": 0,
+                "y": 9.4,
+                "h": 1.05
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 0,
+                "y": 13.25,
+                "h": 0.1
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 1.325,
+                "y": 10.25,
+                "h": -1.05
+              },
+              "intensity": 4,
+              "distance": 3.75
+            }
+          ]
+        },
+        "drawCalls": 59,
+        "triangles": 2170
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "drawable": {
+        "width": 360,
+        "height": 800
+      },
+      "devicePixelRatio": 1
+    },
+    "storage": "borrowed QA memory, not IndexedDB"
+  },
+  "nativeLowerStop": {
+    "before": {
+      "kind": "sdr-actual-browser-qa",
+      "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+      "productionSourceDirty": false,
+      "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+      "fixtureLabel": "lower-safe-stop; accepted-prefix-plus-declared-walk; 124 accepted prefix commands; run c4-final-a2",
+      "storage": "isolated memory (no production IndexedDB)",
+      "sourcePlace": "place:TheThroat",
+      "sourcePassage": "TheThroat",
+      "context": {
+        "runId": "c4-final-a2",
+        "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+        "mapId": "hellmouth-a2-layout-a-v1",
+        "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+        "bodyProfileId": "human-standing-175-v1"
+      },
+      "stateRevision": 125,
+      "storyRevision": 9,
+      "nativePose": {
+        "position": {
+          "x": 9.325,
+          "y": 16.80001,
+          "h": 1.2999999999999998
+        },
+        "floorId": "floor.hellmouth.stair-bottom",
+        "motion": "idle",
+        "traversal": null
+      },
+      "cameraLook": {
+        "yaw": 3.141592653589793,
+        "pitch": -0.45
+      },
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      },
+      "feedback": "Checkpoint continued.",
+      "scene": {
+        "threeRevision": "180",
+        "meshes": 338,
+        "nodes": 349,
+        "requests": [
+          "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+          "assets/rooms/hellmouth/hellmouth-production.bin",
+          "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+          "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+          "assets/rooms/hellmouth/materials/detail-skins.png"
+        ],
+        "gulletShadowMeshes": 0,
+        "clearanceShellInstances": 1,
+        "frame": "query-world-three-x-h-y",
+        "sceneTranslation": {
+          "x": 8,
+          "y": 4,
+          "z": 8
+        },
+        "projection": {
+          "fov": 70,
+          "aspect": 0.45,
+          "near": 0.04,
+          "eyeHeightM": 1.6
+        },
+        "lighting": {
+          "rearFill": true,
+          "exposure": 1.2,
+          "hemisphereIntensity": 2.5,
+          "keyIntensity": 2.4,
+          "rearLights": [
+            {
+              "art": {
+                "x": 0,
+                "y": 9.4,
+                "h": 1.05
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 0,
+                "y": 13.25,
+                "h": 0.1
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 1.325,
+                "y": 10.25,
+                "h": -1.05
+              },
+              "intensity": 4,
+              "distance": 3.75
+            }
+          ]
+        },
+        "drawCalls": 40,
+        "triangles": 7362
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "drawable": {
+        "width": 360,
+        "height": 800
+      },
+      "devicePixelRatio": 1
+    },
+    "after": {
+      "kind": "sdr-actual-browser-qa",
+      "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+      "productionSourceDirty": false,
+      "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+      "fixtureLabel": "lower-safe-stop; accepted-prefix-plus-declared-walk; 124 accepted prefix commands; run c4-final-a2",
+      "storage": "isolated memory (no production IndexedDB)",
+      "sourcePlace": "place:TheThroat",
+      "sourcePassage": "TheThroat",
+      "context": {
+        "runId": "c4-final-a2",
+        "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+        "mapId": "hellmouth-a2-layout-a-v1",
+        "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+        "bodyProfileId": "human-standing-175-v1"
+      },
+      "stateRevision": 125,
+      "storyRevision": 9,
+      "nativePose": {
+        "position": {
+          "x": 9.325,
+          "y": 16.80001,
+          "h": 1.2999999999999998
+        },
+        "floorId": "floor.hellmouth.stair-bottom",
+        "motion": "idle",
+        "traversal": null
+      },
+      "cameraLook": {
+        "yaw": 3.141592653589793,
+        "pitch": -0.45
+      },
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      },
+      "feedback": "The passage beyond this map is not yet connected.",
+      "scene": {
+        "threeRevision": "180",
+        "meshes": 338,
+        "nodes": 349,
+        "requests": [
+          "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+          "assets/rooms/hellmouth/hellmouth-production.bin",
+          "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+          "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+          "assets/rooms/hellmouth/materials/detail-skins.png"
+        ],
+        "gulletShadowMeshes": 0,
+        "clearanceShellInstances": 1,
+        "frame": "query-world-three-x-h-y",
+        "sceneTranslation": {
+          "x": 8,
+          "y": 4,
+          "z": 8
+        },
+        "projection": {
+          "fov": 70,
+          "aspect": 0.45,
+          "near": 0.04,
+          "eyeHeightM": 1.6
+        },
+        "lighting": {
+          "rearFill": true,
+          "exposure": 1.2,
+          "hemisphereIntensity": 2.5,
+          "keyIntensity": 2.4,
+          "rearLights": [
+            {
+              "art": {
+                "x": 0,
+                "y": 9.4,
+                "h": 1.05
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 0,
+                "y": 13.25,
+                "h": 0.1
+              },
+              "intensity": 5,
+              "distance": 4.5
+            },
+            {
+              "art": {
+                "x": 1.325,
+                "y": 10.25,
+                "h": -1.05
+              },
+              "intensity": 4,
+              "distance": 3.75
+            }
+          ]
+        },
+        "drawCalls": 40,
+        "triangles": 7362
+      },
+      "viewport": {
+        "width": 360,
+        "height": 800
+      },
+      "drawable": {
+        "width": 360,
+        "height": 800
+      },
+      "devicePixelRatio": 1
+    }
+  },
+  "phaseTwoSummary": {
+    "sourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+    "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+    "viewport": {
+      "width": 360,
+      "height": 800
+    },
+    "stationaryPrimer": {
+      "beforeRevision": 70,
+      "afterRevision": 71,
+      "poseUnchanged": true,
+      "onceOnlyDisabledVisible": true
+    },
+    "synthetic": {
+      "walk": "6/6",
+      "fourStairDirections": "5/5 each",
+      "movingAction": "original known-invalid fixture not repeated; corrected fixture pending"
+    },
+    "nativeCompleteFlights": [
+      {
+        "fixture": "first-down-mid-route",
+        "pose": {
+          "position": {
+            "x": 6.675,
+            "y": 21.6,
+            "h": 2.65
+          },
+          "floorId": "floor.hellmouth.stair-turn",
+          "motion": "idle",
+          "traversal": null
+        }
+      },
+      {
+        "fixture": "return-down-mid-route",
+        "pose": {
+          "position": {
+            "x": 9.325,
+            "y": 17.05,
+            "h": 1.2999999999999998
+          },
+          "floorId": "floor.hellmouth.stair-bottom",
+          "motion": "idle",
+          "traversal": null
+        }
+      },
+      {
+        "fixture": "return-up-mid-route",
+        "pose": {
+          "position": {
+            "x": 9.325,
+            "y": 21.6,
+            "h": 2.65
+          },
+          "floorId": "floor.hellmouth.stair-turn",
+          "motion": "idle",
+          "traversal": null
+        }
+      },
+      {
+        "fixture": "first-up-mid-route",
+        "pose": {
+          "position": {
+            "x": 6.675,
+            "y": 17.05,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        }
+      }
+    ],
+    "midRouteCheckpoint": "same pending route/revision through manual save/load in QA memory",
+    "lowerStop": {
+      "revisionUnchanged": true,
+      "poseUnchanged": true,
+      "feedback": "The passage beyond this map is not yet connected."
+    },
+    "productionIndexedDB": "Native walk to TheArrivals, Save checkpoint, cold reload, Load checkpoint, original Arrivals story visibly restored. No exact whole-save inspector in production.",
+    "lighting": "Two exact-pose/look original-versus-local-fill pairs at top and mid-first flight, awaiting Artist review",
+    "limitations": [
+      "browser viewport emulation at DPR1",
+      "synthetic pointer events are not physical multitouch",
+      "no phone FPS claim",
+      "no complete resource/ambient/campaign adoption claim"
+    ]
+  },
+  "finalBrowserGates": {
+    "correctedSource": "83890135984b5a21cd0fdda186453f130e7691d2",
+    "productionPacket": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+    "qaPacket": "047cdcc89ab535c55f6dc3dae50b65c49f212bd8259d5df1bbd4f0f9b9b6c399",
+    "movingAction": [
+      {
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "passed": 3,
+        "failed": 0,
+        "movingRevision": 74,
+        "activatedRevision": 75
+      },
+      {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "passed": 3,
+        "failed": 0,
+        "movingRevision": 74,
+        "activatedRevision": 75
+      }
+    ],
+    "counter": {
+      "revision": 31,
+      "pose": {
+        "position": {
+          "x": 16.45999999997,
+          "y": 13.520000000000001,
+          "h": 3.9
+        },
+        "floorId": "floor.hellmouth.flat",
+        "motion": "idle",
+        "traversal": null
+      },
+      "look": {
+        "yaw": 3.1127963267948977,
+        "pitch": -0.15399999999999997
+      },
+      "provenance": "Actual keyboard steps from accepted Arrivals plus native look drags; not a separately authored fixture"
+    },
+    "lowerLip": {
+      "pose": {
+        "position": {
+          "x": 9.325,
+          "y": 16.80001,
+          "h": 1.2999999999999998
+        },
+        "floorId": "floor.hellmouth.stair-bottom",
+        "motion": "idle",
+        "traversal": null
+      },
+      "look": {
+        "yaw": 3.141592653589793,
+        "pitch": -1.221
+      },
+      "provenance": "Same accepted lower stop with native look drag only"
+    },
+    "qaLauncherHiddenInStory": true,
+    "scope": "Browser viewport emulation; synthetic multi-pointer checks labelled; no physical phone or FPS assertion"
+  },
+  "rawImageInventory": [
+    {
+      "file": "arrivals-first-entry-360.jpg",
+      "bytes": 55964,
+      "sha256": "d93fa83810a0b7368aa78c04be27a4c680149c0e9edd6e7e0e4946617c493644",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "file": "arrivals-first-entry-390.jpg",
+      "bytes": 61369,
+      "sha256": "4434af61090f940795d8b0c40232ca78e0f5df33490d520db56bc27bb3464e68",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "arrivals-story-390.jpg",
+      "bytes": 34708,
+      "sha256": "6d62dec56d60032a6a7a811a04a76a215615277e2242a43f4333508a9db3f958",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "counter-native-down-look-390.jpg",
+      "bytes": 41505,
+      "sha256": "fa0d284793d9493e94a51ad7a71ef90101dbba746263b3a91904f9a007b54106",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "counter-native-walk-look-390.jpg",
+      "bytes": 39534,
+      "sha256": "f0519570cc3103ec6a14e968cabcfc59efa600f9a80be7175359847802446c94",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "first-down-mid-route-390.jpg",
+      "bytes": 57299,
+      "sha256": "9809665f9c81171d0218f4cfa789775ae227d495cee5595c1085674c03b620c0",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "first-mid-fill-360.jpg",
+      "bytes": 51038,
+      "sha256": "134daebd0bcbc116321961491ebdbd42f1ff2ddc9c29cf5ecb85069e04d532bc",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "file": "first-mid-original-360.jpg",
+      "bytes": 51099,
+      "sha256": "999faa61885e82e8f702c89f662093a2eed66d90cc5c4282b44403900535e93e",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "file": "lower-landing-360.jpg",
+      "bytes": 28279,
+      "sha256": "2c481231d95d6c4e974c27baee6e01609989f67d8021855401605c57aa1d9d07",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "file": "lower-safe-stop-390.jpg",
+      "bytes": 28032,
+      "sha256": "59c1558d9332d2f236b2c49f7f41a03a2f9c778c4a1fd978386e35513c95f39c",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "lower-safe-stop-inward-390.jpg",
+      "bytes": 82299,
+      "sha256": "be162cf949f1d9c4333b4e6d49e999e11d062b8a3c45d67b8aa99a35cedb7c5d",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "lower-stop-native-down-look-390.jpg",
+      "bytes": 40128,
+      "sha256": "16fbeae7f1f7ab2dbe6cf3f8c46f12e7feac9df9942b0a8fc84a5d5a31612a24",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "primer-eligible-360.jpg",
+      "bytes": 52245,
+      "sha256": "012545600198221197e60f4d1889ebac2d72e2423ba259435c55fce1be0b7f4e",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "file": "primer-eligible-390.jpg",
+      "bytes": 58018,
+      "sha256": "989cae9d49c129c9fff04fe3cdc69f431a623ab0940b9724593585e7523b7378",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "primer-learned-360.jpg",
+      "bytes": 52711,
+      "sha256": "ab29c479e03c1f87f83678b46c2a7718c31deee5776af42af4a19c738083cf3f",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "file": "production-restored-arrivals-story-360.jpg",
+      "bytes": 33255,
+      "sha256": "96a9ebba0b10805196bdf4a58abdbcbdc27eb6077b4ae3d1ebcc41d66fa73390",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "file": "return-down-arrived-390.jpg",
+      "bytes": 29135,
+      "sha256": "0dd66663603058e3384cb0f1fee4afc10549d9a3af4077c2312d821f7f6f8b65",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "return-down-mid-route-390.jpg",
+      "bytes": 54650,
+      "sha256": "5631d6744a582cc15f39cd6f6eb46d8a89aeac154c260f015b197e18e5625bbd",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "story-clear-qa-launcher-390.jpg",
+      "bytes": 32556,
+      "sha256": "cc930c0bb9a334980103bfa1982a661ddb1af858bd6becbb21a4d52756e059ed",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "top-landing-390.jpg",
+      "bytes": 53870,
+      "sha256": "5445edd8fbdec221f0fcd94e055d6ddb5e80f99607f4a154079b7cc49a1f0911",
+      "width": 390,
+      "height": 844
+    },
+    {
+      "file": "top-landing-fill-360.jpg",
+      "bytes": 48530,
+      "sha256": "0c36d6bd3cb47cda614215183b4c5c865e0ac3a7ccaac4f41baafbddc9ba5d79",
+      "width": 360,
+      "height": 800
+    },
+    {
+      "file": "top-landing-original-360.jpg",
+      "bytes": 48574,
+      "sha256": "5a95483fbddf1ad846c6a43fc952aa3cdd8136064cb13a2f5e3a113f4e21d60e",
+      "width": 360,
+      "height": 800
+    }
+  ],
+  "frameMetadata": [
+    {
+      "file": "top-landing-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "top-landing; accepted-command-prefix; 97 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 97,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 6.675,
+            "y": 17.050000000005,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 0,
+          "pitch": -0.5595864818545871
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 69,
+          "triangles": 2572
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "first-down-mid-route-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "first-down-mid-route; accepted-command-prefix; 100 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 100,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 6.675,
+            "y": 18.216148346389502,
+            "h": 3.8499999940395355
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.first",
+            "direction": 1,
+            "distanceM": 1.2,
+            "totalLengthM": 5.634471323736075
+          }
+        },
+        "cameraLook": {
+          "yaw": 0,
+          "pitch": -0.6912616869395732
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 59,
+          "triangles": 2170
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "arrivals-first-entry-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "arrivals-first-entry; accepted-command-prefix; 14 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheArrivals",
+        "sourcePassage": "TheArrivals",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 14,
+        "storyRevision": 1,
+        "nativePose": {
+          "position": {
+            "x": 13.09999999997,
+            "y": 12.8,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 1.5707963267948966,
+          "pitch": -0.1
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 46,
+          "triangles": 188
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "primer-eligible-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "primer-eligible; accepted-command-prefix; 70 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:Hellmouth",
+        "sourcePassage": "Hellmouth",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 70,
+        "storyRevision": 6,
+        "nativePose": {
+          "position": {
+            "x": 4.85,
+            "y": 9.150000000005,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": -2.8734818705199663,
+          "pitch": 0.8552113334772214
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 34,
+          "triangles": 4672
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "return-down-mid-route-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "return-down-mid-route; accepted-command-prefix; 116 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 116,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 9.325,
+            "y": 20.531327459529216,
+            "h": 2.5
+          },
+          "floorId": "floor.hellmouth.stair-turn",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.return",
+            "direction": 1,
+            "distanceM": 1.2,
+            "totalLengthM": 5.731947135562921
+          }
+        },
+        "cameraLook": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.6773518744832867
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 99,
+          "triangles": 7284
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "return-down-arrived-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "return-down-arrived; accepted-command-prefix; 124 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 124,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 9.325,
+            "y": 17.05,
+            "h": 1.2999999999999998
+          },
+          "floorId": "floor.hellmouth.stair-bottom",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.4
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 46,
+          "triangles": 7468
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "lower-safe-stop-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "lower-safe-stop; accepted-prefix-plus-declared-walk; 124 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 125,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 9.325,
+            "y": 16.80001,
+            "h": 1.2999999999999998
+          },
+          "floorId": "floor.hellmouth.stair-bottom",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.45
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 40,
+          "triangles": 7362
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "lower-safe-stop-inward-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "lower-safe-stop-inward; accepted-prefix-plus-declared-walk; 124 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 125,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 9.325,
+            "y": 16.80001,
+            "h": 1.2999999999999998
+          },
+          "floorId": "floor.hellmouth.stair-bottom",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 0,
+          "pitch": -0.6
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 71,
+          "triangles": 1144
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "top-landing-original-360.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "top-landing; accepted-command-prefix; 97 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 97,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 6.675,
+            "y": 17.050000000005,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 0,
+          "pitch": -0.5595864818545871
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": false,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": []
+          },
+          "drawCalls": 69,
+          "triangles": 2572
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "top-landing-fill-360.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "top-landing; accepted-command-prefix; 97 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 97,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 6.675,
+            "y": 17.050000000005,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 0,
+          "pitch": -0.5595864818545871
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 69,
+          "triangles": 2572
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "first-mid-original-360.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "first-down-mid-route; accepted-command-prefix; 100 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 100,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 6.675,
+            "y": 18.216148346389502,
+            "h": 3.8499999940395355
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.first",
+            "direction": 1,
+            "distanceM": 1.2,
+            "totalLengthM": 5.634471323736075
+          }
+        },
+        "cameraLook": {
+          "yaw": 0,
+          "pitch": -0.6912616869395732
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": false,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": []
+          },
+          "drawCalls": 59,
+          "triangles": 2170
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "first-mid-fill-360.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "first-down-mid-route; accepted-command-prefix; 100 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 100,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 6.675,
+            "y": 18.216148346389502,
+            "h": 3.8499999940395355
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.first",
+            "direction": 1,
+            "distanceM": 1.2,
+            "totalLengthM": 5.634471323736075
+          }
+        },
+        "cameraLook": {
+          "yaw": 0,
+          "pitch": -0.6912616869395732
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+            "assets/rooms/hellmouth/materials/detail-skins.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 59,
+          "triangles": 2170
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "primer-eligible-360.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "primer-eligible; accepted-command-prefix; 70 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:Hellmouth",
+        "sourcePassage": "Hellmouth",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 70,
+        "storyRevision": 6,
+        "nativePose": {
+          "position": {
+            "x": 4.85,
+            "y": 9.150000000005,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": -2.8734818705199663,
+          "pitch": 0.8552113334772214
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+            "assets/rooms/hellmouth/materials/detail-skins.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 34,
+          "triangles": 4672
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "arrivals-first-entry-360.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "arrivals-first-entry; accepted-command-prefix; 14 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheArrivals",
+        "sourcePassage": "TheArrivals",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 14,
+        "storyRevision": 1,
+        "nativePose": {
+          "position": {
+            "x": 13.09999999997,
+            "y": 12.8,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 1.5707963267948966,
+          "pitch": -0.1
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+            "assets/rooms/hellmouth/materials/detail-skins.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 46,
+          "triangles": 188
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "lower-landing-360.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "6a485a7f3904c56c231a45b36063935e10439966",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "return-down-arrived; accepted-command-prefix; 124 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 124,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 9.325,
+            "y": 17.05,
+            "h": 1.2999999999999998
+          },
+          "floorId": "floor.hellmouth.stair-bottom",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 3.141592653589793,
+          "pitch": -0.4
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint continued.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png",
+            "assets/rooms/hellmouth/materials/detail-skins.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.45,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 45,
+          "triangles": 7372
+        },
+        "viewport": {
+          "width": 360,
+          "height": 800
+        },
+        "drawable": {
+          "width": 360,
+          "height": 800
+        },
+        "devicePixelRatio": 1
+      }
+    },
+    {
+      "file": "counter-native-walk-look-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "83890135984b5a21cd0fdda186453f130e7691d2",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "arrivals-first-entry; accepted-command-prefix; 14 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheArrivals",
+        "sourcePassage": "TheArrivals",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 31,
+        "storyRevision": 1,
+        "nativePose": {
+          "position": {
+            "x": 16.45999999997,
+            "y": 13.520000000000001,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 3.1127963267948977,
+          "pitch": -0.04599999999999998
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint saved.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 34,
+          "triangles": 96
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      },
+      "provenance": "Accepted Arrivals r14, actual native D210ms/W1400ms; two real right-area look drags. No edited pose."
+    },
+    {
+      "file": "counter-native-down-look-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "83890135984b5a21cd0fdda186453f130e7691d2",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "arrivals-first-entry; accepted-command-prefix; 14 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheArrivals",
+        "sourcePassage": "TheArrivals",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 31,
+        "storyRevision": 1,
+        "nativePose": {
+          "position": {
+            "x": 16.45999999997,
+            "y": 13.520000000000001,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 3.1127963267948977,
+          "pitch": -0.15399999999999997
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint saved.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 35,
+          "triangles": 98
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      },
+      "provenance": "Same actual native walking position; real look drag adjusts downward pitch."
+    },
+    {
+      "file": "lower-stop-native-down-look-390.jpg",
+      "capturedWithQAClosed": true,
+      "metadata": {
+        "kind": "sdr-actual-browser-qa",
+        "productionSourceCommit": "83890135984b5a21cd0fdda186453f130e7691d2",
+        "productionSourceDirty": false,
+        "productionPacketSHA256": "65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832",
+        "fixtureLabel": "lower-safe-stop; accepted-prefix-plus-declared-walk; 124 accepted prefix commands; run c4-final-a2",
+        "storage": "isolated memory (no production IndexedDB)",
+        "sourcePlace": "place:TheThroat",
+        "sourcePassage": "TheThroat",
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 125,
+        "storyRevision": 9,
+        "nativePose": {
+          "position": {
+            "x": 9.325,
+            "y": 16.80001,
+            "h": 1.2999999999999998
+          },
+          "floorId": "floor.hellmouth.stair-bottom",
+          "motion": "idle",
+          "traversal": null
+        },
+        "cameraLook": {
+          "yaw": 3.141592653589793,
+          "pitch": -1.221
+        },
+        "paused": true,
+        "checkpoint": {
+          "available": true,
+          "status": "saved"
+        },
+        "feedback": "Checkpoint saved.",
+        "scene": {
+          "threeRevision": "180",
+          "meshes": 338,
+          "nodes": 349,
+          "requests": [
+            "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf",
+            "assets/rooms/hellmouth/hellmouth-production.bin",
+            "assets/rooms/hellmouth/hellmouth-a2-correction.bin",
+            "assets/rooms/hellmouth/materials/detail-skins.png",
+            "assets/rooms/hellmouth/materials/painterly-atlas-v1.png"
+          ],
+          "gulletShadowMeshes": 0,
+          "clearanceShellInstances": 1,
+          "frame": "query-world-three-x-h-y",
+          "sceneTranslation": {
+            "x": 8,
+            "y": 4,
+            "z": 8
+          },
+          "projection": {
+            "fov": 70,
+            "aspect": 0.46208530805687204,
+            "near": 0.04,
+            "eyeHeightM": 1.6
+          },
+          "lighting": {
+            "rearFill": true,
+            "exposure": 1.2,
+            "hemisphereIntensity": 2.5,
+            "keyIntensity": 2.4,
+            "rearLights": [
+              {
+                "art": {
+                  "x": 0,
+                  "y": 9.4,
+                  "h": 1.05
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 0,
+                  "y": 13.25,
+                  "h": 0.1
+                },
+                "intensity": 5,
+                "distance": 4.5
+              },
+              {
+                "art": {
+                  "x": 1.325,
+                  "y": 10.25,
+                  "h": -1.05
+                },
+                "intensity": 4,
+                "distance": 3.75
+              }
+            ]
+          },
+          "drawCalls": 15,
+          "triangles": 1272
+        },
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "drawable": {
+          "width": 390,
+          "height": 844
+        },
+        "devicePixelRatio": 1
+      },
+      "provenance": "Same accepted lower-safe-stop complete save; actual right-area downward drag, no movement."
+    }
+  ],
+  "reviewOutput": "output/phone-review/c52-6a485a7f",
+  "scope": [
+    "Actual browser WebGL and DOM at emulated phone viewports, DPR1",
+    "Synthetic multi-pointer results are labelled, not trusted physical touch",
+    "QA starts are complete common-decoded source-command replays; separate native walks are identified",
+    "Production default IndexedDB roundtrip verified visually through native walking, Save, cold reload, Load and original Arrivals story",
+    "No physical-phone FPS, device-safe-area, full campaign/combat/ambient or finished-art certification"
+  ],
+  "helperCleanup": "All three registered Architect QA preview lifetimes ended at automatic deadline or private stop marker; exact original PIDs absent and ports refused; no retained test server/tab."
+}
