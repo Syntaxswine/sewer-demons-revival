@@ -1,16 +1,18 @@
-/** UI-owned review output. Producer inputs stay unknown until the C6 typed bridge. */
+/** UI output over accepted C6 authoring records; no A5/native proof is implied. */
+import type {RoomLibrary,RoomAssembly,SourceLedger} from 'sewer-demons-revival/room-library';
+import type {RunOvermap} from 'sewer-demons-revival/campaign';
 export type LevelId = 'L1'|'L2'|'L3'|'L4'|'L5'|'L6'|'L7'|'L8'|'L9';
 export type Json = null | boolean | number | string | readonly Json[] | {readonly [key:string]:Json};
-export interface ReviewPacket {readonly world:unknown; readonly library:unknown; readonly assembly:unknown; readonly artSelection:unknown}
+export interface ReviewPacket {readonly world:RunOvermap; readonly library:RoomLibrary; readonly assembly:RoomAssembly; readonly artSelection?:unknown}
 export interface Diagnostic {
   readonly diagnosticId:string; readonly origin:'producer'|'projection'; readonly severity:string;
-  readonly code:string; readonly message:string; readonly placeIds:readonly string[];
+  readonly code:string; readonly message:string; readonly path:string|null; readonly placeIds:readonly string[];
   readonly routeIds:readonly string[]; readonly archetypeIds:readonly string[]; readonly levelIds:readonly string[];
 }
 export interface PlaceReview {
   readonly placeId:string; readonly contentId:string; readonly passageIds:readonly string[]; readonly levelId:LevelId|null;
   readonly declaredPhysicalLocationId:string|null; readonly physicalLocationId:string|null; readonly aliasChain:readonly string[];
-  readonly instanceId:string|null; readonly archetypeId:string|null; readonly anchorId:string|null;
+  readonly instanceId:string|null; readonly archetypeId:string|null; readonly storyAnchorId:string|null;
   readonly contentStatus:string; readonly status:'bound'|'unbound'; readonly reason:string;
 }
 export interface ReviewIdentity {
@@ -22,6 +24,8 @@ export interface AssemblyReview {
   readonly reviewVersion:1; readonly scope:'development-room-assembly-review'; readonly selectedLevelId:LevelId|null;
   readonly identity:ReviewIdentity; readonly totals:Readonly<Record<string,number|null>>;
   readonly levels:readonly {readonly levelId:LevelId;readonly title:string;readonly band:string;readonly canonicalPlaceCount:number;readonly placeIds:readonly string[]}[];
+  readonly evidence:Json; readonly chunks:readonly Json[];
+  readonly sourceLedger:Pick<SourceLedger,'catalogueDigest'|'sourceCommit'|'sourceIndexId'|'passageDispositions'|'dynamicExits'|'sourcePassages'|'sourceExits'|'sourceEffects'> & {readonly sourcePassageCount:number;readonly sourceExitCount:number;readonly sourceEffectCount:number};
   readonly materialProfiles:readonly Json[]; readonly contentBindings:readonly Json[];
   readonly forms:readonly Json[]; readonly instances:readonly Json[]; readonly places:readonly PlaceReview[];
   readonly routes:readonly Json[]; readonly diagnostics:readonly Diagnostic[];
