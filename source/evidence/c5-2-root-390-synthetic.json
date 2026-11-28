@@ -1,0 +1,1083 @@
+[
+  {
+    "fixtureLabel": "return-up-mid-route; accepted-command-prefix; 127 accepted prefix commands; run c4-final-a2",
+    "mode": "traversal",
+    "vector": {
+      "x": 0,
+      "y": 1
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "before": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 127,
+        "storyRevision": 9,
+        "currentPlaceId": "place:TheThroat",
+        "pose": {
+          "position": {
+            "x": 9.325,
+            "y": 18.084725050956386,
+            "h": 1.4887742461806353
+          },
+          "floorId": "floor.hellmouth.stair-bottom",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.return",
+            "direction": -1,
+            "distanceM": 1.2,
+            "totalLengthM": 5.73194713553792
+          }
+        },
+        "story": {
+          "passageId": "TheThroat",
+          "title": "The Throat",
+          "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+        },
+        "actions": [],
+        "canWalk": false,
+        "canAdvanceTraversal": true
+      },
+      "look": {
+        "yaw": 0,
+        "pitch": -0.12417709516652126
+      },
+      "feedback": "Checkpoint continued.",
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "after": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 130,
+        "storyRevision": 9,
+        "currentPlaceId": "place:TheThroat",
+        "pose": {
+          "position": {
+            "x": 9.325,
+            "y": 18.57601762148736,
+            "h": 1.75
+          },
+          "floorId": "floor.hellmouth.stair-bottom",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.return",
+            "direction": -1,
+            "distanceM": 1.92,
+            "totalLengthM": 5.73194713553792
+          }
+        },
+        "story": {
+          "passageId": "TheThroat",
+          "title": "The Throat",
+          "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+        },
+        "actions": [],
+        "canWalk": false,
+        "canAdvanceTraversal": true
+      },
+      "look": {
+        "yaw": -0.036000000000000004,
+        "pitch": -0.10017709516652126
+      },
+      "feedback": "Checkpoint saved.",
+      "paused": false,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "result": {
+      "kind": "u3-live-browser-checks-v1",
+      "mode": "traversal",
+      "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+      "passed": 5,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "mounted real app and CSS target/layout preconditions",
+          "status": "passed"
+        },
+        {
+          "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+          "status": "passed"
+        },
+        {
+          "name": "lost-capture retires stair hold; held move uses the pending route",
+          "status": "passed"
+        },
+        {
+          "name": "Story pauses pending-route hold and resumes without advancing",
+          "status": "passed"
+        },
+        {
+          "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+          "status": "passed"
+        }
+      ],
+      "measurements": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "targets": [
+          {
+            "label": "Story",
+            "width": 56,
+            "height": 52
+          },
+          {
+            "label": "Menu",
+            "width": 57.75,
+            "height": 52
+          },
+          {
+            "label": "Hold to continue stairsRelease to pause · 21%",
+            "width": 173,
+            "height": 60.375
+          }
+        ],
+        "traversal": {
+          "direction": -1,
+          "beforeM": 1.2,
+          "afterM": 1.44
+        },
+        "story": {
+          "fontSize": "16px",
+          "closeHeight": 52
+        }
+      },
+      "limitations": [
+        "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+        "No real visibility/background, device notch or physical-phone performance proof.",
+        "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+      ]
+    }
+  },
+  {
+    "fixtureLabel": "primer-eligible; accepted-command-prefix; 70 accepted prefix commands; run c4-final-a2",
+    "mode": "action",
+    "vector": {
+      "x": 0.25,
+      "y": 0
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "before": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 70,
+        "storyRevision": 6,
+        "currentPlaceId": "place:Hellmouth",
+        "pose": {
+          "position": {
+            "x": 4.85,
+            "y": 9.150000000005,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "story": {
+          "passageId": "Hellmouth",
+          "title": "Hellmouth",
+          "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+        },
+        "actions": [
+          {
+            "actionId": "Hellmouth:learn-inscription",
+            "label": "Trace the script with your finger",
+            "status": "available",
+            "reason": null
+          },
+          {
+            "actionId": "Hellmouth:exit:1",
+            "label": "Back into the mortal sewer",
+            "status": "unsupported",
+            "reason": "The passage beyond this map is not yet connected."
+          }
+        ],
+        "canWalk": true,
+        "canAdvanceTraversal": false
+      },
+      "look": {
+        "yaw": -2.8734818705199663,
+        "pitch": 0.8552113334772214
+      },
+      "feedback": "Checkpoint continued.",
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "after": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 72,
+        "storyRevision": 6,
+        "currentPlaceId": "place:Hellmouth",
+        "pose": {
+          "position": {
+            "x": 4.956811788397065,
+            "y": 9.120656102093719,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "story": {
+          "passageId": "Hellmouth",
+          "title": "Hellmouth",
+          "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+        },
+        "actions": [
+          {
+            "actionId": "Hellmouth:learn-inscription",
+            "label": "Trace the script with your finger",
+            "status": "blocked",
+            "reason": "Stand beneath the inward script to reach it."
+          },
+          {
+            "actionId": "Hellmouth:exit:1",
+            "label": "Back into the mortal sewer",
+            "status": "unsupported",
+            "reason": "The passage beyond this map is not yet connected."
+          }
+        ],
+        "canWalk": true,
+        "canAdvanceTraversal": false
+      },
+      "look": {
+        "yaw": -2.8734818705199663,
+        "pitch": 0.8552113334772214
+      },
+      "feedback": null,
+      "paused": false,
+      "checkpoint": {
+        "available": true,
+        "status": "unsaved"
+      }
+    },
+    "result": {
+      "kind": "u3-live-browser-checks-v1",
+      "mode": "action",
+      "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+      "passed": 2,
+      "failed": 1,
+      "checks": [
+        {
+          "name": "mounted real app and CSS target/layout preconditions",
+          "status": "passed"
+        },
+        {
+          "name": "available action uses latest moving offer, stable node and one activation",
+          "status": "failed",
+          "message": "The fixture moved out of action range; reload with a suitable vector."
+        },
+        {
+          "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+          "status": "passed"
+        }
+      ],
+      "measurements": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "targets": [
+          {
+            "label": "Story",
+            "width": 56,
+            "height": 52
+          },
+          {
+            "label": "Menu",
+            "width": 57.75,
+            "height": 52
+          },
+          {
+            "label": "Trace the script with your finger",
+            "width": 173,
+            "height": 58.375
+          },
+          {
+            "label": "Back into the mortal sewerThe passage beyond this map is not yet connected.",
+            "width": 173,
+            "height": 94.75
+          }
+        ]
+      },
+      "limitations": [
+        "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+        "No real visibility/background, device notch or physical-phone performance proof.",
+        "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+      ]
+    }
+  },
+  {
+    "fixtureLabel": "initial; accepted-command-prefix; 0 accepted prefix commands; run c4-final-a2",
+    "mode": "walk",
+    "vector": {
+      "x": 0,
+      "y": 1
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "before": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 0,
+        "storyRevision": 0,
+        "currentPlaceId": "place:Hellmouth",
+        "pose": {
+          "position": {
+            "x": 8,
+            "y": 10.08,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "story": {
+          "passageId": "Hellmouth",
+          "title": "Hellmouth",
+          "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+        },
+        "actions": [
+          {
+            "actionId": "Hellmouth:learn-inscription",
+            "label": "Trace the script with your finger",
+            "status": "blocked",
+            "reason": "Stand beneath the inward script to reach it."
+          },
+          {
+            "actionId": "Hellmouth:exit:1",
+            "label": "Back into the mortal sewer",
+            "status": "unsupported",
+            "reason": "The passage beyond this map is not yet connected."
+          }
+        ],
+        "canWalk": true,
+        "canAdvanceTraversal": false
+      },
+      "look": {
+        "yaw": 0,
+        "pitch": 0
+      },
+      "feedback": "Checkpoint continued.",
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "after": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 4,
+        "storyRevision": 0,
+        "currentPlaceId": "place:Hellmouth",
+        "pose": {
+          "position": {
+            "x": 7.960142022530329,
+            "y": 10.965149242226245,
+            "h": 3.9
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "idle",
+          "traversal": null
+        },
+        "story": {
+          "passageId": "Hellmouth",
+          "title": "Hellmouth",
+          "description": "The sewer does not end. It arrives. The brick throat you came down by widens, and loses its brick, and opens — all at once you understand it — into a mouth: a vault of fused bone for a jaw, dripstone for teeth, and pouring out of it the warm wet wind that is breath."
+        },
+        "actions": [
+          {
+            "actionId": "Hellmouth:learn-inscription",
+            "label": "Trace the script with your finger",
+            "status": "blocked",
+            "reason": "Stand beneath the inward script to reach it."
+          },
+          {
+            "actionId": "Hellmouth:exit:1",
+            "label": "Back into the mortal sewer",
+            "status": "unsupported",
+            "reason": "The passage beyond this map is not yet connected."
+          }
+        ],
+        "canWalk": true,
+        "canAdvanceTraversal": false
+      },
+      "look": {
+        "yaw": -0.10800000000000001,
+        "pitch": 0.024
+      },
+      "feedback": "Checkpoint saved.",
+      "paused": false,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "result": {
+      "kind": "u3-live-browser-checks-v1",
+      "mode": "walk",
+      "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+      "passed": 6,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "mounted real app and CSS target/layout preconditions",
+          "status": "passed"
+        },
+        {
+          "name": "simultaneous move/look; cancelling look leaves movement live; pointer-up stops",
+          "status": "passed"
+        },
+        {
+          "name": "cancelling movement leaves right look independent and body quiet",
+          "status": "passed"
+        },
+        {
+          "name": "lost-capture handler retires real movement",
+          "status": "passed"
+        },
+        {
+          "name": "Story pause, plain prose, focus and no revived two-pointer input",
+          "status": "passed"
+        },
+        {
+          "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+          "status": "passed"
+        }
+      ],
+      "measurements": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "targets": [
+          {
+            "label": "Story",
+            "width": 56,
+            "height": 52
+          },
+          {
+            "label": "Menu",
+            "width": 57.75,
+            "height": 52
+          },
+          {
+            "label": "Trace the script with your fingerStand beneath the inward script to reach it.",
+            "width": 173,
+            "height": 94.75
+          },
+          {
+            "label": "Back into the mortal sewerThe passage beyond this map is not yet connected.",
+            "width": 173,
+            "height": 94.75
+          }
+        ],
+        "story": {
+          "fontSize": "16px",
+          "closeHeight": 52
+        }
+      },
+      "limitations": [
+        "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+        "No real visibility/background, device notch or physical-phone performance proof.",
+        "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+      ]
+    }
+  },
+  {
+    "fixtureLabel": "first-down-mid-route; accepted-command-prefix; 100 accepted prefix commands; run c4-final-a2",
+    "mode": "traversal",
+    "vector": {
+      "x": 0,
+      "y": 1
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "before": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 100,
+        "storyRevision": 9,
+        "currentPlaceId": "place:TheThroat",
+        "pose": {
+          "position": {
+            "x": 6.675,
+            "y": 18.216148346389502,
+            "h": 3.8499999940395355
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.first",
+            "direction": 1,
+            "distanceM": 1.2,
+            "totalLengthM": 5.634471323736075
+          }
+        },
+        "story": {
+          "passageId": "TheThroat",
+          "title": "The Throat",
+          "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+        },
+        "actions": [],
+        "canWalk": false,
+        "canAdvanceTraversal": true
+      },
+      "look": {
+        "yaw": 0,
+        "pitch": -0.6912616869395732
+      },
+      "feedback": "Checkpoint continued.",
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "after": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 103,
+        "storyRevision": 9,
+        "currentPlaceId": "place:TheThroat",
+        "pose": {
+          "position": {
+            "x": 6.675,
+            "y": 18.6734934451056,
+            "h": 3.550000011920929
+          },
+          "floorId": "floor.hellmouth.flat",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.first",
+            "direction": 1,
+            "distanceM": 1.92,
+            "totalLengthM": 5.634471323736075
+          }
+        },
+        "story": {
+          "passageId": "TheThroat",
+          "title": "The Throat",
+          "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+        },
+        "actions": [],
+        "canWalk": false,
+        "canAdvanceTraversal": true
+      },
+      "look": {
+        "yaw": -0.036000000000000004,
+        "pitch": -0.6672616869395732
+      },
+      "feedback": "Checkpoint saved.",
+      "paused": false,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "result": {
+      "kind": "u3-live-browser-checks-v1",
+      "mode": "traversal",
+      "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+      "passed": 5,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "mounted real app and CSS target/layout preconditions",
+          "status": "passed"
+        },
+        {
+          "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+          "status": "passed"
+        },
+        {
+          "name": "lost-capture retires stair hold; held move uses the pending route",
+          "status": "passed"
+        },
+        {
+          "name": "Story pauses pending-route hold and resumes without advancing",
+          "status": "passed"
+        },
+        {
+          "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+          "status": "passed"
+        }
+      ],
+      "measurements": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "targets": [
+          {
+            "label": "Story",
+            "width": 56,
+            "height": 52
+          },
+          {
+            "label": "Menu",
+            "width": 57.75,
+            "height": 52
+          },
+          {
+            "label": "Hold to continue stairsRelease to pause · 21%",
+            "width": 173,
+            "height": 60.375
+          }
+        ],
+        "traversal": {
+          "direction": 1,
+          "beforeM": 1.2,
+          "afterM": 1.44
+        },
+        "story": {
+          "fontSize": "16px",
+          "closeHeight": 52
+        }
+      },
+      "limitations": [
+        "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+        "No real visibility/background, device notch or physical-phone performance proof.",
+        "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+      ]
+    }
+  },
+  {
+    "fixtureLabel": "return-down-mid-route; accepted-command-prefix; 116 accepted prefix commands; run c4-final-a2",
+    "mode": "traversal",
+    "vector": {
+      "x": 0,
+      "y": 1
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "before": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 116,
+        "storyRevision": 9,
+        "currentPlaceId": "place:TheThroat",
+        "pose": {
+          "position": {
+            "x": 9.325,
+            "y": 20.531327459529216,
+            "h": 2.5
+          },
+          "floorId": "floor.hellmouth.stair-turn",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.return",
+            "direction": 1,
+            "distanceM": 1.2,
+            "totalLengthM": 5.731947135562921
+          }
+        },
+        "story": {
+          "passageId": "TheThroat",
+          "title": "The Throat",
+          "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+        },
+        "actions": [],
+        "canWalk": false,
+        "canAdvanceTraversal": true
+      },
+      "look": {
+        "yaw": 3.141592653589793,
+        "pitch": -0.6773518744832867
+      },
+      "feedback": "Checkpoint continued.",
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "after": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 119,
+        "storyRevision": 9,
+        "currentPlaceId": "place:TheThroat",
+        "pose": {
+          "position": {
+            "x": 9.325,
+            "y": 19.98239274474829,
+            "h": 2.3046121243891893
+          },
+          "floorId": "floor.hellmouth.stair-turn",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.return",
+            "direction": 1,
+            "distanceM": 1.92,
+            "totalLengthM": 5.731947135562921
+          }
+        },
+        "story": {
+          "passageId": "TheThroat",
+          "title": "The Throat",
+          "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+        },
+        "actions": [],
+        "canWalk": false,
+        "canAdvanceTraversal": true
+      },
+      "look": {
+        "yaw": 3.105592653589793,
+        "pitch": -0.6533518744832867
+      },
+      "feedback": "Checkpoint saved.",
+      "paused": false,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "result": {
+      "kind": "u3-live-browser-checks-v1",
+      "mode": "traversal",
+      "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+      "passed": 5,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "mounted real app and CSS target/layout preconditions",
+          "status": "passed"
+        },
+        {
+          "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+          "status": "passed"
+        },
+        {
+          "name": "lost-capture retires stair hold; held move uses the pending route",
+          "status": "passed"
+        },
+        {
+          "name": "Story pauses pending-route hold and resumes without advancing",
+          "status": "passed"
+        },
+        {
+          "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+          "status": "passed"
+        }
+      ],
+      "measurements": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "targets": [
+          {
+            "label": "Story",
+            "width": 56,
+            "height": 52
+          },
+          {
+            "label": "Menu",
+            "width": 57.75,
+            "height": 52
+          },
+          {
+            "label": "Hold to continue stairsRelease to pause · 21%",
+            "width": 173,
+            "height": 60.375
+          }
+        ],
+        "traversal": {
+          "direction": 1,
+          "beforeM": 1.2,
+          "afterM": 1.44
+        },
+        "story": {
+          "fontSize": "16px",
+          "closeHeight": 52
+        }
+      },
+      "limitations": [
+        "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+        "No real visibility/background, device notch or physical-phone performance proof.",
+        "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+      ]
+    }
+  },
+  {
+    "fixtureLabel": "first-up-mid-route; accepted-command-prefix; 143 accepted prefix commands; run c4-final-a2",
+    "mode": "traversal",
+    "vector": {
+      "x": 0,
+      "y": 1
+    },
+    "viewport": {
+      "width": 390,
+      "height": 844
+    },
+    "before": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 143,
+        "storyRevision": 9,
+        "currentPlaceId": "place:TheThroat",
+        "pose": {
+          "position": {
+            "x": 6.675,
+            "y": 20.531327412263792,
+            "h": 2.799999952316284
+          },
+          "floorId": "floor.hellmouth.stair-turn",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.first",
+            "direction": -1,
+            "distanceM": 1.2,
+            "totalLengthM": 5.634471323756076
+          }
+        },
+        "story": {
+          "passageId": "TheThroat",
+          "title": "The Throat",
+          "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+        },
+        "actions": [],
+        "canWalk": false,
+        "canAdvanceTraversal": true
+      },
+      "look": {
+        "yaw": 3.141592653589793,
+        "pitch": -0.1426478701305184
+      },
+      "feedback": "Checkpoint continued.",
+      "paused": true,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "after": {
+      "view": {
+        "viewVersion": 1,
+        "schemaVersion": 1,
+        "context": {
+          "runId": "c4-final-a2",
+          "worldId": "world:43dfde6ee6fb06fb0a9fb6eabdc186c3fbb72c29a60b324fe7ce9f0631c0609e",
+          "mapId": "hellmouth-a2-layout-a-v1",
+          "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+          "bodyProfileId": "human-standing-175-v1"
+        },
+        "stateRevision": 146,
+        "storyRevision": 9,
+        "currentPlaceId": "place:TheThroat",
+        "pose": {
+          "position": {
+            "x": 6.675,
+            "y": 20.073982402170373,
+            "h": 3.100000023841858
+          },
+          "floorId": "floor.hellmouth.stair-turn",
+          "motion": "traversing",
+          "traversal": {
+            "routeId": "stair.first",
+            "direction": -1,
+            "distanceM": 1.92,
+            "totalLengthM": 5.634471323756076
+          }
+        },
+        "story": {
+          "passageId": "TheThroat",
+          "title": "The Throat",
+          "description": "The mouth narrows, at its back, into throat. The floor tilts; the bone underfoot goes soft and wet and unmistakably red, faintly moving, warm through your boots. A flight of stairs has been cut into the throat-stone, switchbacking down past the last of the teeth into firelight and smoke."
+        },
+        "actions": [],
+        "canWalk": false,
+        "canAdvanceTraversal": true
+      },
+      "look": {
+        "yaw": 3.105592653589793,
+        "pitch": -0.11864787013051842
+      },
+      "feedback": "Checkpoint saved.",
+      "paused": false,
+      "checkpoint": {
+        "available": true,
+        "status": "saved"
+      }
+    },
+    "result": {
+      "kind": "u3-live-browser-checks-v1",
+      "mode": "traversal",
+      "scope": "Actual mounted C5 DOM/read effects; untrusted synthetic events, no physical-touch/native-capture proof",
+      "passed": 5,
+      "failed": 0,
+      "checks": [
+        {
+          "name": "mounted real app and CSS target/layout preconditions",
+          "status": "passed"
+        },
+        {
+          "name": "pending route inspection is quiet; active-path hold progress cancels cleanly",
+          "status": "passed"
+        },
+        {
+          "name": "lost-capture retires stair hold; held move uses the pending route",
+          "status": "passed"
+        },
+        {
+          "name": "Story pauses pending-route hold and resumes without advancing",
+          "status": "passed"
+        },
+        {
+          "name": "cleanup preserves borrowed canvas/chrome and leaves input quiet",
+          "status": "passed"
+        }
+      ],
+      "measurements": {
+        "viewport": {
+          "width": 390,
+          "height": 844
+        },
+        "targets": [
+          {
+            "label": "Story",
+            "width": 56,
+            "height": 52
+          },
+          {
+            "label": "Menu",
+            "width": 57.75,
+            "height": 52
+          },
+          {
+            "label": "Hold to continue stairsRelease to pause · 21%",
+            "width": 173,
+            "height": 60.375
+          }
+        ],
+        "traversal": {
+          "direction": -1,
+          "beforeM": 1.2,
+          "afterM": 1.44
+        },
+        "story": {
+          "fontSize": "16px",
+          "closeHeight": 52
+        }
+      },
+      "limitations": [
+        "No trusted physical two-finger input, native pointer capture or hit-testing proof.",
+        "No real visibility/background, device notch or physical-phone performance proof.",
+        "The harness owns real-map fixtures, isolated checkpoints, reload and app disposal."
+      ]
+    }
+  }
+]
