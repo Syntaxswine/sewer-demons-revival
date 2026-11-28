@@ -1,0 +1,79 @@
+:: TheTrinketStall [carnival]
+/* Accessories (setup.MARKET_TRINKETS) + an appraiser (setup.appraise) that identifies one
+   unidentified pack item for coin. Cheap cursed bargains are masked the same as drops. */
+<<if setup.isSimple()>>
+<<nobr>>
+The table is covered in shiny things. Rings and chains and bright little bits, all of them
+catching the light and throwing it back pretty. You like them. You can tell you like them by the
+way your hand has come up on its own, reaching, before you told it to.
+
+The seller has a lot of rings on a lot of fingers and the idea of a smile, and it watches your
+face do the thing your face is doing, and the smile spreads. //Ohh,// it says, slow and warm, the
+way you would talk to a child stopped at a sweet-shop window. //You //like// the shiny ones.
+'Course you do. Pretty things for —// a little pause, kindly — //well. 'Course you do. Try one
+on.// It does not trouble, with you, to hide that some of the shiny things bite. There would be no
+point: you could not follow the warning, and a warning you cannot follow is only more noise.
+<</nobr>>
+
+On its stool beside the table the one-eyed appraiser watches this, and lets a long breath out
+through its eye, and does not say the thing it is plainly thinking — that there is no use selling
+the truth of a thing to a soul who could neither count the coin to buy it nor keep the answer
+once it was given.
+<<else>>
+<<nobr>>
+The trinket-monger's table glitters in the smoke-light like a tide-pool of small bright
+wrongness — rings and charms and chains and brooches and boots laid out on stained velvet,
+every piece catching the carnival glow and throwing it back a colour it has no business
+being. The monger has no face to speak of, only a great many rings on a great many fingers,
+and a smile somewhere in the idea of it. //Try them on,// it purrs. //You can always try
+them on. Taking them off again — well. That's a different stall.//
+<</nobr>>
+
+Lean in over the velvet and the glitter resolves into a hundred small histories: a ring worn
+thin to a thread, a charm with somebody's initial half-rubbed off, boots scuffed by feet that
+are not here to wear them now. Some of the pieces are plainly what they look like. Some are
+priced too sweetly to be, the bargain sitting on the velvet like bait — and there is no telling
+which from which by looking, which is, of course, the entire point of the table.
+
+That is what the one-eyed appraiser is for, set up beside the table on a stool of its own, ready
+to take a coin or six and tell you what a thing //truly// is — the only honest service in the
+Shambles, and the monger lets it stand right there at its elbow, smiling its idea of a smile,
+because a mark who learns the curse before buying is a mark who still, so very often, buys it
+anyway.
+<</if>>
+
+<div class="shop">
+<div class="shop-head">Charms & accessories</div>
+<<for _e range setup.MARKET_TRINKETS>>
+<<capture _e>>
+<<set _blbl to "Buy " + setup.itemDisplayName(_e.id) + " (" + _e.price + " coins)">>
+<div class="shop-row">
+<<if setup.has(_e.id)>><span class="shop-have"><<= setup.itemDisplayName(_e.id)>> — owned</span>
+<<elseif $coins gte _e.price>><<link _blbl>><<run setup.buy(_e.id, _e.price)>><<goto "TheTrinketStall">><</link>> <span class="es-brief">(<<= setup.itemBrief(_e.id)>>)</span>
+<<else>><span class="shop-cant"><<= setup.itemDisplayName(_e.id)>> — <<= _e.price>> coins</span> <span class="es-brief">(<<= setup.itemBrief(_e.id)>>)</span><</if>>
+</div>
+<</capture>>
+<</for>>
+</div>
+
+<<set _un to setup.unidentifiedItems()>>
+<<if _un.length>>
+<div class="shop">
+<div class="shop-head">The appraiser (<<= setup.APPRAISE_COST>> coins each)</div>
+<<for _id range _un>>
+<<capture _id>>
+<<set _albl to "Appraise " + setup.itemDisplayName(_id)>>
+<div class="shop-row">
+<<if $coins gte setup.APPRAISE_COST>><<link _albl>><<run setup.appraise(_id)>><<goto "TheTrinketStall">><</link>>
+<<else>><span class="shop-cant"><<= setup.itemDisplayName(_id)>> — needs <<= setup.APPRAISE_COST>> coins</span><</if>>
+</div>
+<</capture>>
+<</for>>
+</div>
+<</if>>
+
+<div class="shop-coins">You have <<= $coins>> coin<<if $coins neq 1>>s<</if>>.</div>
+<<link "Manage your gear">><<set $gearReturn to "TheTrinketStall">><<goto "Equipment">><</link>>
+<<link "Back to the market">><<goto "HellMarket">><</link>>
+
+

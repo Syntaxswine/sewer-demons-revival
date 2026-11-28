@@ -1,0 +1,56 @@
+:: TheSmithStall [carnival]
+/* Data-driven gear shop (DIRECTION-EQUIPMENT). Renders setup.MARKET_WEAPONS / MARKET_ARMOR.
+   Items show via itemDisplayName (cursed bargains read as a suspiciously cheap high tier — the
+   tell), brief via itemBrief ("?" until identified). setup.buy handles coin + pack; plain gear
+   auto-equips into an empty slot, anything with hidden props waits for the Equipment screen. */
+<<nobr>>
+The smith's stall is a furnace of orange light and ringing iron, hung wall to wall and
+post to post with edged and blunt things on hooks, so many of them that the heat off the
+forge sets the whole armoury swaying and clinking like a wind-chime made of weapons. The
+smith is a wide thing with too many arms, each working a different piece, and it does not
+look up. //Steel keeps its promises,// it says, to no one. //Most of what's down here
+doesn't. Buy accordingly.//
+<</nobr>>
+
+Up close the stock sorts itself: the honest iron, plain and fair-priced and dull with
+use — and, scattered among it, a few pieces too fine and too cheap, a sword that should
+cost a fortune marked at the price of a knife, gleaming where the others are grey. Coin
+only, at this stall; no soul-trades, no foolish bargains, the smith having no use for the
+other currency. Some of the stock is a great deal cheaper than it looks, and the smith
+does not explain why.
+
+It is the most workmanlike corner of the whole fair — no barker, no patter, no jingle,
+just the hammer falling and falling on iron — and that plainness is its own small mercy
+after the midway's roar, until you remember that a smith down here forges for a clientele,
+and the clientele is the carnival, and you are wondering, now, what the too-cheap blades
+were last used to do.
+
+<div class="shop">
+<div class="shop-head">Weapons</div>
+<<for _e range setup.MARKET_WEAPONS>>
+<<capture _e>>
+<<set _blbl to "Buy " + setup.itemDisplayName(_e.id) + " (" + _e.price + " coins)">>
+<div class="shop-row">
+<<if setup.has(_e.id)>><span class="shop-have"><<= setup.itemDisplayName(_e.id)>> — owned</span>
+<<elseif $coins gte _e.price>><<link _blbl>><<run setup.buy(_e.id, _e.price)>><<goto "TheSmithStall">><</link>> <span class="es-brief">(<<= setup.itemBrief(_e.id)>>)</span>
+<<else>><span class="shop-cant"><<= setup.itemDisplayName(_e.id)>> — <<= _e.price>> coins</span> <span class="es-brief">(<<= setup.itemBrief(_e.id)>>)</span><</if>>
+</div>
+<</capture>>
+<</for>>
+<div class="shop-head">Armour</div>
+<<for _e range setup.MARKET_ARMOR>>
+<<capture _e>>
+<<set _blbl to "Buy " + setup.itemDisplayName(_e.id) + " (" + _e.price + " coins)">>
+<div class="shop-row">
+<<if setup.has(_e.id)>><span class="shop-have"><<= setup.itemDisplayName(_e.id)>> — owned</span>
+<<elseif $coins gte _e.price>><<link _blbl>><<run setup.buy(_e.id, _e.price)>><<goto "TheSmithStall">><</link>> <span class="es-brief">(<<= setup.itemBrief(_e.id)>>)</span>
+<<else>><span class="shop-cant"><<= setup.itemDisplayName(_e.id)>> — <<= _e.price>> coins</span> <span class="es-brief">(<<= setup.itemBrief(_e.id)>>)</span><</if>>
+</div>
+<</capture>>
+<</for>>
+</div>
+
+<div class="shop-coins">You have <<= $coins>> coin<<if $coins neq 1>>s<</if>>.</div>
+<<link "Back to the market">><<goto "HellMarket">><</link>>
+
+
