@@ -2,7 +2,7 @@
 
 Artist authoring handoff against assignment `04f3bbbf496866688fe5ea44c4eeb5c192e7db42`.
 The [phone contract](../contracts/phone-playtest-v1.md) owns the runtime boundary.
-**Recipe and two fixed frame subsets reviewed. Down-pitched flight outlines and the primer are legible; counter and outward lower-stop framing need focused follow-up.** No renderer, camera/input
+**Reviewed phone views support a bounded prototype preview with finite neutral fill. Actual walking/look input now frames the counter/register and lower lip; full art/runtime completion remains separate.** No renderer, camera/input
 or playability acceptance follows from this document or the room illustrations.
 
 ## Load one accepted composition
@@ -176,8 +176,9 @@ the composed root/suppression/replacement were inspected, and the retained
 references. Repository check, all198 headless tests and document links pass.
 No native source asset or sidecar was changed. No helper/server is retained.
 The first C5 subset and the bounded C5.2 follow-up are reviewed below.
-Current 360px, paired-lighting, upward/turn and matched restore views remain
-open; current counter and lower-edge proposals still need actual captures.
+Paired lighting and 360px views are now covered in the phase-two review.
+Counter/register and near lower-edge views are covered by the final follow-up.
+Pen/bench, upward/turn and matched restore images remain further visual scope.
 
 
 ## First actual phone-frame review
@@ -253,15 +254,15 @@ all198 headless tests and the eight-hash/native-composition/document-link check
 passed for this document update. No helper/server is retained.
 
 
-## Second fixed frame review — C5.2
+## Second fixed frame review — C5.2 phase one
 
 The Architect supplied nine actual browser JPEGs in the fixed review packet
 `output/phone-review/c52-6a485a7f/`, source
 `6a485a7f3904c56c231a45b36063935e10439966`, production packet SHA-256
 `65b3d7c7442b2224fccee262e40dd2c94f012001158c13defea4d2239d7cb832`.
 All nine were visually inspected and independently matched to their supplied
-inventory hashes, byte lengths and 390x844 image dimensions. `frames.json`
-binds eight to common-decoded replay metadata; the ninth, Arrivals story, has
+inventory hashes, byte lengths and 390x844 image dimensions. `frames.json`, as first supplied,
+bound eight to common-decoded replay metadata; the ninth, Arrivals story, has
 the supplied actual keyboard-walk record. This review did not rebuild the
 90-file browser package or repeat the Coder's public-SDK motion proof.
 
@@ -278,8 +279,8 @@ The fixed [camera](https://github.com/Syntaxswine/sewer-demons-revival/blob/6a48
 and [renderer](https://github.com/Syntaxswine/sewer-demons-revival/blob/6a485a7f3904c56c231a45b36063935e10439966/apps/hellmouth-playtest/renderer.mjs)
 were read through that fixed Git object. The renderer adds three finite-range
 neutral fills without changing the original exposure/key/hemisphere values.
-There is no matched fill-off/fill-on frame pair in this packet. Current
-legibility can be assessed; a measured or causal lighting improvement cannot.
+The phase-one packet had no matched fill-off/fill-on pair. The phase-two
+pairs below extend the lighting assessment without changing these input images.
 
 All following hashes refer to the original supplied JPEG bytes:
 
@@ -394,9 +395,8 @@ eye, FOV and missing destination. Add no wall or support.
 
 Current downward flight outlines, retained skinned surfaces, raised primer and
 the source paragraph are readable at this 390px viewport. Counter/pen and the
-near lower-edge framing still need the proposed actual follow-ups. There is
-no final lighting approval: a matched same-pose fill-off/on pair, current 360px
-frames and relevant upper/rear views remain absent. Upward travel and turn
+near lower-edge framing still need the proposed actual follow-ups. At this phase-one checkpoint a matched same-pose fill-off/on pair and
+current 360px frames were absent; phase two below supplies them. Upward travel and turn
 views, primer before/after learning, and a matched mid-route save/restore/
 continuation picture pair remain open for visual review. The Coder's reported
 four-direction synthetic passes and moving-action range work are separate
@@ -407,3 +407,152 @@ body, renderer, camera and UI are unchanged. Source checks, all 198 branch
 tests, eight native hashes, composition identities and local document links
 passed for this handoff. Original JPEGs and metadata remain in the supplied
 review output; no copied game image or helper/server is retained by this update.
+
+
+## C5.2 phase two — paired light and 360px review
+
+The same source/production identity now has nine additional 360x800 JPEGs:
+two matched original/fill pairs, primer before/after learning, the counter
+entry, lower landing and production-restored Arrivals story. All were visually
+inspected, measured and hashed; the earlier nine 390px originals remain
+byte-identical. The supplied image inventory still lists those original nine;
+the added image identities are recorded here. The phase-two review checks 15 relevant records, with seven 360px poses
+in addition to the first eight. The preserved input was extended to 18 total
+records as the final follow-up arrived; those three later views are reviewed below.
+The two extra event/persistence pictures have their separate supplied records.
+
+| Added capture, all 360x800 | SHA-256 |
+| --- | --- |
+| top-landing-original-360.jpg | `5a95483fbddf1ad846c6a43fc952aa3cdd8136064cb13a2f5e3a113f4e21d60e` |
+| top-landing-fill-360.jpg | `0c36d6bd3cb47cda614215183b4c5c865e0ac3a7ccaac4f41baafbddc9ba5d79` |
+| first-mid-original-360.jpg | `999faa61885e82e8f702c89f662093a2eed66d90cc5c4282b44403900535e93e` |
+| first-mid-fill-360.jpg | `134daebd0bcbc116321961491ebdbd42f1ff2ddc9c29cf5ecb85069e04d532bc` |
+| primer-eligible-360.jpg | `012545600198221197e60f4d1889ebac2d72e2423ba259435c55fce1be0b7f4e` |
+| primer-learned-360.jpg | `ab29c479e03c1f87f83678b46c2a7718c31deee5776af42af4a19c738083cf3f` |
+| arrivals-first-entry-360.jpg | `d93fa83810a0b7368aa78c04be27a4c680149c0e9edd6e7e0e4946617c493644` |
+| lower-landing-360.jpg | `2c481231d95d6c4e974c27baee6e01609989f67d8021855401605c57aa1d9d07` |
+| production-restored-arrivals-story-360.jpg | `96a9ebba0b10805196bdf4a58abdbcbdc27eb6077b4ae3d1ebcc41d66fa73390` |
+
+**Paired-lighting verdict: prefer the finite neutral fill for this bounded
+preview.** Both pairs keep the exact body pose, route, context, binding,
+camera look/projection, drawable and resource set. In the first-mid pair the
+request-completion list order differs; sorting those URI lists for comparison
+leaves only rearFill/rearLights different. Exposure, key and hemisphere values
+remain equal. Original JSON/JPEG bytes are preserved; this comparison does not
+rewrite their identities.
+
+At both top and first-flight views, fill lifts the already-present hanging/
+side surfaces and the floor's value while retaining the painterly red/ivory
+variation. The staircase outline stays readable at 360px as at 390px. It does
+not create a visible surface in the dark empty region. In the same decoded
+image rectangles, mean absolute RGB-code difference in the floor was about
+8.72(top) and 10.87(first-mid), while a clear background rectangle was 0 in
+both. These JPEG-code observations support the modest change seen by eye;
+they are not calibrated light/contrast or phone-display measurements.
+Individual tread noses are still less distinct than the outside silhouette.
+Do not increase global exposure, flatten the paint, change FOV/scale or add
+geometry to brighten the void.
+
+The 360px primer pair shows the same raised band, dark marks and camera framing.
+The first image offers Trace the script; the later image disables it with
+You already know the Word. The supplied stationary activation record changes
+r70 to 71 with unchanged pose/look/context. That is now useful visual feedback
+for the once-only action while keeping the physical marks unchanged. It does
+not resolve the separately retained moving-fixture test issue or certify
+alpha behaviour during motion.
+
+The 360px counter preset repeats the 390px end-on wall/counter-end/ledger-sliver
+composition. Use the actual-walk/turn proposals above for a useful front view;
+there is no prop or scale correction. The 360px lower-landing picture likewise
+keeps its unsupported outward view dark. The separate actual outward-W record
+at safe-stop r125 preserves pose/revision and reports the unconnected passage,
+which supplies the refusal feedback missing from the earlier static subset.
+It does not replace the proposed steep-down picture of the near physical lip.
+
+The production-restored Arrivals story at 360px has its complete heading,
+original paragraph and Back to walking button readable without clipping or
+the QA overlay. The supplied before/reload accessibility records name the
+Arrivals and show saved/continued story feedback after the cold reload/load.
+This is visible persistence/presentation evidence, not an exact whole-save
+inspector or a new native persistence proof by Artist.
+
+The separate manual mid-route record preserves r100, look and the pending
+route exactly across QA-memory save/load. The Coder's four actual completed
+flight records and synthetic checks are runtime evidence, not newly observed
+upward/turn frames. A matched screenshot pair for restore/continuation and
+upward/turn views remain useful visual follow-ups. Physical multitouch, device
+FPS and full campaign behaviour are outside this review.
+
+Artist disposition: the current filled lighting/material presentation is not
+an art blocker to the bounded preview. Retain it with the authored geometry,
+body, eye and camera profile fixed. Counter/pen and the near lower-edge view
+remain explicitly unaccepted framing items; use the existing-space proposals
+instead of moving assets. Overall preview/runtime acceptance remains with
+Architect, including the pending moving-action DOM rerun. This update changes
+the same art document only, with no geometry, camera, renderer, UI or source
+asset edits. The phase-two findings are extended by the final follow-up below.
+No retained helper or server.
+
+
+## C5.2 final framing follow-up
+
+The final four 390x844 JPEGs use corrected test source
+`83890135984b5a21cd0fdda186453f130e7691d2`. The per-frame metadata retains the
+same production packet SHA-256 above; native assets, camera and renderer also
+match 6a485a7f byte-for-byte through ten fixed Git-object comparisons. The
+corrected QA packet is
+`047cdcc89ab535c55f6dc3dae50b65c49f212bd8259d5df1bbd4f0f9b9b6c399`.
+`frames.json` now binds 18 poses; this C5.2 review has inspected 22 JPEGs in total.
+The original 18 remain byte-identical. The added identities are:
+
+| Added capture, all 390x844 | SHA-256 |
+| --- | --- |
+| counter-native-walk-look-390.jpg | `f0519570cc3103ec6a14e968cabcfc59efa600f9a80be7175359847802446c94` |
+| counter-native-down-look-390.jpg | `fa0d284793d9493e94a51ad7a71ef90101dbba746263b3a91904f9a007b54106` |
+| lower-stop-native-down-look-390.jpg | `16fbeae7f1f7ab2dbe6cf3f8c46f12e7feac9df9942b0a8fc84a5d5a31612a24` |
+| story-clear-qa-launcher-390.jpg | `cc930c0bb9a334980103bfa1982a661ddb1af858bd6becbb21a4d52756e059ed` |
+
+The actual keyboard approach from accepted Arrivals r14 used D 210ms then
+W 1400ms. It ended at r31, query (16.46,13.52,3.90),
+art (8.46,5.52,-0.10), with idle flat-floor footing. The two counter pictures
+share those feet and yaw 178.350deg; native look changed pitch from -2.636deg
+to -8.824deg. In the closer downward view the ledger/register is centred,
+raised above the ledge and recognisable as a marked painterly surface. It is
+now a useful counter detail rather than the earlier end sliver. The shallow
+accepted book prototype is not a page-turn animation or a new Beadle rig.
+The QA launcher partly overlaps its left area; the central surface remains
+visible. No prop, actor scale, camera eye/FOV or source asset was moved for
+this framing. Counter/register framing is accepted for the bounded prototype;
+the pen's open side and benches have not gained a new view by this turn.
+
+The lower-stop follow-up keeps the SAME r125 pose,
+query (9.325,16.80001,1.30), art (1.325,8.80001,-2.70), yaw 180deg.
+The actual look pitch is -69.958deg. The red landing lip now crosses the image
+near y522: left of the action cards it clearly separates the skinned support
+from black unsupported space. This agrees with the source-mesh framing
+prediction and resolves the near-edge visual question. It does not move the
+safe body centre, identify the conservative support inset as a physical wall,
+or supply a destination beyond y8.50. No native correction is requested for this view.
+
+The 390px clear-story capture shows the complete Throat heading, original
+paragraph and Back to walking button, with the test launcher hidden. Together
+with the restored production Arrivals story at 360px, this resolves the earlier
+QA-overlay title obstruction in the supplied views. UI/input acceptance remains
+with its owner.
+
+The supplied final browser record reports corrected moving-action 3/3 at both
+360 and 390px; the known invalid fixture is retained separately. These are
+Coder-owned actual-browser results, not a new motion rerun by Artist. A JPEG
+cannot certify physical multitouch, device FPS, all native-body behaviour,
+full art completion or the remaining campaign.
+
+**Final bounded Artist verdict:** use the finite neutral fill and current
+authored composition for the prototype preview. The reviewed downward flights,
+primer, counter/register, lower lip and source story sheets are legible at
+their supplied supported poses. No native geometry, scale, body, camera or
+skin revision is requested. Pen/bench coverage, upward/turn and matched
+restore/continuation images remain further visual review, rather than claims
+made from these frames. Overall preview release and runtime gates stay with
+Architect. This handoff changes only the art document. Required branch tests and
+native/hash/scene/link checks passed; no retained helper
+or server.
