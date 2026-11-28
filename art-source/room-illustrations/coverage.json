@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 110,
-    "queuedPlaces": 77,
+    "selectedIllustrations": 114,
+    "queuedPlaces": 73,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -8928,17 +8928,57 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "98011d36e104d0ac95f55b42ebd6dbf45bab3fb7e9f1747f1cb8646681cfa0ee",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheMenagerie.twee"
       },
       "originalDescription": "The menagerie is the carnival's zoo: a long aisle of cages under a sagging canopy, the captured and the bred and the merely enormous pacing their bars, two-headed things and boneless things and things that are only a wet shifting in the straw — paced lively for the crowd by barkers who jab them through the bars with poles when their misery threatens to bore. The smell is the one thing here the barkers can't paint over: cage-stink, dung and fear and old straw.\n\nWalk the aisle and the inmates track you, every captive head turning to follow the one visitor who is not, yet, on the wrong side of a bar — and partway down the row you see why the others have gone tense. One cage stands open. Its bar is sprung, its straw scattered out across the aisle, its door swinging on a slow creak, and whatever was in it is no longer in it.\n\nIt is loose among the cages: a rat-man, one of the upright kind from the deep belly, hauled up here to be an exhibit and plainly unimpressed by the career change. It is between you and the way you came, and it has stopped its pacing, and it has fixed on you — the nearest soft thing in the whole menagerie that isn't behind bars.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "protected-cage-aisle",
+        "physicalLocationId": "TheMenagerie",
+        "reason": "Sagging-canopy cage row, sprung/open exhibit cage, straw spill and loose upright rat-man blocking the return remain one initial encounter assembly. Cleared is the same aisle; onward Carousel is source-gated and not granted by the picture."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheMenagerie-v1.png",
+          "sha256": "51f22f5ad3fe38ef2ea996854edf09a4ceb4e7bf5b9b864ec47db6fcc9571f72",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheMenagerie-v1.jpg",
+          "thumbnailSha256": "9c1b8e4b4b709e15201820c96914cff2173e32778215949f5fedec2c43d0f82f",
+          "recordPath": "art-source/room-illustrations/L6/TheMenagerie/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheMenagerie/v1.prompt.txt",
+          "promptSha256": "afb68c66db6f8da8be96730825e379e1c9f41a9b6f146b8e5cd27aa93adffe59",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "One upright rat-man stands loose between viewer and the return/game lights in a long cage row.",
+              "Crooked sprung open cage and straw spilled into the aisle explain its escape.",
+              "Sagging canopy, poles, a two-headed captive reading and boneless/wet background forms keep the menagerie distinct from ordinary games."
+            ],
+            "findings": [
+              "Initial uncleared encounter; rat-man alive and standing, no downed/dragged outcome or cleared carousel route.",
+              "Specific anatomy and background captive forms are illustrative, with the wet shifting form less distinct behind bars."
+            ],
+            "incidentalInterpretation": [
+              "Rat-man body/clothes, captive species/count, cage plan/hardware, barkers and exact entry alignment."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "protected-cage-aisle",
+          "physicalLocationId": "TheMenagerie",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheButchersStall",
@@ -8958,17 +8998,96 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "87940061f58f298b446aa38cedc894d8d6ffc41c023c6caccde7229d6517f63b",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheButchersStall.twee"
       },
       "originalDescription": "The butcher's stall does the briskest trade on the midway, and you smell it before you reach it — not rot, but the clean cold copper of a good butcher's, blood and sawdust and chilled meat — a long counter of cuts under hanging lamps, a queue of cheerful customers, and behind it the butcher itself: a wide red cheerful thing in a clean apron, working the crowd in the singsong of butchers everywhere. Lovely bit of cheek, it calls, lovely bit of heart, who's for a nice piece of somebody.\n\nCome up to the glass and the cuts are laid out the honest way, the named way, the way a real butcher names a real animal — cheek and heart and shin and shoulder, labelled in a neat chalked hand, the marbling good, the colour right. It is only on the second look, the look you take a beat too long, that the names settle in properly and you understand that they are the names you have, that the animal being named, cut and chalked and wrapped, is the one you see in mirrors.\n\nThe crowd buys happily. The butcher wraps each cut in paper with a wink and a word of cooking advice, low and slow, mind, or you'll toughen it. And it is the most ordinary stall in the whole Shambles — no glamour, no barker's lie, no rigged wheel, just an honest tradesman doing honest trade — which is to say it is the worst.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "midway-butcher-stall",
+        "physicalLocationId": "TheButchersStall",
+        "reason": "Long glass meat counter and named cuts with one red cheerful butcher/queue, connected Midway-to-Confectioner. Generic background booths are not a fixed Confectioner shop."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 2,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheButchersStall-v1.png",
+          "sha256": "42daf7acaac6f6b9f437f8e2f880bc080ed441ecadfa2a70dbcbbd315da7ea0c",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheButchersStall-v1.jpg",
+          "thumbnailSha256": "94ec74bd216dd0191cee7976fba60d4659d58393d594293ed62b64c4d62215f9",
+          "recordPath": "art-source/room-illustrations/L6/TheButchersStall/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheButchersStall/v1.prompt.txt",
+          "promptSha256": "51dfe5cbdb058d8287d5093b7181b39810346ab3021da75bc6ab71ffcfb419d6",
+          "qa": {
+            "status": "revision-required",
+            "strengths": [
+              "Broad red cheerful butcher in a clean apron wraps paper at a long chilled glass display.",
+              "CHEEK,HEART,SHIN,SHOULDER labels are correct; cheerful adults queue.",
+              "Cold display light and ordinary trade contrast with warm carnival surrounds."
+            ],
+            "findings": [
+              "Unwanted readable Confectioner sign in the background attributes a fixed shopfront to the later cart scene; remove this sign before selecting.",
+              "Exact meat forms imply the named-body revelation without certifying physical origin, supply or gameplay effects."
+            ],
+            "incidentalInterpretation": [
+              "Red butcher anatomy, meat forms/counts, ice/lighting technology, scale, customers and counter dimensions."
+            ]
+          },
+          "reviewStatus": "not-submitted",
+          "reviewEvidence": null,
+          "kind": "midway-butcher-stall",
+          "physicalLocationId": "TheButchersStall",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        },
+        {
+          "version": 2,
+          "path": "assets/illustrations/rooms/L6/TheButchersStall-v2.png",
+          "sha256": "d951a3ec0c089c6223b0958954ec734c5999de6927b254e6ea5898a0b09dce08",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheButchersStall-v2.jpg",
+          "thumbnailSha256": "219eaeb66769f91cde5f704e52a216749636b3aa037bdd25b3076b1bd34cdea2",
+          "recordPath": "art-source/room-illustrations/L6/TheButchersStall/v2.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheButchersStall/v2.prompt.txt",
+          "promptSha256": "a971bd389fc2438352143a5ce3456c9d2b3e283bbb848c9a7ab79e9032979176",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "One broad red cheerful butcher in clean apron, paper wrapping, long chilled glass counter and cheerful adult queue.",
+              "All four foreground chalk names remain correct: CHEEK,HEART,SHIN,SHOULDER.",
+              "The unintended background Confectioner attribution is removed; that board is now unmarked, leaving the separate cart scene distinct."
+            ],
+            "findings": [
+              "The cuts carry the source's named-body implication without a visible victim or new provenance claim.",
+              "Exact red anatomy, refrigeration/lighting, meat stock/counts and incidental booths are not adopted cast, item supply or native geometry."
+            ],
+            "incidentalInterpretation": [
+              "Butcher's horns/ears/red skin, cuts, ice display, scales, cold lamps, customers, apron/work gesture and dimensions."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "midway-butcher-stall",
+          "physicalLocationId": "TheButchersStall",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheButchersStall-v1.png",
+              "sha256": "42daf7acaac6f6b9f437f8e2f880bc080ed441ecadfa2a70dbcbbd315da7ea0c"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheConfectioner",
@@ -8988,17 +9107,58 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "3c10569e9880e977a61bfaf3a2f0e9eb049ae573ce43f199dfba9d956d0280f0",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheConfectioner.twee"
       },
       "originalDescription": "A confectioner's cart stands in the alley-mouth, all spun sugar and bright paper twists and a little brass bell, the cheeriest small thing you have seen since the teeth — and therefore the one you are most afraid of, because you cannot place a single thing it sells. The sweets are heaped in colours that don't occur, pulled and folded and dusted, glistening under a striped awning, and the smell coming off the cart is sweet enough to ache.\n\nCloser, the trade reveals itself: the cart's whole custom is the children that are not children, who throng it sticky-handed and delighted, coins clutched in fists, faces upturned, and the confectioner serving them tirelessly, twist after twist, with the bottomless patience of someone who has all the time there is. None of the grown things buy here. Only the small ones. Only the ones easiest to please.\n\nTry a little something, the confectioner says, catching you looking, and holds out a twist of something that smells of nothing you have ever smelled and everything you have ever wanted. First one's always free. A pause, a paper-dry little smile. That's how we get you. It laughs, to show it's a joke. It is not entirely a joke.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "protected-alley-cart",
+        "physicalLocationId": "TheConfectioner",
+        "reason": "One small wheeled sweet cart with attached striped awning/bell at the mouth toward TheBackAlleys, with little not-children customers. Distinct from TheTill; no fixed shop or new room beyond the cart is invented."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheConfectioner-v1.png",
+          "sha256": "7a41c1d2933f46074df244472701d26dce7fb8b196abe4c672a3769e05c3e449",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheConfectioner-v1.jpg",
+          "thumbnailSha256": "b6ae724706c4d83844ebb8e1b432ecf6eac5b6d62e1a364017a46251d4ddbad1",
+          "recordPath": "art-source/room-illustrations/L6/TheConfectioner/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheConfectioner/v1.prompt.txt",
+          "promptSha256": "04a0dacf1e5245bfb2c01273b43e1f216aa805a8274e759de76827f48478c5f3",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Small wheeled cart and handles at an alley mouth, striped attached awning and little brass bell.",
+              "Bright pulled/dusted/spun sweets and paper twists attract only small delighted not-children with coins.",
+              "One patient wiry vendor holds a bright twist aloft, unconsumed; the alley remains distinct from a fixed shop."
+            ],
+            "findings": [
+              "Specific small creatures and wiry confectioner are incidental appearances, not fixed cast or ages.",
+              "The offer is held above the small customers; a specific viewer-directed eye/hand target is not certified and no acceptance/effect is pictured.",
+              "The cart is distinct from the unattended Till spinner; actual source/catalogue targets TheBackAlleys agree."
+            ],
+            "incidentalInterpretation": [
+              "Creature designs/counts, candy forms, cart hardware and wheel placement, alley layout, sample gesture."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "protected-alley-cart",
+          "physicalLocationId": "TheConfectioner",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheCarousel",
@@ -9018,17 +9178,57 @@
         "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
         "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
         "passageSha256": "58b1882912149680e7f60f7e66b1042938a8087d5b1ca87563bf45814c0b52f6",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheCarousel.twee"
       },
       "originalDescription": "A carousel turns slow at the heart of the games, and its mounts are not horses — they are the menagerie's overstock, the grown and the bred and the broken-to-saddle, fixed to their poles and going round and round to the calliope's slightly-wrong waltz, and the children that are not children ride them shrieking with a joy that is, unbearably, real. It is beautiful, in the carnival's way. The mounts' eyes follow you as they pass, round and round, patient, and one of them — a long pale thing with too many knees — is, you're fairly sure, watching for whether you'll get on.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "living-carousel-attraction",
+        "physicalLocationId": "TheCarousel",
+        "reason": "One living-mount carousel, pole/saddle attachments, watchful pale many-kneed unridden mount, small riders and stooped brake operator. Menagerie/fortune-teller relations retained; no separated cast room, transformed player or native ride is adopted."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L6/TheCarousel-v1.png",
+          "sha256": "3c422a55949d007c4d02d424f7414ee1dbfd868070e946262be6eeb489603867",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L6-TheCarousel-v1.jpg",
+          "thumbnailSha256": "295dc8cea42db9428172834c3b55b63385d9f46d4f1a627bfc4d33124c20cb85",
+          "recordPath": "art-source/room-illustrations/L6/TheCarousel/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L6/TheCarousel/v1.prompt.txt",
+          "promptSha256": "4e1f9d284b4524bf70cf12c859f79147f02a376da3c0f550df4be62e2200199c",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "One circular carousel carries living non-horse beasts fixed by pole/saddle harnesses.",
+              "Long pale many-kneed watchful mount remains unridden in foreground; happy small not-children ride other creatures.",
+              "One stooped proud operator works the side brake; pipe bank suggests calliope."
+            ],
+            "findings": [
+              "Initial viewing before viewer rides, no leg corruption, player mount conversion, completed ride or learned operator bargain.",
+              "Creature/rider count and anatomy are not an approved source cast or mechanically simulated ride."
+            ],
+            "incidentalInterpretation": [
+              "Mounts, small riders, operator appearance, hardware, canopy dimensions, exact knees/pole plan and lamps."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "living-carousel-attraction",
+          "physicalLocationId": "TheCarousel",
+          "references": [
+            {
+              "path": "assets/illustrations/rooms/L6/TheMidway-v1.png",
+              "sha256": "865d88a4f96fbbbc5e35d3c86c4d44216f6442dde36a20c5510f4e1310669db9"
+            }
+          ]
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheFortuneTeller",
@@ -12882,7 +13082,7 @@
         "bodyDigest": "5dee53f3eddb74db0ea6b3976386c6459f249dd3310dac5b3622a0d5e87ff479"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheMenagerieCleared",
@@ -12894,7 +13094,8 @@
         "bodyDigest": "cc9cbf3c17dd5ce93b1468c19b4841a72b0d9fbb9a16a3571296aca6d6a03282"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Post-fight state folds back into the same menagerie cage aisle and continues toward Carousel/Games. Initial picture retains a living standing loose rat-man, no downed/heel-dragged exhibit or achieved fight/cleared-route effect. No separate physical zoo is invented."
     },
     {
       "passageId": "TheButchersStall",
@@ -12906,7 +13107,7 @@
         "bodyDigest": "0d2d720a73b571e5347ac41d6707cebd5918f1061540329cc7f26e79690757cf"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect"
     },
     {
       "passageId": "TheConfectioner",
@@ -12918,7 +13119,8 @@
         "bodyDigest": "f45fc4fce2982d5fc33631176e43d77eb09a4f598d9c566cb998877a856fbb6d"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Cart/customers and an unconsumed bright twist are illustrated. The offer above the small buyers does not certify a viewer-specific eye/hand target or sample acceptance. Original free-sample healing/corruption stays source text. TheBackAlleys target is exact and agrees with source/catalogue; no alias or co-location with TheTill is invented."
     },
     {
       "passageId": "TheCarousel",
@@ -12930,7 +13132,8 @@
         "bodyDigest": "dfb05ede0ad3f5286b3cc2d0d889781690f3c771aaa85c72c470a8032294c78b"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial viewing with the long pale saddle empty. Source ride and operator-knowledge branches stay in the same attraction; no acquired sway, corruption, player-as-mount, demonstrated rotation or safe route follows from the picture."
     },
     {
       "passageId": "TheFortuneTeller",

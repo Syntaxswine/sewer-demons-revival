@@ -1,0 +1,37 @@
+:: TheCarousel [carnival]
+A carousel turns slow at the heart of the games, and its mounts are not horses — they
+are the menagerie's overstock, the grown and the bred and the broken-to-saddle, fixed to
+their poles and going round and round to the calliope's slightly-wrong waltz, and the
+children that are not children ride them shrieking with a joy that is, unbearably, real.
+It is beautiful, in the carnival's way. The mounts' eyes follow you as they pass, round
+and round, patient, and one of them — a long pale thing with too many knees — is, you're
+fairly sure, watching for whether you'll get on.
+
+<<linkreplace "Get on. Ride it round, just the once.">>
+<<corrupt "legL" "pig" 5>>
+You climb onto the long pale mount with too many knees and it carries you round to the wrong waltz,
+and it is wonderful, it is genuinely wonderful, the lights wheeling and the not-children shrieking
+joy — and when you climb down your legs have learned the going-round of it, the patient saddle-broke
+sway, and a little of the mount has climbed up into you, to take your place when you tire of standing.
+<</linkreplace>>
+
+<<if not $wranglerKnown>>
+A stooped operator works the carousel's brake, catches your eye, and is glad of someone to talk shop
+to — proud of the ride, chatty, and entirely willing to explain how a thing becomes a mount.
+<<linkreplace "Ask the operator where the mounts come from">><<nobr>><<set $wranglerKnown to true>>
+//These? Menagerie overstock, every one. You break 'em to the saddle slow — a turn at a time, round and
+round, till the going-round's all they know and they stop fighting the pole.// It pats the long pale
+mount as it passes. //Funny thing: the line between a rider and a mount is just //how many turns you
+take.// Ride enough and your legs learn the waltz, and one morning you don't get off — you get //fixed
+on,// and the next fresh face is riding //you.// No cruelty in it. Just turns.// It winks. //You've a
+sway starting already, if you don't mind me saying.//
+<</nobr>><</linkreplace>>
+<<else>>
+The operator gives you a nod and a //back for another turn?// — and notes, not unkindly, the sway you
+carry now, the carousel's wrong waltz already settling into the way you stand.
+<</if>>
+
+<<link "On, to a fortune-teller's tent">><<goto "TheFortuneTeller">><</link>>
+<<link "Back to the menagerie">><<goto "TheMenagerie">><</link>>
+
+

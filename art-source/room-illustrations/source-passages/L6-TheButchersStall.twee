@@ -1,0 +1,34 @@
+:: TheButchersStall [carnival]
+The butcher's stall does the briskest trade on the midway, and you smell it before you
+reach it — not rot, but the clean cold copper of a good butcher's, blood and sawdust and
+chilled meat — a long counter of cuts under hanging lamps, a queue of cheerful customers,
+and behind it the butcher itself: a wide red cheerful thing in a clean apron, working the
+crowd in the singsong of butchers everywhere. //Lovely bit of cheek,// it calls, //lovely
+bit of heart, who's for a nice piece of somebody.//
+
+Come up to the glass and the cuts are laid out the honest way, the named way, the way a
+real butcher names a real animal — cheek and heart and shin and shoulder, labelled in a
+neat chalked hand, the marbling good, the colour right. It is only on the second look, the
+look you take a beat too long, that the names settle in properly and you understand that
+they are the names //you// have, that the animal being named, cut and chalked and wrapped,
+is the one you see in mirrors.
+
+The crowd buys happily. The butcher wraps each cut in paper with a wink and a word of
+cooking advice, *low and slow, mind, or you'll toughen it.* And it is the most ordinary
+stall in the whole Shambles — no glamour, no barker's lie, no rigged wheel, just an honest
+tradesman doing honest trade — which is to say it is the worst.
+
+<<if $coins gte 2>>
+<<linkreplace "Buy a nice piece of somebody, and eat it (2 coins)">>
+<<set $coins to $coins - 2>><<set _h to random(3, 6)>><<set $hp to Math.min($maxhp, $hp + _h)>><<set _amt to random(5, 9)>><<corrupt "torso" "pig" _amt>>
+The butcher wraps it warm and you eat it there at the counter, because you are starving and it is —
+God help you — //good//, rich and familiar and exactly the thing, and it settles the shaking and
+fills the hollow in you (<<= _h>> vigor) and leaves behind, under that, what the carnival feeds
+everyone: a little more of the pig, rubbed in from the inside, glad to be eaten home.
+<</linkreplace>>
+<<else>>//(A nice piece of somebody runs 2 coins. You're short.)//<</if>>
+
+<<link "Past, toward a confectioner">><<goto "TheConfectioner">><</link>>
+<<link "Back to the midway">><<goto "TheMidway">><</link>>
+
+
