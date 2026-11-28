@@ -1,0 +1,26 @@
+:: TheVentCache [hell]
+<<nobr>>
+The niche is a pocket of cold air in all that heat, a still little hollow the cross-draught of
+the two vents has somehow walled off from itself, quiet after the shimmer and scour of the cut.
+
+The offerings are still in it. Sulphur has grown a yellow rind over everything, fusing the heap
+into one lumpen golden mass, but the shapes underneath are clear enough — the round of a coin,
+the curve of something that was a cup, the small hard outlines of things carried down and set
+here and never thought of again. Nobody living has come to claim them in a long time. The rind
+is unbroken, and the cold air smells of nothing but old metal and the faint sweet poison of the
+crust itself.
+<</nobr>>
+
+<<if not $ventCacheLooted>>
+<<set $ventCacheLooted to true>>
+<<set _g to setup.gainCoins(random(14, 22))>>
+You crack the rind and take <<= _g>> coin<<if _g neq 1>>s<</if>> from the hoard.
+<<else>>
+The niche is bare now, just yellow rind and cold air.
+<</if>>
+
+<<link "Back to the field of vents">><<goto "TheVentField">><</link>>
+
+
+/* ---------- LAYER-9 BAD ENDS ---------- */
+
