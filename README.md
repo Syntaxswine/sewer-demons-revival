@@ -100,6 +100,9 @@ The [current-location UI and complete host bridge](docs/reviews/2026-11-27-u2-co
 are accepted at `sewer-demons-revival/location-view`, including signed traversal,
 walking guards and mid-route reload/resume. The first headless workflow is
 complete. A renderer/input workflow follows these gates.
+The next assigned milestone is the [portrait phone playtest](docs/contracts/phone-playtest-v1.md):
+first-person rendering, touch movement/look and deliberate wall sliding. Browser
+and phone-workflow acceptance are pending implementation.
 
 The cumulative [room illustration gallery](docs/art/room-illustrations/index.html)
 contains seventy-nine selected ImageGen views across L1, L2, L3, L4 and L5. Each picture has its
