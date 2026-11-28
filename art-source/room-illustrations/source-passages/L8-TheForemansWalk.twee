@@ -1,0 +1,61 @@
+:: TheForemansWalk [hell]
+A catwalk runs out from the foreman's office over the whole floor — the management's view
+of the process, from which the killing-floor resolves into what it really is: not chaos,
+not cruelty, but *order*, a clean and rational system for the conversion of the damned into
+the goods that make hell comfortable, no malice in it anywhere, only efficiency, only the
+quiet pride of a thing well-organised.
+
+From up here you can see all of it at once, and that is what does the damage. The chains
+draw themselves into a single legible circuit; the vats line up in their ranks; the line
+runs true from the head where the whole arrives to the tail where the product leaves, and
+between them every Gorger stands at the one station that is its whole existence, and the
+work flows between them without a wasted motion or a raised voice. It looks, from the rail,
+like a thing you could be proud to have built. It looks like the answer to a problem stated
+cleanly and solved well. You can feel the part of you that recognizes good work wanting,
+horribly, to admire it.
+
+It is the most frightening view in hell, because it is the least infernal. It is just a
+factory. It just makes what it makes out of what it's given, and what it's given is you.
+
+<<if not $tallykeepPaid>>
+A clerk-Gorger walks the catwalk rail, tallying the floor below into a ledger — not the foreman in its
+office, but the hand that carries the figures down to it. It will talk, it lets you understand, to a man
+who stands it the courtesy of buying into the books.
+<<if $coins gte 2>>
+<<link "Let it read you into the ledger — a couple of coin">>
+<<set $coins to $coins - 2>><<set $tallykeepPaid to true>><<corrupt "head" "filth" 3>>
+<<goto "TheForemansWalk">>
+<</link>>
+<<else>>
+It waits, pleasant and patient, until it is plain you have nothing to enter against your name — and then
+turns back to its tally. Come back with a coin or two, and it will read you in.
+<</if>>
+<<else>>
+The Tallykeep folds its delicate hands on the ledger, friendly now, and waits for the question.
+<<linkreplace "Ask where the candles go">><<nobr>>
+//Up,// it says. //The good tallow's light: candles to the Shambles, the glow of every hearth in hell,
+the tune the not-children sing. You'll have walked past your own portion, lit, and never known it.//
+<</nobr>><</linkreplace>>
+<<linkreplace "Ask about the soap">><<nobr>>
+//The cleverest line in the books,// it says, almost admiring. //We sell it //back.// To the
+freshly-taken, the ones who came down wanting to stay clean — we render them, press them, stamp a
+wholesome word on them, and sell them their own soap. Demand never drops. That's good business, that.//
+<</nobr>><</linkreplace>>
+<<linkreplace "Ask where the remainder ends up">><<nobr>>
+//The trap, then the runoff,// it says, //and the runoff drains to the bottom — the sulphur, the floor of
+everything. Nothing's truly wasted down here. It's only ever //relocated.//
+<</nobr>><</linkreplace>>
+<<set _rg to setup.regardOf(passage())>><<if _rg and _rg.line>>
+<<linkreplace "Ask what it sees when it weighs you">><<nobr>>
+It runs its eye down you, pricing. //<<= _rg.line>>//<<if not $tallykeepReturned>> And then, gently, it
+enters a figure against your name in the ledger, and does not let you read what.<<set $tallykeepReturned to true>><</if>>
+<</nobr>><</linkreplace>>
+<</if>>
+<</if>>
+
+<<link "Toward the boil-house, down the catwalk stair">><<goto "TheBoilHouse">><</link>>
+<<link "Out along the conveyor, toward a cold-store off the line">><<goto "TheConveyorFork">><</link>>
+<<link "To a duct-control station, off the catwalk">><<goto "TheVentControl">><</link>>
+<<link "Back to the foreman's office">><<goto "TheTally">><</link>>
+
+

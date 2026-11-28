@@ -1,0 +1,88 @@
+:: TheBoilHouse [hell]
+<<roomart "boilhouse">>
+<<if $pressedReturn>>
+They haul you onto the boil-house floor and a Gorger shoves a long paddle into your hands without a
+glance — no contract, no binding, just a body they caught idle and a vat that needs stirring. One
+shift, and then off the floor with you.
+
+<<linkreplace "Take the paddle they pressed on you and stir">>
+<<set _ps to setup.doPressedShift()>>
+You stir, and the white steam renders a little more <<= _ps.cls>> into whatever part of you stands
+nearest the heat, a degree at a time, the way the works takes everything that lingers. Pressed work
+pays no coin; it only takes. When the vat is turned the Gorger jerks its head at the door.
+
+<<link "Back to it">><<set _to to $pressedReturn>><<set $pressedReturn to "">><<goto _to>><</link>>
+<</linkreplace>>
+<<else>>
+The boil-house, the furnace heart of the Works: ranks of vats over a fire that has not
+gone out since fire was invented, each one rolling at a slow heavy boil, throwing up a fat
+white steam that condenses on every surface and rains back down warm and greasy, so that
+the whole room weeps tallow and breathes tallow and is, you realize, slowly rendering
+*everything* in it, including the air, including you, a degree at a time. The Gorgers tend
+the vats with long paddles, skimming, stirring, and do not mind the heat, being already
+mostly the thing the heat is for.
+
+<<if $workOwed and $workStation == "vats">>
+You are signed to this floor. The binding walked you back here the moment the world last put
+you down — fed, housed, *kept*, exactly as the contract promised — and a Gorger presses a long
+paddle into your hands without once looking up, because you are not a visitor here, you are
+another hand on the line. The doors off the floor will not open for you; you can feel the curse
+holding them, patient as the boil, until you have taken your turn at the vat. A shift is owed,
+and the works keeps its books in a heavier ink than coin.
+
+<<linkreplace "Take up the paddle and work off the shift you owe">>
+<<set _s to setup.doShift()>>
+You stir. The boil is heavier than water and does not want the paddle back; it climbs the shaft
+toward your hands in slow fat ropes, and the white steam renders into you the whole while you
+stand over it — the works taking its wage the only way it knows, a degree at a time, settling its
+grey aggregate into whatever part of you stands nearest the heat. When you set the paddle down
+the debt, for this return, is paid: you feel the curse on the doors ease — until the next time the
+world knocks you down and the binding reels you back to the boil, a little more of you left in it.
+<<if _s and _s.leather>>
+
+The works keeps its books both ways. A Gorger jerks its head at a rack by the door, where a
+cured-leather apron and jerkin hang among the aprons — //long service//, as near as the floor comes
+to saying it — and you understand the gear is now yours to take. Real armour, hard-worn, off the
+boil. //(You've worked the vats <<= _s.shifts>> times — free leather armour issued.)//
+<</if>>
+
+<<link "Off the floor, toward a fall of molten tallow">><<goto "TheTallowFalls">><</link>>
+<<link "Off the floor, back to the killing-floor">><<goto "TheKillingFloor">><</link>>
+<<link "To a vat standing open, off the ranks">><<goto "TheVat">><</link>>
+<</linkreplace>>
+<<else>>
+No one on the floor is //paid//, exactly — but the boil renders coin out of its load the way it
+renders everything, and the dead came down with full pockets, and what the works drives up out of
+them is anybody's who'll reach into the heat for it. The Gorgers don't grudge it. The Gorgers are
+long past grudging anything. How far in you reach is the only question, and the works charges for
+the reaching by the depth.
+
+<<linkreplace "Take up a paddle and stir a while, skimming the bright things that surface">>
+<<set _seg to setup.SEGMENTS.random()>><<set _amt to random(4, 7)>><<corrupt _seg "filth" _amt>>
+<<set _pay to random(3, 6)>><<set _got to setup.gainCoins(_pay)>>
+You stir, because everyone on the floor stirs, and the warmth is the most nearly-human thing left
+in hell — and you skim as you go, lifting the bright surfaced things the boil has driven out of its
+load, <<if _got gt 0>><<= _got>> coin<<if _got neq 1>>s<</if>> of old pocket-money rendered clean off its owners<<else>>old pocket-money rendered clean off its owners — that curdles to rubbish the instant it is yours<</if>>. The
+white steam renders quietly into you the whole while, the works taking its small grey wage a degree
+at a time, the way it takes everything that lingers near it.
+<</linkreplace>>
+
+<<linkreplace "Strip down and get in — scrub a cooling vat to the bottom, where the heavy coin settles">>
+<<set _seg to setup.SEGMENTS.random()>><<set _amt to random(10, 15)>><<corrupt _seg "filth" _amt>>
+<<set _pay to random(12, 18)>><<set _got to setup.gainCoins(_pay)>>
+You climb in. That is the whole of it, really — the one thing no one else on the floor will do,
+which is exactly why it pays: down into a cooling vat to scrub it out from the inside, standing
+chest-deep in the tallow and the grey settled remainder, and you come up with the heavy coin that
+sinks past all skimming, <<if _got gt 0>><<= _got>> of it,<<else>>which rots to rubbish in your fist,<</if>> the gold the dead kept deepest and carried furthest down.
+But a vat does not need to be boiling to render you — chest-deep in what it leaves is more than
+enough — and you climb out wearing a great cooling weight of the works that does not wipe off, and
+does not, you come to understand, mean ever to.
+<</linkreplace>>
+
+<<link "A vat standing open, off the ranks">><<goto "TheVat">><</link>>
+<<link "Toward a fall of molten tallow">><<goto "TheTallowFalls">><</link>>
+<<link "Back to the killing-floor">><<goto "TheKillingFloor">><</link>>
+<</if>>
+<</if>>
+
+
