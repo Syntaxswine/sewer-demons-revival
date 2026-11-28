@@ -46,3 +46,34 @@ test('new run retires old offers/held input and retains current run on preparati
 test('static blocked input stays quiet until a deliberate input change; semantic refusal never becomes axis fallback',async()=>{
   const {session}=make();await session.ready;go(session,1.4,4);session.move({x:1,y:0});const before=session.nativeSave();assert.equal(session.step().code,'NO_SUPPORT');assert.equal(session.nativeSave(),before);for(let n=0;n<10;n++)assert.equal(session.step(),null);assert.equal(session.nativeSave(),before);session.move({x:0,y:1});assert.equal(session.step().ok,true);session.dispose();
 });
+
+test('look-only changes mark the checkpoint unsaved and notify without changing native state',async()=>{
+  const observed=[],{session,store}=make({onChange:(_view,state)=>observed.push(state)});await session.ready;
+  await session.saveCheckpoint();const before=session.nativeSave(),saved=store.value;
+  assert.equal(session.read().checkpoint.status,'saved');session.lookBy({dx:25,dy:-20});
+  assert.equal(session.nativeSave(),before);assert.equal(store.value,saved);assert.equal(life(session).deepTurns,5);
+  assert.equal(session.read().checkpoint.status,'unsaved');assert.equal(session.read().feedback,null);assert.equal(observed.at(-1).checkpoint.status,'unsaved');
+  assert.notDeepEqual(session.read().look,saved.look);
+  await session.saveCheckpoint();assert.equal(session.read().checkpoint.status,'saved');assert.deepEqual(store.value.look,session.read().look);session.dispose();
+});
+
+test('look changed during a pending save stays unsaved when that earlier camera checkpoint completes',async()=>{
+  let stored=null;const writes=[],store={read:async()=>stored,write(record){return new Promise(resolve=>writes.push(()=>{stored=record;resolve();}));}};
+  const {session}=make({checkpoints:store});await session.ready;const native=session.nativeSave(),initialLook=session.read().look;
+  const saving=session.saveCheckpoint();session.lookBy({dx:40,dy:0});const changed=session.read().look;
+  writes.shift()();await saving;assert.equal(session.nativeSave(),native);assert.equal(session.read().checkpoint.status,'unsaved');
+  assert.deepEqual(stored.look,initialLook);assert.match(session.read().feedback,/New changes are unsaved/);
+  const latest=session.saveCheckpoint();writes.shift()();await latest;assert.equal(session.read().checkpoint.status,'saved');assert.deepEqual(stored.look,changed);session.dispose();
+});
+
+test('pause preserves untouched Continue data but checkpoints deliberate look-only input',async()=>{
+  const seed=make();await seed.session.ready;const native=seed.session.nativeSave();seed.session.dispose();
+  const previous=checkpointRecord(native,{yaw:.6,pitch:.2});let stored=previous,writes=0;
+  const {session}=make({checkpoints:{read:async()=>stored,write:async record=>{writes++;stored=record;}}});await session.ready;
+  assert.equal(session.read().checkpoint.available,true);assert.equal(session.read().checkpoint.status,'unsaved');
+  for(let i=0;i<3;i++)session.read();session.lookBy({dx:0,dy:0});session.lookBy({dx:NaN,dy:0});
+  session.setPaused('story',true);await Promise.resolve();assert.equal(writes,0);assert.equal(stored,previous);
+  session.setPaused('story',false);session.lookBy({dx:0,dy:-40});const changed=session.read().look;
+  session.setPaused('story',true);await session.saveCheckpoint();assert.equal(writes,1);assert.equal(stored.nativeSave,native);assert.deepEqual(stored.look,changed);
+  assert.equal(session.read().checkpoint.status,'saved');session.dispose();
+});
