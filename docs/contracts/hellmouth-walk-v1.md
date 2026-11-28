@@ -127,6 +127,13 @@ Traversal direction is `1` from the authored route's `from` endpoint toward
 `to`, and `-1` for reverse. UI displays this state but does not choose a new
 direction through an advance-traversal command.
 
+`distanceM` measures progress from the start of the retained active path. The
+SDK reverses that path for direction `-1`; distance starts at zero and increases
+along it in either direction. Successful advancement retains the same route and
+direction while increasing this distance, until arrival clears traversal. Compare
+active-path progress directly; multiplying its change by `direction` would reject
+valid return travel. The snapshot shape and save identity are unchanged.
+
 Native intent fields are exactly:
 
 ```js
