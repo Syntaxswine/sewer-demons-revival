@@ -1,0 +1,114 @@
+/** C6 pure data boundary. Test-only geometry is never accepted A5 geometry. */
+export type LevelId = 'L1'|'L2'|'L3'|'L4'|'L5'|'L6'|'L7'|'L8'|'L9';
+export type Json = null|boolean|number|string|readonly Json[]|{readonly [key:string]:Json};
+export interface Point {readonly x:number;readonly y:number;readonly h:number}
+export interface Box {readonly min:Point;readonly max:Point}
+export interface FileRef {readonly path:string;readonly sha256:string}
+export interface MaterialProfile {readonly levelId:LevelId;readonly profileId:string;readonly label:string;readonly roles:readonly string[]}
+export interface BodyProfile {readonly bodyProfileId:'human-standing-175-v1';readonly heightM:1.75;readonly radiusM:0.25;readonly speedMps:2.4;readonly footprintM:{readonly x:0.5;readonly y:0.5}}
+export interface Support {readonly id:string;readonly floorId:string;readonly surfaceH:number;readonly bounds:Box;readonly sourceIds:readonly string[]}
+export interface Blocker {readonly id:string;readonly bounds:Box;readonly sourceIds:readonly string[]}
+export interface RoomGeometry {
+  readonly schemaVersion:1;readonly profile:'room-aabb-flat-v1';readonly units:'metres';readonly frame:'x-y-horizontal-h-up';
+  readonly bounds:Box;readonly floors:readonly {readonly floorId:string;readonly surfaceH:number}[];
+  readonly sourceElements:readonly {readonly sourceId:string;readonly kind:'mesh'|'construction'}[];
+  readonly supports:readonly Support[];readonly blockers:readonly Blocker[];
+}
+export interface Port {
+  readonly portId:string;readonly kind:'walk'|'authored-route'|'capability-boundary';readonly position:Point;
+  readonly normal:{readonly x:number;readonly y:number};
+  /** Guaranteed usable lane, which may be narrower than the measured doorway. */
+  readonly clearWidthM:number;readonly clearHeightM:number;
+  /** position is the outer mating plane; approachAnchorId is an inward landing. */
+  readonly supportId:string|null;readonly approachAnchorId:string|null;
+}
+export interface Anchor {
+  readonly anchorId:string;readonly role:'standing'|'story'|'encounter'|'landmark'|'item-reserved';
+  readonly position:Point;readonly supportId:string|null;
+}
+/** contents is always empty; reserved zones confer no items or effects. */
+export interface ReservedZone {readonly zoneId:string;readonly role:'item-reserved'|'encounter-reserved'|'clearance-reserved';readonly bounds:Box;readonly contents:readonly []}
+export interface Archetype {
+  readonly archetypeId:string;readonly revision:number;readonly levelIds:readonly LevelId[];readonly referenceContentIds:readonly string[];
+  readonly geometryRef:FileRef;readonly allowedQuarterTurns:readonly (0|1|2|3)[];readonly materialRoles:readonly string[];
+  readonly ports:readonly Port[];readonly anchors:readonly Anchor[];readonly reservedZones:readonly ReservedZone[];readonly limits:readonly string[];
+}
+export interface ContentBinding {
+  readonly contentId:string;readonly passageIds:readonly string[];readonly physicalLocationId:string;readonly archetypeId:string|null;
+  readonly status:'archetype'|'co-located'|'protected-native'|'requires-special';readonly reason:string;
+  readonly storyAnchorId:string|null;
+  /** This source-to-port association is separate from a reusable generic port. */
+  readonly portBindings:readonly {readonly sourceExitId:string;readonly portId:string}[];
+}
+export interface Relation {
+  readonly relationId:string;readonly kind:'co-location'|'adjacency'|'ordering'|'return-side'|'blocked-face'|'protected-bundle';
+  readonly contentIds:readonly string[];readonly passageIds:readonly string[];readonly evidence:string;
+}
+export interface UnresolvedDesign {readonly unresolvedId:string;readonly contentIds:readonly string[];readonly sourceExitIds:readonly string[];readonly code:string;readonly reason:string}
+export interface DesignCatalogue {
+  readonly schemaVersion:1;readonly profile:'room-archetypes-v1';readonly libraryVersion:string;
+  /** Existing packages/campaign CONTENT_DIGEST, not a design-body self-hash. */
+  readonly catalogueDigest:string;readonly artSelectionCommit:string;
+  readonly evidence:{readonly kind:'test-only'|'authored-candidate';readonly label:string;readonly authoringCommit:string|null};
+  readonly materialProfiles:readonly MaterialProfile[];readonly archetypes:readonly Archetype[];
+  readonly contentBindings:readonly ContentBinding[];readonly relations:readonly Relation[];readonly unresolved:readonly UnresolvedDesign[];
+}
+export interface AliasResolution {readonly contentId:string;readonly declaredPhysicalLocationId:string;readonly physicalLocationId:string;readonly chain:readonly string[]}
+export interface SourceArtReference {
+  readonly contentId:string;readonly levelId:LevelId;readonly passageIds:readonly string[];readonly physicalLocationId:string;
+  readonly version:number;readonly image:FileRef;readonly record:FileRef;
+  readonly source:Readonly<Record<string,Json>>;readonly interpretationLimits:readonly string[];
+}
+export interface SourceLedger {
+  readonly catalogueDigest:string;readonly sourceCommit:string;readonly artSelectionCommit:string;readonly sourceIndexId:string;
+  readonly artReferences:readonly SourceArtReference[];
+  readonly passageDispositions:readonly Readonly<Record<string,Json>>[];
+  readonly sourcePassages:readonly Readonly<Record<string,Json>>[];
+  readonly sourceExits:readonly Readonly<Record<string,Json>>[];
+  readonly sourceEffects:readonly Readonly<Record<string,Json>>[];
+  readonly dynamicExits:readonly Readonly<Record<string,Json>>[];
+}
+export interface RoomLibrary {
+  readonly schemaVersion:1;readonly profile:'validated-room-library-v1';readonly libraryId:string;
+  readonly design:DesignCatalogue;readonly sourceLedger:SourceLedger;readonly aliases:readonly AliasResolution[];
+  /** Exact UTF-8 bytes are retained as text so geometry hashes restore exactly. */
+  readonly geometryFiles:readonly {readonly path:string;readonly sha256:string;readonly utf8:string;readonly geometry:RoomGeometry}[];
+}
+export interface RoomDiagnostic {readonly code:string;readonly path:string;readonly message:string;readonly placeId?:string;readonly routeId?:string}
+export interface Instance {
+  readonly instanceId:string;readonly levelId:LevelId;readonly archetypeId:string;readonly geometryRef:FileRef;
+  readonly physicalLocationId:string;readonly position:Point;readonly quarterTurn:0|1|2|3;readonly bounds:Box;
+  readonly chunkId:string;readonly floorBindings:readonly {readonly localFloorId:string;readonly assemblyFloorId:string;readonly elevationM:number}[];
+}
+export interface PlaceBinding {
+  readonly placeId:string;readonly contentId:string;readonly passageIds:readonly string[];readonly physicalLocationId:string;
+  readonly instanceId:string|null;readonly storyAnchorId:string|null;readonly status:'bound'|'unbound';readonly diagnosticCodes:readonly string[];
+}
+export interface RouteBinding {
+  readonly routeId:string;readonly sourceExitId:string|null;readonly generatedProvenance:Readonly<Record<string,Json>>|null;
+  readonly fromPlaceId:string;readonly toPlaceId:string;readonly gateId:string|null;
+  readonly conditions:readonly string[];readonly precedingActionEffects:readonly string[];readonly direction:'directed';
+  readonly status:'bound'|'co-located'|'story-only'|'unbound';
+  readonly fromInstanceId:string|null;readonly toInstanceId:string|null;readonly fromPortId:string|null;readonly toPortId:string|null;
+  readonly diagnosticCodes:readonly string[];
+}
+export interface AssemblyChunk {
+  readonly chunkId:string;readonly instanceIds:readonly string[];readonly bounds:Box;
+  readonly floors:readonly {readonly floorId:string;readonly elevationM:number}[];
+}
+export interface RoomAssembly {
+  readonly schemaVersion:1;readonly profile:'room-assembly-v1';readonly assemblyId:string;readonly worldId:string;readonly seed:string;
+  readonly libraryId:string;readonly assemblerVersion:string;readonly bodyProfileId:'human-standing-175-v1';
+  readonly scope:'test-only'|'authored-candidate';readonly limits:{readonly attemptLimit:number};
+  readonly instances:readonly Instance[];readonly placeBindings:readonly PlaceBinding[];readonly routeBindings:readonly RouteBinding[];
+  readonly chunks:readonly AssemblyChunk[];readonly sourceLedger:SourceLedger;readonly diagnostics:readonly RoomDiagnostic[];
+  readonly guarantees:{readonly sourceLedgerPreserved:true;readonly nativeProviderProved:false;readonly authoredGameplayProved:false};
+}
+export interface CampaignWorld {readonly worldId:string;readonly [key:string]:unknown}
+export class RoomLibraryError extends TypeError {readonly code:string;readonly path:string;readonly diagnostics:readonly RoomDiagnostic[]}
+export const ROOM_BODY_PROFILE:BodyProfile;
+export const ROOM_LIMITS:Readonly<Record<string,number>>;
+export function canonicalRoomData(value:unknown):string;
+export function digestRoomData(value:unknown):string;
+export function validateRoomGeometry(value:unknown):RoomGeometry;
+export type AssemblyResult = {readonly ok:true;readonly assembly:RoomAssembly}|{readonly ok:false;readonly code:string;readonly diagnostics:readonly RoomDiagnostic[]};

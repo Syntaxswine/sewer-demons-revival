@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "scope": "test-only",
+  "label": "C6 schema example: two outer planes and separate supported inward approaches",
+  "geometryUTF8": "{\n  \"schemaVersion\": 1,\n  \"profile\": \"room-aabb-flat-v1\",\n  \"units\": \"metres\",\n  \"frame\": \"x-y-horizontal-h-up\",\n  \"bounds\": {\n    \"min\": {\n      \"x\": 0,\n      \"y\": 0,\n      \"h\": 0\n    },\n    \"max\": {\n      \"x\": 4,\n      \"y\": 6,\n      \"h\": 3.4\n    }\n  },\n  \"floors\": [\n    {\n      \"floorId\": \"floor.ground\",\n      \"surfaceH\": 0\n    }\n  ],\n  \"sourceElements\": [\n    {\n      \"sourceId\": \"construction.floor.0\",\n      \"kind\": \"construction\"\n    },\n    {\n      \"sourceId\": \"construction.floor.1\",\n      \"kind\": \"construction\"\n    },\n    {\n      \"sourceId\": \"construction.floor.2\",\n      \"kind\": \"construction\"\n    },\n    {\n      \"sourceId\": \"construction.west\",\n      \"kind\": \"construction\"\n    },\n    {\n      \"sourceId\": \"construction.east\",\n      \"kind\": \"construction\"\n    },\n    {\n      \"sourceId\": \"construction.near-left\",\n      \"kind\": \"construction\"\n    },\n    {\n      \"sourceId\": \"construction.near-right\",\n      \"kind\": \"construction\"\n    },\n    {\n      \"sourceId\": \"construction.far-left\",\n      \"kind\": \"construction\"\n    },\n    {\n      \"sourceId\": \"construction.far-right\",\n      \"kind\": \"construction\"\n    },\n    {\n      \"sourceId\": \"construction.ceiling\",\n      \"kind\": \"construction\"\n    }\n  ],\n  \"supports\": [\n    {\n      \"id\": \"support.bay.0\",\n      \"floorId\": \"floor.ground\",\n      \"surfaceH\": 0,\n      \"bounds\": {\n        \"min\": {\n          \"x\": 0,\n          \"y\": 0,\n          \"h\": 0\n        },\n        \"max\": {\n          \"x\": 4,\n          \"y\": 2,\n          \"h\": 0\n        }\n      },\n      \"sourceIds\": [\n        \"construction.floor.0\"\n      ]\n    },\n    {\n      \"id\": \"support.bay.1\",\n      \"floorId\": \"floor.ground\",\n      \"surfaceH\": 0,\n      \"bounds\": {\n        \"min\": {\n          \"x\": 0,\n          \"y\": 2,\n          \"h\": 0\n        },\n        \"max\": {\n          \"x\": 4,\n          \"y\": 4,\n          \"h\": 0\n        }\n      },\n      \"sourceIds\": [\n        \"construction.floor.1\"\n      ]\n    },\n    {\n      \"id\": \"support.bay.2\",\n      \"floorId\": \"floor.ground\",\n      \"surfaceH\": 0,\n      \"bounds\": {\n        \"min\": {\n          \"x\": 0,\n          \"y\": 4,\n          \"h\": 0\n        },\n        \"max\": {\n          \"x\": 4,\n          \"y\": 6,\n          \"h\": 0\n        }\n      },\n      \"sourceIds\": [\n        \"construction.floor.2\"\n      ]\n    }\n  ],\n  \"blockers\": [\n    {\n      \"id\": \"blocker.west\",\n      \"bounds\": {\n        \"min\": {\n          \"x\": 0,\n          \"y\": 0,\n          \"h\": 0\n        },\n        \"max\": {\n          \"x\": 0.2,\n          \"y\": 6,\n          \"h\": 2.2\n        }\n      },\n      \"sourceIds\": [\n        \"construction.west\"\n      ]\n    },\n    {\n      \"id\": \"blocker.east\",\n      \"bounds\": {\n        \"min\": {\n          \"x\": 3.8,\n          \"y\": 0,\n          \"h\": 0\n        },\n        \"max\": {\n          \"x\": 4,\n          \"y\": 6,\n          \"h\": 2.2\n        }\n      },\n      \"sourceIds\": [\n        \"construction.east\"\n      ]\n    },\n    {\n      \"id\": \"blocker.near-left\",\n      \"bounds\": {\n        \"min\": {\n          \"x\": 0.2,\n          \"y\": 0,\n          \"h\": 0\n        },\n        \"max\": {\n          \"x\": 1.5,\n          \"y\": 0.2,\n          \"h\": 2.2\n        }\n      },\n      \"sourceIds\": [\n        \"construction.near-left\"\n      ]\n    },\n    {\n      \"id\": \"blocker.near-right\",\n      \"bounds\": {\n        \"min\": {\n          \"x\": 2.5,\n          \"y\": 0,\n          \"h\": 0\n        },\n        \"max\": {\n          \"x\": 3.8,\n          \"y\": 0.2,\n          \"h\": 2.2\n        }\n      },\n      \"sourceIds\": [\n        \"construction.near-right\"\n      ]\n    },\n    {\n      \"id\": \"blocker.far-left\",\n      \"bounds\": {\n        \"min\": {\n          \"x\": 0.2,\n          \"y\": 5.8,\n          \"h\": 0\n        },\n        \"max\": {\n          \"x\": 1.5,\n          \"y\": 6,\n          \"h\": 2.2\n        }\n      },\n      \"sourceIds\": [\n        \"construction.far-left\"\n      ]\n    },\n    {\n      \"id\": \"blocker.far-right\",\n      \"bounds\": {\n        \"min\": {\n          \"x\": 2.5,\n          \"y\": 5.8,\n          \"h\": 0\n        },\n        \"max\": {\n          \"x\": 3.8,\n          \"y\": 6,\n          \"h\": 2.2\n        }\n      },\n      \"sourceIds\": [\n        \"construction.far-right\"\n      ]\n    },\n    {\n      \"id\": \"blocker.ceiling\",\n      \"bounds\": {\n        \"min\": {\n          \"x\": 0,\n          \"y\": 0,\n          \"h\": 2.2\n        },\n        \"max\": {\n          \"x\": 4,\n          \"y\": 6,\n          \"h\": 3.4\n        }\n      },\n      \"sourceIds\": [\n        \"construction.ceiling\"\n      ]\n    }\n  ]\n}\n",
+  "archetype": {
+    "archetypeId": "test-only.bay",
+    "revision": 1,
+    "levelIds": [
+      "L3"
+    ],
+    "referenceContentIds": [
+      "TheLimeVault",
+      "TheDeadLetterDrain"
+    ],
+    "geometryRef": {
+      "path": "test-only/bay.json",
+      "sha256": "6724f386661bdb089d4baf5e6579fbe28fcad3eeca322a1a227404a83ca50dc3"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "floor",
+      "wall",
+      "ceiling"
+    ],
+    "ports": [
+      {
+        "portId": "near",
+        "kind": "walk",
+        "position": {
+          "x": 2,
+          "y": 0,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.2,
+        "supportId": "support.bay.0",
+        "approachAnchorId": "approach.near"
+      },
+      {
+        "portId": "far",
+        "kind": "walk",
+        "position": {
+          "x": 2,
+          "y": 6,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.2,
+        "supportId": "support.bay.2",
+        "approachAnchorId": "approach.far"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "approach.near",
+        "role": "standing",
+        "position": {
+          "x": 2,
+          "y": 0.5,
+          "h": 0
+        },
+        "supportId": "support.bay.0"
+      },
+      {
+        "anchorId": "story.main",
+        "role": "standing",
+        "position": {
+          "x": 2,
+          "y": 3,
+          "h": 0
+        },
+        "supportId": "support.bay.1"
+      },
+      {
+        "anchorId": "approach.far",
+        "role": "standing",
+        "position": {
+          "x": 2,
+          "y": 5.5,
+          "h": 0
+        },
+        "supportId": "support.bay.2"
+      }
+    ],
+    "reservedZones": [],
+    "limits": [
+      "Test-only rectangular validator fixture. Not accepted A5 geometry or a reconstruction of the LimeVault vault.",
+      "Source identities test the ledger; no cast, items, hazards or source effects are implemented."
+    ]
+  }
+}
