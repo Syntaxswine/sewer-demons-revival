@@ -1,4 +1,5 @@
 /** UI protocol fixture only. No accepted A5 geometry or production map. */
+import {createHash} from 'node:crypto';
 export const FIXTURE_NOTICE='UI PROTOCOL FIXTURE ONLY — no accepted room/native/gameplay evidence';
 const sha='a'.repeat(64),digest='fixture-source-content';
 const xyz=(x=0,y=0,h=0)=>({x,y,h});
@@ -25,5 +26,26 @@ export function fixture(seed='fixture-seed-a') {
     placeBindings:rows.map(([name])=>({placeId:`place:${name}`,contentId:name,passageIds:artSelection.selected.find(r=>r.contentId===name).passageIds,instanceId:`instance:${name==='FixtureDesk'?'FixtureHall':name.startsWith('FixtureVent')?'FixtureVentField':name}`,anchorId:'story',reason:FIXTURE_NOTICE})),
     routeBindings:[{routeId:'route:cross',status:'unbound',gateId:'fixture:gate',sourceExitId:'fixture:exit-cross',reason:'Fixture cross-level route has no connector.',diagnosticCodes:['fixture-unbound']},{routeId:'route:desk',status:'story-only',gateId:null,sourceExitId:'fixture:exit-desk',reason:FIXTURE_NOTICE},{routeId:'route:vent',status:'co-located',gateId:null,sourceExitId:'fixture:exit-vent',reason:FIXTURE_NOTICE}],
     diagnostics:[{code:'producer-fixture-only',message:FIXTURE_NOTICE,severity:'warning',routeIds:['route:cross'],placeIds:['place:FixtureHall'],levelIds:['L1','L2']}]};
-  return {world,library,assembly,artSelection};
+  // Concrete C6 record types from fixed 64bf7b6; all values remain UI test data.
+  const geometry={schemaVersion:1,profile:'room-aabb-flat-v1',units:'metres',frame:'x-y-horizontal-h-up',bounds:{min:xyz(-1,-1,0),max:xyz(1,1,3)},floors:[{floorId:'fixture-floor',surfaceH:0}],sourceElements:[{sourceId:'fixture-floor-source',kind:'construction'},{sourceId:'fixture-ceiling-source',kind:'construction'}],supports:[{id:'fixture-support',floorId:'fixture-floor',surfaceH:0,bounds:{min:xyz(-1,-1,0),max:xyz(1,1,0)},sourceIds:['fixture-floor-source']}],blockers:[{id:'fixture-ceiling',bounds:{min:xyz(-1,-1,2.2),max:xyz(1,1,3)},sourceIds:['fixture-ceiling-source']}]};
+  const utf8=JSON.stringify(geometry,null,2)+'\n',geometryHash=createHash('sha256').update(utf8).digest('hex');
+  const {libraryId,...design}=library;
+  design.profile='room-archetypes-v1';design.evidence={kind:'test-only',label:FIXTURE_NOTICE,authoringCommit:null};
+  const form=design.archetypes[0];delete form.supports;form.geometryRef.sha256=geometryHash;form.ports[0].normal={x:0,y:-1};
+  for(const anchorId of ['desk-story','ring-story','lip-story'])form.anchors.push({anchorId,role:'story',position:xyz(),supportId:'fixture-support'});
+  const storyAnchor=name=>name==='FixtureDesk'?'desk-story':name==='FixtureVentRing'?'ring-story':name==='FixtureVentLip'?'lip-story':'story';
+  for(const binding of design.contentBindings){binding.storyAnchorId=storyAnchor(binding.contentId);binding.portBindings=binding.contentId==='FixtureHall'?[{sourceExitId:'fixture:exit-cross',portId:'near'}]:[];}
+  design.relations=[{relationId:'fixture-alias',kind:'co-location',contentIds:['FixtureVentLip','FixtureVentRing','FixtureVentField'],passageIds:['FixtureVentLip'],evidence:FIXTURE_NOTICE}];
+  design.unresolved=[{unresolvedId:'fixture-only',contentIds:[],sourceExitIds:[],code:'fixture-only',reason:FIXTURE_NOTICE}];
+  for(const reference of artSelection.selected){reference.version=1;reference.record={path:`fixture-records/${reference.contentId}.json`,sha256:sha};}
+  const sourceLedger={catalogueDigest:digest,sourceCommit:'FIXTURE-SOURCE',artSelectionCommit:artSelection.artistCommit,sourceIndexId:'fixture:source-index',artReferences:artSelection.selected.map(ref=>({...ref,version:1,record:{path:`fixture-records/${ref.contentId}.json`,sha256:sha},interpretationLimits:[FIXTURE_NOTICE]})),passageDispositions:levels.flatMap(l=>l.places).flatMap(p=>p.passageIds.map(passageId=>({passageId,contentId:p.contentId,disposition:'fixture-only'}))),sourcePassages:levels.flatMap(l=>l.places).flatMap(p=>p.passageIds.map(passageId=>({passageId,notice:FIXTURE_NOTICE}))),sourceExits:assembly.routeBindings.map(r=>({sourceExitId:r.sourceExitId,notice:FIXTURE_NOTICE})),sourceEffects:[],dynamicExits:[{sourceExitId:'fixture:dynamic-unresolved',reason:FIXTURE_NOTICE}]};
+  const aliases=design.contentBindings.map(binding=>{const chain=[binding.contentId];let at=binding;while(at.physicalLocationId!==at.contentId){chain.push(at.physicalLocationId);at=design.contentBindings.find(b=>b.contentId===at.physicalLocationId);}return {contentId:binding.contentId,declaredPhysicalLocationId:binding.physicalLocationId,physicalLocationId:chain.at(-1),chain};});
+  const normalizedLibrary={schemaVersion:1,profile:'validated-room-library-v1',libraryId,design,sourceLedger,aliases,geometryFiles:[{path:form.geometryRef.path,sha256:geometryHash,utf8,geometry}]};
+  assembly.scope='test-only';assembly.limits={attemptLimit:1};assembly.bodyProfileId='human-standing-175-v1';assembly.sourceLedger=sourceLedger;assembly.guarantees={sourceLedgerPreserved:true,nativeProviderProved:false,authoredGameplayProved:false};
+  assembly.instances=assembly.instances.map((instance,i)=>{const position=instance.transform.translation,levelId=rows.find(r=>r[0]===roots[i])[1];return {instanceId:instance.instanceId,levelId,archetypeId:instance.archetypeId,geometryRef:{...form.geometryRef},physicalLocationId:roots[i],position,quarterTurn:instance.transform.quarterTurns,bounds:{min:xyz(position.x-1,-1,0),max:xyz(position.x+1,1,3)},chunkId:`chunk:${levelId}`,floorBindings:[{localFloorId:'fixture-floor',assemblyFloorId:`fixture-physical-floor:${levelId}`,elevationM:0}]};});
+  assembly.chunks=assembly.instances.map(i=>({chunkId:i.chunkId,instanceIds:[i.instanceId],bounds:i.bounds,floors:[{floorId:i.floorBindings[0].assemblyFloorId,elevationM:0}]}));
+  assembly.placeBindings=assembly.placeBindings.map(({placeId,contentId,passageIds,instanceId})=>({placeId,contentId,passageIds,physicalLocationId:aliases.find(a=>a.contentId===contentId).physicalLocationId,instanceId,storyAnchorId:storyAnchor(contentId),status:'bound',diagnosticCodes:[]}));
+  assembly.routeBindings=assembly.routeBindings.map((binding,i)=>({routeId:binding.routeId,sourceExitId:binding.sourceExitId,generatedProvenance:null,fromPlaceId:world.routes[i].fromPlaceId,toPlaceId:world.routes[i].toPlaceId,gateId:binding.gateId,conditions:[],precedingActionEffects:[],direction:'directed',status:binding.status,fromInstanceId:null,toInstanceId:null,fromPortId:null,toPortId:null,diagnosticCodes:i===0?['producer-fixture-only']:[]}));
+  assembly.diagnostics=[{code:'producer-fixture-only',path:'assembly.routeBindings[0]',message:FIXTURE_NOTICE,routeId:'route:cross',placeId:'place:FixtureHall'}];
+  return {world,library:normalizedLibrary,assembly,artSelection};
 }

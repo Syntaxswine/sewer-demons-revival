@@ -10,7 +10,7 @@ const good = packet => {const result=projectAssemblyReview(packet);assert.equal(
 test('labelled protocol fixture covers all nine identities without claiming production/native evidence',()=>{
   const view=good(fixture());assert.equal(view.scope,'development-room-assembly-review');assert.deepEqual(view.levels.map(l=>l.levelId),Array.from({length:9},(_,i)=>`L${i+1}`));
   assert.equal(view.totals.canonicalPlaces,6);assert.equal(view.totals.physicalInstances,3);assert.equal(view.materialProfiles.length,9);
-  assert.equal(view.forms[0].evidence.demonstratedNative,'not-demonstrated-by-review');assert.ok(view.unresolved[0].message.includes('FIXTURE'));
+  assert.equal(view.forms[0].evidence.demonstratedNative,'not-demonstrated-by-review');assert.ok(view.unresolved[0].reason.includes('FIXTURE'));
   assert.equal(view.levels.find(l=>l.levelId==='L8').canonicalPlaceCount,0);assert.ok(!Object.hasOwn(view,'intent'));
 });
 test('co-location retains passage identity and all transitive alias hops',()=>{
@@ -21,14 +21,14 @@ test('co-location retains passage identity and all transitive alias hops',()=>{
 });
 test('success is detached/deeply frozen; neither input nor prior review is frozen or mutated',()=>{
   const packet=fixture(),before=JSON.stringify(packet),view=good(packet);assert.equal(JSON.stringify(packet),before);assert.equal(Object.isFrozen(packet),false);deeplyFrozen(view);
-  packet.library.archetypes[0].ports[0].position.x=99;assert.equal(view.forms[0].ports[0].position.x,0);
+  packet.library.design.archetypes[0].ports[0].position.x=99;assert.equal(view.forms[0].ports[0].position.x,0);
   const prior=structuredClone(view),snapshot=JSON.stringify(prior);projectAssemblyReview(fixture(),{acceptedView:prior});assert.equal(Object.isFrozen(prior),false);assert.equal(JSON.stringify(prior),snapshot);
 });
 test('already frozen shared inputs are accepted quietly',()=>{assert.deepEqual(good(frozen(fixture())),good(fixture()));});
 test('reordering independent collections and object fields gives equal projection and export',()=>{
   const packet=fixture(),original=good(packet);packet.world.levels.reverse();packet.world.routes.reverse();for(const l of packet.world.levels)l.places.reverse();
   for(const key of ['instances','placeBindings','routeBindings','diagnostics'])packet.assembly[key].reverse();
-  for(const key of ['contentBindings','materialProfiles'])packet.library[key].reverse();packet.artSelection.selected.reverse();packet.library.archetypes[0].anchors.reverse();
+  for(const key of ['contentBindings','materialProfiles'])packet.library.design[key].reverse();packet.artSelection.selected.reverse();packet.library.design.archetypes[0].anchors.reverse();
   const review=good(packet);assert.deepEqual(review,original);assert.equal(renderAssemblyReport(review),renderAssemblyReport(original));
 });
 test('level filter keeps cross-level routes/endpoints and global counts; unrelated instances are omitted',()=>{
@@ -45,23 +45,23 @@ const invalids=[
  ['world identity mismatch',p=>{p.assembly.worldId='foreign';},'world_mismatch'],
  ['seed mismatch',p=>{p.assembly.seed='foreign';},'world_mismatch'],
  ['library mismatch',p=>{p.assembly.libraryId='foreign';},'library_mismatch'],
- ['source digest mismatch',p=>{p.library.catalogueDigest='design-file-self-hash';},'catalogue_mismatch'],
+ ['source digest mismatch',p=>{p.library.design.catalogueDigest='design-file-self-hash';},'catalogue_mismatch'],
  ['art source digest mismatch',p=>{p.artSelection.catalogue.contentDigest='foreign';},'catalogue_mismatch'],
- ['art commit mismatch',p=>{p.library.artSelectionCommit='foreign';},'art_mismatch'],
+ ['art commit mismatch',p=>{p.library.design.artSelectionCommit='foreign';},'art_mismatch'],
  ['unknown assembly version',p=>{p.assembly.schemaVersion=2;},'invalid_assembly'],
  ['duplicate instance',p=>{p.assembly.instances.push(p.assembly.instances[0]);},'invalid_artifact'],
- ['duplicate canonical binding',p=>{p.library.contentBindings.push(p.library.contentBindings[0]);},'invalid_artifact'],
+ ['duplicate canonical binding',p=>{p.library.design.contentBindings.push(p.library.design.contentBindings[0]);},'invalid_artifact'],
  ['missing narrative level',p=>{p.world.levels.pop();},'invalid_world'],
- ['malformed support collection',p=>{p.library.archetypes[0].supports={};},'invalid_artifact'],
- ['malformed support record',p=>{p.library.archetypes[0].supports=[null];},'invalid_artifact'],
- ['malformed measured reference',p=>{p.library.archetypes[0].geometryRef='not-a-reference';},'invalid_library'],
- ['missing material family',p=>{p.library.materialProfiles.pop();},'invalid_library'],
+ ['malformed support collection',p=>{p.library.geometryFiles[0].geometry.supports={};},'invalid_artifact'],
+ ['malformed support record',p=>{p.library.geometryFiles[0].geometry.supports=[null];},'invalid_artifact'],
+ ['malformed measured reference',p=>{p.library.design.archetypes[0].geometryRef='not-a-reference';},'invalid_library'],
+ ['missing material family',p=>{p.library.design.materialProfiles.pop();},'invalid_library'],
  ['malformed reference hash',p=>{p.artSelection.selected[0].image.sha256='bad';},'invalid_artifact'],
- ['cycle in aliases',p=>{p.library.contentBindings[3].physicalLocationId='FixtureVentLip';},'alias_cycle'],
- ['missing alias target',p=>{p.library.contentBindings[4].physicalLocationId='NoTarget';},'alias_target_missing'],
+ ['cycle in aliases',p=>{p.library.design.contentBindings[3].physicalLocationId='FixtureVentLip';},'alias_cycle'],
+ ['missing alias target',p=>{p.library.design.contentBindings[4].physicalLocationId='NoTarget';},'alias_target_missing'],
  ['malformed producer diagnostic',p=>{p.assembly.diagnostics[0].message={internal:'bad'};},'invalid_assembly'],
- ['bad diagnostic reference list',p=>{p.assembly.diagnostics[0].placeIds='not-an-array';},'invalid_artifact'],
- ['nonfinite placement',p=>{p.assembly.instances[0].transform.translation.x=NaN;},'invalid_artifact'],
+ ['bad diagnostic reference list',p=>{p.assembly.diagnostics[0].placeId=[];},'invalid_assembly'],
+ ['nonfinite placement',p=>{p.assembly.instances[0].position.x=NaN;},'invalid_artifact'],
  ['cyclic JSON',p=>{p.cycle=p;},'invalid_artifact'],
 ];
 for(const [name,edit,expected] of invalids)test(`${name} preserves previous accepted review and inputs`,()=>{
@@ -77,23 +77,23 @@ const diagnosticCases=[
  ['missing place binding',p=>p.assembly.placeBindings.shift(),'place_binding_missing'],
  ['missing physical instance',p=>p.assembly.instances.shift(),'instance_missing'],
  ['unknown archetype',p=>{p.assembly.instances[0].archetypeId='missing';},'archetype_missing'],
- ['missing selected art',p=>{p.library.archetypes[0].referenceContentIds.push('missing');},'reference_missing'],
- ['missing measured reference',p=>{p.library.archetypes[0].geometryRef=null;},'measurement_missing'],
- ['missing inward approach anchor',p=>{p.library.archetypes[0].ports[0].approachAnchorId='missing';},'approach_anchor_missing'],
- ['missing local anchor',p=>{p.assembly.placeBindings[0].anchorId='missing';},'anchor_missing'],
+ ['missing selected art',p=>{p.library.design.archetypes[0].referenceContentIds.push('missing');},'reference_missing'],
+ ['missing measured reference',p=>{p.library.design.archetypes[0].geometryRef=null;},'measurement_missing'],
+ ['missing inward approach anchor',p=>{p.library.design.archetypes[0].ports[0].approachAnchorId='missing';},'approach_anchor_missing'],
+ ['missing local anchor',p=>{p.assembly.placeBindings[0].storyAnchorId='missing';},'anchor_missing'],
  ['split physical alias',p=>{p.assembly.placeBindings[1].instanceId='instance:FixtureRemote';},'co_location_split'],
  ['retained gate changed',p=>{p.assembly.routeBindings[0].gateId=null;},'gate_identity_mismatch'],
  ['retained passage changed',p=>{p.assembly.placeBindings[1].passageIds=['WrongPassage'];},'source_identity_mismatch'],
- ['reserved anchor populated',p=>{p.library.archetypes[0].anchors[1].itemId='not-yet';},'reserved_anchor_populated'],
- ['declared support unresolved',p=>{p.library.archetypes[0].supports=[];},'support_unresolved'],
+ ['reserved anchor populated',p=>{p.library.design.archetypes[0].anchors[1].itemId='not-yet';},'reserved_anchor_populated'],
+ ['declared support unresolved',p=>{p.library.geometryFiles[0].geometry.supports=[];},'support_unresolved'],
  ['port reference missing',p=>{Object.assign(p.assembly.routeBindings[0],{fromInstanceId:'instance:FixtureHall',fromPortId:'missing'});},'port_missing'],
  ['changed route endpoint',p=>{p.assembly.routeBindings[0].fromPlaceId='place:FixtureDesk';},'route_endpoint_mismatch'],
  ['bound endpoint without a port',p=>{Object.assign(p.assembly.routeBindings[0],{status:'bound',fromInstanceId:'instance:FixtureHall'});},'route_port_unbound'],
  ['false route co-location',p=>{p.assembly.routeBindings[0].status='co-located';},'route_co_location_conflict'],
- ['missing source provenance',p=>{delete p.assembly.routeBindings[0].sourceExitId;},'route_provenance_missing'],
+ ['missing source provenance',p=>{p.assembly.routeBindings[0].sourceExitId=null;},'route_provenance_missing'],
 ];
 for(const [name,edit,expected] of diagnosticCases)test(`${name} stays visible as a diagnostic, not an invented connection`,()=>{const packet=fixture();edit(packet);const view=good(packet);assert.ok(codes(view).includes(expected),JSON.stringify(view.diagnostics));assert.ok(codes(view).includes('producer-fixture-only'));assert.equal(view.levels.length,9);});
-test('extra route diagnostic is retained without silently dropping the unknown route row',()=>{const packet=fixture();packet.assembly.routeBindings.push({routeId:'unknown-route',status:'unbound',reason:'Unknown fixture',gateId:null});const view=good(packet);assert.ok(codes(view).includes('route_unknown'));assert.equal(view.routes.length,4);});
+test('extra route diagnostic is retained without silently dropping the unknown route row',()=>{const packet=fixture();packet.assembly.routeBindings.push({...packet.assembly.routeBindings[0],routeId:'unknown-route',status:'unbound',gateId:null});const view=good(packet);assert.ok(codes(view).includes('route_unknown'));assert.equal(view.routes.length,4);});
 
 test('seed comparison reports placement variation and stable source identities without generating',()=>{
   const a=fixture(),b=fixture('fixture-seed-b'),before=JSON.stringify([a,b]);const result=compareAssemblyReviews(a,b);assert.equal(result.ok,true);assert.equal(result.view.totals.changes,6);assert.equal(result.view.totals.sourceIdentityChanges,0);assert.equal(JSON.stringify([a,b]),before);deeplyFrozen(result.view);
@@ -101,7 +101,7 @@ test('seed comparison reports placement variation and stable source identities w
 });
 test('comparison refuses incompatible identities and conflicting library body without replacing a prior review',()=>{
   const a=fixture(),b=fixture('fixture-seed-b'),prior=good(a);b.assembly.assemblerVersion='different';assert.strictEqual(compareAssemblyReviews(a,b,{acceptedView:prior}).view,prior);
-  assert.equal(compareAssemblyReviews(a,b).error.code,'incompatible_comparison');b.assembly.assemblerVersion=a.assembly.assemblerVersion;b.library.archetypes[0].revision=2;assert.equal(compareAssemblyReviews(a,b).error.code,'library_identity_conflict');
+  assert.equal(compareAssemblyReviews(a,b).error.code,'incompatible_comparison');b.assembly.assemblerVersion=a.assembly.assemblerVersion;b.library.design.archetypes[0].revision=2;assert.equal(compareAssemblyReviews(a,b).error.code,'library_identity_conflict');
 });
 test('comparison flags changed retained source passages rather than calling it seed variation',()=>{const a=fixture(),b=fixture('fixture-seed-b');b.world.levels[0].places[0].passageIds=['ChangedSource'];const result=compareAssemblyReviews(a,b);assert.equal(result.ok,true);assert.equal(result.view.totals.sourceIdentityChanges,1);});
 test('inspection, comparison and export consume no RNG, clock, storage or host effects',()=>{
@@ -113,7 +113,7 @@ test('inspection, comparison and export consume no RNG, clock, storage or host e
 });
 test('static report escapes hostile source/diagnostic/reference strings and has no external resource or action',()=>{
   const packet=fixture(),attack='</style><script>alert("unsafe")</script><img src="https://bad.invalid/x" onerror="oops">';
-  packet.world.levels[0].title=attack;packet.assembly.diagnostics[0].message=attack;packet.artSelection.selected[0].image.path=attack;packet.library.relations[0].reason=attack;
+  packet.world.levels[0].title=attack;packet.assembly.diagnostics[0].message=attack;packet.artSelection.selected[0].image.path=attack;packet.library.design.relations[0].reason=attack;
   const report=renderAssemblyReport(good(packet));assert.ok(report.startsWith('<!doctype html>'));assert.ok(report.endsWith('</html>\n'));assert.ok(report.includes('&lt;script&gt;'));assert.ok(!report.includes('<script'));assert.ok(!report.includes('<img'));assert.ok(!report.includes('<form'));assert.ok(!report.includes('<button'));assert.ok(!report.includes('src="https://'));assert.ok(report.includes('default-src'));
   assert.ok(report.includes('FixtureDeskAfter'));assert.ok(report.includes('not-demonstrated-by-review'));assert.ok(report.includes(FIXTURE_NOTICE));
 });
@@ -131,6 +131,6 @@ test('seed comparison marks changed authored endpoints and removed authored conn
 });
 test('an added generated connector is a reported variation, not an invented authored exit',()=>{
   const a=fixture(),b=fixture('fixture-seed-b');b.world.routes.push({routeId:'fixture:generated',fromPlaceId:'place:FixtureHall',toPlaceId:'place:FixtureRemote',kind:'physical',gateId:null});
-  b.assembly.routeBindings.push({routeId:'fixture:generated',status:'unbound',gateId:null,generatedProvenance:{profile:'fixture-only',connectorId:'fixture:new'},reason:'No accepted physical fixture connector.'});
+  b.assembly.routeBindings.push({...b.assembly.routeBindings[0],routeId:'fixture:generated',status:'unbound',gateId:null,sourceExitId:null,generatedProvenance:{profile:'fixture-only',connectorId:'fixture:new'}});
   const change=compareAssemblyReviews(a,b).view.changes.find(c=>c.id==='fixture:generated');assert.equal(change.sourceIdentityChanged,false);assert.equal(change.after.status,'unbound');
 });
