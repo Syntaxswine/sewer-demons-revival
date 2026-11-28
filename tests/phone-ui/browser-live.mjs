@@ -5,6 +5,15 @@
  */
 const activeRoots = new WeakSet();
 
+/** SDK distance is measured along the already-selected path for either sign. */
+export function hasActivePathProgress(before, after) {
+  return typeof before?.routeId === 'string' && before.routeId.length > 0
+    && before.routeId === after?.routeId
+    && [1, -1].includes(before.direction) && before.direction === after.direction
+    && Number.isFinite(before.distanceM) && before.distanceM >= 0
+    && Number.isFinite(after.distanceM) && after.distanceM > before.distanceM;
+}
+
 export async function runPhoneBrowserChecks({
   root, viewport, read, report = () => {}, mode = 'walk',
   vector = { x: 0, y: 1 }, actionId, signal,
@@ -69,6 +78,18 @@ export async function runPhoneBrowserChecks({
     const until = win.performance.now() + timeoutMs;
     do { guard(); const value = state(); if (predicate(value)) return value; await sleep(25); } while (win.performance.now() < until);
     throw new Error(message);
+  };
+  const waitForTraversalProgress = async (before, message) => {
+    const route = before.view.pose.traversal;
+    assert(route && [1, -1].includes(route.direction), 'Select a pending-route QA fixture.');
+    const after = await waitFor(value => {
+      const travel = value.view.pose.traversal;
+      return travel?.routeId !== route.routeId || travel?.direction !== route.direction
+        || travel?.distanceM !== route.distanceM;
+    }, message);
+    assert(hasActivePathProgress(route, after.view.pose.traversal),
+      'Stair distance must increase along the same active path and direction.');
+    return after;
   };
   const quiet = async (message, { paused = false } = {}) => {
     const before = state(), p = pose(before), l = look(before);
@@ -160,24 +181,22 @@ export async function runPhoneBrowserChecks({
       })) return;
       await check('Story pause, plain prose, focus and no revived two-pointer input', storyCheck);
     } else if (mode === 'traversal') {
-      if (!await check('pending route inspection is quiet; signed hold progress cancels cleanly', async () => {
+      if (!await check('pending route inspection is quiet; active-path hold progress cancels cleanly', async () => {
         await quiet('Viewing a pending route advanced it.');
         const before = state(), route = before.view.pose.traversal;
         assert([1, -1].includes(route.direction), 'The host route direction is not signed.');
         const a = down(control('traverse'), center(control('traverse')));
-        const after = await waitFor(value => value.view.pose.traversal?.routeId === route.routeId
-          && value.view.pose.traversal.distanceM !== route.distanceM, 'Hold did not advance the real pending route; use a mid-route fixture.');
+        const after = await waitForTraversalProgress(before, 'Hold did not advance the real pending route; use a mid-route fixture.');
         const travel = after.view.pose.traversal;
-        assert(travel.direction === route.direction && route.direction * (travel.distanceM - route.distanceM) > 0, 'Stair progress disagrees with its host direction.');
         measurements.traversal = { direction: route.direction, beforeM: route.distanceM, afterM: travel.distanceM };
         release(a, 'pointercancel'); await quiet('Cancelling the stair hold left progress running.');
       })) return;
       if (!await check('lost-capture retires stair hold; held move uses the pending route', async () => {
         const before = state(), a = down(control('traverse'), center(control('traverse')));
-        await waitFor(value => pose(value) !== pose(before), 'Lost-capture stair precondition did not advance.');
+        await waitForTraversalProgress(before, 'Lost-capture stair precondition did not advance.');
         release(a, 'lostpointercapture'); await quiet('Lost stair capture left progress running.');
         const middle = state(), b = beginMove();
-        await waitFor(value => pose(value) !== pose(middle), 'Held movement did not continue the existing host route.');
+        await waitForTraversalProgress(middle, 'Held movement did not continue the existing host route.');
         release(b); await quiet('Releasing movement kept stairs running.');
       })) return;
       await check('Story pauses pending-route hold and resumes without advancing', storyCheck);
