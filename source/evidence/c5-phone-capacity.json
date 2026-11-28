@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "profile": "hellmouth-authored-disc-slide-route-v1",
+  "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
+  "live": {
+    "acceptedReceipts": 12288,
+    "saveBytes": 6626458,
+    "requestedStepSeconds": 0.1,
+    "continuousInputCapacitySeconds": 1228.8000000000002,
+    "sourceClockBefore": 30,
+    "sourceClockAfter": 30,
+    "oldestRetryQuietBeforeAndAfterRestore": true,
+    "elapsedDesktopSeconds": 183.910291
+  },
+  "decoderFixtures": {
+    "legacyC4Still4096": true,
+    "longCommandIds": {
+      "length": 192,
+      "acceptedReceipts": 8439,
+      "saveBytes": 7999756,
+      "nextRefusal": "SAVE_BUDGET",
+      "unchanged": true
+    },
+    "priorF865BindingRefused": true
+  },
+  "limits": [
+    "Full command receipts retained; no pruning or hidden reset.",
+    "8MB byte guard can refuse before the receipt count for longer client IDs.",
+    "The long capacity run holds against the actual authored bench after a labeled valid-pose setup. It is not a phone FPS benchmark."
+  ]
+}

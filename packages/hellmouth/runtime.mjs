@@ -1,11 +1,12 @@
 // Optional consumer of the exact reviewed public package. No DOM/art decoder.
+import {createHash} from 'node:crypto';
 import {openWorld,assertWorldCompatible} from '@nautilus-engine/core/world';
 import {createInteractionState,openInteractionState,createInteractionActor,openInteractionActor,createInteractionQueries,previewInteraction,applyInteraction,walkActor,advanceTraversal} from '@nautilus-engine/core/interactions';
 import {generateCampaign,routeIdFor} from '../campaign/index.mjs';
 import {createStoryHost,HELLMOUTH_STORY_PROFILE} from '../story/index.mjs';
 import {copy,digest,freeze,requireThat} from '../campaign/data.mjs';
 import selection from '../../source/nautilus-selection.json' with {type:'json'};
-import {NATIVE_PROFILE,SLIDING_NATIVE_PROFILE,BODY_PROFILE,MAX_SAVE_BYTES,MAX_RECEIPTS,fields,checkedCommand,crossedPortals,canReachAnchor,pathLength,distance,pointIn} from './protocol.mjs';
+import {NATIVE_PROFILE,SLIDING_NATIVE_PROFILE,BODY_PROFILE,MAX_SAVE_BYTES,MAX_RECEIPTS,MAX_SLIDING_RECEIPTS,fields,checkedCommand,crossedPortals,canReachAnchor,pathLength,distance,pointIn} from './protocol.mjs';
 import {describePlace,unsupportedActions} from './presentation.mjs';
 import {SLIDING_PROFILE,createHellmouthSlidingQueries} from './sliding.mjs';
 const consumer={id:'revival-hellmouth-walk',contractVersion:1,
@@ -16,9 +17,11 @@ const resultEvents = error => ({ok:false,code:error.code || 'HELLMOUTH_REFUSED',
 
 // Internal factory: production calls it with the fixed accepted definition only.
 // Test-only schema fixtures do not become a selectable production map profile.
-export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-stop-v1'}={}) {
+export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-stop-v1',candidateValidation=movementProfile===SLIDING_PROFILE?'delta':'full'}={}) {
   requireThat(['legacy-box-stop-v1',SLIDING_PROFILE].includes(movementProfile),'MOVEMENT_PROFILE_UNSUPPORTED');
+  requireThat(['full','delta'].includes(candidateValidation)&&(movementProfile===SLIDING_PROFILE||candidateValidation==='full'),'CANDIDATE_VALIDATION_PROFILE');
   const sliding=movementProfile===SLIDING_PROFILE,profile=sliding?SLIDING_NATIVE_PROFILE:NATIVE_PROFILE;
+  const receiptLimit=sliding?MAX_SLIDING_RECEIPTS:MAX_RECEIPTS;
   const fixed=freeze(copy(definition)), fixedWorld=openWorld(fixed.world);
   assertWorldCompatible(fixedWorld,consumer);
   const fixedInteractions=createInteractionState({worldId:fixedWorld.id,stairs:fixed.stairRoutes});
@@ -27,7 +30,7 @@ export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-
   const fixedInteractionDigest=digest(fixedStaticInteractions);
   const initialActor=createInteractionActor({id:'hellmouth-player',position:fixed.spawn.position,floorId:fixed.spawn.floorId,
     heightM:BODY_PROFILE.heightM,radiusM:BODY_PROFILE.radiusM,speedMps:BODY_PROFILE.speedMps});
-  const bindingDigest=digest({definition:fixed,engineIdentity:selection.archiveSHA256,...(sliding?{movementProfile,sourceCrossings:'accepted-segments-v1'}:{})});
+  const bindingDigest=digest({definition:fixed,engineIdentity:selection.archiveSHA256,...(sliding?{movementProfile,sourceCrossings:'accepted-segments-v1',receiptLimit}:{})});
   function contextFor(story) {const snapshot=story.snapshot();return {runId:snapshot.runId,worldId:snapshot.worldId,mapId:fixed.mapId,bindingDigest,bodyProfileId:BODY_PROFILE.id};}
   const slidingQueries=sliding?createHellmouthSlidingQueries(fixedWorld,fixed.boundaries):null;
   const queriesFor = scene => slidingQueries || createInteractionQueries(scene.world,{actors:()=>[scene.actor]});
@@ -81,7 +84,7 @@ export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-
     fields(value,['kind','schemaVersion','profile','engineIdentity','bindingDigest','definition','stateRevision','receipts','scene','storySave'],'SAVE_VERSION');
     requireThat(value.kind==='revival-hellmouth-native-save' && value.schemaVersion===1 && value.profile===profile && value.engineIdentity===selection.archiveSHA256 && value.bindingDigest===bindingDigest,'SAVE_VERSION');
     requireThat(digest(value.definition)===fixedDefinitionDigest,'GEOMETRY_IDENTITY');
-    requireThat(Number.isSafeInteger(value.stateRevision) && value.stateRevision>=0 && Array.isArray(value.receipts) && value.receipts.length===value.stateRevision && value.receipts.length<=MAX_RECEIPTS,'RECEIPT_DATA');
+    requireThat(Number.isSafeInteger(value.stateRevision) && value.stateRevision>=0 && Array.isArray(value.receipts) && value.receipts.length===value.stateRevision && value.receipts.length<=receiptLimit,'RECEIPT_DATA');
     const story=storyHost(value.storySave), context=contextFor(story), ids=new Set();
     for(const [i,receipt] of value.receipts.entries()) {
       fields(receipt,['commandId','command','revision'],'RECEIPT_DATA');
@@ -99,13 +102,13 @@ export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-
     let value;try {value=JSON.parse(text);} catch {requireThat(false,'INVALID_JSON');}
     return checkedSave(value);
   }
-  function actionsFor(retained,story) {
+  function actionsFor(retained,story,acceptedLife) {
     const {actor,interactions}=retained.scene, currentPlaceId=story.snapshot().currentPlaceId;
     if(actor.traversal) return [];
     const actions=copy(unsupportedActions[currentPlaceId] || []);
     if(currentPlaceId==='place:Hellmouth') {
       const anchor=fixed.anchors.find(item=>item.actionId==='Hellmouth:learn-inscription');
-      const life=story.inspect().state.life;
+      const life=acceptedLife || story.inspect().state.life;
       const reason=life.magicKnown?'You already know the Word.':!canReachAnchor(actor,anchor)?'Stand beneath the inward script to reach it.':!story.previewInscription().available?'You cannot yet make sense of the script.':null;
       actions.unshift({actionId:anchor.actionId,label:'Trace the script with your finger',status:reason?'blocked':'available',reason});
     }
@@ -124,11 +127,37 @@ export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-
   return function createBoundHost({world,seed,runId,life,saved,persist=()=>true}={}) {
     let retained=saved===undefined?checkedSave({kind:'revival-hellmouth-native-save',schemaVersion:1,profile,engineIdentity:selection.archiveSHA256,bindingDigest,definition:fixed,stateRevision:0,receipts:[],
       scene:{world:fixedWorld,interactions:fixedInteractions,actor:initialActor},storySave:createStoryHost({world:world || generateCampaign({seed}),runId,life,storyProfile:HELLMOUTH_STORY_PROFILE}).save()}):decode(saved);
+    // Opt-in profile only: private static state was fully validated above. SDK
+    // operations return copied dynamic candidates; no caller receives these
+    // references. Complete untrusted restores still use checkedSave/decode.
+    let acceptedStory=sliding?storyHost(retained.storySave):null;
+    let acceptedStorySave=sliding?acceptedStory.save():null;
+    let acceptedLife=sliding?JSON.parse(retained.storySave).state.life:null;
+    let acceptedText=sliding?JSON.stringify(retained):null;
+    const textHash=text=>createHash('sha256').update(text).digest('hex');
+    let acceptedHash=sliding?textHash(acceptedText):null;
     let committing=false;
-    function accept(candidate) {
-      requireThat(!committing,'REENTRANT_COMMIT'); const next=checkedSave(candidate), text=JSON.stringify(next);
+    function accept(candidate,{trusted=false,sourceCandidate}={}) {
+      requireThat(!committing,'REENTRANT_COMMIT');
+      const next=sliding&&trusted?candidate:checkedSave(candidate),text=JSON.stringify(next);
+      requireThat(Buffer.byteLength(text)<=MAX_SAVE_BYTES,'SAVE_BUDGET');
+      const nextSource=sliding?(sourceCandidate || storyHost(next.storySave)):null;
+      if(sliding&&trusted) {
+        requireThat(next.stateRevision===retained.stateRevision+1&&next.receipts.length===next.stateRevision&&next.receipts.length<=receiptLimit,'RECEIPT_DATA');
+        requireThat(next.scene.actor.revision<=next.stateRevision&&next.scene.interactions.revision<=2*next.stateRevision&&nextSource.snapshot().stateRevision<=next.stateRevision,'STATE_REVISIONS');
+        requireThat(matchingPlace(next.scene.actor,nextSource.snapshot().currentPlaceId),'PASSAGE_POSE_MISMATCH');
+      }
+      const nextHash=sliding?textHash(text):null;
+      const nextSourceSave=sliding?(nextSource===acceptedStory?acceptedStorySave:nextSource.save()):null;
+      const nextLife=sliding&&nextSource!==acceptedStory?JSON.parse(next.storySave).state.life:acceptedLife;
       committing=true;
-      try {requireThat(persist({expected:digest(retained),save:text})===true,'COMMIT_DECLINED');retained=next;} finally {committing=false;}
+      try {
+        requireThat(persist({expected:sliding?acceptedHash:digest(retained),save:text})===true,'COMMIT_DECLINED');
+        if(sliding) {
+          acceptedLife=nextLife;acceptedStory=nextSource;acceptedStorySave=nextSourceSave;acceptedText=text;acceptedHash=nextHash;
+        }
+        retained=next;
+      } finally {committing=false;}
     }
     function innerCommand(story,outer,index,fields) {
       const snap=story.snapshot();
@@ -136,24 +165,26 @@ export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-
         runId:snap.runId,worldId:snap.worldId,stateRevision:snap.stateRevision,fromPlaceId:snap.currentPlaceId,...fields};
     }
     return Object.freeze({
-      inspect() {return freeze(copy({...retained,story:storyHost(retained.storySave).inspect()}));},
-      save() {return JSON.stringify(retained);},
+      inspect() {return freeze(copy({...retained,story:(acceptedStory || storyHost(retained.storySave)).inspect()}));},
+      save() {return sliding?acceptedText:JSON.stringify(retained);},
       snapshot() {
-        const story=storyHost(retained.storySave), snap=story.snapshot(), actor=retained.scene.actor, traversal=actor.traversal;
+        const story=acceptedStory || storyHost(retained.storySave), snap=story.snapshot(), actor=retained.scene.actor, traversal=actor.traversal;
         return freeze(copy({schemaVersion:1,context:contextFor(story),stateRevision:retained.stateRevision,storyRevision:snap.stateRevision,currentPlaceId:snap.currentPlaceId,
           pose:{position:actor.position,floorId:actor.floorId,motion:traversal?'traversing':'idle',traversal:traversal?{routeId:traversal.stairId,direction:traversal.direction,distanceM:traversal.distanceM,totalLengthM:pathLength(traversal.path)}:null},
-          story:describePlace(snap.currentPlaceId),actions:actionsFor(retained,story)}));
+          story:describePlace(snap.currentPlaceId),actions:actionsFor(retained,story,acceptedLife)}));
       },
       load(text) {try {requireThat(!committing,'REENTRANT_COMMIT');accept(decode(text));return {ok:true,events:[]};} catch(error) {return resultEvents(error);}},
       dispatch(input) {
         try {
           requireThat(!committing,'REENTRANT_COMMIT');
-          const story=storyHost(retained.storySave), context=contextFor(story), command=checkedCommand(input,context);
+          let story=acceptedStory || storyHost(retained.storySave),sourceForked=false;
+          const context=contextFor(story), command=checkedCommand(input,context);
+          const stageSource=()=>{if(sliding&&!sourceForked){story=storyHost(retained.storySave);sourceForked=true;}};
           const receipt=retained.receipts.find(item=>item.commandId===command.commandId);
           if(receipt) {requireThat(digest(command)===digest(receipt.command),'COMMAND_ID_COLLISION');return {ok:true,retry:true,stateRevision:receipt.revision,events:[]};}
           requireThat(command.stateRevision===retained.stateRevision,'STALE_COMMAND');
-          requireThat(retained.receipts.length<MAX_RECEIPTS,'RECEIPT_BUDGET');
-          const next=copy(retained), scene=next.scene, queries=queriesFor(scene), before=copy(scene.actor.position);
+          requireThat(retained.receipts.length<receiptLimit,'RECEIPT_BUDGET');
+          const next=sliding?{...retained,receipts:[...retained.receipts],scene:{...retained.scene}}:copy(retained), scene=next.scene, queries=queriesFor(scene), before=copy(scene.actor.position);
           let result,events=[],walkSegments=null;
           if(command.kind==='walk') {
             // The unbuilt destination is a declared capability boundary, not
@@ -178,6 +209,7 @@ export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-
             if(actionId==='Hellmouth:learn-inscription') {
               const anchor=fixed.anchors.find(item=>item.actionId===actionId);
               requireThat(story.snapshot().currentPlaceId==='place:Hellmouth' && canReachAnchor(scene.actor,anchor),'ANCHOR_NOT_REACHED');
+              stageSource();
               const learned=story.dispatch(innerCommand(story,command,0,{kind:'action',actionId}));
               requireThat(learned.ok,learned.code || 'STORY_REFUSED'); events.push(...learned.events);
             } else if(actionId.startsWith('stairs:')) {
@@ -189,7 +221,7 @@ export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-
             } else requireThat(false,'UNSUPPORTED_STORY_EFFECT');
           }
           if(result) {
-            requireThat(result.ok,result.code || 'MOVEMENT_REFUSED'); scene.actor=result.actor;scene.interactions=result.state;
+            requireThat(result.ok,result.code || 'MOVEMENT_REFUSED'); scene.actor=sliding?copy(result.actor):result.actor;scene.interactions=sliding?copy(result.state):result.state;
             events.push(...result.events.map((event,index)=>({...event,eventId:`hellmouth:${digest({...context,commandId:command.commandId,index})}`})));
             const segments=walkSegments || [{from:before,to:scene.actor.position}];
             const crossings=segments.flatMap(segment=>crossedPortals([...fixed.passages,...fixed.boundaries],segment.from,segment.to,retained.scene.actor.floorId));
@@ -201,13 +233,17 @@ export function bindHellmouthDefinition(definition,{movementProfile='legacy-box-
               const fromPlaceId=direction===1?portal.negativePlaceId:portal.positivePlaceId;
               if(story.snapshot().currentPlaceId!==fromPlaceId) continue;
               const exitId=direction===1?portal.forwardExitId:portal.backExitIds.find(id=>id!=='TheArrivals:exit:0' || !story.inspect().state.life.sneakedOut);
+              stageSource();
               const entered=story.dispatch(innerCommand(story,command,index,{kind:'travel',routeId:routeIdFor(exitId)}));
               requireThat(entered.ok,entered.code || 'STORY_REFUSED');events.push(...entered.events);
             }
           }
-          next.storySave=story.save();next.stateRevision++;next.receipts.push({commandId:command.commandId,command,revision:next.stateRevision});
-          accept(next);
-          return freeze({ok:true,stateRevision:retained.stateRevision,events});
+          next.storySave=sliding&&!sourceForked?acceptedStorySave:story.save();next.stateRevision++;
+          const addedReceipt={commandId:command.commandId,command,revision:next.stateRevision};next.receipts.push(sliding?copy(addedReceipt):addedReceipt);
+          accept(next,{trusted:sliding&&candidateValidation==='delta',sourceCandidate:story});
+          const response={ok:true,stateRevision:retained.stateRevision,events};
+          if(sliding&&walkSegments?.length)response.motion={schemaVersion:1,context:contextFor(story),stateRevision:retained.stateRevision,commandId:command.commandId,segments:walkSegments};
+          return sliding?freeze(copy(response)):freeze(response);
         } catch(error) {return resultEvents(error);}
       }
     });

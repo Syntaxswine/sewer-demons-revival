@@ -14,7 +14,15 @@ source/nautilus-selection.json. It carries its own NOTICE.md, original notices
 and applicable third-party licenses. Those remain in that package. A matching
 package version alone is not identity verification.
 
+The optional phone playtest also selects the separately installed public
+@nautilus-engine/renderer profile at source/renderer-selection.json. Its shared
+Three entry carries the package's original notices and Three MIT license. The
+browser build preserves those notices alongside its reachable runtime closure.
+The game-owned static glTF adapter renders the accepted Hellmouth A1/A2 asset
+composition selected in source/hellmouth-selection.json. No asset bytes or body
+dimensions are changed by this presentation adapter.
+
 The older tactics snapshot is private reference evidence. Its original code is
 excluded from this runtime package and Git delivery; only its provenance hashes
-are recorded in the source repository. No renderer, copied donor application,
-editor or original Twine interpreter is part of Revival's runtime distribution.
+are recorded in the source repository. Copied donor applications, editors and
+the original Twine interpreter remain outside Revival's runtime distribution.

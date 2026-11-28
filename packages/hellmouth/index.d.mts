@@ -13,7 +13,11 @@ export type NativeIntent = IntentContext & (
   {kind:'interact';payload:{actionId:string}} |
   {kind:'advance-traversal';payload:{seconds:number}}
 );
-export interface HostResult {ok:boolean;code?:string;retry?:boolean;stateRevision?:number;events:readonly unknown[]}
+export interface AcceptedMotion {
+  readonly schemaVersion:1;readonly context:Readonly<Context>;readonly stateRevision:number;readonly commandId:string;
+  readonly segments:ReadonlyArray<{readonly from:Readonly<Point>;readonly to:Readonly<Point>}>;
+}
+export interface HostResult {ok:boolean;code?:string;retry?:boolean;stateRevision?:number;events:readonly unknown[];readonly motion?:AcceptedMotion}
 export interface HellmouthHost {
   inspect():Readonly<Record<string,unknown>>;
   snapshot():Readonly<LocationSnapshot>;

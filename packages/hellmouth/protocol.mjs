@@ -4,6 +4,7 @@ export const SLIDING_NATIVE_PROFILE = 'hellmouth-authored-disc-slide-route-v1';
 export const BODY_PROFILE = Object.freeze({id:'human-standing-175-v1',heightM:1.75,radiusM:0.25,speedMps:2.4});
 export const MAX_SAVE_BYTES = 8_000_000;
 export const MAX_RECEIPTS = 4096;
+export const MAX_SLIDING_RECEIPTS = 12288;
 export const fields = (value, keys, code) => requireThat(value && typeof value === 'object' && !Array.isArray(value) && Object.keys(value).sort().join('|') === keys.slice().sort().join('|'),code);
 export const POINT_TOLERANCE=1e-7;
 export const pointIn = (point, bounds, epsilon=POINT_TOLERANCE) => ['x','y','h'].every(axis=>point[axis]>=bounds.min[axis]-epsilon && point[axis]<=bounds.max[axis]+epsilon);

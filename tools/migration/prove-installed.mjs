@@ -81,11 +81,13 @@ if(hasHellmouth) {
   if(finalGeometry) {
     copyFileSync(join(root,'tools/migration/sliding-scenario.mjs'),join(consumer,'sliding-scenario.mjs'));
     copyFileSync(join(root,'source/evidence/c4-final-commands.json'),join(consumer,'c4-final-commands.json'));
-    console.log(run(process.execPath,['installed-hellmouth.mjs','--sliding','--recipe','c4-final-commands.json'],consumer).trim());
+    console.log(run(process.execPath,['installed-hellmouth.mjs','--sliding','--recipe','c4-final-commands.json','--reference-snapshots','hellmouth-snapshots.json'],consumer).trim());
     const slidingReport=JSON.parse(readFileSync(join(consumer,'c5-sliding-report.json'),'utf8'));
     slidingReport.archives=report.archives;
     writeFileSync(join(evidenceRoot,'c5-sliding-installed.json'),JSON.stringify(slidingReport,null,2)+'\n');
     copyFileSync(join(consumer,'c5-sliding-snapshots.json'),join(evidenceRoot,'c5-sliding-snapshots.json'));
+    copyFileSync(join(consumer,'c5-phone-producer.json'),join(evidenceRoot,'c5-phone-producer.json'));
+    copyFileSync(join(consumer,'c5-sliding-final-save.json'),join(evidenceRoot,'c5-sliding-final-save.json'));
   }
 }
 const proof = JSON.parse(readFileSync(join(consumer,'proof-report.json'),'utf8'));
