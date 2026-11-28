@@ -1,0 +1,74 @@
+:: TheSty [hell]
+The gutway widens into a sty, and you know the smell before the light finds the shape
+of it: wet pork and sewage, the exact smell that closed over your face the night the
+sack came down. This is where they breed — the pig-demons, the kidnapper's kind — a
+wallow of vast pale sows and their farrow, and the boars that work the belly's
+worst, hauling meat to the chute, snatching the solitary off the surface to start
+the cycle again. One of the boars has noticed you. It is the size of the thing that
+took you. It may //be// the thing that took you.
+
+<<if $styCleared>>
+The boar you put down lies in its own wallow, and the rest of the sty has drawn back
+from it and from you, the sows curled around their farrow, watching, declining the
+fight a single dead boar has taught them to decline. You have killed one of the kind
+that kills your kind. It is not nothing. It is not, you suspect, going to be enough.
+
+<<link "Back to the gutway">><<goto "TheGutway">><</link>>
+<<link "Back to the breeding-dens">><<goto "TheBirthingDens">><</link>>
+<<link "On, to the great latrine">><<goto "TheLatrine">><</link>>
+<<else>>
+This is a true demon, not vermin, and a wall — it will most likely kill you, and you
+should know that going in, and know too that there is a debt here older than your
+good sense. You can try it. You can also walk away, the way the surface walks away
+from what it can't afford to fight.
+
+<<if not $styRecognized>>
+<<linkreplace "Look the boar in the face. Make sure it's the one.">>
+<<set $styRecognized to true>><<corrupt "head" "pig" 2>>
+You make yourself look, past the bulk and the wet and the small clever eyes, for the
+thing you have carried since the sack: a notch bitten from the left ear, an old brand
+gone shiny on the shoulder, the particular reek of wet pork that is the last clean
+memory you have of the world above. It's all there. It //is// the one — or it is one
+of a kind so alike it makes no difference, which is its own horror: that the thing
+which ended your life upstairs was not a monster singling you out but a //breeder//
+doing rounds, that you were never prey, only stock, a delivery it has half-forgotten
+making. It looks back at you with exactly that much interest: the mild, proprietary
+once-over a farmer gives an animal that got out, and might be worth the bother of
+fetching back.
+<</linkreplace>>
+<</if>>
+
+And at its flank something you had taken for a heap of discarded parts unfolds off the
+wallow's edge and rises with it — a grafted, the boar's own muck-hand, assembled out of
+whatever the dens had spare, too many borrowed arms opening at once. The sty does not
+send its breeder out alone.
+
+<<scentof `["pigdemon","grafted"]`>>
+<<link "Take the boar — settle the debt (this will likely kill you)">>
+  <<run setup.startFight(["pigdemon", "grafted"], "TheStyCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Walk away from the sty, back to the gutway">><<goto "TheGutway">><</link>>
+<<link "Skirt the wallow, back to the breeding-dens">><<goto "TheBirthingDens">><</link>>
+/* The latrine (and the deep heart beyond it) lies past the boar. Ways by: kill it,
+   or get past it. If you're wholly pig it reads you as kin and lets you through clean.
+   Otherwise you need the sty-hand's overalls — EARNED by working the dens (TheBirthingDens
+   issues "overalls"; the pig-shift corruption is the cost). Having them, the pass is free
+   and reusable (you keep the overalls). No overalls and not pig: no sneak, only the dens
+   (to work for them) or the fight. */
+<<if setup.becameClass() is "pig">>
+<<link "Walk straight past the boar, on to the great latrine — it takes you for its own">><<goto "TheLatrine">><</link>>
+<<elseif setup.has("overalls")>>
+<<link "Pull on the sty-hand's overalls and walk past — one more hand come to muck out, on to the great latrine">>
+  <<run setup.equip("overalls")>>
+  <<goto "TheLatrine">>
+<</link>>
+<<else>>
+The way past the boar, short of killing it, is to not read as prey — and bare and human-smelling
+you are exactly prey, a thing that walked up. The hands pass it daily and it never looks twice,
+because they wear the dens' own overalls and move like they've work to do. A set hangs on a hook by
+the trough back in the breeding-dens, if you put in a shift to earn it.
+<</if>>
+<</if>>
+
+

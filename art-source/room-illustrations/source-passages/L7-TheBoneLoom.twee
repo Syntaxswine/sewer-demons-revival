@@ -1,0 +1,36 @@
+:: TheBoneLoom [hell]
+A chamber strung floor to vault with a loom of living bone — long spars of it warping
+the grown flesh of the belly into new rooms, new walls, new houses, the architecture
+of the place weaving itself slowly out of skeleton and meat.
+
+Step in and the loom is working. Not fast — on the scale a glacier moves — but you can
+hear it: a slow creak of spar against socket, a wet draw as a fresh length of bone
+threads itself through the meat and pulls the weave tighter, the whole frame inching
+toward becoming a wall you could not tell from any other wall in the belly. This is how
+the place builds. It does not lay one stone on another. It grows the skeleton first and
+weaves the rest on after, and somewhere up in the dark of the vault, spars you cannot
+see are doing to the ceiling what these are doing to the walls.
+
+And caught in the loom, half-woven into the wall and then somehow //kept//, is a thing
+that should have been structure and became a creature instead: the grafted, an assembly
+of every spare part the loom had to hand, too many joints and not enough plan, pulling
+itself free of the weave it was meant to be and turning the wrongness of its many
+borrowed eyes on you.
+
+<<if $boneLoomCleared>>
+The grafted lies unstrung, its borrowed parts going slack and separate again, the loom
+already beginning to take them back, to try once more to weave a wall and not a thing.
+The way deeper hangs open past the loom.
+
+<<link "On, to a weeping wall">><<goto "TheWeepingWall">><</link>>
+<<link "Back to the gutway">><<goto "TheGutway">><</link>>
+<<else>>
+<<scentof "grafted">>
+<<link "Cut the grafted out of the loom">>
+  <<run setup.startFight("grafted", "TheBoneLoomCleared")>>
+  <<goto "Combat">>
+<</link>>
+<<link "Back to the gutway, away from the loom">><<goto "TheGutway">><</link>>
+<</if>>
+
+

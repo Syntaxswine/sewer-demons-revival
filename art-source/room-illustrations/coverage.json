@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 129,
-    "queuedPlaces": 58,
+    "selectedIllustrations": 133,
+    "queuedPlaces": 54,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -10463,17 +10463,53 @@
         "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
         "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
         "passageSha256": "dfc03d9359887be80dfa406c037c563249fb0b25ab3c9e4a12dec6a139af564b",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheSty.twee"
       },
       "originalDescription": "The gutway widens into a sty, and you know the smell before the light finds the shape of it: wet pork and sewage, the exact smell that closed over your face the night the sack came down. This is where they breed — the pig-demons, the kidnapper's kind — a wallow of vast pale sows and their farrow, and the boars that work the belly's worst, hauling meat to the chute, snatching the solitary off the surface to start the cycle again. One of the boars has noticed you. It is the size of the thing that took you. It may be the thing that took you.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "guarded-demon-sty",
+        "physicalLocationId": "TheSty",
+        "reason": "Initial wet breeding wallow, pale sows/farrow, living boar and one grafted muck-hand. TheStyCleared is a combat state here, not a second room. Conditional onward Latrine/kin/overalls/fight rules remain source; no free bypass or identified kidnapper is adopted."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L7/TheSty-v1.png",
+          "sha256": "2ed8b01b03e1d87e6ac3ec4de7872b6478d7fd9f6f98af15d6057d0fc7923bd6",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L7-TheSty-v1.jpg",
+          "thumbnailSha256": "ec06e043d36b52e73a8d78ad0ecf4b0d6a0fbe4bda0041a935d4bab8360b517a",
+          "recordPath": "art-source/room-illustrations/L7/TheSty/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L7/TheSty/v1.prompt.txt",
+          "promptSha256": "2489e839a4cd2add1e5aa705350f2a6cb848c56a0abb9eea59f232eac6bf5c18",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "One living bulky boar notices the viewer beside one assembled many-armed muck-hand.",
+              "Vast pale sows and small animal farrow occupy the wet wallow behind the guarded approach.",
+              "The old shoulder brand, small ear mark and ordinary worker-like patience retain the initial source encounter."
+            ],
+            "findings": [
+              "The picture does not confirm this individual as the original kidnapper or execute styRecognized.",
+              "Guarding the onward latrine is a narrative reading, not a geometry proof; kin/earned-overalls/fight conditions remain source rules, with no free bypass or earned overalls granted.",
+              "Initial uncleared encounter: neither combatant is dead or scattered; no TheStyCleared result."
+            ],
+            "incidentalInterpretation": [
+              "Upright adult boar body, ear/brand design, muck-hand joints, worker's muck-rake, waist wrappings and small organic/bone pickets. These unprovided props are not new weapons/items/stock or approved map fittings. Ceiling light and apparent path widths are unbound."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "guarded-demon-sty",
+          "physicalLocationId": "TheSty",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheBoneLoom",
@@ -10494,17 +10530,52 @@
         "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
         "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
         "passageSha256": "4f0c1ea515f3a464bc174a18bb04f43b0050cfdfc2931a3c5299d007f260798c",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheBoneLoom.twee"
       },
       "originalDescription": "A chamber strung floor to vault with a loom of living bone — long spars of it warping the grown flesh of the belly into new rooms, new walls, new houses, the architecture of the place weaving itself slowly out of skeleton and meat.\n\nStep in and the loom is working. Not fast — on the scale a glacier moves — but you can hear it: a slow creak of spar against socket, a wet draw as a fresh length of bone threads itself through the meat and pulls the weave tighter, the whole frame inching toward becoming a wall you could not tell from any other wall in the belly. This is how the place builds. It does not lay one stone on another. It grows the skeleton first and weaves the rest on after, and somewhere up in the dark of the vault, spars you cannot see are doing to the ceiling what these are doing to the walls.\n\nAnd caught in the loom, half-woven into the wall and then somehow kept, is a thing that should have been structure and became a creature instead: the grafted, an assembly of every spare part the loom had to hand, too many joints and not enough plan, pulling itself free of the weave it was meant to be and turning the wrongness of its many borrowed eyes on you.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "living-bone-construction-loom",
+        "physicalLocationId": "TheBoneLoom",
+        "reason": "Floor-to-vault living bone spars weave grown architecture around one still-caught grafted. TheBoneLoomCleared is the same chamber after combat, not another room; no initial cleared onward route or physical weaving mechanism."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L7/TheBoneLoom-v1.png",
+          "sha256": "b471cc247ee80851e99f14576718d0b10d9dd29ad390f715c10e0c591eefd6bb",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L7-TheBoneLoom-v1.jpg",
+          "thumbnailSha256": "fa7296edb54b09ab5728bce54a8a573aa7fc14522c0edf83b727809410a98c81",
+          "recordPath": "art-source/room-illustrations/L7/TheBoneLoom/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L7/TheBoneLoom/v1.prompt.txt",
+          "promptSha256": "e96a3692f8b4ed0c3c94d2b1e853448f905400b74efb9c57a035b5587af056c4",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Long living bone spars and sockets span floor to vault through tissue at different stages of becoming a wall.",
+              "One many-jointed many-eyed assembled creature remains partly embedded in the weave while extending limbs.",
+              "The dense loom interrupts the deeper approach; no defeated body or already-cleared onward opening."
+            ],
+            "findings": [
+              "The static illustration suggests tension/growth, not actual bone motion or wall generation.",
+              "Initial grafted before boneLoomCleared; this encounter is distinct from the Sty muck-hand and not a second depiction of one travelling NPC."
+            ],
+            "incidentalInterpretation": [
+              "Exact spar pattern, sockets, creature joints/eyes, room heights, tissue density and approach positions. No skeleton/species identity, cast, rig, collision or native weaving mechanism is adopted."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "living-bone-construction-loom",
+          "physicalLocationId": "TheBoneLoom",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheGutway",
@@ -10524,17 +10595,52 @@
         "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
         "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
         "passageSha256": "42cfce8f51cf35a28cbfc55c23e8eb1c08f7e30fce8ddfff610092bac13d265e",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheGutway.twee"
       },
       "originalDescription": "The gutway is the belly's main drag, and it is exactly what it sounds like: a great ribbed intestinal tube of a street, peristaltic, the walls slick and rhythmically working, moving you gently along whether you walk or not the way a gut moves what's in it.\n\nThere is a traffic, and you join it without deciding to. Other things move the gutway — hunched shapes, hauling shapes, a sow-thing going broad and slow down the middle — and none of them walk, exactly; they let the wall's slow squeeze pass them along and only steer, and you find your own feet have learned the trick already, planting to ride the contraction and not fight it. It is restful. That is the horror of it: how quickly the body agrees to be moved. The heads in the lining watch you learn it with the mild incuriosity of the long-digested, fixtures who rode this same current down once and stopped where they were set.\n\nThe floor is soft. You try not to think about where a gut's traffic is, in the end, always going.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "peristaltic-street",
+        "physicalLocationId": "TheGutway",
+        "reason": "Ribbed soft street with riding traffic, one broad sow-thing and heads grown into the lining. Sty/BoneLoom/Villi/Abscess/Cloaca are source links, not measured side-mouth placements. No electrical lamps or adopted forced-motion provider."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L7/TheGutway-v1.png",
+          "sha256": "cb73e4fe43a97b2b136d0262ceb2474e873237c258a9f1a01ea8444fb80f232f",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L7-TheGutway-v1.jpg",
+          "thumbnailSha256": "baabd41fb6b183688758c3ac103d4ad48602c909d8e6e77c30e40741de45f52b",
+          "recordPath": "art-source/room-illustrations/L7/TheGutway/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L7/TheGutway/v1.prompt.txt",
+          "promptSha256": "e2dbbf5f0f3d37d51829a0178d4bdf3f560efb68d05bb298df576e89f642e6e0",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "A long ribbed tissue tube with soft rolling floor and side-mouths reads as an inhabited street.",
+              "Hunched/hauling adult shapes and one broad slow sow-thing occupy the central traffic.",
+              "Several calm heads grow continuously into the lining, with one near head watching; no electrical streetlamps."
+            ],
+            "findings": [
+              "Braced/planted poses suggest riding contractions without proving automatic motion, comfort, camera or body behaviour.",
+              "Initial street before lampTalked; no dialogue/clue, corruption or fixture transformation is awarded."
+            ],
+            "incidentalInterpretation": [
+              "Adult inhabitant/face appearances, head scales, cloth/bundles, sow body and side-mouth positions. Sty/BoneLoom/Villi/Abscess/Cloaca links remain semantic; not all are pictured or bound to these openings."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "peristaltic-street",
+          "physicalLocationId": "TheGutway",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheVilli",
@@ -10554,17 +10660,52 @@
         "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
         "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
         "passageSha256": "c9cd6774474e8da4c74080768164e98f16b4b3873f1bd410959abb28f8f4da30",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheVilli.twee"
       },
       "originalDescription": "A passage where the walls are villi — millions of soft pale fingers the length of your arm, waving in a current you can't feel, lining the tube floor to roof, parting as you pass and closing behind, stroking you along with a gentleness that is its own horror because it is so clearly fond.\n\nThe deeper in you go the more they want of you. They are not random in their waving; up close each one is questing, the tip of it dimpled and damp, and they reach past where you'd brush them to find the warm parts — the wrist, the throat, the soft inside of the elbow — and settle there a moment, tasting, before the press of the passage carries you on and the next million take their turn. None of it hurts. It is closer to being groomed, or grazed, by something with all the time in the world and a great and patient appetite, and you walk faster, and faster, and the walls only stroke you the more warmly for hurrying.\n\nThey are absorbing something out of the air, or out of you; you come through the far end lighter, hungrier, and a little less sure how long the passage was or what it took as toll for the carrying.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "villus-lined-passage",
+        "physicalLocationId": "TheVilli",
+        "reason": "Pale flexible dimple-tipped villi line floor to roof around the travelling space; side tear leads toward GapCrossing. Gutway return/BirthingDens onward retained; no hard walkway, native clearance/carrying/toll proof or completed gap crossing."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L7/TheVilli-v1.png",
+          "sha256": "9350108f5d05c5c7a208ddbf65592d94ba18f4779cf4a4e3b3b07542abace0ab",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L7-TheVilli-v1.jpg",
+          "thumbnailSha256": "7b675646ef56e1fcf397952bd98c598225ed3a4a68371fbb40a5bb6776fdeb0a",
+          "recordPath": "art-source/room-illustrations/L7/TheVilli/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L7/TheVilli/v1.prompt.txt",
+          "promptSha256": "b10cb8c21b9419cd1745d371de704f842c1b0229736c500e4baba0651c327266",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Pale flexible rounded villi line the tube from floor to roof, with damp dimpled tips and varied static bends.",
+              "The central floor remains soft overlapping growth rather than an invented hard walkway.",
+              "A modest ragged side tear preserves the source approach toward GapCrossing, without previewing its bridge or low crossing."
+            ],
+            "findings": [
+              "Illustrative arm-length/body-scale reading is unmeasured; no clearance, speed, carrying, absorption or toll effect is established.",
+              "Empty initial passage: no body contact, inhabited tentacle creature, transformed player or completed traversal."
+            ],
+            "incidentalInterpretation": [
+              "Tip pores/dimples, tissue colour, fold density, illumination, chamber proportions and tear position. No actual count of millions or route geometry is claimed."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "villus-lined-passage",
+          "physicalLocationId": "TheVilli",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheBirthingDens",
@@ -14133,7 +14274,8 @@
         "bodyDigest": "f756f18ba1643f851fc4551a87d1e9dbad321d67e363f9fdb41de07faa9f4735"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial living guarded encounter before styCleared/styRecognized. One big boar and one assembled many-armed muck-hand, with sows/farrow in the wallow. Ear/brand/cast, worker rake/pickets, wrappings and illumination are art readings; no weapon stock or recognition of the actual kidnapper. The onward Latrine remains conditional on source kin/earned overalls/combat rules, not a free visual bypass."
     },
     {
       "passageId": "TheStyCleared",
@@ -14145,7 +14287,12 @@
         "bodyDigest": "884ef8c9763b7ffe431c07fa889d8ddeae8108d0985d2f3607b8b98e8abfe860"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": {
+        "physicalLocationId": "TheSty",
+        "pictureStatus": "state-variant-not-initial-image",
+        "reading": "Original post-combat flag/description at the same sty. The selected TheSty v1 keeps both combatants alive; it does not picture the dead boar/scattered muck-hand, execute combat or grant the opened onward state."
+      }
     },
     {
       "passageId": "TheBoneLoom",
@@ -14157,7 +14304,8 @@
         "bodyDigest": "7ff7908c96590fdaa471707ae07df45cf2f8e1d4058de64fa9d10c7ea97a86c7"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial working chamber with one many-eyed grafted still half-woven into the wall. Static tension suggests growth but certifies no animation/room-generation or physical mechanism. This is a distinct encounter from the Sty muck-hand, without a shared travelling NPC identity or adopted body rig."
     },
     {
       "passageId": "TheBoneLoomCleared",
@@ -14169,7 +14317,12 @@
         "bodyDigest": "f3b9e0247df24d627f5432b928d55150339aeb40037772845fbb09a7327b6c4f"
       },
       "coverageDisposition": "same-physical-location-as-canonical-place; supplemental state view to assess at its room batch",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": {
+        "physicalLocationId": "TheBoneLoom",
+        "pictureStatus": "state-variant-not-initial-image",
+        "reading": "Original post-combat boneLoomCleared state in the same chamber. No separate physical room. Initial picture has neither scattered defeated parts nor already-clear way to WeepingWall; original text/actions remain preserved."
+      }
     },
     {
       "passageId": "TheGutway",
@@ -14181,7 +14334,8 @@
         "bodyDigest": "c2efa4d21a2acab45957c04f2b4b47b503c070c4fcba3af2f5e237ca6eb0937f"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial peristaltic main street before lampTalked, traffic braced against/steered by grown lining and several grown-in heads. Faces are not mechanical streetlamps or exposed neck stumps. Static illustration does not execute forced motion, clue, head corruption or fixture transformation; five source connections remain semantic and not all are in frame."
     },
     {
       "passageId": "TheVilli",
@@ -14193,7 +14347,8 @@
         "bodyDigest": "f4f59a3e18bc4cef98a64d0406f82496e45fd72fb600c7567e7c46ef319a16df"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial pale villus-lined passage. Soft bent growths remain across floor as well as roof/walls; ragged side tear is the approach toward GapCrossing, not its bridge/low-crevice view. No body contact, certified clearance, carrying, absorption or gameplay toll. Exact count, arm-length reading, dimples, opening positions and light are unmeasured art choices."
     },
     {
       "passageId": "TheBirthingDens",
