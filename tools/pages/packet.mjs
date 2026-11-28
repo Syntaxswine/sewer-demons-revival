@@ -2,8 +2,9 @@ import { createHash } from 'node:crypto';
 import { existsSync, lstatSync, readdirSync, readFileSync, realpathSync } from 'node:fs';
 import { basename, dirname, extname, isAbsolute, join, relative, resolve, sep } from 'node:path';
 
-export const repository = 'Syntaxswine/sewer-demons-preview';
-export const siteUrl = 'https://syntaxswine.github.io/sewer-demons-preview/';
+export const repository = 'Syntaxswine/sewer-demons-revival';
+export const branch = 'codex/pages-preview';
+export const siteUrl = 'https://syntaxswine.github.io/sewer-demons-revival/';
 export const hash = bytes => createHash('sha256').update(bytes).digest('hex');
 const extensions = new Set(['.html', '.css', '.js', '.mjs', '.json', '.gltf', '.bin', '.png', '.jpg', '.jpeg', '.webp', '.svg', '.woff', '.woff2', '.ttf', '.txt', '.md']);
 const textExtensions = new Set(['.html', '.css', '.js', '.mjs', '.json', '.gltf', '.svg', '.txt', '.md']);
@@ -79,7 +80,7 @@ export function checkPacket(directory, expectedHash) {
   const path = join(directory, 'packet.json'), bytes = readFileSync(path);
   if (hash(bytes) !== expectedHash) fail('Packet identity differs from reviewed packet.');
   const packet = JSON.parse(bytes);
-  if (packet.kind !== 'sewer-demons-pages-packet-v1' || packet.repository !== repository || packet.siteUrl !== siteUrl) fail('Unexpected publication destination.');
+  if (packet.kind !== 'sewer-demons-pages-packet-v1' || packet.repository !== repository || packet.branch !== branch || packet.siteUrl !== siteUrl) fail('Unexpected publication destination.');
   checkAllowlist(join(directory, 'site'), packet);
   return packet;
 }

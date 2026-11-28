@@ -1,7 +1,7 @@
 import { mkdirSync, readFileSync, writeFileSync } from 'node:fs';
 import { dirname, join, resolve } from 'node:path';
 import { fileURLToPath } from 'node:url';
-import { checkAllowlist, distinctOutput, hash, readTree, repository, siteUrl } from './packet.mjs';
+import { branch, checkAllowlist, distinctOutput, hash, readTree, repository, siteUrl } from './packet.mjs';
 
 export function prepare({ site, allowlist, out }) {
   const input = resolve(site), target = distinctOutput(input, out);
@@ -21,7 +21,7 @@ export function prepare({ site, allowlist, out }) {
   }
   if (!contents.some(file => file.path === '.nojekyll')) writeFileSync(join(target, 'site', '.nojekyll'), '', { flag: 'wx' });
   const files = readTree(join(target, 'site'));
-  const packet = { kind: 'sewer-demons-pages-packet-v1', version: 1, repository, siteUrl,
+  const packet = { kind: 'sewer-demons-pages-packet-v1', version: 1, repository, branch, siteUrl,
     sourceCommit: reviewed.sourceCommit, inputAllowlistSha256: hash(allowlistBytes), files,
     totalBytes: files.reduce((sum, file) => sum + file.bytes, 0) };
   const bytes = Buffer.from(JSON.stringify(packet, null, 2) + '\n');

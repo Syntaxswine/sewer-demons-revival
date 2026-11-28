@@ -201,7 +201,10 @@ The user's later request explicitly adds a GitHub Pages preview and repeatable
 browser testing tools. GitHub returned HTTP 422 when Pages was requested on the
 private game repository: the current plan does not support it there. Architect
 created the separate public `Syntaxswine/sewer-demons-preview` repository for the
-audited prebuilt browser artifact. The game source repository remains private.
+audited prebuilt browser artifact. The user's subsequent instruction explicitly
+requests that the whole game repository be public; that instruction supersedes
+the separate-repository workaround. Use `Syntaxswine/sewer-demons-revival` with
+the dedicated artifact-only `codex/pages-preview` branch.
 
 Architect owns Pages settings, the preview publication branch and `tools/pages/`.
 Coder retains the browser producer, project-subpath checks, dependency audit and
@@ -212,7 +215,7 @@ work, machine paths and credentials outside the deployed tree. Do not put a
 personal GitHub token into Actions. Prebuilt branch publication needs no private
 engine build credential on GitHub runners.
 
-The intended URL is `https://syntaxswine.github.io/sewer-demons-preview/`.
+The intended URL is `https://syntaxswine.github.io/sewer-demons-revival/`.
 Verify the exact Pages commit/build and real project-prefix asset loads before
 reporting the playtest as live. This authorization does not waive the headless,
 installed-public-package, phone-input or actual-map acceptance gates above.

@@ -64,9 +64,12 @@ test('publication requires the explicit reviewed packet hash and rejects later f
   writeFileSync(join(out, 'site', 'index.html'), 'changed');
   assert.throws(() => checkPacket(out, result.sha256), /Changed public file/);
   writeFileSync(join(out, 'site', 'index.html'), readFileSync(join(f.site, 'index.html')));
-  const packet = JSON.parse(readFileSync(join(out, 'packet.json'))); packet.repository = 'other/repository';
-  const bytes = Buffer.from(JSON.stringify(packet)); writeFileSync(join(out, 'packet.json'), bytes);
-  assert.throws(() => checkPacket(out, hash(bytes)), /destination/);
+  const original = JSON.parse(readFileSync(join(out, 'packet.json')));
+  for (const change of [{ repository: 'other/repository' }, { branch: 'main' }, { siteUrl: 'https://other.example/' }]) {
+    const packet = { ...original, ...change }, bytes = Buffer.from(JSON.stringify(packet));
+    writeFileSync(join(out, 'packet.json'), bytes);
+    assert.throws(() => checkPacket(out, hash(bytes)), /destination/);
+  }
 });
 
 test('output cannot overwrite or be nested in the input tree', t => {
