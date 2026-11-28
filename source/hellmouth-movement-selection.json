@@ -5,20 +5,47 @@
   "defaultProfile": "hellmouth-authored-aabb-route-v1",
   "optInExport": "createHellmouthSlidingHost",
   "optInProfile": "hellmouth-authored-disc-slide-route-v1",
-  "bindingDigest": "b8245a8e2c44ae3ce0f894849c538a0a16234ae18c7fca7cfd16fe55245b0d35",
+  "bindingDigest": "0cdb4ca5b04f72fab4e0bf0f253bb9a3e740d791b525b5616ff88c5661060c58",
   "mapSelection": "source/hellmouth-selection.json",
   "engine": {
     "commit": "5d19e6198b25e14ef98caf8dbad04ba739f96506",
     "tree": "4504277cc6576a7c425c1c6668aa82041403c4bc",
     "package": "@nautilus-engine/core@0.10.0",
     "archiveSHA256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
-    "publicImports": ["@nautilus-engine/core/world", "@nautilus-engine/core/interactions", "@nautilus-engine/core/traversal"],
+    "publicImports": [
+      "@nautilus-engine/core/world",
+      "@nautilus-engine/core/interactions",
+      "@nautilus-engine/core/traversal"
+    ],
     "contactProfile": "disc-slide-v1",
     "slideFactor": 0.72,
     "maximumContacts": 4
   },
-  "body": {"heightM": 1.75, "radiusM": 0.25, "speedMps": 2.4, "horizontalContact": "upright disc", "support": "full conservative square swept footprint"},
+  "body": {
+    "heightM": 1.75,
+    "radiusM": 0.25,
+    "speedMps": 2.4,
+    "horizontalContact": "upright disc",
+    "support": "full conservative square swept footprint"
+  },
   "adaptation": "Host compiles the fixed world index once and uses the public contact solver. It retains the actual accepted segments, validates every segment through public SDK walk/support queries, and commits ordered original-source entries with physical state. The unbuilt-destination capability is checked on those segments before missing-support queries. No alternate move follows a semantic refusal.",
   "savePolicy": "Distinct immutable binding and profile; no implicit conversion between legacy C4 and sliding saves/commands. Same complete save budget, untrusted restore checks, source eligibility, route validator, safe-stop tie convention and atomic persistence.",
-  "limits": ["Actual accepted A2 layout A only", "No dynamic door binding in this profile", "Standing body only; authored stairs retain square sweep validation", "No falling or fluid physics", "Selected-fragment/no-ambient story profile; no extra clock for movement seconds", "No phone performance or browser-input claim from this headless checkpoint"]
+  "limits": [
+    "Actual accepted A2 layout A only",
+    "No dynamic door binding in this profile",
+    "Standing body only; authored stairs retain square sweep validation",
+    "No falling or fluid physics",
+    "Selected-fragment/no-ambient story profile; no extra clock for movement seconds",
+    "No phone performance or browser-input claim from this headless checkpoint"
+  ],
+  "receiptPolicy": {
+    "limit": 12288,
+    "legacyC4Limit": 4096,
+    "completeSaveByteLimit": 8000000,
+    "format": "complete original native command receipts; no pruning",
+    "prototypePolicy": "Prior f865 C5 binding refuses with SAVE_VERSION; no silent capacity-policy substitution",
+    "phoneStepSeconds": 0.1,
+    "maximumContinuousInputSeconds": 1228.8,
+    "notes": "Actions also use receipts. The complete byte bound remains authoritative; arbitrary long client IDs may reach it earlier. Phone command IDs are bounded to24 ASCII bytes."
+  }
 }

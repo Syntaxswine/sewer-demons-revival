@@ -3,7 +3,7 @@ import {join} from 'node:path';
 import {execFileSync} from 'node:child_process';
 import {sha256} from './source-reader.mjs';
 function filesIn(path) {return readdirSync(path, {withFileTypes: true}).flatMap(entry => entry.isDirectory() ? filesIn(join(path, entry.name)) : [join(path, entry.name)]);}
-for (const file of ['package.json', ...['packages','tools/migration','tests'].flatMap(filesIn)]) {
+for (const file of ['package.json', ...['packages','apps','tools/migration','tools/browser','tests'].flatMap(filesIn)]) {
   if (file.endsWith('.mjs')) execFileSync(process.execPath, ['--check', file]);
   if (file.endsWith('.json')) JSON.parse(readFileSync(file, 'utf8'));
 }

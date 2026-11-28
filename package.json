@@ -10,21 +10,28 @@
     "./story": "./packages/story/index.mjs",
     "./campaign/nautilus": "./packages/campaign/nautilus-binding.mjs",
     "./overmap-view": {"types": "./packages/overmap-view/index.d.mts", "import": "./packages/overmap-view/index.mjs"},
-    "./location-view": {"types": "./packages/location-view/index.d.mts", "import": "./packages/location-view/index.mjs"}
+    "./location-view": {"types": "./packages/location-view/index.d.mts", "import": "./packages/location-view/index.mjs"},
+    "./phone-ui": {"types":"./packages/phone-ui/browser.d.mts","import":"./packages/phone-ui/browser.mjs"},
+    "./phone-playtest": "./apps/hellmouth-playtest/main.mjs",
+    "./phone-playtest/session": "./apps/hellmouth-playtest/session.mjs"
   },
-  "files": ["packages/hellmouth/**", "packages/campaign/**", "packages/story/**", "packages/overmap-view/**", "packages/location-view/**", "assets/rooms/hellmouth/traversal-v1.json", "source/catalogue.json", "source/generation-policy.json", "source/nautilus-selection.json", "source/hellmouth-selection.json", "source/adaptations.json", "source/NOTICE.md"],
-  "peerDependencies": {"@nautilus-engine/core": "0.10.0"},
-  "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}},
+  "files": ["packages/hellmouth/**", "packages/campaign/**", "packages/story/**", "packages/overmap-view/**", "packages/location-view/**", "packages/phone-ui/**", "apps/hellmouth-playtest/**", "assets/rooms/hellmouth/traversal-v1.json", "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf", "assets/rooms/hellmouth/hellmouth-production.bin", "assets/rooms/hellmouth/hellmouth-a2-correction.bin", "assets/rooms/hellmouth/materials/*.png", "source/catalogue.json", "source/generation-policy.json", "source/nautilus-selection.json", "source/hellmouth-selection.json", "source/hellmouth-movement-selection.json", "source/renderer-selection.json", "source/adaptations.json", "source/NOTICE.md"],
+  "peerDependencies": {"@nautilus-engine/core": "0.10.0", "@nautilus-engine/renderer":"0.10.0"},
+  "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}, "@nautilus-engine/renderer":{"optional":true}},
   "engines": {"node": ">=22"},
   "scripts": {
     "check": "node tools/migration/check.mjs",
-    "test": "node --test tests/campaign/*.test.mjs tests/story/*.test.mjs tests/overmap-view/*.test.mjs tests/hellmouth/*.test.mjs tests/location-view/*.test.mjs",
+    "test": "node --test tests/campaign/*.test.mjs tests/story/*.test.mjs tests/overmap-view/*.test.mjs tests/hellmouth/*.test.mjs tests/location-view/*.test.mjs tests/phone-ui/*.test.mjs",
     "inventory": "node tools/migration/inventory.mjs",
     "report:generation": "node tools/migration/generation-report.mjs",
     "test:installed": "node tools/migration/prove-installed.mjs",
     "test:hellmouth-kernel": "node --test tests/hellmouth/runtime-cases.mjs",
     "test:hellmouth-sliding": "node --test tests/hellmouth/sliding-cases.mjs",
     "test:hellmouth-sliding-map": "node tools/migration/sliding-scenario.mjs --out tmp/c5-sliding",
+    "test:phone-host": "node --test tests/hellmouth/session-cases.mjs",
+    "build:phone": "node tools/browser/build.mjs",
+    "test:phone-closure": "node tools/browser/prove-closure.mjs",
+    "dev:phone": "node tools/browser/serve.mjs",
     "test:hellmouth-flat": "node tools/migration/hellmouth-scenario.mjs --out tmp/hellmouth-flat --previous-flat-save source/evidence/c4-flat-save.json",
     "test:hellmouth": "node tools/migration/hellmouth-scenario.mjs --out tmp/hellmouth-final --previous-flat-save source/evidence/c4-flat-save.json"
   }
