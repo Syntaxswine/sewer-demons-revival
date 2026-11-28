@@ -170,8 +170,8 @@ Run each mode at **390x844 and 360x800** against restored real-map fixtures:
   Story pause/plain text/focus/resume. Movement must actually occur before a
   release can pass; an obstructed fixture fails with an explanatory message.
 - `traversal`: a complete decoded mid-route fixture with enough route remaining
-  for several short holds. Checks quiet inspection, host-signed progress,
-  pointer-cancel/lost-capture release, held-pad continuation and Story pause.
+  for several short holds. Checks quiet inspection, increasing active-path distance
+  with retained signed direction, pointer-cancel/lost-capture release, held-pad continuation and Story pause.
   It neither chooses a direction nor teleports/loads a route. A near-landing
   fixture can fail its progress precondition; restore a suitable mid-route save.
 - `action`: an idle fixture with a host-offered available action and a movement
@@ -213,3 +213,71 @@ exclusion; the separate QA build and production-site audit remain Coder's scope.
 No optional installed binding, accepted art, runtime, root build or public-site
 configuration changed. No helper was launched or retained. Browser-mode result
 counts must be recorded from the supplied real C5 harness before acceptance.
+
+
+## U3.1 active-path distance correction
+
+Correction baseline: `c181c1b2446309c661e45b1bf8f67f5bec625e93`.
+Coder reported the initial real 390x844 QA run: walking **6/6**, first-down
+mid-route **5/5**, return-up mid-route **2 passed / 1 failed**, with cleanup
+passing. The reverse failure was the driver's signed-distance expectation.
+These are the historical results of the original driver, not a corrected rerun.
+
+The byte-verified public core archive remains
+`4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20`,
+source pin `5d19e6198b25e14ef98caf8dbad04ba739f96506`, recorded in
+[the SDK selection](../../source/nautilus-selection.json). Direct inspection of
+that exact archive confirms `packages/interactions/actions.js`:
+
+- Line 55 reverses the selected stair path for direction `-1`.
+- Line 78 initializes either selected path at `distanceM: 0`.
+- Line 150 advances to `min(pathLength, distanceM + speed * seconds)`.
+
+The inspected SDK file's SHA256 is
+`e56d2adebdc680a1ab1eb152fc1ec8a6b46b2ec9079f4d64308871d509d507eb`.
+The unchanged [Hellmouth runtime](../../packages/hellmouth/runtime.mjs) exposes
+that selected-path distance directly in its snapshot. Therefore `distanceM`
+increases for both `direction: 1` and `direction: -1`. The sign records the
+chosen authored endpoint direction; it does not multiply the progress delta.
+
+The browser driver's test-only `hasActivePathProgress(before, after)` now
+requires the same nonempty `routeId`, the same legal direction (`1` or `-1`),
+finite nonnegative starting distance and strictly increasing finite distance.
+The initial hold, lost-capture hold and held-pad continuation all use this check.
+Stalls time out within the existing bound; decreasing distance, changed route or
+changed direction fail. No command changes route direction. Cancellation,
+quiet-inspection, Story pause, cleanup and timing limits retain their prior scope.
+
+[The focused regression](../../tests/phone-ui/browser-live.test.mjs) uses the
+already accepted [fixed C4 producer bridge](../../tests/location-view/fixtures/c4-final-bridge.json),
+producer `f6a8ba3e45bea501c08f5a91b9caa68c4770b93d` with the same pinned core.
+Its 36 adjacent advance/snapshot pairs cover both routes and both directions
+(nine pairs each), including reverse distance `1.2` increasing to
+`1.7999999999999998`. They are recorded actual-map installed producer evidence,
+not invented route fixtures. Negative regressions reject stalled/decreasing
+progress, switched identity, missing traversal and malformed numeric/sign data.
+These checks exercise the same predicate used by the browser driver; they do
+not replay the native SDK or replace the pending actual-harness rerun.
+
+Reproduce from this branch:
+
+```powershell
+node --check tests/phone-ui/browser-live.mjs
+node --check tests/phone-ui/browser-live.test.mjs
+node --test tests/phone-ui/*.test.mjs
+npm run check
+npm test
+git diff --check
+```
+
+The corrected real-browser rerun remains with Coder's fixed QA harness. No new
+preview/server or browser session was started for this correction. Synthetic DOM
+handler coverage remains distinct from physical touch, native capture and device
+behavior. No runtime, shared contract, package root or production-site change.
+
+
+Correction validation: six focused regressions pass; both changed modules pass
+`node --check` and inert import/invalid-boundary checks; `npm run check` passes;
+`npm test` passes **266/266** (the 260-case baseline plus six new cases).
+Documentation links and `git diff --check` pass. These results establish the
+headless correction only; no corrected live-browser result is claimed.
