@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-authoring-check-v1",
+  "result": "pass",
+  "sourceArt": {
+    "canonicalEntries": 187,
+    "passageDispositions": 245,
+    "realmProfiles": 9,
+    "formFamilies": 7,
+    "directAliases": 15,
+    "sourceImagesAndRecordsChecked": 187
+  },
+  "geometry": {
+    "sourceTriangles": 6228,
+    "productionTriangles": 2196,
+    "productionFraction": 0.35260115606936415,
+    "productionMeshes": 183,
+    "supports": 5,
+    "blockers": 178,
+    "ports": 2,
+    "anchors": 6,
+    "emptyReservedZones": 2
+  },
+  "evidence": {
+    "cataloguePortability": "Actual LF and CRLF forms pass the declared generated-catalogue-crlf-to-lf-v1 policy; a changed canonical ID refuses. Immutable original source/media/record bytes are not normalized.",
+    "flatSupport": "Exact clipped triangle area over finite non-overlapping panels",
+    "clearance": "Continuous slab sweep with expanded conservative construction blockers, both directions; standard actor and full1m lane",
+    "export": "All native positions/normals/UVs/triangles compared with decoded exported glTF; determinant+1 conversion once",
+    "mate": "Two-shell empty fixture, outer collars butt; full square on assembled support union at all four proper turns; no source route adoption"
+  },
+  "transforms": [
+    {
+      "quarterTurn": 0,
+      "determinant": 1,
+      "seamFullSquareSupported": true
+    },
+    {
+      "quarterTurn": 1,
+      "determinant": 1,
+      "seamFullSquareSupported": true
+    },
+    {
+      "quarterTurn": 2,
+      "determinant": 1,
+      "seamFullSquareSupported": true
+    },
+    {
+      "quarterTurn": 3,
+      "determinant": 1,
+      "seamFullSquareSupported": true
+    }
+  ],
+  "negativeCases": [
+    {
+      "case": "actual-catalogue-content-drift",
+      "result": "refused"
+    },
+    {
+      "case": "alias-cycle",
+      "result": "refused"
+    },
+    {
+      "case": "alias-missing-target",
+      "result": "refused"
+    },
+    {
+      "case": "mirror",
+      "result": "refused"
+    },
+    {
+      "case": "scale",
+      "result": "refused"
+    },
+    {
+      "case": "missing-endpoint-support",
+      "result": "refused"
+    },
+    {
+      "case": "support-height-not-mesh",
+      "result": "refused"
+    },
+    {
+      "case": "incompatible-port-width",
+      "result": "refused"
+    },
+    {
+      "case": "thin-blocker",
+      "result": "refused"
+    },
+    {
+      "case": "insufficient-headroom",
+      "result": "refused"
+    },
+    {
+      "case": "unmated-seam-is-not-landing",
+      "result": "refused"
+    }
+  ],
+  "limits": [
+    "This authoring checker is not Nautilus, not actual SDK motion and not a replacement provider.",
+    "A single measured prototype and self-mate fixture do not demonstrate reuse across source locations or a whole campaign.",
+    "Unmatched seams and all source route bindings remain unavailable until independently adopted.",
+    "No items, cast, source effects, special routes or renderer/playability claims."
+  ]
+}

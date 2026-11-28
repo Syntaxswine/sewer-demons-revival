@@ -1,0 +1,7217 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-measured-construction-v1",
+  "geometryId": "dry-masonry-vaulted-bay-v1",
+  "units": "metres",
+  "coordinateFrame": "right-handed native x,y,h; +y far door; floor centre origin",
+  "bounds": {
+    "min": {
+      "x": -2.25,
+      "y": -4.0,
+      "h": -0.15
+    },
+    "max": {
+      "x": 2.25,
+      "y": 4.0,
+      "h": 3.65
+    }
+  },
+  "bodyProfile": {
+    "id": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25,
+    "supportFootprint": "square"
+  },
+  "floors": [
+    {
+      "id": "floor.dry-bay",
+      "surfaceH": 0,
+      "narrativeLevelIsNotPhysicalFloor": true
+    }
+  ],
+  "constructions": [
+    {
+      "id": "floor.central",
+      "meshId": "floor.central",
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": -2.8,
+          "h": -0.15
+        },
+        "max": {
+          "x": 0.8,
+          "y": 2.8,
+          "h": 0.0
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "floor.left",
+      "meshId": "floor.left",
+      "bounds": {
+        "min": {
+          "x": -2.0,
+          "y": -3.0,
+          "h": -0.15
+        },
+        "max": {
+          "x": -0.8,
+          "y": 3.0,
+          "h": 0.0
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "floor.right",
+      "meshId": "floor.right",
+      "bounds": {
+        "min": {
+          "x": 0.8,
+          "y": -3.0,
+          "h": -0.15
+        },
+        "max": {
+          "x": 2.0,
+          "y": 3.0,
+          "h": 0.0
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "floor.return-collar",
+      "meshId": "floor.return-collar",
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": -4.0,
+          "h": -0.15
+        },
+        "max": {
+          "x": 0.8,
+          "y": -2.8,
+          "h": 0.0
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "floor.far-collar",
+      "meshId": "floor.far-collar",
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": 2.8,
+          "h": -0.15
+        },
+        "max": {
+          "x": 0.8,
+          "y": 4.0,
+          "h": 0.0
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "wall.left.bay-0",
+      "meshId": "wall.left.bay-0",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -2.0,
+          "y": -1.0,
+          "h": 2.2
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "wall.right.bay-0",
+      "meshId": "wall.right.bay-0",
+      "bounds": {
+        "min": {
+          "x": 2.0,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.25,
+          "y": -1.0,
+          "h": 2.2
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "wall.left.bay-1",
+      "meshId": "wall.left.bay-1",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -2.0,
+          "y": 1.0,
+          "h": 2.2
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "wall.right.bay-1",
+      "meshId": "wall.right.bay-1",
+      "bounds": {
+        "min": {
+          "x": 2.0,
+          "y": -1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.25,
+          "y": 1.0,
+          "h": 2.2
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "wall.left.bay-2",
+      "meshId": "wall.left.bay-2",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -2.0,
+          "y": 3.25,
+          "h": 2.2
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "wall.right.bay-2",
+      "meshId": "wall.right.bay-2",
+      "bounds": {
+        "min": {
+          "x": 2.0,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.25,
+          "y": 3.25,
+          "h": 2.2
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-00",
+      "meshId": "roof.bay-0.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": -3.25,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": -1.0,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-01",
+      "meshId": "roof.bay-0.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": -3.25,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": -1.0,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-02",
+      "meshId": "roof.bay-0.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": -3.25,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": -1.0,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-03",
+      "meshId": "roof.bay-0.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": -3.25,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": -1.0,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-04",
+      "meshId": "roof.bay-0.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": -3.25,
+          "h": 2.8
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": -1.0,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-05",
+      "meshId": "roof.bay-0.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": -3.25,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": -1.0,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-06",
+      "meshId": "roof.bay-0.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": -3.25,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": -1.0,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-07",
+      "meshId": "roof.bay-0.segment-07",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": -3.25,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": -1.0,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-08",
+      "meshId": "roof.bay-0.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": -3.25,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": 1.125,
+          "y": -1.0,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-09",
+      "meshId": "roof.bay-0.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": -3.25,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": -1.0,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-10",
+      "meshId": "roof.bay-0.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": -3.25,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": -1.0,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-11",
+      "meshId": "roof.bay-0.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -3.25,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": -1.0,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-12",
+      "meshId": "roof.bay-0.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": -3.25,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.0,
+          "y": -1.0,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-13",
+      "meshId": "roof.bay-0.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": -3.25,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": -1.0,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-14",
+      "meshId": "roof.bay-0.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": -3.25,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": -1.0,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-15",
+      "meshId": "roof.bay-0.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": -3.25,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": -1.0,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-16",
+      "meshId": "roof.bay-0.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": -3.25,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": -1.0,
+          "y": -1.0,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-17",
+      "meshId": "roof.bay-0.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": -3.25,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": -1.0,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-18",
+      "meshId": "roof.bay-0.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": -3.25,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": -1.0,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-19",
+      "meshId": "roof.bay-0.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": -3.25,
+          "h": 2.8
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": -1.0,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-20",
+      "meshId": "roof.bay-0.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": -3.25,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": -1.0,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-21",
+      "meshId": "roof.bay-0.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": -3.25,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": -1.0,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-22",
+      "meshId": "roof.bay-0.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": -3.25,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": -1.0,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-0.segment-23",
+      "meshId": "roof.bay-0.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -3.25,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": -1.0,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-00",
+      "meshId": "roof.bay-1.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": -1.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": 1.0,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-01",
+      "meshId": "roof.bay-1.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": -1.0,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": 1.0,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-02",
+      "meshId": "roof.bay-1.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": -1.0,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": 1.0,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-03",
+      "meshId": "roof.bay-1.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": -1.0,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": 1.0,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-04",
+      "meshId": "roof.bay-1.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": -1.0,
+          "h": 2.8
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": 1.0,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-05",
+      "meshId": "roof.bay-1.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": -1.0,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": 1.0,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-06",
+      "meshId": "roof.bay-1.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": -1.0,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": 1.0,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-07",
+      "meshId": "roof.bay-1.segment-07",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": -1.0,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": 1.0,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-08",
+      "meshId": "roof.bay-1.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": -1.0,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": 1.125,
+          "y": 1.0,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-09",
+      "meshId": "roof.bay-1.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": -1.0,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": 1.0,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-10",
+      "meshId": "roof.bay-1.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": -1.0,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": 1.0,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-11",
+      "meshId": "roof.bay-1.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -1.0,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": 1.0,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-12",
+      "meshId": "roof.bay-1.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": -1.0,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.0,
+          "y": 1.0,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-13",
+      "meshId": "roof.bay-1.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": -1.0,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": 1.0,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-14",
+      "meshId": "roof.bay-1.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": -1.0,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": 1.0,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-15",
+      "meshId": "roof.bay-1.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": -1.0,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": 1.0,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-16",
+      "meshId": "roof.bay-1.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": -1.0,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": -1.0,
+          "y": 1.0,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-17",
+      "meshId": "roof.bay-1.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": -1.0,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": 1.0,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-18",
+      "meshId": "roof.bay-1.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": -1.0,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": 1.0,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-19",
+      "meshId": "roof.bay-1.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": -1.0,
+          "h": 2.8
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": 1.0,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-20",
+      "meshId": "roof.bay-1.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": -1.0,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": 1.0,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-21",
+      "meshId": "roof.bay-1.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": -1.0,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": 1.0,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-22",
+      "meshId": "roof.bay-1.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": -1.0,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": 1.0,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-1.segment-23",
+      "meshId": "roof.bay-1.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -1.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": 1.0,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-00",
+      "meshId": "roof.bay-2.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": 1.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": 3.25,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-01",
+      "meshId": "roof.bay-2.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": 1.0,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": 3.25,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-02",
+      "meshId": "roof.bay-2.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": 1.0,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": 3.25,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-03",
+      "meshId": "roof.bay-2.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": 1.0,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": 3.25,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-04",
+      "meshId": "roof.bay-2.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": 1.0,
+          "h": 2.8
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": 3.25,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-05",
+      "meshId": "roof.bay-2.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": 1.0,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": 3.25,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-06",
+      "meshId": "roof.bay-2.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": 1.0,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": 3.25,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-07",
+      "meshId": "roof.bay-2.segment-07",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": 1.0,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": 3.25,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-08",
+      "meshId": "roof.bay-2.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": 1.0,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": 1.125,
+          "y": 3.25,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-09",
+      "meshId": "roof.bay-2.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": 1.0,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": 3.25,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-10",
+      "meshId": "roof.bay-2.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": 1.0,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": 3.25,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-11",
+      "meshId": "roof.bay-2.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": 1.0,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": 3.25,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-12",
+      "meshId": "roof.bay-2.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": 1.0,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.0,
+          "y": 3.25,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-13",
+      "meshId": "roof.bay-2.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": 1.0,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": 3.25,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-14",
+      "meshId": "roof.bay-2.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": 1.0,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": 3.25,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-15",
+      "meshId": "roof.bay-2.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": 1.0,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": 3.25,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-16",
+      "meshId": "roof.bay-2.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": 1.0,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": -1.0,
+          "y": 3.25,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-17",
+      "meshId": "roof.bay-2.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": 1.0,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": 3.25,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-18",
+      "meshId": "roof.bay-2.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": 1.0,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": 3.25,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-19",
+      "meshId": "roof.bay-2.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": 1.0,
+          "h": 2.8
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": 3.25,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-20",
+      "meshId": "roof.bay-2.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": 1.0,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": 3.25,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-21",
+      "meshId": "roof.bay-2.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": 1.0,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": 3.25,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-22",
+      "meshId": "roof.bay-2.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": 1.0,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": 3.25,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "roof.bay-2.segment-23",
+      "meshId": "roof.bay-2.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": 1.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": 3.25,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-00",
+      "meshId": "rib.0.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.92340303,
+          "y": -1.08,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": -0.92,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-01",
+      "meshId": "rib.0.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.8738961,
+          "y": -1.08,
+          "h": 2.34879986
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": -0.92,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-02",
+      "meshId": "rib.0.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.79232629,
+          "y": -1.08,
+          "h": 2.49505371
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": -0.92,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-03",
+      "meshId": "rib.0.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.68008928,
+          "y": -1.08,
+          "h": 2.63625911
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": -0.92,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-04",
+      "meshId": "rib.0.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.53910548,
+          "y": -1.08,
+          "h": 2.77
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": -0.92,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-05",
+      "meshId": "rib.0.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.37178716,
+          "y": -1.08,
+          "h": 2.89398803
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": -0.92,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-06",
+      "meshId": "rib.0.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.18099717,
+          "y": -1.08,
+          "h": 3.00610173
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": -0.92,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-07",
+      "meshId": "rib.0.segment-07",
+      "bounds": {
+        "min": {
+          "x": 0.97,
+          "y": -1.08,
+          "h": 3.10442281
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": -0.92,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-08",
+      "meshId": "rib.0.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.74240586,
+          "y": -1.08,
+          "h": 3.18726896
+        },
+        "max": {
+          "x": 1.125,
+          "y": -0.92,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-09",
+      "meshId": "rib.0.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.50210895,
+          "y": -1.08,
+          "h": 3.25322267
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": -0.92,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-10",
+      "meshId": "rib.0.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.25322081,
+          "y": -1.08,
+          "h": 3.30115544
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": -0.92,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-11",
+      "meshId": "rib.0.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -1.08,
+          "h": 3.33024714
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": -0.92,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-12",
+      "meshId": "rib.0.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": -1.08,
+          "h": 3.33024714
+        },
+        "max": {
+          "x": 0.0,
+          "y": -0.92,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-13",
+      "meshId": "rib.0.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": -1.08,
+          "h": 3.30115544
+        },
+        "max": {
+          "x": -0.25322081,
+          "y": -0.92,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-14",
+      "meshId": "rib.0.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": -1.08,
+          "h": 3.25322267
+        },
+        "max": {
+          "x": -0.50210895,
+          "y": -0.92,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-15",
+      "meshId": "rib.0.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": -1.08,
+          "h": 3.18726896
+        },
+        "max": {
+          "x": -0.74240586,
+          "y": -0.92,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-16",
+      "meshId": "rib.0.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": -1.08,
+          "h": 3.10442281
+        },
+        "max": {
+          "x": -0.97,
+          "y": -0.92,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-17",
+      "meshId": "rib.0.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": -1.08,
+          "h": 3.00610173
+        },
+        "max": {
+          "x": -1.18099717,
+          "y": -0.92,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-18",
+      "meshId": "rib.0.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": -1.08,
+          "h": 2.89398803
+        },
+        "max": {
+          "x": -1.37178716,
+          "y": -0.92,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-19",
+      "meshId": "rib.0.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": -1.08,
+          "h": 2.77
+        },
+        "max": {
+          "x": -1.53910548,
+          "y": -0.92,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-20",
+      "meshId": "rib.0.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": -1.08,
+          "h": 2.63625911
+        },
+        "max": {
+          "x": -1.68008928,
+          "y": -0.92,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-21",
+      "meshId": "rib.0.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": -1.08,
+          "h": 2.49505371
+        },
+        "max": {
+          "x": -1.79232629,
+          "y": -0.92,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-22",
+      "meshId": "rib.0.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": -1.08,
+          "h": 2.34879986
+        },
+        "max": {
+          "x": -1.8738961,
+          "y": -0.92,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.0.segment-23",
+      "meshId": "rib.0.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -1.08,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.92340303,
+          "y": -0.92,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-00",
+      "meshId": "rib.1.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.92340303,
+          "y": 0.92,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": 1.08,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-01",
+      "meshId": "rib.1.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.8738961,
+          "y": 0.92,
+          "h": 2.34879986
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": 1.08,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-02",
+      "meshId": "rib.1.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.79232629,
+          "y": 0.92,
+          "h": 2.49505371
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": 1.08,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-03",
+      "meshId": "rib.1.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.68008928,
+          "y": 0.92,
+          "h": 2.63625911
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": 1.08,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-04",
+      "meshId": "rib.1.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.53910548,
+          "y": 0.92,
+          "h": 2.77
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": 1.08,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-05",
+      "meshId": "rib.1.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.37178716,
+          "y": 0.92,
+          "h": 2.89398803
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": 1.08,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-06",
+      "meshId": "rib.1.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.18099717,
+          "y": 0.92,
+          "h": 3.00610173
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": 1.08,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-07",
+      "meshId": "rib.1.segment-07",
+      "bounds": {
+        "min": {
+          "x": 0.97,
+          "y": 0.92,
+          "h": 3.10442281
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": 1.08,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-08",
+      "meshId": "rib.1.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.74240586,
+          "y": 0.92,
+          "h": 3.18726896
+        },
+        "max": {
+          "x": 1.125,
+          "y": 1.08,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-09",
+      "meshId": "rib.1.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.50210895,
+          "y": 0.92,
+          "h": 3.25322267
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": 1.08,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-10",
+      "meshId": "rib.1.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.25322081,
+          "y": 0.92,
+          "h": 3.30115544
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": 1.08,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-11",
+      "meshId": "rib.1.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": 0.92,
+          "h": 3.33024714
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": 1.08,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-12",
+      "meshId": "rib.1.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": 0.92,
+          "h": 3.33024714
+        },
+        "max": {
+          "x": 0.0,
+          "y": 1.08,
+          "h": 3.65
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-13",
+      "meshId": "rib.1.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": 0.92,
+          "h": 3.30115544
+        },
+        "max": {
+          "x": -0.25322081,
+          "y": 1.08,
+          "h": 3.63759505
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-14",
+      "meshId": "rib.1.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": 0.92,
+          "h": 3.25322267
+        },
+        "max": {
+          "x": -0.50210895,
+          "y": 1.08,
+          "h": 3.60059245
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-15",
+      "meshId": "rib.1.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": 0.92,
+          "h": 3.18726896
+        },
+        "max": {
+          "x": -0.74240586,
+          "y": 1.08,
+          "h": 3.53962532
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-16",
+      "meshId": "rib.1.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": 0.92,
+          "h": 3.10442281
+        },
+        "max": {
+          "x": -0.97,
+          "y": 1.08,
+          "h": 3.45573684
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-17",
+      "meshId": "rib.1.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": 0.92,
+          "h": 3.00610173
+        },
+        "max": {
+          "x": -1.18099717,
+          "y": 1.08,
+          "h": 3.35036234
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-18",
+      "meshId": "rib.1.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": 0.92,
+          "h": 2.89398803
+        },
+        "max": {
+          "x": -1.37178716,
+          "y": 1.08,
+          "h": 3.22530483
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-19",
+      "meshId": "rib.1.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": 0.92,
+          "h": 2.77
+        },
+        "max": {
+          "x": -1.53910548,
+          "y": 1.08,
+          "h": 3.08270407
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-20",
+      "meshId": "rib.1.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": 0.92,
+          "h": 2.63625911
+        },
+        "max": {
+          "x": -1.68008928,
+          "y": 1.08,
+          "h": 2.925
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-21",
+      "meshId": "rib.1.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": 0.92,
+          "h": 2.49505371
+        },
+        "max": {
+          "x": -1.79232629,
+          "y": 1.08,
+          "h": 2.75489098
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-22",
+      "meshId": "rib.1.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": 0.92,
+          "h": 2.34879986
+        },
+        "max": {
+          "x": -1.8738961,
+          "y": 1.08,
+          "h": 2.57528762
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "rib.1.segment-23",
+      "meshId": "rib.1.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": 0.92,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.92340303,
+          "y": 1.08,
+          "h": 2.38926298
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-000",
+      "meshId": "end.return.strip-000",
+      "bounds": {
+        "min": {
+          "x": -2.0,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": -3.0,
+          "h": 2.35663143
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-001",
+      "meshId": "end.return.strip-001",
+      "bounds": {
+        "min": {
+          "x": -1.98288972,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": -3.0,
+          "h": 2.51058285
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-002",
+      "meshId": "end.return.strip-002",
+      "bounds": {
+        "min": {
+          "x": -1.93185165,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": -3.0,
+          "h": 2.65922012
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-003",
+      "meshId": "end.return.strip-003",
+      "bounds": {
+        "min": {
+          "x": -1.84775907,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": -3.0,
+          "h": 2.8
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-004",
+      "meshId": "end.return.strip-004",
+      "bounds": {
+        "min": {
+          "x": -1.73205081,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": -3.0,
+          "h": 2.93051371
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-005",
+      "meshId": "end.return.strip-005",
+      "bounds": {
+        "min": {
+          "x": -1.58670668,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": -3.0,
+          "h": 3.04852814
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-006",
+      "meshId": "end.return.strip-006",
+      "bounds": {
+        "min": {
+          "x": -1.41421356,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": -3.0,
+          "h": 3.15202401
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-007",
+      "meshId": "end.return.strip-007",
+      "bounds": {
+        "min": {
+          "x": -1.21752286,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.0,
+          "y": -3.0,
+          "h": 3.23923048
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-008",
+      "meshId": "end.return.strip-008",
+      "bounds": {
+        "min": {
+          "x": -1.0,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.8,
+          "y": -3.0,
+          "h": 3.29981817
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-009",
+      "meshId": "end.return.strip-009",
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": -3.0,
+          "h": 3.30865544
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-010",
+      "meshId": "end.return.strip-010",
+      "bounds": {
+        "min": {
+          "x": -0.76536686,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": -3.0,
+          "h": 3.35911099
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-011",
+      "meshId": "end.return.strip-011",
+      "bounds": {
+        "min": {
+          "x": -0.51763809,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": -3.0,
+          "h": 3.38973383
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-012",
+      "meshId": "end.return.strip-012",
+      "bounds": {
+        "min": {
+          "x": -0.26105238,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.0,
+          "y": -3.0,
+          "h": 3.4
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-013",
+      "meshId": "end.return.strip-013",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.26105238,
+          "y": -3.0,
+          "h": 3.4
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-014",
+      "meshId": "end.return.strip-014",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.51763809,
+          "y": -3.0,
+          "h": 3.38973383
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-015",
+      "meshId": "end.return.strip-015",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.76536686,
+          "y": -3.0,
+          "h": 3.35911099
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-016",
+      "meshId": "end.return.strip-016",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.8,
+          "y": -3.0,
+          "h": 3.30865544
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-017",
+      "meshId": "end.return.strip-017",
+      "bounds": {
+        "min": {
+          "x": 0.8,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.0,
+          "y": -3.0,
+          "h": 3.29981817
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-018",
+      "meshId": "end.return.strip-018",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.21752286,
+          "y": -3.0,
+          "h": 3.23923048
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-019",
+      "meshId": "end.return.strip-019",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.41421356,
+          "y": -3.0,
+          "h": 3.15202401
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-020",
+      "meshId": "end.return.strip-020",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.58670668,
+          "y": -3.0,
+          "h": 3.04852814
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-021",
+      "meshId": "end.return.strip-021",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.73205081,
+          "y": -3.0,
+          "h": 2.93051371
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-022",
+      "meshId": "end.return.strip-022",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.84775907,
+          "y": -3.0,
+          "h": 2.8
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-023",
+      "meshId": "end.return.strip-023",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.93185165,
+          "y": -3.0,
+          "h": 2.65922012
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-024",
+      "meshId": "end.return.strip-024",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.98288972,
+          "y": -3.0,
+          "h": 2.51058285
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.return.strip-025",
+      "meshId": "end.return.strip-025",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.0,
+          "y": -3.0,
+          "h": 2.35663143
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-000",
+      "meshId": "end.far.strip-000",
+      "bounds": {
+        "min": {
+          "x": -2.0,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": 3.25,
+          "h": 2.35663143
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-001",
+      "meshId": "end.far.strip-001",
+      "bounds": {
+        "min": {
+          "x": -1.98288972,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": 3.25,
+          "h": 2.51058285
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-002",
+      "meshId": "end.far.strip-002",
+      "bounds": {
+        "min": {
+          "x": -1.93185165,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": 3.25,
+          "h": 2.65922012
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-003",
+      "meshId": "end.far.strip-003",
+      "bounds": {
+        "min": {
+          "x": -1.84775907,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": 3.25,
+          "h": 2.8
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-004",
+      "meshId": "end.far.strip-004",
+      "bounds": {
+        "min": {
+          "x": -1.73205081,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": 3.25,
+          "h": 2.93051371
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-005",
+      "meshId": "end.far.strip-005",
+      "bounds": {
+        "min": {
+          "x": -1.58670668,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": 3.25,
+          "h": 3.04852814
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-006",
+      "meshId": "end.far.strip-006",
+      "bounds": {
+        "min": {
+          "x": -1.41421356,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": 3.25,
+          "h": 3.15202401
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-007",
+      "meshId": "end.far.strip-007",
+      "bounds": {
+        "min": {
+          "x": -1.21752286,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.0,
+          "y": 3.25,
+          "h": 3.23923048
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-008",
+      "meshId": "end.far.strip-008",
+      "bounds": {
+        "min": {
+          "x": -1.0,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.8,
+          "y": 3.25,
+          "h": 3.29981817
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-009",
+      "meshId": "end.far.strip-009",
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": 3.25,
+          "h": 3.30865544
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-010",
+      "meshId": "end.far.strip-010",
+      "bounds": {
+        "min": {
+          "x": -0.76536686,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": 3.25,
+          "h": 3.35911099
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-011",
+      "meshId": "end.far.strip-011",
+      "bounds": {
+        "min": {
+          "x": -0.51763809,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": 3.25,
+          "h": 3.38973383
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-012",
+      "meshId": "end.far.strip-012",
+      "bounds": {
+        "min": {
+          "x": -0.26105238,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.0,
+          "y": 3.25,
+          "h": 3.4
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-013",
+      "meshId": "end.far.strip-013",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.26105238,
+          "y": 3.25,
+          "h": 3.4
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-014",
+      "meshId": "end.far.strip-014",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.51763809,
+          "y": 3.25,
+          "h": 3.38973383
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-015",
+      "meshId": "end.far.strip-015",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.76536686,
+          "y": 3.25,
+          "h": 3.35911099
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-016",
+      "meshId": "end.far.strip-016",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.8,
+          "y": 3.25,
+          "h": 3.30865544
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-017",
+      "meshId": "end.far.strip-017",
+      "bounds": {
+        "min": {
+          "x": 0.8,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.0,
+          "y": 3.25,
+          "h": 3.29981817
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-018",
+      "meshId": "end.far.strip-018",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.21752286,
+          "y": 3.25,
+          "h": 3.23923048
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-019",
+      "meshId": "end.far.strip-019",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.41421356,
+          "y": 3.25,
+          "h": 3.15202401
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-020",
+      "meshId": "end.far.strip-020",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.58670668,
+          "y": 3.25,
+          "h": 3.04852814
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-021",
+      "meshId": "end.far.strip-021",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.73205081,
+          "y": 3.25,
+          "h": 2.93051371
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-022",
+      "meshId": "end.far.strip-022",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.84775907,
+          "y": 3.25,
+          "h": 2.8
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-023",
+      "meshId": "end.far.strip-023",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.93185165,
+          "y": 3.25,
+          "h": 2.65922012
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-024",
+      "meshId": "end.far.strip-024",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.98288972,
+          "y": 3.25,
+          "h": 2.51058285
+        }
+      },
+      "triangleCount": 12
+    },
+    {
+      "id": "end.far.strip-025",
+      "meshId": "end.far.strip-025",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.0,
+          "y": 3.25,
+          "h": 2.35663143
+        }
+      },
+      "triangleCount": 12
+    }
+  ],
+  "supports": [
+    {
+      "id": "support.central",
+      "floorId": "floor.dry-bay",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": -2.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.8,
+          "y": 2.8,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.central"
+      ],
+      "authoredConstructionIds": [
+        "floor.central"
+      ]
+    },
+    {
+      "id": "support.left",
+      "floorId": "floor.dry-bay",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -2.0,
+          "y": -3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.8,
+          "y": 3.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.left"
+      ],
+      "authoredConstructionIds": [
+        "floor.left"
+      ]
+    },
+    {
+      "id": "support.right",
+      "floorId": "floor.dry-bay",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": 0.8,
+          "y": -3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.0,
+          "y": 3.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.right"
+      ],
+      "authoredConstructionIds": [
+        "floor.right"
+      ]
+    },
+    {
+      "id": "support.return-collar",
+      "floorId": "floor.dry-bay",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": -4.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.8,
+          "y": -2.8,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.return-collar"
+      ],
+      "authoredConstructionIds": [
+        "floor.return-collar"
+      ]
+    },
+    {
+      "id": "support.far-collar",
+      "floorId": "floor.dry-bay",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": 2.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.8,
+          "y": 4.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.far-collar"
+      ],
+      "authoredConstructionIds": [
+        "floor.far-collar"
+      ]
+    }
+  ],
+  "blockers": [
+    {
+      "id": "blocker.wall.left.bay-0",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -2.0,
+          "y": -1.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.left.bay-0"
+      ],
+      "authoredConstructionIds": [
+        "wall.left.bay-0"
+      ]
+    },
+    {
+      "id": "blocker.wall.right.bay-0",
+      "bounds": {
+        "min": {
+          "x": 2.0,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.25,
+          "y": -1.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.right.bay-0"
+      ],
+      "authoredConstructionIds": [
+        "wall.right.bay-0"
+      ]
+    },
+    {
+      "id": "blocker.wall.left.bay-1",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -2.0,
+          "y": 1.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.left.bay-1"
+      ],
+      "authoredConstructionIds": [
+        "wall.left.bay-1"
+      ]
+    },
+    {
+      "id": "blocker.wall.right.bay-1",
+      "bounds": {
+        "min": {
+          "x": 2.0,
+          "y": -1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.25,
+          "y": 1.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.right.bay-1"
+      ],
+      "authoredConstructionIds": [
+        "wall.right.bay-1"
+      ]
+    },
+    {
+      "id": "blocker.wall.left.bay-2",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -2.0,
+          "y": 3.25,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.left.bay-2"
+      ],
+      "authoredConstructionIds": [
+        "wall.left.bay-2"
+      ]
+    },
+    {
+      "id": "blocker.wall.right.bay-2",
+      "bounds": {
+        "min": {
+          "x": 2.0,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.25,
+          "y": 3.25,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.right.bay-2"
+      ],
+      "authoredConstructionIds": [
+        "wall.right.bay-2"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": -3.25,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": -1.0,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-00"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-00"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": -3.25,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": -1.0,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-01"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-01"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": -3.25,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": -1.0,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-02"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-02"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": -3.25,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": -1.0,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-03"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-03"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": -3.25,
+          "h": 2.8
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": -1.0,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-04"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-04"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": -3.25,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": -1.0,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-05"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-05"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": -3.25,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": -1.0,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-06"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-06"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-07",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": -3.25,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": -1.0,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-07"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-07"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": -3.25,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": 1.125,
+          "y": -1.0,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-08"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-08"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": -3.25,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": -1.0,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-09"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-09"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": -3.25,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": -1.0,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-10"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-10"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -3.25,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": -1.0,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-11"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-11"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": -3.25,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.0,
+          "y": -1.0,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-12"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-12"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": -3.25,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": -1.0,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-13"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-13"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": -3.25,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": -1.0,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-14"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-14"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": -3.25,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": -1.0,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-15"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-15"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": -3.25,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": -1.0,
+          "y": -1.0,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-16"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-16"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": -3.25,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": -1.0,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-17"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-17"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": -3.25,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": -1.0,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-18"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-18"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": -3.25,
+          "h": 2.8
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": -1.0,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-19"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-19"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": -3.25,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": -1.0,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-20"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-20"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": -3.25,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": -1.0,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-21"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-21"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": -3.25,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": -1.0,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-22"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-22"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-0.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -3.25,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": -1.0,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-0.segment-23"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-0.segment-23"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": -1.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": 1.0,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-00"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-00"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": -1.0,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": 1.0,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-01"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-01"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": -1.0,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": 1.0,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-02"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-02"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": -1.0,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": 1.0,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-03"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-03"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": -1.0,
+          "h": 2.8
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": 1.0,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-04"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-04"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": -1.0,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": 1.0,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-05"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-05"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": -1.0,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": 1.0,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-06"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-06"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-07",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": -1.0,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": 1.0,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-07"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-07"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": -1.0,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": 1.125,
+          "y": 1.0,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-08"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-08"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": -1.0,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": 1.0,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-09"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-09"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": -1.0,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": 1.0,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-10"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-10"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -1.0,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": 1.0,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-11"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-11"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": -1.0,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.0,
+          "y": 1.0,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-12"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-12"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": -1.0,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": 1.0,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-13"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-13"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": -1.0,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": 1.0,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-14"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-14"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": -1.0,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": 1.0,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-15"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-15"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": -1.0,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": -1.0,
+          "y": 1.0,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-16"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-16"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": -1.0,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": 1.0,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-17"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-17"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": -1.0,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": 1.0,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-18"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-18"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": -1.0,
+          "h": 2.8
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": 1.0,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-19"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-19"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": -1.0,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": 1.0,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-20"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-20"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": -1.0,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": 1.0,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-21"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-21"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": -1.0,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": 1.0,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-22"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-22"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-1.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -1.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": 1.0,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-1.segment-23"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-1.segment-23"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": 1.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": 3.25,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-00"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-00"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": 1.0,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": 3.25,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-01"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-01"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": 1.0,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": 3.25,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-02"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-02"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": 1.0,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": 3.25,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-03"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-03"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": 1.0,
+          "h": 2.8
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": 3.25,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-04"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-04"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": 1.0,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": 3.25,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-05"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-05"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": 1.0,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": 3.25,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-06"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-06"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-07",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": 1.0,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": 3.25,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-07"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-07"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": 1.0,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": 1.125,
+          "y": 3.25,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-08"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-08"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": 1.0,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": 3.25,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-09"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-09"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": 1.0,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": 3.25,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-10"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-10"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": 1.0,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": 3.25,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-11"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-11"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": 1.0,
+          "h": 3.38973383
+        },
+        "max": {
+          "x": 0.0,
+          "y": 3.25,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-12"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-12"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": 1.0,
+          "h": 3.35911099
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": 3.25,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-13"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-13"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": 1.0,
+          "h": 3.30865544
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": 3.25,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-14"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-14"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": 1.0,
+          "h": 3.23923048
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": 3.25,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-15"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-15"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": 1.0,
+          "h": 3.15202401
+        },
+        "max": {
+          "x": -1.0,
+          "y": 3.25,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-16"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-16"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": 1.0,
+          "h": 3.04852814
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": 3.25,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-17"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-17"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": 1.0,
+          "h": 2.93051371
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": 3.25,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-18"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-18"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": 1.0,
+          "h": 2.8
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": 3.25,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-19"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-19"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": 1.0,
+          "h": 2.65922012
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": 3.25,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-20"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-20"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": 1.0,
+          "h": 2.51058285
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": 3.25,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-21"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-21"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": 1.0,
+          "h": 2.35663143
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": 3.25,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-22"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-22"
+      ]
+    },
+    {
+      "id": "blocker.roof.bay-2.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": 1.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": 3.25,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "roof.bay-2.segment-23"
+      ],
+      "authoredConstructionIds": [
+        "roof.bay-2.segment-23"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.92340303,
+          "y": -1.08,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": -0.92,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-00"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-00"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.8738961,
+          "y": -1.08,
+          "h": 2.34879986
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": -0.92,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-01"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-01"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.79232629,
+          "y": -1.08,
+          "h": 2.49505371
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": -0.92,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-02"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-02"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.68008928,
+          "y": -1.08,
+          "h": 2.63625911
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": -0.92,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-03"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-03"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.53910548,
+          "y": -1.08,
+          "h": 2.77
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": -0.92,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-04"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-04"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.37178716,
+          "y": -1.08,
+          "h": 2.89398803
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": -0.92,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-05"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-05"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.18099717,
+          "y": -1.08,
+          "h": 3.00610173
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": -0.92,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-06"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-06"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-07",
+      "bounds": {
+        "min": {
+          "x": 0.97,
+          "y": -1.08,
+          "h": 3.10442281
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": -0.92,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-07"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-07"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.74240586,
+          "y": -1.08,
+          "h": 3.18726896
+        },
+        "max": {
+          "x": 1.125,
+          "y": -0.92,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-08"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-08"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.50210895,
+          "y": -1.08,
+          "h": 3.25322267
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": -0.92,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-09"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-09"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.25322081,
+          "y": -1.08,
+          "h": 3.30115544
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": -0.92,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-10"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-10"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -1.08,
+          "h": 3.33024714
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": -0.92,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-11"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-11"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": -1.08,
+          "h": 3.33024714
+        },
+        "max": {
+          "x": 0.0,
+          "y": -0.92,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-12"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-12"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": -1.08,
+          "h": 3.30115544
+        },
+        "max": {
+          "x": -0.25322081,
+          "y": -0.92,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-13"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-13"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": -1.08,
+          "h": 3.25322267
+        },
+        "max": {
+          "x": -0.50210895,
+          "y": -0.92,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-14"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-14"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": -1.08,
+          "h": 3.18726896
+        },
+        "max": {
+          "x": -0.74240586,
+          "y": -0.92,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-15"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-15"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": -1.08,
+          "h": 3.10442281
+        },
+        "max": {
+          "x": -0.97,
+          "y": -0.92,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-16"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-16"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": -1.08,
+          "h": 3.00610173
+        },
+        "max": {
+          "x": -1.18099717,
+          "y": -0.92,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-17"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-17"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": -1.08,
+          "h": 2.89398803
+        },
+        "max": {
+          "x": -1.37178716,
+          "y": -0.92,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-18"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-18"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": -1.08,
+          "h": 2.77
+        },
+        "max": {
+          "x": -1.53910548,
+          "y": -0.92,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-19"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-19"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": -1.08,
+          "h": 2.63625911
+        },
+        "max": {
+          "x": -1.68008928,
+          "y": -0.92,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-20"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-20"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": -1.08,
+          "h": 2.49505371
+        },
+        "max": {
+          "x": -1.79232629,
+          "y": -0.92,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-21"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-21"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": -1.08,
+          "h": 2.34879986
+        },
+        "max": {
+          "x": -1.8738961,
+          "y": -0.92,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-22"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-22"
+      ]
+    },
+    {
+      "id": "blocker.rib.0.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": -1.08,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.92340303,
+          "y": -0.92,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "rib.0.segment-23"
+      ],
+      "authoredConstructionIds": [
+        "rib.0.segment-23"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-00",
+      "bounds": {
+        "min": {
+          "x": 1.92340303,
+          "y": 0.92,
+          "h": 2.2
+        },
+        "max": {
+          "x": 2.25,
+          "y": 1.08,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-00"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-00"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-01",
+      "bounds": {
+        "min": {
+          "x": 1.8738961,
+          "y": 0.92,
+          "h": 2.34879986
+        },
+        "max": {
+          "x": 2.23075094,
+          "y": 1.08,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-01"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-01"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-02",
+      "bounds": {
+        "min": {
+          "x": 1.79232629,
+          "y": 0.92,
+          "h": 2.49505371
+        },
+        "max": {
+          "x": 2.17333311,
+          "y": 1.08,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-02"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-02"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-03",
+      "bounds": {
+        "min": {
+          "x": 1.68008928,
+          "y": 0.92,
+          "h": 2.63625911
+        },
+        "max": {
+          "x": 2.07872895,
+          "y": 1.08,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-03"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-03"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-04",
+      "bounds": {
+        "min": {
+          "x": 1.53910548,
+          "y": 0.92,
+          "h": 2.77
+        },
+        "max": {
+          "x": 1.94855716,
+          "y": 1.08,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-04"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-04"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-05",
+      "bounds": {
+        "min": {
+          "x": 1.37178716,
+          "y": 0.92,
+          "h": 2.89398803
+        },
+        "max": {
+          "x": 1.78504502,
+          "y": 1.08,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-05"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-05"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-06",
+      "bounds": {
+        "min": {
+          "x": 1.18099717,
+          "y": 0.92,
+          "h": 3.00610173
+        },
+        "max": {
+          "x": 1.59099026,
+          "y": 1.08,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-06"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-06"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-07",
+      "bounds": {
+        "min": {
+          "x": 0.97,
+          "y": 0.92,
+          "h": 3.10442281
+        },
+        "max": {
+          "x": 1.36971322,
+          "y": 1.08,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-07"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-07"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-08",
+      "bounds": {
+        "min": {
+          "x": 0.74240586,
+          "y": 0.92,
+          "h": 3.18726896
+        },
+        "max": {
+          "x": 1.125,
+          "y": 1.08,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-08"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-08"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-09",
+      "bounds": {
+        "min": {
+          "x": 0.50210895,
+          "y": 0.92,
+          "h": 3.25322267
+        },
+        "max": {
+          "x": 0.86103772,
+          "y": 1.08,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-09"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-09"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-10",
+      "bounds": {
+        "min": {
+          "x": 0.25322081,
+          "y": 0.92,
+          "h": 3.30115544
+        },
+        "max": {
+          "x": 0.58234285,
+          "y": 1.08,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-10"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-10"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-11",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": 0.92,
+          "h": 3.33024714
+        },
+        "max": {
+          "x": 0.29368393,
+          "y": 1.08,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-11"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-11"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-12",
+      "bounds": {
+        "min": {
+          "x": -0.29368393,
+          "y": 0.92,
+          "h": 3.33024714
+        },
+        "max": {
+          "x": 0.0,
+          "y": 1.08,
+          "h": 3.65
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-12"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-12"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-13",
+      "bounds": {
+        "min": {
+          "x": -0.58234285,
+          "y": 0.92,
+          "h": 3.30115544
+        },
+        "max": {
+          "x": -0.25322081,
+          "y": 1.08,
+          "h": 3.63759505
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-13"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-13"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-14",
+      "bounds": {
+        "min": {
+          "x": -0.86103772,
+          "y": 0.92,
+          "h": 3.25322267
+        },
+        "max": {
+          "x": -0.50210895,
+          "y": 1.08,
+          "h": 3.60059245
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-14"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-14"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-15",
+      "bounds": {
+        "min": {
+          "x": -1.125,
+          "y": 0.92,
+          "h": 3.18726896
+        },
+        "max": {
+          "x": -0.74240586,
+          "y": 1.08,
+          "h": 3.53962532
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-15"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-15"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-16",
+      "bounds": {
+        "min": {
+          "x": -1.36971322,
+          "y": 0.92,
+          "h": 3.10442281
+        },
+        "max": {
+          "x": -0.97,
+          "y": 1.08,
+          "h": 3.45573684
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-16"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-16"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-17",
+      "bounds": {
+        "min": {
+          "x": -1.59099026,
+          "y": 0.92,
+          "h": 3.00610173
+        },
+        "max": {
+          "x": -1.18099717,
+          "y": 1.08,
+          "h": 3.35036234
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-17"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-17"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-18",
+      "bounds": {
+        "min": {
+          "x": -1.78504502,
+          "y": 0.92,
+          "h": 2.89398803
+        },
+        "max": {
+          "x": -1.37178716,
+          "y": 1.08,
+          "h": 3.22530483
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-18"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-18"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-19",
+      "bounds": {
+        "min": {
+          "x": -1.94855716,
+          "y": 0.92,
+          "h": 2.77
+        },
+        "max": {
+          "x": -1.53910548,
+          "y": 1.08,
+          "h": 3.08270407
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-19"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-19"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-20",
+      "bounds": {
+        "min": {
+          "x": -2.07872895,
+          "y": 0.92,
+          "h": 2.63625911
+        },
+        "max": {
+          "x": -1.68008928,
+          "y": 1.08,
+          "h": 2.925
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-20"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-20"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-21",
+      "bounds": {
+        "min": {
+          "x": -2.17333311,
+          "y": 0.92,
+          "h": 2.49505371
+        },
+        "max": {
+          "x": -1.79232629,
+          "y": 1.08,
+          "h": 2.75489098
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-21"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-21"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-22",
+      "bounds": {
+        "min": {
+          "x": -2.23075094,
+          "y": 0.92,
+          "h": 2.34879986
+        },
+        "max": {
+          "x": -1.8738961,
+          "y": 1.08,
+          "h": 2.57528762
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-22"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-22"
+      ]
+    },
+    {
+      "id": "blocker.rib.1.segment-23",
+      "bounds": {
+        "min": {
+          "x": -2.25,
+          "y": 0.92,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.92340303,
+          "y": 1.08,
+          "h": 2.38926298
+        }
+      },
+      "sourceMeshIds": [
+        "rib.1.segment-23"
+      ],
+      "authoredConstructionIds": [
+        "rib.1.segment-23"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-000",
+      "bounds": {
+        "min": {
+          "x": -2.0,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": -3.0,
+          "h": 2.35663143
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-000"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-000"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-001",
+      "bounds": {
+        "min": {
+          "x": -1.98288972,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": -3.0,
+          "h": 2.51058285
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-001"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-001"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-002",
+      "bounds": {
+        "min": {
+          "x": -1.93185165,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": -3.0,
+          "h": 2.65922012
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-002"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-002"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-003",
+      "bounds": {
+        "min": {
+          "x": -1.84775907,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": -3.0,
+          "h": 2.8
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-003"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-003"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-004",
+      "bounds": {
+        "min": {
+          "x": -1.73205081,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": -3.0,
+          "h": 2.93051371
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-004"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-004"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-005",
+      "bounds": {
+        "min": {
+          "x": -1.58670668,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": -3.0,
+          "h": 3.04852814
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-005"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-005"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-006",
+      "bounds": {
+        "min": {
+          "x": -1.41421356,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": -3.0,
+          "h": 3.15202401
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-006"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-006"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-007",
+      "bounds": {
+        "min": {
+          "x": -1.21752286,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.0,
+          "y": -3.0,
+          "h": 3.23923048
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-007"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-007"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-008",
+      "bounds": {
+        "min": {
+          "x": -1.0,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.8,
+          "y": -3.0,
+          "h": 3.29981817
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-008"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-008"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-009",
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": -3.0,
+          "h": 3.30865544
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-009"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-009"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-010",
+      "bounds": {
+        "min": {
+          "x": -0.76536686,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": -3.0,
+          "h": 3.35911099
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-010"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-010"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-011",
+      "bounds": {
+        "min": {
+          "x": -0.51763809,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": -3.0,
+          "h": 3.38973383
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-011"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-011"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-012",
+      "bounds": {
+        "min": {
+          "x": -0.26105238,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.0,
+          "y": -3.0,
+          "h": 3.4
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-012"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-012"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-013",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.26105238,
+          "y": -3.0,
+          "h": 3.4
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-013"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-013"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-014",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.51763809,
+          "y": -3.0,
+          "h": 3.38973383
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-014"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-014"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-015",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.76536686,
+          "y": -3.0,
+          "h": 3.35911099
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-015"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-015"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-016",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": -3.25,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.8,
+          "y": -3.0,
+          "h": 3.30865544
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-016"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-016"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-017",
+      "bounds": {
+        "min": {
+          "x": 0.8,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.0,
+          "y": -3.0,
+          "h": 3.29981817
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-017"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-017"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-018",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.21752286,
+          "y": -3.0,
+          "h": 3.23923048
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-018"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-018"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-019",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.41421356,
+          "y": -3.0,
+          "h": 3.15202401
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-019"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-019"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-020",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.58670668,
+          "y": -3.0,
+          "h": 3.04852814
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-020"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-020"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-021",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.73205081,
+          "y": -3.0,
+          "h": 2.93051371
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-021"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-021"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-022",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.84775907,
+          "y": -3.0,
+          "h": 2.8
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-022"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-022"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-023",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.93185165,
+          "y": -3.0,
+          "h": 2.65922012
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-023"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-023"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-024",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.98288972,
+          "y": -3.0,
+          "h": 2.51058285
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-024"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-024"
+      ]
+    },
+    {
+      "id": "blocker.end.return.strip-025",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": -3.25,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.0,
+          "y": -3.0,
+          "h": 2.35663143
+        }
+      },
+      "sourceMeshIds": [
+        "end.return.strip-025"
+      ],
+      "authoredConstructionIds": [
+        "end.return.strip-025"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-000",
+      "bounds": {
+        "min": {
+          "x": -2.0,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.98288972,
+          "y": 3.25,
+          "h": 2.35663143
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-000"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-000"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-001",
+      "bounds": {
+        "min": {
+          "x": -1.98288972,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.93185165,
+          "y": 3.25,
+          "h": 2.51058285
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-001"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-001"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-002",
+      "bounds": {
+        "min": {
+          "x": -1.93185165,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.84775907,
+          "y": 3.25,
+          "h": 2.65922012
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-002"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-002"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-003",
+      "bounds": {
+        "min": {
+          "x": -1.84775907,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.73205081,
+          "y": 3.25,
+          "h": 2.8
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-003"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-003"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-004",
+      "bounds": {
+        "min": {
+          "x": -1.73205081,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.58670668,
+          "y": 3.25,
+          "h": 2.93051371
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-004"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-004"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-005",
+      "bounds": {
+        "min": {
+          "x": -1.58670668,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.41421356,
+          "y": 3.25,
+          "h": 3.04852814
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-005"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-005"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-006",
+      "bounds": {
+        "min": {
+          "x": -1.41421356,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.21752286,
+          "y": 3.25,
+          "h": 3.15202401
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-006"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-006"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-007",
+      "bounds": {
+        "min": {
+          "x": -1.21752286,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.0,
+          "y": 3.25,
+          "h": 3.23923048
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-007"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-007"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-008",
+      "bounds": {
+        "min": {
+          "x": -1.0,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.8,
+          "y": 3.25,
+          "h": 3.29981817
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-008"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-008"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-009",
+      "bounds": {
+        "min": {
+          "x": -0.8,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.76536686,
+          "y": 3.25,
+          "h": 3.30865544
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-009"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-009"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-010",
+      "bounds": {
+        "min": {
+          "x": -0.76536686,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.51763809,
+          "y": 3.25,
+          "h": 3.35911099
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-010"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-010"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-011",
+      "bounds": {
+        "min": {
+          "x": -0.51763809,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": -0.26105238,
+          "y": 3.25,
+          "h": 3.38973383
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-011"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-011"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-012",
+      "bounds": {
+        "min": {
+          "x": -0.26105238,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.0,
+          "y": 3.25,
+          "h": 3.4
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-012"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-012"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-013",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.26105238,
+          "y": 3.25,
+          "h": 3.4
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-013"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-013"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-014",
+      "bounds": {
+        "min": {
+          "x": 0.26105238,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.51763809,
+          "y": 3.25,
+          "h": 3.38973383
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-014"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-014"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-015",
+      "bounds": {
+        "min": {
+          "x": 0.51763809,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.76536686,
+          "y": 3.25,
+          "h": 3.35911099
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-015"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-015"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-016",
+      "bounds": {
+        "min": {
+          "x": 0.76536686,
+          "y": 3.0,
+          "h": 2.4
+        },
+        "max": {
+          "x": 0.8,
+          "y": 3.25,
+          "h": 3.30865544
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-016"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-016"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-017",
+      "bounds": {
+        "min": {
+          "x": 0.8,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.0,
+          "y": 3.25,
+          "h": 3.29981817
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-017"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-017"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-018",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.21752286,
+          "y": 3.25,
+          "h": 3.23923048
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-018"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-018"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-019",
+      "bounds": {
+        "min": {
+          "x": 1.21752286,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.41421356,
+          "y": 3.25,
+          "h": 3.15202401
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-019"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-019"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-020",
+      "bounds": {
+        "min": {
+          "x": 1.41421356,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.58670668,
+          "y": 3.25,
+          "h": 3.04852814
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-020"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-020"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-021",
+      "bounds": {
+        "min": {
+          "x": 1.58670668,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.73205081,
+          "y": 3.25,
+          "h": 2.93051371
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-021"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-021"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-022",
+      "bounds": {
+        "min": {
+          "x": 1.73205081,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.84775907,
+          "y": 3.25,
+          "h": 2.8
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-022"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-022"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-023",
+      "bounds": {
+        "min": {
+          "x": 1.84775907,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.93185165,
+          "y": 3.25,
+          "h": 2.65922012
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-023"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-023"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-024",
+      "bounds": {
+        "min": {
+          "x": 1.93185165,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.98288972,
+          "y": 3.25,
+          "h": 2.51058285
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-024"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-024"
+      ]
+    },
+    {
+      "id": "blocker.end.far.strip-025",
+      "bounds": {
+        "min": {
+          "x": 1.98288972,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.0,
+          "y": 3.25,
+          "h": 2.35663143
+        }
+      },
+      "sourceMeshIds": [
+        "end.far.strip-025"
+      ],
+      "authoredConstructionIds": [
+        "end.far.strip-025"
+      ]
+    }
+  ],
+  "ports": [
+    {
+      "portId": "port.return",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -4.0,
+        "h": 0.0
+      },
+      "outwardNormal": {
+        "x": 0.0,
+        "y": -1.0,
+        "h": 0.0
+      },
+      "clearWidthM": 1,
+      "clearHeightM": 2.4,
+      "supportId": "support.return-collar",
+      "approachAnchorId": "approach.return",
+      "collarExtent": {
+        "min": {
+          "x": -0.8,
+          "y": -4.0,
+          "h": -0.15
+        },
+        "max": {
+          "x": 0.8,
+          "y": -2.8,
+          "h": 0.0
+        }
+      },
+      "allowedMateProfile": "flat-dry-standing-collar-v1",
+      "matingStatus": "unbound until matched; outer edge is not an isolated landing centre"
+    },
+    {
+      "portId": "port.far",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": 4.0,
+        "h": 0.0
+      },
+      "outwardNormal": {
+        "x": 0.0,
+        "y": 1.0,
+        "h": 0.0
+      },
+      "clearWidthM": 1,
+      "clearHeightM": 2.4,
+      "supportId": "support.far-collar",
+      "approachAnchorId": "approach.far",
+      "collarExtent": {
+        "min": {
+          "x": -0.8,
+          "y": 2.8,
+          "h": -0.15
+        },
+        "max": {
+          "x": 0.8,
+          "y": 4.0,
+          "h": 0.0
+        }
+      },
+      "allowedMateProfile": "flat-dry-standing-collar-v1",
+      "matingStatus": "unbound until matched; outer edge is not an isolated landing centre"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "standing.centre",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.central"
+    },
+    {
+      "anchorId": "story.inside-return",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": -2.0,
+        "h": 0.0
+      },
+      "supportId": "support.central"
+    },
+    {
+      "anchorId": "item-reserved.left-shelf",
+      "role": "item-reserved",
+      "position": {
+        "x": -1.5,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.left"
+    },
+    {
+      "anchorId": "item-reserved.right-shelf",
+      "role": "item-reserved",
+      "position": {
+        "x": 1.5,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.right"
+    },
+    {
+      "anchorId": "approach.return",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": -3.45,
+        "h": 0.0
+      },
+      "supportId": "support.return-collar"
+    },
+    {
+      "anchorId": "approach.far",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 3.45,
+        "h": 0.0
+      },
+      "supportId": "support.far-collar"
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty-shelf.left",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.9,
+          "y": -2.3,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.1,
+          "y": 2.3,
+          "h": 1.6
+        }
+      },
+      "supportId": "support.left",
+      "contents": "none; reserve only, no item or source effect implemented"
+    },
+    {
+      "zoneId": "empty-shelf.right",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": 1.1,
+          "y": -2.3,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.9,
+          "y": 2.3,
+          "h": 1.6
+        }
+      },
+      "supportId": "support.right",
+      "contents": "none; reserve only, no item or source effect implemented"
+    }
+  ],
+  "sourceRouteEligibility": [
+    {
+      "contentId": "TheLimeVault",
+      "sourceExitId": "TheLimeVault:exit:1",
+      "portId": "port.return",
+      "targetContentId": "TheChokedArch",
+      "status": "authoring-proposal; no native route binding",
+      "sourceConstraint": "Near RETURN; separate from far door"
+    },
+    {
+      "contentId": "TheLimeVault",
+      "sourceExitId": "TheLimeVault:exit:0",
+      "portId": "port.far",
+      "targetContentId": "TheDeadLetterDrain",
+      "status": "authoring-proposal; no native route binding",
+      "sourceConstraint": "FAR door beyond shelves; not a second near return"
+    }
+  ],
+  "matingRule": {
+    "plane": "outer collar edge y=-4 or +4",
+    "ownedCollar": "complete finite floor up to seam",
+    "sharedPhysicalFloorRequired": true,
+    "automaticTrimOrWallCut": false,
+    "sourceStoryTriggerIsSeparate": true,
+    "unmatchedCrossing": "refuse",
+    "approachSetbackM": 0.55,
+    "fullDeclaredLaneSquareM": 1
+  },
+  "visualGeometry": {
+    "meshJson": {
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production-mesh.json",
+      "sha256": "0ae00b09f0ce58899081280daf406fd96e569c366e290cbf7ae41015bc1e5ba1"
+    },
+    "gltf": {
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production.gltf",
+      "sha256": "cefb08cbcb70c75b591e3a14f0973990460755ca8049458cb7c42b0ef492835e"
+    },
+    "binary": {
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production.bin",
+      "sha256": "0a1c5e687e635ce27f0bfa81bdb72960257a14186150bb78b669d46625959c77"
+    }
+  },
+  "limits": [
+    "This construction record precedes C6 normalization; it is not an installed provider.",
+    "Conservative per-construction blocker boxes enclose actual mesh; no whole-vault filled box.",
+    "Only finite floor panel triangles supply support. Outside collars, water, void and picture pixels do not.",
+    "The shell is EMPTY. Reserved anchors/zones grant no items, stock, actors, actions, machinery or source effects.",
+    "Self-mate is a geometry fixture, not two LimeVaults, source rewiring or a campaign adoption."
+  ]
+}
