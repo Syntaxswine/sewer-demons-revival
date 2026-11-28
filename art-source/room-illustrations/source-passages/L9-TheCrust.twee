@@ -1,0 +1,25 @@
+:: TheCrust [hell]
+A shelf of old crust, far enough from the vents that it has gone cold — a pale yellow
+table of sublimed sulphur, set hard as sandstone, cool to the touch, still. The vents'
+roar is a distance off here, and the air is merely bad rather than actively wounding, and
+the crust holds your weight without the sickening give it has everywhere nearer the heat.
+
+Close to, the shelf is not bare. The cold has let things gather that the heat
+elsewhere drives off: a drift of yellow dust in the lee of a crust-ridge, the old scuffs of
+others who found this same island and rested on it, a smoothness worn into the stone where
+bodies have sat exactly here, doing exactly this. You are not the first to wash up on the one
+cold rock and shake. The proof of it is pressed into the floor under you.
+
+It is the closest thing to safe ground at the bottom of the world: a cold yellow island in
+the brimstone, where for a little while nothing is trying to render or breed or burn or eat
+you, and you can sit, and shake, and remember that you came down here on purpose, for a
+reason, and that the reason was *up*.
+
+<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>
+
+<<link "Across a walk of yellow gypsum">><<goto "TheGypsumWalk">><</link>>
+<<link "Back to the field of vents">><<goto "TheVentField">><</link>>
+
+
+/* ---------- CACHES ---------- */
+
