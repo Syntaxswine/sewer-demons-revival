@@ -1,0 +1,38 @@
+:: TheSoapVat [hell]
+The soap-vat, the cleanest product the Works make and the foulest joke they tell: great
+settling tanks of the stuff, marbled grey-green and faintly perfumed, pressed into bars
+and stamped with a wholesome word, soap to wash with, soap to be *clean*, made of exactly
+the people who came down here to find a way to stay themselves. The bitter coin of it is
+caught in the skimmings and the spill.
+
+<<if $soapVatLooted>>
+You've skimmed the coin already. The bars cure in their racks, wholesome and waiting, and you
+leave them to it, and you do not, ever, intend to wash with soap again.
+<<else>>
+The bitter coin is caught in the skimmings where the lye runs over — free to anyone who'll
+reach into the slick for it, and trade a little squeamishness for it, which is itself, you
+note, the trade working.
+<</if>>
+
+<<if not $soaperTalked>>
+A skimmer works the lye-line, lather to the wrists, and turns to you with the proprietary warmth of a
+man who wants you to know how important he is here.
+<<linkreplace "Hear out the lather-man">><<nobr>><<set $soaperTalked to true>>
+//You smell that?// He lifts a dripping double-handful, proud as a vintner. //That's //bergamot.// My
+signature. They brought me //down// for this — there's not three noses in all of hell could grade a batch
+like I grade it.// His hands, you notice, end at the lye-line, gone away to the wrists; the air off the
+vat is the reek the whole room warns of. //Tell you what — friend's rate — drop a coin in the skimmings
+and I'll cut you a bar of the //real// lather. Takes the works right back off a man. Clean as the day you
+signed.// He cannot, of course. There is no such bar. He believes there is, which is the worse thing.
+<</nobr>><</linkreplace>>
+<<else>>
+The lather-man is back at his grand imaginary trade, grading a batch nobody ordered, with no more
+attention for you than the foam has.
+<</if>>
+
+<<link "Toward a grease-choked trap">><<goto "TheGreaseTrap">><</link>>
+<<link "Back to the candle-works">><<goto "TheCandleWorks">><</link>>
+
+
+/* ---------- SNARES (bad ends) ---------- */
+
