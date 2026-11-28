@@ -1,0 +1,44 @@
+:: TheSurgery [hell]
+A surgery, off the back of the meat-row, and it is the cleanest room in hell: white
+grown-bone tile, a slab, a tray of instruments that are mostly fingers, and a
+practitioner folded patiently in the corner that unfolds when you enter — tall,
+many-handed, gentle, a Cutter, the kind of demon that doesn't take your face or your
+flesh by force but //improves// you, by appointment, with your consent and for your own
+good. //You've been making do with the body you were issued,// it says, kindly,
+washing its hands in something. //Such a waste. Let me make you fit for down here.//
+
+It can, too. That's the snare of it. Each thing it offers is a real thing — useful,
+even elegant — and the cost is only the small human part the new one replaces: the part
+that still flinched, that was still squeamish, that was still, technically, //you//. The
+belly takes its fee in self, not coin, and what it grows in you is the belly's now,
+and stays.
+
+<<set _grafts to setup.graftsAvailable()>>
+<<if _grafts.length is 0>>
+//There's nothing left of you worth improving,// the Cutter says, with what on a kinder
+face would be pride. //You're quite finished. Quite fit.// It folds back into its corner
+to wait for the next of you.
+<<else>>
+It lays its instruments out in a row and names, one by one, what it can give you — and
+what each will cost, because down here the cost is the only honest part of the sale:
+
+<<for _gid range _grafts>>
+<<capture _gid>>
+<<set _git to setup.items[_gid]>>
+<<set _glbl to "The " + _git.name + " (" + setup.graftBrief(_gid) + ") — " + setup.tollTag(_git.graftSeg, "pig", _git.graftAmt) + ", and there is no taking it back">>
+<<linkreplace _glbl>>
+<<set _stage to setup.installGraft(_gid)>>
+It works on you with a tenderness that is the worst part of it, narrating each cut in
+its kind low voice. When you rise from the slab the //<<= _git.name>>// is yours — <<= _git.desc>> — and it works beautifully. It does not flinch at anything. Neither, by a
+little, do you now.
+<</linkreplace>>
+<</capture>>
+<</for>>
+<</if>>
+
+<<link "Decline the appointment. Keep the body you came in.">>
+  <<soothe 8>>
+  <<goto "TheMeatRow">>
+<</link>>
+
+

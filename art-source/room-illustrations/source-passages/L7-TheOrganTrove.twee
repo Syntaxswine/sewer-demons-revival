@@ -1,0 +1,50 @@
+:: TheOrganTrove [hell]
+Where the row deepens, the trade goes wholesale: a vault of sorted organs in their
+hundreds, racked and labelled and kept fresh by the simple expedient of not being
+quite dead — livers that flinch from the light, a wall of slow-clenching hearts
+ticking out of time with each other, lungs that sigh in a tidal hush when the belly
+breathes.
+
+You walk the aisles and the racking is meticulous, which is the worst of it. Each shelf
+is labelled in a wet dark script you can almost read, the stock turned so the best face
+shows, the soft things bedded on grown shelving that weeps to keep them moist. It is kept
+the way a careful grocer keeps a cold store, by someone who takes pride, and the pride is
+the horror: that all this was somebody, parcelled out, and that the parcelling was done
+with care, and that the care never once extended to asking whether the somebody minded
+being so well kept.
+
+Grave-goods of a kind. And in among the meat, the coin that the meat was bought with,
+dropped and pocketed and dropped again across the long economy of taking people apart.
+
+<<if $organTroveLooted>>
+You've been back for what spends; the coin bedded among the organs is gone, and the wall
+of slow-clenching hearts ticks on without it. The organs you leave to their not-dying, and
+try not to count how many of each there are, and fail, and wish you hadn't.
+<<else>>
+The coin the meat was bought with is still bedded in among the racks — dropped and pocketed
+and dropped again across the long economy of taking people apart — for anyone who'll reach
+in among the slow not-dying to glean it.
+<</if>>
+
+<<if not $donorHeard>>
+A face among the wall of slow-clenching hearts is watching you — kept fresh by the simple expedient of
+not being quite dead — and it is, unmistakably, about to talk; conversational, in no distress at all.
+<<linkreplace "A face among the racked hearts is watching you, and seems to want to talk">><<nobr>><<set $donorHeard to true>>
+//I'm the face,// it says. //The liver's mine too, three racks over — the shy one, flinches at your
+lamp. Lungs by the door. We don't talk much; different shelves.// The hearts tick their out-of-time
+time. //The sow-breeder up the way — she'll tell you nothing's wasted, all of that, and true enough.
+But it's //louder// the way she tells it, from the outside. From in here it's quieter. It's just being
+set //down// — in parts, on different shelves — and not asked to be a whole thing any more. Do you know
+how long I carried being a whole thing? How heavy that is, kept up, every hour?// A pause, almost
+restful. //Reach in for the coin, if you came for it. We don't grudge it. Grudging was one more piece
+they sorted off me, and honestly it was the worst of my weight.//
+<</nobr>><<corrupt "head" "filth" 3>><</linkreplace>>
+<<else>>
+The face has gone slack among the hearts again, ticking its own slow time; it told you what being kept
+feels like from the shelf, and seems content to have you carry it now.
+<</if>>
+
+<<link "Toward a well of shed teeth">><<goto "TheToothWell">><</link>>
+<<link "Back along the meat-row">><<goto "TheMeatRow">><</link>>
+
+

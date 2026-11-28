@@ -13,8 +13,8 @@
   "counts": {
     "canonicalPlaces": 187,
     "allPassageDispositions": 245,
-    "selectedIllustrations": 125,
-    "queuedPlaces": 62,
+    "selectedIllustrations": 129,
+    "queuedPlaces": 58,
     "totalPhysicalRooms": "not asserted before individual source reading; canonical place count is not a physical-room count"
   },
   "levels": [
@@ -10202,17 +10202,52 @@
         "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
         "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
         "passageSha256": "5cdfd74bf4d41c75d5e46d199aa30b8de5657c4d3dbcd6561a91e4fc1406210d",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheOrganTrove.twee"
       },
       "originalDescription": "Where the row deepens, the trade goes wholesale: a vault of sorted organs in their hundreds, racked and labelled and kept fresh by the simple expedient of not being quite dead — livers that flinch from the light, a wall of slow-clenching hearts ticking out of time with each other, lungs that sigh in a tidal hush when the belly breathes.\n\nYou walk the aisles and the racking is meticulous, which is the worst of it. Each shelf is labelled in a wet dark script you can almost read, the stock turned so the best face shows, the soft things bedded on grown shelving that weeps to keep them moist. It is kept the way a careful grocer keeps a cold store, by someone who takes pride, and the pride is the horror: that all this was somebody, parcelled out, and that the parcelling was done with care, and that the care never once extended to asking whether the somebody minded being so well kept.\n\nGrave-goods of a kind. And in among the meat, the coin that the meat was bought with, dropped and pocketed and dropped again across the long economy of taking people apart.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "wholesale-organ-vault",
+        "physicalLocationId": "TheOrganTrove",
+        "reason": "Meticulous grown organ-store where MeatRow deepens, with living stock, watching donor face and ungleaned coin. ToothWell and MeatRow remain its two source approaches; shelves/door positions and cast are unbound."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L7/TheOrganTrove-v1.png",
+          "sha256": "c340173decd93c930607f21a3b9ffcf4a6f7ba91f049d62307d5ca0362cec93a",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L7-TheOrganTrove-v1.jpg",
+          "thumbnailSha256": "759d5c9a7e78ea241c111c7d0a558c2a9d7546e66462c9b1d96e09be313a6bff",
+          "recordPath": "art-source/room-illustrations/L7/TheOrganTrove/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L7/TheOrganTrove/v1.prompt.txt",
+          "promptSha256": "a6dc9a931115d943aea052d45241e30b53ae7001706e718b4c08deb307bfd130",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Meticulous grown shelving and a readable aisle hold many livers, lungs near the entrance and a wall of intact heart forms.",
+              "One calm adult face watches from among the hearts; sparse coins remain among the ungleaned racks.",
+              "Weeping shelf edges and the quiet grocer-like arrangement keep the pride-of-care horror rather than a cutting event."
+            ],
+            "findings": [
+              "A still picture does not establish clenching, flinching, breathing or a count of hundreds.",
+              "Initial watching face before donorHeard/organTroveLooted; no conversation, coin collection or body effect is acquired."
+            ],
+            "incidentalInterpretation": [
+              "Face appearance, shelf dimensions, rack inventory, near-illegible wet marks, exact coin positions, moist floor and diffuse light through thin grown tissue. Door/aisle positions are illustrative and do not bind OrganTrove/ToothWell/MeatRow geometry."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "wholesale-organ-vault",
+          "physicalLocationId": "TheOrganTrove",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheToothWell",
@@ -10232,17 +10267,52 @@
         "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
         "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
         "passageSha256": "18c123d1001fe5e07e34a063768135ba28f7ca081aab607fe735b5bbaa9a9660",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheToothWell.twee"
       },
       "originalDescription": "A well, and the belly has filled it the way a body fills a thing it has no use for: with teeth. Shed teeth, milk teeth, the long tusks of the pig-things and the flat grinders of the gorgers and human teeth in their thousands, a deep dry rattling shaft of every tooth this place has ever pushed out of a gum.\n\nYou lean over the lip and the drift goes down past where the light gives out, and it moves — not all at once, but here and there, a settling, a trickle, a single tooth turning over somewhere far below as the whole mass shifts a hair's breadth deeper, the way grain shifts in a silo. It is dry in here, the one dry place you have found, and the dryness has a sound: a constant low rattle and tick, the well sorting itself, the small hard remainders of every mouth this place has emptied knocking together in the dark. The warm wet belly above seems suddenly far off, and you a long way down a thing that only takes.\n\nDrifted and settled and glinting, and salted all through the teeth, the way a child salts a piggy-bank, is the cold glint of coin.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "dry-tooth-well",
+        "physicalLocationId": "TheToothWell",
+        "reason": "Deep dry drift of mixed shed teeth and coin, with one counting gleaner at the lip. OrganTrove return and onward WeepingWall relation remain distinct; no acquired clue/word or measured native shaft."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L7/TheToothWell-v1.png",
+          "sha256": "e0574e08489b2814249df5f9e97d6f78bc8a5f76f39432deb18b75525f0df0c6",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L7-TheToothWell-v1.jpg",
+          "thumbnailSha256": "28c7f2cadf58db40f3d2ef7f1dcead069b8f5a8de9862237351e0f949ed98b08",
+          "recordPath": "art-source/room-illustrations/L7/TheToothWell/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L7/TheToothWell/v1.prompt.txt",
+          "promptSha256": "e891026b113e513bfc194b36750c6d3e1f71e94f9344037729379f9cb19be7b2",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "A dry deep shaft carries a descending drift of small teeth and recognizable near tusks/molars into darkness.",
+              "One hunched adult gleaner at the lip sorts the teeth, with no second inhabitant.",
+              "Sparse cold coin glints remain and the surrounding dry floor contrasts with the wet store."
+            ],
+            "findings": [
+              "Elongated forms are read as tusks/tooth roots; exact dental anatomy, species, sizes and counts are not specimen identifications.",
+              "Initial counting/ungleaned state before toothCounterTalked/toothWellLooted; no clue, word, loot or gate-opening effect."
+            ],
+            "incidentalInterpretation": [
+              "Gleaner's adult humanoid form and worn wrappings, circular lip/shaft profile, dry palette and passage position. No native well dimensions/depth or reach-safe support is adopted."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "dry-tooth-well",
+          "physicalLocationId": "TheToothWell",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheSurgery",
@@ -10262,17 +10332,52 @@
         "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
         "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
         "passageSha256": "97c7776e9a8b9d769c34d1baf3a9de993a20c1a9b6e2d26979c236437f4dfecc",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheSurgery.twee"
       },
       "originalDescription": "A surgery, off the back of the meat-row, and it is the cleanest room in hell: white grown-bone tile, a slab, a tray of instruments that are mostly fingers, and a practitioner folded patiently in the corner that unfolds when you enter — tall, many-handed, gentle, a Cutter, the kind of demon that doesn't take your face or your flesh by force but improves you, by appointment, with your consent and for your own good. You've been making do with the body you were issued, it says, kindly, washing its hands in something. Such a waste. Let me make you fit for down here.\n\nIt can, too. That's the snare of it. Each thing it offers is a real thing — useful, even elegant — and the cost is only the small human part the new one replaces: the part that still flinched, that was still squeamish, that was still, technically, you. The belly takes its fee in self, not coin, and what it grows in you is the belly's now, and stays.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "grown-bone-surgery",
+        "physicalLocationId": "TheSurgery",
+        "reason": "Clean white grown-bone room off the back of MeatRow, empty slab, finger instruments and one gentle many-handed Cutter at its initial offer. No operation/graft, new onward exit or approved equipment inventory."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L7/TheSurgery-v1.png",
+          "sha256": "ae9bd6b1266719935a2fa82a8026d2c3f7b2255e5ec9b46ef338bfa38326166b",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L7-TheSurgery-v1.jpg",
+          "thumbnailSha256": "8f53820a34d7dc4e5b8ae911a43da3ac88a9aa38e9784e826de16ff0ff8c3c4a",
+          "recordPath": "art-source/room-illustrations/L7/TheSurgery/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L7/TheSurgery/v1.prompt.txt",
+          "promptSha256": "7c56137bbabae55684e0424f82458d3a7a6a9b891106b5ff567f4a5f39d3aa27",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "Clean pale grown-bone tile, an empty slab and a separate orderly tray of finger-shaped instruments.",
+              "One tall gentle many-handed practitioner unfolds and washes hands, with no patient or operation staged.",
+              "The open room-scale floor makes the slab/practitioner/work area readable."
+            ],
+            "findings": [
+              "Initial Cutter offer before graft selection or installation. No player body, irreversible change, item stock or consent outcome.",
+              "The kind smile, exact many-arm design, wash basin/liquid, small shelf vessels/rolled cloth and high diffuse illumination are incidental art choices, not source equipment specifications."
+            ],
+            "incidentalInterpretation": [
+              "The one adult practitioner's body/cast, floor seams, growing-bone fittings, tray material, ancillary shelves and room proportions. No new exit, graft inventory or native rig/provider is adopted."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "grown-bone-surgery",
+          "physicalLocationId": "TheSurgery",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheMolt",
@@ -10292,17 +10397,52 @@
         "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
         "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
         "passageSha256": "3a8200ab8278aabed4159f5144c28f993af7de568b86c8ab1decd4f75c115a9c",
-        "snapshotPath": null
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheMolt.twee"
       },
       "originalDescription": "The breeding-dens give onto a molting-pit — a warm shallow basin where the belly's things come to shed, ringed with the discarded husks of what they used to be: translucent, split up the back, the empty shapes of smaller and more honest creatures that climbed in here and climbed out as something fitter.\n\nYou crouch at the rim and look at the husks the way you'd look at clothes left on a bank by a swimmer. Each one is a shape you recognize — that one had hands; that one walked upright; that one, smaller, you do not let yourself finish recognizing — and each is split clean up the spine and emptied, the seam opened from the inside, willingly, the way a thing opens that has stopped wanting to be the thing it was. Whatever climbed out of each husk did not flee. It graduated. The husks are not victims. They are the part that didn't make the cut.\n\nAnd the pit is inviting. It is the temperature of the cloaca, of the inside of a body, and the deep animal part of you that has been cold and afraid for so long looks at the warm basin and the split husks and understands, with a lurch, exactly how you would climb in, and exactly what you would climb out as, and exactly how much better that would feel.",
       "disposition": {
-        "kind": "pending-source-read",
-        "physicalLocationId": null,
-        "reason": "Canonical place candidate awaiting individual source/physical-location reading; no separate room is invented by the queue."
+        "kind": "molting-pit",
+        "physicalLocationId": "TheMolt",
+        "reason": "Warm shallow basin off BirthingDens ringed with translucent empty back-split husks. Initial invitation only; EndingMolt is a separate narrative ending, not another physical room or an adopted transformed player."
       },
-      "coverageStatus": "queued-no-image",
-      "selectedVersion": null,
-      "versions": []
+      "coverageStatus": "artist-reviewed-pending-architect",
+      "selectedVersion": 1,
+      "versions": [
+        {
+          "version": 1,
+          "path": "assets/illustrations/rooms/L7/TheMolt-v1.png",
+          "sha256": "81787281b257168e8746673c1afc0476a56833413ce61418a9aca2f8d798784b",
+          "dimensions": {
+            "width": 1536,
+            "height": 1024
+          },
+          "thumbnailPath": "docs/art/room-illustrations/thumbnails/L7-TheMolt-v1.jpg",
+          "thumbnailSha256": "98952ab6c16c74d915e4bd0153d66ceaeb51cb6d90b0fe60d2ce21536479a1e7",
+          "recordPath": "art-source/room-illustrations/L7/TheMolt/v1.record.json",
+          "promptPath": "art-source/room-illustrations/L7/TheMolt/v1.prompt.txt",
+          "promptSha256": "58e33b3ba34ba81b5343bb204eb81a3c878cff40726d3c6012e278dc30c2248c",
+          "qa": {
+            "status": "artist-selected",
+            "strengths": [
+              "A warm visibly shallow basin is ringed with translucent weightless empty sheaths.",
+              "Close dorsal openings and hollow slumped/propped shapes make the back-split husks legible as abandoned casings.",
+              "Hand-shaped ends and mixed ambiguous discarded forms retain the source without depicting a living occupant or victim."
+            ],
+            "findings": [
+              "Initial invitation before entering the pit; not EndingMolt, a player transformation or an achieved new body.",
+              "Warm haze, basin medium and exact husk shapes/sizes remain artistic readings; the smaller folds stay non-specific."
+            ],
+            "incidentalInterpretation": [
+              "Shallow basin profile, translucent amber membranes, adult-like empty hand/upright silhouettes and one return opening toward the breeding-dens. No physical depth, hazard, floor/route or creature body is adopted."
+            ]
+          },
+          "reviewStatus": "pending-architect-review",
+          "reviewEvidence": null,
+          "kind": "molting-pit",
+          "physicalLocationId": "TheMolt",
+          "references": []
+        }
+      ]
     },
     {
       "canonicalPlaceId": "TheSty",
@@ -13941,7 +14081,8 @@
         "bodyDigest": "7d3d64aa6dc85edbc92edc3daca9128dd5df27df3f000a4bdee524cc3ee9ec00"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial ungleaned vault before organTroveLooted/donorHeard. One conversational face among the heart stock; lungs near the doorway and livers occupy other shelves, without inventing a whole donor body or extra NPC. Moving stock/coin and dialogue effects remain prose, not image-proved animation/action. Wet dark marks are near-illegible and do not establish prices or inventory."
     },
     {
       "passageId": "TheToothWell",
@@ -13953,7 +14094,8 @@
         "bodyDigest": "fc8041991341636f6683c38801f6aa7cbf4322f77f56d268b5e4c5873797e90a"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial dry drift with one counting gleaner before toothWellLooted/toothCounterTalked. Static small teeth/tusks and cold coin glints; no measured tooth species, count or depth. The optional privy-idol clue and word/gate relationship remain original text, with no acquired knowledge or route capability from this picture."
     },
     {
       "passageId": "TheSurgery",
@@ -13965,7 +14107,8 @@
         "bodyDigest": "2438925995317181eb86eb877faf2d3d22af28001721410dcd59f959f74446cb"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial kind Cutter offer, empty slab and uninstalled grafts. Many-arm body, basin/liquid, shelf vessels/cloth and lighting are incidental designs. The optional graft list, costs, irreversible effects and declining return remain original controls; no operation, consent, item stock, body change or new room is pictured/adopted."
     },
     {
       "passageId": "TheMolt",
@@ -13977,7 +14120,8 @@
         "bodyDigest": "f9578959d14c2e6b790381ffc82fc345d0aebd93ff90e3b1c10a9e6206cec470"
       },
       "coverageDisposition": "canonical-place-entry",
-      "imageCoverage": "queued-no-image"
+      "imageCoverage": "artist-reviewed-pending-architect",
+      "artAssessment": "Initial warm shallow pit and empty translucent back-split sheaths. No inhabitant, victim or emerging creature. Smaller folds remain ambiguous. Return toward BirthingDens retained, with no physically adopted pit depth/route or invitation effect."
     },
     {
       "passageId": "TheSty",
@@ -14193,7 +14337,12 @@
         "bodyDigest": "a9306be95bcec4dd3a1809a32af1f2faee65598c306fc115e9bbf83a7b57ce09"
       },
       "coverageDisposition": "ending/action outcome; no invented standalone physical room",
-      "imageCoverage": "no-room-image-required-by-this-classification"
+      "imageCoverage": "no-room-image-required-by-this-classification",
+      "artAssessment": {
+        "physicalLocationId": "TheMolt",
+        "pictureStatus": "ending-not-illustrated-as-new-room",
+        "reading": "Narrative ending reached by entering the existing molting-pit. The selected TheMolt view is the empty initial invitation before that choice, not a transformation scene, result, acquired body or extra physical room."
+      }
     },
     {
       "passageId": "TheIntake",

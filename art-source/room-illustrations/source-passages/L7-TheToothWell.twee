@@ -1,0 +1,52 @@
+:: TheToothWell [hell]
+A well, and the belly has filled it the way a body fills a thing it has no use
+for: with teeth. Shed teeth, milk teeth, the long tusks of the pig-things and the
+flat grinders of the gorgers and human teeth in their thousands, a deep dry rattling
+shaft of every tooth this place has ever pushed out of a gum.
+
+You lean over the lip and the drift goes down past where the light gives out, and it
+//moves// — not all at once, but here and there, a settling, a trickle, a single tooth
+turning over somewhere far below as the whole mass shifts a hair's breadth deeper, the
+way grain shifts in a silo. It is dry in here, the one dry place you have found, and the
+dryness has a sound: a constant low rattle and tick, the well sorting itself, the small
+hard remainders of every mouth this place has emptied knocking together in the dark. The
+warm wet belly above seems suddenly far off, and you a long way down a thing that only
+takes.
+
+Drifted and settled and glinting, and salted all through the teeth, the way a child salts
+a piggy-bank, is the cold glint of coin.
+
+<<if $toothWellLooted>>
+The coin's sifted out of the drift now — you came back and took it, and left the teeth,
+which go on being teeth, in the dark, in their thousands, patient as a thing that knows
+it will have yours eventually.
+<<else>>
+Salted all through the teeth, the way a child salts a piggy-bank, is the cold glint of
+coin — for whoever's moved, when the thought of it finds them, to plunge an arm into the
+rattling dark and sift it out.
+<</if>>
+
+<<if not $toothCounterTalked>>
+A hunched figure crouches at the well-lip, sifting the dry rattling teeth, sorting them by the gum they
+fell from, counting — a creature whose whole remaining self is the count, and who will, if you stop,
+look up from it.
+<<linkreplace "Stop, and speak to the gleaner at the well-lip">><<nobr>><<set $toothCounterTalked to true>>
+//Teeth remember mouths,// it says, not stopping the sort. //And mouths remember //words.// You're
+trying to get past the clenched gate, down into the belly's heart — I can see it on you. You don't
+//force// it, friend. You can't. You learn to //say// it: the wet syllable that tells the muscle to
+open, the one a body kneels for. The privy-idol teaches it — the shrine that's a privy, the privy
+that's a shrine. Kneel there, when you're ready to, and it'll put the word in your mouth.// It goes
+back to the teeth. //Mind — you'll have to be ready to. The idol can tell when you're still too clean
+to mean it.//
+<</nobr>><</linkreplace>>
+<<else>>
+The gleaner has gone back into the count and will not be drawn out of it again; it told you where the
+word is kept, and the teeth rattle on through its fingers, certain of their eventual harvest.
+<</if>>
+
+<<link "On, to a weeping wall — a face the size of a house">><<goto "TheWeepingWall">><</link>>
+<<link "Back to the organ-trove">><<goto "TheOrganTrove">><</link>>
+
+
+/* ---------- SNARES (bad ends) ---------- */
+
