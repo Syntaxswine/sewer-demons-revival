@@ -1,0 +1,187 @@
+{
+  "schemaVersion": 1,
+  "profile": "u43-local-query-plan-packet-v1",
+  "scope": "development-presentation-only",
+  "sourceUiCommit": "f4e22ec8e97f77e9781d65d8015d78311eeec320",
+  "producerCommit": "07ed3fcde4bffcc2b018753b5c9d481533f543d7",
+  "authoringCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+  "inputIdentity": {
+    "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+    "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+    "artistTree": "cfaad504f77136d2a34cf2c7eed43f9972e2f8ae",
+    "assemblerVersion": "room-assembly-0.1.0",
+    "assemblyId": "assembly:481cf3f60ecd834345eb3f3ee07b1a0d7a5c93d04ae353185b929c021582e2e3",
+    "assemblySeed": "c6-a5-0",
+    "bodyProfileId": "human-standing-175-v1",
+    "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+    "contentDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+    "generationProfile": "constrained-nine-overmaps-v1",
+    "generatorVersion": "run-overmap-1.0.0",
+    "inputId": "room-input:61fa5ea55d4998c7df5f9918e1e3339d28683230ca9f3d6b7b31bd3ec2b2d704",
+    "libraryId": "room-library:d6fafcb7a82423102545c7b360e3590e4ef2a96f446a135d347105f68500f1db",
+    "localEvidenceId": "room-local-paths:122d43ea43d3f9892d28fd6946ef75bb4a4c9c938403c9360059a281331eb975",
+    "selectionId": "room-reviewed-selection:9be500c26cdfac726d0c028424ff76879c6ad0409fa121ad57fcb287ad5b729c",
+    "worldId": "world:1a8820f8617c04200550f88eb38b09254ad1fd8ac0443399a2b85cd8fd1a71f4",
+    "worldSeed": "c6-a5-world",
+    "archetypeId": "dry-masonry-vaulted-bay",
+    "geometryRef": {
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+      "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+    }
+  },
+  "producerFiles": [
+    {
+      "path": "source/room-library/evidence/a5-first/input.json",
+      "sha256": "3e2ebb80cf17c0bc26e4ff3d3b30995875c341f695d4acadbce6dd73debdd529",
+      "gitLFBytes": 1698352
+    },
+    {
+      "path": "source/room-library/evidence/a5-first/library.json",
+      "sha256": "37209bdcb10a8ecc3c2d5bc299330266db414e6bb0f5b35cc93226f7743518eb",
+      "gitLFBytes": 1371807
+    },
+    {
+      "path": "source/room-library/evidence/a5-first/world.json",
+      "sha256": "0f1fe0f1c50e562d2411ee0a6b1acb458b41990368ad54cf305e939127b443b6",
+      "gitLFBytes": 104220
+    },
+    {
+      "path": "source/room-library/evidence/a5-first/assembly.json",
+      "sha256": "efc2836b0f39c47652607ee93b42925457ecfa76cddf153f11c23e1990a9bcb4",
+      "gitLFBytes": 1526627
+    },
+    {
+      "path": "source/room-library/evidence/a5-first/local-shell.json",
+      "sha256": "99046351a089fad93b32fb38061921beff557cff6f0b56cff48a976a52cee48c",
+      "gitLFBytes": 14499
+    },
+    {
+      "path": "source/room-library/evidence/a5-first/report.json",
+      "sha256": "cedeab687239d61cbfe25ac46c91e5c48853745ee0115fad58c543ebfc69588c",
+      "gitLFBytes": 9383
+    }
+  ],
+  "sourcePacketProvenanceSHA256": "d70e3d3b004a41cbeac16bdee7f1c9bf0a38f216aa31b183a25ae9433b175c8a",
+  "bodySlice": {
+    "heightM": 1.75,
+    "radiusM": 0.25,
+    "minH": 0,
+    "maxH": 1.75,
+    "rule": "blocker.max.h > body.minH && blocker.min.h < body.maxH; no body expansion, rounding or collision/support query",
+    "included": 42,
+    "excluded": 136,
+    "total": 178
+  },
+  "declaredPortHeightsM": [
+    2.4
+  ],
+  "selectedLocalRecord": {
+    "label": "P04",
+    "recordNumber": 4,
+    "fromAnchorId": "approach.return",
+    "toAnchorId": "approach.far",
+    "points": [
+      {
+        "h": 0,
+        "x": 0,
+        "y": -3.45
+      },
+      {
+        "h": 0,
+        "x": 0,
+        "y": 3.45
+      }
+    ]
+  },
+  "combinedClosure": {
+    "root": "docs/ui/room-review",
+    "allowedFolders": [
+      "first-vault",
+      "query-plan"
+    ],
+    "fileCount": 14,
+    "sharedImageCopies": 1,
+    "unchangedSourceFiles": [
+      {
+        "path": "first-vault/.gitattributes",
+        "bytes": 96,
+        "sha256": "b990407cc1c79f1a425779b00c41cbe99849e027830b6634a5a1c70b7aaa99f3"
+      },
+      {
+        "path": "first-vault/index.html",
+        "bytes": 21871,
+        "sha256": "81646df57640f81622104698c92b7cac1edce6b7c2ec3c1b846ddc7aee13c2de"
+      },
+      {
+        "path": "first-vault/source-ledger.json",
+        "bytes": 1369030,
+        "sha256": "8bf44e6c849f49ce81d2740ad0bc62ca6f1e76c5e3f855f643acc60b732addee"
+      },
+      {
+        "path": "first-vault/campaign-context.json",
+        "bytes": 1504589,
+        "sha256": "9d0f48eaa3d34dca8399213bab09cde11ae3acc31bd9065e65089e9fa7237626"
+      },
+      {
+        "path": "first-vault/geometry.json",
+        "bytes": 76117,
+        "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+      },
+      {
+        "path": "first-vault/local-evidence.json",
+        "bytes": 7690,
+        "sha256": "12bc089da99b6ae1e01d4b52552c0b884984dbcb5e79eabb5096a919e47fbcde"
+      },
+      {
+        "path": "first-vault/media/lime-vault-reference.png",
+        "bytes": 2987119,
+        "sha256": "aa729398801ca52325215cd166ee030886f9197bb0c1778930943d738463be0a"
+      },
+      {
+        "path": "first-vault/NOTICE.txt",
+        "bytes": 1709,
+        "sha256": "ebc22b296e8437cc85369484fd28ca07aed859fce623fbde26d5a093fe989ea6"
+      },
+      {
+        "path": "first-vault/provenance.json",
+        "bytes": 9251,
+        "sha256": "d70e3d3b004a41cbeac16bdee7f1c9bf0a38f216aa31b183a25ae9433b175c8a"
+      }
+    ],
+    "derivedFiles": [
+      {
+        "path": "query-plan/.gitattributes",
+        "bytes": 83,
+        "sha256": "2c498245d2e2ed5673404cc7e21cd19c30e4f41d484e6d9d4ee497b3045726be"
+      },
+      {
+        "path": "query-plan/index.html",
+        "bytes": 7316,
+        "sha256": "88f581fd1503feeb3ef7978f8dc615d1613278b86a6e3dc7d4d23b7c951607c2"
+      },
+      {
+        "path": "query-plan/local-query-plan.svg",
+        "bytes": 27883,
+        "sha256": "4a899121d190568688de48d455cab0100bfcd64409fb5dcf9aa8bc90b5d63430"
+      },
+      {
+        "path": "query-plan/plan-data.json",
+        "bytes": 23635,
+        "sha256": "3f30513282d21d72805d9be74123f3a606b3ebbc5654acbd232e0f7a12a0702e"
+      }
+    ],
+    "self": "query-plan/provenance.json",
+    "archivePaths": [
+      "docs/ui/room-review/first-vault",
+      "docs/ui/room-review/query-plan"
+    ]
+  },
+  "limits": [
+    "Presentation of fixed local query data; no new geometry, SDK or mesh render.",
+    "The nine accepted first-vault files remain byte-for-byte unchanged.",
+    "Only literal finite supports are filled; no AABB floor or bridged gap is supplied.",
+    "1.75 m standing-body slice and declared 2.4 m headroom remain distinct.",
+    "Normals/approaches/path witnesses do not create movement, source triggers or campaign positions.",
+    "No browser/server, new runtime/root export or new input family is adopted."
+  ]
+}
