@@ -1,0 +1,1125 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-shared-empty-template-source-bindings-v1",
+  "authority": "Authoring-only two independent locations; no gameplay/campaign/native adoption.",
+  "originalCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+  "sourceArtLedger": {
+    "path": "art-source/room-archetypes/l9-mineral-complete-v1/source-art-catalogue.json",
+    "sha256": "893b3e3d83f29625336d86730dda87ae3750112b4fde29d585db24116faff157"
+  },
+  "sourceBindingGroups": [
+    {
+      "contentId": "TheCooling",
+      "physicalLocationId": "TheCooling",
+      "binding": {
+        "contentId": "TheCooling",
+        "passageIds": [
+          "TheCooling"
+        ],
+        "physicalLocationId": "TheCooling",
+        "archetypeId": "industrial.dry-cooling-store",
+        "status": "archetype",
+        "reason": "Dry industrial iron-bent cooling architecture with finite stone floor and distinct TallowStore/KillingFloor door associations; stock/racks, automatic entry rest and all exterior support remain deferred.",
+        "storyAnchorId": "story.centre",
+        "portBindings": [
+          {
+            "sourceExitId": "TheCooling:exit:0",
+            "portId": "port.tallow-store"
+          },
+          {
+            "sourceExitId": "TheCooling:exit:1",
+            "portId": "port.floor-return"
+          }
+        ]
+      },
+      "source": {
+        "art": {
+          "contentId": "TheCooling",
+          "levelId": "L8",
+          "passageIds": [
+            "TheCooling"
+          ],
+          "physicalLocationId": "TheCooling",
+          "disposition": {
+            "kind": "cold-tallow-refuge",
+            "physicalLocationId": "TheCooling",
+            "reason": "Dry empty cold larder of set candle-cream tallow on racks. Selected v2 adds unreadable old rack tags while preserving the quiet unoccupied floor; no worker, boil, steam, daylight/surface exit or executed rest/healing."
+          },
+          "version": 2,
+          "image": {
+            "path": "assets/illustrations/rooms/L8/TheCooling-v2.png",
+            "sha256": "b76cfb44d7bb31ec5fcbaabbc7605a06574de5cbcac218add6fbf89bf8f0b997"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L8/TheCooling/v2.record.json",
+            "sha256": "ca3b0ff15db0ef67adcb7fad74fc1ac32af9d157502873aee4d806289bcac877"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer8-rendering-works.twee",
+            "span": {
+              "startLine": 239,
+              "endLine": 259
+            },
+            "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+            "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+            "passageSha256": "8c22838d3bbf1b9462269fd87cd0762931c7cec084b4f9ffffe99897793f87f8",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheCooling.twee"
+          }
+        },
+        "aliasChain": [
+          "TheCooling"
+        ],
+        "resolvedPhysicalRoot": "TheCooling",
+        "fullOriginalText": ":: TheCooling [hell]\nA cooling-room, off the heat of the floor: rack on rack of set tallow, the product\nresting, gone from boiling-white to a cold candle-cream, the air for once not wet and not\nreeking but merely cold and faintly waxy, almost clean. Nothing renders here. Nothing\nboils or screams or moves. The Gorgers don't come — there is no work in a room where the\nwork is already done — and so it is, of all the unlikely places, safe: a cold larder at\nthe heart of the abattoir, where you can put your back to a rack of the finished and be,\nfor a moment, not next.\n\nYou sit in the waxy cold and let the floor's heat sweat out of you and the ringing leave\nyour ears. The set tallow at your back holds the cold like stone. You try not to read the\nlabels on the racks, and you don't, and that small refusal is the most of yourself you\nhave managed to keep in hours.\n<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n\n<<link \"Through to the tallow-store\">><<goto \"TheTallowStore\">><</link>>\n<<link \"Back to the killing-floor\">><<goto \"TheKillingFloor\">><</link>>\n\n\n/* ---------- CACHES ---------- */\n\n",
+        "canonicalPlace": {
+          "contentId": "TheCooling",
+          "levelId": "L8",
+          "passageIds": [
+            "TheCooling"
+          ],
+          "tags": [
+            "hell"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 239
+          },
+          "requiredPorts": [
+            "TheCooling:exit:0",
+            "TheCooling:exit:1"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheCooling",
+            "classification": "place",
+            "contentId": "TheCooling",
+            "levelId": "L8",
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 239,
+              "bodyDigest": "c098a3ee8706c588d93466d9b974fa48e8f69ddee2b76b88ce081ca75d683b35"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/if",
+              "/link",
+              "goto",
+              "if",
+              "link",
+              "run",
+              "set"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheCooling:exit:0",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheTallowStore",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheTallowStore",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the tallow-store\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 255
+            }
+          },
+          {
+            "exitId": "TheCooling:exit:1",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheKillingFloor",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheKillingFloor",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the killing-floor\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 256
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheKillingFloor:exit:3",
+            "passageId": "TheKillingFloor",
+            "targetPassageId": "TheCooling",
+            "expression": null,
+            "fromContentId": "TheKillingFloor",
+            "toContentId": "TheCooling",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A cooling-room, where the tallow sets\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 74
+            }
+          },
+          {
+            "exitId": "TheTallowStore:exit:1",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCooling",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCooling",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the cooling-room\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 286
+            }
+          }
+        ],
+        "effects": [
+          {
+            "effectId": "TheCooling:effect:0",
+            "passageId": "TheCooling",
+            "macro": "run",
+            "source": "setup.passTime(setup.REST_TIME)",
+            "conditions": [
+              "$hp lt $maxhp"
+            ],
+            "trigger": "entry",
+            "line": 253
+          },
+          {
+            "effectId": "TheCooling:effect:1",
+            "passageId": "TheCooling",
+            "macro": "set",
+            "source": "$hp to $maxhp",
+            "conditions": [],
+            "trigger": "entry",
+            "line": 253
+          }
+        ],
+        "relevantProtectedRelations": []
+      },
+      "sourceScopedAssociations": [
+        {
+          "sourceExitId": "TheCooling:exit:0",
+          "portId": "port.tallow-store",
+          "sourceTarget": "TheTallowStore",
+          "sourceKind": "physical",
+          "sourceConditions": [],
+          "sourceRow": {
+            "exitId": "TheCooling:exit:0",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheTallowStore",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheTallowStore",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the tallow-store\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 255
+            }
+          },
+          "approachAnchorId": "approach.tallow-store",
+          "counterpartBound": false,
+          "sourceEntryBound": false
+        },
+        {
+          "sourceExitId": "TheCooling:exit:1",
+          "portId": "port.floor-return",
+          "sourceTarget": "TheKillingFloor",
+          "sourceKind": "physical",
+          "sourceConditions": [],
+          "sourceRow": {
+            "exitId": "TheCooling:exit:1",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheKillingFloor",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheKillingFloor",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the killing-floor\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 256
+            }
+          },
+          "approachAnchorId": "approach.floor-return",
+          "counterpartBound": false,
+          "sourceEntryBound": false
+        }
+      ],
+      "indexedEntryEffects": [
+        {
+          "effectId": "TheCooling:effect:0",
+          "passageId": "TheCooling",
+          "macro": "run",
+          "source": "setup.passTime(setup.REST_TIME)",
+          "conditions": [
+            "$hp lt $maxhp"
+          ],
+          "trigger": "entry",
+          "line": 253
+        },
+        {
+          "effectId": "TheCooling:effect:1",
+          "passageId": "TheCooling",
+          "macro": "set",
+          "source": "$hp to $maxhp",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 253
+        }
+      ],
+      "coreFindBehavior": null,
+      "effectsExecuted": false,
+      "stock": [],
+      "stockBounds": null,
+      "stockFitProved": false
+    },
+    {
+      "contentId": "TheTallowStore",
+      "physicalLocationId": "TheTallowStore",
+      "binding": {
+        "contentId": "TheTallowStore",
+        "passageIds": [
+          "TheTallowStore"
+        ],
+        "physicalLocationId": "TheTallowStore",
+        "archetypeId": "industrial.dry-cooling-store",
+        "status": "archetype",
+        "reason": "Empty authoring-only exact-template reuse under the selected opposite-aperture hypothesis; original source identity/mechanics remain distinct. Cask/aisle/contents fit, shared-front alternative, exterior counterparts, source entry and native floors remain unproved.",
+        "storyAnchorId": "story.centre",
+        "portBindings": [
+          {
+            "sourceExitId": "TheTallowStore:exit:0",
+            "portId": "port.tallow-store"
+          },
+          {
+            "sourceExitId": "TheTallowStore:exit:1",
+            "portId": "port.floor-return"
+          }
+        ]
+      },
+      "source": {
+        "art": {
+          "contentId": "TheTallowStore",
+          "levelId": "L8",
+          "passageIds": [
+            "TheTallowStore"
+          ],
+          "physicalLocationId": "TheTallowStore",
+          "disposition": {
+            "kind": "graded-cask-warehouse",
+            "physicalLocationId": "TheTallowStore",
+            "reason": "Orderly closed stamped/chalk-graded casks, squared/chocked stacks, running-total slate by a doorway and initial ungleaned cold coin. Illustrative grades/weight units/counts are not source inventory data. Upward haul remains narrative, no new lift or L6 doorway."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L8/TheTallowStore-v1.png",
+            "sha256": "5e39fdf65f03adb088350f9680ca03b482fab9e56742651e883c186c6963a1bc"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L8/TheTallowStore/v1.record.json",
+            "sha256": "85406c5c63c0ac39515c65c0fc098bf259926e8e2e7f2c58d83dd367b2f99ca4"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer8-rendering-works.twee",
+            "span": {
+              "startLine": 260,
+              "endLine": 287
+            },
+            "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+            "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+            "passageSha256": "3b8f14c29134606883268e2ceb21c9319927a4cd4eed7a6ff1f8d1d47646ab6b",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheTallowStore.twee"
+          }
+        },
+        "aliasChain": [
+          "TheTallowStore"
+        ],
+        "resolvedPhysicalRoot": "TheTallowStore",
+        "fullOriginalText": ":: TheTallowStore [hell]\nThe tallow-store is the Works' treasury, of a kind: barrel on barrel of the rendered\nproduct, graded and stamped and waiting for the long haul up to the Shambles markets, and\nsalted through the casks — dropped by haulers, shaken loose in the grading, pocketed and\nlost across the long economy of selling people by the barrel — the cold coin the trade\nruns on.\n\nYou walk the aisles between the casks the way you'd walk a bonded warehouse anywhere, and\nthat is the unbearable part of it: the order. Every barrel chalked with its grade and its\nweight, the stacks squared off and chocked against rolling, a running-total slate by the\ndoor kept current to the cask. Somewhere a draught moves through the stacked cold and the\nwhole store breathes out at you, faint and even and clean, the rendered hush of a thing\nwarehoused and waiting. It does not smell of dying. It smells of inventory.\n\n<<if $tallowStoreLooted>>\nYou've been back for the loose coin between the casks. The casks themselves you leave, stamped\nand waiting, and you do not read what they're stamped with, and you carry that small mercy\nout with you.\n<<else>>\nThe cold coin the trade runs on is salted through the casks — dropped by haulers, shaken loose\nin the grading, pocketed and lost — waiting in the grease for a free hand and a reason to come\nback for it.\n<</if>>\n\n<<link \"Through to the candle-works\">><<goto \"TheCandleWorks\">><</link>>\n<<link \"Back to the cooling-room\">><<goto \"TheCooling\">><</link>>\n\n\n",
+        "canonicalPlace": {
+          "contentId": "TheTallowStore",
+          "levelId": "L8",
+          "passageIds": [
+            "TheTallowStore"
+          ],
+          "tags": [
+            "hell"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 260
+          },
+          "requiredPorts": [
+            "TheTallowStore:exit:0",
+            "TheTallowStore:exit:1"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheTallowStore",
+            "classification": "place",
+            "contentId": "TheTallowStore",
+            "levelId": "L8",
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 260,
+              "bodyDigest": "7c93227a68e2abc89a18d30b2b781f787386141957755e7d2667e07b0b2fc2f9"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/if",
+              "/link",
+              "else",
+              "goto",
+              "if",
+              "link"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheTallowStore:exit:0",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCandleWorks",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCandleWorks",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the candle-works\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 285
+            }
+          },
+          {
+            "exitId": "TheTallowStore:exit:1",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCooling",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCooling",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the cooling-room\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 286
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheCooling:exit:0",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheTallowStore",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheTallowStore",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the tallow-store\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 255
+            }
+          },
+          {
+            "exitId": "TheCandleWorks:exit:1",
+            "passageId": "TheCandleWorks",
+            "targetPassageId": "TheTallowStore",
+            "expression": null,
+            "fromContentId": "TheCandleWorks",
+            "toContentId": "TheTallowStore",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the tallow-store\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 325
+            }
+          }
+        ],
+        "effects": [],
+        "relevantProtectedRelations": []
+      },
+      "sourceScopedAssociations": [
+        {
+          "sourceExitId": "TheTallowStore:exit:0",
+          "portId": "port.tallow-store",
+          "sourceTarget": "TheCandleWorks",
+          "sourceKind": "physical",
+          "sourceConditions": [],
+          "sourceRow": {
+            "exitId": "TheTallowStore:exit:0",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCandleWorks",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCandleWorks",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the candle-works\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 285
+            }
+          },
+          "approachAnchorId": "approach.tallow-store",
+          "counterpartBound": false,
+          "sourceEntryBound": false
+        },
+        {
+          "sourceExitId": "TheTallowStore:exit:1",
+          "portId": "port.floor-return",
+          "sourceTarget": "TheCooling",
+          "sourceKind": "physical",
+          "sourceConditions": [],
+          "sourceRow": {
+            "exitId": "TheTallowStore:exit:1",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCooling",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCooling",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the cooling-room\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 286
+            }
+          },
+          "approachAnchorId": "approach.floor-return",
+          "counterpartBound": false,
+          "sourceEntryBound": false
+        }
+      ],
+      "indexedEntryEffects": [],
+      "coreFindBehavior": {
+        "originalFile": {
+          "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/sewer-demons.twee",
+          "sha256": "dd66b6ce32aa4700ccacdcaa1d218cd84f7cf3e59758eee41399d2c3f1af713f"
+        },
+        "trigger": "encounter goodfind action, not room entry or a new doorway",
+        "records": [
+          {
+            "contentId": "TheTallowStore",
+            "flag": "tallowStoreLooted",
+            "type": "coins",
+            "min": 7,
+            "max": 12,
+            "freshFieldPresent": true,
+            "fresh": true,
+            "source": {
+              "path": "src/sewer-demons.twee",
+              "startLine": 2693,
+              "endLine": 2695,
+              "sha256": "1d1ca01aef5e4041c648daf752b5428af5463fb2c154778507bd6a72cc8157a9",
+              "text": "    { layer: 8, room: \"TheTallowStore\", flag: \"tallowStoreLooted\", fresh: true, type: \"coins\", min: 7, max: 12,\n      blurb: \"A reek of rendered fat reminds you: back in the tallow-store, between the great casks, there was loose coin gleaming in the grease. Nobody's counting it. Nobody down here counts anything but bodies.\",\n      take: \"You slip back among the casks and glean the coin out of the grease, wiping it on your rags until it almost looks like money again.\" },\n"
+            }
+          }
+        ],
+        "eligibilityAndTakeFunctions": [
+          {
+            "name": "eligibleFinds",
+            "source": {
+              "path": "src/sewer-demons.twee",
+              "startLine": 2727,
+              "endLine": 2735,
+              "sha256": "2497d57e353136417dbef7bb3d5397a0653d9e7d073a03034f8dacc424ac6295",
+              "text": "setup.eligibleFinds = function () {\n    var V = State.variables, L = setup.depthOf[V.encounterReturn || State.passage] || 0;\n    var inured = setup.inuredEnough();\n    return setup.FINDS.filter(function (f) {\n        if (f.layer !== L || V[f.flag]) { return false; }\n        if (f.fresh && !inured) { return false; }   /* a `fresh`-gated find is a too-gross-to-reach-into coin: a FRESH body (corruption <= SCENT_RECOIL_AT) won't put a hand in it. It stops being offered while fresh and surfaces once you've inured — delaying easy coin at low levels. (The goodfind encounter weight scales with this count, so a fresh player also gets fewer find-offers overall.) */\n        return true;\n    });\n};\n"
+            }
+          },
+          {
+            "name": "pickFind",
+            "source": {
+              "path": "src/sewer-demons.twee",
+              "startLine": 2736,
+              "endLine": 2739,
+              "sha256": "052b0c535fa45dd0cec81768cbb0ac783abb437bf738d5f4e1682f597c98915f",
+              "text": "setup.pickFind = function () {\n    var pool = setup.eligibleFinds();\n    return pool.length ? pool[Math.floor(Math.random() * pool.length)] : null;\n};\n"
+            }
+          },
+          {
+            "name": "takeFind",
+            "source": {
+              "path": "src/sewer-demons.twee",
+              "startLine": 2741,
+              "endLine": 2751,
+              "sha256": "b96584fd3923e880ba754c23de247ed3495a38f7055349c2ca6658647e52b438",
+              "text": "setup.takeFind = function (f) {\n    var V = State.variables;\n    if (!f || V[f.flag]) { return null; }\n    V[f.flag] = true;\n    var out = { type: f.type, room: f.room };\n    if (f.type === \"coins\") { var c = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.gainCoins ? setup.gainCoins(c) : (V.coins += c); out.coins = c; }\n    else if (f.type === \"item\") { setup.acquire(f.item); out.item = f.item; out.itemName = (setup.items[f.item] || {}).name || f.item; }\n    else if (f.type === \"cleanse\") { var s = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.soothe(s); out.soothe = s; }\n    if (f.cost) { var seg = setup.SEGMENTS.random(), cls = f.costClass || setup.findCostClass[f.layer] || \"filth\"; setup.corrupt(seg, cls, f.cost); out.cost = f.cost; out.costSeg = seg; out.costClass = cls; }\n    return out;\n};\n"
+            }
+          }
+        ],
+        "goodfindActionBranch": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 5531,
+          "endLine": 5548,
+          "sha256": "53992bc8aaf1ae83c8cb198878f16b407c4d5faaefee233f1d2fb21e1437b0a2",
+          "text": "<<elseif _enc is \"goodfind\">>\n/* POSITIVE: a coin/item/cleanse waiting in a REAL room on this floor (owner 2026-06-17). The\n   blurb names that room; taking it grants the reward where you stand (you slip off and back). */\n<<set _find to setup.pickFind()>>\n<<if _find>>\n<<= _find.blurb>>\n\n<<linkreplace \"Slip off and fetch it\">><<nobr>>\n<<set _r to setup.takeFind(_find)>>\n<<= _find.take>>\n<<if _r.coins>> //(+<<= _r.coins>> coins)//<</if>><<if _r.item>> //(you pocket the <<= _r.itemName>>)//<</if>><<if _r.soothe>> //(a little of the filth lifts — you breathe cleaner)//<</if>><<if _r.cost>> //(it costs you a little: +<<= _r.cost>> corruption)//<</if>>\n<</nobr>><</linkreplace>>\n\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<<else>>\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<</if>>\n\n"
+        },
+        "flagInitializers": [
+          {
+            "flag": "tallowStoreLooted",
+            "source": {
+              "path": "src/sewer-demons.twee",
+              "startLine": 354,
+              "endLine": 354,
+              "sha256": "4b7d266840c19800aedd878baccb5b791503d84799b9cd2edee8f7d0f921ec48",
+              "text": "<<set $tallowStoreLooted to false>>\n"
+            }
+          }
+        ],
+        "implemented": false,
+        "spatialBindingSupplied": false,
+        "note": "Indexed room-passage effects are not all original game effects. These exact original find records/handlers remain data; no physical stock, pickup, automatic grant or route is produced."
+      },
+      "effectsExecuted": false,
+      "stock": [],
+      "stockBounds": null,
+      "stockFitProved": false
+    }
+  ],
+  "coverage": {
+    "canonicalEntries": 187,
+    "originalPassageDispositions": 245,
+    "directAliases": 15,
+    "protectedRelations": 42
+  },
+  "contexts": {
+    "policy": "Full original headers/bytes and all indexed outgoing/effect rows per context. Indexed line rows remain exact; actual goto witnesses record observed offsets. No dynamic target or reciprocal edge is invented.",
+    "contexts": [
+      {
+        "passage": {
+          "passageId": "TheKillingFloor",
+          "classification": "place",
+          "contentId": "TheKillingFloor",
+          "levelId": "L8",
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 43,
+            "bodyDigest": "2fbe7cf288f664c7cef888d556664fdd4098b1bbebadfb18561292c62a65a577"
+          },
+          "dynamicCombatReturns": [],
+          "macros": [
+            "/if",
+            "/link",
+            "/nobr",
+            "goto",
+            "if",
+            "link",
+            "nobr"
+          ]
+        },
+        "original": {
+          "path": "src/layer8-rendering-works.twee",
+          "startLine": 43,
+          "endLine": 79,
+          "sha256": "b8a0825f866420141f111ef8ab1b1c1142ee4004e8f5c9942580f46ebb00dc49"
+        },
+        "allIndexedExits": [
+          {
+            "exitId": "TheKillingFloor:exit:0",
+            "passageId": "TheKillingFloor",
+            "targetPassageId": "TheManway",
+            "expression": null,
+            "fromContentId": "TheKillingFloor",
+            "toContentId": "TheManway",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Up a service climb, back toward the belly\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 71
+            }
+          },
+          {
+            "exitId": "TheKillingFloor:exit:1",
+            "passageId": "TheKillingFloor",
+            "targetPassageId": "TheLine",
+            "expression": null,
+            "fromContentId": "TheKillingFloor",
+            "toContentId": "TheLine",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Along the disassembly line\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 72
+            }
+          },
+          {
+            "exitId": "TheKillingFloor:exit:2",
+            "passageId": "TheKillingFloor",
+            "targetPassageId": "TheTally",
+            "expression": null,
+            "fromContentId": "TheKillingFloor",
+            "toContentId": "TheTally",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"The foreman's office, up an iron stair\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 73
+            }
+          },
+          {
+            "exitId": "TheKillingFloor:exit:3",
+            "passageId": "TheKillingFloor",
+            "targetPassageId": "TheCooling",
+            "expression": null,
+            "fromContentId": "TheKillingFloor",
+            "toContentId": "TheCooling",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A cooling-room, where the tallow sets\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 74
+            }
+          },
+          {
+            "exitId": "TheKillingFloor:exit:4",
+            "passageId": "TheKillingFloor",
+            "targetPassageId": "TheBoilHouse",
+            "expression": null,
+            "fromContentId": "TheKillingFloor",
+            "toContentId": "TheBoilHouse",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"The boil-house, where the vats run\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 75
+            }
+          },
+          {
+            "exitId": "TheKillingFloor:exit:5",
+            "passageId": "TheKillingFloor",
+            "targetPassageId": "TheRunoff",
+            "expression": null,
+            "fromContentId": "TheKillingFloor",
+            "toContentId": "TheRunoff",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A runoff sluice, draining lower still\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 76
+            }
+          }
+        ],
+        "allIndexedEffects": [],
+        "gotoWitnesses": [
+          {
+            "sourceExitId": "TheKillingFloor:exit:0",
+            "actualOriginalLine": 70,
+            "indexedLine": 71,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheManway\">>"
+          },
+          {
+            "sourceExitId": "TheKillingFloor:exit:1",
+            "actualOriginalLine": 71,
+            "indexedLine": 72,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheLine\">>"
+          },
+          {
+            "sourceExitId": "TheKillingFloor:exit:2",
+            "actualOriginalLine": 72,
+            "indexedLine": 73,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheTally\">>"
+          },
+          {
+            "sourceExitId": "TheKillingFloor:exit:3",
+            "actualOriginalLine": 73,
+            "indexedLine": 74,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheCooling\">>"
+          },
+          {
+            "sourceExitId": "TheKillingFloor:exit:4",
+            "actualOriginalLine": 74,
+            "indexedLine": 75,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheBoilHouse\">>"
+          },
+          {
+            "sourceExitId": "TheKillingFloor:exit:5",
+            "actualOriginalLine": 75,
+            "indexedLine": 76,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheRunoff\">>"
+          }
+        ]
+      },
+      {
+        "passage": {
+          "passageId": "TheCooling",
+          "classification": "place",
+          "contentId": "TheCooling",
+          "levelId": "L8",
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 239,
+            "bodyDigest": "c098a3ee8706c588d93466d9b974fa48e8f69ddee2b76b88ce081ca75d683b35"
+          },
+          "dynamicCombatReturns": [],
+          "macros": [
+            "/if",
+            "/link",
+            "goto",
+            "if",
+            "link",
+            "run",
+            "set"
+          ]
+        },
+        "original": {
+          "path": "src/layer8-rendering-works.twee",
+          "startLine": 239,
+          "endLine": 259,
+          "sha256": "8c22838d3bbf1b9462269fd87cd0762931c7cec084b4f9ffffe99897793f87f8"
+        },
+        "allIndexedExits": [
+          {
+            "exitId": "TheCooling:exit:0",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheTallowStore",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheTallowStore",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the tallow-store\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 255
+            }
+          },
+          {
+            "exitId": "TheCooling:exit:1",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheKillingFloor",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheKillingFloor",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the killing-floor\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 256
+            }
+          }
+        ],
+        "allIndexedEffects": [
+          {
+            "effectId": "TheCooling:effect:0",
+            "passageId": "TheCooling",
+            "macro": "run",
+            "source": "setup.passTime(setup.REST_TIME)",
+            "conditions": [
+              "$hp lt $maxhp"
+            ],
+            "trigger": "entry",
+            "line": 253
+          },
+          {
+            "effectId": "TheCooling:effect:1",
+            "passageId": "TheCooling",
+            "macro": "set",
+            "source": "$hp to $maxhp",
+            "conditions": [],
+            "trigger": "entry",
+            "line": 253
+          }
+        ],
+        "gotoWitnesses": [
+          {
+            "sourceExitId": "TheCooling:exit:0",
+            "actualOriginalLine": 254,
+            "indexedLine": 255,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheTallowStore\">>"
+          },
+          {
+            "sourceExitId": "TheCooling:exit:1",
+            "actualOriginalLine": 255,
+            "indexedLine": 256,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheKillingFloor\">>"
+          }
+        ]
+      },
+      {
+        "passage": {
+          "passageId": "TheTallowStore",
+          "classification": "place",
+          "contentId": "TheTallowStore",
+          "levelId": "L8",
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 260,
+            "bodyDigest": "7c93227a68e2abc89a18d30b2b781f787386141957755e7d2667e07b0b2fc2f9"
+          },
+          "dynamicCombatReturns": [],
+          "macros": [
+            "/if",
+            "/link",
+            "else",
+            "goto",
+            "if",
+            "link"
+          ]
+        },
+        "original": {
+          "path": "src/layer8-rendering-works.twee",
+          "startLine": 260,
+          "endLine": 287,
+          "sha256": "3b8f14c29134606883268e2ceb21c9319927a4cd4eed7a6ff1f8d1d47646ab6b"
+        },
+        "allIndexedExits": [
+          {
+            "exitId": "TheTallowStore:exit:0",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCandleWorks",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCandleWorks",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the candle-works\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 285
+            }
+          },
+          {
+            "exitId": "TheTallowStore:exit:1",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCooling",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCooling",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the cooling-room\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 286
+            }
+          }
+        ],
+        "allIndexedEffects": [],
+        "gotoWitnesses": [
+          {
+            "sourceExitId": "TheTallowStore:exit:0",
+            "actualOriginalLine": 284,
+            "indexedLine": 285,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheCandleWorks\">>"
+          },
+          {
+            "sourceExitId": "TheTallowStore:exit:1",
+            "actualOriginalLine": 285,
+            "indexedLine": 286,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheCooling\">>"
+          }
+        ]
+      },
+      {
+        "passage": {
+          "passageId": "TheCandleWorks",
+          "classification": "place",
+          "contentId": "TheCandleWorks",
+          "levelId": "L8",
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 288,
+            "bodyDigest": "32fdac55fd4353752b0147a7aa061017feef3613c1a4484fcaf0e751c53d13f8"
+          },
+          "dynamicCombatReturns": [],
+          "macros": [
+            "/if",
+            "/link",
+            "/linkreplace",
+            "/nobr",
+            "corrupt",
+            "else",
+            "goto",
+            "if",
+            "link",
+            "linkreplace",
+            "nobr",
+            "set"
+          ]
+        },
+        "original": {
+          "path": "src/layer8-rendering-works.twee",
+          "startLine": 288,
+          "endLine": 326,
+          "sha256": "31fc301cf9e138d815ad548c278e7af9da4a1144e345d65cc380cd8aec32cc54"
+        },
+        "allIndexedExits": [
+          {
+            "exitId": "TheCandleWorks:exit:0",
+            "passageId": "TheCandleWorks",
+            "targetPassageId": "TheSoapVat",
+            "expression": null,
+            "fromContentId": "TheCandleWorks",
+            "toContentId": "TheSoapVat",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"On, to a vat of soap\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 324
+            }
+          },
+          {
+            "exitId": "TheCandleWorks:exit:1",
+            "passageId": "TheCandleWorks",
+            "targetPassageId": "TheTallowStore",
+            "expression": null,
+            "fromContentId": "TheCandleWorks",
+            "toContentId": "TheTallowStore",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the tallow-store\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 325
+            }
+          }
+        ],
+        "allIndexedEffects": [
+          {
+            "effectId": "TheCandleWorks:effect:0",
+            "passageId": "TheCandleWorks",
+            "macro": "set",
+            "source": "$dipperTalked to true",
+            "conditions": [
+              "not $dipperTalked"
+            ],
+            "trigger": "action",
+            "line": 312
+          },
+          {
+            "effectId": "TheCandleWorks:effect:1",
+            "passageId": "TheCandleWorks",
+            "macro": "corrupt",
+            "source": "\"head\" \"filth\" 3",
+            "conditions": [
+              "not $dipperTalked"
+            ],
+            "trigger": "action",
+            "line": 318
+          }
+        ],
+        "gotoWitnesses": [
+          {
+            "sourceExitId": "TheCandleWorks:exit:0",
+            "actualOriginalLine": 323,
+            "indexedLine": 324,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheSoapVat\">>"
+          },
+          {
+            "sourceExitId": "TheCandleWorks:exit:1",
+            "actualOriginalLine": 324,
+            "indexedLine": 325,
+            "indexedMinusActual": 1,
+            "exactGotoToken": "<<goto \"TheTallowStore\">>"
+          }
+        ]
+      }
+    ]
+  },
+  "claims": {
+    "emptyTemplateReuse": true,
+    "newGeometryBytes": 0,
+    "newMeshBytes": 0,
+    "newBufferBytes": 0,
+    "newMaterialBytes": 0,
+    "newQueryFileBytes": 0,
+    "caskAisleFitProved": false,
+    "bodyAfterContentsProved": false,
+    "sourceEntryBound": false,
+    "effectsExecuted": false,
+    "exteriorSupportProved": false,
+    "assemblyFloorMapped": false,
+    "nativeProviderProved": false,
+    "campaignPlacementProved": false,
+    "renderedTallowStoreProved": false,
+    "performanceProved": false
+  },
+  "donorNamePolicy": "Port/anchor/floor/construction IDs, old limits and glTF sourceContentId extras retain original Cooling-template provenance; no name is new target, state or place authority.",
+  "limits": [
+    "Opposite-aperture placement/dimensions are newly authored, not recovered from pictures. Shared-front alternative is unmeasured.",
+    "Historical first-profile limits remain byte-identical in the template; the original donor source/effect wording is not TallowStore behavior.",
+    "No cask/chock/slate/coin/stock/actor/machine/light/effect is supplied; every original reservation remains empty. No stocked aisle or after-contents path claim.",
+    "No exterior support, adjacency, source entry, assembly/native floor, renderer conformance or performance authority."
+  ]
+}
