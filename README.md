@@ -86,6 +86,10 @@ The [Sump native pilot](docs/reviews/2026-11-29-c66-sump-native.md) now checks
 one additional form through the installed SDK, including its raised local floor,
 full doorway lane and exact restore. It is an optional local query provider;
 campaign placement and source-entry behavior remain separate.
+The [first L6 frontage](docs/reviews/2026-11-29-a5-l6-first.md) adds the Quiet
+Booth's measured empty awning and step. Lost-and-Found is the next separate
+profile; the original routes and automatic rest remain source data while
+room contents and special items stay deferred.
 
 The accepted foundation already supplies constrained seeded overmaps for all
 nine levels, source/gate/provenance ledgers and spoiler-safe overmap/location UI.

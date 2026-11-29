@@ -116,6 +116,29 @@ assigned. Retain dense editable sources, separate query/visual closures, actual
 export views and headless reproduction/refusal evidence. Existing materials,
 source ledgers, prior kits and protected personal work stay separate and fixed.
 
+The [first L6 frontage](../reviews/2026-11-29-a5-l6-first.md) is accepted at
+Artist `81e69f348498d0a5e394973b472175c325729533`. QuietBooth has one measured
+finite shaded step and closed frontage; LostAndFound remains proposal-only.
+The separate v5 authoring selection contains nine forms, while the runtime
+six-form input and native profiles remain fixed. Quiet's original automatic
+rest stays exact, unexecuted source data, and its Midway exterior is unbuilt.
+
+Artist now completes the same bounded two-profile kit from exact `81e69f3`.
+Measure the independent LostAndFound frontage/counter and customer approach,
+preserving its Till/Wheel links, source conditions and fire-tree story. Use the
+same public individual records and the unchanged body; no counter traversal,
+stock, keeper, rope/clue grant, loot or source execution is supplied. Keep all
+350 current Artist files fixed, including Quiet's geometry, query, materials,
+visual manifests and first-pack provenance. Add versioned complete-kit sources,
+reports and combined design; reference the fixed shared buffer/accessors and
+put source-specific shorter members or unique parts in a separate buffer.
+No scaling/mirroring, new Quiet/Lost shortcut or unsupported outside support.
+Prove reuse across these two genuine locations by actual accessor/module bytes,
+separately from whole-form reuse and performance. Repeat finite mesh-backed
+support, body/full-lane clearance, transforms, source/alias/refusal, fixed export
+and Git-free rebuild checks. Return one fixed full packet before new families,
+production bundles, provider or campaign adoption. Material approval stays open.
+
 A5.1 and C6.1 proceed in parallel; Coder publishes concrete types early, Artist
 publishes a fixed small catalogue/sidecar example early, and UI adapts only to
 those reviewed boundaries. Builders can propose a routine data refinement
