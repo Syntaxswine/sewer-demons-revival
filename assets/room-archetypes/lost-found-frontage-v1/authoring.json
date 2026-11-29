@@ -1,0 +1,358 @@
+{
+  "profile": "artist-l6-frontage-complete-authoring-v1",
+  "measurements": {
+    "profileId": "lost-found-frontage-v1",
+    "archetypeId": "frontage.open-lost-found-counter",
+    "contentId": "TheLostAndFound",
+    "levelId": "L6",
+    "localFloorId": "floor.lost-found-customer-pad",
+    "floorH": 0.0,
+    "padWidthM": 2.7,
+    "padDepthM": 1.4,
+    "stepThicknessM": 0.18,
+    "rearHoodDepthM": 1.5,
+    "overallCoveredDepthM": 2.9,
+    "counterHeightM": 0.97,
+    "counterDepthM": 0.66,
+    "counterFrontY": -0.06,
+    "sideScreenHeightM": 1.25,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "standingCentre": {
+      "x": 0,
+      "y": -0.65,
+      "h": 0
+    },
+    "lateralStandingX": [
+      -0.65,
+      0.65
+    ],
+    "sourceExitIds": [
+      "TheLostAndFound:exit:0",
+      "TheLostAndFound:exit:1"
+    ],
+    "sourceInterpretation": "Open service frontage above a solid counter, deeper rear hood and partial end screens. Staff/content volume has no floor support.",
+    "externalDatum": "Customer-pad LOCALh0 only, unrelated to Quiet local datum until explicitly mapped. Outside/staff support, ground height and step-down are unbuilt.",
+    "counterBackY": 0.6
+  },
+  "queryGeometry": {
+    "path": "assets/room-archetypes/lost-found-frontage-v1/geometry.json",
+    "sha256": "ccf736b6dc3394a96156d3895c283109d2127a56872750d05075b8abe1191362"
+  },
+  "archetype": {
+    "archetypeId": "frontage.open-lost-found-counter",
+    "revision": 1,
+    "levelIds": [
+      "L6"
+    ],
+    "referenceContentIds": [
+      "TheLostAndFound"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/lost-found-frontage-v1/geometry.json",
+      "sha256": "ccf736b6dc3394a96156d3895c283109d2127a56872750d05075b8abe1191362"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.public-front",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": -1.4,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.customer-pad",
+        "approachAnchorId": "approach.public-front"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.counter",
+        "role": "story",
+        "position": {
+          "x": 0,
+          "y": -0.65,
+          "h": 0
+        },
+        "supportId": "support.customer-pad"
+      },
+      {
+        "anchorId": "standing.centre",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": -0.65,
+          "h": 0
+        },
+        "supportId": "support.customer-pad"
+      },
+      {
+        "anchorId": "approach.public-front",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": -0.85,
+          "h": 0.0
+        },
+        "supportId": "support.customer-pad"
+      },
+      {
+        "anchorId": "standing.left",
+        "role": "standing",
+        "position": {
+          "x": -0.65,
+          "y": -0.65,
+          "h": 0.0
+        },
+        "supportId": "support.customer-pad"
+      },
+      {
+        "anchorId": "standing.right",
+        "role": "standing",
+        "position": {
+          "x": 0.65,
+          "y": -0.65,
+          "h": 0.0
+        },
+        "supportId": "support.customer-pad"
+      },
+      {
+        "anchorId": "landmark.counter",
+        "role": "landmark",
+        "position": {
+          "x": 0.0,
+          "y": -0.06,
+          "h": 0.97
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "landmark.deferred-staff-space",
+        "role": "landmark",
+        "position": {
+          "x": 0.0,
+          "y": 0.9,
+          "h": 1.45
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "item-reserved.deferred-content",
+        "role": "item-reserved",
+        "position": {
+          "x": 0.65,
+          "y": 0.9,
+          "h": 1.2
+        },
+        "supportId": null
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "empty.deferred-content",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": -1.12,
+            "y": 0.65,
+            "h": 1.05
+          },
+          "max": {
+            "x": 1.12,
+            "y": 1.3,
+            "h": 2.65
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "All new dimensions are authored interpretation, not recovered picture scale.",
+      "Only ordinary1.75m body and separate full1x2.4m lane are supplied.",
+      "Counter is not a player doorway or standing floor. Empty stock reservations do not assert a looted state.",
+      "Keeper/loot/fire-tree/rope-story data remain exact and unexecuted; no items/cast/clue grant.",
+      "Two source associations require a later measured common public aisle outside this kit; no direct Quiet/LostAndFound connection.",
+      "No native SDK, campaign/bundle, source entry, physical touch or performance authority.",
+      "No source counterpart at the front; matching lane dimensions do not connect Quiet and this booth.",
+      "The shared seam is geometric; distinct source exit IDs and future story triggers remain separate.",
+      "Counter top/staff space are not declared standing support. The floor exists only at the customer pad."
+    ]
+  },
+  "originalSelectedArt": {
+    "contentId": "TheLostAndFound",
+    "levelId": "L6",
+    "passageIds": [
+      "TheLostAndFound"
+    ],
+    "physicalLocationId": "TheLostAndFound",
+    "disposition": {
+      "kind": "carnival-booth",
+      "physicalLocationId": "TheLostAndFound",
+      "reason": "A low lost-property booth after the wheel and before the till. One keeper and one jar, illustrated before coin collection or the optional escape anecdote; no separate anecdote location is invented here."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L6/TheLostAndFound-v1.png",
+      "sha256": "09e15c2d5862cc9bc9413320f510ef4d120842cb6974111d8aa3e8b489c41cd0"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L6/TheLostAndFound/v1.record.json",
+      "sha256": "94cf6600bb95922c317ad2b480c401742a5cca1481e17afe66a9cab5a211f571"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer6-shambles.twee",
+      "span": {
+        "startLine": 1055,
+        "endLine": 1093
+      },
+      "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+      "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+      "passageSha256": "a3fb42ca9db84aba8eab7dbcd261534de7036069f9bd82ca6b8ed748be25e9f5",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheLostAndFound.twee"
+    }
+  },
+  "localFloorId": "floor.lost-found-customer-pad",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheLostAndFound:exit:0",
+        "passageId": "TheLostAndFound",
+        "targetPassageId": "TheTill",
+        "expression": null,
+        "fromContentId": "TheLostAndFound",
+        "toContentId": "TheTill",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"On, to a vendor's till\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer6-shambles.twee",
+          "line": 1091
+        }
+      },
+      "portId": "port.public-front",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheLostAndFound:exit:1",
+        "passageId": "TheLostAndFound",
+        "targetPassageId": "TheWheel",
+        "expression": null,
+        "fromContentId": "TheLostAndFound",
+        "toContentId": "TheWheel",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the wheel\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer6-shambles.twee",
+          "line": 1092
+        }
+      },
+      "portId": "port.public-front",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "sourceMechanics": {
+    "exactRoomSource": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer6-shambles.twee",
+      "span": {
+        "startLine": 1055,
+        "endLine": 1093
+      },
+      "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+      "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+      "passageSha256": "a3fb42ca9db84aba8eab7dbcd261534de7036069f9bd82ca6b8ed748be25e9f5",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheLostAndFound.twee"
+    },
+    "originalCoreLootTable": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/sewer-demons.twee",
+      "gitBlob": "74ef553740b4fd970f13602bfb116ff54667e167",
+      "fileSha256": "dd66b6ce32aa4700ccacdcaa1d218cd84f7cf3e59758eee41399d2c3f1af713f",
+      "span": {
+        "startLine": 2671,
+        "endLine": 2674
+      },
+      "snapshotPath": "art-source/room-archetypes/l6-frontages-complete-v1/source-evidence/laf-original-loot-entry.twee",
+      "snapshotSha256": "ee8b01151a6aa38088ff00be54ab1a3ba4e111b9ac62f1a060696d0627e50427",
+      "executionAdopted": false
+    },
+    "originalRoomEffects": [
+      {
+        "effectId": "TheLostAndFound:effect:0",
+        "passageId": "TheLostAndFound",
+        "macro": "set",
+        "source": "$keeperTalked to true",
+        "conditions": [
+          "not $keeperTalked"
+        ],
+        "trigger": "action",
+        "line": 1077
+      }
+    ],
+    "keeperTalkedActionRetained": true,
+    "lostFoundLootedTextRetained": true,
+    "fireTreeAndRopeStoryRetained": true,
+    "originalLootMechanismRetained": true,
+    "emptyKitIsNotLootedState": true,
+    "implemented": false
+  },
+  "physicalAperture": {
+    "frontOpeningBetweenPostsM": 2.38,
+    "guaranteedLaneWidthM": 1.0,
+    "guaranteedLaneHeightM": 2.4,
+    "outerMatingPlane": {
+      "x": 0.0,
+      "y": -1.4,
+      "h": 0.0
+    },
+    "inwardApproachAnchorId": "approach.public-front",
+    "inwardSetbackM": 0.55,
+    "ownedCollar": "Only the finite1.4m customer step ending at y=-1.4; no projecting outside apron"
+  },
+  "boundaries": {
+    "front": "Unmatched public seam; both source exits stay distinct and exterior counterparts are unsupported",
+    "sides": "Partial rear screens; open customer-side edges have no outside floor",
+    "back": "Rear wood boundary under hood; counter closes the public approach to unbuilt staff floor",
+    "localDatum": "Customer-pad LOCALh0 only, unrelated to Quiet local datum until explicitly mapped. Outside/staff support, ground height and step-down are unbuilt."
+  },
+  "limits": [
+    "All new dimensions are authored interpretation, not recovered picture scale.",
+    "Only ordinary1.75m body and separate full1x2.4m lane are supplied.",
+    "Counter is not a player doorway or standing floor. Empty stock reservations do not assert a looted state.",
+    "Keeper/loot/fire-tree/rope-story data remain exact and unexecuted; no items/cast/clue grant.",
+    "Two source associations require a later measured common public aisle outside this kit; no direct Quiet/LostAndFound connection.",
+    "No native SDK, campaign/bundle, source entry, physical touch or performance authority.",
+    "No source counterpart at the front; matching lane dimensions do not connect Quiet and this booth.",
+    "The shared seam is geometric; distinct source exit IDs and future story triggers remain separate.",
+    "Counter top/staff space are not declared standing support. The floor exists only at the customer pad."
+  ]
+}

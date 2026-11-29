@@ -1,0 +1,259 @@
+{
+  "profile": "artist-l6-frontage-complete-source-handoff-v1",
+  "assignmentCommit": "81e69f348498d0a5e394973b472175c325729533",
+  "chosenIndependentIds": [
+    "TheQuietBooth",
+    "TheLostAndFound"
+  ],
+  "sourceRecords": [
+    {
+      "contentId": "TheQuietBooth",
+      "selectedArt": {
+        "contentId": "TheQuietBooth",
+        "levelId": "L6",
+        "passageIds": [
+          "TheQuietBooth"
+        ],
+        "physicalLocationId": "TheQuietBooth",
+        "disposition": {
+          "kind": "midway-edge-refuge",
+          "physicalLocationId": "TheQuietBooth",
+          "reason": "Closed booth seen from the outside awning/doorway shadow and step at Midway edge. Shutters stay down and no extra interior or back exit is invented; source rest remains at this same site."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L6/TheQuietBooth-v1.png",
+          "sha256": "fcfdcfe445fbf32bc5de8665c21e6d8c23e20e4f5e1294edc0e7dfdbceef2314"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L6/TheQuietBooth/v1.record.json",
+          "sha256": "8576a9691b1742c5f25b2272da20fa2e5cbbc92e3d218bdeaee6c347dec10d97"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer6-shambles.twee",
+          "span": {
+            "startLine": 1125,
+            "endLine": 1149
+          },
+          "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+          "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+          "passageSha256": "8209cac06cd317e4228bf2ef890083053de77cd3d239c0bc37ab90b9d44eb08c",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheQuietBooth.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer6-shambles.twee",
+        "sha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheQuietBooth:exit:0",
+          "passageId": "TheQuietBooth",
+          "targetPassageId": "TheMidway",
+          "expression": null,
+          "fromContentId": "TheQuietBooth",
+          "toContentId": "TheMidway",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back out into the midway\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1146
+          }
+        }
+      ]
+    },
+    {
+      "contentId": "TheLostAndFound",
+      "selectedArt": {
+        "contentId": "TheLostAndFound",
+        "levelId": "L6",
+        "passageIds": [
+          "TheLostAndFound"
+        ],
+        "physicalLocationId": "TheLostAndFound",
+        "disposition": {
+          "kind": "carnival-booth",
+          "physicalLocationId": "TheLostAndFound",
+          "reason": "A low lost-property booth after the wheel and before the till. One keeper and one jar, illustrated before coin collection or the optional escape anecdote; no separate anecdote location is invented here."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L6/TheLostAndFound-v1.png",
+          "sha256": "09e15c2d5862cc9bc9413320f510ef4d120842cb6974111d8aa3e8b489c41cd0"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L6/TheLostAndFound/v1.record.json",
+          "sha256": "94cf6600bb95922c317ad2b480c401742a5cca1481e17afe66a9cab5a211f571"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer6-shambles.twee",
+          "span": {
+            "startLine": 1055,
+            "endLine": 1093
+          },
+          "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+          "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+          "passageSha256": "a3fb42ca9db84aba8eab7dbcd261534de7036069f9bd82ca6b8ed748be25e9f5",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheLostAndFound.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer6-shambles.twee",
+        "sha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheLostAndFound:exit:0",
+          "passageId": "TheLostAndFound",
+          "targetPassageId": "TheTill",
+          "expression": null,
+          "fromContentId": "TheLostAndFound",
+          "toContentId": "TheTill",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"On, to a vendor's till\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1091
+          }
+        },
+        {
+          "exitId": "TheLostAndFound:exit:1",
+          "passageId": "TheLostAndFound",
+          "targetPassageId": "TheWheel",
+          "expression": null,
+          "fromContentId": "TheLostAndFound",
+          "toContentId": "TheWheel",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the wheel\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1092
+          }
+        }
+      ]
+    }
+  ],
+  "firstCheckpoint": {
+    "artistCommit": "81e69f348498d0a5e394973b472175c325729533",
+    "scope": "Quiet measured, LostAndFound proposal only; that fixed snapshot remains unchanged",
+    "acceptance": {
+      "artistCommit": "81e69f348498d0a5e394973b472175c325729533",
+      "architectAcceptance": "aac1f8661388b386e5edc26991691e78f096a751",
+      "receiptSha256": "ba90b5befee65448e7af247cff63d3879936cab681cc530d4d5339850033dfec",
+      "sharedBuffer": {
+        "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+        "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4"
+      },
+      "moduleRecords": {
+        "path": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+        "sha256": "dc307b930533c32fa560e2769bac42ec2b85af7f9397640e7936f950cbfc4b5d"
+      },
+      "quietQuery": {
+        "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+        "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+      },
+      "quietVisualManifest": {
+        "path": "assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json",
+        "sha256": "a53e827de0cdc6698c4d798e95f45dceea240ee6fae81c2cb980ad08f4f2ae8a"
+      }
+    }
+  },
+  "completeCheckpoint": {
+    "profileIds": [
+      "quiet-booth-frontage-v1",
+      "lost-found-frontage-v1"
+    ],
+    "independentMeasuredSourceLocations": 2,
+    "commonModuleIds": [
+      "frontage.step-tile",
+      "frontage.post",
+      "frontage.awning-bay"
+    ],
+    "wholeFormReuseProved": false
+  },
+  "sourceConstraints": [
+    "Quiet is a closed boarded/shuttered face with an exterior shaded step and sole Midway return. Original automatic conditional REST_TIME followed by hp=maxhp is retained without execution or optionalization.",
+    "LostAndFound is an independent open counter/roof frontage. Till and Wheel keep separate source identities/directions/conditions despite sharing a generic front geometric seam.",
+    "Keeper/loot text, keeperTalked action, original room-thought loot table and fire-tree/rope story remain exact source data. Empty geometry is not a looted or keeper-absent state.",
+    "Their common public aisle, ground elevations and all destination counterparts are unbuilt. No direct Quiet-LostAndFound route, shortcut, lock or source trigger is authored."
+  ],
+  "acceptedArtInterpretation": [
+    "Quiet faded timber/oxblood canvas, closed face and finite exterior step remain fixed.",
+    "LostAndFound has an open service counter under patched canvas/wood hood with partial end enclosure; all original stock/keeper/props remain deferred."
+  ],
+  "proposedMeasurement": {
+    "LostAndFound": {
+      "profileId": "lost-found-frontage-v1",
+      "archetypeId": "frontage.open-lost-found-counter",
+      "contentId": "TheLostAndFound",
+      "levelId": "L6",
+      "localFloorId": "floor.lost-found-customer-pad",
+      "floorH": 0.0,
+      "padWidthM": 2.7,
+      "padDepthM": 1.4,
+      "stepThicknessM": 0.18,
+      "rearHoodDepthM": 1.5,
+      "overallCoveredDepthM": 2.9,
+      "counterHeightM": 0.97,
+      "counterDepthM": 0.66,
+      "counterFrontY": -0.06,
+      "sideScreenHeightM": 1.25,
+      "laneWidthM": 1.0,
+      "laneHeightM": 2.4,
+      "standingCentre": {
+        "x": 0,
+        "y": -0.65,
+        "h": 0
+      },
+      "lateralStandingX": [
+        -0.65,
+        0.65
+      ],
+      "sourceExitIds": [
+        "TheLostAndFound:exit:0",
+        "TheLostAndFound:exit:1"
+      ],
+      "sourceInterpretation": "Open service frontage above a solid counter, deeper rear hood and partial end screens. Staff/content volume has no floor support.",
+      "externalDatum": "Customer-pad LOCALh0 only, unrelated to Quiet local datum until explicitly mapped. Outside/staff support, ground height and step-down are unbuilt.",
+      "counterBackY": 0.6
+    },
+    "Quiet": "Unchanged first measured profile; all dimensions in both profiles are new art authoring, not recovered image measurements."
+  },
+  "originalCoreLootTable": {
+    "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+    "path": "src/sewer-demons.twee",
+    "gitBlob": "74ef553740b4fd970f13602bfb116ff54667e167",
+    "fileSha256": "dd66b6ce32aa4700ccacdcaa1d218cd84f7cf3e59758eee41399d2c3f1af713f",
+    "span": {
+      "startLine": 2671,
+      "endLine": 2674
+    },
+    "snapshotPath": "art-source/room-archetypes/l6-frontages-complete-v1/source-evidence/laf-original-loot-entry.twee",
+    "snapshotSha256": "ee8b01151a6aa38088ff00be54ab1a3ba4e111b9ac62f1a060696d0627e50427",
+    "executionAdopted": false
+  },
+  "excludedReuseIds": [
+    "TheSmithStall",
+    "TheTrinketStall",
+    "TheFlyOnTheWall"
+  ],
+  "limits": [
+    "All new dimensions are authored interpretation, not recovered picture scale.",
+    "Only ordinary1.75m body and separate full1x2.4m lane are supplied.",
+    "Counter is not a player doorway or standing floor. Empty stock reservations do not assert a looted state.",
+    "Keeper/loot/fire-tree/rope-story data remain exact and unexecuted; no items/cast/clue grant.",
+    "Two source associations require a later measured common public aisle outside this kit; no direct Quiet/LostAndFound connection.",
+    "No native SDK, campaign/bundle, source entry, physical touch or performance authority."
+  ]
+}
