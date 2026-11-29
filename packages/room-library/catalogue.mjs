@@ -1,5 +1,6 @@
 // Opt-in fixed-v10 pure boundary. Existing set/default/native entries stay fixed.
 import {readFileSync} from 'node:fs';
+import {isUint8Array} from 'node:util/types';
 import selected from '../../source/room-library/catalogue-selection.json' with {type:'json'};
 import {data,need,freeze,hashBytes,hashData,canonical,fields,array,ROOM_LIMITS,ROOM_BODY_PROFILE,RoomLibraryError} from './data.mjs';
 import {sourceIndexId,roomSourceIndex} from './source.mjs';
@@ -24,10 +25,19 @@ export const MEASURED_ROOM_CATALOGUE_POLICY=freeze({profile:'measured-catalogue-
 const fixedContext=freeze({selectionId:pin.selectionId,libraryId:pin.expected.libraryId,sourceIndexId,designDigest:pin.expected.designDigest,originalFilesDigest:hashData(pin.files),policyDigest:hashData(MEASURED_ROOM_CATALOGUE_POLICY)});
 export const measuredRoomCatalogueContext=freeze({...fixedContext,contextId:'measured-catalogue-context:'+hashData(fixedContext)});
 function context(value=measuredRoomCatalogueContext){const v=data(value);need(hashData(v)===hashData(measuredRoomCatalogueContext),'CATALOGUE_CONTEXT','/context');return v;}
+const typedArrayPrototype=Object.getPrototypeOf(Uint8Array.prototype);
+const nativeByteLength=Object.getOwnPropertyDescriptor(typedArrayPrototype,'byteLength').get,nativeSet=typedArrayPrototype.set;
+// Byte-view metadata and iteration/species hooks belong to the caller. Native
+// slots measure the actual span before allocation; native set copies into our
+// bounded buffer without reading caller length/buffer/offset/constructor hooks.
+function originalBytes(value,size,at){
+ if(typeof value==='string')return Buffer.from(value);
+ const bytes=Buffer.alloc(size);try{nativeSet.call(bytes,value);}catch{need(false,'CATALOGUE_ORIGINAL_BYTES',at);}return bytes;
+}
 function originals(files){
  need(files&&[Object.prototype,null].includes(Object.getPrototypeOf(files))&&!Array.isArray(files),'CATALOGUE_ORIGINAL_FILES','/files');
  const keys=Reflect.ownKeys(files),expected=new Set(pin.files.map(f=>f.source.path));need(keys.length===expected.size&&keys.every(k=>typeof k==='string'&&expected.has(k)),'CATALOGUE_ORIGINAL_FILES','/files');let total=0;
- return pin.files.map(record=>{const at='/files/'+record.source.path,p=Object.getOwnPropertyDescriptor(files,record.source.path);need(p.enumerable&&Object.hasOwn(p,'value'),'PLAIN_DATA_REQUIRED',at);const v=p.value;need(typeof v==='string'||v instanceof Uint8Array,'CATALOGUE_ORIGINAL_BYTES',at);const size=typeof v==='string'?Buffer.byteLength(v):v.byteLength;total+=size;need(total<=ROOM_LIMITS.bytes,'DATA_BUDGET','/files');need(size===record.bytes,'CATALOGUE_ORIGINAL_BYTES',at);const b=Buffer.from(v);need(hashBytes(b)===record.source.sha256,'CATALOGUE_ORIGINAL_IDENTITY',at);let utf8;try{utf8=new TextDecoder('utf-8',{fatal:true}).decode(b);}catch{need(false,'CATALOGUE_UTF8',at);}need(Buffer.from(utf8).equals(b),'CATALOGUE_UTF8',at);return{...record,utf8};});
+ return pin.files.map(record=>{const at='/files/'+record.source.path,p=Object.getOwnPropertyDescriptor(files,record.source.path);need(p.enumerable&&Object.hasOwn(p,'value'),'PLAIN_DATA_REQUIRED',at);const v=p.value;need(typeof v==='string'||isUint8Array(v),'CATALOGUE_ORIGINAL_BYTES',at);const size=typeof v==='string'?Buffer.byteLength(v):nativeByteLength.call(v);total+=size;need(total<=ROOM_LIMITS.bytes,'DATA_BUDGET','/files');need(size===record.bytes,'CATALOGUE_ORIGINAL_BYTES',at);const b=originalBytes(v,size,at);need(hashBytes(b)===record.source.sha256,'CATALOGUE_ORIGINAL_IDENTITY',at);let utf8;try{utf8=new TextDecoder('utf-8',{fatal:true}).decode(b);}catch{need(false,'CATALOGUE_UTF8',at);}need(Buffer.from(utf8).equals(b),'CATALOGUE_UTF8',at);return{...record,utf8};});
 }
 function seal(prefix,body){const value={...body,artifactId:prefix+hashData(body)};data(value);return freeze(value);}
 export function createMeasuredRoomCatalogueInput(files){
