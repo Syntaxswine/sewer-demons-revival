@@ -1,0 +1,135 @@
+{
+  "archetypeId": "dry-service-cell.gauge-flat",
+  "revision": 1,
+  "levelIds": [
+    "L1"
+  ],
+  "referenceContentIds": [
+    "TheGaugeHouse"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+    "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface",
+    "accent"
+  ],
+  "ports": [
+    {
+      "portId": "port.return",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -2.2,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.0,
+      "supportId": "support.floor.return-collar.floor.collar",
+      "approachAnchorId": "approach.return"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "approach.return",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": -1.65,
+        "h": 0.0
+      },
+      "supportId": "support.floor.return-collar.floor.collar"
+    },
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.floor.tile-0-1.floor.tile"
+    },
+    {
+      "anchorId": "standing.centre",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.floor.tile-0-1.floor.tile"
+    },
+    {
+      "anchorId": "item-reserved.left",
+      "role": "item-reserved",
+      "position": {
+        "x": -1.1,
+        "y": 0.35,
+        "h": 0.0
+      },
+      "supportId": "support.floor.tile-1-0.floor.tile"
+    },
+    {
+      "anchorId": "landmark.daylight-slot",
+      "role": "landmark",
+      "position": {
+        "x": -1.5,
+        "y": 0.0,
+        "h": 2.225
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "landmark.back-hatch",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 1.65,
+        "h": 0.0
+      },
+      "supportId": "support.floor.tile-2-1.floor.tile"
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty-source-contents.left",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.4,
+          "y": -0.3,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.9,
+          "y": 1.1,
+          "h": 1.25
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New authored measurements, not image-derived scale or accepted native gameplay.",
+    "Single ordinary return seam at outer front wall; full1m by2m lane verified separately from arch crown2.2m.",
+    "Collar/inward pad stays in dry structure. No support beyond wall, across water or in unbuilt neighbor.",
+    "No item, instrument, bench, cot, stock, actor, source rest/loot/effect or special behavior is supplied.",
+    "Query geometry hash and actual shared-buffer visual manifest remain separate identities.",
+    "Whole-room profile differs; shared fixed-size construction does not authorize resizing or a universal reskin.",
+    "Back hatch is a provisional recess/landmark with original route physically unbound; no typed standing walk port and no source lock.",
+    "High daylight slot is nonroute."
+  ]
+}

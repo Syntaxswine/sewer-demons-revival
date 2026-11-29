@@ -1,0 +1,1597 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-service-cell-authoring-v1",
+  "contentId": "TheGaugeHouse",
+  "levelId": "L1",
+  "proposedMeasurements": {
+    "profileId": "gauge-house-service-cell-v1",
+    "contentId": "TheGaugeHouse",
+    "levelId": "L1",
+    "clearWidthM": 3.0,
+    "clearLengthM": 4.0,
+    "floorH": 0.0,
+    "roof": "flat",
+    "ceilingHeightM": 2.6,
+    "materialFamily": "municipal-rain",
+    "daylightSlot": {
+      "wall": "left",
+      "centreY": 0.0,
+      "widthM": 1.6,
+      "sillHAboveFloorM": 2.05,
+      "heightM": 0.35,
+      "travelPort": false
+    },
+    "backHatch": {
+      "authoringStatus": "provisional blind recess + landmark; source exit physically unbound, not a locked source gate",
+      "widthM": 1.1,
+      "heightM": 2.1,
+      "sillM": 0.2,
+      "recessDepthM": 0.12,
+      "sourceTarget": "TheJunctionVault",
+      "typedWalkPort": false
+    },
+    "ordinaryReturnTarget": "TheCatchbasin"
+  },
+  "queryGeometry": {
+    "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+    "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+  },
+  "archetype": {
+    "archetypeId": "dry-service-cell.gauge-flat",
+    "revision": 1,
+    "levelIds": [
+      "L1"
+    ],
+    "referenceContentIds": [
+      "TheGaugeHouse"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+      "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface",
+      "accent"
+    ],
+    "ports": [
+      {
+        "portId": "port.return",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": -2.2,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.0,
+        "supportId": "support.floor.return-collar.floor.collar",
+        "approachAnchorId": "approach.return"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "approach.return",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": -1.65,
+          "h": 0.0
+        },
+        "supportId": "support.floor.return-collar.floor.collar"
+      },
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor.tile-0-1.floor.tile"
+      },
+      {
+        "anchorId": "standing.centre",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor.tile-0-1.floor.tile"
+      },
+      {
+        "anchorId": "item-reserved.left",
+        "role": "item-reserved",
+        "position": {
+          "x": -1.1,
+          "y": 0.35,
+          "h": 0.0
+        },
+        "supportId": "support.floor.tile-1-0.floor.tile"
+      },
+      {
+        "anchorId": "landmark.daylight-slot",
+        "role": "landmark",
+        "position": {
+          "x": -1.5,
+          "y": 0.0,
+          "h": 2.225
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "landmark.back-hatch",
+        "role": "landmark",
+        "position": {
+          "x": 0.0,
+          "y": 1.65,
+          "h": 0.0
+        },
+        "supportId": "support.floor.tile-2-1.floor.tile"
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "empty-source-contents.left",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": -1.4,
+            "y": -0.3,
+            "h": 0.0
+          },
+          "max": {
+            "x": -0.9,
+            "y": 1.1,
+            "h": 1.25
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "New authored measurements, not image-derived scale or accepted native gameplay.",
+      "Single ordinary return seam at outer front wall; full1m by2m lane verified separately from arch crown2.2m.",
+      "Collar/inward pad stays in dry structure. No support beyond wall, across water or in unbuilt neighbor.",
+      "No item, instrument, bench, cot, stock, actor, source rest/loot/effect or special behavior is supplied.",
+      "Query geometry hash and actual shared-buffer visual manifest remain separate identities.",
+      "Whole-room profile differs; shared fixed-size construction does not authorize resizing or a universal reskin.",
+      "Back hatch is a provisional recess/landmark with original route physically unbound; no typed standing walk port and no source lock.",
+      "High daylight slot is nonroute."
+    ]
+  },
+  "supports": [
+    {
+      "id": "support.floor.return-collar.floor.collar",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": -0.7,
+          "y": -2.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.7,
+          "y": -1.1,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.return-collar.floor.collar"
+      ]
+    },
+    {
+      "id": "support.floor.front-left.floor.front-side",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": -1.5,
+          "y": -2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.7,
+          "y": -1.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.front-left.floor.front-side"
+      ]
+    },
+    {
+      "id": "support.floor.front-right.floor.front-side",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": 0.7,
+          "y": -2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.5,
+          "y": -1.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.front-right.floor.front-side"
+      ]
+    },
+    {
+      "id": "support.floor.front-centre.floor.front-centre",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": -0.7,
+          "y": -1.1,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.7,
+          "y": -1.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.front-centre.floor.front-centre"
+      ]
+    },
+    {
+      "id": "support.floor.tile-0-0.floor.tile",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": -1.5,
+          "y": -1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.5,
+          "y": 0.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.tile-0-0.floor.tile"
+      ]
+    },
+    {
+      "id": "support.floor.tile-0-1.floor.tile",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": -0.5,
+          "y": -1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.5,
+          "y": 0.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.tile-0-1.floor.tile"
+      ]
+    },
+    {
+      "id": "support.floor.tile-0-2.floor.tile",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": 0.5,
+          "y": -1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.5,
+          "y": 0.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.tile-0-2.floor.tile"
+      ]
+    },
+    {
+      "id": "support.floor.tile-1-0.floor.tile",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": -1.5,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.5,
+          "y": 1.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.tile-1-0.floor.tile"
+      ]
+    },
+    {
+      "id": "support.floor.tile-1-1.floor.tile",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": -0.5,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.5,
+          "y": 1.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.tile-1-1.floor.tile"
+      ]
+    },
+    {
+      "id": "support.floor.tile-1-2.floor.tile",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": 0.5,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.5,
+          "y": 1.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.tile-1-2.floor.tile"
+      ]
+    },
+    {
+      "id": "support.floor.tile-2-0.floor.tile",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": -1.5,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.5,
+          "y": 2.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.tile-2-0.floor.tile"
+      ]
+    },
+    {
+      "id": "support.floor.tile-2-1.floor.tile",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": -0.5,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.5,
+          "y": 2.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.tile-2-1.floor.tile"
+      ]
+    },
+    {
+      "id": "support.floor.tile-2-2.floor.tile",
+      "floorId": "floor.gauge-house-service-cell-v1",
+      "surfaceH": 0.0,
+      "bounds": {
+        "min": {
+          "x": 0.5,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.5,
+          "y": 2.0,
+          "h": 0.0
+        }
+      },
+      "sourceMeshIds": [
+        "floor.tile-2-2.floor.tile"
+      ]
+    }
+  ],
+  "blockers": [
+    {
+      "id": "blocker.entry.portal.portal.strip-000",
+      "bounds": {
+        "min": {
+          "x": -1.0,
+          "y": -2.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.7,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-000"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-001",
+      "bounds": {
+        "min": {
+          "x": -0.7,
+          "y": -2.2,
+          "h": 1.9
+        },
+        "max": {
+          "x": -0.694011403,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-001"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-002",
+      "bounds": {
+        "min": {
+          "x": -0.694011403,
+          "y": -2.2,
+          "h": 1.939157858
+        },
+        "max": {
+          "x": -0.676148078,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-002"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-003",
+      "bounds": {
+        "min": {
+          "x": -0.676148078,
+          "y": -2.2,
+          "h": 1.977645714
+        },
+        "max": {
+          "x": -0.646715673,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-003"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-004",
+      "bounds": {
+        "min": {
+          "x": -0.646715673,
+          "y": -2.2,
+          "h": 2.01480503
+        },
+        "max": {
+          "x": -0.606217783,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-004"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-005",
+      "bounds": {
+        "min": {
+          "x": -0.606217783,
+          "y": -2.2,
+          "h": 2.05
+        },
+        "max": {
+          "x": -0.555347338,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-005"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-006",
+      "bounds": {
+        "min": {
+          "x": -0.555347338,
+          "y": -2.2,
+          "h": 2.082628429
+        },
+        "max": {
+          "x": -0.494974747,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-006"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-007",
+      "bounds": {
+        "min": {
+          "x": -0.494974747,
+          "y": -2.2,
+          "h": 2.112132034
+        },
+        "max": {
+          "x": -0.426133,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-007"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-008",
+      "bounds": {
+        "min": {
+          "x": -0.426133,
+          "y": -2.2,
+          "h": 2.138006002
+        },
+        "max": {
+          "x": -0.35,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-008"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-009",
+      "bounds": {
+        "min": {
+          "x": -0.35,
+          "y": -2.2,
+          "h": 2.159807621
+        },
+        "max": {
+          "x": -0.267878403,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-009"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-010",
+      "bounds": {
+        "min": {
+          "x": -0.267878403,
+          "y": -2.2,
+          "h": 2.17716386
+        },
+        "max": {
+          "x": -0.181173332,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-010"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-011",
+      "bounds": {
+        "min": {
+          "x": -0.181173332,
+          "y": -2.2,
+          "h": 2.189777748
+        },
+        "max": {
+          "x": -0.091368335,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-011"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-012",
+      "bounds": {
+        "min": {
+          "x": -0.091368335,
+          "y": -2.2,
+          "h": 2.197433458
+        },
+        "max": {
+          "x": 0.0,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-012"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-013",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -2.2,
+          "h": 2.197433458
+        },
+        "max": {
+          "x": 0.091368335,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-013"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-014",
+      "bounds": {
+        "min": {
+          "x": 0.091368335,
+          "y": -2.2,
+          "h": 2.189777748
+        },
+        "max": {
+          "x": 0.181173332,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-014"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-015",
+      "bounds": {
+        "min": {
+          "x": 0.181173332,
+          "y": -2.2,
+          "h": 2.17716386
+        },
+        "max": {
+          "x": 0.267878403,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-015"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-016",
+      "bounds": {
+        "min": {
+          "x": 0.267878403,
+          "y": -2.2,
+          "h": 2.159807621
+        },
+        "max": {
+          "x": 0.35,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-016"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-017",
+      "bounds": {
+        "min": {
+          "x": 0.35,
+          "y": -2.2,
+          "h": 2.138006002
+        },
+        "max": {
+          "x": 0.426133,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-017"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-018",
+      "bounds": {
+        "min": {
+          "x": 0.426133,
+          "y": -2.2,
+          "h": 2.112132034
+        },
+        "max": {
+          "x": 0.494974747,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-018"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-019",
+      "bounds": {
+        "min": {
+          "x": 0.494974747,
+          "y": -2.2,
+          "h": 2.082628429
+        },
+        "max": {
+          "x": 0.555347338,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-019"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-020",
+      "bounds": {
+        "min": {
+          "x": 0.555347338,
+          "y": -2.2,
+          "h": 2.05
+        },
+        "max": {
+          "x": 0.606217783,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-020"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-021",
+      "bounds": {
+        "min": {
+          "x": 0.606217783,
+          "y": -2.2,
+          "h": 2.01480503
+        },
+        "max": {
+          "x": 0.646715673,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-021"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-022",
+      "bounds": {
+        "min": {
+          "x": 0.646715673,
+          "y": -2.2,
+          "h": 1.977645714
+        },
+        "max": {
+          "x": 0.676148078,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-022"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-023",
+      "bounds": {
+        "min": {
+          "x": 0.676148078,
+          "y": -2.2,
+          "h": 1.939157858
+        },
+        "max": {
+          "x": 0.694011403,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-023"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-024",
+      "bounds": {
+        "min": {
+          "x": 0.694011403,
+          "y": -2.2,
+          "h": 1.9
+        },
+        "max": {
+          "x": 0.7,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-024"
+      ]
+    },
+    {
+      "id": "blocker.entry.portal.portal.strip-025",
+      "bounds": {
+        "min": {
+          "x": 0.7,
+          "y": -2.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.0,
+          "y": -2.0,
+          "h": 2.35
+        }
+      },
+      "sourceMeshIds": [
+        "entry.portal.portal.strip-025"
+      ]
+    },
+    {
+      "id": "blocker.corner.left.front.wall.corner",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": -2.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.5,
+          "y": -2.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "corner.left.front.wall.corner"
+      ]
+    },
+    {
+      "id": "blocker.corner.left.back.wall.corner",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": 2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.5,
+          "y": 2.2,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "corner.left.back.wall.corner"
+      ]
+    },
+    {
+      "id": "blocker.wall.left.0.wall.panel",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": -2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.5,
+          "y": -1.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.left.0.wall.panel"
+      ]
+    },
+    {
+      "id": "blocker.wall.left.3.wall.panel",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.5,
+          "y": 2.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.left.3.wall.panel"
+      ]
+    },
+    {
+      "id": "blocker.corner.right.front.wall.corner",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": -2.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.7,
+          "y": -2.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "corner.right.front.wall.corner"
+      ]
+    },
+    {
+      "id": "blocker.corner.right.back.wall.corner",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": 2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.7,
+          "y": 2.2,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "corner.right.back.wall.corner"
+      ]
+    },
+    {
+      "id": "blocker.wall.right.0.wall.panel",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": -2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.7,
+          "y": -1.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.right.0.wall.panel"
+      ]
+    },
+    {
+      "id": "blocker.wall.right.1.wall.panel",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": -1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.7,
+          "y": 0.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.right.1.wall.panel"
+      ]
+    },
+    {
+      "id": "blocker.wall.right.2.wall.panel",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.7,
+          "y": 1.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.right.2.wall.panel"
+      ]
+    },
+    {
+      "id": "blocker.wall.right.3.wall.panel",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.7,
+          "y": 2.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "wall.right.3.wall.panel"
+      ]
+    },
+    {
+      "id": "blocker.entry.wing.left",
+      "bounds": {
+        "min": {
+          "x": -1.5,
+          "y": -2.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.0,
+          "y": -2.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "entry.wing.left"
+      ]
+    },
+    {
+      "id": "blocker.entry.wing.right",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": -2.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.5,
+          "y": -2.0,
+          "h": 2.2
+        }
+      },
+      "sourceMeshIds": [
+        "entry.wing.right"
+      ]
+    },
+    {
+      "id": "blocker.roof.flat",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": -2.2,
+          "h": 2.6
+        },
+        "max": {
+          "x": 1.7,
+          "y": 2.2,
+          "h": 2.75
+        }
+      },
+      "sourceMeshIds": [
+        "roof.flat"
+      ]
+    },
+    {
+      "id": "blocker.wall.right.upper",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": -2.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": 1.7,
+          "y": 2.0,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "wall.right.upper"
+      ]
+    },
+    {
+      "id": "blocker.wall.left.upper.near",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": -2.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.5,
+          "y": -1.0,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "wall.left.upper.near"
+      ]
+    },
+    {
+      "id": "blocker.wall.left.upper.far",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": 1.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.5,
+          "y": 2.0,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "wall.left.upper.far"
+      ]
+    },
+    {
+      "id": "blocker.slot.post.near",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": -1.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.5,
+          "y": -0.8,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "slot.post.near"
+      ]
+    },
+    {
+      "id": "blocker.slot.post.far",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": 0.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.5,
+          "y": 1.0,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "slot.post.far"
+      ]
+    },
+    {
+      "id": "blocker.slot.sill-wall",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": -0.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.5,
+          "y": 0.8,
+          "h": 2.05
+        }
+      },
+      "sourceMeshIds": [
+        "slot.sill-wall"
+      ]
+    },
+    {
+      "id": "blocker.slot.header",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": -0.8,
+          "h": 2.4
+        },
+        "max": {
+          "x": -1.5,
+          "y": 0.8,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "slot.header"
+      ]
+    },
+    {
+      "id": "blocker.corner.upper.-1.7.-2.2",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": -2.2,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.5,
+          "y": -2.0,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "corner.upper.-1.7.-2.2"
+      ]
+    },
+    {
+      "id": "blocker.corner.upper.-1.7.2.0",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": 2.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.5,
+          "y": 2.2,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "corner.upper.-1.7.2.0"
+      ]
+    },
+    {
+      "id": "blocker.corner.upper.1.5.-2.2",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": -2.2,
+          "h": 2.2
+        },
+        "max": {
+          "x": 1.7,
+          "y": -2.0,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "corner.upper.1.5.-2.2"
+      ]
+    },
+    {
+      "id": "blocker.corner.upper.1.5.2.0",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": 2.0,
+          "h": 2.2
+        },
+        "max": {
+          "x": 1.7,
+          "y": 2.2,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "corner.upper.1.5.2.0"
+      ]
+    },
+    {
+      "id": "blocker.entry.upper.central",
+      "bounds": {
+        "min": {
+          "x": -1.0,
+          "y": -2.2,
+          "h": 2.35
+        },
+        "max": {
+          "x": 1.0,
+          "y": -2.0,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "entry.upper.central"
+      ]
+    },
+    {
+      "id": "blocker.entry.upper.-1.5",
+      "bounds": {
+        "min": {
+          "x": -1.5,
+          "y": -2.2,
+          "h": 2.2
+        },
+        "max": {
+          "x": -1.0,
+          "y": -2.0,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "entry.upper.-1.5"
+      ]
+    },
+    {
+      "id": "blocker.entry.upper.1",
+      "bounds": {
+        "min": {
+          "x": 1.0,
+          "y": -2.2,
+          "h": 2.2
+        },
+        "max": {
+          "x": 1.5,
+          "y": -2.0,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "entry.upper.1"
+      ]
+    },
+    {
+      "id": "blocker.hatch.jamb.left",
+      "bounds": {
+        "min": {
+          "x": -1.5,
+          "y": 2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.55,
+          "y": 2.2,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "hatch.jamb.left"
+      ]
+    },
+    {
+      "id": "blocker.hatch.jamb.right",
+      "bounds": {
+        "min": {
+          "x": 0.55,
+          "y": 2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.5,
+          "y": 2.2,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "hatch.jamb.right"
+      ]
+    },
+    {
+      "id": "blocker.hatch.sill",
+      "bounds": {
+        "min": {
+          "x": -0.55,
+          "y": 2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.55,
+          "y": 2.2,
+          "h": 0.2
+        }
+      },
+      "sourceMeshIds": [
+        "hatch.sill"
+      ]
+    },
+    {
+      "id": "blocker.hatch.header",
+      "bounds": {
+        "min": {
+          "x": -0.55,
+          "y": 2.0,
+          "h": 2.3
+        },
+        "max": {
+          "x": 0.55,
+          "y": 2.2,
+          "h": 2.6
+        }
+      },
+      "sourceMeshIds": [
+        "hatch.header"
+      ]
+    },
+    {
+      "id": "blocker.hatch.provisional-cap",
+      "bounds": {
+        "min": {
+          "x": -0.55,
+          "y": 2.12,
+          "h": 0.2
+        },
+        "max": {
+          "x": 0.55,
+          "y": 2.2,
+          "h": 2.3
+        }
+      },
+      "sourceMeshIds": [
+        "hatch.provisional-cap"
+      ]
+    }
+  ],
+  "sourceFeatures": [
+    {
+      "featureId": "daylight-slot",
+      "kind": "nonroute-visual-opening",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": -0.8,
+          "h": 2.05
+        },
+        "max": {
+          "x": -1.5,
+          "y": 0.8,
+          "h": 2.4
+        }
+      },
+      "sourceExitId": null,
+      "travelPortId": null,
+      "reason": "High slot provides light in original prose, not a source exit or body-support plane."
+    },
+    {
+      "featureId": "back-hatch",
+      "kind": "provisional-blind-recess",
+      "bounds": {
+        "min": {
+          "x": -0.55,
+          "y": 2.0,
+          "h": 0.2
+        },
+        "max": {
+          "x": 0.55,
+          "y": 2.2,
+          "h": 2.3
+        }
+      },
+      "recessDepthM": 0.12,
+      "sourceExitId": "TheGaugeHouse:exit:0",
+      "sourceTarget": "TheJunctionVault",
+      "travelPortId": null,
+      "reason": "Source unconditional route retained. Provisional recess/cap is not a source lock; standing traversal/neighbor support is unbuilt. No typed walk port or portBinding."
+    }
+  ],
+  "originalSelectedArt": {
+    "contentId": "TheGaugeHouse",
+    "levelId": "L1",
+    "passageIds": [
+      "TheGaugeHouse"
+    ],
+    "physicalLocationId": "TheGaugeHouse",
+    "disposition": {
+      "kind": "room",
+      "physicalLocationId": "TheGaugeHouse",
+      "reason": "Separate dry worker cell off the catch-basin, with back utility hatch to TheJunctionVault. No death or supernatural occupant is invented."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L1/TheGaugeHouse-v1.png",
+      "sha256": "a925a91220cd69e502ec3589b26946eba6fef348d8e97edc9e37f35843cd1635"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L1/TheGaugeHouse/v1.record.json",
+      "sha256": "88ea07134735cb9ff81e88082b1bc51bd633bcb38e6b34bdfdd60e3d3893a6d7"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer1-storm-drains.twee",
+      "span": {
+        "startLine": 161,
+        "endLine": 187
+      },
+      "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
+      "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
+      "passageSha256": "1c8d210f0e8aae1b4fdb0025ce32436035f40136faba404c614bb780d6f6bec8",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheGaugeHouse.twee"
+    }
+  },
+  "sourceExitAssociations": [
+    {
+      "sourceExitId": "TheGaugeHouse:exit:1",
+      "targetContentId": "TheCatchbasin",
+      "portId": "port.return",
+      "status": "authoring eligibility only; physical neighbor/route remains unbound"
+    },
+    {
+      "sourceExitId": "TheGaugeHouse:exit:0",
+      "targetContentId": "TheJunctionVault",
+      "portId": null,
+      "status": "UNSUPPORTED_STANDING_HATCH; unconditional source route retained"
+    }
+  ],
+  "physicalAperture": {
+    "shape": "arch",
+    "widthM": 1.4,
+    "springAboveFloorM": 1.9,
+    "crownAboveFloorM": 2.2,
+    "guaranteedRectangularLaneWidthM": 1.0,
+    "guaranteedRectangularLaneHeightM": 2.0,
+    "planeY": -2.2,
+    "approachY": -1.65,
+    "setbackM": 0.55
+  },
+  "constructionManifest": {
+    "path": "assets/room-archetypes/gauge-house-service-cell-v1/construction.json",
+    "sha256": "c26b01527e64b5bded1f0814b465e8c977942c1c5d17af88114d0e1e66d4097f"
+  },
+  "limits": [
+    "New authored measurements, not image-derived scale or accepted native gameplay.",
+    "Single ordinary return seam at outer front wall; full1m by2m lane verified separately from arch crown2.2m.",
+    "Collar/inward pad stays in dry structure. No support beyond wall, across water or in unbuilt neighbor.",
+    "No item, instrument, bench, cot, stock, actor, source rest/loot/effect or special behavior is supplied.",
+    "Query geometry hash and actual shared-buffer visual manifest remain separate identities.",
+    "Whole-room profile differs; shared fixed-size construction does not authorize resizing or a universal reskin.",
+    "Back hatch is a provisional recess/landmark with original route physically unbound; no typed standing walk port and no source lock.",
+    "High daylight slot is nonroute."
+  ]
+}

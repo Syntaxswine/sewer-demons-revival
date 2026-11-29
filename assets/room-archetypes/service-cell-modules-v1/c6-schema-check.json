@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "profile": "service-cell-public-schema-check-v1",
+  "result": "pass",
+  "schemaCommit": "64bf7b604477cab02cc2fc391df6005d0a1998e5",
+  "assignmentCommit": "fd0f39b624e6e867fb1d356c68c971c7a9c0dcbc",
+  "publicApi": [
+    "validateRoomGeometry",
+    "canonicalRoomData",
+    "digestRoomData"
+  ],
+  "sourceHashPolicy": "reviewed-c6-code-crlf-to-lf-v1; original source/media and query byte hashes remain exact",
+  "schemaSources": [
+    {
+      "path": "packages/room-library/index.mjs",
+      "sha256": "146eb3b23fa46e9669177230c58f76a4839664cc17339ff37ab0feca2d44cb75"
+    },
+    {
+      "path": "packages/room-library/index.d.mts",
+      "sha256": "399feb4beee3c04f4d25227c0e6c8a537c07fedab894adeb39413be0f5ae176d"
+    },
+    {
+      "path": "packages/room-library/data.mjs",
+      "sha256": "a8f4c836b55f8d058ebd3ccec79218677715916a9c005222ef13aa7e00f23b01"
+    },
+    {
+      "path": "packages/room-library/geometry.mjs",
+      "sha256": "6d630638cb920ee9262de70193c823b97b23345d57b91f936a3e0dccf884b1ad"
+    }
+  ],
+  "actualGeometry": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+      "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215",
+      "supports": 5,
+      "blockers": 178
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+      "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955",
+      "supports": 13,
+      "blockers": 58
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+      "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
+      "supports": 10,
+      "blockers": 165
+    }
+  ],
+  "publicNegativeCases": [
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT",
+      "path": "/geometry/supports/0/sourceIds"
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "case": "false-floor-height",
+      "code": "SUPPORT_HEIGHT",
+      "path": "/geometry/supports/0"
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "case": "empty-supports",
+      "code": "MISSING_SUPPORT",
+      "path": "/geometry/supports"
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "case": "zero-volume-blocker",
+      "code": "INVALID_BOUNDS",
+      "path": "/geometry/blockers/0/bounds"
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "case": "outside-bounds",
+      "code": "GEOMETRY_OUTSIDE_BOUNDS",
+      "path": "/geometry/blockers/0"
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT",
+      "path": "/geometry/supports/0/sourceIds"
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "case": "false-floor-height",
+      "code": "SUPPORT_HEIGHT",
+      "path": "/geometry/supports/0"
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "case": "empty-supports",
+      "code": "MISSING_SUPPORT",
+      "path": "/geometry/supports"
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "case": "zero-volume-blocker",
+      "code": "INVALID_BOUNDS",
+      "path": "/geometry/blockers/0/bounds"
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "case": "outside-bounds",
+      "code": "GEOMETRY_OUTSIDE_BOUNDS",
+      "path": "/geometry/blockers/0"
+    }
+  ],
+  "design": {
+    "path": "assets/room-archetypes/catalogue-v2.json",
+    "sha256": "9dae750922a277e82533e05bc2abcdb97321d968c1380375b3e341e9f3763dd9",
+    "designDigest": "dc8c3b1bdae4176e9690aa7ca39053fcbc3935700474a8aced35bb498c5ba354",
+    "digestPolicy": "C6 canonicalRoomData sorted object keys / retained array order, separate from source catalogueDigest and future libraryId"
+  },
+  "limits": [
+    "Public geometry/data schema at the pinned baseline, not full later library adoption or SDK motion.",
+    "No provisional or private C6 assembly implementation is imported. Authoring checks and actual visual bytes are separate."
+  ]
+}

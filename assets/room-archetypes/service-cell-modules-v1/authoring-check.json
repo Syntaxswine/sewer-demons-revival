@@ -1,0 +1,493 @@
+{
+  "schemaVersion": 1,
+  "result": "pass",
+  "profiles": [
+    {
+      "profileId": "gauge-house-service-cell-v1",
+      "contentId": "TheGaugeHouse",
+      "result": "pass",
+      "sourceTriangles": 2580,
+      "productionTriangles": 852,
+      "productionFraction": 0.3302325581395349,
+      "productionMeshes": 71,
+      "supports": 13,
+      "blockers": 58,
+      "ordinaryBody": {
+        "radiusM": 0.25,
+        "heightM": 1.75
+      },
+      "declaredLane": {
+        "widthM": 1.0,
+        "heightM": 2.0
+      },
+      "physicalAperture": {
+        "widthM": 1.4,
+        "crownAboveFloorM": 2.2,
+        "conservativeHeadroomAcrossFullLaneM": 2.082628429
+      },
+      "actualExportMaximumPositionErrorM": 1.1444091807533141e-07,
+      "exportToleranceM": 1e-06,
+      "areaToleranceM2": 1e-05,
+      "properQuarterTurns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "negativeCases": [
+        {
+          "case": "missing-return-collar",
+          "result": "refused"
+        },
+        {
+          "case": "unmated-seam-as-standing-landing",
+          "result": "refused"
+        },
+        {
+          "case": "thin-blocker",
+          "result": "refused"
+        },
+        {
+          "case": "above-body-below-declared-lane",
+          "result": "refused"
+        }
+      ],
+      "limits": [
+        "Artist actual-export support/clearance evidence, not installed SDK motion or a certified provider.",
+        "Seam is not an isolated landing; no supported exterior/neighbor or water floor supplied.",
+        "Shared modules are genuinely reused; the complete room profiles remain different geometries."
+      ]
+    },
+    {
+      "profileId": "sump-vault-service-cell-v1",
+      "contentId": "TheSumpVault",
+      "result": "pass",
+      "sourceTriangles": 6692,
+      "productionTriangles": 2084,
+      "productionFraction": 0.3114166168559474,
+      "productionMeshes": 175,
+      "supports": 10,
+      "blockers": 165,
+      "ordinaryBody": {
+        "radiusM": 0.25,
+        "heightM": 1.75
+      },
+      "declaredLane": {
+        "widthM": 1.0,
+        "heightM": 2.0
+      },
+      "physicalAperture": {
+        "widthM": 1.4,
+        "crownAboveFloorM": 2.2,
+        "conservativeHeadroomAcrossFullLaneM": 2.082628429
+      },
+      "actualExportMaximumPositionErrorM": 1.1801342436612572e-07,
+      "exportToleranceM": 1e-06,
+      "areaToleranceM2": 1e-05,
+      "properQuarterTurns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "negativeCases": [
+        {
+          "case": "missing-return-collar",
+          "result": "refused"
+        },
+        {
+          "case": "unmated-seam-as-standing-landing",
+          "result": "refused"
+        },
+        {
+          "case": "thin-blocker",
+          "result": "refused"
+        },
+        {
+          "case": "above-body-below-declared-lane",
+          "result": "refused"
+        },
+        {
+          "case": "flood-reference-as-floor",
+          "result": "refused"
+        }
+      ],
+      "limits": [
+        "Artist actual-export support/clearance evidence, not installed SDK motion or a certified provider.",
+        "Seam is not an isolated landing; no supported exterior/neighbor or water floor supplied.",
+        "Shared modules are genuinely reused; the complete room profiles remain different geometries."
+      ]
+    }
+  ],
+  "sourceCoverage": {
+    "canonicalEntries": 187,
+    "originalDispositions": 245,
+    "directAliases": 15,
+    "protectedRelations": 42
+  },
+  "sharedConstruction": {
+    "moduleTypes": 7,
+    "primitiveRangesProved": 32,
+    "proof": [
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-000",
+        "geometrySha256": "86bee7e1e15cb673d23723912aacf4a065706278d47912acab13544c4f289fed",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-001",
+        "geometrySha256": "f2f761c12cb24e86d0d8b8e7db3140688fb25ea1c5e3190749d018e0aa9ab7b2",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-002",
+        "geometrySha256": "5c3a79ea6d32ffdfe427a5d09e6d674786ee0922e219bba81b9de64799321247",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-003",
+        "geometrySha256": "564a03336628a5c079642fa4211657dde39fe7c19d660c42a1138009df239172",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-004",
+        "geometrySha256": "bf0aece02fce2982c998a3208dba7bdbf4799316bdd1302c7692ec553325fc24",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-005",
+        "geometrySha256": "c458fcd25fe6b362ed09867f71afd40160115cbd66ae9d44404bf5b8404d9890",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-006",
+        "geometrySha256": "0216499ba9cec7c9550b53b9cb9580e94b5af350bf22af9058f3268b4479ba7d",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-007",
+        "geometrySha256": "960ac39ff08996b39e98c168eee14ad62b71966aef6d02f3f80a926d1a22bef9",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-008",
+        "geometrySha256": "3daf29474834ccd592111320b923fcb9feb93cac05ccfdcff4071c14d3b43778",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-009",
+        "geometrySha256": "10a064e4b7e33a329484991366bbe855fd4760b7ef570a24a3485221631b20f3",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-010",
+        "geometrySha256": "10739e6e8a5933ea2b8ea2074590bfc227e5d3c38bff5e744bdc4c822753061a",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-011",
+        "geometrySha256": "9984cf954a0d818d891db846b57f061de7ad4e4396aba7da50a33d5628efb492",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-012",
+        "geometrySha256": "241d6d3228658245b3ff8cc118531c4969b33392a17365a6f1520e548bbfc61f",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-013",
+        "geometrySha256": "300801a55536461c304e3d91aa772e75552c1c6f662c99f758fce98cc68f9b7d",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-014",
+        "geometrySha256": "394852ef7ee8ebb56c82a0f3a80d0e74f8617802982e42255742b92b69ab40e8",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-015",
+        "geometrySha256": "b9c9c7309ea96b1ff35d09813f54dddbe405120b641be66c7dacfdd78bbf7090",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-016",
+        "geometrySha256": "d65c092a8584054c5e7c3f6ab1e25bef3a1175bc81651a6f933d75df0a5a732f",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-017",
+        "geometrySha256": "b90799f8910ae4901bd9379aec5dd7c277f3d5f68106d893001647967aed84fb",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-018",
+        "geometrySha256": "18841db90e09520053c3b56d3b94a7c6676b3e536546472d5efab29fae80f15d",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-019",
+        "geometrySha256": "3f4c2369cac7c5f92c9cf43bcc35c3a249332dbadcd6201fb60ee49f004df143",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-020",
+        "geometrySha256": "c29583f4fa2cfd5dbdfbb875b1cfe6e5ba10847d3a298827e7902fe6112207f0",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-021",
+        "geometrySha256": "75ff323d7cf36d5df2f8b41d2630e51e476bd8b19cf7198c802422161b7c7991",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-022",
+        "geometrySha256": "40ac82176e340c30e3692ed9856b61aedea4a209d6c790e1d4c6bb2bc2748edf",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-023",
+        "geometrySha256": "c7e194e132898cde871a30fd8312240f7f1062af27d578c880ceffacd5557f8f",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-024",
+        "geometrySha256": "d5687a4e2b7e5b4e7524ae7d288af4b548bbc7935385d9ee3cdda1e62d9c8a08",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "entry.portal",
+        "meshId": "portal.strip-025",
+        "geometrySha256": "c1e12df825c442c4a3e71a563886150f040d9d5002d623def4a30a1a4c99be3e",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "floor.collar",
+        "meshId": "floor.collar",
+        "geometrySha256": "5958aa85cf1c5db5e4796be9385357896ec2009da22b6b665a9580487e6bcb65",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "floor.front-centre",
+        "meshId": "floor.front-centre",
+        "geometrySha256": "c0f58bf4dbeee0d6e721dbdd98ad8855d14bca0b6c555598dacda327e46d03eb",
+        "profileInstanceCounts": [
+          1,
+          1
+        ]
+      },
+      {
+        "moduleId": "floor.front-side",
+        "meshId": "floor.front-side",
+        "geometrySha256": "1ed160277a875b1dc41e237292ae22e1fbc14ed67418221a0a59224c5eac8941",
+        "profileInstanceCounts": [
+          2,
+          2
+        ]
+      },
+      {
+        "moduleId": "floor.tile",
+        "meshId": "floor.tile",
+        "geometrySha256": "c4d75b7a66105c1476f143c4e6b9d028cf8a8afcff0bd6233d1f8e545cabad30",
+        "profileInstanceCounts": [
+          9,
+          6
+        ]
+      },
+      {
+        "moduleId": "wall.corner",
+        "meshId": "wall.corner",
+        "geometrySha256": "bb915971041a0947661fd756a34c15316d23be3468018df562b6b3951cfb181e",
+        "profileInstanceCounts": [
+          4,
+          4
+        ]
+      },
+      {
+        "moduleId": "wall.panel",
+        "meshId": "wall.panel",
+        "geometrySha256": "ca5a9357d5b0f21a17c1c57075605cac18f4d5e1dd4b6bc0fff4d5586cb93d88",
+        "profileInstanceCounts": [
+          6,
+          9
+        ]
+      }
+    ],
+    "scaleOrMirrorUsed": false
+  },
+  "geometryMateFixture": {
+    "kind": "test-only mixed-profile compatibility, not campaign/source connection",
+    "quarterTurnOfSecond": 2,
+    "secondTranslation": {
+      "x": 0.0,
+      "y": -3.9000000000000004,
+      "h": -0.6
+    },
+    "commonPhysicalFloor": "floor.service-fixture",
+    "seamFullSquareSupported": true,
+    "full1x2mLaneSweepBothDirections": true,
+    "localFloorMappings": [
+      {
+        "profileId": "gauge-house-service-cell-v1",
+        "localFloorId": "floor.gauge-house-service-cell-v1",
+        "assemblyFloorId": "floor.service-fixture",
+        "physicalSurfaceH": 0
+      },
+      {
+        "profileId": "sump-vault-service-cell-v1",
+        "localFloorId": "floor.sump-vault-service-cell-v1",
+        "assemblyFloorId": "floor.service-fixture",
+        "physicalSurfaceH": 0
+      }
+    ],
+    "warning": "No logical GaugeHouse/SumpVault route is created; original return targets remain different and outside approaches unbound."
+  },
+  "frozenAcceptedFirstShellFilesUnchanged": 48,
+  "negativeCases": [
+    {
+      "case": "invented-slot-port",
+      "result": "refused"
+    },
+    {
+      "case": "invented-standing-hatch-binding",
+      "result": "refused"
+    },
+    {
+      "case": "sump-second-exit",
+      "result": "refused"
+    },
+    {
+      "case": "mirror",
+      "result": "refused"
+    },
+    {
+      "case": "scale",
+      "result": "refused"
+    },
+    {
+      "case": "incompatible-port-width",
+      "result": "refused"
+    },
+    {
+      "case": "incompatible-port-height",
+      "result": "refused"
+    },
+    {
+      "case": "inward-normal-on-front-boundary",
+      "result": "refused"
+    },
+    {
+      "case": "mate-without-explicit-floor-alignment",
+      "result": "refused"
+    }
+  ],
+  "limits": [
+    "This is measured authoring evidence. Public C6 schema validation is separate; installed SDK/body motion and campaign assembly are not proved.",
+    "Original rest/automatic loot/source conditions/actions are retained unchanged and not executed by these shells."
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-service-cell-construction-v1",
+  "assignmentCommit": "fd0f39b624e6e867fb1d356c68c971c7a9c0dcbc",
+  "measurementAuthority": "New A5 native proposals, not image-derived measurements",
+  "frame": "right-handed native x,y,h metres; x,y origin at floor centre; h=0 is Gauge floor / Sump comparison datum; +y toward back wall",
+  "sharedModulePolicy": "Fixed-size native geometry; translation/quarter turns only; no instance scaling or hidden cap removal",
+  "moduleDimensions": {
+    "floorTileM": [1.0, 1.0, 0.15],
+    "sideWallPanelM": [1.0, 0.2, 2.2],
+    "collarM": [1.4, 1.1, 0.15],
+    "portalPanelWidthM": 2.0,
+    "portalPanelTopM": 2.35,
+    "portalInnerRadiusXM": 0.7,
+    "portalSpringM": 1.9,
+    "portalRiseM": 0.3,
+    "sourcePortalSegments": 168,
+    "productionPortalSegments": 24
+  },
+  "lane": {
+    "bodyProfileId": "human-standing-175-v1",
+    "bodyHeightM": 1.75,
+    "bodyRadiusM": 0.25,
+    "clearWidthM": 1.0,
+    "clearHeightM": 2.0,
+    "approachSetbackM": 0.55,
+    "outerSeamPolicy": "Front wall outer face; collar ends there. Entire supported approach lies inside dry enclosure/wall opening. No floor beyond boundary, especially over unbuilt water."
+  },
+  "profiles": [
+    {
+      "profileId": "gauge-house-service-cell-v1",
+      "contentId": "TheGaugeHouse",
+      "levelId": "L1",
+      "clearWidthM": 3.0,
+      "clearLengthM": 4.0,
+      "floorH": 0.0,
+      "roof": "flat",
+      "ceilingHeightM": 2.6,
+      "materialFamily": "municipal-rain",
+      "daylightSlot": {"wall": "left", "centreY": 0.0, "widthM": 1.6, "sillHAboveFloorM": 2.05, "heightM": 0.35, "travelPort": false},
+      "backHatch": {"authoringStatus": "provisional blind recess + landmark; source exit physically unbound, not a locked source gate", "widthM": 1.1, "heightM": 2.1, "sillM": 0.2, "recessDepthM": 0.12, "sourceTarget": "TheJunctionVault", "typedWalkPort": false},
+      "ordinaryReturnTarget": "TheCatchbasin"
+    },
+    {
+      "profileId": "sump-vault-service-cell-v1",
+      "contentId": "TheSumpVault",
+      "levelId": "L4",
+      "clearWidthM": 3.0,
+      "clearLengthM": 3.0,
+      "floorH": 0.6,
+      "roof": "barrel-vault",
+      "springHeightM": 2.2,
+      "crownHeightM": 3.0,
+      "sourceRoofSegments": 72,
+      "productionRoofSegments": 24,
+      "materialFamily": "drowned-dressed-stone",
+      "floodReference": {"h": 0.0, "status": "proposed comparison datum only; no liquid mesh, floor, volume or realm elevation adopted"},
+      "backWall": "blind-closure",
+      "ordinaryReturnTarget": "DeepHub",
+      "outsideApproach": "unbuilt; no floor or bridge supplied across water"
+    }
+  ],
+  "contents": [],
+  "limits": [
+    "No benches, instruments, shelves, cots, stock, loot, actors, rest or source effects are supplied.",
+    "Source automatic rest/loot and all original source actions remain unchanged.",
+    "A source exit association is not a native route or standing capability.",
+    "Measured art/query envelopes do not certify actual installed SDK motion or complete campaign assembly."
+  ]
+}

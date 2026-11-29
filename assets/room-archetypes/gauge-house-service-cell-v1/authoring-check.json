@@ -1,0 +1,56 @@
+{
+  "profileId": "gauge-house-service-cell-v1",
+  "contentId": "TheGaugeHouse",
+  "result": "pass",
+  "sourceTriangles": 2580,
+  "productionTriangles": 852,
+  "productionFraction": 0.3302325581395349,
+  "productionMeshes": 71,
+  "supports": 13,
+  "blockers": 58,
+  "ordinaryBody": {
+    "radiusM": 0.25,
+    "heightM": 1.75
+  },
+  "declaredLane": {
+    "widthM": 1.0,
+    "heightM": 2.0
+  },
+  "physicalAperture": {
+    "widthM": 1.4,
+    "crownAboveFloorM": 2.2,
+    "conservativeHeadroomAcrossFullLaneM": 2.082628429
+  },
+  "actualExportMaximumPositionErrorM": 1.1444091807533141e-07,
+  "exportToleranceM": 1e-06,
+  "areaToleranceM2": 1e-05,
+  "properQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "negativeCases": [
+    {
+      "case": "missing-return-collar",
+      "result": "refused"
+    },
+    {
+      "case": "unmated-seam-as-standing-landing",
+      "result": "refused"
+    },
+    {
+      "case": "thin-blocker",
+      "result": "refused"
+    },
+    {
+      "case": "above-body-below-declared-lane",
+      "result": "refused"
+    }
+  ],
+  "limits": [
+    "Artist actual-export support/clearance evidence, not installed SDK motion or a certified provider.",
+    "Seam is not an isolated landing; no supported exterior/neighbor or water floor supplied.",
+    "Shared modules are genuinely reused; the complete room profiles remain different geometries."
+  ]
+}

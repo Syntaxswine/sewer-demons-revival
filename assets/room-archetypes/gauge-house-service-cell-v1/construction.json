@@ -1,0 +1,306 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "profileId": "gauge-house-service-cell-v1",
+    "contentId": "TheGaugeHouse",
+    "levelId": "L1",
+    "clearWidthM": 3.0,
+    "clearLengthM": 4.0,
+    "floorH": 0.0,
+    "roof": "flat",
+    "ceilingHeightM": 2.6,
+    "materialFamily": "municipal-rain",
+    "daylightSlot": {
+      "wall": "left",
+      "centreY": 0.0,
+      "widthM": 1.6,
+      "sillHAboveFloorM": 2.05,
+      "heightM": 0.35,
+      "travelPort": false
+    },
+    "backHatch": {
+      "authoringStatus": "provisional blind recess + landmark; source exit physically unbound, not a locked source gate",
+      "widthM": 1.1,
+      "heightM": 2.1,
+      "sillM": 0.2,
+      "recessDepthM": 0.12,
+      "sourceTarget": "TheJunctionVault",
+      "typedWalkPort": false
+    },
+    "ordinaryReturnTarget": "TheCatchbasin"
+  },
+  "sharedInstances": [
+    {
+      "instanceId": "floor.return-collar",
+      "moduleId": "floor.collar",
+      "position": {
+        "x": 0.0,
+        "y": -1.65,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.front-left",
+      "moduleId": "floor.front-side",
+      "position": {
+        "x": -1.1,
+        "y": -1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.front-right",
+      "moduleId": "floor.front-side",
+      "position": {
+        "x": 1.1,
+        "y": -1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.front-centre",
+      "moduleId": "floor.front-centre",
+      "position": {
+        "x": 0.0,
+        "y": -1.05,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-0-0",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": -1.0,
+        "y": -0.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-0-1",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 0.0,
+        "y": -0.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-0-2",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 1.0,
+        "y": -0.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-1-0",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": -1.0,
+        "y": 0.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-1-1",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 0.0,
+        "y": 0.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-1-2",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 1.0,
+        "y": 0.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-2-0",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": -1.0,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-2-1",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 0.0,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-2-2",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 1.0,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "entry.portal",
+      "moduleId": "entry.portal",
+      "position": {
+        "x": 0.0,
+        "y": -2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "corner.left.front",
+      "moduleId": "wall.corner",
+      "position": {
+        "x": -1.6,
+        "y": -2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "corner.left.back",
+      "moduleId": "wall.corner",
+      "position": {
+        "x": -1.6,
+        "y": 2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "wall.left.0",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": -1.6,
+        "y": -1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "wall.left.3",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": -1.6,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "corner.right.front",
+      "moduleId": "wall.corner",
+      "position": {
+        "x": 1.6,
+        "y": -2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "corner.right.back",
+      "moduleId": "wall.corner",
+      "position": {
+        "x": 1.6,
+        "y": 2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "wall.right.0",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": 1.6,
+        "y": -1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "wall.right.1",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": 1.6,
+        "y": -0.5,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "wall.right.2",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": 1.6,
+        "y": 0.5,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "wall.right.3",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": 1.6,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    }
+  ],
+  "sharedModuleCatalogue": {
+    "path": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+    "sha256": "d34a73627c45ec657df320ff68938bc3456fc224b0642434543fb2d8764f7553"
+  },
+  "sharedBuffer": {
+    "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+    "sha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d"
+  },
+  "uniqueExtraMeshIds": [
+    "entry.wing.left",
+    "entry.wing.right",
+    "roof.flat",
+    "wall.right.upper",
+    "wall.left.upper.near",
+    "wall.left.upper.far",
+    "slot.post.near",
+    "slot.post.far",
+    "slot.sill-wall",
+    "slot.header",
+    "corner.upper.-1.7.-2.2",
+    "corner.upper.-1.7.2.0",
+    "corner.upper.1.5.-2.2",
+    "corner.upper.1.5.2.0",
+    "entry.upper.central",
+    "entry.upper.-1.5",
+    "entry.upper.1",
+    "hatch.jamb.left",
+    "hatch.jamb.right",
+    "hatch.sill",
+    "hatch.header",
+    "hatch.provisional-cap"
+  ]
+}

@@ -1,0 +1,113 @@
+{
+  "archetypeId": "dry-service-cell.sump-vaulted",
+  "revision": 1,
+  "levelIds": [
+    "L4"
+  ],
+  "referenceContentIds": [
+    "TheSumpVault"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+    "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.return",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -1.7,
+        "h": 0.6
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.0,
+      "supportId": "support.floor.return-collar.floor.collar",
+      "approachAnchorId": "approach.return"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "approach.return",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": -1.15,
+        "h": 0.6
+      },
+      "supportId": "support.floor.return-collar.floor.collar"
+    },
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.6
+      },
+      "supportId": "support.floor.tile-0-1.floor.tile"
+    },
+    {
+      "anchorId": "standing.centre",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.6
+      },
+      "supportId": "support.floor.tile-0-1.floor.tile"
+    },
+    {
+      "anchorId": "item-reserved.left",
+      "role": "item-reserved",
+      "position": {
+        "x": -1.1,
+        "y": 0.35,
+        "h": 0.6
+      },
+      "supportId": "support.floor.tile-0-0.floor.tile"
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty-source-contents.left",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.4,
+          "y": -0.3,
+          "h": 0.6
+        },
+        "max": {
+          "x": -0.9,
+          "y": 1.1,
+          "h": 1.85
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New authored measurements, not image-derived scale or accepted native gameplay.",
+    "Single ordinary return seam at outer front wall; full1m by2m lane verified separately from arch crown2.2m.",
+    "Collar/inward pad stays in dry structure. No support beyond wall, across water or in unbuilt neighbor.",
+    "No item, instrument, bench, cot, stock, actor, source rest/loot/effect or special behavior is supplied.",
+    "Query geometry hash and actual shared-buffer visual manifest remain separate identities.",
+    "Whole-room profile differs; shared fixed-size construction does not authorize resizing or a universal reskin.",
+    "Dry floor+.6 and flood0 are proposed local datums, not a L4 floor index or DeepHub support."
+  ]
+}
