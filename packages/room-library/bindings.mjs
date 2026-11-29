@@ -1,6 +1,7 @@
 // Opt-in fixed-v13 source views. Pure public generic APIs; no SDK or source execution.
 import {readFileSync} from 'node:fs';
 import {createHash} from 'node:crypto';
+import {isProxy,isNativeError} from 'node:util/types';
 import selected from '../../source/room-library/bindings-selection.json' with {type:'json'};
 import {ROOM_LIMITS,ROOM_BODY_PROFILE,RoomLibraryError,canonicalRoomData,digestRoomData,sourceIndexId,createRoomLibrary,inspectRoomPaths} from 'sewer-demons-revival/room-library';
 const copy=v=>JSON.parse(canonicalRoomData(v)),hash=v=>digestRoomData(v),bytesHash=b=>createHash('sha256').update(b).digest('hex');
@@ -70,10 +71,23 @@ export function validateRoomTemplateBindingArtifact(value,expectedContext){const
  if(v.profile==='room-template-binding-view-v1')expected=createRoomTemplateBindingView(v.context?.contentId);else if(v.profile==='room-template-binding-template-evidence-v1')expected=createRoomTemplateBindingEvidence(v.archetypeId);else if(v.profile==='room-template-binding-identity-v1')expected=getRoomTemplateBindingIdentity();else need(false,'BINDING_ARTIFACT_PROFILE');need(hash(v)===hash(expected),'BINDING_ARTIFACT_IDENTITY');return expected;}
 export const encodeRoomTemplateBindingArtifact=(value,expectedContext)=>canonicalRoomData(validateRoomTemplateBindingArtifact(value,expectedContext));
 export function decodeRoomTemplateBindingArtifact(text,expectedContext){need(typeof text==='string','BINDING_TEXT_REQUIRED');return validateRoomTemplateBindingArtifact(text,expectedContext);}
+// Error values can themselves be hostile. Native brand checks do not walk a
+// Proxy; only own primitive data labels of a real native error are retained.
+function storeError(value){
+ let code='BINDING_REFUSED',path='/',message=code;
+ if(!isProxy(value)&&isNativeError(value)){
+  const own=k=>{const p=Object.getOwnPropertyDescriptor(value,k);return p&&Object.hasOwn(p,'value')?p.value:undefined;},name=own('name'),candidate=own('code');
+  if(name==='RoomLibraryError'&&typeof candidate==='string'&&candidate.length<=128&&/^[A-Z0-9_]+$/.test(candidate)){
+   code=candidate;const p=own('path'),m=own('message');path=typeof p==='string'&&p.length<=2048?p:'/';message=typeof m==='string'&&m.length<=2048?m:code;
+  }
+ }
+ return new RoomLibraryError(code,path,message);
+}
 export function createRoomTemplateBindingStore(options={}){
- need(options&&[Object.prototype,null].includes(Object.getPrototypeOf(options))&&!Array.isArray(options),'PLAIN_DATA_REQUIRED');const keys=Reflect.ownKeys(options);need(keys.every(k=>typeof k==='string'&&['saved','context'].includes(k)&&Object.getOwnPropertyDescriptor(options,k).enumerable&&Object.hasOwn(Object.getOwnPropertyDescriptor(options,k),'value')),'PLAIN_DATA_REQUIRED');
- const expected=options.context===undefined?undefined:copy(options.context);if(expected!==undefined){need(expected&&typeof expected==='object','BINDING_CONTEXT');const known=expected.profile==='room-template-binding-input-context-v1'?roomTemplateBindingInputContext:createRoomTemplateBindingView(expected.contentId).context;checkExpected(known,expected);}
- let accepted=options.saved===undefined||options.saved===null?null:decodeRoomTemplateBindingArtifact(options.saved,expected);
- function commit(make){try{const candidate=make();accepted=candidate;return freeze({ok:true,artifact:accepted});}catch(e){const error=e instanceof RoomLibraryError?e:new RoomLibraryError('BINDING_REFUSED','/');return freeze({ok:false,code:error.code,diagnostics:error.diagnostics});}}
+ need(options&&!isProxy(options)&&[Object.prototype,null].includes(Object.getPrototypeOf(options))&&!Array.isArray(options),'PLAIN_DATA_REQUIRED');const detached=Object.create(null);
+ for(const key of Reflect.ownKeys(options)){need(typeof key==='string'&&['saved','context'].includes(key),'PLAIN_DATA_REQUIRED');const p=Object.getOwnPropertyDescriptor(options,key);need(p.enumerable&&Object.hasOwn(p,'value'),'PLAIN_DATA_REQUIRED');detached[key]=p.value;}
+ const expected=detached.context===undefined?undefined:copy(detached.context);if(expected!==undefined){need(expected&&typeof expected==='object','BINDING_CONTEXT');const known=expected.profile==='room-template-binding-input-context-v1'?roomTemplateBindingInputContext:createRoomTemplateBindingView(expected.contentId).context;checkExpected(known,expected);}
+ let accepted=detached.saved===undefined||detached.saved===null?null:decodeRoomTemplateBindingArtifact(detached.saved,expected);
+ function commit(make){try{const candidate=make();accepted=candidate;return freeze({ok:true,artifact:accepted});}catch(e){const error=storeError(e);return freeze({ok:false,code:error.code,diagnostics:error.diagnostics});}}
  return Object.freeze({snapshot:()=>accepted,save:()=>accepted?canonicalRoomData(accepted):null,load:text=>commit(()=>decodeRoomTemplateBindingArtifact(text,expected)),accept:value=>commit(()=>validateRoomTemplateBindingArtifact(value,expected))});
 }
