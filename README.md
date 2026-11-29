@@ -59,6 +59,9 @@ also passes; joined geometry fixtures and protected campaign placement follow.
 The [development assembly reports](docs/reviews/2026-11-28-u4-room-review.md)
 show source accounting, unbound cases and seed comparisons independently of the
 player overmap.
+The [compact vault review](docs/ui/room-review/first-vault/index.html) is a portable
+headless-checked page with the original illustration, measured supports/ports,
+local paths and separate complete ledgers. Browser layout review remains open.
 The [protected L3 layout proposal](docs/reviews/2026-11-28-a5-l3-proposal.md)
 is the next measured-authoring target, preserving the choke, side-room system,
 vault near/far doors and terminal drain.

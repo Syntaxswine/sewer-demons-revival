@@ -171,6 +171,27 @@ links. Keep large source ledgers available separately. Initial projection/export
 tests remain headless; browser layout is a later gate. No service-v2 runtime
 adoption, shared C6 schema change, renderer, phone or Pages work is assigned.
 
+The [compact first-vault pack](../reviews/2026-11-28-u42-vault-review.md) is
+accepted at UI `f4e22ec8e97f77e9781d65d8015d78311eeec320` for headless
+projection/export and fixed portable resources. Its separate Node entry leaves
+the earlier U4 API unchanged. The report deliberately retains its C6.2 input
+scope; later local SDK evidence does not retroactively change its provenance.
+
+UI's next bounded presentation task starts at that exact fixed commit: add a
+labelled local query-plan SVG and small accompanying review page in the same
+four UI roots. Keep the existing nine-file pack unchanged and reference its
+fixed resources within an explicitly portable combined closure. Show the five
+finite support panels, local metre axes, standing-body-height blocker slice,
+outer port normals/inward approaches and empty reserved anchors. Separate that
+slice from declared 2.4 m headroom; neither a top view nor the illustration
+certifies clearance. Include a labelled local path example and link all twelve
+ordered path records. No filled room bounds, bridged gaps, source triggers,
+campaign positions, mesh/native-render claim or new source items. Keep the
+source illustration unchanged and introduce no new ImageGen, SDK, browser,
+renderer, root export or shared schema dependency. Test coordinates, finite
+regions, escaping, immutability and the complete portable closure headlessly.
+Return one fixed diagram packet before extending to new forms or bundles.
+
 Each builder returns an early fixed checkpoint before broadening scope: exact
 commit/branch, owned files, concrete public artifacts/types, commands and test
 counts, limitations and helper cleanup. Architect returns reproducible defects
