@@ -4,7 +4,8 @@ export type RoomSetNativeFormId=typeof ROOM_SET_NATIVE_FORM_IDS[number];
 export const ROOM_SET_NATIVE_EXAMPLE:'old-drain.counterweight-side';
 export const ROOM_SET_NATIVE_PROFILE:'room-native-six-form-disc-v1';
 export const ROOM_SET_NATIVE_MOVEMENT:Readonly<{id:'room-set-native-disc-slide-square-v1';sdkProfile:'disc-slide-v1';support:'exact-square-union-v1';contacts:'public-disc-segments-v1';unmatedPorts:'whole-step-refusal-v1';maxInputSeconds:.25}>;
-export const ROOM_SET_NATIVE_AVAILABILITY:readonly {readonly archetypeId:RoomSetNativeFormId;readonly enabled:boolean;readonly code:'INTERFACE_EXAMPLE'|'NATIVE_EVIDENCE_PENDING'}[];
+/** Availability is stage metadata, outside set/context/binding identities. Pure import is not an SDK proof. */
+export const ROOM_SET_NATIVE_AVAILABILITY:readonly {readonly archetypeId:RoomSetNativeFormId;readonly enabled:boolean;readonly code:'INSTALLED_PER_FORM'|'INTERFACE_EXAMPLE'|'NATIVE_EVIDENCE_PENDING'}[];
 export interface RoomNativeSetIdentity {
   readonly schemaVersion:1;readonly profile:'room-native-v3-set-identity-v1';readonly scope:'fixed-v3-input-identity-only';readonly nativeProfile:typeof ROOM_SET_NATIVE_PROFILE;readonly setId:string;
   readonly selectionId:string;readonly inputId:string;readonly libraryId:string;readonly sourceIndexId:string;readonly artistCommit:string;readonly sourceLedgerDigest:string;

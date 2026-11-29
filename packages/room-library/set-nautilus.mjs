@@ -1,4 +1,4 @@
-// Separately identified per-form public SDK query pilot. Legacy adapter is unchanged.
+// Opt-in fixed-v3 per-form public SDK queries. Legacy adapters are unchanged.
 import {openWorld,serializeWorld,compileWorld,worldRequirements,assertWorldCompatible,WORLD_CONTRACT} from '@nautilus-engine/core/world';
 import {createInteractionState,createInteractionActor,openInteractionActor,createInteractionQueries,interactionRequirements,walkActor} from '@nautilus-engine/core/interactions';
 import {assertRequirements} from '@nautilus-engine/core/capabilities';

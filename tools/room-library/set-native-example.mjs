@@ -6,7 +6,10 @@ import {canonicalRoomData,digestRoomData} from 'sewer-demons-revival/room-librar
 import {createInteractionActor,createInteractionQueries,walkActor} from '@nautilus-engine/core/interactions';
 const near=(a,b)=>assert.ok(Math.hypot(a.x-b.x,a.y-b.y,a.h-b.h)<1e-7,JSON.stringify({a,b}));
 function rejects(fn,expected){let e;try{fn();}catch(error){e=error;}assert.ok(e,'Expected refusal');if(expected)assert.equal(e.code,expected);return e.code;}
-export function runSetNativeExample(){
+// The original early stage is replayed only with its exact retained archive.
+// Current compatibility keeps its positive checkpoints, but labels a NEW report.
+export function runSetNativeExample({stage='early'}={}){
+  assert.ok(['early','complete-compatible'].includes(stage));
   const definition=compileReviewedRoomSetNative({archetypeId:ROOM_SET_NATIVE_EXAMPLE,quarterTurn:0,translation:{x:16,y:16,h:2}}),probe=createRoomSetNativeProbe(definition,definition.contextId);
   const traces=[],paths=[],negative=[],laneTrace=[];let inputs=0;
   function walk(actor,direction,seconds=.25){const before=canonicalRoomData(actor),r=probe.walk(actor,{direction,seconds});inputs++;assert.equal(canonicalRoomData(actor),before);assert.deepEqual(r.events,[]);
@@ -31,11 +34,16 @@ export function runSetNativeExample(){
   for(const [kind,edit]of [['set',v=>v.setIdentity.forms.pop()],['context-source',v=>v.sourceContext.sourceExits[0].conditions=[]],['world',v=>v.world.surfaces.pop()],['query',v=>v.queryGeometry.supports.pop()],['body',v=>v.body.radiusM=.2],['limits',v=>v.providerEvidence.worldLimits.bytes*=2],['claim',v=>v.guarantees.sourceEntryBound=true]]){const v=structuredClone(definition);edit(v);const{bindingId,...body}=v;v.bindingId='room-set-native:'+digestRoomData(body);negative.push({kind:'resealed-'+kind,code:rejects(()=>validateRoomSetNativeDefinition(v),'ROOM_SET_NATIVE_IDENTITY')});assert.equal(encodeRoomSetNativeDefinition(definition),saved);}
   negative.push({kind:'wrong-external-context',code:rejects(()=>decodeRoomSetNativeDefinition(saved,'wrong'),'ROOM_SET_NATIVE_CONTEXT')});
   const large=' '.repeat(8_000_001);negative.push({kind:'oversized-decoder',code:rejects(()=>decodeRoomSetNativeDefinition(large),'DATA_BUDGET')});negative.push({kind:'oversized-constructor',code:rejects(()=>createRoomSetNativeProbe(large),'DATA_BUDGET')});
-  for(const archetypeId of ROOM_SET_NATIVE_FORM_IDS.filter(id=>id!==ROOM_SET_NATIVE_EXAMPLE))negative.push({kind:'deferred-other-form',archetypeId,code:rejects(()=>compileReviewedRoomSetNative({archetypeId}),'ROOM_SET_NATIVE_EVIDENCE_PENDING')});
+  if(stage==='early')for(const archetypeId of ROOM_SET_NATIVE_FORM_IDS.filter(id=>id!==ROOM_SET_NATIVE_EXAMPLE))negative.push({kind:'deferred-other-form',archetypeId,code:rejects(()=>compileReviewedRoomSetNative({archetypeId}),'ROOM_SET_NATIVE_EVIDENCE_PENDING')});
   const sump=compileReviewedRoomFormNative({archetypeId:'dry-service-cell.sump-vaulted'});negative.push({kind:'old-sump-shape-new-decoder',code:rejects(()=>decodeRoomSetNativeDefinition(JSON.stringify(sump)),'ROOM_SET_NATIVE_PROFILE')});negative.push({kind:'new-set-shape-old-sump-decoder',code:rejects(()=>decodeRoomFormNativeDefinition(saved),'ROOM_FORM_NATIVE_PROFILE')});
   const checkpoints={schemaVersion:1,profile:'native-set-counterweight-example-checkpoints-v1',scope:'one-actual-interface-example-only',definition,paths,traces,laneTrace,restoredActor:actor,boundaries};
   const report={schemaVersion:1,profile:'native-set-counterweight-example-evidence-v1',scope:'one-actual-interface-example-only',setId:definition.setIdentity.setId,contextId:definition.contextId,bindingId:definition.bindingId,source:definition.source,sourceContext:definition.sourceContext,negative,
     totals:{actualForms:1,pathViews:paths.length,stationaryViews:paths.filter(p=>p.stationary).length,walkedViews:paths.filter(p=>!p.stationary).length,bodyInputs:inputs+boundaries.length,acceptedBodyInputs:inputs,refusedBodyInputs:boundaries.length,solverSegments:traces.filter(t=>t.result.ok).reduce((n,t)=>n+t.result.motion.segments.length,0),fullLaneWidthM:1,fullLaneHeightM:2.4,laneInputs:laneTrace.length,actualBentSlides:1,unmatchedPortRefusals:boundaries.length,completeRestores:1,negativeCases:negative.length},
     guarantees:{completeSetInputIdentified:true,completeSetNativeEvidence:false,sourceEntryBound:false,campaignPlacementProved:false,storyExecuted:false,renderedGeometryProved:false},limitations:['Counterweight example only; five other forms on the new entry explicitly refuse until interface review.','Source conditions/effects/machine reservation are immutable data, not executed gates, work, clock or items.','Full1m×2.4m box lane is a separate query actor. The human stays1.75m/r.25/speed2.4.','No assembly, source trigger, neighbour, v4/L6 geometry, renderer or Pages authority.']};
+  if(stage==='complete-compatible'){
+    report.profile='native-set-counterweight-current-compatibility-v1';
+    report.scope='positive-first-checkpoint-compatibility-only';
+    report.limitations[0]='Current six-form availability. The five deferred-form negatives belong only to the preserved early report/archive and were not asserted here.';
+  }
   return {checkpoints,report};
 }

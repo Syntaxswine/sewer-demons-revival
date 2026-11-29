@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "profile": "native-set-stage-history-v1",
+  "scope": "historical-first-gate-reference-only",
+  "sourceCommit": "cb3c7b3deb45fa25ada6194be191e5151590d45f",
+  "coreArchiveSHA256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+  "gameArchive": {
+    "sha256": "5d28bfed9ab325098bc6fc14b9a5cb391bf44224a879b73e4c29aa407893de70",
+    "bytes": 3907711
+  },
+  "artifacts": [
+    {
+      "path": "source/room-library/evidence/native-set-interface/set-identity.json",
+      "bytes": 11715,
+      "sha256": "33dd653055aeecdfdd5e6f30c06c7c706cda5651a7b3bb1ee8c523b0e67e5a57"
+    },
+    {
+      "path": "source/room-library/evidence/native-set-interface/checkpoints.json",
+      "bytes": 293239,
+      "sha256": "9700ed22ee5d888f02f2b23be0cf743ad6827e45da793feae71e5d0d6164534f"
+    },
+    {
+      "path": "source/room-library/evidence/native-set-interface/report.json",
+      "bytes": 9179,
+      "sha256": "82abb3044b9921b0e6f1ed040ea2050577dab83c7c1f7b92460ce102074ad5b6"
+    }
+  ],
+  "proofSources": [
+    {
+      "path": "tools/room-library/installed-consumer.mjs",
+      "bytes": 6373,
+      "sha256": "fc027560203d4aa9a6a6a51adef8592df95a328ebf8d378134b562c3fe6a3abb"
+    },
+    {
+      "path": "tools/room-library/native-scenario.mjs",
+      "bytes": 5572,
+      "sha256": "81df6b50d49bffdbbf1450014ccf38f4cb91069769bf3c128c547a805d612163"
+    },
+    {
+      "path": "tools/room-library/native-contacts.mjs",
+      "bytes": 13134,
+      "sha256": "64c9122fba984d36c2ec42d9e89bcb111e7218a9d29fbf33073c613689e52e6b"
+    },
+    {
+      "path": "tools/room-library/joining-fixture.mjs",
+      "bytes": 16895,
+      "sha256": "29a2f89d6e9116411f23367f74df41bfd02b461758010199e783c38a7b7b47da"
+    },
+    {
+      "path": "tools/room-library/joining-scenario.mjs",
+      "bytes": 15053,
+      "sha256": "ac96e24374b97717d74d105d1682782557986e17613c859901945c96ef995406"
+    },
+    {
+      "path": "tools/room-library/form-native-scenario.mjs",
+      "bytes": 13749,
+      "sha256": "72ba4e56e77f86a5090831ffc89eacc72d93bbc050401f1e28099fb4e0de0f8d"
+    },
+    {
+      "path": "tools/room-library/set-native-example.mjs",
+      "bytes": 8838,
+      "sha256": "b4f9522db6c6dac066787844eac4dbb7d951696f80f7fd54cd9d50d9029553fb"
+    },
+    {
+      "path": "tools/room-library/prove-installed.mjs",
+      "bytes": 9269,
+      "sha256": "520806a040a0a786fcb0051beb9f43d3bc66057198696334f55068baeeda7522"
+    }
+  ],
+  "meaning": "The first report contains five historically correct NATIVE_EVIDENCE_PENDING refusals. It is never a current-availability report and is not rewritten when the five forms become available.",
+  "replay": {
+    "automatic": false,
+    "source": "Extract exact sourceCommit Git blobs preserving bytes; use its unchanged tools/room-library/prove-installed.mjs with --set-example and the byte-verified core. Alternatively use the retained early archives and hash-verified replay sources/manifest outside every source ancestry.",
+    "command": [
+      "node",
+      "tools/room-library/prove-installed.mjs",
+      "--core-archive",
+      "<byte-verified core>",
+      "--set-example"
+    ],
+    "consumer": "The retained replay manifest pins package/proof-input metadata and both archive hashes; install offline then run installed-consumer.mjs --set-example. No sibling or current package supplies its runtime."
+  },
+  "current": "Current --set-full and --set-example recheck the identical two positive artifacts and write set-current-report.json; they do not reassert or fabricate the historical five pending results."
+}

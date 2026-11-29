@@ -1,0 +1,252 @@
+{
+  "schemaVersion": 1,
+  "profile": "native-set-full-shared-v1",
+  "scope": "six-independent-fixed-v3-native-query-forms-only",
+  "setId": "room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0",
+  "availability": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "enabled": true,
+      "code": "INSTALLED_PER_FORM"
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "enabled": true,
+      "code": "INSTALLED_PER_FORM"
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "enabled": true,
+      "code": "INSTALLED_PER_FORM"
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "enabled": true,
+      "code": "INSTALLED_PER_FORM"
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "enabled": true,
+      "code": "INSTALLED_PER_FORM"
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "enabled": true,
+      "code": "INSTALLED_PER_FORM"
+    }
+  ],
+  "sharedNegative": [
+    {
+      "kind": "resealed-set",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-body",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-movement",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-limits",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-reverse-id",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-source-port",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-claim",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "input-seconds",
+      "code": "ROOM_SET_NATIVE_STEP"
+    },
+    {
+      "kind": "input-seconds",
+      "code": "ROOM_SET_NATIVE_STEP"
+    },
+    {
+      "kind": "input-seconds",
+      "code": "INVALID_NUMBER"
+    },
+    {
+      "kind": "changed-human-body",
+      "code": "ROOM_SET_NATIVE_BODY"
+    },
+    {
+      "kind": "changed-human-body",
+      "code": "ROOM_SET_NATIVE_BODY"
+    },
+    {
+      "kind": "changed-human-body",
+      "code": "ROOM_SET_NATIVE_BODY"
+    },
+    {
+      "kind": "oversized-decoder",
+      "code": "DATA_BUDGET"
+    },
+    {
+      "kind": "oversized-constructor",
+      "code": "DATA_BUDGET"
+    },
+    {
+      "kind": "actual-sdk-encoded-byte-limit",
+      "encodedBytes": 9000561,
+      "code": "BYTE_LIMIT"
+    }
+  ],
+  "forms": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "totals": {
+        "properTurns": 4,
+        "completeDefinitions": 4,
+        "pathViews": 48,
+        "stationaryViews": 0,
+        "walkedViews": 48,
+        "fullDeclaredLanes": 8,
+        "bodyInputs": 408,
+        "laneInputs": 112,
+        "actualSolverSegments": 396,
+        "bentSlides": 4,
+        "contactCases": 12,
+        "unmatchedPortRefusals": 16,
+        "exactFootOverrunRefusals": 8,
+        "otherBoundaryRefusals": 0,
+        "restoredActors": 8,
+        "negativeCases": 9
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "totals": {
+        "properTurns": 4,
+        "completeDefinitions": 4,
+        "pathViews": 24,
+        "stationaryViews": 8,
+        "walkedViews": 16,
+        "fullDeclaredLanes": 4,
+        "bodyInputs": 112,
+        "laneInputs": 32,
+        "actualSolverSegments": 108,
+        "bentSlides": 4,
+        "contactCases": 16,
+        "unmatchedPortRefusals": 8,
+        "exactFootOverrunRefusals": 4,
+        "otherBoundaryRefusals": 0,
+        "restoredActors": 4,
+        "negativeCases": 9
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "totals": {
+        "properTurns": 4,
+        "completeDefinitions": 4,
+        "pathViews": 24,
+        "stationaryViews": 8,
+        "walkedViews": 16,
+        "fullDeclaredLanes": 4,
+        "bodyInputs": 96,
+        "laneInputs": 24,
+        "actualSolverSegments": 92,
+        "bentSlides": 4,
+        "contactCases": 16,
+        "unmatchedPortRefusals": 8,
+        "exactFootOverrunRefusals": 4,
+        "otherBoundaryRefusals": 0,
+        "restoredActors": 4,
+        "negativeCases": 9
+      }
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "totals": {
+        "properTurns": 4,
+        "completeDefinitions": 4,
+        "pathViews": 120,
+        "stationaryViews": 8,
+        "walkedViews": 112,
+        "fullDeclaredLanes": 12,
+        "bodyInputs": 600,
+        "laneInputs": 120,
+        "actualSolverSegments": 580,
+        "bentSlides": 4,
+        "contactCases": 12,
+        "unmatchedPortRefusals": 24,
+        "exactFootOverrunRefusals": 12,
+        "otherBoundaryRefusals": 0,
+        "restoredActors": 12,
+        "negativeCases": 9
+      }
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "totals": {
+        "properTurns": 4,
+        "completeDefinitions": 4,
+        "pathViews": 24,
+        "stationaryViews": 8,
+        "walkedViews": 16,
+        "fullDeclaredLanes": 4,
+        "bodyInputs": 44,
+        "laneInputs": 16,
+        "actualSolverSegments": 40,
+        "bentSlides": 4,
+        "contactCases": 8,
+        "unmatchedPortRefusals": 8,
+        "exactFootOverrunRefusals": 4,
+        "otherBoundaryRefusals": 0,
+        "restoredActors": 4,
+        "negativeCases": 9
+      }
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "totals": {
+        "properTurns": 4,
+        "completeDefinitions": 4,
+        "pathViews": 48,
+        "stationaryViews": 8,
+        "walkedViews": 40,
+        "fullDeclaredLanes": 8,
+        "bodyInputs": 160,
+        "laneInputs": 56,
+        "actualSolverSegments": 140,
+        "bentSlides": 4,
+        "contactCases": 12,
+        "unmatchedPortRefusals": 16,
+        "exactFootOverrunRefusals": 8,
+        "otherBoundaryRefusals": 8,
+        "restoredActors": 8,
+        "negativeCases": 9
+      }
+    }
+  ],
+  "totals": {
+    "forms": 6,
+    "properTurnDefinitions": 24,
+    "pathViews": 288,
+    "sharedNegativeCases": 16
+  },
+  "guarantees": {
+    "allSixLocalNativeFormsProved": true,
+    "campaignPlacementProved": false,
+    "sourceEntryBound": false,
+    "storyExecuted": false,
+    "artistArrangementAdopted": false,
+    "renderedGeometryProved": false
+  },
+  "limitations": [
+    "Six separate complete per-form artifacts stay within the unchanged8MB bound; no combined runtime save is supplied.",
+    "Counterweight first report is historical at cb3c7b3; current compatibility replays only its positive artifacts with a separately labelled report.",
+    "No v4/v5/L6 input, mated neighbour, production bundle, campaign/story/item/renderer/Pages adoption."
+  ]
+}

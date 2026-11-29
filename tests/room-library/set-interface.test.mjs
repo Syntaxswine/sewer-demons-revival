@@ -12,9 +12,10 @@ test('pure native-set identity pins exactly six v3 forms/query/manifests and dis
   assert.equal(identity.forms.find(f=>f.archetypeId==='dry-service-cell.sump-vaulted').localFloors[0].surfaceH,.6);
   for(const f of identity.forms)for(const p of f.ports)assert.equal(p.clearHeightM,f.archetypeId.startsWith('dry-service-cell')?2:2.4);
 });
-test('availability is separate from stable input identity and only the Counterweight example is enabled at this gate',()=>{
-  assert.deepEqual(ROOM_SET_NATIVE_AVAILABILITY.filter(f=>f.enabled).map(f=>f.archetypeId),[ROOM_SET_NATIVE_EXAMPLE]);
-  for(const id of ROOM_SET_NATIVE_FORM_IDS.filter(id=>id!==ROOM_SET_NATIVE_EXAMPLE))assert.throws(()=>roomSetNativeSpec({archetypeId:id}),e=>e.code==='ROOM_SET_NATIVE_EVIDENCE_PENDING');
+test('complete per-form availability is outside the unchanged first-gate set identity',()=>{
+  assert.deepEqual(ROOM_SET_NATIVE_AVAILABILITY.filter(f=>f.enabled).map(f=>f.archetypeId),ROOM_SET_NATIVE_FORM_IDS);
+  assert.ok(ROOM_SET_NATIVE_AVAILABILITY.every(f=>f.code==='INSTALLED_PER_FORM'&&Object.isFrozen(f)));
+  assert.equal(identity.setId,'room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0');
   assert.throws(()=>roomSetNativeSpec({archetypeId:'unselected-v4-form'}),e=>e.code==='ROOM_SET_NATIVE_FORM_ID');
 });
 test('actual Counterweight spec keeps conditional incoming/unconditional return and unexecuted effects/reservations',()=>{
