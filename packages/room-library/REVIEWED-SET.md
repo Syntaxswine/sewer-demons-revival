@@ -105,6 +105,16 @@ refusal, exception, Promise, malformed/oversized candidate or reentrant request
 keeps the prior accepted complete artifact. No automatic disk service is
 created, and no per-step durability is claimed.
 
+Real Promise results receive value-discarding fulfillment/rejection observers
+before refusal, so a later rejected write does not escape as an unhandled
+rejection. The store never awaits or adopts asynchronous acceptance. Arbitrary
+thenables are refused without reading their `then` property; Promise instance
+overrides of `then`/`catch` are not invoked. The process-wide rejection policy is
+unchanged. Isolated children under Node's strict rejection mode cover resolved,
+rejected, async/deferred-rejected and shadowed-observer Promise results, plus a
+throwing thenable getter, including later event-loop continuation and exact save
+preservation.
+
 ```js
 import {getReviewedRoomSetInput, createReviewedRoomSetPacket,
   encodeReviewedRoomSetPacket, createReviewedRoomSetStore}
@@ -135,7 +145,7 @@ machine path is packed. Existing game payload/art is unchanged. The proof
 retains its archive/report under an owned `tmp/c6-pure-package-*` directory and
 removes the disposable consumer/cache on exit. It runs no server.
 
-Complete checkpoint validation: `npm run check`, 500/500 regular tests with no
+Original complete checkpoint validation: `npm run check`, 500/500 regular tests with no
 skips, exact 16-file Git selection reproduction, exact scenario reproduction,
 and the offline `--six` proof (108 installed game files). The committed complete
 packet is 2,998,588 UTF-8 bytes, SHA256
@@ -145,3 +155,10 @@ No preview/server or disposable package consumer/cache remains running.
 The optional native tools, definitions, input selection, body/movement profile,
 pins and all previous evidence remain unchanged; their installed cycles were
 not repeated for this pure input/local-query addition.
+
+Promise-refusal correction validation: source check and 506/506 regular tests,
+including six isolated strict-rejection children; the Architect's async-reject
+reproducer continues to the next event-loop turn and exits 0. The offline pure
+`--six` proof passes with the same complete packet hash/bytes and source/input
+identities. All temporary child processes exit; the latest toy HTTP helper
+exited 0 and released its port.
