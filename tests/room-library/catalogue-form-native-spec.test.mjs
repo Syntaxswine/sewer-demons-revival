@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import {readFileSync} from 'node:fs';
-import {getRoomCatalogueFormsNativeIdentity,roomCatalogueFormNativeSpec,CATALOGUE_FORMS_NATIVE_AVAILABILITY,CATALOGUE_FORMS_NATIVE_EXAMPLE} from '../../packages/room-library/catalogue-form-native-spec.mjs';
+import {getRoomCatalogueFormsNativeIdentity,roomCatalogueFormNativeSpec,CATALOGUE_FORMS_NATIVE_AVAILABILITY,CATALOGUE_FORMS_NATIVE_EXAMPLE,CATALOGUE_FORMS_NATIVE_COVERAGE,CATALOGUE_FORMS_NATIVE_STAGE} from '../../packages/room-library/catalogue-form-native-spec.mjs';
 import {roomCatalogueNativeSpec,CATALOGUE_NATIVE_EXAMPLE} from '../../packages/room-library/catalogue-native-spec.mjs';
 import {getMeasuredRoomCatalogueInput,createMeasuredRoomCatalogueDescriptor} from 'sewer-demons-revival/room-library/catalogue';
 import {canonicalRoomData,digestRoomData} from 'sewer-demons-revival/room-library';
@@ -10,9 +10,9 @@ const spec=roomCatalogueFormNativeSpec({quarterTurn:1,translation:{x:16,y:16,h:2
 test('distinct general-form identity binds the complete fixed-v10 public descriptor, not future input',()=>{
  const identity=getRoomCatalogueFormsNativeIdentity(),input=getMeasuredRoomCatalogueInput();assert.equal(identity.forms.length,14);assert.equal(identity.inputId,input.artifactId);assert.equal(identity.libraryId,input.library.libraryId);assert.equal(identity.sourceLedgerDigest,digestRoomData(input.library.sourceLedger));assert.deepEqual(identity.catalogueDescriptor,createMeasuredRoomCatalogueDescriptor());assert.equal(spec.source.descriptorId,identity.catalogueDescriptor.artifactId);assert.ok(Object.isFrozen(identity.catalogueDescriptor.forms));assert.equal(spec.engineIdentity.archiveSHA256,'4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20');
 });
-test('new entry enables only LAF and refuses Gallery while the unchanged Gallery entry does the reverse',()=>{
- assert.deepEqual(CATALOGUE_FORMS_NATIVE_AVAILABILITY.filter(x=>x.enabled).map(x=>x.archetypeId),[CATALOGUE_FORMS_NATIVE_EXAMPLE]);
- for(const f of CATALOGUE_FORMS_NATIVE_AVAILABILITY.filter(x=>!x.enabled))assert.throws(()=>roomCatalogueFormNativeSpec({archetypeId:f.archetypeId}),e=>e.code==='CATALOGUE_FORMS_NATIVE_EVIDENCE_PENDING');
+test('current fourteen-form availability is separate from historical FIRST and the unchanged Gallery entry',()=>{
+ assert.equal(CATALOGUE_FORMS_NATIVE_AVAILABILITY.length,14);assert.ok(CATALOGUE_FORMS_NATIVE_AVAILABILITY.every(x=>x.enabled&&x.code==='INSTALLED_FORM_EVIDENCE'));
+ assert.equal(CATALOGUE_FORMS_NATIVE_COVERAGE.properTransforms,56);assert.equal(CATALOGUE_FORMS_NATIVE_STAGE.otherForms,'pending-first-review');assert.equal(CATALOGUE_FORMS_NATIVE_STAGE.nativeMatrixComplete,false);
  const gallery=roomCatalogueNativeSpec();assert.equal(gallery.source.archetypeId,CATALOGUE_NATIVE_EXAMPLE);assert.notEqual(gallery.profile,spec.profile);assert.notEqual(gallery.contextId,spec.contextId);assert.throws(()=>roomCatalogueNativeSpec({archetypeId:CATALOGUE_FORMS_NATIVE_EXAMPLE}),e=>e.code==='CATALOGUE_NATIVE_EVIDENCE_PENDING');
 });
 test('Till and Wheel remain distinct directed source records at a single unbound LAF seam',()=>{

@@ -4,7 +4,7 @@ import {createInteractionState,createInteractionActor,openInteractionActor,creat
 import {assertRequirements} from '@nautilus-engine/core/capabilities';
 import {contactShape,boundsContactShape,contactOverlap,moveWithContacts} from '@nautilus-engine/core/traversal';
 import {roomCatalogueFormNativeSpec,CATALOGUE_FORMS_NATIVE_PROFILE,CATALOGUE_FORMS_NATIVE_CHECKPOINT_PROFILE,CATALOGUE_FORMS_NATIVE_MOVEMENT} from './catalogue-form-native-spec.mjs';
-export {CATALOGUE_FORMS_NATIVE_PROFILE,CATALOGUE_FORMS_NATIVE_CHECKPOINT_PROFILE,CATALOGUE_FORMS_NATIVE_MOVEMENT,CATALOGUE_FORMS_NATIVE_LIMITS,CATALOGUE_FORMS_NATIVE_STAGE,CATALOGUE_FORMS_NATIVE_AVAILABILITY,CATALOGUE_FORMS_NATIVE_EXAMPLE,getRoomCatalogueFormsNativeIdentity} from './catalogue-form-native-spec.mjs';
+export {CATALOGUE_FORMS_NATIVE_PROFILE,CATALOGUE_FORMS_NATIVE_CHECKPOINT_PROFILE,CATALOGUE_FORMS_NATIVE_MOVEMENT,CATALOGUE_FORMS_NATIVE_LIMITS,CATALOGUE_FORMS_NATIVE_STAGE,CATALOGUE_FORMS_NATIVE_COVERAGE,CATALOGUE_FORMS_NATIVE_AVAILABILITY,CATALOGUE_FORMS_NATIVE_EXAMPLE,getRoomCatalogueFormsNativeIdentity} from './catalogue-form-native-spec.mjs';
 import {exactDiscSegmentObstruction,bundleUnmatchedPort,squareSweep} from './bundle-native-geometry.mjs';
 import {data,fields,need,freeze,hashData,hashBytes,canonical,overlap,ROOM_BODY_PROFILE,RoomLibraryError,point} from './data.mjs';
 import {supportCovered} from './geometry.mjs';
@@ -87,8 +87,12 @@ function nativeProbe(definition){
       const result=walkActor(interactions,a,o,{...base,move:value=>(trace=solve(value))});
       if(!result.ok)return freeze({ok:false,code:result.code,reason:result.reason,events:[]});
       need(stand(result.actor).ok,'CATALOGUE_FORMS_NATIVE_ACCEPTED_POSE','/actor');
+      // Public walkActor can retain the exact old pose/revision for a small
+      // solver displacement. That candidate is not admitted movement.
+      const committed=!samePoint(a.position,result.actor.position);
+      if(trace?.ok&&committed)need(trace.segments.length&&samePoint(trace.segments.at(-1).to,result.actor.position),'CATALOGUE_FORMS_NATIVE_SEGMENT_ENDPOINTS','/motion');
       return freeze(data({...result,contextId:definition.contextId,bindingId:definition.bindingId,sourcePermissionEvaluated:false,sourceEntryBound:false,
-        ...(trace?.ok?{motion:{contextId:definition.contextId,bindingId:definition.bindingId,worldId:world.id,actorRevision:result.actor.revision,segments:trace.segments,guardWork:trace.guardWork}}:{})}));
+        ...(trace?.ok&&committed?{motion:{contextId:definition.contextId,bindingId:definition.bindingId,worldId:world.id,actorRevision:result.actor.revision,segments:trace.segments,guardWork:trace.guardWork}}:{})}));
     }
   });
 }

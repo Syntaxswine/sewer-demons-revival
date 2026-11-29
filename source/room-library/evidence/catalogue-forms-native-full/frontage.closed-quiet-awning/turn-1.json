@@ -1,0 +1,4432 @@
+{
+  "schemaVersion": 1,
+  "profile": "catalogue-forms-native-current-turn-v1",
+  "archetypeId": "frontage.closed-quiet-awning",
+  "frame": {
+    "quarterTurn": 1,
+    "translation": {
+      "x": 40,
+      "y": 40,
+      "h": 3
+    }
+  },
+  "source": {
+    "catalogueFormsNativeId": "catalogue-forms-native-identity:b7bed4fe286f3b8a0cb3c9fdd72c25e7662bbc0c6aa20ad9936d3c1676da6f4b",
+    "selectionId": "measured-catalogue-selection:4a098dddb7c8f3d4fe686388c338c4af1ac6016bdca515acde78472bfff67d8f",
+    "inputId": "measured-catalogue-input:8c491a7f624c74dbd89c71f18eef91f1b418e40aca26876a7ee3753301c74648",
+    "descriptorId": "measured-catalogue-descriptor:1e208bba8ce990cf3278ea00c09b6edf28755cf902c95edf7954c9f0f4cd8cec",
+    "libraryId": "room-library:2aed0d328d15473afb3ede404d5cb70c47cd1462375f06ff995b36db04271701",
+    "catalogueContextId": "measured-catalogue-context:854b285af50f34c2bb6140e6dc0c84e46904cc8639713c55211757187c83edd6",
+    "sourceLedgerDigest": "5214b6a2b032bd28c969e0eb8188a4b76b0a007292b13139a918fba93f11386e",
+    "sourceIndexId": "room-source:ebfc931807bacd8b433e2ea3c167c4d37740c65c896d5ed9ba862a6c80040b5c",
+    "artistCommit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+    "sourcePassagesDigest": "c133b6f59bb344d029f2fa6eaf3e129d1a1b825db481fc35d9b13bf80330b71a",
+    "localArtifactId": "measured-catalogue-local:f49af95c842fcc854e14f8975425396911b4a3f3a61d25f074b26bd9bd63b0b5",
+    "localArtifactDigest": "303304fd9f4f825eb6a5ca579c4a791c3efaf1933c1693172feb40f8e48dc6a3",
+    "archetypeId": "frontage.closed-quiet-awning",
+    "revision": 1,
+    "formDigest": "d0c871aaef049c8174494f71b4abb36add0e529713a6bfc95c7e226256c3864e",
+    "geometryRef": {
+      "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+      "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+    },
+    "manifestRef": {
+      "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+      "path": "assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json",
+      "sha256": "a53e827de0cdc6698c4d798e95f45dceea240ee6fae81c2cb980ad08f4f2ae8a"
+    },
+    "sourceContextDigest": "9ae2edb77e4f6c81aa5c9255a01c4563b22fd433b1c82c7c4e5b419b8827709e",
+    "visualScope": "reference-only"
+  },
+  "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+  "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+  "definition": {
+    "bytes": 720103,
+    "sha256": "ddd3255bed2528e347d04e91fa8dec07e23b32debac0c49ed628733e0e76b374",
+    "retained": false
+  },
+  "transformAudit": {
+    "profile": "catalogue-form-independent-affine-audit-v1",
+    "boxes": 250,
+    "points": 8,
+    "acceptanceToleranceM": 0
+  },
+  "floorMapping": [
+    {
+      "localFloorId": "floor.quiet-booth-step",
+      "localSurfaceH": 0,
+      "nativeFloorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+      "nativeFloorIndex": 0,
+      "elevationM": 3
+    }
+  ],
+  "world": {
+    "bytes": 82051,
+    "sha256": "78226b021ee35003c457ebca4120ef0d6dfe41a542b66877273adf12522cebac",
+    "surfaces": 250,
+    "bounds": {
+      "widthM": 43,
+      "depthM": 43,
+      "minHeightM": 0,
+      "heightM": 8
+    },
+    "limits": {
+      "floors": 32,
+      "surfaces": 32768,
+      "entities": 8192,
+      "links": 4096,
+      "bytes": 8000000,
+      "legacyBytes": 4000000,
+      "nodes": 2000000,
+      "depth": 24,
+      "extentM": 4096,
+      "heightM": 2048,
+      "queryM": 1000000
+    }
+  },
+  "ordinaryPaths": [
+    {
+      "fromAnchorId": "approach.midway",
+      "toAnchorId": "standing.centre",
+      "initial": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "heightM": 1.75,
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "radiusM": 0.25,
+        "revision": 2,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        0,
+        2
+      ],
+      "stationary": false
+    },
+    {
+      "fromAnchorId": "approach.midway",
+      "toAnchorId": "story.centre",
+      "initial": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        2,
+        3
+      ],
+      "stationary": false
+    },
+    {
+      "fromAnchorId": "standing.centre",
+      "toAnchorId": "approach.midway",
+      "initial": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        3,
+        4
+      ],
+      "stationary": false
+    },
+    {
+      "fromAnchorId": "standing.centre",
+      "toAnchorId": "story.centre",
+      "initial": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        4,
+        4
+      ],
+      "stationary": true
+    },
+    {
+      "fromAnchorId": "story.centre",
+      "toAnchorId": "approach.midway",
+      "initial": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        4,
+        5
+      ],
+      "stationary": false
+    },
+    {
+      "fromAnchorId": "story.centre",
+      "toAnchorId": "standing.centre",
+      "initial": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        5,
+        5
+      ],
+      "stationary": true
+    }
+  ],
+  "fullLanePaths": [
+    {
+      "fromAnchorId": "approach.midway",
+      "toAnchorId": "standing.centre",
+      "nativeStatus": "proved",
+      "heightM": 2.4,
+      "initial": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "measure.full-path",
+        "revision": 1,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        0,
+        1
+      ],
+      "stationary": false
+    },
+    {
+      "fromAnchorId": "approach.midway",
+      "toAnchorId": "story.centre",
+      "nativeStatus": "proved",
+      "heightM": 2.4,
+      "initial": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "measure.full-path",
+        "revision": 1,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        1,
+        2
+      ],
+      "stationary": false
+    },
+    {
+      "fromAnchorId": "standing.centre",
+      "toAnchorId": "approach.midway",
+      "nativeStatus": "proved",
+      "heightM": 2.4,
+      "initial": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "measure.full-path",
+        "revision": 1,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        2,
+        3
+      ],
+      "stationary": false
+    },
+    {
+      "fromAnchorId": "standing.centre",
+      "toAnchorId": "story.centre",
+      "nativeStatus": "proved",
+      "heightM": 2.4,
+      "initial": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        3,
+        3
+      ],
+      "stationary": true
+    },
+    {
+      "fromAnchorId": "story.centre",
+      "toAnchorId": "approach.midway",
+      "nativeStatus": "proved",
+      "heightM": 2.4,
+      "initial": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "measure.full-path",
+        "revision": 1,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        3,
+        4
+      ],
+      "stationary": false
+    },
+    {
+      "fromAnchorId": "story.centre",
+      "toAnchorId": "standing.centre",
+      "nativeStatus": "proved",
+      "heightM": 2.4,
+      "initial": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "final": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        4,
+        4
+      ],
+      "stationary": true
+    }
+  ],
+  "ownSideLanes": [
+    {
+      "portId": "port.midway",
+      "widthM": 1,
+      "heightM": 2.4,
+      "nativeFloorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+      "from": {
+        "x": 40.85,
+        "y": 40,
+        "h": 3
+      },
+      "to": {
+        "x": 40.9,
+        "y": 40,
+        "h": 3
+      },
+      "envelope": {
+        "min": {
+          "x": 40.35,
+          "y": 39.5,
+          "h": 3
+        },
+        "max": {
+          "x": 41.4,
+          "y": 40.5,
+          "h": 5.4
+        }
+      },
+      "staticFullLaneChecked": true,
+      "pad": {
+        "ok": true
+      },
+      "exact": {
+        "from": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 40.35,
+            "y": 39.5,
+            "h": 3
+          },
+          "max": {
+            "x": 41.35,
+            "y": 40.5,
+            "h": 5.4
+          }
+        },
+        "cells": 1,
+        "covered": true,
+        "floorMatches": true,
+        "obstructionIds": [],
+        "clear": true,
+        "roundObstructionIds": [],
+        "roundClear": true
+      },
+      "final": {
+        "id": "measure.port-lane",
+        "revision": 2,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceRange": [
+        4,
+        6
+      ]
+    }
+  ],
+  "contacts": [
+    {
+      "kind": "closed-face-slide",
+      "start": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 40.25000070710678,
+          "y": 40.417469931482685,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "segments": [
+        {
+          "from": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 40.25000070710678,
+            "y": 40.39999929289322,
+            "h": 3
+          }
+        },
+        {
+          "from": {
+            "x": 40.25000070710678,
+            "y": 40.39999929289322,
+            "h": 3
+          },
+          "to": {
+            "x": 40.25000070710678,
+            "y": 40.417469931482685,
+            "h": 3
+          }
+        }
+      ],
+      "startAnchorId": null,
+      "contacts": [
+        {
+          "id": "rcfn.blocker.d5aa71ba398a9bb32faf71bc13c81c49b8335b13bce471996548c1466b389283",
+          "time": 0.9428090415820619,
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "initialOverlap": false,
+          "source": {
+            "nativeId": "rcfn.blocker.d5aa71ba398a9bb32faf71bc13c81c49b8335b13bce471996548c1466b389283",
+            "kind": "blocker",
+            "localId": "blocker.closed-face.2.frontage.back-panel",
+            "archetypeId": "frontage.closed-quiet-awning",
+            "geometryRef": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+              "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+            },
+            "sourceIds": [
+              "closed-face.2.frontage.back-panel"
+            ]
+          }
+        }
+      ],
+      "requestedDestination": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 0,
+          "position": {
+            "x": 40.22573593128807,
+            "y": 40.42426406871193,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "standing": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "The complete square footprint needs finite measured support.",
+          "events": []
+        },
+        "admitted": false
+      },
+      "scope": "Actual supported prefix and contact-stopped/slide acceptance, not a source capability."
+    }
+  ],
+  "boundaries": [
+    {
+      "kind": "whole-step-unmatched-opening",
+      "portId": "port.midway",
+      "sourceExitIds": [
+        "TheQuietBooth:exit:0"
+      ],
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1e-7,
+          "y": 0
+        },
+        "seconds": 0.25
+      },
+      "code": "CATALOGUE_FORM_PORT_UNBOUND"
+    },
+    {
+      "kind": "whole-step-unmatched-opening",
+      "portId": "port.midway",
+      "sourceExitIds": [
+        "TheQuietBooth:exit:0"
+      ],
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 0.01,
+          "y": 0
+        },
+        "seconds": 0.001
+      },
+      "code": "CATALOGUE_FORM_PORT_UNBOUND"
+    },
+    {
+      "kind": "whole-step-unmatched-opening",
+      "portId": "port.midway",
+      "sourceExitIds": [
+        "TheQuietBooth:exit:0"
+      ],
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "seconds": 0.25
+      },
+      "code": "CATALOGUE_FORM_PORT_UNBOUND"
+    },
+    {
+      "kind": "finite-open-side-no-exterior",
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 3,
+        "position": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "magnitude": 1e-7,
+      "code": "NO_SUPPORT"
+    },
+    {
+      "kind": "finite-open-side-no-exterior",
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 3,
+        "position": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "magnitude": 0.01,
+      "code": "NO_SUPPORT"
+    },
+    {
+      "kind": "finite-open-side-no-exterior",
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 3,
+        "position": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "magnitude": 1,
+      "code": "NO_SUPPORT"
+    }
+  ],
+  "negative": [
+    {
+      "kind": "other-transform-checkpoint-context",
+      "code": "CATALOGUE_FORMS_NATIVE_CONTEXT",
+      "originalContext": "catalogue-form-native-context:55698f6d15658666688ed72285328d5e0915b15ccf2cefb158857d1058ab13ae",
+      "currentContext": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5"
+    },
+    {
+      "kind": "nonroute-anchor",
+      "anchorId": "landmark.closed-shutters",
+      "code": "CATALOGUE_FORMS_NATIVE_ANCHOR"
+    },
+    {
+      "kind": "nonroute-anchor",
+      "anchorId": "landmark.unlit-lamp",
+      "code": "CATALOGUE_FORMS_NATIVE_ANCHOR"
+    },
+    {
+      "kind": "nonroute-anchor",
+      "anchorId": "landmark.old-price-list",
+      "code": "CATALOGUE_FORMS_NATIVE_ANCHOR"
+    },
+    {
+      "kind": "nonroute-anchor",
+      "anchorId": "item-reserved.deferred-detail",
+      "code": "CATALOGUE_FORMS_NATIVE_ANCHOR"
+    }
+  ],
+  "restores": [
+    {
+      "bytes": 720891,
+      "sha256": "fb477322e666f411b5bf4af0e65696695b5bf6d12cb9082df954fa9a08d06c0a",
+      "retained": false,
+      "fromAnchorId": "approach.midway",
+      "toAnchorId": "standing.centre",
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 40.75,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "traceAfter": 1,
+      "completeDefinitionAndActorRestored": true
+    }
+  ],
+  "traces": [
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": -1,
+          "y": 0
+        },
+        "seconds": 0.04166666666666726
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.75,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.10000000000000142,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 1,
+          "segments": [
+            {
+              "from": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.75,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.75,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.10000000000000142,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.75,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.75,
+            "y": 40,
+            "h": 3
+          },
+          "distanceM": 0.10000000000000142,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": -0.10000000000000142,
+            "y": 0
+          },
+          "distanceM": 0.10000000000000142,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": -0.10000000000000142,
+                "y": 0
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 40.75,
+                "y": 40
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.75,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 40.75,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.5,
+              "y": 39.75,
+              "h": 3
+            },
+            "max": {
+              "x": 41.1,
+              "y": 40.25,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "heightM": 1.75,
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "position": {
+          "h": 3,
+          "x": 40.75,
+          "y": 40
+        },
+        "radiusM": 0.25,
+        "revision": 1,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": -1,
+          "y": 0
+        },
+        "seconds": 0.04166666666666726
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "heightM": 1.75,
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "position": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "radiusM": 0.25,
+          "revision": 2,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.10000000000000142,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 1
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 2,
+          "segments": [
+            {
+              "from": {
+                "x": 40.75,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "heightM": 1.75,
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "position": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "radiusM": 0.25,
+          "revision": 2,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.10000000000000142,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "h": 3,
+          "x": 40.75,
+          "y": 40
+        },
+        "to": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "distanceM": 0.10000000000000142,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": -0.10000000000000142,
+            "y": 0
+          },
+          "distanceM": 0.10000000000000142,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": -0.10000000000000142,
+                "y": 0
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 40.65,
+                "y": 40
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.75,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.75,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.4,
+              "y": 39.75,
+              "h": 3
+            },
+            "max": {
+              "x": 41,
+              "y": 40.25,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": -1,
+          "y": 0
+        },
+        "seconds": 0.08333333333333452
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.20000000000000284,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 1,
+          "segments": [
+            {
+              "from": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.20000000000000284,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "distanceM": 0.20000000000000284,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": -0.20000000000000284,
+            "y": 0
+          },
+          "distanceM": 0.20000000000000284,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": -0.20000000000000284,
+                "y": 0
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 40.65,
+                "y": 40
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.4,
+              "y": 39.75,
+              "h": 3
+            },
+            "max": {
+              "x": 41.1,
+              "y": 40.25,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "seconds": 0.08333333333333452
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.20000000000000284,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 1,
+          "segments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.20000000000000284,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "distanceM": 0.20000000000000284,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": 0.20000000000000284,
+            "y": 0
+          },
+          "distanceM": 0.20000000000000284,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": 0.20000000000000284,
+                "y": 0
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 40.85,
+                "y": 40
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.4,
+              "y": 39.75,
+              "h": 3
+            },
+            "max": {
+              "x": 41.1,
+              "y": 40.25,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "seconds": 0.08333333333333452
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.20000000000000284,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 1,
+          "segments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.20000000000000284,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "distanceM": 0.20000000000000284,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": 0.20000000000000284,
+            "y": 0
+          },
+          "distanceM": 0.20000000000000284,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": 0.20000000000000284,
+                "y": 0
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 40.85,
+                "y": 40
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.4,
+              "y": 39.75,
+              "h": 3
+            },
+            "max": {
+              "x": 41.1,
+              "y": 40.25,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": -0.7071067811865476,
+          "y": 0.7071067811865476
+        },
+        "seconds": 0.25
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.25000070710678,
+            "y": 40.417469931482685,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.5831550635387075,
+          "contacts": [
+            {
+              "id": "rcfn.blocker.d5aa71ba398a9bb32faf71bc13c81c49b8335b13bce471996548c1466b389283",
+              "time": 0.9428090415820619,
+              "normal": {
+                "x": 1,
+                "y": 0
+              },
+              "initialOverlap": false
+            }
+          ]
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 1,
+          "segments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.25000070710678,
+                "y": 40.39999929289322,
+                "h": 3
+              }
+            },
+            {
+              "from": {
+                "x": 40.25000070710678,
+                "y": 40.39999929289322,
+                "h": 3
+              },
+              "to": {
+                "x": 40.25000070710678,
+                "y": 40.417469931482685,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 3,
+            "coverageWork": 813
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.25000070710678,
+            "y": 40.417469931482685,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.5831550635387075,
+          "contacts": [
+            {
+              "id": "rcfn.blocker.d5aa71ba398a9bb32faf71bc13c81c49b8335b13bce471996548c1466b389283",
+              "time": 0.9428090415820619,
+              "normal": {
+                "x": 1,
+                "y": 0
+              },
+              "initialOverlap": false
+            }
+          ]
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.22573593128807,
+          "y": 40.42426406871193,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.25000070710678,
+            "y": 40.417469931482685,
+            "h": 3
+          },
+          "distanceM": 0.5831550635387075,
+          "contacts": [
+            {
+              "id": "rcfn.blocker.d5aa71ba398a9bb32faf71bc13c81c49b8335b13bce471996548c1466b389283",
+              "time": 0.9428090415820619,
+              "normal": {
+                "x": 1,
+                "y": 0
+              },
+              "initialOverlap": false
+            }
+          ]
+        },
+        "publicSolver": {
+          "delta": {
+            "x": -0.3999992928932174,
+            "y": 0.4174699314826888
+          },
+          "distanceM": 0.5831550635387075,
+          "contacts": [
+            {
+              "id": "rcfn.blocker.d5aa71ba398a9bb32faf71bc13c81c49b8335b13bce471996548c1466b389283",
+              "time": 0.9428090415820619,
+              "normal": {
+                "x": 1,
+                "y": 0
+              },
+              "initialOverlap": false
+            }
+          ],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": -0.3999992928932174,
+                "y": 0.3999992928932174
+              }
+            },
+            {
+              "from": {
+                "x": -0.3999992928932174,
+                "y": 0.3999992928932174
+              },
+              "to": {
+                "x": -0.3999992928932174,
+                "y": 0.4174699314826888
+              }
+            }
+          ],
+          "blocked": true,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 40.25000070710678,
+                "y": 40.41746993148269
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.25000070710678,
+                "y": 40.39999929289322,
+                "h": 3
+              }
+            },
+            {
+              "from": {
+                "x": 40.25000070710678,
+                "y": 40.39999929289322,
+                "h": 3
+              },
+              "to": {
+                "x": 40.25000070710678,
+                "y": 40.417469931482685,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 40.25000070710678,
+            "y": 40.39999929289322,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.00000070710678,
+              "y": 39.75,
+              "h": 3
+            },
+            "max": {
+              "x": 40.9,
+              "y": 40.64999929289322,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        },
+        {
+          "from": {
+            "x": 40.25000070710678,
+            "y": 40.39999929289322,
+            "h": 3
+          },
+          "to": {
+            "x": 40.25000070710678,
+            "y": 40.417469931482685,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.00000070710678,
+              "y": 40.14999929289322,
+              "h": 3
+            },
+            "max": {
+              "x": 40.50000070710678,
+              "y": 40.667469931482685,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "seconds": 0.12499999999999882
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 41.15,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.29999999999999716,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 1,
+          "segments": [
+            {
+              "from": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 41.15,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 41.15,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.29999999999999716,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 41.15,
+            "y": 40,
+            "h": 3
+          },
+          "distanceM": 0.29999999999999716,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": 0.29999999999999716,
+            "y": 0
+          },
+          "distanceM": 0.29999999999999716,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": 0.29999999999999716,
+                "y": 0
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 41.15,
+                "y": 40
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.85,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 41.15,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 41.15,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.6,
+              "y": 39.75,
+              "h": 3
+            },
+            "max": {
+              "x": 41.4,
+              "y": 40.25,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1e-7,
+          "y": 0
+        },
+        "seconds": 0.25
+      },
+      "result": {
+        "ok": false,
+        "code": "CATALOGUE_FORM_PORT_UNBOUND",
+        "reason": "The measured opening has no destination geometry.",
+        "events": []
+      },
+      "literalPublicWalk": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 41.15,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 5.99999978589949e-8,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 1
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 41.150000059999996,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 41.150000059999996,
+            "y": 40,
+            "h": 3
+          },
+          "distanceM": 5.99999978589949e-8,
+          "contacts": []
+        }
+      },
+      "admitted": false
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 0.01,
+          "y": 0
+        },
+        "seconds": 0.001
+      },
+      "result": {
+        "ok": false,
+        "code": "CATALOGUE_FORM_PORT_UNBOUND",
+        "reason": "The measured opening has no destination geometry.",
+        "events": []
+      },
+      "literalPublicWalk": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The route needs a supporting floor beneath the full body footprint.",
+        "events": [],
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 41.15,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 41.150024,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "The route needs a supporting floor beneath the full body footprint."
+        }
+      },
+      "admitted": false
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "seconds": 0.25
+      },
+      "result": {
+        "ok": false,
+        "code": "CATALOGUE_FORM_PORT_UNBOUND",
+        "reason": "The measured opening has no destination geometry.",
+        "events": []
+      },
+      "literalPublicWalk": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The route needs a supporting floor beneath the full body footprint.",
+        "events": [],
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 41.15,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 41.75,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "The route needs a supporting floor beneath the full body footprint."
+        }
+      },
+      "admitted": false
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": -0.01,
+          "y": 0
+        },
+        "seconds": 0.001
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 2,
+          "position": {
+            "x": 41.149975999999995,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.00002400000000335467,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 1
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 2,
+          "segments": [
+            {
+              "from": {
+                "x": 41.15,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 41.149975999999995,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 2,
+          "position": {
+            "x": 41.149975999999995,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.00002400000000335467,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 41.15,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 41.149975999999995,
+          "y": 40,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 41.149975999999995,
+            "y": 40,
+            "h": 3
+          },
+          "distanceM": 0.00002400000000335467,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": -0.00002400000000335467,
+            "y": 0
+          },
+          "distanceM": 0.00002400000000335467,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": -0.00002400000000335467,
+                "y": 0
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 41.149975999999995,
+                "y": 40
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 41.15,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 41.149975999999995,
+                "y": 40,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 41.15,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 41.149975999999995,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.899975999999995,
+              "y": 39.75,
+              "h": 3
+            },
+            "max": {
+              "x": 41.4,
+              "y": 40.25,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 0,
+          "y": -1
+        },
+        "seconds": 0.25
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.65,
+            "y": 39.4,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.6000000000000014,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 1,
+          "segments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 39.4,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 1,
+          "position": {
+            "x": 40.65,
+            "y": 39.4,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.6000000000000014,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.65,
+          "y": 39.4,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.65,
+            "y": 39.4,
+            "h": 3
+          },
+          "distanceM": 0.6000000000000014,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": 0,
+            "y": -0.6000000000000014
+          },
+          "distanceM": 0.6000000000000014,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": 0,
+                "y": -0.6000000000000014
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 40.65,
+                "y": 39.4
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 40,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 39.4,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "to": {
+            "x": 40.65,
+            "y": 39.4,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.4,
+              "y": 39.15,
+              "h": 3
+            },
+            "max": {
+              "x": 40.9,
+              "y": 40.25,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 1,
+        "position": {
+          "x": 40.65,
+          "y": 39.4,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 0,
+          "y": -1
+        },
+        "seconds": 0.25
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 2,
+          "position": {
+            "x": 40.65,
+            "y": 38.8,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.6000000000000014,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 1
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 2,
+          "segments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 39.4,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 38.8,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 2,
+          "position": {
+            "x": 40.65,
+            "y": 38.8,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.6000000000000014,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.65,
+          "y": 39.4,
+          "h": 3
+        },
+        "to": {
+          "x": 40.65,
+          "y": 38.8,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.65,
+            "y": 38.8,
+            "h": 3
+          },
+          "distanceM": 0.6000000000000014,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": 0,
+            "y": -0.6000000000000014
+          },
+          "distanceM": 0.6000000000000014,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": 0,
+                "y": -0.6000000000000014
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 40.65,
+                "y": 38.8
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 39.4,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 38.8,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.65,
+            "y": 39.4,
+            "h": 3
+          },
+          "to": {
+            "x": 40.65,
+            "y": 38.8,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.4,
+              "y": 38.55,
+              "h": 3
+            },
+            "max": {
+              "x": 40.9,
+              "y": 39.65,
+              "h": 4.75
+            }
+          },
+          "cells": 2,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 2,
+        "position": {
+          "x": 40.65,
+          "y": 38.8,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 0,
+          "y": -1
+        },
+        "seconds": 0.14583333333333098
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 3,
+          "position": {
+            "x": 40.65,
+            "y": 38.45,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.3499999999999943,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 2
+        },
+        "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+        "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+        "sourcePermissionEvaluated": false,
+        "sourceEntryBound": false,
+        "motion": {
+          "contextId": "catalogue-form-native-context:9d5e4b2f0e16e19bbf8ddd46d7ce538f47d52a5aca59cc7c81a395660aabf8b5",
+          "bindingId": "catalogue-form-native:e6dc44a858a1f29539428a59ce12a066339d467d90483d038405386ea952c2b3",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "actorRevision": 3,
+          "segments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 38.8,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 38.45,
+                "h": 3
+              }
+            }
+          ],
+          "guardWork": {
+            "pathChecks": 2,
+            "coverageWork": 542
+          }
+        }
+      },
+      "literalPublicWalk": {
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 3,
+          "position": {
+            "x": 40.65,
+            "y": 38.45,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 0.3499999999999943,
+          "contacts": []
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.65,
+          "y": 38.8,
+          "h": 3
+        },
+        "to": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.65,
+            "y": 38.45,
+            "h": 3
+          },
+          "distanceM": 0.3499999999999943,
+          "contacts": []
+        },
+        "publicSolver": {
+          "delta": {
+            "x": 0,
+            "y": -0.3499999999999943
+          },
+          "distanceM": 0.3499999999999943,
+          "contacts": [],
+          "segments": [
+            {
+              "from": {
+                "x": 0,
+                "y": 0
+              },
+              "to": {
+                "x": 0,
+                "y": -0.3499999999999943
+              }
+            }
+          ],
+          "blocked": false,
+          "shape": {
+            "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+            "points": [
+              {
+                "x": 40.65,
+                "y": 38.45
+              }
+            ],
+            "radiusM": 0.25,
+            "minH": 3,
+            "maxH": 4.75
+          },
+          "absoluteSegments": [
+            {
+              "from": {
+                "x": 40.65,
+                "y": 38.8,
+                "h": 3
+              },
+              "to": {
+                "x": 40.65,
+                "y": 38.45,
+                "h": 3
+              }
+            }
+          ]
+        }
+      },
+      "independent": [
+        {
+          "from": {
+            "x": 40.65,
+            "y": 38.8,
+            "h": 3
+          },
+          "to": {
+            "x": 40.65,
+            "y": 38.45,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "envelope": {
+            "min": {
+              "x": 40.4,
+              "y": 38.2,
+              "h": 3
+            },
+            "max": {
+              "x": 40.9,
+              "y": 39.05,
+              "h": 4.75
+            }
+          },
+          "cells": 1,
+          "covered": true,
+          "floorMatches": true,
+          "obstructionIds": [],
+          "clear": true,
+          "roundObstructionIds": [],
+          "roundClear": true
+        }
+      ],
+      "solverCandidateCommitted": true
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 3,
+        "position": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 0,
+          "y": -1e-7
+        },
+        "seconds": 0.25
+      },
+      "result": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The complete square footprint needs finite measured support.",
+        "events": []
+      },
+      "literalPublicWalk": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 3,
+          "position": {
+            "x": 40.65,
+            "y": 38.45,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "movement": {
+          "profile": "disc-slide-v1",
+          "distanceM": 5.99999978589949e-8,
+          "contacts": []
+        },
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 3
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "to": {
+          "x": 40.65,
+          "y": 38.449999940000005,
+          "h": 3
+        },
+        "result": {
+          "ok": true,
+          "position": {
+            "x": 40.65,
+            "y": 38.449999940000005,
+            "h": 3
+          },
+          "distanceM": 5.99999978589949e-8,
+          "contacts": []
+        }
+      },
+      "admitted": false
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 3,
+        "position": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 0,
+          "y": -0.01
+        },
+        "seconds": 0.25
+      },
+      "result": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The complete square footprint needs finite measured support.",
+        "events": []
+      },
+      "literalPublicWalk": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The route needs a supporting floor beneath the full body footprint.",
+        "events": [],
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 3,
+          "position": {
+            "x": 40.65,
+            "y": 38.45,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "to": {
+          "x": 40.65,
+          "y": 38.444,
+          "h": 3
+        },
+        "result": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "The route needs a supporting floor beneath the full body footprint."
+        }
+      },
+      "admitted": false
+    },
+    {
+      "actor": {
+        "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+        "revision": 3,
+        "position": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 0,
+          "y": -1
+        },
+        "seconds": 0.25
+      },
+      "result": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The complete square footprint needs finite measured support.",
+        "events": []
+      },
+      "literalPublicWalk": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The route needs a supporting floor beneath the full body footprint.",
+        "events": [],
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "rcfn.actor.c3ae0936836843f6752ce09d723172aa5d30bc41228ca9721c151a0a35e51bed",
+          "revision": 3,
+          "position": {
+            "x": 40.65,
+            "y": 38.45,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "speedMps": 2.4,
+          "traversal": null
+        }
+      },
+      "directPublicMove": {
+        "from": {
+          "x": 40.65,
+          "y": 38.45,
+          "h": 3
+        },
+        "to": {
+          "x": 40.65,
+          "y": 37.85,
+          "h": 3
+        },
+        "result": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "The route needs a supporting floor beneath the full body footprint."
+        }
+      },
+      "admitted": false
+    }
+  ],
+  "laneTraces": [
+    {
+      "actor": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": -1,
+          "y": 0
+        },
+        "seconds": 0.08333333333333452
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "measure.full-path",
+          "revision": 1,
+          "position": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        }
+      },
+      "exact": {
+        "from": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 40.15,
+            "y": 39.5,
+            "h": 3
+          },
+          "max": {
+            "x": 41.35,
+            "y": 40.5,
+            "h": 5.4
+          }
+        },
+        "cells": 1,
+        "covered": true,
+        "floorMatches": true,
+        "obstructionIds": [],
+        "clear": true,
+        "roundObstructionIds": [],
+        "roundClear": true
+      }
+    },
+    {
+      "actor": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": -1,
+          "y": 0
+        },
+        "seconds": 0.08333333333333452
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "measure.full-path",
+          "revision": 1,
+          "position": {
+            "x": 40.65,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        }
+      },
+      "exact": {
+        "from": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 40.15,
+            "y": 39.5,
+            "h": 3
+          },
+          "max": {
+            "x": 41.35,
+            "y": 40.5,
+            "h": 5.4
+          }
+        },
+        "cells": 1,
+        "covered": true,
+        "floorMatches": true,
+        "obstructionIds": [],
+        "clear": true,
+        "roundObstructionIds": [],
+        "roundClear": true
+      }
+    },
+    {
+      "actor": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "seconds": 0.08333333333333452
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "measure.full-path",
+          "revision": 1,
+          "position": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        }
+      },
+      "exact": {
+        "from": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 40.15,
+            "y": 39.5,
+            "h": 3
+          },
+          "max": {
+            "x": 41.35,
+            "y": 40.5,
+            "h": 5.4
+          }
+        },
+        "cells": 1,
+        "covered": true,
+        "floorMatches": true,
+        "obstructionIds": [],
+        "clear": true,
+        "roundObstructionIds": [],
+        "roundClear": true
+      }
+    },
+    {
+      "actor": {
+        "id": "measure.full-path",
+        "revision": 0,
+        "position": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "seconds": 0.08333333333333452
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "measure.full-path",
+          "revision": 1,
+          "position": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        }
+      },
+      "exact": {
+        "from": {
+          "x": 40.65,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 40.15,
+            "y": 39.5,
+            "h": 3
+          },
+          "max": {
+            "x": 41.35,
+            "y": 40.5,
+            "h": 5.4
+          }
+        },
+        "cells": 1,
+        "covered": true,
+        "floorMatches": true,
+        "obstructionIds": [],
+        "clear": true,
+        "roundObstructionIds": [],
+        "roundClear": true
+      }
+    },
+    {
+      "actor": {
+        "id": "measure.port-lane",
+        "revision": 0,
+        "position": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "seconds": 0.02083333333333215
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "measure.port-lane",
+          "revision": 1,
+          "position": {
+            "x": 40.9,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 0
+        }
+      },
+      "exact": {
+        "from": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.9,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 40.35,
+            "y": 39.5,
+            "h": 3
+          },
+          "max": {
+            "x": 41.4,
+            "y": 40.5,
+            "h": 5.4
+          }
+        },
+        "cells": 1,
+        "covered": true,
+        "floorMatches": true,
+        "obstructionIds": [],
+        "clear": true,
+        "roundObstructionIds": [],
+        "roundClear": true
+      }
+    },
+    {
+      "actor": {
+        "id": "measure.port-lane",
+        "revision": 1,
+        "position": {
+          "x": 40.9,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "options": {
+        "direction": {
+          "x": -1,
+          "y": 0
+        },
+        "seconds": 0.02083333333333215
+      },
+      "result": {
+        "ok": true,
+        "state": {
+          "kind": "nautilus-standard-interactions",
+          "version": 1,
+          "profile": "bounded-kinematic-v1",
+          "worldId": "rcfn.world.102a19f3cf84ca214a03d6022e0536ecc76163fd1e89ff0cb7782a5916478bf6",
+          "revision": 0,
+          "doors": [],
+          "stairs": []
+        },
+        "actor": {
+          "id": "measure.port-lane",
+          "revision": 2,
+          "position": {
+            "x": 40.85,
+            "y": 40,
+            "h": 3
+          },
+          "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "speedMps": 2.4,
+          "traversal": null
+        },
+        "events": [],
+        "expected": {
+          "worldRevision": 0,
+          "actorRevision": 1
+        }
+      },
+      "exact": {
+        "from": {
+          "x": 40.9,
+          "y": 40,
+          "h": 3
+        },
+        "to": {
+          "x": 40.85,
+          "y": 40,
+          "h": 3
+        },
+        "floorId": "rcfn.floor.2984fc99c16c5d321b483648f865f149621611f9d230077e5cd1db27b460cc98",
+        "radiusM": 0.5,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 40.35,
+            "y": 39.5,
+            "h": 3
+          },
+          "max": {
+            "x": 41.4,
+            "y": 40.5,
+            "h": 5.4
+          }
+        },
+        "cells": 1,
+        "covered": true,
+        "floorMatches": true,
+        "obstructionIds": [],
+        "clear": true,
+        "roundObstructionIds": [],
+        "roundClear": true
+      }
+    }
+  ],
+  "totals": {
+    "ordinaryPaths": 6,
+    "stationaryViews": 2,
+    "checkedFullLanePaths": 6,
+    "unboundFullLanePaths": 0,
+    "ownSideLanes": 1,
+    "ownSideLaneDirections": 2,
+    "bodyInputs": 11,
+    "refusedBodyInputs": 6,
+    "solverSegments": 12,
+    "bentInputs": 1,
+    "laneInputs": 6,
+    "completeRestores": 1,
+    "sourceEvents": 0
+  },
+  "sourcePermissionEvaluated": false,
+  "sourceEntryBound": false,
+  "storyExecuted": false
+}

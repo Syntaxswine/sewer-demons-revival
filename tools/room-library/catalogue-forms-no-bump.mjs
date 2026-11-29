@@ -1,0 +1,16 @@
+// Actual recorded named-anchor prefix. Never edits a pose or invents a revision.
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import * as api from 'sewer-demons-revival/room-library/catalogue/forms/nautilus';
+import {createInteractionQueries,walkActor} from '@nautilus-engine/core/interactions';
+export function runCatalogueNoBumpRegression(input){
+ const d=api.compileRoomCatalogueFormNative(input.request),probe=api.createRoomCatalogueFormNativeProbe(d,d.contextId),raw=createInteractionQueries(d.world,{movementProfile:'disc-slide-v1'}),prefix=[];assert.equal(d.contextId,input.contextId);assert.equal(d.bindingId,input.bindingId);
+ let actor=probe.actorAt(input.anchorId);
+ for(const command of input.prefix){const result=probe.walk(actor,command.options);assert.equal(result.ok,true);assert.deepEqual(result.actor,command.actorAfter);assert.ok(result.motion);assert.deepEqual(result.motion.segments.at(-1).to,result.actor.position);prefix.push({actor,options:command.options,result});actor=result.actor;}
+ assert.deepEqual(actor,input.before);
+ const checkpoint=api.encodeRoomCatalogueFormNativeCheckpoint(api.createRoomCatalogueFormNativeCheckpoint(d,actor)),attempts=[];
+ for(let i=0;i<3;i++){let direct;const literal=walkActor(d.interactions,actor,input.command,{...raw,move:v=>(direct=raw.move(v))}),result=probe.walk(actor,input.command);assert.equal(result.ok,true);assert.deepEqual(result.actor,actor);assert.deepEqual(result.actor,literal.actor);assert.equal(result.actor.revision,actor.revision);assert.deepEqual(result.movement,literal.movement);assert.ok(result.movement.distanceM>0);assert.notDeepEqual(direct.position,actor.position);assert.equal(result.motion,undefined);assert.deepEqual(result.events,[]);assert.equal(api.encodeRoomCatalogueFormNativeCheckpoint(api.createRoomCatalogueFormNativeCheckpoint(d,result.actor)),checkpoint);attempts.push({result,literal,directPublicMove:direct,scope:'Solver candidate is diagnostic only; public SDK did not commit it.'});}
+ const restored=api.decodeRoomCatalogueFormNativeCheckpoint(checkpoint,d.contextId);assert.deepEqual(restored.actor,actor);
+ const controlActor=probe.actorAt(input.anchorId),controlCommand={direction:{x:1,y:0},seconds:.1},control=probe.walk(controlActor,controlCommand),literalControl=walkActor(d.interactions,controlActor,controlCommand,raw);assert.equal(control.ok,true);assert.deepEqual(control.actor,literalControl.actor);assert.deepEqual(control.movement,literalControl.movement);assert.notDeepEqual(control.actor.position,controlActor.position);assert.ok(control.motion);assert.deepEqual(control.motion.segments[0].from,controlActor.position);assert.deepEqual(control.motion.segments.at(-1).to,control.actor.position);
+ return{profile:'catalogue-forms-native-sdk-no-bump-regression-v1',request:input.request,contextId:d.contextId,bindingId:d.bindingId,anchorId:input.anchorId,prefix,command:input.command,attempts,checkpoint:{bytes:Buffer.byteLength(checkpoint),sha256:createHash('sha256').update(checkpoint).digest('hex'),retained:false,regeneratedAndDecoded:true},control:{actor:controlActor,command:controlCommand,result:control,literalPublicSdk:literalControl},sourcePermissionEvaluated:false,sourceEntryBound:false,sourceEvents:0};
+}

@@ -7,8 +7,10 @@ export const CATALOGUE_FORMS_NATIVE_EXAMPLE:'frontage.open-lost-found-counter';
 export const CATALOGUE_FORMS_NATIVE_MOVEMENT:Readonly<{id:'catalogue-form-native-disc-square-v1';sdkProfile:'disc-slide-v1';support:'exact-square-union-v1';clearance:'exact-disc-box-segments-v1';contacts:'public-disc-segments-v1';unmatchedPorts:'whole-step-refusal-v1';maxInputSeconds:.25;maxSolverSegments:8}>;
 export const CATALOGUE_FORMS_NATIVE_LIMITS:Readonly<{bytes:8000000;nodes:250000;depth:28;nativeIdLength:96;pathChecks:4096;coverageWork:5000000}>;
 /** Availability/coverage metadata is separate from definition identities. */
-export const CATALOGUE_FORMS_NATIVE_AVAILABILITY:readonly Readonly<{archetypeId:string;enabled:boolean;code:'FIRST_INSTALLED_EXAMPLE'|'NATIVE_EVIDENCE_PENDING'}>[];
+export const CATALOGUE_FORMS_NATIVE_AVAILABILITY:readonly Readonly<{archetypeId:string;enabled:boolean;code:'FIRST_INSTALLED_EXAMPLE'|'NATIVE_EVIDENCE_PENDING'|'INSTALLED_FORM_EVIDENCE'}>[];
 export const CATALOGUE_FORMS_NATIVE_STAGE:Readonly<{stage:'first-installed-lost-found-frontage';archetypeId:typeof CATALOGUE_FORMS_NATIVE_EXAMPLE;exampleQuarterTurn:1;nativeMatrixComplete:false;otherForms:'pending-first-review'}>;
+/** Current installed evidence, separate from historical FIRST and all identities. */
+export const CATALOGUE_FORMS_NATIVE_COVERAGE:Readonly<{profile:'catalogue-forms-native-current-full-v1';forms:14;properTransforms:56;ordinaryPathsPerTurn:202;checkedFullLanePathsPerTurn:196;unboundFullLanePathsPerTurn:6;ownSideLanesPerTurn:22;retainedDefinitions:14;retainedCheckpoints:14;regeneratedDefinitions:42;regeneratedCheckpoints:42;sourcePermissionEvaluated:false;sourceEntryBound:false;storyExecuted:false;campaignPlacementProved:false;renderedGeometryProved:false}>;
 export interface RoomCatalogueFormNativeIdentity {
  readonly schemaVersion:1;readonly profile:'measured-catalogue-forms-native-identity-v1';readonly catalogueFormsNativeId:string;
  readonly selectionId:string;readonly inputId:string;readonly libraryId:string;readonly catalogueContext:CatalogueContext;readonly catalogueDescriptor:MeasuredRoomCatalogueDescriptor;readonly sourceIndexId:string;readonly sourceLedgerDigest:string;readonly artistCommit:string;
@@ -45,7 +47,9 @@ export interface RoomCatalogueFormNativeProbe {
  /** Actual selected standing/story anchors; no source action executes. */
  actorAt(anchorId:string):NativeRoomActor;
  stand(actor:unknown):Readonly<{ok:true;actor:NativeRoomActor}>|NativeRoomRefusal;
- /** Stateless candidate. Caller owns acceptance. Semantic port refusal never becomes a slide fallback. */
+ /** Stateless candidate. Caller owns acceptance. Semantic port refusal never becomes a slide fallback.
+  * Optional motion exists only for displacement committed by the public SDK and ends at its exact actor.
+  * Literal SDK movement diagnostics may report tiny candidate travel without an actor/revision change. */
  walk(actor:unknown,options:{readonly direction:{readonly x:number;readonly y:number};readonly seconds:number}):RoomCatalogueFormNativeWalk|NativeRoomRefusal;
 }
 export interface RoomCatalogueFormNativeCheckpoint {readonly schemaVersion:1;readonly profile:typeof CATALOGUE_FORMS_NATIVE_CHECKPOINT_PROFILE;readonly checkpointId:string;readonly contextId:string;readonly bindingId:string;readonly definition:RoomCatalogueFormNativeDefinition;readonly actor:NativeRoomActor;readonly sourcePermissionEvaluated:false;readonly sourceEntryBound:false;readonly storyExecuted:false}
