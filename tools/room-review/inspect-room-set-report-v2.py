@@ -5,7 +5,7 @@ from html.parser import HTMLParser
 from collections import Counter
 import json,re,math,xml.etree.ElementTree as ET
 root=Path(__file__).resolve().parents[2]
-pack=root/'docs/ui/room-review/six-form-comparison-v2'
+pack=root/'docs/ui/room-review/six-form-comparison-v2-r2'
 old=root/'docs/ui/room-review/six-form-comparison'
 expected=sorted(['.gitattributes','NOTICE.txt','geometry.json','index.html','layout.json','local-evidence.json','provenance.json','source-ledger.json']+[f'plans/form-{i:02d}.svg' for i in range(1,7)])
 assert sorted(p.relative_to(pack).as_posix() for p in pack.rglob('*') if p.is_file())==expected
@@ -50,6 +50,19 @@ assert layouts['presentation']['plottedFontPx']==14 and layouts['presentation'][
 NS='{http://www.w3.org/2000/svg}'
 counts=Counter()
 def overlap(a,b):return a['x']<b['x']+b['width'] and a['x']+a['width']>b['x'] and a['y']<b['y']+b['height'] and a['y']+a['height']>b['y']
+def point_segment_distance(p,a,b):
+ dx=b['x']-a['x'];dy=b['y']-a['y'];den=dx*dx+dy*dy
+ t=max(0,min(1,((p['x']-a['x'])*dx+(p['y']-a['y'])*dy)/den)) if den else 0
+ return math.hypot(p['x']-a['x']-t*dx,p['y']-a['y']-t*dy)
+def segment_distance(a,b,c,d):
+ turn=lambda p,q,r:(q['x']-p['x'])*(r['y']-p['y'])-(q['y']-p['y'])*(r['x']-p['x'])
+ if turn(a,b,c)*turn(a,b,d)<0 and turn(c,d,a)*turn(c,d,b)<0:return 0
+ return min(point_segment_distance(a,c,d),point_segment_distance(b,c,d),point_segment_distance(c,a,b),point_segment_distance(d,a,b))
+def trim(a,b,length):
+ distance=math.hypot(b['x']-a['x'],b['y']-a['y'])
+ return b if distance<=length else {'x':a['x']+(b['x']-a['x'])*length/distance,'y':a['y']+(b['y']-a['y'])*length/distance}
+leader_marker_checks=leader_pair_checks=0
+
 for i,layout in enumerate(layouts['forms']):
  svg=ET.parse(pack/f'plans/form-{i+1:02d}.svg').getroot();before=ET.parse(old/f'plans/form-{i+1:02d}.svg').getroot()
  assert svg.attrib['width']=='1000' and svg.attrib['height']=='580' and svg.attrib['viewBox']=='0 0 1000 580'
@@ -78,6 +91,24 @@ for i,layout in enumerate(layouts['forms']):
   for other in callouts:
    if other is not c:assert not overlap(c['box'],other['box'])
    m=other['marker'];assert not overlap(c['box'],{'x':m['x']-4,'y':m['y']-4,'width':8,'height':8})
+ drawn={e.attrib['data-callout-key']:[{'x':float(q.split(',')[0]),'y':float(q.split(',')[1])} for q in e.attrib['points'].split()] for e in svg.iter(NS+'polyline') if e.attrib.get('class')=='qp-leader'}
+ assert set(drawn)=={c['key'] for c in callouts}
+ for c in callouts:
+  assert drawn[c['key']]==c['leader']
+  assert 0<c['routingExpandedNodes']<=65536
+  for other in callouts:
+   if c['marker']==other['marker']:continue
+   for a,b in zip(drawn[c['key']],drawn[c['key']][1:]):
+    assert point_segment_distance(other['marker'],a,b)>=6-1e-7
+    leader_marker_checks+=1
+ for j,c in enumerate(callouts):
+  for other in callouts[j+1:]:
+   for u,(a,b) in enumerate(zip(drawn[c['key']],drawn[c['key']][1:])):
+    for v,(p,q) in enumerate(zip(drawn[other['key']],drawn[other['key']][1:])):
+     aa=a;pp=p
+     if u==v==0 and c['marker']==other['marker']:aa=trim(a,b,6);pp=trim(p,q,6)
+     assert segment_distance(aa,b,pp,q)>=3-1e-7
+     leader_pair_checks+=1
  counts['callouts']+=len(callouts)
 assert counts=={'qp-support':43,'qp-blocker':242,'qp-reserved':7,'qp-bounds':6,'callouts':42}
-print(json.dumps({'scope':'headless XML/HTML/JSON and declared CSS/layout bounds; no actual-browser/glyph/native claim','files':14,'forms':6,'focusableRegions':6,'legendEntries':len(page.keys),'localLinks':len(page.links),'tables':page.tables,'minimumPlottedFontCssPxAtFixedScale':14,**counts},sort_keys=True))
+print(json.dumps({'scope':'headless XML/HTML/JSON and declared CSS/layout bounds; no actual-browser/glyph/native claim','files':14,'forms':6,'focusableRegions':6,'legendEntries':len(page.keys),'localLinks':len(page.links),'tables':page.tables,'minimumPlottedFontCssPxAtFixedScale':14,'leaderMarkerChecks':leader_marker_checks,'leaderPairChecks':leader_pair_checks,**counts},sort_keys=True))

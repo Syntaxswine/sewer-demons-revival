@@ -4,7 +4,7 @@ import {readFileSync,writeFileSync,mkdirSync,lstatSync,readdirSync} from 'node:f
 import {resolve,join,relative,sep,isAbsolute} from 'node:path';
 import {createHash} from 'node:crypto';
 import {REPORT_PATHS,verifyPreservedRoomReview} from './room-set-report-files.mjs';
-export const REPORT_V2_FOLDER='docs/ui/room-review/six-form-comparison-v2';
+export const REPORT_V2_FOLDER='docs/ui/room-review/six-form-comparison-v2-r2';
 export const REPORT_V2_PATHS=Object.freeze([...REPORT_PATHS,'layout.json'].sort());
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const exists=path=>{try{return lstatSync(path);}catch(error){if(error.code==='ENOENT')return null;throw error;}};
@@ -38,4 +38,15 @@ export function writeRoomSetReportV2(pack,{root,check=false}){
  }
  if(!check){mkdirSync(join(out,'plans'),{recursive:true});for(const f of pack.files){const path=join(out,f.path);if(!exists(path))writeFileSync(path,f.text,{encoding:'utf8',flag:'wx'});}}
  return {folder:REPORT_V2_FOLDER,files:pack.files.map(({text,...f})=>f)};
+}
+
+/** Historical a30 output remains a separate immutable resource closure. */
+export function verifyArchivedRoomSetReportV2(root){
+ const folder=join(resolve(root),'docs/ui/room-review/six-form-comparison-v2');
+ const bytes=readFileSync(join(folder,'provenance.json'));
+ assert.equal(sha(bytes),'64577b69e0275f2b45b81adf930efd297946ab9fb4e867b551173c0541089109','Archived v2 provenance drift.');
+ const c=JSON.parse(bytes).portableClosure;assert.equal(c.fileCount,14);
+ assert.deepEqual([...c.outputs.map(f=>f.path),c.self].sort(),REPORT_V2_PATHS);
+ for(const f of c.outputs){const b=readFileSync(join(folder,f.path));assert.equal(b.length,f.bytes);assert.equal(sha(b),f.sha256,f.path);}
+ return Object.freeze({files:14,provenanceSHA256:sha(bytes)});
 }

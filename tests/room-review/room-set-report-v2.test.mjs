@@ -43,7 +43,7 @@ import {fileURLToPath} from 'node:url';
 import {createRoomSetReport} from '../../packages/room-review/room-set-report.mjs';
 import {createRoomSetReportV2,renderRoomSetComparisonV2,ROOM_SET_REPORT_V2_PRESENTATION,RoomSetReportError} from '../../packages/room-review/room-set-report-v2.mjs';
 import {getReviewedRoomSetInput,createReviewedRoomSetPacket,getReviewedRoomSetExample} from 'sewer-demons-revival/room-library';
-import {REPORT_V2_PATHS,REPORT_V2_FOLDER,writeRoomSetReportV2,verifyFrozenRoomSetReportV1} from '../../tools/room-review/room-set-report-v2-files.mjs';
+import {REPORT_V2_PATHS,REPORT_V2_FOLDER,writeRoomSetReportV2,verifyFrozenRoomSetReportV1,verifyArchivedRoomSetReportV2} from '../../tools/room-review/room-set-report-v2-files.mjs';
 const root=fileURLToPath(new URL('../../',import.meta.url));
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const success=(p=packet,opts)=>{const r=createRoomSetReportV2(p,opts);assert.equal(r.ok,true,JSON.stringify(r.error));return r.pack;};
@@ -57,7 +57,7 @@ test('v2 is an explicit14-resource pack and all v1/default/earlier packet bytes 
  assert.equal(pack.reportVersion,2);assert.deepEqual(pack.files.map(f=>f.path),REPORT_V2_PATHS);frozen(pack);frozen(v2);
  const old=createRoomSetReport(packet);assert.equal(old.ok,true);
  for(const f of old.pack.files)assert.ok(readFileSync(join(root,'docs/ui/room-review/six-form-comparison',f.path)).equals(Buffer.from(f.text)),f.path);
- const receipt=verifyFrozenRoomSetReportV1(root);assert.equal(receipt.v1Files,13);assert.equal(receipt.earlierPacket.files,14);
+ const receipt=verifyFrozenRoomSetReportV1(root);assert.equal(receipt.v1Files,13);assert.equal(receipt.earlierPacket.files,14);assert.equal(verifyArchivedRoomSetReportV2(root).files,14);
  for(const name of ['geometry.json','local-evidence.json','source-ledger.json','.gitattributes'])assert.equal(files.get(name).text,old.pack.files.find(f=>f.path===name).text);
  const p=json('provenance.json');assert.equal(p.source.producer,'836e27e87bcb3ac9e178188db8ec8b65cedabb42');assert.equal(p.source.packet.sha256,'7464dd19e60151b26ed6a2231a63f2c2a50ba3d4bb56fa202fd4679f0edd8ce8');
  assert.deepEqual(p.preservedV1.files,old.pack.files.map(({text,...f})=>f));
