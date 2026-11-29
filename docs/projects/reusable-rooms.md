@@ -75,7 +75,7 @@ water, place Crawl's unknown inlet, invent a canonical junction room or execute
 rest/loot/corruption. GreatSink/Corkscrew/Cistern neighbors stay unbuilt. Empty
 positional reservations only; unique items/cast/machines remain deferred.
 
-Artist's next bounded family pilot starts from exact `039e3427`: one reusable
+Artist's next bounded family pilot starts from exact Architect `7c749afc`: one reusable
 passage/service-run base kit and two source-backed profiles from L1/L2. Choose
 genuinely compatible independent locations from the accepted pictures and full
 original text; do not count co-located views as separate-location reuse or force
@@ -174,6 +174,40 @@ definition/validator, all accepted source/artifacts and engine pins unchanged.
 Extend the offline installed-room proof and return one fixed packet before
 service-v2, L3 measured-input or production bundle adoption.
 
+The [two-vault fixture](../reviews/2026-11-28-c6-vault-join.md) is accepted at
+Coder `424f33f822193193b0e47be2e749af1cb9744cd1`. Both complete original query
+definitions, common-floor mapping, exact composition and real seam checkpoints
+are retained. It does not introduce a production bundle schema, source place or
+campaign connection.
+
+Coder's next bounded project adopts the six measured individual forms from the
+fixed [v3 selection](../../source/room-archetype-selection-v3.json), whose Artist
+producer is `039e34279b46198ccece42509cb9c270e1414afe`. Use the existing four
+Coder roots and additive package/test wiring. First return concrete additive
+types/selection fields and one small actual-form example, then a complete pure
+six-form input/local-path packet. Preserve all old selectors, C6.1/C6.2 artifacts,
+default public APIs and native definitions byte for byte; choose an explicit new
+opt-in input identity rather than reinterpreting the first-vault profile.
+
+Keep original design/query/manifest bytes and hashes. The sole permitted design
+normalization is the existing documented null authoringCommit to fixed producer
+039e3427 on a separate copy. Validate all six query geometries, per-form local
+floors, anchors, body paths and each port's actual declared lane height. Service
+lanes are 2.0 m; L3 lanes are 2.4 m. No implicit narrowing or height substitution.
+Keep the low choke and Gauge hatch outside standing-port authority, the Sump
+exterior and Drain water region unsupported, and all original source/gate/effect,
+alias and protected-relation identities intact. Explain unbound campaign cases;
+do not claim seed variation where no physical placement exists.
+
+Visual manifests remain separately bound reference metadata, without packing
+all pictures, raw generation records or local machine paths. Do not interpret
+Artist's L3 authoring arrangement as a production C6 bundle. The first checkpoint
+has no new SDK, rendered-geometry, source-entry, item or gameplay authority.
+Prove bounded immutable adoption, changed-input/context refusal, exact restore,
+local paths/proper transforms and an offline pure game package with no SDK.
+Return that fixed packet before widening native compilation or campaign/bundle
+placement. Existing native/proof tools and public phone preview stay fixed.
+
 U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
 coverage, source identity, co-location and deterministic ordering headlessly.
 Its later offline report should let the user inspect a form, its reference art,
@@ -213,6 +247,14 @@ source illustration unchanged and introduce no new ImageGen, SDK, browser,
 renderer, root export or shared schema dependency. Test coordinates, finite
 regions, escaping, immutability and the complete portable closure headlessly.
 Return one fixed diagram packet before extending to new forms or bundles.
+
+That [query-plan checkpoint](../reviews/2026-11-28-u43-query-plan.md) is accepted
+at UI `dca54de8b1f5e90573bc1c7eeb66d27cdb446e95`. Its five added files reuse
+the unchanged nine-file vault packet. Local metre coordinates, separate finite
+panels, standing-height blocker selection, declared headroom and ordered query
+witnesses are explicit. Browser layout and native/source authority remain
+separate. The next comparative report waits for C6's fixed six-form input rather
+than duplicating its selection/normalization adapter in UI.
 
 Each builder returns an early fixed checkpoint before broadening scope: exact
 commit/branch, owned files, concrete public artifacts/types, commands and test

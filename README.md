@@ -55,13 +55,19 @@ accepted at separate boundaries. The assembler's current route proof uses
 labelled rectangles. The [real vault's local query paths](docs/reviews/2026-11-28-c6-reviewed-vault.md)
 and [installed SDK movement](docs/reviews/2026-11-28-c6-native-early.md)
 are checked. The [local lane/contact follow-up](docs/reviews/2026-11-28-c6-native-contacts.md)
-also passes; joined geometry fixtures and protected campaign placement follow.
+also passes. The [two-vault joining fixture](docs/reviews/2026-11-28-c6-vault-join.md)
+now proves a common-floor seam and exact complete restore through the installed
+SDK. Its two copies are geometry test instances; protected campaign placement
+and source travel remain separate.
 The [development assembly reports](docs/reviews/2026-11-28-u4-room-review.md)
 show source accounting, unbound cases and seed comparisons independently of the
 player overmap.
 The [compact vault review](docs/ui/room-review/first-vault/index.html) is a portable
 headless-checked page with the original illustration, measured supports/ports,
 local paths and separate complete ledgers. Browser layout review remains open.
+Its [labelled local query plan](docs/ui/room-review/query-plan/index.html)
+shows the five finite panels, body-height blocker slice, ports and empty
+reservations while keeping full headroom and source authority separate.
 The [protected L3 layout](docs/reviews/2026-11-28-a5-l3-proposal.md) now has
 [three measured empty profiles](docs/reviews/2026-11-28-a5-l3-measured.md),
 preserving the choke, side-room system, vault near/far doors and terminal drain.
