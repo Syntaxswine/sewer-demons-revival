@@ -157,10 +157,13 @@ restores while keeping older providers/artifacts fixed. Strict numeric-frame
 refusals remain explicit; joining, newer input and source entry stay separate.
 The [first pure template-binding packet](docs/reviews/2026-11-29-c616-template-bindings-first.md)
 now distinguishes Cooling/Tallow source contexts over the shared v13 shell and
-preserves pinned saves under hostile input. The next
-[full binding catalogue](docs/contracts/room-binding-catalogue-v1.md) covers all
-seventeen v13 bindings while preserving this first packet. Native inputs and
-story execution remain separate.
+preserves pinned saves under hostile input. The accepted
+[full binding catalogue](docs/reviews/2026-11-29-c617-binding-catalogue.md) now
+covers all seventeen v13 source roots over sixteen shared template reports,
+with exact bounded restores and no duplicate query text. Wider internal paths,
+native inputs and story execution retain their separate scope. The next
+[two-binding native pilot](docs/contracts/shared-binding-native-pilot-v1.md)
+checks independent Cooling/Tallow contexts over their shared template.
 The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
 joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed
