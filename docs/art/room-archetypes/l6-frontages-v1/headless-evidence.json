@@ -1,0 +1,177 @@
+{
+  "result": "pass",
+  "frozenEarlierPaths": 298,
+  "canonicalEntries": 187,
+  "dispositions": 245,
+  "measuredIndependentLocations": 1,
+  "proposedIndependentLocations": 2,
+  "profiles": [
+    {
+      "profileId": "quiet-booth-frontage-v1",
+      "source": {
+        "triangles": 8772,
+        "meshes": 731,
+        "bounds": {
+          "min": {
+            "x": -1.8,
+            "y": -1.4,
+            "h": -0.18
+          },
+          "max": {
+            "x": 1.8,
+            "y": 0.12,
+            "h": 3.12
+          }
+        }
+      },
+      "production": {
+        "triangles": 3012,
+        "meshes": 251,
+        "bounds": {
+          "min": {
+            "x": -1.8,
+            "y": -1.4,
+            "h": -0.18
+          },
+          "max": {
+            "x": 1.8,
+            "y": 0.12,
+            "h": 3.12
+          }
+        }
+      },
+      "productionFraction": 0.3433652530779754,
+      "retainedAcrossSourceIndices": [
+        0,
+        3,
+        6,
+        9,
+        12,
+        15,
+        18,
+        21,
+        24,
+        27,
+        30,
+        33,
+        36
+      ],
+      "method": "Real curved canopy/hem36->12 retained across samples; four genuine depth curve spans retained. Flat step/frame/closed boards unchanged, without quota subdivision.",
+      "dimensionsAreNewAuthoredInterpretation": true,
+      "localRoutes": [
+        {
+          "fromAnchorId": "story.centre",
+          "fromPoint": [
+            0.0,
+            -0.65,
+            0.0
+          ],
+          "toCentre": [
+            0.0,
+            -0.65,
+            0.0
+          ],
+          "bothDirections": true,
+          "ordinaryBodyHeightM": 1.75,
+          "laneWidthM": 1.0,
+          "laneHeightM": 2.4
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "fromPoint": [
+            0.0,
+            -0.65,
+            0.0
+          ],
+          "toCentre": [
+            0.0,
+            -0.65,
+            0.0
+          ],
+          "bothDirections": true,
+          "ordinaryBodyHeightM": 1.75,
+          "laneWidthM": 1.0,
+          "laneHeightM": 2.4
+        },
+        {
+          "fromAnchorId": "approach.midway",
+          "fromPoint": [
+            0.0,
+            -0.85,
+            0.0
+          ],
+          "toCentre": [
+            0.0,
+            -0.65,
+            0.0
+          ],
+          "bothDirections": true,
+          "ordinaryBodyHeightM": 1.75,
+          "laneWidthM": 1.0,
+          "laneHeightM": 2.4
+        }
+      ],
+      "properQuarterTurns": 4,
+      "portAndApproachTransformsChecked": true,
+      "lowestAuthoredHemM": 2.47,
+      "sourceElements": 251,
+      "supports": 3,
+      "blockers": 247,
+      "sourceExitAssociations": 1
+    }
+  ],
+  "negativeCases": [
+    {
+      "case": "declared-height-above-body",
+      "result": "refused"
+    },
+    {
+      "case": "closed-shutter-no-interior",
+      "result": "refused"
+    },
+    {
+      "case": "front-exterior-support",
+      "result": "refused"
+    },
+    {
+      "case": "open-side-exterior-support",
+      "result": "refused"
+    },
+    {
+      "case": "canopy-beam-refuses2.8m",
+      "result": "refused"
+    },
+    {
+      "case": "mirror",
+      "result": "refused"
+    },
+    {
+      "case": "scale",
+      "result": "refused"
+    },
+    {
+      "case": "real-source-content-mutation",
+      "result": "refused"
+    }
+  ],
+  "componentInstancing": {
+    "moduleTypes": 5,
+    "rigidModuleInstances": 15,
+    "primitiveSignatures": 64,
+    "accessorSignatures": 256,
+    "expandedMeshNodes": 251,
+    "storedPrimitiveTriangles": 768,
+    "expandedTriangles": 3012,
+    "sharedBufferBytes": 81408,
+    "unsharedRawGeometryBytes": 321072,
+    "sharedBufferSha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4",
+    "withinFirstProfileOnly": true,
+    "scope": "Raw geometry only; excludes scene/JSON/material/review/editable-source overhead and any phone performance claim"
+  },
+  "sourceCatalogueLfCrlfEquivalent": true,
+  "twoLocationReuseProved": false,
+  "wholeFormReuseProved": false,
+  "nativeProviderProved": false,
+  "campaignBindingProved": false,
+  "retainedHelpers": []
+}

@@ -1,0 +1,297 @@
+{
+  "result": "pass",
+  "scope": "detached test-only public individual data/query check",
+  "rawDesign": {
+    "path": "assets/room-archetypes/catalogue-v5.json",
+    "sha256": "14af01e106be350f2533574ba12bb5b9c59b99eeae4e000cc653b7e7a7f05fbf",
+    "designDigest": "792ac9a30dbac4427d314f50429d0a98cfe9f837fedb06d729a5979f90bef13c"
+  },
+  "normalization": {
+    "path": "/evidence",
+    "from": {
+      "kind": "authored-candidate",
+      "label": "One measured Quiet frontage; independent LostAndFound remains source/art proposal only. Prior8 forms fixed",
+      "authoringCommit": null
+    },
+    "to": {
+      "kind": "test-only",
+      "label": "Detached first-frontage data/query check; fixed producer normalization is separate",
+      "authoringCommit": null
+    }
+  },
+  "testOnlyLibraryId": "room-library:d72df66eee4dd0f5a49dd543ccf8cfe99694f5ed16053c0d37816af82ba1229e",
+  "canonicalEntries": 187,
+  "passageDispositions": 245,
+  "localPathEvidence": {
+    "schemaVersion": 1,
+    "profile": "room-local-path-evidence-v1",
+    "scope": "conservative-query-only",
+    "frame": "archetype-local-x-y-horizontal-h-up-metres",
+    "libraryId": "room-library:d72df66eee4dd0f5a49dd543ccf8cfe99694f5ed16053c0d37816af82ba1229e",
+    "archetypeId": "frontage.closed-quiet-awning",
+    "geometryRef": {
+      "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+      "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+    },
+    "bodyProfileId": "human-standing-175-v1",
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0,
+          "y": -0.65,
+          "h": 0
+        },
+        "supportId": "support.step.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "standing.centre",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": -0.65,
+          "h": 0
+        },
+        "supportId": "support.step.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "approach.midway",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": -0.85,
+          "h": 0
+        },
+        "supportId": "support.step.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "landmark.closed-shutters",
+        "role": "landmark",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "h": 1.5
+        },
+        "supportId": null,
+        "bodyReady": false
+      },
+      {
+        "anchorId": "landmark.unlit-lamp",
+        "role": "landmark",
+        "position": {
+          "x": 0.9,
+          "y": -0.08,
+          "h": 2.2
+        },
+        "supportId": null,
+        "bodyReady": false
+      },
+      {
+        "anchorId": "landmark.old-price-list",
+        "role": "landmark",
+        "position": {
+          "x": 1.25,
+          "y": -0.015,
+          "h": 1.5
+        },
+        "supportId": null,
+        "bodyReady": false
+      },
+      {
+        "anchorId": "item-reserved.deferred-detail",
+        "role": "item-reserved",
+        "position": {
+          "x": -1.25,
+          "y": -0.375,
+          "h": 0
+        },
+        "supportId": "support.step.left",
+        "bodyReady": true
+      }
+    ],
+    "paths": [
+      {
+        "fromAnchorId": "approach.midway",
+        "toAnchorId": "standing.centre",
+        "status": "checked",
+        "localFloorId": "floor.quiet-booth-step",
+        "points": [
+          {
+            "x": 0,
+            "y": -0.85,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.midway",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.quiet-booth-step",
+        "points": [
+          {
+            "x": 0,
+            "y": -0.85,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.centre",
+        "toAnchorId": "approach.midway",
+        "status": "checked",
+        "localFloorId": "floor.quiet-booth-step",
+        "points": [
+          {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": -0.85,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.centre",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.quiet-booth-step",
+        "points": [
+          {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "approach.midway",
+        "status": "checked",
+        "localFloorId": "floor.quiet-booth-step",
+        "points": [
+          {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": -0.85,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "standing.centre",
+        "status": "checked",
+        "localFloorId": "floor.quiet-booth-step",
+        "points": [
+          {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      }
+    ],
+    "ports": [
+      {
+        "portId": "port.midway",
+        "kind": "walk",
+        "position": {
+          "x": 0,
+          "y": -1.4,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.4,
+        "supportId": "support.step.centre",
+        "approachAnchorId": "approach.midway",
+        "ownSideLaneReady": true,
+        "isolatedPlaneBodyReady": false,
+        "sourceEntryBound": false,
+        "sourceExitIds": [
+          "TheQuietBooth:exit:0"
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "work": {
+      "pathChecks": 10,
+      "pathCheckLimit": 8192
+    },
+    "guarantees": {
+      "localQueryPathsOnly": true,
+      "campaignPlacementProved": false,
+      "sourceEntryBound": false,
+      "nativeProviderProved": false,
+      "renderedGeometryProved": false
+    },
+    "evidenceId": "room-local-paths:79f8f0b6d0e8b027f446091f9eaa2c1e95599135e09006654e0761b876c4dc25"
+  },
+  "negativeCases": [
+    {
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT"
+    },
+    {
+      "case": "false-height",
+      "code": "SUPPORT_HEIGHT"
+    },
+    {
+      "case": "flat-blocker",
+      "code": "INVALID_BOUNDS"
+    },
+    {
+      "case": "invented-back-port",
+      "code": "PORT_REFERENCE"
+    },
+    {
+      "case": "populated-reservation",
+      "code": "RESERVED_ZONE_CONTENTS"
+    }
+  ],
+  "measuredIndependentLocations": 1,
+  "twoLocationReuseProved": false,
+  "nativeProviderProved": false,
+  "campaignBindingProved": false
+}

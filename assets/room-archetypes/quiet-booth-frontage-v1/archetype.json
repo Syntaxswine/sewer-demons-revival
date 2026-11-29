@@ -1,0 +1,142 @@
+{
+  "archetypeId": "frontage.closed-quiet-awning",
+  "revision": 1,
+  "levelIds": [
+    "L6"
+  ],
+  "referenceContentIds": [
+    "TheQuietBooth"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+    "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.midway",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -1.4,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.step.centre",
+      "approachAnchorId": "approach.midway"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0,
+        "y": -0.65,
+        "h": 0
+      },
+      "supportId": "support.step.centre"
+    },
+    {
+      "anchorId": "standing.centre",
+      "role": "standing",
+      "position": {
+        "x": 0,
+        "y": -0.65,
+        "h": 0
+      },
+      "supportId": "support.step.centre"
+    },
+    {
+      "anchorId": "approach.midway",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": -0.85,
+        "h": 0.0
+      },
+      "supportId": "support.step.centre"
+    },
+    {
+      "anchorId": "landmark.closed-shutters",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 1.5
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "landmark.unlit-lamp",
+      "role": "landmark",
+      "position": {
+        "x": 0.9,
+        "y": -0.08,
+        "h": 2.2
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "landmark.old-price-list",
+      "role": "landmark",
+      "position": {
+        "x": 1.25,
+        "y": -0.015,
+        "h": 1.5
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "item-reserved.deferred-detail",
+      "role": "item-reserved",
+      "position": {
+        "x": -1.25,
+        "y": -0.375,
+        "h": 0.0
+      },
+      "supportId": "support.step.left"
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty.deferred-detail",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.5,
+          "y": -0.6,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.0,
+          "y": -0.15,
+          "h": 2.1
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "All dimensions are new authored proposals, not recovered illustration measurements.",
+    "Quiet automatic conditional REST_TIME then hp=maxhp remain original source data, unexecuted; not an optionalized rest.",
+    "LostAndFound keeper/loot conditions/fire-tree story and Till/Wheel exits retained; no stock/cast/rope/clue/action supplied.",
+    "No outside support, world/campaign floor map, source trigger, native provider or game effects.",
+    "Open front and sides over a finite LOCAL step; closed shutter face does not imply a modeled interior cell.",
+    "Only the inward pad is a standing landing; the unmatched outer plane and side edges cannot authorize crossing."
+  ]
+}
