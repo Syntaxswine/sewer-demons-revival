@@ -1,0 +1,402 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "profileId": "sump-vault-service-cell-v1",
+    "contentId": "TheSumpVault",
+    "levelId": "L4",
+    "clearWidthM": 3.0,
+    "clearLengthM": 3.0,
+    "floorH": 0.6,
+    "roof": "barrel-vault",
+    "springHeightM": 2.2,
+    "crownHeightM": 3.0,
+    "sourceRoofSegments": 72,
+    "productionRoofSegments": 24,
+    "materialFamily": "drowned-dressed-stone",
+    "floodReference": {
+      "h": 0.0,
+      "status": "proposed comparison datum only; no liquid mesh, floor, volume or realm elevation adopted"
+    },
+    "backWall": "blind-closure",
+    "ordinaryReturnTarget": "DeepHub",
+    "outsideApproach": "unbuilt; no floor or bridge supplied across water"
+  },
+  "sharedInstances": [
+    {
+      "instanceId": "floor.return-collar",
+      "moduleId": "floor.collar",
+      "position": {
+        "x": 0.0,
+        "y": -1.15,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.front-left",
+      "moduleId": "floor.front-side",
+      "position": {
+        "x": -1.1,
+        "y": -1.0,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.front-right",
+      "moduleId": "floor.front-side",
+      "position": {
+        "x": 1.1,
+        "y": -1.0,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.front-centre",
+      "moduleId": "floor.front-centre",
+      "position": {
+        "x": 0.0,
+        "y": -0.55,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-0-0",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": -1.0,
+        "y": 0.0,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-0-1",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-0-2",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 1.0,
+        "y": 0.0,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-1-0",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": -1.0,
+        "y": 1.0,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-1-1",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 0.0,
+        "y": 1.0,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.tile-1-2",
+      "moduleId": "floor.tile",
+      "position": {
+        "x": 1.0,
+        "y": 1.0,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "entry.portal",
+      "moduleId": "entry.portal",
+      "position": {
+        "x": 0.0,
+        "y": -1.6,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "corner.left.front",
+      "moduleId": "wall.corner",
+      "position": {
+        "x": -1.6,
+        "y": -1.6,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "corner.left.back",
+      "moduleId": "wall.corner",
+      "position": {
+        "x": -1.6,
+        "y": 1.6,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "wall.left.0",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": -1.6,
+        "y": -1.0,
+        "h": 0.6
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "wall.left.1",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": -1.6,
+        "y": 0.0,
+        "h": 0.6
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "wall.left.2",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": -1.6,
+        "y": 1.0,
+        "h": 0.6
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "corner.right.front",
+      "moduleId": "wall.corner",
+      "position": {
+        "x": 1.6,
+        "y": -1.6,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "corner.right.back",
+      "moduleId": "wall.corner",
+      "position": {
+        "x": 1.6,
+        "y": 1.6,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "wall.right.0",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": 1.6,
+        "y": -1.0,
+        "h": 0.6
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "wall.right.1",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": 1.6,
+        "y": 0.0,
+        "h": 0.6
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "wall.right.2",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": 1.6,
+        "y": 1.0,
+        "h": 0.6
+      },
+      "quarterTurn": 1
+    },
+    {
+      "instanceId": "wall.back.0",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": -1.0,
+        "y": 1.6,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "wall.back.1",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": 0.0,
+        "y": 1.6,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "wall.back.2",
+      "moduleId": "wall.panel",
+      "position": {
+        "x": 1.0,
+        "y": 1.6,
+        "h": 0.6
+      },
+      "quarterTurn": 0
+    }
+  ],
+  "sharedModuleCatalogue": {
+    "path": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+    "sha256": "d34a73627c45ec657df320ff68938bc3456fc224b0642434543fb2d8764f7553"
+  },
+  "sharedBuffer": {
+    "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+    "sha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d"
+  },
+  "uniqueExtraMeshIds": [
+    "entry.wing.left",
+    "entry.wing.right",
+    "roof.bay-0.segment-000",
+    "roof.bay-0.segment-001",
+    "roof.bay-0.segment-002",
+    "roof.bay-0.segment-003",
+    "roof.bay-0.segment-004",
+    "roof.bay-0.segment-005",
+    "roof.bay-0.segment-006",
+    "roof.bay-0.segment-007",
+    "roof.bay-0.segment-008",
+    "roof.bay-0.segment-009",
+    "roof.bay-0.segment-010",
+    "roof.bay-0.segment-011",
+    "roof.bay-0.segment-012",
+    "roof.bay-0.segment-013",
+    "roof.bay-0.segment-014",
+    "roof.bay-0.segment-015",
+    "roof.bay-0.segment-016",
+    "roof.bay-0.segment-017",
+    "roof.bay-0.segment-018",
+    "roof.bay-0.segment-019",
+    "roof.bay-0.segment-020",
+    "roof.bay-0.segment-021",
+    "roof.bay-0.segment-022",
+    "roof.bay-0.segment-023",
+    "roof.bay-1.segment-000",
+    "roof.bay-1.segment-001",
+    "roof.bay-1.segment-002",
+    "roof.bay-1.segment-003",
+    "roof.bay-1.segment-004",
+    "roof.bay-1.segment-005",
+    "roof.bay-1.segment-006",
+    "roof.bay-1.segment-007",
+    "roof.bay-1.segment-008",
+    "roof.bay-1.segment-009",
+    "roof.bay-1.segment-010",
+    "roof.bay-1.segment-011",
+    "roof.bay-1.segment-012",
+    "roof.bay-1.segment-013",
+    "roof.bay-1.segment-014",
+    "roof.bay-1.segment-015",
+    "roof.bay-1.segment-016",
+    "roof.bay-1.segment-017",
+    "roof.bay-1.segment-018",
+    "roof.bay-1.segment-019",
+    "roof.bay-1.segment-020",
+    "roof.bay-1.segment-021",
+    "roof.bay-1.segment-022",
+    "roof.bay-1.segment-023",
+    "roof.bay-2.segment-000",
+    "roof.bay-2.segment-001",
+    "roof.bay-2.segment-002",
+    "roof.bay-2.segment-003",
+    "roof.bay-2.segment-004",
+    "roof.bay-2.segment-005",
+    "roof.bay-2.segment-006",
+    "roof.bay-2.segment-007",
+    "roof.bay-2.segment-008",
+    "roof.bay-2.segment-009",
+    "roof.bay-2.segment-010",
+    "roof.bay-2.segment-011",
+    "roof.bay-2.segment-012",
+    "roof.bay-2.segment-013",
+    "roof.bay-2.segment-014",
+    "roof.bay-2.segment-015",
+    "roof.bay-2.segment-016",
+    "roof.bay-2.segment-017",
+    "roof.bay-2.segment-018",
+    "roof.bay-2.segment-019",
+    "roof.bay-2.segment-020",
+    "roof.bay-2.segment-021",
+    "roof.bay-2.segment-022",
+    "roof.bay-2.segment-023",
+    "roof-cap.front.000",
+    "roof-cap.front.001",
+    "roof-cap.front.002",
+    "roof-cap.front.003",
+    "roof-cap.front.004",
+    "roof-cap.front.005",
+    "roof-cap.front.006",
+    "roof-cap.front.007",
+    "roof-cap.front.008",
+    "roof-cap.front.009",
+    "roof-cap.front.010",
+    "roof-cap.front.011",
+    "roof-cap.front.012",
+    "roof-cap.front.013",
+    "roof-cap.front.014",
+    "roof-cap.front.015",
+    "roof-cap.front.016",
+    "roof-cap.front.017",
+    "roof-cap.front.018",
+    "roof-cap.front.019",
+    "roof-cap.front.020",
+    "roof-cap.front.021",
+    "roof-cap.front.022",
+    "roof-cap.front.023",
+    "roof-cap.front.024",
+    "roof-cap.front.025",
+    "roof-cap.back.000",
+    "roof-cap.back.001",
+    "roof-cap.back.002",
+    "roof-cap.back.003",
+    "roof-cap.back.004",
+    "roof-cap.back.005",
+    "roof-cap.back.006",
+    "roof-cap.back.007",
+    "roof-cap.back.008",
+    "roof-cap.back.009",
+    "roof-cap.back.010",
+    "roof-cap.back.011",
+    "roof-cap.back.012",
+    "roof-cap.back.013",
+    "roof-cap.back.014",
+    "roof-cap.back.015",
+    "roof-cap.back.016",
+    "roof-cap.back.017",
+    "roof-cap.back.018",
+    "roof-cap.back.019",
+    "roof-cap.back.020",
+    "roof-cap.back.021",
+    "roof-cap.back.022",
+    "roof-cap.back.023",
+    "roof-cap.back.024",
+    "roof-cap.back.025"
+  ]
+}

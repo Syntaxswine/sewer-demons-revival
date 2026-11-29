@@ -1,0 +1,60 @@
+{
+  "profileId": "sump-vault-service-cell-v1",
+  "contentId": "TheSumpVault",
+  "result": "pass",
+  "sourceTriangles": 6692,
+  "productionTriangles": 2084,
+  "productionFraction": 0.3114166168559474,
+  "productionMeshes": 175,
+  "supports": 10,
+  "blockers": 165,
+  "ordinaryBody": {
+    "radiusM": 0.25,
+    "heightM": 1.75
+  },
+  "declaredLane": {
+    "widthM": 1.0,
+    "heightM": 2.0
+  },
+  "physicalAperture": {
+    "widthM": 1.4,
+    "crownAboveFloorM": 2.2,
+    "conservativeHeadroomAcrossFullLaneM": 2.082628429
+  },
+  "actualExportMaximumPositionErrorM": 1.1801342436612572e-07,
+  "exportToleranceM": 1e-06,
+  "areaToleranceM2": 1e-05,
+  "properQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "negativeCases": [
+    {
+      "case": "missing-return-collar",
+      "result": "refused"
+    },
+    {
+      "case": "unmated-seam-as-standing-landing",
+      "result": "refused"
+    },
+    {
+      "case": "thin-blocker",
+      "result": "refused"
+    },
+    {
+      "case": "above-body-below-declared-lane",
+      "result": "refused"
+    },
+    {
+      "case": "flood-reference-as-floor",
+      "result": "refused"
+    }
+  ],
+  "limits": [
+    "Artist actual-export support/clearance evidence, not installed SDK motion or a certified provider.",
+    "Seam is not an isolated landing; no supported exterior/neighbor or water floor supplied.",
+    "Shared modules are genuinely reused; the complete room profiles remain different geometries."
+  ]
+}
