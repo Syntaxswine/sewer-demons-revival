@@ -5,6 +5,7 @@ import {assertRequirements} from '@nautilus-engine/core/capabilities';
 import {contactShape,boundsContactShape,contactOverlap,moveWithContacts} from '@nautilus-engine/core/traversal';
 import {l3BundleNativeSpec,L3_BUNDLE_NATIVE_PROFILE,L3_BUNDLE_NATIVE_CHECKPOINT_PROFILE,L3_BUNDLE_NATIVE_MOVEMENT} from './bundle-native-spec.mjs';
 export {L3_BUNDLE_NATIVE_PROFILE,L3_BUNDLE_NATIVE_CHECKPOINT_PROFILE,L3_BUNDLE_NATIVE_MOVEMENT,L3_BUNDLE_NATIVE_LIMITS,L3_BUNDLE_NATIVE_STAGE} from './bundle-native-spec.mjs';
+export {L3_BUNDLE_NATIVE_FULL_COVERAGE} from './bundle-native-coverage.mjs';
 import {bundleNativeGuards,bundleUnmatchedPort,squareSweep} from './bundle-native-geometry.mjs';
 import {data,fields,need,freeze,hashData,hashBytes,canonical,overlap,ROOM_BODY_PROFILE} from './data.mjs';
 import {supportCovered} from './geometry.mjs';
