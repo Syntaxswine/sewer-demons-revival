@@ -62,9 +62,10 @@ player overmap.
 The [compact vault review](docs/ui/room-review/first-vault/index.html) is a portable
 headless-checked page with the original illustration, measured supports/ports,
 local paths and separate complete ledgers. Browser layout review remains open.
-The [protected L3 layout proposal](docs/reviews/2026-11-28-a5-l3-proposal.md)
-is the next measured-authoring target, preserving the choke, side-room system,
-vault near/far doors and terminal drain.
+The [protected L3 layout](docs/reviews/2026-11-28-a5-l3-proposal.md) now has
+[three measured empty profiles](docs/reviews/2026-11-28-a5-l3-measured.md),
+preserving the choke, side-room system, vault near/far doors and terminal drain.
+Their authoring joins are checked; campaign/native adoption remains separate.
 
 The accepted foundation already supplies constrained seeded overmaps for all
 nine levels, source/gate/provenance ledgers and spoiler-safe overmap/location UI.

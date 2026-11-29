@@ -44,7 +44,13 @@ as a target for measurement at Artist `93a69528696466db0664abc8201ddafb02f2e057`
 It preserves ChokedArch/Counterweight/LimeVault/DeadLetterDrain and all fifteen
 incident source exits, without accepting new standing support or a C6 bundle API.
 
-The next bounded Artist checkpoint uses the same four owned roots to add three
+The [measured L3 checkpoint](../reviews/2026-11-28-a5-l3-measured.md) is accepted
+at Artist `039e34279b46198ccece42509cb9c270e1414afe`. It supplies the three
+profiles below and a separate authoring arrangement, while all 134 prior paths
+stay fixed. The v3 selection records six measured individual forms, not six
+interchangeable rooms or a connected campaign. Current C6 runtime input stays v1.
+
+That bounded Artist checkpoint used the same four owned roots to add three
 empty measured profiles: the ordinary ChokedArch approach/low boundary, tall
 Counterweight side-room, and finite DeadLetterDrain approach/terminal enclosure.
 Start from the proposal footprints, preserving the existing LimeVault unchanged.
@@ -68,6 +74,22 @@ leave that crossing unbound. Do not cut the terminal wall, floor the stagnant
 water, place Crawl's unknown inlet, invent a canonical junction room or execute
 rest/loot/corruption. GreatSink/Corkscrew/Cistern neighbors stay unbuilt. Empty
 positional reservations only; unique items/cast/machines remain deferred.
+
+Artist's next bounded family pilot starts from exact `039e3427`: one reusable
+passage/service-run base kit and two source-backed profiles from L1/L2. Choose
+genuinely compatible independent locations from the accepted pictures and full
+original text; do not count co-located views as separate-location reuse or force
+a low/wet/special-body scene into standing clearance. Publish the source choices,
+exit requirements and first small measured example early. Reuse fixed-size
+components through proper rigid transforms, with explicit source-specific end
+closures/apertures and realm silhouettes. Report whole-form reuse separately
+from component reuse. Use a new additive catalogue version; keep all six prior
+forms, source ledgers, accepted materials and L3/proposal packets unchanged.
+No outside support, source lock, body ability, machine/cast/item or gameplay is
+invented. Use the same public individual C6 records, raw-null/fixed-producer
+verification policy, separate visual closure, dense/source reduction and
+headless checks. Raise source-fit/interface conflicts early; return one fixed
+two-profile packet before further families or production bundle adoption.
 
 A5.1 and C6.1 proceed in parallel; Coder publishes concrete types early, Artist
 publishes a fixed small catalogue/sidecar example early, and UI adapts only to
