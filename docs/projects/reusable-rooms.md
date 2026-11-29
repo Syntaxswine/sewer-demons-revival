@@ -459,9 +459,11 @@ Coder boundary is a distinct
 [accepted general-form frontage pilot](../reviews/2026-11-29-c614-laf-native-first.md),
 checking LostAndFound's shared-front source associations, finite customer pad,
 counter contact and walked restores under its 2.4 m lane. The next
-[complete per-form native project](../contracts/catalogue-forms-native-full-v1.md)
-covers the unchanged fixed-v10 fourteen forms. The older Gallery profile/artifacts
-stay fixed; no newer authoring selection or campaign is adopted.
+[complete per-form native matrix](../reviews/2026-11-29-c615-fourteen-native.md)
+now covers all unchanged fixed-v10 forms in 56 selected frames with full-lane
+and save/continuation evidence. The older Gallery profile/artifacts stay fixed.
+Strict numeric-frame refusals remain documented; no newer authoring selection,
+joined campaign or source execution is adopted.
 Artist's [complete mineral pair](../reviews/2026-11-29-a5-l9-mineral-pair.md)
 retains the low shelf and adds independent YellowHall with fixed basal/threshold
 component reuse, distinct local floors and three original source associations.
@@ -472,9 +474,13 @@ three configurations and two protected no-fits. The accepted
 retains seventeen distinct empty source bindings over sixteen unchanged
 templates. Cooling rest and Tallow CORE find mechanics remain separate data,
 with stock/aisle fit and exterior/source entry unproved. Artist next
-[completes the five held comparisons](../contracts/reuse-comparisons-complete-v1.md)
-as proposals; no new geometry or special items are assigned. Newer runtime
-input adoption and publication remain separate.
+has completed the [six-case reuse proposal](../reviews/2026-11-29-a5-reuse-complete.md).
+Three configurations and two protected no-fits remain proposals; no geometry or
+new bindings were supplied. Artist next measures one
+[empty PumpRoom configuration](../contracts/pump-room-configuration-v1.md).
+Coder next returns a [pure shared-template binding interface/example](../contracts/room-template-bindings-v1.md)
+for Cooling/Tallow on accepted v13, preserving all fixed-v10 native inputs.
+Source execution, contents, broader runtime adoption and publication remain separate.
 
 ## Design choice
 
