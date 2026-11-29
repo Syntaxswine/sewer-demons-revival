@@ -1,0 +1,683 @@
+{
+  "profile": {
+    "profileId": "yellowhall-grown-vault-v1",
+    "archetypeId": "mineral.grown-yellow-hall",
+    "contentId": "TheYellowHall",
+    "levelId": "L9",
+    "localFloorId": "floor.yellowhall.local",
+    "floorH": 0.0,
+    "interiorWidthM": 4.8,
+    "interiorLengthM": 9.6,
+    "basalThicknessM": 0.24,
+    "wallOuterHalfWidthM": 2.7,
+    "wallInnerHalfWidthM": 2.4,
+    "coveFloorHalfWidthM": 1.95,
+    "coveRadiusM": 0.45,
+    "wallSpringM": 2.8,
+    "vaultInnerRiseM": 2.1,
+    "vaultOuterRiseM": 2.4,
+    "collarDepthM": 0.3,
+    "collarWidthM": 2.4,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "mainDoorHalfWidthM": 1.0,
+    "mainDoorSpringM": 2.5,
+    "mainDoorRiseM": 0.8,
+    "sideDoorHalfWidthM": 1.0,
+    "sideDoorSpringM": 2.5,
+    "sideDoorRiseM": 0.2,
+    "sideDoorCentreY": 4.8,
+    "sideOpeningSpanY": [
+      3.6,
+      6.0
+    ],
+    "columnCentresY": [
+      1.0,
+      2.6,
+      7.0,
+      8.6
+    ],
+    "columnRings": [
+      {
+        "h": -0.04,
+        "cx": 2.18,
+        "rx": 0.24,
+        "ry": 0.26
+      },
+      {
+        "h": 0.3,
+        "cx": 2.4,
+        "rx": 0.24,
+        "ry": 0.2
+      },
+      {
+        "h": 1.2,
+        "cx": 2.4,
+        "rx": 0.16,
+        "ry": 0.15
+      },
+      {
+        "h": 2.4,
+        "cx": 2.4,
+        "rx": 0.14,
+        "ry": 0.15
+      },
+      {
+        "h": 2.8,
+        "cx": 2.35,
+        "rx": 0.2,
+        "ry": 0.22
+      },
+      {
+        "h": 3.3,
+        "cx": 2.3,
+        "rx": 0.3,
+        "ry": 0.32
+      },
+      {
+        "h": 3.7,
+        "cx": 2.25,
+        "rx": 0.4,
+        "ry": 0.38
+      },
+      {
+        "h": 4.3,
+        "cx": 2.0,
+        "rx": 0.08,
+        "ry": 0.1
+      }
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 4.8,
+      "h": 0.0
+    },
+    "sourceExitIds": [
+      "TheYellowHall:exit:0",
+      "TheYellowHall:exit:1",
+      "TheYellowHall:exit:2"
+    ],
+    "portMeasurements": [
+      {
+        "portId": "port.castle-gate",
+        "target": "TheCastleGate",
+        "position": {
+          "x": 0.0,
+          "y": -0.3,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "anchorId": "approach.castle-gate",
+        "approach": {
+          "x": 0.0,
+          "y": 0.25,
+          "h": 0.0
+        },
+        "supportId": "support.longitudinal",
+        "inwardSetbackM": 0.55
+      },
+      {
+        "portId": "port.sulphur-hoard",
+        "target": "TheSulphurHoard",
+        "position": {
+          "x": 2.7,
+          "y": 4.8,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 1,
+          "y": 0
+        },
+        "anchorId": "approach.sulphur-hoard",
+        "approach": {
+          "x": 1.6,
+          "y": 4.8,
+          "h": 0.0
+        },
+        "supportId": "support.hoard-side",
+        "inwardSetbackM": 1.1
+      },
+      {
+        "portId": "port.court",
+        "target": "TheCourt",
+        "position": {
+          "x": 0.0,
+          "y": 9.9,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1
+        },
+        "anchorId": "approach.court",
+        "approach": {
+          "x": 0.0,
+          "y": 9.35,
+          "h": 0.0
+        },
+        "supportId": "support.longitudinal",
+        "inwardSetbackM": 0.55
+      }
+    ],
+    "newEndCapEmbedM": 0.02
+  },
+  "sharedOrigin": {
+    "sharedBuffer": {
+      "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+      "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3"
+    },
+    "moduleRecords": {
+      "path": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+      "sha256": "d8054d6d1568e1d707d9cf0a3074c3948195a3c56d0fd46e6d24d7ed93b257ba"
+    },
+    "visualManifest": {
+      "path": "assets/room-archetypes/crust-cold-shelf-v1/visual-manifest.json",
+      "sha256": "8270fc47b3fa029f885edd5674144b2ea4f1e2afe111c6840f455e52ed31d0be"
+    },
+    "query": {
+      "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+      "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+    },
+    "rawDesign": {
+      "path": "assets/room-archetypes/catalogue-v11.json",
+      "sha256": "677c9a6b050d8da2122afe55b0123d2443feb5825a775ecf7e9eb806d33bec12"
+    }
+  },
+  "sharedInstances": [
+    {
+      "instanceId": "floor.core-0",
+      "moduleId": "mineral.basal-slab-4800",
+      "position": {
+        "x": 0.0,
+        "y": 2.4,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "floor.core-1",
+      "moduleId": "mineral.basal-slab-4800",
+      "position": {
+        "x": 0.0,
+        "y": 7.2,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "collar.castle-gate",
+      "moduleId": "mineral.threshold-strip-2400",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "front"
+    },
+    {
+      "instanceId": "collar.court",
+      "moduleId": "mineral.threshold-strip-2400",
+      "position": {
+        "x": 0.0,
+        "y": 9.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "back"
+    },
+    {
+      "instanceId": "collar.sulphur-hoard",
+      "moduleId": "mineral.threshold-strip-2400",
+      "position": {
+        "x": 2.4,
+        "y": 4.8,
+        "h": 0.0
+      },
+      "quarterTurn": 1,
+      "materialSlot": "hoard"
+    }
+  ],
+  "uniqueTemplateInstances": [
+    {
+      "instanceId": "vault.0",
+      "moduleId": "hall.grown-vault-1200",
+      "position": {
+        "x": 0.0,
+        "y": 0.6,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.left-0",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 0.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.right-0",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 0.6,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "vault.1",
+      "moduleId": "hall.grown-vault-1200",
+      "position": {
+        "x": 0.0,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.left-1",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.right-1",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "vault.2",
+      "moduleId": "hall.grown-vault-1200",
+      "position": {
+        "x": 0.0,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.left-2",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.right-2",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "vault.3",
+      "moduleId": "hall.grown-vault-1200",
+      "position": {
+        "x": 0.0,
+        "y": 4.2,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.left-3",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 4.2,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "vault.4",
+      "moduleId": "hall.grown-vault-1200",
+      "position": {
+        "x": 0.0,
+        "y": 5.4,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.left-4",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 5.4,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "vault.5",
+      "moduleId": "hall.grown-vault-1200",
+      "position": {
+        "x": 0.0,
+        "y": 6.6,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.left-5",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 6.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.right-5",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 6.6,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "vault.6",
+      "moduleId": "hall.grown-vault-1200",
+      "position": {
+        "x": 0.0,
+        "y": 7.8,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.left-6",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 7.8,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.right-6",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 7.8,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "vault.7",
+      "moduleId": "hall.grown-vault-1200",
+      "position": {
+        "x": 0.0,
+        "y": 9.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.left-7",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 9.0,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cove.right-7",
+      "moduleId": "hall.cove-wall-1200",
+      "position": {
+        "x": 0.0,
+        "y": 9.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cap.castle-gate",
+      "moduleId": "hall.grown-end-opening",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cap.court",
+      "moduleId": "hall.grown-end-opening",
+      "position": {
+        "x": 0.0,
+        "y": 9.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "cap.sulphur-hoard",
+      "moduleId": "hall.grown-side-opening",
+      "position": {
+        "x": 2.4,
+        "y": 4.8,
+        "h": 0.0
+      },
+      "quarterTurn": 1,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "column.right-0",
+      "moduleId": "hall.fused-column",
+      "position": {
+        "x": 0.0,
+        "y": 1.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "column.right-1",
+      "moduleId": "hall.fused-column",
+      "position": {
+        "x": 0.0,
+        "y": 2.6,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "column.right-2",
+      "moduleId": "hall.fused-column",
+      "position": {
+        "x": 0.0,
+        "y": 7.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "column.right-3",
+      "moduleId": "hall.fused-column",
+      "position": {
+        "x": 0.0,
+        "y": 8.6,
+        "h": 0.0
+      },
+      "quarterTurn": 0,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "column.left-0",
+      "moduleId": "hall.fused-column",
+      "position": {
+        "x": 0.0,
+        "y": 1.0,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "column.left-1",
+      "moduleId": "hall.fused-column",
+      "position": {
+        "x": 0.0,
+        "y": 2.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "column.left-2",
+      "moduleId": "hall.fused-column",
+      "position": {
+        "x": 0.0,
+        "y": 7.0,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    },
+    {
+      "instanceId": "column.left-3",
+      "moduleId": "hall.fused-column",
+      "position": {
+        "x": 0.0,
+        "y": 8.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2,
+      "materialSlot": "main"
+    }
+  ],
+  "floorGroups": [
+    {
+      "id": "support.longitudinal",
+      "rect": [
+        -1,
+        -0.3,
+        1,
+        9.9
+      ],
+      "sourceMeshIds": [
+        "floor.core-0.basal-slab-4800",
+        "floor.core-1.basal-slab-4800",
+        "collar.castle-gate.threshold-strip-2400",
+        "collar.court.threshold-strip-2400"
+      ]
+    },
+    {
+      "id": "support.left",
+      "rect": [
+        -2.4,
+        0,
+        -1,
+        9.6
+      ],
+      "sourceMeshIds": [
+        "floor.core-0.basal-slab-4800",
+        "floor.core-1.basal-slab-4800"
+      ]
+    },
+    {
+      "id": "support.right-near",
+      "rect": [
+        1,
+        0,
+        2.4,
+        3.6
+      ],
+      "sourceMeshIds": [
+        "floor.core-0.basal-slab-4800",
+        "floor.core-1.basal-slab-4800"
+      ]
+    },
+    {
+      "id": "support.hoard-side",
+      "rect": [
+        1,
+        3.6,
+        2.7,
+        6
+      ],
+      "sourceMeshIds": [
+        "floor.core-0.basal-slab-4800",
+        "floor.core-1.basal-slab-4800",
+        "collar.sulphur-hoard.threshold-strip-2400"
+      ]
+    },
+    {
+      "id": "support.right-far",
+      "rect": [
+        1,
+        6,
+        2.4,
+        9.6
+      ],
+      "sourceMeshIds": [
+        "floor.core-0.basal-slab-4800",
+        "floor.core-1.basal-slab-4800"
+      ]
+    }
+  ],
+  "uniqueExportHasWorldGeometry": true,
+  "outsideSupportSupplied": false
+}
