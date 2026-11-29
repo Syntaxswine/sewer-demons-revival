@@ -28,6 +28,140 @@
     "export": "All native positions/normals/UVs/triangles compared with decoded exported glTF; determinant+1 conversion once",
     "mate": "Two-shell empty fixture, outer collars butt; full square on assembled support union at all four proper turns; no source route adoption"
   },
+  "sourceRelationshipGuards": {
+    "originalSourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+    "exactSelectedSourceRefs": {
+      "TheDrownedChoir": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer4-drowned-galleries.twee",
+        "span": {
+          "startLine": 463,
+          "endLine": 493
+        },
+        "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
+        "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
+        "passageSha256": "4f56416d9fea92e7ac59eb054843f90df352f6eb09b7fce8e716b228f00e0e0b",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheDrownedChoir.twee"
+      },
+      "TheSunkenStair": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer4-drowned-galleries.twee",
+        "span": {
+          "startLine": 508,
+          "endLine": 534
+        },
+        "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
+        "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
+        "passageSha256": "cb6d4fb9f4680493a92547b18c5a9e5cd478b4ff255146ac630a113d06ac9258",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheSunkenStair.twee"
+      },
+      "TheSunkenChapel": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer4-drowned-galleries.twee",
+        "span": {
+          "startLine": 704,
+          "endLine": 748
+        },
+        "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
+        "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
+        "passageSha256": "ee60d6d4a3e7545518901156245ce9328af37657a62b6f4e858563f22dbb52e6",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheSunkenChapel.twee"
+      },
+      "TheDeepWell": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer4-drowned-galleries.twee",
+        "span": {
+          "startLine": 838,
+          "endLine": 883
+        },
+        "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
+        "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
+        "passageSha256": "57e9c63a322101c6f51815e77a019507c777e2a221c3b285d1e6128229fee7b5",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheDeepWell.twee",
+        "descriptionSelection": {
+          "startLine": 864,
+          "endLine": 871,
+          "label": "Initial uncleared gathering: the Glut and its lesser golem",
+          "sha256": "27486c649e91690aa899fc78a9aab31b70c6e6b4528a51244cb709dbe198bfc3"
+        }
+      },
+      "TheWheel": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer6-shambles.twee",
+        "span": {
+          "startLine": 859,
+          "endLine": 929
+        },
+        "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+        "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+        "passageSha256": "abaf05167fc782d37e0db62714619f523c3ee58b4c2d2cb94b47fb298ba9b2cd",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheWheel.twee"
+      }
+    },
+    "directedSourceEdges": [
+      {
+        "fromContentId": "TheDrownedChoir",
+        "toContentId": "TheSunkenStair",
+        "sourceExitIds": [
+          "TheDrownedChoir:exit:0",
+          "TheDrownedChoirCleared:exit:0"
+        ]
+      },
+      {
+        "fromContentId": "TheSunkenStair",
+        "toContentId": "TheDrownedChoir",
+        "sourceExitIds": [
+          "TheSunkenStair:exit:0"
+        ]
+      },
+      {
+        "fromContentId": "TheSunkenChapel",
+        "toContentId": "TheDeepWell",
+        "sourceExitIds": [
+          "TheSunkenChapel:exit:2"
+        ]
+      },
+      {
+        "fromContentId": "TheDeepWell",
+        "toContentId": "TheSunkenChapel",
+        "sourceExitIds": [
+          "TheDeepWell:exit:1",
+          "TheDeepWellCleared:exit:0"
+        ]
+      },
+      {
+        "fromContentId": "TheWheel",
+        "toContentId": "TheGames",
+        "sourceExitIds": [
+          "TheWheel:exit:1"
+        ]
+      },
+      {
+        "fromContentId": "TheWheel",
+        "toContentId": "TheLostAndFound",
+        "sourceExitIds": [
+          "TheWheel:exit:0"
+        ]
+      }
+    ],
+    "distinctions": [
+      "Choir altar -> SunkenStair; return Choir",
+      "Separate Chapel floor -> DeepWell; return Chapel; no new alias",
+      "Wheel-of-fortune frontage at Games row end; no vertical navigation capability"
+    ]
+  },
+  "envelopes": {
+    "ordinaryBody": {
+      "radiusM": 0.25,
+      "heightM": 1.75
+    },
+    "declaredLane": {
+      "radiusM": 0.5,
+      "heightM": 2.4
+    },
+    "approachToSeamUsesEachPortDeclaredHeight": true,
+    "fullCorridorChecksBothDirections": true
+  },
   "transforms": [
     {
       "quarterTurn": 0,
@@ -51,6 +185,18 @@
     }
   ],
   "negativeCases": [
+    {
+      "case": "valid-ID-choir-chapel-conflation",
+      "result": "refused"
+    },
+    {
+      "case": "valid-ID-chapel-well-misdirection",
+      "result": "refused"
+    },
+    {
+      "case": "gambling-wheel-as-vertical-navigation",
+      "result": "refused"
+    },
     {
       "case": "actual-catalogue-content-drift",
       "result": "refused"
@@ -93,6 +239,10 @@
     },
     {
       "case": "unmated-seam-is-not-landing",
+      "result": "refused"
+    },
+    {
+      "case": "body-clear-but-declared-lane-height-blocked",
       "result": "refused"
     }
   ],

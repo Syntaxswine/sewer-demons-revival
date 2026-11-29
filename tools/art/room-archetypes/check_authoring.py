@@ -22,6 +22,39 @@ def source_catalogue_identity(raw,expected):
     require(hashlib.sha256(raw.replace(b'\r\n',b'\n')).hexdigest()==expected,'Source catalogue changed')
 
 
+def protected_source_checks(design,cat,selected):
+    """Valid identifiers alone cannot certify a protected local relationship."""
+    relations={r['relationId']:r for r in design['relations']}
+    entries={e['contentId']:e for e in design['entries']}
+    expected={'l4.choir-stair':{'TheDrownedChoir','TheSunkenStair'},
+              'l4.chapel-well':{'TheSunkenChapel','TheDeepWell'}}
+    for rid,ids in expected.items():
+        require(rid in relations and set(relations[rid]['contentIds'])==ids and len(relations[rid]['contentIds'])==2,
+                'Source relationship conflates Choir/Stair with separate Chapel/Well: '+rid)
+    def source_text(content):return (ROOT/selected[content]['source']['snapshotPath']).read_text(encoding='utf-8')
+    require("Behind the drowned choir's altar" in source_text('TheSunkenStair'),'Original behind-Choir-altar evidence missing')
+    require('A well, sunk in the chapel floor' in source_text('TheDeepWell'),'Original chapel-floor well evidence missing')
+    require('<<goto "TheDeepWell">>' in source_text('TheSunkenChapel') and '<<goto "TheSunkenStair">>' not in source_text('TheSunkenChapel'),
+            'Original Chapel destination evidence changed')
+    pairs=[('TheDrownedChoir','TheSunkenStair'),('TheSunkenStair','TheDrownedChoir'),
+           ('TheSunkenChapel','TheDeepWell'),('TheDeepWell','TheSunkenChapel'),
+           ('TheWheel','TheGames'),('TheWheel','TheLostAndFound')]
+    evidence=[]
+    for a,b in pairs:
+        exits=[e for e in cat['exits'] if e['fromContentId']==a and e['toContentId']==b]
+        require(bool(exits),'Source directed exit relationship missing: '+a+' -> '+b)
+        evidence.append({'fromContentId':a,'toContentId':b,'sourceExitIds':[e['exitId'] for e in exits]})
+    wheel=source_text('TheWheel')
+    require('wheel of fortune' in wheel and "row's end" in wheel,'Original gambling-station evidence missing')
+    require(entries['TheWheel']['formFamilyId']=='frontage-niche-canopy','Wheel gambling station is not a vertical navigation link')
+    return dict(originalSourceCommit=design['entries'][0]['sourceConstraint']['source']['commit'],
+                exactSelectedSourceRefs={k:selected[k]['source'] for k in ['TheDrownedChoir','TheSunkenStair','TheSunkenChapel','TheDeepWell','TheWheel']},
+                directedSourceEdges=evidence,
+                distinctions=['Choir altar -> SunkenStair; return Choir',
+                              'Separate Chapel floor -> DeepWell; return Chapel; no new alias',
+                              'Wheel-of-fortune frontage at Games row end; no vertical navigation capability'])
+
+
 def read_gltf(path):
     doc=read(path)
     blob=(path.parent/doc['buffers'][0]['uri']).read_bytes()
@@ -169,6 +202,7 @@ def check():
     roots=resolve_aliases({e['contentId'] for e in design['entries']},aliases)
     require(roots['TheVentMouth']['aliasChain']==['TheVentMouth','TheNineVents','TheVentField'],'Transitive vent identity lost')
     selected={x['contentId']:x for x in sel['selected']}
+    source_guards=protected_source_checks(design,cat,selected)
     for e in design['entries']:
         old=selected[e['contentId']]
         require(e['sourceConstraint']['source']==old['source'],'Source reference changed')
@@ -222,10 +256,13 @@ def check():
         b0,b1=native_bounds(supports[an['supportId']]['bounds'])
         require(np.all(v[:2]-r>=b0[:2]-EPS) and np.all(v[:2]+r<=b1[:2]+EPS),'Approach square exceeds named support')
         require(abs(np.dot(vector(p['position'])-v,n)-.55)<EPS,'Incorrect seam/approach setback')
-        require(clear_segment(v,vector(p['position']),a['blockers'],r),'Lane blocked before geometric seam')
+        require(clear_segment(v,vector(p['position']),a['blockers'],r,p['clearHeightM']),'Declared-width/height lane blocked before geometric seam')
     start=vector(anchors['approach.return']['position']);end=vector(anchors['approach.far']['position'])
     require(clear_segment(start,end,a['blockers']) and clear_segment(end,start,a['blockers']),'Actual-body continuous sweep blocked')
-    require(clear_segment(start,end,a['blockers'],.5),'Declared lane continuous sweep blocked')
+    lane_radius=min(p['clearWidthM'] for p in a['ports'])/2
+    lane_height=min(p['clearHeightM'] for p in a['ports'])
+    require(clear_segment(start,end,a['blockers'],lane_radius,lane_height) and clear_segment(end,start,a['blockers'],lane_radius,lane_height),
+            'Declared width/height lane continuous sweep blocked')
     # Fixture only: two same forms meet with no positive-volume floor overlap.
     ports={p['portId']:p for p in a['ports']}
     validate_mate(ports['port.far'],ports['port.return'],anchors['approach.far'],anchors['approach.return'],matrix(0),np.array([0,8,0]),tri)
@@ -245,6 +282,15 @@ def check():
     require(.30<=total_prod/total_source<=.36,'Simplification no longer near one third')
     require(read(OUT/'complexity.json')['source']['triangles']==total_source,'Complexity report mismatch')
     negatives=[]
+    conflated=copy.deepcopy(design)
+    next(r for r in conflated['relations'] if r['relationId']=='l4.choir-stair')['contentIds'].append('TheSunkenChapel')
+    negatives.append(negative('valid-ID-choir-chapel-conflation',lambda:protected_source_checks(conflated,cat,selected)))
+    wrong_well=copy.deepcopy(design)
+    next(r for r in wrong_well['relations'] if r['relationId']=='l4.chapel-well')['contentIds']=['TheSunkenChapel','TheSunkenStair']
+    negatives.append(negative('valid-ID-chapel-well-misdirection',lambda:protected_source_checks(wrong_well,cat,selected)))
+    vertical_wheel=copy.deepcopy(design)
+    next(e for e in vertical_wheel['entries'] if e['contentId']=='TheWheel')['formFamilyId']='vertical-link'
+    negatives.append(negative('gambling-wheel-as-vertical-navigation',lambda:protected_source_checks(vertical_wheel,cat,selected)))
     changed=lf.replace(b'TheLimeVault',b'TheLimeVaultChanged',1)
     require(changed!=lf,'Content mutation probe did not mutate')
     negatives.append(negative('actual-catalogue-content-drift',lambda:source_catalogue_identity(changed,sel['catalogue']['sha256'])))
@@ -262,6 +308,10 @@ def check():
         bs=a['blockers']+[{'bounds':{'min':dict(x=-.8,y=.013,h=h0),'max':dict(x=.8,y=.0131,h=h1)}}]
         negatives.append(negative(name,lambda bs=bs:require(clear_segment(start,end,bs),'Continuous sweep hit thin/low blocker')))
     negatives.append(negative('unmated-seam-is-not-landing',lambda:require(full_support([-.5,3.5,.5,4.5],tri),'No support beyond unbound seam')))
+    high_obstacle=a['blockers']+[{'bounds':{'min':dict(x=-.6,y=.013,h=2.0),'max':dict(x=.6,y=.0131,h=2.1)}}]
+    require(clear_segment(start,end,high_obstacle,.25,1.75),'Above-body fixture unexpectedly obstructs ordinary body')
+    negatives.append(negative('body-clear-but-declared-lane-height-blocked',
+        lambda:require(clear_segment(start,end,high_obstacle,lane_radius,lane_height),'Blocker above body still violates declared 2.4m lane headroom')))
     result=dict(schemaVersion=1,profile='artist-authoring-check-v1',result='pass',
         sourceArt={'canonicalEntries':187,'passageDispositions':245,'realmProfiles':9,'formFamilies':7,'directAliases':15,'sourceImagesAndRecordsChecked':187},
         geometry={'sourceTriangles':total_source,'productionTriangles':total_prod,'productionFraction':total_prod/total_source,
@@ -271,6 +321,9 @@ def check():
                   'clearance':'Continuous slab sweep with expanded conservative construction blockers, both directions; standard actor and full1m lane',
                   'export':'All native positions/normals/UVs/triangles compared with decoded exported glTF; determinant+1 conversion once',
                   'mate':'Two-shell empty fixture, outer collars butt; full square on assembled support union at all four proper turns; no source route adoption'},
+        sourceRelationshipGuards=source_guards,
+        envelopes={'ordinaryBody':{'radiusM':.25,'heightM':1.75},'declaredLane':{'radiusM':lane_radius,'heightM':lane_height},
+                   'approachToSeamUsesEachPortDeclaredHeight':True,'fullCorridorChecksBothDirections':True},
         transforms=turns,negativeCases=negatives,
         limits=['This authoring checker is not Nautilus, not actual SDK motion and not a replacement provider.',
                 'A single measured prototype and self-mate fixture do not demonstrate reuse across source locations or a whole campaign.',

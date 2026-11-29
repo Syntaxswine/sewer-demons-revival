@@ -49,8 +49,7 @@ MEMBERS = {
   'passage-run': 'TheBackAlleys TheGuttering TheHallOfMirrors TheMidway',
   'cell-service-bay': 'TheLostAndFound TheStill TheTill',
   'hall-junction': 'HellMarket HellTavern TheBigTop TheFreakShow TheGames TheMenagerie TheStage',
-  'vertical-link': 'TheWheel',
-  'frontage-niche-canopy': 'TheButchersStall TheCageAct TheCarousel TheConfectioner TheFlyOnTheWall TheFortuneTeller TheGaff TheGutterBones ThePuppetShow TheQuietBooth TheSmithStall TheTrinketStall'},
+  'frontage-niche-canopy': 'TheButchersStall TheCageAct TheCarousel TheConfectioner TheFlyOnTheWall TheFortuneTeller TheGaff TheGutterBones ThePuppetShow TheQuietBooth TheSmithStall TheTrinketStall TheWheel'},
  'L7': {
   'passage-run': 'TheBoneLoom TheCloaca TheGullet TheGutway TheLatrine TheMeatRow TheSphincter TheVilli',
   'cell-service-bay': 'TheAbscess TheBirthingDens TheHolding TheMolt TheOrganTrove TheStillborn TheSty TheSurgery',
@@ -124,7 +123,8 @@ RELATIONS = [
  ('l3.old-outfall','blocked-face','TheOldOutfall','source-and-selected-art','Sealed terminal outfall. No exit is cut into its wall.'),
  ('l3.older-built-grown','ordering','TheInscription TheRootCellar TheDripstone','source-and-selected-art','Older incised masonry, overhead root-fed cellar and mineral flowstone remain distinguishable.'),
  ('l4.island','ordering','TheReflectingHall TheStillFont TheTombIsland TheUndertow','source-and-selected-art','Keep separated island, hidden causeway and black water; art does not supply a dry floor across water.'),
- ('l4.choir-stair','ordering','TheDrownedChoir TheSunkenChapel TheSunkenStair','source-and-selected-art','Descent is BEHIND altar; lower arch is fully flooded, not an air-filled onward doorway.'),
+ ('l4.choir-stair','ordering','TheDrownedChoir TheSunkenStair','source-and-selected-art','SunkenStair opens BEHIND the DrownedChoir altar and returns to DrownedChoir; lower arch is fully flooded, not an air-filled onward doorway. This is not the separate SunkenChapel.'),
+ ('l4.chapel-well','ordering','TheSunkenChapel TheDeepWell','source-and-selected-art','TheDeepWell is sunk in the separate SunkenChapel floor and returns to SunkenChapel. Preserve that well/chapel relationship without sharing the Choir altar or inventing a chapel/stair alias.'),
  ('l4.sump-approach','ordering','TheSluiceFork DeepHub TheSumpVault','source-and-selected-art','Small dry SumpVault is ABOVE waterline with one return to DeepHub. A raised dry approach/single-ended shell needs its own measurement.'),
  ('l4.reflection','blocked-face','TheReflection','source-and-selected-art','Reflection has no far bank, wall or platform; do not create an exterior walkable landing.'),
  ('l4.l7.face-identity','ordering','TheWeepingArch TheWeepingWall','selected-art-interpretation','Repeated face identity does not mean the same physical location or a shared arch/bucket-man assembly.'),
@@ -151,6 +151,7 @@ RELATIONS = [
 ]
 
 SPECIAL = {
+ 'TheWheel': 'Wheel-of-fortune gambling station at the Games row end, with onward LostAndFound and return Games links. The upright wheel object is not a vertical navigation link. Distinct original wagering actions/links are retained; no item or behavior is supplied.',
  'TheGaugeHouse': 'Flat-roof brick cell, high daylight slot and separate utility hatch need a distinct measured profile; not this vaulted shell by material substitution.',
  'TheSumpVault': 'One entry above waterline needs a capped single-ended variant and proven raised approach, not the two-port through bay unchanged.',
  'ThePumpRoom': 'Enormous dry industrial pump hall and far Backflow door need larger scale and separate basin relationship.',

@@ -49,7 +49,8 @@ These are source/art constraints with exact per-entry original and selected-imag
 - **l3.old-outfall** (source-and-selected-art): Sealed terminal outfall. No exit is cut into its wall.
 - **l3.older-built-grown** (source-and-selected-art): Older incised masonry, overhead root-fed cellar and mineral flowstone remain distinguishable.
 - **l4.island** (source-and-selected-art): Keep separated island, hidden causeway and black water; art does not supply a dry floor across water.
-- **l4.choir-stair** (source-and-selected-art): Descent is BEHIND altar; lower arch is fully flooded, not an air-filled onward doorway.
+- **l4.choir-stair** (source-and-selected-art): SunkenStair opens BEHIND the DrownedChoir altar and returns to DrownedChoir; lower arch is fully flooded, not an air-filled onward doorway. This is not the separate SunkenChapel.
+- **l4.chapel-well** (source-and-selected-art): TheDeepWell is sunk in the separate SunkenChapel floor and returns to SunkenChapel. Preserve that well/chapel relationship without sharing the Choir altar or inventing a chapel/stair alias.
 - **l4.sump-approach** (source-and-selected-art): Small dry SumpVault is ABOVE waterline with one return to DeepHub. A raised dry approach/single-ended shell needs its own measurement.
 - **l4.reflection** (source-and-selected-art): Reflection has no far bank, wall or platform; do not create an exterior walkable landing.
 - **l4.l7.face-identity** (selected-art-interpretation): Repeated face identity does not mean the same physical location or a shared arch/bucket-man assembly.
@@ -241,7 +242,7 @@ Direct declarations are retained. The full graph is checked for missing targets 
 | [TheStill](https://github.com/Syntaxswine/sewer-demons/blob/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer6-shambles.twee#L557) | cell-service-bay | requires-special | [v1](https://github.com/Syntaxswine/sewer-demons-revival/blob/99a453321b27103f3a2c590e74ccb62502a57869/assets/illustrations/rooms/L6/TheStill-v1.png) |
 | [TheTill](https://github.com/Syntaxswine/sewer-demons/blob/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer6-shambles.twee#L1094) | cell-service-bay | requires-special | [v1](https://github.com/Syntaxswine/sewer-demons-revival/blob/99a453321b27103f3a2c590e74ccb62502a57869/assets/illustrations/rooms/L6/TheTill-v1.png) |
 | [TheTrinketStall](https://github.com/Syntaxswine/sewer-demons/blob/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer6-shambles.twee#L180) → HellMarket | frontage-niche-canopy | co-located | [v1](https://github.com/Syntaxswine/sewer-demons-revival/blob/99a453321b27103f3a2c590e74ccb62502a57869/assets/illustrations/rooms/L6/TheTrinketStall-v1.png) |
-| [TheWheel](https://github.com/Syntaxswine/sewer-demons/blob/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer6-shambles.twee#L859) | vertical-link | requires-special | [v1](https://github.com/Syntaxswine/sewer-demons-revival/blob/99a453321b27103f3a2c590e74ccb62502a57869/assets/illustrations/rooms/L6/TheWheel-v1.png) |
+| [TheWheel](https://github.com/Syntaxswine/sewer-demons/blob/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer6-shambles.twee#L859) | frontage-niche-canopy | requires-special | [v1](https://github.com/Syntaxswine/sewer-demons-revival/blob/99a453321b27103f3a2c590e74ccb62502a57869/assets/illustrations/rooms/L6/TheWheel-v1.png) |
 
 ## L7 entries
 

@@ -9323,7 +9323,7 @@
       "passageIds": [
         "TheWheel"
       ],
-      "formFamilyId": "vertical-link",
+      "formFamilyId": "frontage-niche-canopy",
       "materialProfileId": "carnival-timber-cloth",
       "sourceConstraint": {
         "authority": "original-text-and-source-catalogue",
@@ -9389,7 +9389,7 @@
         "authority": "A5-new-authored-proposal",
         "status": "requires-special",
         "archetypeId": null,
-        "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+        "reason": "Wheel-of-fortune gambling station at the Games row end, with onward LostAndFound and return Games links. The upright wheel object is not a vertical navigation link. Distinct original wagering actions/links are retained; no item or behavior is supplied.",
         "dimensionsRecoveredFromImage": false
       }
     },
@@ -20641,11 +20641,10 @@
       "kind": "ordering",
       "contentIds": [
         "TheDrownedChoir",
-        "TheSunkenChapel",
         "TheSunkenStair"
       ],
       "authority": "source-and-selected-art",
-      "constraint": "Descent is BEHIND altar; lower arch is fully flooded, not an air-filled onward doorway.",
+      "constraint": "SunkenStair opens BEHIND the DrownedChoir altar and returns to DrownedChoir; lower arch is fully flooded, not an air-filled onward doorway. This is not the separate SunkenChapel.",
       "evidence": [
         {
           "contentId": "TheDrownedChoir",
@@ -20671,6 +20670,42 @@
           }
         },
         {
+          "contentId": "TheSunkenStair",
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer4-drowned-galleries.twee",
+            "span": {
+              "startLine": 508,
+              "endLine": 534
+            },
+            "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
+            "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
+            "passageSha256": "cb6d4fb9f4680493a92547b18c5a9e5cd478b4ff255146ac630a113d06ac9258",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheSunkenStair.twee"
+          },
+          "selectedImage": {
+            "path": "assets/illustrations/rooms/L4/TheSunkenStair-v2.png",
+            "sha256": "62054118ffeb25df923c3148b686dd75802f49004c847abb00e4f80192a9e934"
+          },
+          "selectedRecord": {
+            "path": "art-source/room-illustrations/L4/TheSunkenStair/v2.record.json",
+            "sha256": "14057174508989aea5f33e8bf193ac368fa60c39b4e0cfe3ec0ec7b6533de99d"
+          }
+        }
+      ],
+      "nativeBinding": "unbound"
+    },
+    {
+      "relationId": "l4.chapel-well",
+      "kind": "ordering",
+      "contentIds": [
+        "TheSunkenChapel",
+        "TheDeepWell"
+      ],
+      "authority": "source-and-selected-art",
+      "constraint": "TheDeepWell is sunk in the separate SunkenChapel floor and returns to SunkenChapel. Preserve that well/chapel relationship without sharing the Choir altar or inventing a chapel/stair alias.",
+      "evidence": [
+        {
           "contentId": "TheSunkenChapel",
           "source": {
             "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
@@ -20694,26 +20729,32 @@
           }
         },
         {
-          "contentId": "TheSunkenStair",
+          "contentId": "TheDeepWell",
           "source": {
             "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
             "path": "src/layer4-drowned-galleries.twee",
             "span": {
-              "startLine": 508,
-              "endLine": 534
+              "startLine": 838,
+              "endLine": 883
             },
             "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
             "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
-            "passageSha256": "cb6d4fb9f4680493a92547b18c5a9e5cd478b4ff255146ac630a113d06ac9258",
-            "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheSunkenStair.twee"
+            "passageSha256": "57e9c63a322101c6f51815e77a019507c777e2a221c3b285d1e6128229fee7b5",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheDeepWell.twee",
+            "descriptionSelection": {
+              "startLine": 864,
+              "endLine": 871,
+              "label": "Initial uncleared gathering: the Glut and its lesser golem",
+              "sha256": "27486c649e91690aa899fc78a9aab31b70c6e6b4528a51244cb709dbe198bfc3"
+            }
           },
           "selectedImage": {
-            "path": "assets/illustrations/rooms/L4/TheSunkenStair-v2.png",
-            "sha256": "62054118ffeb25df923c3148b686dd75802f49004c847abb00e4f80192a9e934"
+            "path": "assets/illustrations/rooms/L4/TheDeepWell-v1.png",
+            "sha256": "bd68bffa2a8ea75d520f2a34a20559548cad0ed6615e466803b11dba82603413"
           },
           "selectedRecord": {
-            "path": "art-source/room-illustrations/L4/TheSunkenStair/v2.record.json",
-            "sha256": "14057174508989aea5f33e8bf193ac368fa60c39b4e0cfe3ec0ec7b6533de99d"
+            "path": "art-source/room-illustrations/L4/TheDeepWell/v1.record.json",
+            "sha256": "9bb863b38f578bc4d09733435ea72b0a2c911bff3937a64d599f434d9eb348ed"
           }
         }
       ],
@@ -23358,7 +23399,7 @@
     {
       "code": "FORM_NOT_MEASURED",
       "contentId": "TheWheel",
-      "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability."
+      "reason": "Wheel-of-fortune gambling station at the Games row end, with onward LostAndFound and return Games links. The upright wheel object is not a vertical navigation link. Distinct original wagering actions/links are retained; no item or behavior is supplied."
     },
     {
       "code": "FORM_NOT_MEASURED",

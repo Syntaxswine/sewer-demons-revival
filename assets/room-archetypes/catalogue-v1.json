@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "profile": "room-archetypes-v1",
-  "libraryVersion": "a5.1-early-1",
+  "libraryVersion": "a5.1-early-2",
   "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
   "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
   "evidence": {
@@ -1701,7 +1701,7 @@
       "physicalLocationId": "TheWheel",
       "archetypeId": null,
       "status": "requires-special",
-      "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+      "reason": "Wheel-of-fortune gambling station at the Games row end, with onward LostAndFound and return Games links. The upright wheel object is not a vertical navigation link. Distinct original wagering actions/links are retained; no item or behavior is supplied.",
       "storyAnchorId": null,
       "portBindings": []
     },
@@ -2768,15 +2768,26 @@
       "kind": "ordering",
       "contentIds": [
         "TheDrownedChoir",
-        "TheSunkenChapel",
         "TheSunkenStair"
       ],
       "passageIds": [
         "TheDrownedChoir",
-        "TheSunkenChapel",
         "TheSunkenStair"
       ],
-      "evidence": "source-and-selected-art: Descent is BEHIND altar; lower arch is fully flooded, not an air-filled onward doorway. Exact source/image/record byte references: art-source/room-archetypes/source-art-catalogue.json#l4.choir-stair"
+      "evidence": "source-and-selected-art: SunkenStair opens BEHIND the DrownedChoir altar and returns to DrownedChoir; lower arch is fully flooded, not an air-filled onward doorway. This is not the separate SunkenChapel. Exact source/image/record byte references: art-source/room-archetypes/source-art-catalogue.json#l4.choir-stair"
+    },
+    {
+      "relationId": "l4.chapel-well",
+      "kind": "ordering",
+      "contentIds": [
+        "TheSunkenChapel",
+        "TheDeepWell"
+      ],
+      "passageIds": [
+        "TheSunkenChapel",
+        "TheDeepWell"
+      ],
+      "evidence": "source-and-selected-art: TheDeepWell is sunk in the separate SunkenChapel floor and returns to SunkenChapel. Preserve that well/chapel relationship without sharing the Choir altar or inventing a chapel/stair alias. Exact source/image/record byte references: art-source/room-archetypes/source-art-catalogue.json#l4.chapel-well"
     },
     {
       "relationId": "l4.sump-approach",
@@ -4447,7 +4458,7 @@
         "TheWheel:exit:1"
       ],
       "code": "FORM_NOT_MEASURED",
-      "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability."
+      "reason": "Wheel-of-fortune gambling station at the Games row end, with onward LostAndFound and return Games links. The upright wheel object is not a vertical navigation link. Distinct original wagering actions/links are retained; no item or behavior is supplied."
     },
     {
       "unresolvedId": "pending.104.TheAbscess",

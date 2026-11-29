@@ -59,7 +59,7 @@ def build():
         code='A5_EARLY_ONE_SHELL',reason='One new measured candidate precedes the requested 3–6 initial forms. Genuine multi-location measured reuse remains unproved.'),
         dict(unresolvedId='native.floor-map',contentIds=['TheLimeVault'],sourceExitIds=[],
         code='INSTALLED_PROVIDER_UNPROVED',reason='Later assembled mates need explicit common physical-floor binding and independent public SDK motion proof; this record supplies neither.')]
-    out=dict(schemaVersion=1,profile='room-archetypes-v1',libraryVersion='a5.1-early-1',
+    out=dict(schemaVersion=1,profile='room-archetypes-v1',libraryVersion='a5.1-early-2',
         catalogueDigest=CONTENT_DIGEST,artSelectionCommit=ART_COMMIT,
         evidence={'kind':'authored-candidate','label':'Artist A5.1 catalogue and A5.2 first empty LimeVault shell; not accepted native or installed provider','authoringCommit':None},
         materialProfiles=[dict(levelId=p['levelId'],profileId=p['profileId'],label=p['label'],roles=['structure','surface','accent','atmosphere']) for p in design['realmProfiles']],
