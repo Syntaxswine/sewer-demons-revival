@@ -1,0 +1,234 @@
+{
+  "schemaVersion": 1,
+  "profile": "reviewed-room-archetype-input-v1",
+  "status": "accepted-measured-authoring-input",
+  "artistCommit": "039e34279b46198ccece42509cb9c270e1414afe",
+  "artistTree": "fb68520da4ffc0ac832f8ab3848d5fe0f1d42c0d",
+  "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+  "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+  "previousSelection": {
+    "commit": "3773c0a28aea1e50f5122a26962860d8d161a6f6",
+    "path": "source/room-archetype-selection-v2.json",
+    "sha256": "cde526179e7b033a81704b7277f2c84992bb10349f651e7e8b484bf78c536c1c"
+  },
+  "design": {
+    "path": "assets/room-archetypes/catalogue-v3.json",
+    "sha256": "b2abe617ced67a2a2045a114048c32d45a0c3a48814561343f3b3545f91bc3c7"
+  },
+  "sourceArtLedger": {
+    "path": "art-source/room-archetypes/l3-measured-v1/source-art-catalogue.json",
+    "sha256": "3c209b215860dc74d0dc891ddc279e707ec20ff9560eb2f27a15198126cb0c55"
+  },
+  "counts": {
+    "canonicalEntries": 187,
+    "passageDispositions": 245,
+    "realmProfiles": 9,
+    "formFamilies": 7,
+    "directAliases": 15,
+    "protectedRelations": 42,
+    "measuredForms": 6,
+    "newL3Profiles": 3,
+    "incidentSourceExits": 15,
+    "sourceContexts": 9
+  },
+  "archetypes": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheLimeVault"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+        "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+        "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/authoring-check.json",
+        "sha256": "77bda7e06348db71675e4b0cce16298deada895ed431a2c6ddde6e69acccd68c"
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheGaugeHouse"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+        "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+        "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/authoring-check.json",
+        "sha256": "71eb1563c73ba476a51f6af2442906d9b7a977a926139242084ae950af6dd2c2"
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheSumpVault"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+        "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/visual-manifest.json",
+        "sha256": "afc55acb7d2b4659e1dc924fcf014117c7cf2ed98d3d6f5f3c78cac964e81d63"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/authoring-check.json",
+        "sha256": "e620ec9d357062be2695838129e1a67c2d21daacf1236f6d027aed1e6ade1d84"
+      }
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheChokedArch"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+        "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/visual-manifest.json",
+        "sha256": "bf1a697590221d180e0b540055479889b8bebbfb39ae6e44eb8fda12b7f32349"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/authoring.json",
+        "sha256": "ca9dd382fdb5f91fee06bfefa8b736eef3e69657f7e0fc924df44236e4608afb"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/complexity.json",
+        "sha256": "6a7e07c73e7b8e603e40779958daa53b589ea31ee747b378b3771fac7a25c5fc"
+      }
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheCounterweight"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+        "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+        "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/authoring.json",
+        "sha256": "c024231f5f2089d6e39f27bf591a34becf28c666b6fca49d1fbf7c1d967b6a24"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/complexity.json",
+        "sha256": "42a2aaf04fa0d7e0d66973cb4f4ba74100d5c208868ad91d4f847e1c6238fca4"
+      }
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheDeadLetterDrain"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+        "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/visual-manifest.json",
+        "sha256": "a01bc206e6e1b150375b51f6f9a9f22f89d130cb762c01703e1439f656ffdf0e"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/authoring.json",
+        "sha256": "c54086f5a0421dbb05d89389b3f1003f991f4f96c5b159d360c98f0bc089e88e"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/complexity.json",
+        "sha256": "8fb7dd2fc1f9d8a9032e22d62d10d727706ce7a885467be0964679ebd31e19ab"
+      }
+    }
+  ],
+  "authoringArrangement": {
+    "path": "assets/room-archetypes/l3-measured-v1/authoring-arrangement.json",
+    "sha256": "63e503e6d105d4b9bf2253ddd4581a826ffc334bf0590f42803a09d2d407eb07",
+    "scope": "Artist authoring evidence only; not a C6 RoomAssembly or production bundle",
+    "internalMates": 3,
+    "evidenceFloorId": "evidence.l3-flat-h0",
+    "assemblyFloorId": null,
+    "nativeProviderFloorId": null
+  },
+  "evidence": {
+    "headless": {
+      "path": "docs/art/room-archetypes/l3-measured-v1/headless-evidence.json",
+      "sha256": "912fed4431d7e5430662a2be6a977a4a87130df10ea52987ee45d879a8278618"
+    },
+    "publicQuery": {
+      "path": "assets/room-archetypes/l3-measured-v1/public-query-check.json",
+      "sha256": "dd79450229b594d1970ce96a71138335a5265b36e256db359e9a240be1aacf23"
+    },
+    "views": {
+      "path": "docs/art/room-archetypes/l3-measured-v1/view-provenance.json",
+      "sha256": "dbbe402128dd09c277ea41cfbe00ea48d166947315f4a57b37ab939e46f36c10"
+    },
+    "frozenEarlierInputs": {
+      "path": "art-source/room-archetypes/l3-measured-v1/frozen-inputs.json",
+      "sha256": "d91e6d9de2529a40515515112a995da7caa4a394de72918a2f9e79093800b3a5"
+    },
+    "sharedReuse": {
+      "path": "assets/room-archetypes/l3-measured-v1/reuse.json",
+      "sha256": "a4d456cf7df5d78f0fb019b2ab8e9903437ac98bb9440e98ea87c9aebaab0581"
+    }
+  },
+  "authoringVerification": {
+    "rawDesignAuthoringCommit": null,
+    "originalRawBytesUnchanged": true,
+    "normalization": {
+      "path": "/design/evidence/authoringCommit",
+      "from": null,
+      "to": "039e34279b46198ccece42509cb9c270e1414afe",
+      "scope": "external public data/query verification only; no runtime input adoption"
+    },
+    "normalizedDesignDigest": "76837da48881120940c320b49ee1446117d8ed459aba2ed0580a8f48967bc22b",
+    "normalizedLibraryId": "room-library:97e2bc45973feec580fae06bfde1ba68d5515f52b16a8c132aa22b0e1881a295",
+    "checkedLocalPaths": {
+      "old-drain.choked-approach": 30,
+      "old-drain.counterweight-side": 6,
+      "old-drain.dead-letter-terminal": 12
+    }
+  },
+  "decisions": {
+    "lowChoke": "Below standing height in both original source states; no typed standing port or source effect.",
+    "counterweight": "Empty machine/state clearance; original conditional entry and unconditional return retained.",
+    "drain": "Finite return-side floor only; terminal closed, no water floor or invented Crawl inlet.",
+    "Cistern": "Accepted +0.10 m aperture refinement is measured; external endpoint remains unbuilt.",
+    "materials": "New original broad neutral patches; final human feedback/tiling and game lighting remain open."
+  },
+  "guarantees": {
+    "earlierArtAndProposalBytesUnchanged": true,
+    "sourceAssociationsRetained": true,
+    "measuredAuthoringReviewed": true,
+    "localQueryEvidenceChecked": true,
+    "nativeProviderProved": false,
+    "connectedCampaignProved": false,
+    "authoredGameplayProved": false,
+    "runtimeVisualFilesAdopted": false
+  },
+  "limits": [
+    "Authored dimensions and conservative query/mesh evidence, not image-derived scale or installed movement.",
+    "Query-sidecar and complete visual-resource identities remain separate.",
+    "The arrangement names one comparison floor; assembly/native mappings and all source-entry triggers remain unbound.",
+    "No C6 bundle schema or default runtime-input selection is extended. Current C6 reviewed/native entry still selects the original first vault.",
+    "Machine/item/cast/state/loot/rest/corruption effects are unexecuted; existing source semantics remain data."
+  ]
+}

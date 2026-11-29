@@ -6,4 +6,5 @@ export {resolvePhysicalLocations,createRoomLibrary,validateRoomLibrary} from './
 export {ASSEMBLER_VERSION,assembleCampaignRooms,validateRoomAssembly,encodeRoomAssembly,decodeRoomAssembly,createRoomAssemblyStore} from './assembly.mjs';
 export {reviewedRoomSelection,createReviewedRoomInput,getReviewedRoomInput,validateReviewedRoomInput} from './reviewed.mjs';
 export {inspectRoomPaths} from './local-paths.mjs';
-export {reviewedRoomSetSelection,getReviewedRoomSetExample} from './reviewed-set.mjs';
+export {reviewedRoomSetSelection,getReviewedRoomSetExample,createReviewedRoomSetInput,getReviewedRoomSetInput,validateReviewedRoomSetInput} from './reviewed-set.mjs';
+export {createReviewedRoomSetPacket,validateReviewedRoomSetPacket,encodeReviewedRoomSetPacket,decodeReviewedRoomSetPacket,createReviewedRoomSetStore} from './reviewed-set-packet.mjs';
