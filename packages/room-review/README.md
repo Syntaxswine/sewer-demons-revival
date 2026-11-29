@@ -132,3 +132,13 @@ reports with explicit provenance; `--check` reproduces them without writing.
 Generation occurs in this offline adapter, never in the review projection.
 See the [bounded producer handoff](../../docs/ui/room-review/c6-1-follow-up.md)
 for accounting, commands and limitations.
+
+The next bounded entry is [vault.mjs](vault.mjs): `projectVaultReview` and
+`renderVaultReport` over accepted C6.2 first-vault input/local evidence. Its
+[portable actual-input review](../../docs/ui/room-review/first-vault/index.html)
+keeps the main page compact, separates the full ledgers and distinguishes twelve
+local query paths from zero campaign placement. The copied A3 reference is
+unchanged and review-only. See the [scope/API/reproduction notes](../../docs/ui/room-review/first-vault.md).
+This new entry is deliberately Node-only (`node:crypto` for exact original-file
+hashes), has no filesystem/host/SDK dependency, and adds no root export or browser
+layout acceptance claim.
