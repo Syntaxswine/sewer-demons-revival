@@ -13,8 +13,8 @@ export interface RoomSetNativeDefinition extends Omit<RoomFormNativeDefinition,'
   readonly sourceContext:RoomSetNativeSourceContext;readonly movement:typeof ROOM_SET_NATIVE_MOVEMENT;
 }
 export interface RoomSetNativeProbe extends Omit<RoomFormNativeProbe,'definition'> {readonly definition:RoomSetNativeDefinition}
-/** Early gate enables Counterweight only. Other known v3 IDs explicitly refuse
- * ROOM_SET_NATIVE_EVIDENCE_PENDING until interface/example review. */
+/** Compiles one fixed v3 form. Availability is separate stage metadata;
+ * independent query worlds do not provide assembly or source-entry authority. */
 export function compileReviewedRoomSetNative(options:RoomSetNativeOptions):RoomSetNativeDefinition;
 export function validateRoomSetNativeDefinition(value:unknown,expectedContextId?:string):RoomSetNativeDefinition;
 export function encodeRoomSetNativeDefinition(value:unknown,expectedContextId?:string):string;

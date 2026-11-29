@@ -7,7 +7,7 @@ import {validateSourceWorld} from 'sewer-demons-revival/campaign';
 import {getRoomNativeSetIdentity,ROOM_SET_NATIVE_AVAILABILITY} from 'sewer-demons-revival/room-library/set';
 assert.throws(()=>import.meta.resolve('@nautilus-engine/core/world'),{code:'ERR_MODULE_NOT_FOUND'});
 assert.equal(getRoomNativeSetIdentity().forms.length,6);
-assert.equal(ROOM_SET_NATIVE_AVAILABILITY.filter(f=>f.enabled).length,1);
+assert.equal(ROOM_SET_NATIVE_AVAILABILITY.filter(f=>f.enabled).length,6);
 assert.equal(reviewedRoomSetSelection.files.length,14);
 assert.equal(getReviewedRoomSetExample().archetype.archetypeId,'old-drain.counterweight-side');
 const reviewed=process.argv.includes('--reviewed');
@@ -26,7 +26,7 @@ if(reviewed){
 }
 const report={schemaVersion:1,profile:'c6-pure-public-package-proof-v1',scope:reviewed?'reviewed-authoring-query-only':'test-only',coreInstalled:false,
   imports:['sewer-demons-revival/room-library','sewer-demons-revival/campaign','sewer-demons-revival/room-library/set'],sourceIndexId,
-  nativeSetIdentity:{setId:getRoomNativeSetIdentity().setId,forms:6,enabledExamples:1,completeSetNativeEvidence:false},
+  nativeSetIdentity:{setId:getRoomNativeSetIdentity().setId,forms:6,enabledForms:6,completeSetNativeEvidence:false},
   worldId:world.worldId,libraryId:library.libraryId,assemblyId:assembly.assemblyId,exactRestore:true,
   nativeProviderProved:false,renderedGeometryProved:false,authoredGameplayProved:false,...(reviewed?{reviewedInput}:{})};
 writeFileSync(new URL('proof.json',import.meta.url),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));

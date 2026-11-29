@@ -1,0 +1,258 @@
+{
+  "schemaVersion": 1,
+  "profile": "native-set-counterweight-current-compatibility-v1",
+  "scope": "positive-first-checkpoint-compatibility-only",
+  "setId": "room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0",
+  "contextId": "room-set-form-context:b85a5e3599de89e5c263ab0f8e6e17173ca97c705396abb95983c5d0aa729e8b",
+  "bindingId": "room-set-native:0b3c0201e94675d42fac35d0c94eeb3856049ec9ddca2ab4449f3532dad361a6",
+  "source": {
+    "setId": "room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0",
+    "contextDigest": "94ce579503f57624c0ad791c36da83e960a54df3e0b58d408ee9e34196d323c0",
+    "inputId": "room-set-input:53209678e0e814f7c6b4344fad56e231a7c7fee47cd93e9b05e881e011013b15",
+    "libraryId": "room-library:97e2bc45973feec580fae06bfde1ba68d5515f52b16a8c132aa22b0e1881a295",
+    "selectionId": "room-reviewed-set-selection:a3d74c043bcaeedb6ac5dee1b3690657678198513168a761c8309c77de514869",
+    "sourceIndexId": "room-source:ebfc931807bacd8b433e2ea3c167c4d37740c65c896d5ed9ba862a6c80040b5c",
+    "artistCommit": "039e34279b46198ccece42509cb9c270e1414afe",
+    "archetypeId": "old-drain.counterweight-side",
+    "revision": 1,
+    "formDigest": "9b3b3d2205ececa920cae39ffd92fd05b6a958fe3fdccec83347ba52475139eb",
+    "geometryRef": {
+      "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+      "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+    },
+    "queryBytes": 63850,
+    "sourceLedgerDigest": "5214b6a2b032bd28c969e0eb8188a4b76b0a007292b13139a918fba93f11386e",
+    "contentIds": [
+      "TheCounterweight"
+    ],
+    "passageIds": [
+      "TheCounterweight"
+    ],
+    "sourceExitIds": [
+      "TheCounterweight:exit:0"
+    ],
+    "visualManifestRef": {
+      "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+      "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+      "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+    },
+    "visualScope": "reference-only"
+  },
+  "sourceContext": {
+    "contentBindings": [
+      {
+        "contentId": "TheCounterweight",
+        "passageIds": [
+          "TheCounterweight"
+        ],
+        "physicalLocationId": "TheCounterweight",
+        "archetypeId": "old-drain.counterweight-side",
+        "status": "archetype",
+        "reason": "Measured ordinary empty region with protected low/terminal/machine/source boundaries explicitly unbound; authoring arrangement separate.",
+        "storyAnchorId": "story.centre",
+        "portBindings": [
+          {
+            "sourceExitId": "TheCounterweight:exit:0",
+            "portId": "port.return"
+          }
+        ]
+      }
+    ],
+    "sourceExits": [
+      {
+        "exitId": "TheChokedArch:exit:1",
+        "passageId": "TheChokedArch",
+        "targetPassageId": "TheCounterweight",
+        "expression": null,
+        "fromContentId": "TheChokedArch",
+        "toContentId": "TheCounterweight",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "actionLabel": "\"To the counterweight-house, to work the old mechanism\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 123
+        }
+      },
+      {
+        "exitId": "TheCounterweight:exit:0",
+        "passageId": "TheCounterweight",
+        "targetPassageId": "TheChokedArch",
+        "expression": null,
+        "fromContentId": "TheCounterweight",
+        "toContentId": "TheChokedArch",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the choked arch\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 168
+        }
+      }
+    ],
+    "sourceEffects": [
+      {
+        "effectId": "TheCounterweight:effect:0",
+        "passageId": "TheCounterweight",
+        "macro": "set",
+        "source": "$archCleared to true",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "trigger": "action",
+        "line": 158
+      },
+      {
+        "effectId": "TheCounterweight:effect:1",
+        "passageId": "TheCounterweight",
+        "macro": "set",
+        "source": "_f to random(2, 4)",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "trigger": "action",
+        "line": 158
+      },
+      {
+        "effectId": "TheCounterweight:effect:2",
+        "passageId": "TheCounterweight",
+        "macro": "set",
+        "source": "_got to setup.gainCoins(_f)",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "trigger": "action",
+        "line": 158
+      }
+    ],
+    "dynamicExits": [],
+    "relations": [
+      {
+        "relationId": "l3.choke-control",
+        "kind": "ordering",
+        "contentIds": [
+          "TheChokedArch",
+          "TheCounterweight",
+          "TheLimeVault"
+        ],
+        "passageIds": [
+          "TheChokedArch",
+          "TheCounterweight",
+          "TheLimeVault"
+        ],
+        "evidence": "source-and-selected-art: Collapsed low choke, separate counterweight side approach and dry lime refuge remain one local system. Exact source/image/record byte references: art-source/room-archetypes/source-art-catalogue.json#l3.choke-control"
+      }
+    ],
+    "unresolved": [
+      {
+        "unresolvedId": "l3-measured.source-state",
+        "contentIds": [
+          "TheCounterweight",
+          "TheChokedArch"
+        ],
+        "sourceExitIds": [],
+        "code": "SOURCE_STATE_NOT_IMPLEMENTED",
+        "reason": "Empty machine/state clearance does not execute archCleared, corruption, water/air, source gates, rest, loot or rewards."
+      },
+      {
+        "unresolvedId": "l3-measured.campaign",
+        "contentIds": [
+          "TheChokedArch",
+          "TheCounterweight",
+          "TheLimeVault",
+          "TheDeadLetterDrain"
+        ],
+        "sourceExitIds": [],
+        "code": "AUTHORING_FIXTURE_ONLY",
+        "reason": "Separate arrangement has explicit evidence floor and three measured collar mates; no C6 bundle/campaign/native mapping or source-entry trigger."
+      }
+    ]
+  },
+  "negative": [
+    {
+      "kind": "resealed-set",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-context-source",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-world",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-query",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-body",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-limits",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-claim",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "wrong-external-context",
+      "code": "ROOM_SET_NATIVE_CONTEXT"
+    },
+    {
+      "kind": "oversized-decoder",
+      "code": "DATA_BUDGET"
+    },
+    {
+      "kind": "oversized-constructor",
+      "code": "DATA_BUDGET"
+    },
+    {
+      "kind": "old-sump-shape-new-decoder",
+      "code": "ROOM_SET_NATIVE_PROFILE"
+    },
+    {
+      "kind": "new-set-shape-old-sump-decoder",
+      "code": "ROOM_FORM_NATIVE_PROFILE"
+    }
+  ],
+  "totals": {
+    "actualForms": 1,
+    "pathViews": 6,
+    "stationaryViews": 2,
+    "walkedViews": 4,
+    "bodyInputs": 9,
+    "acceptedBodyInputs": 7,
+    "refusedBodyInputs": 2,
+    "solverSegments": 8,
+    "fullLaneWidthM": 1,
+    "fullLaneHeightM": 2.4,
+    "laneInputs": 2,
+    "actualBentSlides": 1,
+    "unmatchedPortRefusals": 2,
+    "completeRestores": 1,
+    "negativeCases": 12
+  },
+  "guarantees": {
+    "completeSetInputIdentified": true,
+    "completeSetNativeEvidence": false,
+    "sourceEntryBound": false,
+    "campaignPlacementProved": false,
+    "storyExecuted": false,
+    "renderedGeometryProved": false
+  },
+  "limitations": [
+    "Current six-form availability. The five deferred-form negatives belong only to the preserved early report/archive and were not asserted here.",
+    "Source conditions/effects/machine reservation are immutable data, not executed gates, work, clock or items.",
+    "Full1m×2.4m box lane is a separate query actor. The human stays1.75m/r.25/speed2.4.",
+    "No assembly, source trigger, neighbour, v4/L6 geometry, renderer or Pages authority."
+  ]
+}

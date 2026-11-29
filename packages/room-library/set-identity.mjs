@@ -6,7 +6,7 @@ export const ROOM_SET_NATIVE_PROFILE='room-native-six-form-disc-v1';
 export const ROOM_SET_NATIVE_MOVEMENT=freeze({id:'room-set-native-disc-slide-square-v1',sdkProfile:'disc-slide-v1',support:'exact-square-union-v1',contacts:'public-disc-segments-v1',unmatedPorts:'whole-step-refusal-v1',maxInputSeconds:.25});
 export const ROOM_SET_NATIVE_FORM_IDS=freeze(['dry-masonry-vaulted-bay','dry-service-cell.gauge-flat','dry-service-cell.sump-vaulted','old-drain.choked-approach','old-drain.counterweight-side','old-drain.dead-letter-terminal']);
 export const ROOM_SET_NATIVE_EXAMPLE='old-drain.counterweight-side';
-export const ROOM_SET_NATIVE_AVAILABILITY=freeze(ROOM_SET_NATIVE_FORM_IDS.map(archetypeId=>({archetypeId,enabled:archetypeId===ROOM_SET_NATIVE_EXAMPLE,code:archetypeId===ROOM_SET_NATIVE_EXAMPLE?'INTERFACE_EXAMPLE':'NATIVE_EVIDENCE_PENDING'})));
+export const ROOM_SET_NATIVE_AVAILABILITY=freeze(ROOM_SET_NATIVE_FORM_IDS.map(archetypeId=>({archetypeId,enabled:true,code:'INSTALLED_PER_FORM'})));
 const coreSHA='4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20';
 need(engine.archiveSHA256===coreSHA&&engine.commit==='5d19e6198b25e14ef98caf8dbad04ba739f96506'&&engine.tree==='4504277cc6576a7c425c1c6668aa82041403c4bc','ROOM_SET_NATIVE_ENGINE_IDENTITY','/engine');
 export const roomSetEngineIdentity=freeze({packageName:engine.packageName,packageVersion:engine.packageVersion,commit:engine.commit,tree:engine.tree,archiveSHA256:coreSHA,payloadSHA256:engine.payloadSHA256});

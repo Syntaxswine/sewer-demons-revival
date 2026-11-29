@@ -1,148 +1,150 @@
-# Fixed v3 native-set interface and first example
+# Fixed v3 per-form native queries
 
-C6.7's first checkpoint supplies the concrete six-form identity/types and one
-actual Counterweight SDK example. It does **not** supply complete-set native
-evidence. The new entry enables only `old-drain.counterweight-side`; the other
-five known v3 IDs refuse `ROOM_SET_NATIVE_EVIDENCE_PENDING` until this interface
-and example are reviewed. No full six-form run has been made at this gate.
+The opt-in `sewer-demons-revival/room-library/set/nautilus` entry now enables all
+six forms of the accepted v3 input. Its profile, body, solver, decoder and set/
+context/binding identities are the accepted C6.7 interface. Only availability
+metadata changes: each entry is enabled with code `INSTALLED_PER_FORM`.
+Availability remains outside immutable identities. There is no new runtime API.
 
-The original single-vault entry, Sump-only entry/profile, complete definitions,
-saves and every earlier golden are unchanged. In particular the old Sump entry
-still refuses all five of its other form IDs. Artist v4/eight-form and moving L6
-inputs are not selected. No renderer, Pages or consumer pin changes are made.
+These are six independent local query worlds. They are not a physical bundle,
+campaign placement, source-entry host or adoption of the Artist's arrangement.
+No story gate/effect, clock, item, renderer, Pages or v4/v5/L6 input is adopted.
+The original single-vault and Sump-only APIs/profiles/definitions/saves, joining
+fixture, pure input packets and all pre-C6.7 goldens remain unchanged. The old
+Sump entry continues to refuse its five other form IDs.
 
-## Pure identity and explicit availability
-
-`sewer-demons-revival/room-library/set` imports no SDK. It exports the exact six
-readonly `ROOM_SET_NATIVE_FORM_IDS`, `ROOM_SET_NATIVE_AVAILABILITY` and
-`getRoomNativeSetIdentity(input?)`. The default uses the frozen reviewed v3
-input; an explicit input is fully validated against all original selected bytes.
-The returned `RoomNativeSetIdentity` is immutable and contains:
-
-- Exact input/library/selection/source-index/Artist/source-ledger identities.
-- The unchanged core commit/tree/archive/payload identities.
-- The named native profile, standard human body and movement policy.
-- Six separate form digests, original query/manifest references, source identity,
-  local floors and declared port/lane metadata.
-
-Its profile is `room-native-v3-set-identity-v1`, with scope
-`fixed-v3-input-identity-only`. Local floors are authored query-metre floors;
-they are not native indices, assembly floors or campaign positions. The set ID
-is `room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0`.
-Availability is separate from that identity and from per-form binding identity.
-Enabling later evidence need not change a frozen Counterweight definition.
-
-## Opt-in SDK entry
-
-`sewer-demons-revival/room-library/set/nautilus` exposes:
+## Public boundary
 
 ```js
 import {compileReviewedRoomSetNative, createRoomSetNativeProbe,
   encodeRoomSetNativeDefinition, decodeRoomSetNativeDefinition}
   from 'sewer-demons-revival/room-library/set/nautilus';
 const definition = compileReviewedRoomSetNative({
-  archetypeId: 'old-drain.counterweight-side', quarterTurn: 0,
+  archetypeId: 'dry-service-cell.sump-vaulted', quarterTurn: 1,
   translation: {x: 16, y: 16, h: 2}
 });
 const probe = createRoomSetNativeProbe(definition, definition.contextId);
 const actor = probe.actorAt('standing.centre');
 const result = probe.walk(actor, {direction: {x: 1, y: 0}, seconds: .1});
-const save = encodeRoomSetNativeDefinition(definition);
-const restored = decodeRoomSetNativeDefinition(save, definition.contextId);
+const saved = encodeRoomSetNativeDefinition(definition);
+const restored = decodeRoomSetNativeDefinition(saved, definition.contextId);
 ```
 
-The public readonly declarations are [set.d.mts](set.d.mts) and
-[set-nautilus.d.mts](set-nautilus.d.mts). `RoomSetNativeFormId` names exactly the
-six v3 forms; the current availability table is checked before SDK construction.
-The new profile is `room-native-six-form-disc-v1`; movement identity is
-`room-set-native-disc-slide-square-v1`. Human height1.75m/radius.25m/speed2.4m/s,
-disc contacts, exact square support, actual solver segments and <=.25s inputs
-remain fixed. No default-world/player setup starts on import.
+Readonly declarations: [set.d.mts](set.d.mts) and
+[set-nautilus.d.mts](set-nautilus.d.mts). The pure `/room-library/set` entry imports
+no SDK. It exposes the six IDs, availability and `getRoomNativeSetIdentity`.
+An SDK-free metadata import is not a native-motion proof.
 
-Every per-form definition binds the complete set ID plus its exact source/form/
-query context. `sourceContext` retains physical-root-scoped content bindings,
-incoming and outgoing source exits, selected passage effects and any referenced
-preceding action effects, dynamic exits, relations and unresolved records.
-Conditions/effects are immutable data. They do not implement a gate or source
-entry. The full original source ledger remains bound by its digest and the
-unchanged pure input; these filtered records do not claim to execute that ledger.
+The set ID stays
+`room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0`.
+It binds the original selected input/library/source ledger, Artist commit,
+original query/manifest identities, body/movement and exact core identity.
+Per-form definitions retain their complete source/form/query/request context,
+proper rigid transforms, explicit local/native floor mapping and reverse IDs
+at most96 characters. The visual manifest is a reference identity only; query
+adoption does not prove rendered geometry. The set's identity scope remains
+`fixed-v3-input-identity-only`.
 
-Proper quarter turns and the explicit translation move the full finite geometry,
-normals, anchors, reservations and ports together. Original local floor heights
-map explicitly to derived SDK floor IDs/elevations/indices. Reverse IDs retain
-original form/query/local/source mesh identity and remain within96 characters.
-No mirror, rescale, wall cut, geometry repair or narrative-layer floor inference
-is accepted. Pure whole-foot/lane checks precede real SDK world/interactions/
-capability/binding/body validation. Full-width lane actors are separate SDK box
-measurements at their actual declared2.0m or2.4m height.
+| Form | Local floor h | Full declared lane | Physical limit retained |
+| --- | ---: | --- | --- |
+| dry-masonry-vaulted-bay | 0 | 1m x 2.4m | Distinct return/far collars; both unmatched |
+| dry-service-cell.gauge-flat | 0 | 1m x 2.0m | Back hatch is landmark/unresolved source route |
+| dry-service-cell.sump-vaulted | .6 | 1m x 2.0m | Dry raised floor; exterior/flood support unbuilt |
+| old-drain.choked-approach | 0 | 1m x 2.4m | Low squeeze is not a standing port |
+| old-drain.counterweight-side | 0 | 1m x 2.4m | Empty machine/state reservation; no work execution |
+| old-drain.dead-letter-terminal | 0 | 1m x 2.4m | Finite dry margin; closed terminal; Crawl/water unbuilt |
 
-The probe is stateless. `walk` returns actual contiguous public solver segments,
-and refuses a whole step at an unmatched port before unsupported footprint
-travel. Refusals have no motion/events. `validateRoomSetNativeDefinition`, its
-text decoder and the probe constructor share bounded full reconstruction from
-the fixed inputs. An external `expectedContextId` refuses swapped contexts;
-resealing a changed set/source/world/body/policy/limit claim cannot make it valid.
-Complete artifacts keep the8,000,000-byte/depth28/250,000-node data bound plus
-actual SDK limits. Future full evidence must use per-form saves if combining
-them would exceed this bound; the runtime budget is not expanded.
+The standard human remains height1.75m/radius.25m/speed2.4m/s, with <=.25s inputs.
+Movement is public `disc-slide-v1`, exact conservative square support and actual
+public solver segments. All segment endpoints/continuity and retained actors
+are checked. Refusals have no motion/events and preserve the caller's actor.
+Full1m lane actors use box queries at each actual declared height; they are
+separate measurements and are not admitted as the standard human.
 
-## The actual first example
+Source contexts retain physical-root-scoped bindings, incoming/outgoing exits,
+conditions, relevant original effects, dynamic states, relations and unresolved
+records. Those records do not execute source entry. Gauge's unconditional hatch
+and the conditional low-choke routes remain semantically present without typed
+standing ports or invented locks. Drain's Lime/Cistern identities are distinct;
+its unknown Crawl inlet has no invented native endpoint. Empty reservations
+remain empty. Narrative layers never become SDK floor indices.
 
-Counterweight's original query is
-`cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f`.
-Its four finite support panels and146 blockers produce150 SDK surfaces. The
-authored local dry floor0 maps to native elevation2/index0 under the example's
-translation. Its only ordinary port retains `TheCounterweight:exit:0`, not other
-forms' identically named return ports. The inward approach at local x1.2 is
-separate from the outer mating plane x1.75.
+## Validation and bounded restore
 
-The example preserves conditional incoming `TheChokedArch:exit:1`
-(`not ($archCleared)`), unconditional return, three original source effects and
-the empty machine-state reservation. There is no mechanism, arch-clearing work,
-clock, reward or special item execution. The measured form is not an adopted
-L3 arrangement, campaign instance, neighbour or source trigger.
+The unchanged compiler validates the full transformed finite geometry, anchors,
+body/whole-foot support and full declared lanes before public world/interaction/
+capability/binding checks. No wall cutting, rescaling, mirroring or support repair
+is performed. Every outward unmatched-port step is refused as a whole before
+its full footprint crosses the outer collar. Finite unsupported margins remain
+`NO_SUPPORT`; collision contacts are not permission to cross a semantic boundary.
 
-The installed example retains a complete definition and admitted actor restore,
-six directed anchor views (four walking/two stationary), separate1m×2.4m lane
-travel in both directions, an actual bent north-wall slide and short/large
-unmatched-port refusals. Its report explicitly records
-`completeSetNativeEvidence:false`. Five other new-entry forms remain deferred.
-Their eventual proof must preserve Gauge's unsupported hatch, low choke and
-Drain's finite dry margin/closed terminal/unknown Crawl and exterior endpoints.
+Definition validation, text decode and probe construction share complete bounded
+reconstruction. External context refuses a changed form/turn/translation. A
+resealed world/source/floor/body/policy/limit/reverse-ID/claim cannot substitute
+for the fixed original definition. The8,000,000-byte/depth28/250,000-node limit
+and SDK limits are unchanged. Each retained per-form artifact is independently
+bounded; there is no oversized combined runtime save and no state pruning.
+A stateless query probe is not a durable campaign host or a persistence policy.
 
-## Replay and remaining gate
+## Complete installed evidence
+
+`source/room-library/evidence/native-set-full/` contains separate complete
+checkpoints and reports per form, a shared-guard report, current Counterweight
+compatibility report and the first-stage provenance ledger. Per-form checkpoints
+retain all four proper-turn definitions, actual admitted path/port actors and
+restores, box lane traces and real human solver traces. Reports retain encoded
+world metrics/limits, reverse-mapped contacts, unmatched and finite-support
+refusals, context/tamper refusals and source context. Common unchanged guards
+are named `native-set-full-shared-v1` and exercised once for the shared runtime.
+
+Ordinary body paths/contact/sliding, full declared lanes and supported restores
+are separate evidence. Raised-height roof/header measurements are explicitly
+unsupported contact-only queries. The distant Drain terminal is checked as a
+solid by the public SDK, but no dry path to it is claimed: its intermediate
+water region has no support. No saved pose is edited to claim a walked arrival.
 
 ```sh
 npm run check
 npm test
-node tools/room-library/prove-installed.mjs --core-archive <reviewed-core.tgz> --set-example
-npm run test:installed -- --core-archive <reviewed-core.tgz> --evidence-dir tmp/c67-legacy-installed
+node tools/room-library/prove-installed.mjs --core-archive <reviewed-core.tgz> --set-full
+npm run test:installed -- --core-archive <reviewed-core.tgz> --evidence-dir tmp/c67-full-legacy
 node tools/room-library/prove-pure-package.mjs --reviewed
 ```
 
-The exact core archive stays
+The unchanged core archive SHA256 is
 `4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20`.
-The offline proof packs from an owned snapshot, installs outside source ancestry,
-hashes all core/game files and audits actual public imports. `--set-example`
-adds only this Counterweight case after all unchanged vault/contact/join/Sump
-goldens. Without the flag the prior proof path remains the default. Reports,
-archives and hashed restart sources remain in owned `tmp` output; disposable
-staging/consumers/caches are removed on exit. No server or browser is involved.
+The offline native proof packs from an owned snapshot, installs outside source
+ancestry, verifies exact core/game payloads, audits reachable public imports and
+executes real SDK movement. It replays every older golden against the current
+package before the new matrix. The expanded full consumer has a finite five-
+minute deadline; ordinary child commands retain the two-minute deadline.
+All disposable consumers/staging/cache are removed in finally; restart sources,
+archives, hashes and reports are retained. No preview/server is involved.
 
-The new fixed example is under
-`source/room-library/evidence/native-set-interface/`. Its interface/example must
-be reviewed before enabling or gathering full six-form installed evidence. No
-production bundle/campaign/source gate/clock/item/renderer/Pages authority is
-provided by either entry.
+## Preserved first checkpoint
 
-First-checkpoint validation: source check and516/516 regular tests, no skips;
-SDK-absent packed pure metadata import; installed example with all463 core and
-119 game payload files/345 real resolutions verified; every earlier vault,
-contact, joining and Sump golden reproduced unchanged. The unchanged required
-legacy suite passes C3/16, C4/23 with162 commands, and C5/four groups/four mid-route
-restores. The example has nine human inputs (seven accepted, two boundary
-refusals), eight actual solver segments, two separate full-lane inputs and17
-negative cases. Its three retained artifacts are11,715-byte set identity,
-293,239-byte complete checkpoints and9,179-byte report. No full six-form native
-evidence was run. The toy HTTP regression helper exited0 and released its port;
-all disposable package consumers/cache are removed. No preview/helper remains.
+All THREE `source/room-library/evidence/native-set-interface/` artifacts stay
+byte-identical. The old report's five `NATIVE_EVIDENCE_PENDING` negatives are
+historical assertions about the early gate, not current availability.
+`native-set-full/early-stage.json` pins that commit, original game archive
+`5d28bfed9ab325098bc6fc14b9a5cb391bf44224a879b73e4c29aa407893de70`,
+all eight original replay-source hashes and the three artifact hashes. Its
+historical replay uses that exact archive/source stage, with no current/sibling
+runtime substitution. It is never silently regenerated against this stage.
+
+Current `--set-full` also repeats Counterweight's identical positive definition,
+checkpoints and set identity. It writes `set-current-report.json`, which labels
+its scope as positive compatibility and excludes the historical pending cases.
+`--set-example` is the smaller current positive-compatibility proof. Without
+either flag the old native proof path remains the default. Neither current
+mode claims to replay the unchanged first historical report.
+
+Complete checkpoint validation: source checks and519/519 regular tests, no skips.
+The installed matrix retains24 proper-turn definitions,288 anchor views
+(248 walking/40 stationary),1,420 human inputs and1,356 real solver segments,
+40 declared full-height lanes/360 lane inputs,24 bent slides and76 contact
+cases. There are80 whole-step unmatched-port refusals,40 exact one-nanometre
+foot-overrun measurements,8 finite-Drain support refusals and40 admitted
+port-actor restores. Per-form negatives total54, plus16 named shared guards.
+The largest complete checkpoint file is3,178,026bytes, below the unchanged8MB
+bound. Exact totals/file identities are in the manifest.

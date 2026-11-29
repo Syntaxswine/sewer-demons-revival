@@ -36,16 +36,26 @@ const formPilot=runFormNativePilot();
 writeFileSync('form-native-checkpoints.json',JSON.stringify(formPilot.checkpoints,null,2)+'\n');
 writeFileSync('form-native-pilot.json',JSON.stringify(formPilot.report,null,2)+'\n');
 let setExample;
-if(process.argv.includes('--set-example')){
-  const {runSetNativeExample}=await import('./set-native-example.mjs');setExample=runSetNativeExample();
+if(process.argv.includes('--set-example')||process.argv.includes('--set-full')){
+  const {runSetNativeExample}=await import('./set-native-example.mjs');setExample=runSetNativeExample({stage:'complete-compatible'});
   canonicalRoomData(setExample.checkpoints);
   writeFileSync('set-identity.json',JSON.stringify(setExample.checkpoints.definition.setIdentity,null,2)+'\n');
-  writeFileSync('set-example-checkpoints.json',JSON.stringify(setExample.checkpoints,null,2)+'\n');writeFileSync('set-example-report.json',JSON.stringify(setExample.report,null,2)+'\n');
+  writeFileSync('set-example-checkpoints.json',JSON.stringify(setExample.checkpoints,null,2)+'\n');writeFileSync('set-current-report.json',JSON.stringify(setExample.report,null,2)+'\n');
+}
+let setFull;
+if(process.argv.includes('--set-full')){
+  const {runSetNativeFull}=await import('./set-native-full.mjs');setFull=runSetNativeFull({onForm(form,i){
+    for(const key of ['checkpoints','report']){
+      canonicalRoomData(form[key]);const text=JSON.stringify(form[key],null,2)+'\n';assert.ok(Buffer.byteLength(text)<=8_000_000);
+      writeFileSync('set-form-'+i+'-'+key+'.json',text);
+    }
+  }});
+  writeFileSync('set-full-report.json',JSON.stringify(setFull.report,null,2)+'\n');
 }
 await assert.rejects(import('@nautilus-engine/core/packages/interactions/index.js'),{code:'ERR_PACKAGE_PATH_NOT_EXPORTED'});
 assert.ok(imports.every(r=>!/(?:three|renderer|player-setup|default-world)/i.test(r.file)));
 const engineImports=[...new Set(imports.filter(r=>r.from?.startsWith('node_modules/sewer-demons-revival/')&&r.specifier.startsWith('@nautilus-engine/')).map(r=>r.specifier))].sort();
 assert.deepEqual(engineImports,['@nautilus-engine/core/capabilities','@nautilus-engine/core/interactions','@nautilus-engine/core/traversal','@nautilus-engine/core/world']);
 const report={schemaVersion:1,profile:'installed-room-native-proof-v1',coreFiles:provenance.files.length,coreMetadata:manifest.coreMetadata,gameFiles:manifest.gameFiles.length,allPayloadHashesVerified:true,privateEngineImportRefused:true,allResolvedFilesInsideConsumer:true,engineImports,imports,actualSdk:evidence.actualSdk,
-  contacts:contactEvidence.totals,joining:joined.report.totals,selectedForm:formPilot.report.totals,...(setExample?{setExample:setExample.report.totals}:{}),limitations:[...evidence.limitations,...contactEvidence.limitations,...joined.report.limitations,...formPilot.report.limitations,...(setExample?setExample.report.limitations:[])]};writeFileSync('installed-report.json',JSON.stringify(report,null,2)+'\n');
-console.log(JSON.stringify({coreFiles:report.coreFiles,gameFiles:report.gameFiles,resolutions:imports.length,...report.actualSdk,contacts:report.contacts,joining:report.joining,selectedForm:report.selectedForm,...(setExample?{setExample:report.setExample}:{})}));
+  contacts:contactEvidence.totals,joining:joined.report.totals,selectedForm:formPilot.report.totals,...(setExample?{setExample:setExample.report.totals}:{}),...(setFull?{setFull:setFull.report.totals}:{}),limitations:[...evidence.limitations,...contactEvidence.limitations,...joined.report.limitations,...formPilot.report.limitations,...(setExample?setExample.report.limitations:[]),...(setFull?setFull.report.limitations:[])]};writeFileSync('installed-report.json',JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({coreFiles:report.coreFiles,gameFiles:report.gameFiles,resolutions:imports.length,...report.actualSdk,contacts:report.contacts,joining:report.joining,selectedForm:report.selectedForm,...(setExample?{setExample:report.setExample}:{}),...(setFull?{setFull:report.setFull}:{})}));

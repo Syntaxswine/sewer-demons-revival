@@ -1,0 +1,1114 @@
+{
+  "schemaVersion": 1,
+  "profile": "native-set-per-form-evidence-v1",
+  "scope": "fixed-v3-local-installed-queries-only",
+  "archetypeId": "old-drain.counterweight-side",
+  "setId": "room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0",
+  "source": {
+    "setId": "room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0",
+    "contextDigest": "94ce579503f57624c0ad791c36da83e960a54df3e0b58d408ee9e34196d323c0",
+    "inputId": "room-set-input:53209678e0e814f7c6b4344fad56e231a7c7fee47cd93e9b05e881e011013b15",
+    "libraryId": "room-library:97e2bc45973feec580fae06bfde1ba68d5515f52b16a8c132aa22b0e1881a295",
+    "selectionId": "room-reviewed-set-selection:a3d74c043bcaeedb6ac5dee1b3690657678198513168a761c8309c77de514869",
+    "sourceIndexId": "room-source:ebfc931807bacd8b433e2ea3c167c4d37740c65c896d5ed9ba862a6c80040b5c",
+    "artistCommit": "039e34279b46198ccece42509cb9c270e1414afe",
+    "archetypeId": "old-drain.counterweight-side",
+    "revision": 1,
+    "formDigest": "9b3b3d2205ececa920cae39ffd92fd05b6a958fe3fdccec83347ba52475139eb",
+    "geometryRef": {
+      "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+      "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+    },
+    "queryBytes": 63850,
+    "sourceLedgerDigest": "5214b6a2b032bd28c969e0eb8188a4b76b0a007292b13139a918fba93f11386e",
+    "contentIds": [
+      "TheCounterweight"
+    ],
+    "passageIds": [
+      "TheCounterweight"
+    ],
+    "sourceExitIds": [
+      "TheCounterweight:exit:0"
+    ],
+    "visualManifestRef": {
+      "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+      "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+      "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+    },
+    "visualScope": "reference-only"
+  },
+  "sourceContext": {
+    "contentBindings": [
+      {
+        "contentId": "TheCounterweight",
+        "passageIds": [
+          "TheCounterweight"
+        ],
+        "physicalLocationId": "TheCounterweight",
+        "archetypeId": "old-drain.counterweight-side",
+        "status": "archetype",
+        "reason": "Measured ordinary empty region with protected low/terminal/machine/source boundaries explicitly unbound; authoring arrangement separate.",
+        "storyAnchorId": "story.centre",
+        "portBindings": [
+          {
+            "sourceExitId": "TheCounterweight:exit:0",
+            "portId": "port.return"
+          }
+        ]
+      }
+    ],
+    "sourceExits": [
+      {
+        "exitId": "TheChokedArch:exit:1",
+        "passageId": "TheChokedArch",
+        "targetPassageId": "TheCounterweight",
+        "expression": null,
+        "fromContentId": "TheChokedArch",
+        "toContentId": "TheCounterweight",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "actionLabel": "\"To the counterweight-house, to work the old mechanism\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 123
+        }
+      },
+      {
+        "exitId": "TheCounterweight:exit:0",
+        "passageId": "TheCounterweight",
+        "targetPassageId": "TheChokedArch",
+        "expression": null,
+        "fromContentId": "TheCounterweight",
+        "toContentId": "TheChokedArch",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the choked arch\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 168
+        }
+      }
+    ],
+    "sourceEffects": [
+      {
+        "effectId": "TheCounterweight:effect:0",
+        "passageId": "TheCounterweight",
+        "macro": "set",
+        "source": "$archCleared to true",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "trigger": "action",
+        "line": 158
+      },
+      {
+        "effectId": "TheCounterweight:effect:1",
+        "passageId": "TheCounterweight",
+        "macro": "set",
+        "source": "_f to random(2, 4)",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "trigger": "action",
+        "line": 158
+      },
+      {
+        "effectId": "TheCounterweight:effect:2",
+        "passageId": "TheCounterweight",
+        "macro": "set",
+        "source": "_got to setup.gainCoins(_f)",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "trigger": "action",
+        "line": 158
+      }
+    ],
+    "dynamicExits": [],
+    "relations": [
+      {
+        "relationId": "l3.choke-control",
+        "kind": "ordering",
+        "contentIds": [
+          "TheChokedArch",
+          "TheCounterweight",
+          "TheLimeVault"
+        ],
+        "passageIds": [
+          "TheChokedArch",
+          "TheCounterweight",
+          "TheLimeVault"
+        ],
+        "evidence": "source-and-selected-art: Collapsed low choke, separate counterweight side approach and dry lime refuge remain one local system. Exact source/image/record byte references: art-source/room-archetypes/source-art-catalogue.json#l3.choke-control"
+      }
+    ],
+    "unresolved": [
+      {
+        "unresolvedId": "l3-measured.source-state",
+        "contentIds": [
+          "TheCounterweight",
+          "TheChokedArch"
+        ],
+        "sourceExitIds": [],
+        "code": "SOURCE_STATE_NOT_IMPLEMENTED",
+        "reason": "Empty machine/state clearance does not execute archCleared, corruption, water/air, source gates, rest, loot or rewards."
+      },
+      {
+        "unresolvedId": "l3-measured.campaign",
+        "contentIds": [
+          "TheChokedArch",
+          "TheCounterweight",
+          "TheLimeVault",
+          "TheDeadLetterDrain"
+        ],
+        "sourceExitIds": [],
+        "code": "AUTHORING_FIXTURE_ONLY",
+        "reason": "Separate arrangement has explicit evidence floor and three measured collar mates; no C6 bundle/campaign/native mapping or source-entry trigger."
+      }
+    ]
+  },
+  "body": {
+    "bodyProfileId": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25,
+    "speedMps": 2.4,
+    "footprintM": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "movement": {
+    "id": "room-set-native-disc-slide-square-v1",
+    "sdkProfile": "disc-slide-v1",
+    "support": "exact-square-union-v1",
+    "contacts": "public-disc-segments-v1",
+    "unmatedPorts": "whole-step-refusal-v1",
+    "maxInputSeconds": 0.25
+  },
+  "contacts": [
+    {
+      "quarterTurn": 0,
+      "kind": "sidewall-slide",
+      "from": {
+        "id": "rsn.actor.76fbe412b65f37fd96544f00d48a3614b0c832d6deb67f0d78ccd24554a946cf",
+        "revision": 1,
+        "position": {
+          "x": 16.8,
+          "y": 16.4,
+          "h": 2
+        },
+        "floorId": "rsn.floor.5619b1458a8b6e590a9c216ae297a4d6d91e7b3d27e49a0e72577165a0a68764",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "to": {
+        "id": "rsn.actor.76fbe412b65f37fd96544f00d48a3614b0c832d6deb67f0d78ccd24554a946cf",
+        "revision": 2,
+        "position": {
+          "x": 17.14746993148269,
+          "y": 16.54999929289322,
+          "h": 2
+        },
+        "floorId": "rsn.floor.5619b1458a8b6e590a9c216ae297a4d6d91e7b3d27e49a0e72577165a0a68764",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "segments": [
+        {
+          "from": {
+            "x": 16.8,
+            "y": 16.4,
+            "h": 2
+          },
+          "to": {
+            "x": 16.94999929289322,
+            "y": 16.54999929289322,
+            "h": 2
+          }
+        },
+        {
+          "from": {
+            "x": 16.94999929289322,
+            "y": 16.54999929289322,
+            "h": 2
+          },
+          "to": {
+            "x": 17.14746993148269,
+            "y": 16.54999929289322,
+            "h": 2
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "id": "rsn.blocker.2bd7331e9e878c283b5e5afccd64ae5f84df0cc490c6f80c9df1f430477c543f",
+          "time": 0.3535533905932795,
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "initialOverlap": false,
+          "source": {
+            "nativeId": "rsn.blocker.2bd7331e9e878c283b5e5afccd64ae5f84df0cc490c6f80c9df1f430477c543f",
+            "kind": "blocker",
+            "localId": "blocker.wall.north.0.2.wall.panel",
+            "archetypeId": "old-drain.counterweight-side",
+            "querySHA256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+            "sourceIds": [
+              "wall.north.0.2.wall.panel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "quarterTurn": 0,
+      "kind": "unsupported-height-overhead-measurement-only",
+      "position": {
+        "x": 14.8333333335,
+        "y": 15.1044676695,
+        "h": 4.859999999999999
+      },
+      "source": {
+        "nativeId": "rsn.blocker.3370894be995da60b858b78e80f8b6b43d15cf8f51cff08c1516baad1def5721",
+        "kind": "blocker",
+        "localId": "blocker.roof.bay-0.strip-000",
+        "archetypeId": "old-drain.counterweight-side",
+        "querySHA256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+        "sourceIds": [
+          "roof.bay-0.strip-000"
+        ]
+      },
+      "raw": {
+        "ok": false,
+        "code": "BLOCKED",
+        "reason": "The way is blocked by rsn.blocker.3370894be995da60b858b78e80f8b6b43d15cf8f51cff08c1516baad1def5721."
+      },
+      "probeCode": "ROOM_SET_NATIVE_FLOOR"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "sidewall-slide",
+      "from": {
+        "id": "rsn.actor.0901580bfbd07c1167c3751e8126fad90d6b73a5cf44e4787b99f7bc88b414ff",
+        "revision": 1,
+        "position": {
+          "x": 15.6,
+          "y": 16.8,
+          "h": 2
+        },
+        "floorId": "rsn.floor.0df65f8b8455b84e079c0d79b88b6fade9700ac1c6b71f39d26a09cf20cd84a2",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "to": {
+        "id": "rsn.actor.0901580bfbd07c1167c3751e8126fad90d6b73a5cf44e4787b99f7bc88b414ff",
+        "revision": 2,
+        "position": {
+          "x": 15.450000707106781,
+          "y": 17.14746993148269,
+          "h": 2
+        },
+        "floorId": "rsn.floor.0df65f8b8455b84e079c0d79b88b6fade9700ac1c6b71f39d26a09cf20cd84a2",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "segments": [
+        {
+          "from": {
+            "x": 15.6,
+            "y": 16.8,
+            "h": 2
+          },
+          "to": {
+            "x": 15.450000707106781,
+            "y": 16.94999929289322,
+            "h": 2
+          }
+        },
+        {
+          "from": {
+            "x": 15.450000707106781,
+            "y": 16.94999929289322,
+            "h": 2
+          },
+          "to": {
+            "x": 15.450000707106781,
+            "y": 17.14746993148269,
+            "h": 2
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "id": "rsn.blocker.d866856662b652fec379fdef98d8d3d4dcb241fb1819d0ff4d049ff8586d7b1f",
+          "time": 0.3535533905932753,
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "initialOverlap": false,
+          "source": {
+            "nativeId": "rsn.blocker.d866856662b652fec379fdef98d8d3d4dcb241fb1819d0ff4d049ff8586d7b1f",
+            "kind": "blocker",
+            "localId": "blocker.wall.north.0.2.wall.panel",
+            "archetypeId": "old-drain.counterweight-side",
+            "querySHA256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+            "sourceIds": [
+              "wall.north.0.2.wall.panel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "unsupported-height-overhead-measurement-only",
+      "position": {
+        "x": 16.8955323305,
+        "y": 14.8333333335,
+        "h": 4.859999999999999
+      },
+      "source": {
+        "nativeId": "rsn.blocker.8ed7977461584626d330196d755e5509c43f348048cf953dcc685a90806f8a8b",
+        "kind": "blocker",
+        "localId": "blocker.roof.bay-0.strip-000",
+        "archetypeId": "old-drain.counterweight-side",
+        "querySHA256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+        "sourceIds": [
+          "roof.bay-0.strip-000"
+        ]
+      },
+      "raw": {
+        "ok": false,
+        "code": "BLOCKED",
+        "reason": "The way is blocked by rsn.blocker.3faf8b5a3eea58a9f8b4ee3fa7efa41630033fc89fae9a9ff2a78ff7d77d8eb7."
+      },
+      "probeCode": "ROOM_SET_NATIVE_FLOOR"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "sidewall-slide",
+      "from": {
+        "id": "rsn.actor.294b5550c3b95be53c65183c69f62c0e95971d033e67286ffcc92a39601f2c99",
+        "revision": 1,
+        "position": {
+          "x": 15.2,
+          "y": 15.6,
+          "h": 2
+        },
+        "floorId": "rsn.floor.9609221ce6919df199e7a47b3d2d18c60662f0963fa46bcb637223f0b0f25b80",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "to": {
+        "id": "rsn.actor.294b5550c3b95be53c65183c69f62c0e95971d033e67286ffcc92a39601f2c99",
+        "revision": 2,
+        "position": {
+          "x": 14.85253006851731,
+          "y": 15.450000707106781,
+          "h": 2
+        },
+        "floorId": "rsn.floor.9609221ce6919df199e7a47b3d2d18c60662f0963fa46bcb637223f0b0f25b80",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "segments": [
+        {
+          "from": {
+            "x": 15.2,
+            "y": 15.6,
+            "h": 2
+          },
+          "to": {
+            "x": 15.050000707106781,
+            "y": 15.450000707106781,
+            "h": 2
+          }
+        },
+        {
+          "from": {
+            "x": 15.050000707106781,
+            "y": 15.450000707106781,
+            "h": 2
+          },
+          "to": {
+            "x": 14.85253006851731,
+            "y": 15.450000707106781,
+            "h": 2
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "id": "rsn.blocker.a620f0ef83a972a5b51ac251081a5db584a2c7c24561196d4fc7eca252f0b289",
+          "time": 0.3535533905932753,
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "initialOverlap": false,
+          "source": {
+            "nativeId": "rsn.blocker.a620f0ef83a972a5b51ac251081a5db584a2c7c24561196d4fc7eca252f0b289",
+            "kind": "blocker",
+            "localId": "blocker.wall.north.0.2.wall.panel",
+            "archetypeId": "old-drain.counterweight-side",
+            "querySHA256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+            "sourceIds": [
+              "wall.north.0.2.wall.panel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "unsupported-height-overhead-measurement-only",
+      "position": {
+        "x": 17.1666666665,
+        "y": 16.8955323305,
+        "h": 4.859999999999999
+      },
+      "source": {
+        "nativeId": "rsn.blocker.363aefe1082cd526ecb3b7e7e14cf7f25558c125ff852a58308a109bd2667409",
+        "kind": "blocker",
+        "localId": "blocker.roof.bay-0.strip-000",
+        "archetypeId": "old-drain.counterweight-side",
+        "querySHA256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+        "sourceIds": [
+          "roof.bay-0.strip-000"
+        ]
+      },
+      "raw": {
+        "ok": false,
+        "code": "BLOCKED",
+        "reason": "The way is blocked by rsn.blocker.363aefe1082cd526ecb3b7e7e14cf7f25558c125ff852a58308a109bd2667409."
+      },
+      "probeCode": "ROOM_SET_NATIVE_FLOOR"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "sidewall-slide",
+      "from": {
+        "id": "rsn.actor.d56938a096b678cdbbd5df84943c275138959163277d07f5d626cd5579154fc1",
+        "revision": 1,
+        "position": {
+          "x": 16.4,
+          "y": 15.2,
+          "h": 2
+        },
+        "floorId": "rsn.floor.270d0a5574779a26236bcd5c09da31f63db7eeabf389268c90bb0b1dbccfe768",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "to": {
+        "id": "rsn.actor.d56938a096b678cdbbd5df84943c275138959163277d07f5d626cd5579154fc1",
+        "revision": 2,
+        "position": {
+          "x": 16.54999929289322,
+          "y": 14.852530068517309,
+          "h": 2
+        },
+        "floorId": "rsn.floor.270d0a5574779a26236bcd5c09da31f63db7eeabf389268c90bb0b1dbccfe768",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "segments": [
+        {
+          "from": {
+            "x": 16.4,
+            "y": 15.2,
+            "h": 2
+          },
+          "to": {
+            "x": 16.54999929289322,
+            "y": 15.05000070710678,
+            "h": 2
+          }
+        },
+        {
+          "from": {
+            "x": 16.54999929289322,
+            "y": 15.05000070710678,
+            "h": 2
+          },
+          "to": {
+            "x": 16.54999929289322,
+            "y": 14.852530068517309,
+            "h": 2
+          }
+        }
+      ],
+      "contacts": [
+        {
+          "id": "rsn.blocker.5cec7dc8f041f52e0ed840f5c01e17bcb4a62f4503c13f41c814a4adfbe3583a",
+          "time": 0.3535533905932795,
+          "normal": {
+            "x": -1,
+            "y": 0
+          },
+          "initialOverlap": false,
+          "source": {
+            "nativeId": "rsn.blocker.5cec7dc8f041f52e0ed840f5c01e17bcb4a62f4503c13f41c814a4adfbe3583a",
+            "kind": "blocker",
+            "localId": "blocker.wall.north.0.2.wall.panel",
+            "archetypeId": "old-drain.counterweight-side",
+            "querySHA256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+            "sourceIds": [
+              "wall.north.0.2.wall.panel"
+            ]
+          }
+        }
+      ]
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "unsupported-height-overhead-measurement-only",
+      "position": {
+        "x": 15.1044676695,
+        "y": 17.1666666665,
+        "h": 4.859999999999999
+      },
+      "source": {
+        "nativeId": "rsn.blocker.63d355b1d69f6a62a1291d182ed198fe45fc28827d7c4aeb93808fbf51b4b313",
+        "kind": "blocker",
+        "localId": "blocker.roof.bay-0.strip-000",
+        "archetypeId": "old-drain.counterweight-side",
+        "querySHA256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+        "sourceIds": [
+          "roof.bay-0.strip-000"
+        ]
+      },
+      "raw": {
+        "ok": false,
+        "code": "BLOCKED",
+        "reason": "The way is blocked by rsn.blocker.32a079d9645fb9fb4aa56ad59a04392c95dfaab27daf415088195e65bbd226b5."
+      },
+      "probeCode": "ROOM_SET_NATIVE_FLOOR"
+    }
+  ],
+  "boundaries": [
+    {
+      "quarterTurn": 0,
+      "portId": "port.return",
+      "kind": "one-nanometre-foot-overrun-standing-measurement-only",
+      "measurement": {
+        "id": "rsn.actor.76fbe412b65f37fd96544f00d48a3614b0c832d6deb67f0d78ccd24554a946cf",
+        "revision": 1,
+        "position": {
+          "x": 17.500000001,
+          "y": 16,
+          "h": 2
+        },
+        "floorId": "rsn.floor.5619b1458a8b6e590a9c216ae297a4d6d91e7b3d27e49a0e72577165a0a68764",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "rawLanding": {
+        "ok": true
+      },
+      "exact": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The complete square footprint needs measured support."
+      }
+    },
+    {
+      "quarterTurn": 0,
+      "portId": "port.return",
+      "magnitude": 0.0001,
+      "from": {
+        "id": "rsn.actor.76fbe412b65f37fd96544f00d48a3614b0c832d6deb67f0d78ccd24554a946cf",
+        "revision": 1,
+        "position": {
+          "x": 17.49999,
+          "y": 16,
+          "h": 2
+        },
+        "floorId": "rsn.floor.5619b1458a8b6e590a9c216ae297a4d6d91e7b3d27e49a0e72577165a0a68764",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "result": {
+        "ok": false,
+        "code": "ROOM_PORT_UNBOUND",
+        "reason": "The measured collar has no connected destination geometry.",
+        "events": []
+      }
+    },
+    {
+      "quarterTurn": 0,
+      "portId": "port.return",
+      "magnitude": 1,
+      "from": {
+        "id": "rsn.actor.76fbe412b65f37fd96544f00d48a3614b0c832d6deb67f0d78ccd24554a946cf",
+        "revision": 1,
+        "position": {
+          "x": 17.49999,
+          "y": 16,
+          "h": 2
+        },
+        "floorId": "rsn.floor.5619b1458a8b6e590a9c216ae297a4d6d91e7b3d27e49a0e72577165a0a68764",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "result": {
+        "ok": false,
+        "code": "ROOM_PORT_UNBOUND",
+        "reason": "The measured collar has no connected destination geometry.",
+        "events": []
+      }
+    },
+    {
+      "quarterTurn": 1,
+      "portId": "port.return",
+      "kind": "one-nanometre-foot-overrun-standing-measurement-only",
+      "measurement": {
+        "id": "rsn.actor.0901580bfbd07c1167c3751e8126fad90d6b73a5cf44e4787b99f7bc88b414ff",
+        "revision": 1,
+        "position": {
+          "x": 16,
+          "y": 17.500000001,
+          "h": 2
+        },
+        "floorId": "rsn.floor.0df65f8b8455b84e079c0d79b88b6fade9700ac1c6b71f39d26a09cf20cd84a2",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "rawLanding": {
+        "ok": true
+      },
+      "exact": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The complete square footprint needs measured support."
+      }
+    },
+    {
+      "quarterTurn": 1,
+      "portId": "port.return",
+      "magnitude": 0.0001,
+      "from": {
+        "id": "rsn.actor.0901580bfbd07c1167c3751e8126fad90d6b73a5cf44e4787b99f7bc88b414ff",
+        "revision": 1,
+        "position": {
+          "x": 16,
+          "y": 17.49999,
+          "h": 2
+        },
+        "floorId": "rsn.floor.0df65f8b8455b84e079c0d79b88b6fade9700ac1c6b71f39d26a09cf20cd84a2",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "result": {
+        "ok": false,
+        "code": "ROOM_PORT_UNBOUND",
+        "reason": "The measured collar has no connected destination geometry.",
+        "events": []
+      }
+    },
+    {
+      "quarterTurn": 1,
+      "portId": "port.return",
+      "magnitude": 1,
+      "from": {
+        "id": "rsn.actor.0901580bfbd07c1167c3751e8126fad90d6b73a5cf44e4787b99f7bc88b414ff",
+        "revision": 1,
+        "position": {
+          "x": 16,
+          "y": 17.49999,
+          "h": 2
+        },
+        "floorId": "rsn.floor.0df65f8b8455b84e079c0d79b88b6fade9700ac1c6b71f39d26a09cf20cd84a2",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "result": {
+        "ok": false,
+        "code": "ROOM_PORT_UNBOUND",
+        "reason": "The measured collar has no connected destination geometry.",
+        "events": []
+      }
+    },
+    {
+      "quarterTurn": 2,
+      "portId": "port.return",
+      "kind": "one-nanometre-foot-overrun-standing-measurement-only",
+      "measurement": {
+        "id": "rsn.actor.294b5550c3b95be53c65183c69f62c0e95971d033e67286ffcc92a39601f2c99",
+        "revision": 1,
+        "position": {
+          "x": 14.499999999,
+          "y": 16,
+          "h": 2
+        },
+        "floorId": "rsn.floor.9609221ce6919df199e7a47b3d2d18c60662f0963fa46bcb637223f0b0f25b80",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "rawLanding": {
+        "ok": true
+      },
+      "exact": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The complete square footprint needs measured support."
+      }
+    },
+    {
+      "quarterTurn": 2,
+      "portId": "port.return",
+      "magnitude": 0.0001,
+      "from": {
+        "id": "rsn.actor.294b5550c3b95be53c65183c69f62c0e95971d033e67286ffcc92a39601f2c99",
+        "revision": 1,
+        "position": {
+          "x": 14.500010000000001,
+          "y": 16,
+          "h": 2
+        },
+        "floorId": "rsn.floor.9609221ce6919df199e7a47b3d2d18c60662f0963fa46bcb637223f0b0f25b80",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "result": {
+        "ok": false,
+        "code": "ROOM_PORT_UNBOUND",
+        "reason": "The measured collar has no connected destination geometry.",
+        "events": []
+      }
+    },
+    {
+      "quarterTurn": 2,
+      "portId": "port.return",
+      "magnitude": 1,
+      "from": {
+        "id": "rsn.actor.294b5550c3b95be53c65183c69f62c0e95971d033e67286ffcc92a39601f2c99",
+        "revision": 1,
+        "position": {
+          "x": 14.500010000000001,
+          "y": 16,
+          "h": 2
+        },
+        "floorId": "rsn.floor.9609221ce6919df199e7a47b3d2d18c60662f0963fa46bcb637223f0b0f25b80",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "result": {
+        "ok": false,
+        "code": "ROOM_PORT_UNBOUND",
+        "reason": "The measured collar has no connected destination geometry.",
+        "events": []
+      }
+    },
+    {
+      "quarterTurn": 3,
+      "portId": "port.return",
+      "kind": "one-nanometre-foot-overrun-standing-measurement-only",
+      "measurement": {
+        "id": "rsn.actor.d56938a096b678cdbbd5df84943c275138959163277d07f5d626cd5579154fc1",
+        "revision": 1,
+        "position": {
+          "x": 16,
+          "y": 14.499999999,
+          "h": 2
+        },
+        "floorId": "rsn.floor.270d0a5574779a26236bcd5c09da31f63db7eeabf389268c90bb0b1dbccfe768",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "rawLanding": {
+        "ok": true
+      },
+      "exact": {
+        "ok": false,
+        "code": "NO_SUPPORT",
+        "reason": "The complete square footprint needs measured support."
+      }
+    },
+    {
+      "quarterTurn": 3,
+      "portId": "port.return",
+      "magnitude": 0.0001,
+      "from": {
+        "id": "rsn.actor.d56938a096b678cdbbd5df84943c275138959163277d07f5d626cd5579154fc1",
+        "revision": 1,
+        "position": {
+          "x": 16,
+          "y": 14.500010000000001,
+          "h": 2
+        },
+        "floorId": "rsn.floor.270d0a5574779a26236bcd5c09da31f63db7eeabf389268c90bb0b1dbccfe768",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "result": {
+        "ok": false,
+        "code": "ROOM_PORT_UNBOUND",
+        "reason": "The measured collar has no connected destination geometry.",
+        "events": []
+      }
+    },
+    {
+      "quarterTurn": 3,
+      "portId": "port.return",
+      "magnitude": 1,
+      "from": {
+        "id": "rsn.actor.d56938a096b678cdbbd5df84943c275138959163277d07f5d626cd5579154fc1",
+        "revision": 1,
+        "position": {
+          "x": 16,
+          "y": 14.500010000000001,
+          "h": 2
+        },
+        "floorId": "rsn.floor.270d0a5574779a26236bcd5c09da31f63db7eeabf389268c90bb0b1dbccfe768",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "result": {
+        "ok": false,
+        "code": "ROOM_PORT_UNBOUND",
+        "reason": "The measured collar has no connected destination geometry.",
+        "events": []
+      }
+    }
+  ],
+  "negative": [
+    {
+      "quarterTurn": 0,
+      "kind": "changed-positive-transform-context",
+      "code": "ROOM_SET_NATIVE_CONTEXT"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "changed-positive-transform-context",
+      "code": "ROOM_SET_NATIVE_CONTEXT"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "changed-positive-transform-context",
+      "code": "ROOM_SET_NATIVE_CONTEXT"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "changed-positive-transform-context",
+      "code": "ROOM_SET_NATIVE_CONTEXT"
+    },
+    {
+      "kind": "resealed-source",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-floor",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-world",
+      "code": "ROOM_SET_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "negative-coordinate-transform",
+      "code": "ROOM_SET_NATIVE_TRANSFORM"
+    },
+    {
+      "kind": "actual-sdk-extent-limit",
+      "code": "INVALID_NUMBER"
+    }
+  ],
+  "encodedWorlds": [
+    {
+      "quarterTurn": 0,
+      "contextId": "room-set-form-context:b85a5e3599de89e5c263ab0f8e6e17173ca97c705396abb95983c5d0aa729e8b",
+      "bindingId": "room-set-native:0b3c0201e94675d42fac35d0c94eeb3856049ec9ddca2ab4449f3532dad361a6",
+      "encodedBytes": 50475,
+      "surfaces": 150,
+      "floors": [
+        {
+          "localFloorId": "floor.counterweight-side",
+          "nativeFloorId": "rsn.floor.5619b1458a8b6e590a9c216ae297a4d6d91e7b3d27e49a0e72577165a0a68764",
+          "localSurfaceH": 0,
+          "elevationM": 2,
+          "index": 0
+        }
+      ],
+      "limits": {
+        "floors": 32,
+        "surfaces": 32768,
+        "entities": 8192,
+        "links": 4096,
+        "bytes": 8000000,
+        "legacyBytes": 4000000,
+        "nodes": 2000000,
+        "depth": 24,
+        "extentM": 4096,
+        "heightM": 2048,
+        "queryM": 1000000
+      }
+    },
+    {
+      "quarterTurn": 1,
+      "contextId": "room-set-form-context:1049cc6c1ca9dc626d21ed397dd3aa2ab1de110caeb2618bc391f16f9eb90e2e",
+      "bindingId": "room-set-native:f2b45629f5c188d38797fcd34b6d70364bbaf545a977769d343855c48fd7cc19",
+      "encodedBytes": 50475,
+      "surfaces": 150,
+      "floors": [
+        {
+          "localFloorId": "floor.counterweight-side",
+          "nativeFloorId": "rsn.floor.0df65f8b8455b84e079c0d79b88b6fade9700ac1c6b71f39d26a09cf20cd84a2",
+          "localSurfaceH": 0,
+          "elevationM": 2,
+          "index": 0
+        }
+      ],
+      "limits": {
+        "floors": 32,
+        "surfaces": 32768,
+        "entities": 8192,
+        "links": 4096,
+        "bytes": 8000000,
+        "legacyBytes": 4000000,
+        "nodes": 2000000,
+        "depth": 24,
+        "extentM": 4096,
+        "heightM": 2048,
+        "queryM": 1000000
+      }
+    },
+    {
+      "quarterTurn": 2,
+      "contextId": "room-set-form-context:cdfe8586aef6e6f2390a054f74e4e4193d6d9db3fbdc695cb1aa9f405655d9ab",
+      "bindingId": "room-set-native:bfe9d6025ffc8e28a7ad89420de24169c7e18504e04c32ffd986f47a91378ba0",
+      "encodedBytes": 50475,
+      "surfaces": 150,
+      "floors": [
+        {
+          "localFloorId": "floor.counterweight-side",
+          "nativeFloorId": "rsn.floor.9609221ce6919df199e7a47b3d2d18c60662f0963fa46bcb637223f0b0f25b80",
+          "localSurfaceH": 0,
+          "elevationM": 2,
+          "index": 0
+        }
+      ],
+      "limits": {
+        "floors": 32,
+        "surfaces": 32768,
+        "entities": 8192,
+        "links": 4096,
+        "bytes": 8000000,
+        "legacyBytes": 4000000,
+        "nodes": 2000000,
+        "depth": 24,
+        "extentM": 4096,
+        "heightM": 2048,
+        "queryM": 1000000
+      }
+    },
+    {
+      "quarterTurn": 3,
+      "contextId": "room-set-form-context:3b70ce77f024cb23230238691335e5cb6e763f077332e73c54cca1b52a2e86ea",
+      "bindingId": "room-set-native:9085f8ae0c7e9479aba7e403c838f46fe51ff3afaedab083a7422f219d36edd3",
+      "encodedBytes": 50475,
+      "surfaces": 150,
+      "floors": [
+        {
+          "localFloorId": "floor.counterweight-side",
+          "nativeFloorId": "rsn.floor.270d0a5574779a26236bcd5c09da31f63db7eeabf389268c90bb0b1dbccfe768",
+          "localSurfaceH": 0,
+          "elevationM": 2,
+          "index": 0
+        }
+      ],
+      "limits": {
+        "floors": 32,
+        "surfaces": 32768,
+        "entities": 8192,
+        "links": 4096,
+        "bytes": 8000000,
+        "legacyBytes": 4000000,
+        "nodes": 2000000,
+        "depth": 24,
+        "extentM": 4096,
+        "heightM": 2048,
+        "queryM": 1000000
+      }
+    }
+  ],
+  "totals": {
+    "properTurns": 4,
+    "completeDefinitions": 4,
+    "pathViews": 24,
+    "stationaryViews": 8,
+    "walkedViews": 16,
+    "fullDeclaredLanes": 4,
+    "bodyInputs": 44,
+    "laneInputs": 16,
+    "actualSolverSegments": 40,
+    "bentSlides": 4,
+    "contactCases": 8,
+    "unmatchedPortRefusals": 8,
+    "exactFootOverrunRefusals": 4,
+    "otherBoundaryRefusals": 0,
+    "restoredActors": 4,
+    "negativeCases": 9
+  },
+  "sharedGuardEvidence": "native-set-full-shared-v1",
+  "guarantees": {
+    "queryBytesPinned": true,
+    "sourceEntryBound": false,
+    "campaignPlacementProved": false,
+    "renderedGeometryProved": false,
+    "storyExecuted": false,
+    "artistArrangementAdopted": false
+  },
+  "limitations": [
+    "Actual independent form queries only; no physical assembly, campaign placement or source entry.",
+    "Box full-lane actors and unsupported contact-only measurements are explicitly separate from the standing human.",
+    "All source gates, aliases, dynamic states, reservations and unknown destinations remain data; nothing is executed."
+  ]
+}
