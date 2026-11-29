@@ -1,0 +1,74 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>L7 first organic standing example</title><style>body{max-width:1450px;margin:auto;padding:28px;background:#ede6d1;color:#323b34;font:18px/1.6 Georgia}img{width:100%;height:auto;display:block;margin:20px 0}article{padding:22px;background:#f5eddd;margin:26px 0;border:1px solid #cbbda2}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 Georgia}.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px}a{color:#655043}@media(max-width:800px){.pair{display:block}}@media print{body{background:white}}</style><h1>L7 organic standing / first measured example</h1><p>TheSurgery and TheStillborn are independent source locations. Only Surgery is measured here; Stillborn remains a proposal for source-compatible component reuse after this checkpoint. All405 accepted Artist paths and ten previous form records remain fixed.</p><p>Surgery has a newly authored3.6x4.8m interior, LOCALh0, firm grown-bone tile floor, articulated bone ribs under a curved lining and one front return arch. Physical aperture1.6m wide /2.8m crown is separate from the guaranteed full1x2.4m lane. The ordinary1.75m/.25m body is checked separately. The inward point is .55m inside the outer mating plane; outside MeatRow support and the counterpart are unbuilt.</p><p>Dense 26196 -> production 7860 triangles (30.00%), with unchanged outer bounds. Real rib/vault curves60->24, rib sections12->8 and curved cap spans20->8; flat solids are not quota-subdivided. Production is analytically resampled, not claimed to keep every third source vertex.</p><p><a href="../../../../assets/room-archetypes/organic-rib-kit-v1/source-choice.json">Two-source proposal and exact original rows/witnesses</a> · <a href="../../../../assets/room-archetypes/surgery-bone-cell-v1/authoring.json">Measured Surgery handoff</a> · <a href="../../../../assets/room-archetypes/surgery-bone-cell-v1/visual-manifest.json">Separate complete visual identity</a> · <a href="headless-evidence.json">Mesh/support/body/full-lane checks</a> · <a href="../../../../assets/room-archetypes/organic-rib-kit-v1/public-query-check.json">Public individual-query checks</a> · <a href="README.md">Reproduction and limits</a></p><a href="views/measured-and-proposed-plan.png"><img src="views/measured-and-proposed-plan.png" alt="Actual Surgery local supports and explicitly unmeasured Stillborn proposal"></a><p><a href="views/measured-and-proposed-plan.svg">Editable plan SVG</a></p><a href="views/surgery-front.png"><img src="views/surgery-front.png" alt="Actual exported glTF surgery-front"></a><a href="views/surgery-supported.png"><img src="views/surgery-supported.png" alt="Actual exported glTF surgery-supported"></a><a href="views/surgery-cutaway.png"><img src="views/surgery-cutaway.png" alt="Actual exported glTF surgery-cutaway"></a><div class="pair"><article><h2>TheSurgery</h2><p>L7 · selected illustrationv1 · One measured native profile / independent review pending</p><a href="../../../../assets/illustrations/rooms/L7/TheSurgery-v1.png"><img src="../../../../assets/illustrations/rooms/L7/TheSurgery-v1.png" alt="Exact selected source illustration"></a><details open><summary>Full original passage, including exact mechanics</summary><pre>:: TheSurgery [hell]
+A surgery, off the back of the meat-row, and it is the cleanest room in hell: white
+grown-bone tile, a slab, a tray of instruments that are mostly fingers, and a
+practitioner folded patiently in the corner that unfolds when you enter — tall,
+many-handed, gentle, a Cutter, the kind of demon that doesn&#x27;t take your face or your
+flesh by force but //improves// you, by appointment, with your consent and for your own
+good. //You&#x27;ve been making do with the body you were issued,// it says, kindly,
+washing its hands in something. //Such a waste. Let me make you fit for down here.//
+
+It can, too. That&#x27;s the snare of it. Each thing it offers is a real thing — useful,
+even elegant — and the cost is only the small human part the new one replaces: the part
+that still flinched, that was still squeamish, that was still, technically, //you//. The
+belly takes its fee in self, not coin, and what it grows in you is the belly&#x27;s now,
+and stays.
+
+&lt;&lt;set _grafts to setup.graftsAvailable()&gt;&gt;
+&lt;&lt;if _grafts.length is 0&gt;&gt;
+//There&#x27;s nothing left of you worth improving,// the Cutter says, with what on a kinder
+face would be pride. //You&#x27;re quite finished. Quite fit.// It folds back into its corner
+to wait for the next of you.
+&lt;&lt;else&gt;&gt;
+It lays its instruments out in a row and names, one by one, what it can give you — and
+what each will cost, because down here the cost is the only honest part of the sale:
+
+&lt;&lt;for _gid range _grafts&gt;&gt;
+&lt;&lt;capture _gid&gt;&gt;
+&lt;&lt;set _git to setup.items[_gid]&gt;&gt;
+&lt;&lt;set _glbl to &quot;The &quot; + _git.name + &quot; (&quot; + setup.graftBrief(_gid) + &quot;) — &quot; + setup.tollTag(_git.graftSeg, &quot;pig&quot;, _git.graftAmt) + &quot;, and there is no taking it back&quot;&gt;&gt;
+&lt;&lt;linkreplace _glbl&gt;&gt;
+&lt;&lt;set _stage to setup.installGraft(_gid)&gt;&gt;
+It works on you with a tenderness that is the worst part of it, narrating each cut in
+its kind low voice. When you rise from the slab the //&lt;&lt;= _git.name&gt;&gt;// is yours — &lt;&lt;= _git.desc&gt;&gt; — and it works beautifully. It does not flinch at anything. Neither, by a
+little, do you now.
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/capture&gt;&gt;
+&lt;&lt;/for&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Decline the appointment. Keep the body you came in.&quot;&gt;&gt;
+  &lt;&lt;soothe 8&gt;&gt;
+  &lt;&lt;goto &quot;TheMeatRow&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+
+
+</pre></details><p><a href="../../../../art-source/room-illustrations/L7/TheSurgery/v1.record.json">Original prompt/QA</a> · <a href="../../../../art-source/room-illustrations/source-passages/L7-TheSurgery.twee">Exact original snapshot</a></p></article><article><h2>TheStillborn</h2><p>L7 · selected illustrationv1 · Source/art proposal only / no second native geometry</p><a href="../../../../assets/illustrations/rooms/L7/TheStillborn-v1.png"><img src="../../../../assets/illustrations/rooms/L7/TheStillborn-v1.png" alt="Exact selected source illustration"></a><details open><summary>Full original passage, including exact mechanics</summary><pre>:: TheStillborn [hell]
+Off the cloaca there is a room the belly failed to finish — a chamber of grown
+flesh that died half-made, gone cold and grey and inert, the only dead tissue in a
+place that is otherwise horribly, comprehensively alive. Nothing breeds here. Nothing
+flexes or weeps or breathes. After the peristaltic warmth of everything else it is a
+profound relief: a stillness, a coldness, a place the living slum has given up on and
+left alone, the way a body walls off a thing it cannot use.
+
+As your eyes settle you can read what it was trying to be. Everything here is a
+beginning that stopped — a ribbed start of wall that meant to go on breathing and
+didn&#x27;t; the grey suggestion of a mouth or a valve that never opened and never will; a
+floor part-way to becoming the soft working floor of everywhere else and caught instead
+at the texture of cold tallow. The belly started to make this room and then, for some
+reason, lost interest, and the half-made thing has held still ever since, waiting to be
+either finished or unmade, and getting neither.
+
+You sit against a cold grey wall that was almost an organ and never quite became one,
+and the not-breathing of the room lets you remember how to breathe on your own
+rhythm again, instead of the belly&#x27;s. The shaking eases. In the one dead room in the
+living dark, you are, briefly, the only thing with a pulse, and for once that is a
+comfort.
+&lt;&lt;if $hp lt $maxhp&gt;&gt;&lt;&lt;run setup.passTime(setup.REST_TIME)&gt;&gt;&lt;&lt;/if&gt;&gt;&lt;&lt;set $hp to $maxhp&gt;&gt;
+
+&lt;&lt;link &quot;A loom of bone, through the cold arch&quot;&gt;&gt;&lt;&lt;goto &quot;TheBoneLoom&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back to the cloaca&quot;&gt;&gt;&lt;&lt;goto &quot;TheCloaca&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- CACHES ---------- */
+
+</pre></details><p><a href="../../../../art-source/room-illustrations/L7/TheStillborn/v1.record.json">Original prompt/QA</a> · <a href="../../../../art-source/room-illustrations/source-passages/L7-TheStillborn.twee">Exact original snapshot</a></p></article></div><p>Surgery decline/soothe8 and conditional graft enumeration/install remain exact unexecuted source data. Cutter, slab, tray, stock, grafts and other landmarks are empty reservations only. Stillborn remains the dead/inert room: its never-opened valve is not a route, and its automatic conditional REST_TIME then hp=maxhp is neither executed nor optionalized.</p><p>Within-Surgery fixed component instancing is measured. Two-location/whole-form reuse, runtime performance, SDK/provider, source-entry/gameplay, connected campaign and final human material/tiling approval remain open. Actual offline glTF views are not new ImageGen scenes or a game renderer. No account/server/CDN is needed; browser layout is unclaimed. Full repository and recorded dependencies are required for reproduction.</p></html>

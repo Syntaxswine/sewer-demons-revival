@@ -1,0 +1,178 @@
+{
+  "archetypeId": "organic.grown-bone-surgery-cell",
+  "revision": 1,
+  "levelIds": [
+    "L7"
+  ],
+  "referenceContentIds": [
+    "TheSurgery"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/surgery-bone-cell-v1/geometry.json",
+    "sha256": "7b24921b11e7a6b544269ce8dba1310a925f8f9c46c85b6db41fdbf8c653f9cb"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.meat-row-return",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -0.24,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.return"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 1.2,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.return",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.31,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.left",
+      "role": "standing",
+      "position": {
+        "x": -1.1,
+        "y": 1.2,
+        "h": 0.0
+      },
+      "supportId": "support.left"
+    },
+    {
+      "anchorId": "standing.right",
+      "role": "standing",
+      "position": {
+        "x": 1.1,
+        "y": 1.2,
+        "h": 0.0
+      },
+      "supportId": "support.right"
+    },
+    {
+      "anchorId": "landmark.deferred-slab",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 3.05,
+        "h": 0.8
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "landmark.deferred-cutter",
+      "role": "landmark",
+      "position": {
+        "x": 1.1,
+        "y": 4.0,
+        "h": 1.3
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "landmark.deferred-tray",
+      "role": "landmark",
+      "position": {
+        "x": 1.25,
+        "y": 2.6,
+        "h": 0.9
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty.slab",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -0.6,
+          "y": 2.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.6,
+          "y": 3.9,
+          "h": 1.0
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.tray",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": 0.85,
+          "y": 2.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.65,
+          "y": 3.0,
+          "h": 1.1
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.cutter",
+      "role": "encounter-reserved",
+      "bounds": {
+        "min": {
+          "x": 0.8,
+          "y": 3.6,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.6,
+          "y": 4.45,
+          "h": 2.7
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New metre dimensions are authored interpretation, not recovered picture measurements.",
+    "One native profile only; independent Stillborn remains proposal-only, without two-location or whole-form reuse proof.",
+    "Source decline/soothe8, graft enumeration/install and all other mechanics remain exact data, unexecuted.",
+    "No Cutter, slab/tray, graft/item/stock, biology/motion or source permission is supplied; reservations are empty.",
+    "Localh0 is not a realm/assembly/native floor. MeatRow and all exterior support remain unbuilt.",
+    "No SDK/provider, campaign/bundle, source entry, renderer, engine, Pages or performance adoption.",
+    "Only the front arch has a geometric port. The other wall/roof faces are enclosed; no exterior light aperture is adopted from the picture.",
+    "The full slab/Cutter/tray anatomy and biology are deferred, without a placement or interaction guarantee."
+  ]
+}

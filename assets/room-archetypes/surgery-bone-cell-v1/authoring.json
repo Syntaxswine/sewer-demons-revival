@@ -1,0 +1,443 @@
+{
+  "profile": "artist-l7-organic-first-authoring-v1",
+  "measurements": {
+    "profileId": "surgery-bone-cell-v1",
+    "archetypeId": "organic.grown-bone-surgery-cell",
+    "contentId": "TheSurgery",
+    "levelId": "L7",
+    "localFloorId": "floor.surgery.local",
+    "floorH": 0.0,
+    "clearWidthM": 3.6,
+    "clearLengthM": 4.8,
+    "wallThicknessM": 0.18,
+    "wallSpringM": 2.5,
+    "innerVaultRiseM": 1.15,
+    "outerVaultHalfWidthM": 1.94,
+    "outerVaultRiseM": 1.29,
+    "floorThicknessM": 0.18,
+    "collarDepthM": 0.24,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "apertureWidthM": 1.6,
+    "apertureSpringM": 2.5,
+    "apertureCrownM": 2.8,
+    "ribCentresY": [
+      0.12,
+      1.32,
+      2.52,
+      3.72,
+      4.68
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 1.2,
+      "h": 0.0
+    },
+    "sourceExitId": "TheSurgery:exit:0",
+    "ribLegOutwardBowM": 0.1,
+    "entryLipLegOutwardBowM": 0.055,
+    "entryLipCentreY": -0.15
+  },
+  "queryGeometry": {
+    "path": "assets/room-archetypes/surgery-bone-cell-v1/geometry.json",
+    "sha256": "7b24921b11e7a6b544269ce8dba1310a925f8f9c46c85b6db41fdbf8c653f9cb"
+  },
+  "archetype": {
+    "archetypeId": "organic.grown-bone-surgery-cell",
+    "revision": 1,
+    "levelIds": [
+      "L7"
+    ],
+    "referenceContentIds": [
+      "TheSurgery"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/surgery-bone-cell-v1/geometry.json",
+      "sha256": "7b24921b11e7a6b544269ce8dba1310a925f8f9c46c85b6db41fdbf8c653f9cb"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.meat-row-return",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": -0.24,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.return"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.0,
+          "y": 1.2,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "approach.return",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 0.31,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "standing.left",
+        "role": "standing",
+        "position": {
+          "x": -1.1,
+          "y": 1.2,
+          "h": 0.0
+        },
+        "supportId": "support.left"
+      },
+      {
+        "anchorId": "standing.right",
+        "role": "standing",
+        "position": {
+          "x": 1.1,
+          "y": 1.2,
+          "h": 0.0
+        },
+        "supportId": "support.right"
+      },
+      {
+        "anchorId": "landmark.deferred-slab",
+        "role": "landmark",
+        "position": {
+          "x": 0.0,
+          "y": 3.05,
+          "h": 0.8
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "landmark.deferred-cutter",
+        "role": "landmark",
+        "position": {
+          "x": 1.1,
+          "y": 4.0,
+          "h": 1.3
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "landmark.deferred-tray",
+        "role": "landmark",
+        "position": {
+          "x": 1.25,
+          "y": 2.6,
+          "h": 0.9
+        },
+        "supportId": null
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "empty.slab",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": -0.6,
+            "y": 2.2,
+            "h": 0.0
+          },
+          "max": {
+            "x": 0.6,
+            "y": 3.9,
+            "h": 1.0
+          }
+        },
+        "contents": []
+      },
+      {
+        "zoneId": "empty.tray",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": 0.85,
+            "y": 2.2,
+            "h": 0.0
+          },
+          "max": {
+            "x": 1.65,
+            "y": 3.0,
+            "h": 1.1
+          }
+        },
+        "contents": []
+      },
+      {
+        "zoneId": "empty.cutter",
+        "role": "encounter-reserved",
+        "bounds": {
+          "min": {
+            "x": 0.8,
+            "y": 3.6,
+            "h": 0.0
+          },
+          "max": {
+            "x": 1.6,
+            "y": 4.45,
+            "h": 2.7
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "New metre dimensions are authored interpretation, not recovered picture measurements.",
+      "One native profile only; independent Stillborn remains proposal-only, without two-location or whole-form reuse proof.",
+      "Source decline/soothe8, graft enumeration/install and all other mechanics remain exact data, unexecuted.",
+      "No Cutter, slab/tray, graft/item/stock, biology/motion or source permission is supplied; reservations are empty.",
+      "Localh0 is not a realm/assembly/native floor. MeatRow and all exterior support remain unbuilt.",
+      "No SDK/provider, campaign/bundle, source entry, renderer, engine, Pages or performance adoption.",
+      "Only the front arch has a geometric port. The other wall/roof faces are enclosed; no exterior light aperture is adopted from the picture.",
+      "The full slab/Cutter/tray anatomy and biology are deferred, without a placement or interaction guarantee."
+    ]
+  },
+  "originalSelectedArt": {
+    "contentId": "TheSurgery",
+    "levelId": "L7",
+    "passageIds": [
+      "TheSurgery"
+    ],
+    "physicalLocationId": "TheSurgery",
+    "disposition": {
+      "kind": "grown-bone-surgery",
+      "physicalLocationId": "TheSurgery",
+      "reason": "Clean white grown-bone room off the back of MeatRow, empty slab, finger instruments and one gentle many-handed Cutter at its initial offer. No operation/graft, new onward exit or approved equipment inventory."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L7/TheSurgery-v1.png",
+      "sha256": "ae9bd6b1266719935a2fa82a8026d2c3f7b2255e5ec9b46ef338bfa38326166b"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L7/TheSurgery/v1.record.json",
+      "sha256": "ccfe9ecd36254c76f8d44c9f0b71d10c734aa0293609112bc06f33414c47befd"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer7-belly.twee",
+      "span": {
+        "startLine": 386,
+        "endLine": 429
+      },
+      "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
+      "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
+      "passageSha256": "97c7776e9a8b9d769c34d1baf3a9de993a20c1a9b6e2d26979c236437f4dfecc",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheSurgery.twee"
+    }
+  },
+  "localFloorId": "floor.surgery.local",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheSurgery:exit:0",
+        "passageId": "TheSurgery",
+        "targetPassageId": "TheMeatRow",
+        "expression": null,
+        "fromContentId": "TheSurgery",
+        "toContentId": "TheMeatRow",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Decline the appointment. Keep the body you came in.\"",
+        "precedingActionEffects": [
+          "8"
+        ],
+        "source": {
+          "path": "src/layer7-belly.twee",
+          "line": 427
+        }
+      },
+      "portId": "port.meat-row-return",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "incomingSourceExits": [
+    {
+      "exitId": "TheMeatRow:exit:2",
+      "passageId": "TheMeatRow",
+      "targetPassageId": "TheSurgery",
+      "expression": null,
+      "fromContentId": "TheMeatRow",
+      "toContentId": "TheSurgery",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"A surgery, lit and waiting, off the back\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer7-belly.twee",
+        "line": 251
+      }
+    }
+  ],
+  "originalEffects": [
+    {
+      "effectId": "TheSurgery:effect:0",
+      "passageId": "TheSurgery",
+      "macro": "set",
+      "source": "_grafts to setup.graftsAvailable()",
+      "conditions": [],
+      "trigger": "entry",
+      "line": 402
+    },
+    {
+      "effectId": "TheSurgery:effect:1",
+      "passageId": "TheSurgery",
+      "macro": "set",
+      "source": "_git to setup.items[_gid]",
+      "conditions": [
+        "not (_grafts.length is 0)"
+      ],
+      "trigger": "entry",
+      "line": 413
+    },
+    {
+      "effectId": "TheSurgery:effect:2",
+      "passageId": "TheSurgery",
+      "macro": "set",
+      "source": "_glbl to \"The \" + _git.name + \" (\" + setup.graftBrief(_gid) + \") — \" + setup.tollTag(_git.graftSeg, \"pig\", _git.graftAmt) + \", and there is no taking it back\"",
+      "conditions": [
+        "not (_grafts.length is 0)"
+      ],
+      "trigger": "entry",
+      "line": 414
+    },
+    {
+      "effectId": "TheSurgery:effect:3",
+      "passageId": "TheSurgery",
+      "macro": "set",
+      "source": "_stage to setup.installGraft(_gid)",
+      "conditions": [
+        "not (_grafts.length is 0)"
+      ],
+      "trigger": "action",
+      "line": 416
+    },
+    {
+      "effectId": "TheSurgery:effect:4",
+      "passageId": "TheSurgery",
+      "macro": "soothe",
+      "source": "8",
+      "conditions": [],
+      "trigger": "action",
+      "line": 426
+    }
+  ],
+  "actualSourceWitnesses": [
+    {
+      "sourceExitId": "TheSurgery:exit:0",
+      "actualOriginalLine": 426,
+      "originalLineSha256": "9ce85963de7cd5883d102e4e0a14a6193ed29526dacc7a41abe5452f954c9f7f",
+      "exactOriginalLine": "  <<goto \"TheMeatRow\">>\n",
+      "inheritedCatalogueLine": 427,
+      "catalogueMinusActual": 1
+    }
+  ],
+  "actualEffectWitnesses": [
+    {
+      "sourceEffectId": "TheSurgery:effect:0",
+      "actualOriginalLine": 401,
+      "originalLineSha256": "2aff5a26390d973c5c893604b56f88dce6316b35d55ecee2ce80b385272d24af",
+      "exactOriginalLine": "<<set _grafts to setup.graftsAvailable()>>\n",
+      "inheritedCatalogueLine": 402,
+      "catalogueMinusActual": 1
+    },
+    {
+      "sourceEffectId": "TheSurgery:effect:1",
+      "actualOriginalLine": 412,
+      "originalLineSha256": "9d23580f5c6b23dddfe7d083851699b710742dddf8b5eb56b5ce148cd2407665",
+      "exactOriginalLine": "<<set _git to setup.items[_gid]>>\n",
+      "inheritedCatalogueLine": 413,
+      "catalogueMinusActual": 1
+    },
+    {
+      "sourceEffectId": "TheSurgery:effect:2",
+      "actualOriginalLine": 413,
+      "originalLineSha256": "e94e544074298a89b82d7df1ec4600779a60515b797ee7cc25ba5ecb2497296b",
+      "exactOriginalLine": "<<set _glbl to \"The \" + _git.name + \" (\" + setup.graftBrief(_gid) + \") — \" + setup.tollTag(_git.graftSeg, \"pig\", _git.graftAmt) + \", and there is no taking it back\">>\n",
+      "inheritedCatalogueLine": 414,
+      "catalogueMinusActual": 1
+    },
+    {
+      "sourceEffectId": "TheSurgery:effect:3",
+      "actualOriginalLine": 415,
+      "originalLineSha256": "e8b89d7d82b402c6695bffe4fee692a40119257b42c95c057b85d55521e902d6",
+      "exactOriginalLine": "<<set _stage to setup.installGraft(_gid)>>\n",
+      "inheritedCatalogueLine": 416,
+      "catalogueMinusActual": 1
+    },
+    {
+      "sourceEffectId": "TheSurgery:effect:4",
+      "actualOriginalLine": 425,
+      "originalLineSha256": "eb2b49c3679a811859a2d3e59ab0ed1ed18faccf38bc1d02a4a4bd4958531340",
+      "exactOriginalLine": "  <<soothe 8>>\n",
+      "inheritedCatalogueLine": 426,
+      "catalogueMinusActual": 1
+    }
+  ],
+  "sourceMechanics": {
+    "declineSoothe8Retained": true,
+    "graftEnumerationAndInstallRetained": true,
+    "implemented": false,
+    "emptyGeometryDoesNotSelectSourceState": true
+  },
+  "physicalAperture": {
+    "widthM": 1.6,
+    "springM": 2.5,
+    "crownM": 2.8,
+    "guaranteedLaneWidthM": 1.0,
+    "guaranteedLaneHeightM": 2.4,
+    "outerMatingPlane": {
+      "x": 0.0,
+      "y": -0.24,
+      "h": 0.0
+    },
+    "inwardApproachAnchorId": "approach.return",
+    "inwardSetbackM": 0.55,
+    "collarDepthM": 0.24,
+    "externalSupportSupplied": false
+  },
+  "limits": [
+    "New metre dimensions are authored interpretation, not recovered picture measurements.",
+    "One native profile only; independent Stillborn remains proposal-only, without two-location or whole-form reuse proof.",
+    "Source decline/soothe8, graft enumeration/install and all other mechanics remain exact data, unexecuted.",
+    "No Cutter, slab/tray, graft/item/stock, biology/motion or source permission is supplied; reservations are empty.",
+    "Localh0 is not a realm/assembly/native floor. MeatRow and all exterior support remain unbuilt.",
+    "No SDK/provider, campaign/bundle, source entry, renderer, engine, Pages or performance adoption.",
+    "Only the front arch has a geometric port. The other wall/roof faces are enclosed; no exterior light aperture is adopted from the picture.",
+    "The full slab/Cutter/tray anatomy and biology are deferred, without a placement or interaction guarantee."
+  ]
+}
