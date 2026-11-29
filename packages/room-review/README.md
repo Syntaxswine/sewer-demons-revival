@@ -152,3 +152,15 @@ without copying its image or large ledgers again. The1.75m body slice remains
 separate from2.4m declared port headroom; this presentation grants no native or
 story authority. [Scope, types and commands](../../docs/ui/room-review/query-plan.md)
 record the exact boundary. Existing APIs and accepted packet bytes are unchanged.
+
+## Complete six-form comparison model (U4.4)
+
+Import `projectRoomSetComparison` from `./room-set.mjs` for the complete accepted
+C6.5 packet. It delegates validation to the public `/room-library` API and
+projects all six measured forms, local paths and independent comparison turns.
+It retains full source/alias/relation ledgers separately and claims no campaign
+placements, source triggers or visual-resource adoption. The existing first-vault
+and query-plan APIs and portable pack remain unchanged. This checkpoint stops at
+the pure model/types/tests; the compact report follows model review.
+
+See [the U4.4 boundary and direct commands](../../docs/ui/room-review/u44-model.md).
