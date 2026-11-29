@@ -5,7 +5,8 @@ from html.parser import HTMLParser
 from collections import Counter
 import json,re,math,xml.etree.ElementTree as ET
 root=Path(__file__).resolve().parents[2]
-pack=root/'docs/ui/room-review/six-form-comparison-v2-r2'
+pack=root/'docs/ui/room-review/six-form-comparison-v2-r3'
+r2=root/'docs/ui/room-review/six-form-comparison-v2-r2'
 old=root/'docs/ui/room-review/six-form-comparison'
 expected=sorted(['.gitattributes','NOTICE.txt','geometry.json','index.html','layout.json','local-evidence.json','provenance.json','source-ledger.json']+[f'plans/form-{i:02d}.svg' for i in range(1,7)])
 assert sorted(p.relative_to(pack).as_posix() for p in pack.rglob('*') if p.is_file())==expected
@@ -19,11 +20,12 @@ for name in ['geometry.json','local-evidence.json','source-ledger.json','.gitatt
 assert provenance['presentation']['browserLayoutReviewed'] is False
 assert provenance['presentation']['geometryPositionsChanged'] is False
 assert provenance['presentation']['worldQueryTolerancesChanged'] is False
+assert provenance['presentation']['revision']==3 and provenance['presentation']['diagramRevision']==2
 assert provenance['visualResources']==[]
 assert all(provenance['guarantees'][k] is False for k in ['artistArrangementAdopted','campaignPlacementProved','sourceEntryBound','nativeProviderProved','renderedGeometryProved','authoredGameplayProved'])
 
 class Page(HTMLParser):
- def __init__(self):super().__init__();self.ids=[];self.links=[];self.regions=[];self.keys=[];self.described=[];self.script=0;self.tables=0
+ def __init__(self):super().__init__();self.ids=[];self.links=[];self.regions=[];self.path_regions=[];self.keys=[];self.described=[];self.script=0;self.tables=0
  def handle_starttag(self,tag,attributes):
   a=dict(attributes)
   assert not any(k.lower().startswith('on') for k in a)
@@ -33,20 +35,26 @@ class Page(HTMLParser):
   if 'aria-describedby' in a:self.described.extend(a['aria-describedby'].split())
   if 'aria-labelledby' in a:self.described.extend(a['aria-labelledby'].split())
   if a.get('class')=='query-plan-scroll':self.regions.append(a)
+  if a.get('class')=='table-wrap ordered-path-scroll':self.path_regions.append(a)
   if 'data-legend-key' in a:self.keys.append(a['data-legend-key'])
   if tag=='table':self.tables+=1
 page=Page();html=(pack/'index.html').read_text();page.feed(html)
 assert len(set(page.ids))==len(page.ids)
 assert len(page.regions)==6 and all(a['tabindex']=='0' and a['role']=='region' for a in page.regions)
+assert len(page.path_regions)==6 and all(a['tabindex']=='0' and a['role']=='region' and a['aria-label'].endswith(' ordered local path records') for a in page.path_regions)
 assert len(page.keys)==42 and all(value in page.ids for value in page.described)
 for link in page.links:
  if link.startswith('#'):assert link[1:] in page.ids
  else:assert link in expected and (pack/link).is_file()
 assert re.search(r'\.query-plan-scroll>svg\{[^}]*width:1000px;min-width:1000px;max-width:none;height:580px',html)
 assert 'code,figcaption,.small{font-size:14px}' in html
+assert '.ordered-path-scroll table.local-paths{min-width:920px}' in html
+assert '.ordered-path-scroll td:nth-child(3) code{white-space:nowrap;overflow-wrap:normal}' in html
+assert re.findall(r'<table class="local-paths">[\s\S]*?</table>',html)==re.findall(r'<table class="local-paths">[\s\S]*?</table>',(r2/'index.html').read_text())
 layouts=load(pack/'layout.json');local=load(pack/'local-evidence.json');geometry=load(pack/'geometry.json')
 assert layouts['identity']==geometry['identity']==local['identity']==provenance['identity']
 assert layouts['presentation']['plottedFontPx']==14 and layouts['presentation']['ordinaryTextMinimumPx']==14
+assert layouts['forms']==load(r2/'layout.json')['forms']
 NS='{http://www.w3.org/2000/svg}'
 counts=Counter()
 def overlap(a,b):return a['x']<b['x']+b['width'] and a['x']+a['width']>b['x'] and a['y']<b['y']+b['height'] and a['y']+a['height']>b['y']
@@ -64,6 +72,7 @@ def trim(a,b,length):
 leader_marker_checks=leader_pair_checks=0
 
 for i,layout in enumerate(layouts['forms']):
+ assert (pack/f'plans/form-{i+1:02d}.svg').read_bytes()==(r2/f'plans/form-{i+1:02d}.svg').read_bytes()
  svg=ET.parse(pack/f'plans/form-{i+1:02d}.svg').getroot();before=ET.parse(old/f'plans/form-{i+1:02d}.svg').getroot()
  assert svg.attrib['width']=='1000' and svg.attrib['height']=='580' and svg.attrib['viewBox']=='0 0 1000 580'
  for key in ['data-origin-x','data-origin-y','data-pixels-per-metre','data-local-floor-h']:assert svg.attrib[key]==before.attrib[key]
@@ -111,4 +120,4 @@ for i,layout in enumerate(layouts['forms']):
      leader_pair_checks+=1
  counts['callouts']+=len(callouts)
 assert counts=={'qp-support':43,'qp-blocker':242,'qp-reserved':7,'qp-bounds':6,'callouts':42}
-print(json.dumps({'scope':'headless XML/HTML/JSON and declared CSS/layout bounds; no actual-browser/glyph/native claim','files':14,'forms':6,'focusableRegions':6,'legendEntries':len(page.keys),'localLinks':len(page.links),'tables':page.tables,'minimumPlottedFontCssPxAtFixedScale':14,'leaderMarkerChecks':leader_marker_checks,'leaderPairChecks':leader_pair_checks,**counts},sort_keys=True))
+print(json.dumps({'scope':'headless XML/HTML/JSON and declared CSS/layout bounds; no actual-browser/glyph/native claim','files':14,'forms':6,'focusableRegions':6,'orderedPathRegions':6,'minimumPathTableCssWidth':920,'legendEntries':len(page.keys),'localLinks':len(page.links),'tables':page.tables,'minimumPlottedFontCssPxAtFixedScale':14,'leaderMarkerChecks':leader_marker_checks,'leaderPairChecks':leader_pair_checks,**counts},sort_keys=True))

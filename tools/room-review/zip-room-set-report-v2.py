@@ -6,10 +6,11 @@ from zipfile import ZipFile,ZipInfo,ZIP_DEFLATED
 import json,sys
 root=Path(__file__).resolve().parents[2]
 args=sys.argv[1:]
-assert args in [[],['--check'],['--check-archived']],'Use zip-room-set-report-v2.py [--check|--check-archived].'
+assert args in [[],['--check'],['--check-archived'],['--check-archived-r2']],'Use zip-room-set-report-v2.py [--check|--check-archived|--check-archived-r2].'
 archived=args==['--check-archived']
-pack=root/('docs/ui/room-review/six-form-comparison-v2' if archived else 'docs/ui/room-review/six-form-comparison-v2-r2')
-prefix='sewer-demons-six-form-v2/' if archived else 'sewer-demons-six-form-v2-r2/'
+archived_r2=args==['--check-archived-r2']
+pack=root/('docs/ui/room-review/six-form-comparison-v2' if archived else 'docs/ui/room-review/six-form-comparison-v2-r2' if archived_r2 else 'docs/ui/room-review/six-form-comparison-v2-r3')
+prefix='sewer-demons-six-form-v2/' if archived else 'sewer-demons-six-form-v2-r2/' if archived_r2 else 'sewer-demons-six-form-v2-r3/'
 expected=sorted(['.gitattributes','NOTICE.txt','geometry.json','index.html','layout.json','local-evidence.json','provenance.json','source-ledger.json']+[f'plans/form-{i:02d}.svg' for i in range(1,7)])
 closure=json.loads((pack/'provenance.json').read_text())['portableClosure']
 assert closure['fileCount']==14 and sorted([x['path'] for x in closure['outputs']]+[closure['self']])==expected
@@ -29,11 +30,12 @@ archive=out.getvalue()
 with ZipFile(BytesIO(archive)) as z:
  assert z.testzip() is None and len(z.namelist())==14
  for name,data in contents.items():assert z.read(prefix+name)==data
-if archived:
- assert len(archive)==362759 and sha256(archive).hexdigest()=='b82f3c412ba595715192889f1ca6abc1b15ef0f2f0a9648cd705a6fad14fa411'
- print(json.dumps({'archived':True,'files':14,'bytes':len(archive),'sha256':sha256(archive).hexdigest(),'crcAndBytesVerified':True,'writes':False},sort_keys=True));raise SystemExit(0)
+if archived or archived_r2:
+ expected_bytes,expected_hash=(365516,'692fe4b50258133f94d05627ff5e8ed6163785d01364592e98397d03c15d741f') if archived_r2 else (362759,'b82f3c412ba595715192889f1ca6abc1b15ef0f2f0a9648cd705a6fad14fa411')
+ assert len(archive)==expected_bytes and sha256(archive).hexdigest()==expected_hash
+ print(json.dumps({'archived':2 if archived_r2 else 1,'files':14,'bytes':len(archive),'sha256':sha256(archive).hexdigest(),'crcAndBytesVerified':True,'writes':False},sort_keys=True));raise SystemExit(0)
 folder=root/'tmp';assert not folder.is_symlink()
-target=folder/'u45-six-form-report-v2-r2.zip'
+target=folder/'u45-six-form-report-v2-r3.zip'
 assert target.resolve().is_relative_to(root.resolve()) and not target.is_symlink()
 if target.exists():assert target.is_file() and target.stat().st_nlink==1 and target.read_bytes()==archive,'Existing v2 ZIP differs; preserved.'
 else:

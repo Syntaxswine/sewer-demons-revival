@@ -32,14 +32,15 @@ export function createRoomSetReportV2(packet,options={}){
    if(f.path==='provenance.json')continue;
    if(f.path==='index.html')add(f.path,rendered.html,f.mediaType);
    else if(f.path.startsWith('plans/'))add(f.path,rendered.plans.find(p=>p.path===f.path).svg,f.mediaType);
-   else if(f.path==='NOTICE.txt')add(f.path,f.text+'\n---\n\nOpt-in presentation v2 revision 2: fixed-scale diagrams and separated leader routes.\nThe accepted thirteen-resource v1 output is unchanged and is not overwritten.\nThis is a headless layout contract; actual browser review remains separate.\nMeasured query positions, source identities and all false authority flags remain unchanged.\n','text/plain');
+   else if(f.path==='NOTICE.txt')add(f.path,f.text+'\n---\n\nOpt-in presentation v2 revision 3: readable ordered-path table scrolling.\nAll six SVGs and their diagram layouts retain exact revision-2 bytes.\nThe accepted v1, vault/query, a30 and revision-2 outputs remain unchanged.\nActual browser acceptance evidence is separate from this deterministic export.\nMeasured query positions, source identities and all false authority flags remain unchanged.\n','text/plain');
    else files.push({...f});
   }
   add('layout.json',json({schemaVersion:2,scope:'presentation-coordinate-layout-only',identity:base.pack.identity,presentation:ROOM_SET_REPORT_V2_PRESENTATION,forms:rendered.layouts}),'application/json');
   const original=JSON.parse(base.pack.files.find(f=>f.path==='provenance.json').text);
   const provenance={...original,schemaVersion:2,profile:'u45-six-form-offline-report-v2-r2',
-   presentation:{...original.presentation,version:2,layout:ROOM_SET_REPORT_V2_PRESENTATION,layoutRecord:'layout.json',geometryPositionsChanged:false,worldQueryTolerancesChanged:false},
-   presentationSource:{baseline:'a30bb68090e509b32a354c63a5bc3cb9976bf709',entry:'packages/room-review/room-set-report-v2.mjs'},
+   presentation:{...original.presentation,version:2,revision:3,diagramRevision:2,layout:ROOM_SET_REPORT_V2_PRESENTATION,layoutRecord:'layout.json',geometryPositionsChanged:false,worldQueryTolerancesChanged:false},
+   presentationSource:{baseline:'e8a6db5363192dfb0a8524fb8a6af6209bdcb796',entry:'packages/room-review/room-set-report-v2.mjs'},
+   preservedRevision2:{commit:'06247f397b5de673b0a4207ed72306e261dfdbde',folder:'docs/ui/room-review/six-form-comparison-v2-r2',provenanceSHA256:'e593da36c6406feb4da84e9ee5168b488a26991381463516beda0644a21dd3e7',zipSHA256:'692fe4b50258133f94d05627ff5e8ed6163785d01364592e98397d03c15d741f'},
    previousPresentation:{commit:'a30bb68090e509b32a354c63a5bc3cb9976bf709',folder:'docs/ui/room-review/six-form-comparison-v2',provenanceSHA256:'64577b69e0275f2b45b81adf930efd297946ab9fb4e867b551173c0541089109',zipSHA256:'b82f3c412ba595715192889f1ca6abc1b15ef0f2f0a9648cd705a6fad14fa411'},
    preservedV1:{scope:base.pack.scope,files:base.pack.files.map(({text,...f})=>f)},
    portableClosure:{fileCount:files.length+1,outputs:files.map(({text,...f})=>f).sort((a,b)=>a.path<b.path?-1:a.path>b.path?1:0),self:'provenance.json'}};
