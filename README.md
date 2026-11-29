@@ -95,6 +95,10 @@ projects the fixed source/query packet through a separate pure entry. It keeps
 finite supports, ordered paths and unbound cases visible. Its
 [portable report](docs/reviews/2026-11-29-u44-six-form-report.md) is accepted
 headlessly; browser-layout review is separate from the player UI and preview.
+The opt-in [readable report v2](docs/reviews/2026-11-29-u45-readable-report.md)
+keeps diagram text at a fixed CSS size, routes separate callout keys and retains
+the original query positions. Its corrected fourteen-file packet passes the
+headless checks; actual browser readability and scrolling remain a later gate.
 The [complete L6 frontage kit](docs/reviews/2026-11-29-a5-l6-complete.md) contains
 the Quiet Booth and independent Lost-and-Found profiles. Their shared fixed
 components retain the distinct source routes and automatic source behavior.
