@@ -62,3 +62,12 @@ export function createL3RoomBundleNativeCheckpoint(definition:unknown,actor:unkn
 export function validateL3RoomBundleNativeCheckpoint(input:unknown,expectedContextId?:string):L3RoomBundleNativeCheckpoint;
 export function encodeL3RoomBundleNativeCheckpoint(input:unknown,expectedContextId?:string):string;
 export function decodeL3RoomBundleNativeCheckpoint(text:string,expectedContextId?:string):L3RoomBundleNativeCheckpoint;
+
+/** Current bounded query evidence only. Outside definition/context identity;
+ * L3_BUNDLE_NATIVE_STAGE remains the exact historical FIRST checkpoint. */
+export const L3_BUNDLE_NATIVE_FULL_COVERAGE:Readonly<{
+  stage:'complete-installed-native-matrix';profile:'l3-bundle-native-full-matrix-v1';scope:'fixed-v3-original-four-form-three-mate-native-query-only';historicalFirstStage:'first-installed-seam-example';
+  report:Readonly<{path:string;bytes:number;sha256:string}>;
+  totals:Readonly<{properTurns:4;completeDefinitions:4;ordinarySeamDirections:24;completeSeamCheckpoints:12;completeSeamRestores:24;sourceAnchorPaths:24;drivenFullLanes:24;bodyInputs:number;laneInputs:number;actualSolverSegments:number;bentSlides:8;contactCases:number;unmatchedWholeStepRefusals:24;finiteWaterRefusals:12;sharedNegativeCases:number;sourceEvents:0}>;
+  nativeMatrixComplete:true;sourcePermissionEvaluated:false;sourceEntryBound:false;storyExecuted:false;campaignPlacementProved:false;renderedGeometryProved:false;
+}>;
