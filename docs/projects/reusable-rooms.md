@@ -28,6 +28,9 @@ Artist `1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b`. The full C6.1
 [pure library and fixture assembler](../reviews/2026-11-28-c6-pure-library.md)
 is accepted at producer `c81251909c8fbc0bf844540110127494f14d52c6`.
 Its test rectangles do not adopt A5 geometry or prove installed movement.
+The [actual first-vault input and local query evidence](../reviews/2026-11-28-c6-reviewed-vault.md)
+is now accepted at Coder `07ed3fcde4bffcc2b018753b5c9d481533f543d7`.
+Its protected campaign placement remains unbound.
 
 The [two service-cell profiles](../reviews/2026-11-28-a5-service-cells.md) are now
 accepted as measured input at Artist `37355eef23f5632222614d8e7a703e3419e93e69`.
@@ -82,16 +85,24 @@ paths for the adopted subset; a connected abstract graph is insufficient.
 Room-specific items and their behavior are absent; reserved placement anchors
 remain empty. Existing source item requirements are retained as semantics.
 
-The next bounded C6 checkpoint adopts the exact accepted A5 design/query input
-and records its complete visual manifest as a separate reference identity.
-Do not substitute the C6 test bay for LimeVault or claim its query hash certifies
-the rendered mesh. Preserve all 40 A5 relations and original route semantics.
-Relations without measured multi-room placement witnesses stay unbound; report
-that outcome rather than weakening the constraint to obtain a connection.
-Exercise the actual empty shell's local standing/port paths headlessly, then
-return a fixed input/assembly/evidence packet before beginning the optional
-installed SDK adapter. Do not consume Artist's in-progress service-cell files;
-their fixed two-profile review is a later input.
+The next bounded C6 checkpoint adds the optional `./room-library/nautilus`
+provider and dedicated installed-room proof, using the unchanged byte-reviewed
+core archive. Compile the actual accepted first-vault sidecar through public
+world/interactions/capability contracts. Keep metre transforms, derived native
+IDs/reverse mappings, physical floors and the declared body explicit. Name the
+movement profile; if wall sliding is used, retain actual public solver segments
+as in C5 rather than treating a bent path as its endpoint chord. Query geometric
+readiness is separate from source travel authority.
+
+Prove supported local paths, full-body wall/ceiling contacts and unsupported
+outer-plane refusal. Any mated actual-shell copies must be labelled geometry
+fixtures with common-floor seam evidence, never invented source neighbors.
+Check encoded-world limits and an offline installed package closure with no
+DOM/Three/private/sibling imports. Run the dedicated proof and existing
+`npm run test:installed` with the exact recorded core archive. Retain C6.1/C6.2
+artifacts, source relations, existing profiles, phone preview and engine pins.
+Return a fixed small public interface/evidence checkpoint before broadening to
+service input v2, production campaign placements, browser or story behavior.
 
 U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
 coverage, source identity, co-location and deterministic ordering headlessly.

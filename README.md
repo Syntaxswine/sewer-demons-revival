@@ -52,7 +52,8 @@ The first [measured empty vault](docs/reviews/2026-11-28-a5-first-shell.md),
 [shared service-cell variants](docs/reviews/2026-11-28-a5-service-cells.md) and
 [pure room-library assembler](docs/reviews/2026-11-28-c6-pure-library.md) are
 accepted at separate boundaries. The assembler's current route proof uses
-labelled rectangles; actual measured-room adoption and installed movement follow.
+labelled rectangles. The [real vault's local query paths](docs/reviews/2026-11-28-c6-reviewed-vault.md)
+are also checked; installed movement and protected campaign placement follow.
 
 The accepted foundation already supplies constrained seeded overmaps for all
 nine levels, source/gate/provenance ledgers and spoiler-safe overmap/location UI.
