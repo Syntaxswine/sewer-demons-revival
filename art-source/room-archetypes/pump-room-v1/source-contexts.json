@@ -1,0 +1,391 @@
+{
+  "policy": "Full original headers/bytes and all indexed outgoing/effect rows per context. Indexed line rows remain exact; actual goto witnesses record observed offsets. No dynamic target or reciprocal edge is invented.",
+  "contexts": [
+    {
+      "passage": {
+        "passageId": "ThePumpRoom",
+        "classification": "place",
+        "contentId": "ThePumpRoom",
+        "levelId": "L2",
+        "source": {
+          "path": "src/layer2-trunk-mains.twee",
+          "line": 89,
+          "bodyDigest": "3340853d775a5d32456be9db722588859c4f57c5805f9d9cd495aa4ef9440116"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "goto",
+          "if",
+          "link",
+          "run",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer2-trunk-mains.twee",
+        "startLine": 89,
+        "endLine": 112,
+        "sha256": "99c28dcb5ef699b3b387493d044f829278189c241b12c5704cdfb3ee2fbc7981"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "ThePumpRoom:exit:0",
+          "passageId": "ThePumpRoom",
+          "targetPassageId": "TheBackflow",
+          "expression": null,
+          "fromContentId": "ThePumpRoom",
+          "toContentId": "TheBackflow",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A clean-looking basin, through the far door\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 108
+          }
+        },
+        {
+          "exitId": "ThePumpRoom:exit:1",
+          "passageId": "ThePumpRoom",
+          "targetPassageId": "Confluence",
+          "expression": null,
+          "fromContentId": "ThePumpRoom",
+          "toContentId": "Confluence",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the confluence\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 109
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "ThePumpRoom:effect:0",
+          "passageId": "ThePumpRoom",
+          "macro": "run",
+          "source": "setup.passTime(setup.REST_TIME)",
+          "conditions": [
+            "$hp lt $maxhp"
+          ],
+          "trigger": "entry",
+          "line": 106
+        },
+        {
+          "effectId": "ThePumpRoom:effect:1",
+          "passageId": "ThePumpRoom",
+          "macro": "set",
+          "source": "$hp to $maxhp",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 106
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "ThePumpRoom:exit:0",
+          "actualOriginalLine": 107,
+          "indexedLine": 108,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheBackflow\">>"
+        },
+        {
+          "sourceExitId": "ThePumpRoom:exit:1",
+          "actualOriginalLine": 108,
+          "indexedLine": 109,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Confluence\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheBackflow",
+        "classification": "place",
+        "contentId": "TheBackflow",
+        "levelId": "L2",
+        "source": {
+          "path": "src/layer2-trunk-mains.twee",
+          "line": 294,
+          "bodyDigest": "12aa9b338fbe218017a016ea44e7d4817e4da47e5d3f49350e344f424eff038e"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/link",
+          "/linkreplace",
+          "corrupt",
+          "goto",
+          "link",
+          "linkreplace",
+          "soothe"
+        ]
+      },
+      "original": {
+        "path": "src/layer2-trunk-mains.twee",
+        "startLine": 294,
+        "endLine": 319,
+        "sha256": "933f27dfb0ae48faad87e0fe8726daa4242f5a30d2659648556f91c5fa80e612"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheBackflow:exit:0",
+          "passageId": "TheBackflow",
+          "targetPassageId": "ThePumpRoom",
+          "expression": null,
+          "fromContentId": "TheBackflow",
+          "toContentId": "ThePumpRoom",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back away from the basin\"",
+          "precedingActionEffects": [
+            "2"
+          ],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 315
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheBackflow:effect:0",
+          "passageId": "TheBackflow",
+          "macro": "corrupt",
+          "source": "\"torso\" \"filth\" 30",
+          "conditions": [],
+          "trigger": "action",
+          "line": 306
+        },
+        {
+          "effectId": "TheBackflow:effect:1",
+          "passageId": "TheBackflow",
+          "macro": "soothe",
+          "source": "2",
+          "conditions": [],
+          "trigger": "action",
+          "line": 314
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheBackflow:exit:0",
+          "actualOriginalLine": 314,
+          "indexedLine": 315,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"ThePumpRoom\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "Confluence",
+        "classification": "place",
+        "contentId": "Confluence",
+        "levelId": "L2",
+        "source": {
+          "path": "src/layer2-trunk-mains.twee",
+          "line": 801,
+          "bodyDigest": "5759bec1c9db960d136579ffd610915a3d12c1ca6b89333a5d61ddc8b71d49b9"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/nobr",
+          "else",
+          "elseif",
+          "goto",
+          "if",
+          "link",
+          "nobr"
+        ]
+      },
+      "original": {
+        "path": "src/layer2-trunk-mains.twee",
+        "startLine": 801,
+        "endLine": 840,
+        "sha256": "adfed66873e51c3203acc02e080ea0fb51bfda440c5c8a81043bf0e4a42db3b4"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "Confluence:exit:0",
+          "passageId": "Confluence",
+          "targetPassageId": "TheScreeningHall",
+          "expression": null,
+          "fromContentId": "Confluence",
+          "toContentId": "TheScreeningHall",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"The screening hall, where the rakes are\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 833
+          }
+        },
+        {
+          "exitId": "Confluence:exit:1",
+          "passageId": "Confluence",
+          "targetPassageId": "TheFatberg",
+          "expression": null,
+          "fromContentId": "Confluence",
+          "toContentId": "TheFatberg",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Up the south main, to the fatberg that chokes the way out\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 834
+          }
+        },
+        {
+          "exitId": "Confluence:exit:2",
+          "passageId": "Confluence",
+          "targetPassageId": "TheRatRun",
+          "expression": null,
+          "fromContentId": "Confluence",
+          "toContentId": "TheRatRun",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A low rat-run off the east wall\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 835
+          }
+        },
+        {
+          "exitId": "Confluence:exit:3",
+          "passageId": "Confluence",
+          "targetPassageId": "TheWeir",
+          "expression": null,
+          "fromContentId": "Confluence",
+          "toContentId": "TheWeir",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Toward the weir and the risers — the way up\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 836
+          }
+        },
+        {
+          "exitId": "Confluence:exit:4",
+          "passageId": "Confluence",
+          "targetPassageId": "ThePumpRoom",
+          "expression": null,
+          "fromContentId": "Confluence",
+          "toContentId": "ThePumpRoom",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A dry pump-room, off the sump\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 837
+          }
+        },
+        {
+          "exitId": "Confluence:exit:5",
+          "passageId": "Confluence",
+          "targetPassageId": "TheSiphon",
+          "expression": null,
+          "fromContentId": "Confluence",
+          "toContentId": "TheSiphon",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Down the worn stair, into the lower dark\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 838
+          }
+        },
+        {
+          "exitId": "Confluence:exit:6",
+          "passageId": "Confluence",
+          "targetPassageId": "Hellmouth",
+          "expression": null,
+          "fromContentId": "Confluence",
+          "toContentId": "Hellmouth",
+          "kind": "physical",
+          "classification": "cross-level-shortcut",
+          "conditions": [],
+          "actionLabel": "\"Back down the throat, toward the hellmouth\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 839
+          }
+        }
+      ],
+      "allIndexedEffects": [],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "Confluence:exit:0",
+          "actualOriginalLine": 832,
+          "indexedLine": 833,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheScreeningHall\">>"
+        },
+        {
+          "sourceExitId": "Confluence:exit:1",
+          "actualOriginalLine": 833,
+          "indexedLine": 834,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheFatberg\">>"
+        },
+        {
+          "sourceExitId": "Confluence:exit:2",
+          "actualOriginalLine": 834,
+          "indexedLine": 835,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheRatRun\">>"
+        },
+        {
+          "sourceExitId": "Confluence:exit:3",
+          "actualOriginalLine": 835,
+          "indexedLine": 836,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheWeir\">>"
+        },
+        {
+          "sourceExitId": "Confluence:exit:4",
+          "actualOriginalLine": 836,
+          "indexedLine": 837,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"ThePumpRoom\">>"
+        },
+        {
+          "sourceExitId": "Confluence:exit:5",
+          "actualOriginalLine": 837,
+          "indexedLine": 838,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheSiphon\">>"
+        },
+        {
+          "sourceExitId": "Confluence:exit:6",
+          "actualOriginalLine": 838,
+          "indexedLine": 839,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Hellmouth\">>"
+        }
+      ]
+    }
+  ]
+}
