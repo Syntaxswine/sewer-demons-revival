@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./room-library/nautilus": {"types":"./packages/room-library/nautilus.d.mts","import":"./packages/room-library/nautilus.mjs"},
+    "./room-review": {"types":"./packages/room-review/index.d.mts","import":"./packages/room-review/index.mjs"},
     "./room-library": {"types":"./packages/room-library/index.d.mts","import":"./packages/room-library/index.mjs"},
     "./hellmouth": {"types":"./packages/hellmouth/index.d.mts","import":"./packages/hellmouth/index.mjs"},
     "./hellmouth/nautilus": {"types":"./packages/hellmouth/nautilus.d.mts","import":"./packages/hellmouth/nautilus.mjs"},
@@ -16,13 +18,15 @@
     "./phone-playtest": "./apps/hellmouth-playtest/main.mjs",
     "./phone-playtest/session": "./apps/hellmouth-playtest/session.mjs"
   },
-  "files": ["packages/room-library/**", "source/room-library/source-index.json", "source/room-library/a5-selection.json", "source/room-library/reviewed-a5/selection.json", "source/room-library/reviewed-a5/design.json", "source/room-library/reviewed-a5/dry-masonry-vaulted-bay.geometry.json", "source/room-library/reviewed-a5/dry-masonry-vaulted-bay.visual-manifest.json", "packages/hellmouth/**", "packages/campaign/**", "packages/story/**", "packages/overmap-view/**", "packages/location-view/**", "packages/phone-ui/**", "apps/hellmouth-playtest/**", "assets/rooms/hellmouth/traversal-v1.json", "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf", "assets/rooms/hellmouth/hellmouth-production.bin", "assets/rooms/hellmouth/hellmouth-a2-correction.bin", "assets/rooms/hellmouth/materials/*.png", "source/catalogue.json", "source/generation-policy.json", "source/nautilus-selection.json", "source/hellmouth-selection.json", "source/hellmouth-movement-selection.json", "source/renderer-selection.json", "source/adaptations.json", "source/NOTICE.md"],
+  "files": ["packages/room-review/**", "packages/room-library/**", "source/room-library/source-index.json", "source/room-library/a5-selection.json", "source/room-library/reviewed-a5/selection.json", "source/room-library/reviewed-a5/design.json", "source/room-library/reviewed-a5/dry-masonry-vaulted-bay.geometry.json", "source/room-library/reviewed-a5/dry-masonry-vaulted-bay.visual-manifest.json", "packages/hellmouth/**", "packages/campaign/**", "packages/story/**", "packages/overmap-view/**", "packages/location-view/**", "packages/phone-ui/**", "apps/hellmouth-playtest/**", "assets/rooms/hellmouth/traversal-v1.json", "assets/rooms/hellmouth/hellmouth-a2-layout-a.gltf", "assets/rooms/hellmouth/hellmouth-production.bin", "assets/rooms/hellmouth/hellmouth-a2-correction.bin", "assets/rooms/hellmouth/materials/*.png", "source/catalogue.json", "source/generation-policy.json", "source/nautilus-selection.json", "source/hellmouth-selection.json", "source/hellmouth-movement-selection.json", "source/renderer-selection.json", "source/adaptations.json", "source/NOTICE.md"],
   "peerDependencies": {"@nautilus-engine/core": "0.10.0", "@nautilus-engine/renderer":"0.10.0"},
   "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}, "@nautilus-engine/renderer":{"optional":true}},
   "engines": {"node": ">=22"},
   "scripts": {
     "check": "node tools/migration/check.mjs",
-    "test": "node --test tests/campaign/*.test.mjs tests/story/*.test.mjs tests/overmap-view/*.test.mjs tests/hellmouth/*.test.mjs tests/location-view/*.test.mjs tests/phone-ui/*.test.mjs tests/room-library/*.test.mjs",
+    "test": "node --test tests/campaign/*.test.mjs tests/story/*.test.mjs tests/overmap-view/*.test.mjs tests/hellmouth/*.test.mjs tests/location-view/*.test.mjs tests/phone-ui/*.test.mjs tests/room-library/*.test.mjs tests/room-review/*.test.mjs",
+    "test:room-native": "node tools/room-library/prove-installed.mjs",
+    "test:room-review": "node --test tests/room-review/*.test.mjs",
     "test:room-library": "node --test tests/room-library/*.test.mjs",
     "inventory": "node tools/migration/inventory.mjs",
     "report:generation": "node tools/migration/generation-report.mjs",
