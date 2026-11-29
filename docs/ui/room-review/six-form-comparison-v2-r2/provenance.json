@@ -1,0 +1,649 @@
+{
+  "schemaVersion": 2,
+  "profile": "u45-six-form-offline-report-v2-r2",
+  "scope": "development-presentation-only",
+  "source": {
+    "baseline": "5827a98c49d110f1d6ffc5df1e6fb7bb187eaee8",
+    "model": "d376a0ec3f9172f4f0315ec0b4e76b8cf926722f",
+    "producer": "836e27e87bcb3ac9e178188db8ec8b65cedabb42",
+    "notice": {
+      "commit": "5827a98c49d110f1d6ffc5df1e6fb7bb187eaee8",
+      "path": "source/NOTICE.md",
+      "bytes": 1709,
+      "sha256": "ebc22b296e8437cc85369484fd28ca07aed859fce623fbde26d5a093fe989ea6",
+      "embeddedIn": "NOTICE.txt",
+      "byteOffset": 0
+    },
+    "packet": {
+      "packetId": "room-set-packet:77272e1c426eca5b118ceee0bad395ddd248553267c0d7a265bbaaa79f4924e7",
+      "path": "source/room-library/evidence/a5-six/packet.json",
+      "bytes": 2998588,
+      "sha256": "7464dd19e60151b26ed6a2231a63f2c2a50ba3d4bb56fa202fd4679f0edd8ce8"
+    }
+  },
+  "identity": {
+    "packetId": "room-set-packet:77272e1c426eca5b118ceee0bad395ddd248553267c0d7a265bbaaa79f4924e7",
+    "inputId": "room-set-input:53209678e0e814f7c6b4344fad56e231a7c7fee47cd93e9b05e881e011013b15",
+    "selectionId": "room-reviewed-set-selection:a3d74c043bcaeedb6ac5dee1b3690657678198513168a761c8309c77de514869",
+    "libraryId": "room-library:97e2bc45973feec580fae06bfde1ba68d5515f52b16a8c132aa22b0e1881a295",
+    "designDigest": "76837da48881120940c320b49ee1446117d8ed459aba2ed0580a8f48967bc22b",
+    "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+    "sourceIndexId": "room-source:ebfc931807bacd8b433e2ea3c167c4d37740c65c896d5ed9ba862a6c80040b5c",
+    "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+    "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+    "artistCommit": "039e34279b46198ccece42509cb9c270e1414afe",
+    "artistTree": "fb68520da4ffc0ac832f8ab3848d5fe0f1d42c0d",
+    "selectionAuthority": {
+      "commit": "3f953fd4d6f2ab5b181a3916200206447f52b1d9",
+      "path": "source/room-archetype-selection-v3.json",
+      "sha256": "7a29c02edbfb5da33d7bc1f424bdee46eb7057cb070cce570538813e452ff9b8"
+    }
+  },
+  "evidence": {
+    "originalFiles": [
+      {
+        "role": "selection",
+        "source": {
+          "commit": "3f953fd4d6f2ab5b181a3916200206447f52b1d9",
+          "path": "source/room-archetype-selection-v3.json",
+          "sha256": "7a29c02edbfb5da33d7bc1f424bdee46eb7057cb070cce570538813e452ff9b8"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/selection.json",
+        "bytes": 10048
+      },
+      {
+        "role": "design",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/catalogue-v3.json",
+          "sha256": "b2abe617ced67a2a2045a114048c32d45a0c3a48814561343f3b3545f91bc3c7"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/design.json",
+        "bytes": 224411
+      },
+      {
+        "role": "query",
+        "archetypeId": "dry-masonry-vaulted-bay",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+          "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/dry-masonry-vaulted-bay.geometry.json",
+        "bytes": 76117
+      },
+      {
+        "role": "visual-manifest",
+        "archetypeId": "dry-masonry-vaulted-bay",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+          "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/dry-masonry-vaulted-bay.visual-manifest.json",
+        "bytes": 6167
+      },
+      {
+        "role": "query",
+        "archetypeId": "dry-service-cell.gauge-flat",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+          "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/dry-service-cell.gauge-flat.geometry.json",
+        "bytes": 30923
+      },
+      {
+        "role": "visual-manifest",
+        "archetypeId": "dry-service-cell.gauge-flat",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+          "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/dry-service-cell.gauge-flat.visual-manifest.json",
+        "bytes": 7989
+      },
+      {
+        "role": "query",
+        "archetypeId": "dry-service-cell.sump-vaulted",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+          "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/dry-service-cell.sump-vaulted.geometry.json",
+        "bytes": 74912
+      },
+      {
+        "role": "visual-manifest",
+        "archetypeId": "dry-service-cell.sump-vaulted",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/sump-vault-service-cell-v1/visual-manifest.json",
+          "sha256": "afc55acb7d2b4659e1dc924fcf014117c7cf2ed98d3d6f5f3c78cac964e81d63"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/dry-service-cell.sump-vaulted.visual-manifest.json",
+        "bytes": 6792
+      },
+      {
+        "role": "query",
+        "archetypeId": "old-drain.choked-approach",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+          "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/old-drain.choked-approach.geometry.json",
+        "bytes": 86338
+      },
+      {
+        "role": "visual-manifest",
+        "archetypeId": "old-drain.choked-approach",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/choked-arch-approach-v1/visual-manifest.json",
+          "sha256": "bf1a697590221d180e0b540055479889b8bebbfb39ae6e44eb8fda12b7f32349"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/old-drain.choked-approach.visual-manifest.json",
+        "bytes": 7760
+      },
+      {
+        "role": "query",
+        "archetypeId": "old-drain.counterweight-side",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+          "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/old-drain.counterweight-side.geometry.json",
+        "bytes": 63850
+      },
+      {
+        "role": "visual-manifest",
+        "archetypeId": "old-drain.counterweight-side",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+          "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/old-drain.counterweight-side.visual-manifest.json",
+        "bytes": 7833
+      },
+      {
+        "role": "query",
+        "archetypeId": "old-drain.dead-letter-terminal",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+          "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/old-drain.dead-letter-terminal.geometry.json",
+        "bytes": 62241
+      },
+      {
+        "role": "visual-manifest",
+        "archetypeId": "old-drain.dead-letter-terminal",
+        "source": {
+          "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+          "path": "assets/room-archetypes/dead-letter-drain-v1/visual-manifest.json",
+          "sha256": "a01bc206e6e1b150375b51f6f9a9f22f89d130cb762c01703e1439f656ffdf0e"
+        },
+        "snapshotPath": "source/room-library/reviewed-set-v3/old-drain.dead-letter-terminal.visual-manifest.json",
+        "bytes": 7755
+      }
+    ],
+    "normalizations": [
+      {
+        "path": "/design/evidence/authoringCommit",
+        "from": null,
+        "to": "039e34279b46198ccece42509cb9c270e1414afe",
+        "reason": "Fill only the normalized copy from the fixed reviewed selector; original design bytes retain null."
+      }
+    ],
+    "normalizedDesignAuthoringCommit": "039e34279b46198ccece42509cb9c270e1414afe",
+    "designEvidence": {
+      "kind": "authored-candidate",
+      "label": "Six individually measured profiles; L3 arrangement is separate authoring evidence, not a campaign bundle or native provider",
+      "authoringCommit": "039e34279b46198ccece42509cb9c270e1414afe"
+    },
+    "visualScope": "reference-only",
+    "visualFilesAdopted": false
+  },
+  "sourceCoverage": {
+    "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+    "sourceIndexId": "room-source:ebfc931807bacd8b433e2ea3c167c4d37740c65c896d5ed9ba862a6c80040b5c",
+    "levelIds": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7",
+      "L8",
+      "L9"
+    ],
+    "artReferences": 187,
+    "passageDispositions": 245,
+    "contentBindings": 187,
+    "directAliases": 15,
+    "protectedRelations": 42,
+    "sourceExits": 688,
+    "sourceEffects": 950,
+    "dynamicExits": 42
+  },
+  "counts": {
+    "forms": 6,
+    "localPaths": 72,
+    "checkedLocalPaths": 72,
+    "comparisonPlacements": 24,
+    "comparisonPaths": 288,
+    "declaredLaneChecks": 40,
+    "supportPanels": 43,
+    "blockers": 884,
+    "ports": 10,
+    "anchors": 32,
+    "reservedZones": 7,
+    "originalFiles": 14,
+    "visualManifests": 6
+  },
+  "sourceRouteCounts": {
+    "story-only": 9,
+    "co-located": 54,
+    "unbound": 625
+  },
+  "campaign": {
+    "instanceCount": 0,
+    "sourceRouteBindingCount": 0,
+    "reason": "Individual local readiness and independent comparison rotations supply no adopted connected bundle, common campaign floor, neighbouring approach or source-entry trigger."
+  },
+  "bodyProfile": {
+    "bodyProfileId": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25,
+    "speedMps": 2.4,
+    "footprintM": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "bodySlice": {
+    "rule": "blocker.max.h > localFloor.surfaceH && blocker.min.h < localFloor.surfaceH + 1.75; footprint only; no collision/support/headroom query",
+    "forms": [
+      {
+        "archetypeId": "dry-masonry-vaulted-bay",
+        "localFloorId": "floor.dry-bay",
+        "minH": 0,
+        "maxH": 1.75,
+        "totalBlockers": 178,
+        "sliceBlockers": 42,
+        "declaredPortHeightsM": [
+          2.4
+        ]
+      },
+      {
+        "archetypeId": "dry-service-cell.gauge-flat",
+        "localFloorId": "floor.gauge-house-service-cell-v1",
+        "minH": 0,
+        "maxH": 1.75,
+        "totalBlockers": 58,
+        "sliceBlockers": 21,
+        "declaredPortHeightsM": [
+          2
+        ]
+      },
+      {
+        "archetypeId": "dry-service-cell.sump-vaulted",
+        "localFloorId": "floor.sump-vault-service-cell-v1",
+        "minH": 0.6,
+        "maxH": 2.35,
+        "totalBlockers": 165,
+        "sliceBlockers": 17,
+        "declaredPortHeightsM": [
+          2
+        ]
+      },
+      {
+        "archetypeId": "old-drain.choked-approach",
+        "localFloorId": "floor.choked-approach",
+        "minH": 0,
+        "maxH": 1.75,
+        "totalBlockers": 190,
+        "sliceBlockers": 56,
+        "declaredPortHeightsM": [
+          2.4
+        ]
+      },
+      {
+        "archetypeId": "old-drain.counterweight-side",
+        "localFloorId": "floor.counterweight-side",
+        "minH": 0,
+        "maxH": 1.75,
+        "totalBlockers": 146,
+        "sliceBlockers": 42,
+        "declaredPortHeightsM": [
+          2.4
+        ]
+      },
+      {
+        "archetypeId": "old-drain.dead-letter-terminal",
+        "localFloorId": "floor.dead-letter-margin",
+        "minH": 0,
+        "maxH": 1.75,
+        "totalBlockers": 147,
+        "sliceBlockers": 64,
+        "declaredPortHeightsM": [
+          2.4
+        ]
+      }
+    ]
+  },
+  "visualResources": [],
+  "visualManifestReferences": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "manifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+        "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+      },
+      "scope": "reference-only",
+      "visualFilesAdopted": false
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "manifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+        "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+      },
+      "scope": "reference-only",
+      "visualFilesAdopted": false
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "manifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/visual-manifest.json",
+        "sha256": "afc55acb7d2b4659e1dc924fcf014117c7cf2ed98d3d6f5f3c78cac964e81d63"
+      },
+      "scope": "reference-only",
+      "visualFilesAdopted": false
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "manifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/choked-arch-approach-v1/visual-manifest.json",
+        "sha256": "bf1a697590221d180e0b540055479889b8bebbfb39ae6e44eb8fda12b7f32349"
+      },
+      "scope": "reference-only",
+      "visualFilesAdopted": false
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "manifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+        "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+      },
+      "scope": "reference-only",
+      "visualFilesAdopted": false
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "manifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/dead-letter-drain-v1/visual-manifest.json",
+        "sha256": "a01bc206e6e1b150375b51f6f9a9f22f89d130cb762c01703e1439f656ffdf0e"
+      },
+      "scope": "reference-only",
+      "visualFilesAdopted": false
+    }
+  ],
+  "guarantees": {
+    "originalInputsRetained": true,
+    "sourceLedgerPreserved": true,
+    "localQueryEvidenceChecked": true,
+    "artistArrangementAdopted": false,
+    "campaignPlacementProved": false,
+    "sourceEntryBound": false,
+    "nativeProviderProved": false,
+    "renderedGeometryProved": false,
+    "authoredGameplayProved": false
+  },
+  "presentation": {
+    "scripts": false,
+    "externalResources": false,
+    "newGeometryQueries": false,
+    "browserLayoutReviewed": false,
+    "declarationsCompiled": false,
+    "version": 2,
+    "layout": {
+      "profile": "fixed-css-scale-callout-rail-v2-r2",
+      "revision": 2,
+      "leaderRouting": {
+        "profile": "svg-grid-separated-leaders-v1",
+        "gridStepPx": 8,
+        "markerClearancePx": 6,
+        "leaderClearancePx": 3,
+        "minX": 24,
+        "maxX": 600,
+        "minY": 80,
+        "maxY": 520,
+        "maxExpandedNodesPerCallout": 65536,
+        "numericEpsilon": 1e-8
+      },
+      "canvas": {
+        "width": 1000,
+        "height": 580
+      },
+      "cssScale": 1,
+      "plottedFontPx": 14,
+      "ordinaryTextMinimumPx": 14,
+      "maximumCallouts": 16,
+      "calloutRail": {
+        "x": 620,
+        "width": 72,
+        "firstY": 92,
+        "rowStep": 27,
+        "height": 22
+      },
+      "layoutBoundsScope": "SVG/CSS presentation bounds only; no world-query tolerance or geometry certification"
+    },
+    "layoutRecord": "layout.json",
+    "geometryPositionsChanged": false,
+    "worldQueryTolerancesChanged": false
+  },
+  "portableClosure": {
+    "fileCount": 14,
+    "outputs": [
+      {
+        "path": ".gitattributes",
+        "mediaType": "text/plain",
+        "bytes": 101,
+        "sha256": "7068a7158dab880fe35960159e606befb47d505bc558d172f6cd7e8a80f41957"
+      },
+      {
+        "path": "NOTICE.txt",
+        "mediaType": "text/plain",
+        "bytes": 3101,
+        "sha256": "147c6da0abf5ed17aff850315c39b476ffa62724436270df9b1201b9c5863018"
+      },
+      {
+        "path": "geometry.json",
+        "mediaType": "application/json",
+        "bytes": 520983,
+        "sha256": "8b7f1461075b9b272a0deac5550862130c1ed63271d81b5faf005556867e9d13"
+      },
+      {
+        "path": "index.html",
+        "mediaType": "text/html",
+        "bytes": 287247,
+        "sha256": "b288d0927fd0fb0a14128fa72d923a8954ff2ca4ac3ac845e665fe0f48456795"
+      },
+      {
+        "path": "layout.json",
+        "mediaType": "application/json",
+        "bytes": 64804,
+        "sha256": "134aac9576723de5357dcd3efe99771c3e7753d20edee316e790c7d423690aed"
+      },
+      {
+        "path": "local-evidence.json",
+        "mediaType": "application/json",
+        "bytes": 281698,
+        "sha256": "b7938d9b085f55a14a61ae1827df751e5810b4cadc4c10c8bd5ea1cc75cd39bd"
+      },
+      {
+        "path": "plans/form-01.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 27661,
+        "sha256": "8e590bf23db9877b92b7ee8e0778e2f2600a658020f81529709cf376de74f0b5"
+      },
+      {
+        "path": "plans/form-02.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 22212,
+        "sha256": "fdd59c83ae70fc85462814d549b09165957647b61443bb3d25c19bb09f4a8148"
+      },
+      {
+        "path": "plans/form-03.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 18581,
+        "sha256": "717b3494c1af82ee8d7f8f7fa81e56be83463a537efc63e1ea504a835f56f70b"
+      },
+      {
+        "path": "plans/form-04.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 38437,
+        "sha256": "c14ce6497441df4b12ffb011ff7b0e276a60d06bfdbd83ff96cb37f83c5fa7cc"
+      },
+      {
+        "path": "plans/form-05.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 25030,
+        "sha256": "c16f7c4c84ab9b1aad60672a32002fe6c2177a1941a5af9aec667f80b96de99b"
+      },
+      {
+        "path": "plans/form-06.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 35339,
+        "sha256": "9931ad672c978ac492a8c55e65545e314408805c279c22ca10f629f8f542d3b2"
+      },
+      {
+        "path": "source-ledger.json",
+        "mediaType": "application/json",
+        "bytes": 1924305,
+        "sha256": "2263cf378e21fba0d24c7eea9b16c933b2a41a12a65c609b31ff0b781b665c92"
+      }
+    ],
+    "self": "provenance.json"
+  },
+  "limits": [
+    "Development review only. The six actual query forms are separate from the player overmap.",
+    "Local x/y/h metres and derived comparison metres are distinct. Evidence floors are not common campaign or native floors.",
+    "Twenty-four independent proper-turn placements are comparison evidence, not a connected assembly, procedural generation or seed variation.",
+    "Finite supports remain separate panels. Geometry bounds supply no floor across holes, exterior regions or water.",
+    "Declared 2.0/2.4 m port lanes are separate from the 1.75 m body profile; own-side readiness supplies no outboard landing.",
+    "Gauge hatch and Choked low squeeze remain landmarks/unresolved source boundaries, not standing ports.",
+    "Sump supplies no exterior/flood support; Drain supplies no water floor or Crawl inlet.",
+    "Visual manifests and source illustrations remain references. No visual-resource bytes, rendered geometry, SDK movement or source execution are adopted here.",
+    "Aliases, passages, protected relations and source routes retain their identities; co-location does not bind a source trigger.",
+    "Reservations remain empty. No items, actions, effects, gate truth, time, storage or RNG are consumed."
+  ],
+  "presentationSource": {
+    "baseline": "a30bb68090e509b32a354c63a5bc3cb9976bf709",
+    "entry": "packages/room-review/room-set-report-v2.mjs"
+  },
+  "previousPresentation": {
+    "commit": "a30bb68090e509b32a354c63a5bc3cb9976bf709",
+    "folder": "docs/ui/room-review/six-form-comparison-v2",
+    "provenanceSHA256": "64577b69e0275f2b45b81adf930efd297946ab9fb4e867b551173c0541089109",
+    "zipSHA256": "b82f3c412ba595715192889f1ca6abc1b15ef0f2f0a9648cd705a6fad14fa411"
+  },
+  "preservedV1": {
+    "scope": "development-six-form-offline-report",
+    "files": [
+      {
+        "path": ".gitattributes",
+        "mediaType": "text/plain",
+        "bytes": 101,
+        "sha256": "7068a7158dab880fe35960159e606befb47d505bc558d172f6cd7e8a80f41957"
+      },
+      {
+        "path": "NOTICE.txt",
+        "mediaType": "text/plain",
+        "bytes": 2764,
+        "sha256": "01755c845f2f954f23a4afef30829c98aa63de56c69c2eb938fd87b6ef90b1e6"
+      },
+      {
+        "path": "geometry.json",
+        "mediaType": "application/json",
+        "bytes": 520983,
+        "sha256": "8b7f1461075b9b272a0deac5550862130c1ed63271d81b5faf005556867e9d13"
+      },
+      {
+        "path": "index.html",
+        "mediaType": "text/html",
+        "bytes": 250848,
+        "sha256": "4dace39a3b41e6d0a50f882c6c95f551c4daf8a34c230a99bf9db0f9369d84a0"
+      },
+      {
+        "path": "local-evidence.json",
+        "mediaType": "application/json",
+        "bytes": 281698,
+        "sha256": "b7938d9b085f55a14a61ae1827df751e5810b4cadc4c10c8bd5ea1cc75cd39bd"
+      },
+      {
+        "path": "plans/form-01.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 23717,
+        "sha256": "dd6a699a7cad5f5ef93e10dba272cb397b4364ecffabd3dc1724cf7ccad29e83"
+      },
+      {
+        "path": "plans/form-02.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 18581,
+        "sha256": "41a113708a1d8e93edc08a31dd5abd6e631e478661cdb729d9972ab1f243c4ef"
+      },
+      {
+        "path": "plans/form-03.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 15973,
+        "sha256": "7fb55069927bf732014790c1a8fab8b5f867c8fbb4c605a024e275a5204299c2"
+      },
+      {
+        "path": "plans/form-04.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 33366,
+        "sha256": "88d2ce88cb06fe6726de92984c163e42cd78caa7ad26961bf2b22a4c0b37091a"
+      },
+      {
+        "path": "plans/form-05.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 22577,
+        "sha256": "4c27981ced200b5c37897ac67bd2e9390d305d8942ace1dc5350588bfec45508"
+      },
+      {
+        "path": "plans/form-06.svg",
+        "mediaType": "image/svg+xml",
+        "bytes": 31625,
+        "sha256": "fb2da38a1842ce1b8297b7ba85341524f004c6747a8fb2e521d35d15ef95ec2e"
+      },
+      {
+        "path": "provenance.json",
+        "mediaType": "application/json",
+        "bytes": 19715,
+        "sha256": "acc37ab7236f807540c8064ef428db3a61cb0a32ac6050f69a7335bee85bdf8d"
+      },
+      {
+        "path": "source-ledger.json",
+        "mediaType": "application/json",
+        "bytes": 1924305,
+        "sha256": "2263cf378e21fba0d24c7eea9b16c933b2a41a12a65c609b31ff0b781b665c92"
+      }
+    ]
+  }
+}

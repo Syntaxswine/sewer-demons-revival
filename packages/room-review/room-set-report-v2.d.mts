@@ -9,7 +9,7 @@ export interface DiagramCallout {
  readonly localPoint:Readonly<{x:number;y:number;h:number}>;readonly order:number;
  readonly marker:DiagramPoint;readonly box:DiagramBox;
  readonly text:Readonly<{x:number;y:number;fontPx:14}>;
- readonly leader:readonly DiagramPoint[];readonly sameProjectedPointKeys:readonly string[];
+ readonly leader:readonly DiagramPoint[];readonly routingExpandedNodes:number;readonly sameProjectedPointKeys:readonly string[];
 }
 export interface RoomSetDiagramLayout {
  readonly archetypeId:string;readonly canvas:Readonly<{width:1000;height:580}>;
@@ -19,7 +19,8 @@ export interface RoomSetDiagramLayout {
  readonly callouts:readonly DiagramCallout[];readonly boundsScope:string;
 }
 export const ROOM_SET_REPORT_V2_PRESENTATION:Readonly<{
- profile:'fixed-css-scale-callout-rail-v2';canvas:{readonly width:1000;readonly height:580};cssScale:1;
+ profile:'fixed-css-scale-callout-rail-v2-r2';revision:2;
+ leaderRouting:Readonly<{profile:'svg-grid-separated-leaders-v1';gridStepPx:8;markerClearancePx:6;leaderClearancePx:3;minX:24;maxX:600;minY:80;maxY:520;maxExpandedNodesPerCallout:65536;numericEpsilon:1e-8}>;canvas:{readonly width:1000;readonly height:580};cssScale:1;
  plottedFontPx:14;ordinaryTextMinimumPx:14;maximumCallouts:16;
  calloutRail:{readonly x:620;readonly width:72;readonly firstY:92;readonly rowStep:27;readonly height:22};layoutBoundsScope:string;
 }>;

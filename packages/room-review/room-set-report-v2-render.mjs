@@ -1,4 +1,5 @@
 /** Opt-in, fixed CSS scale presentation. No world queries or measured-point movement. */
+import {routeCallouts,CALLOUT_ROUTING} from './room-set-callouts.mjs';
 import {copyRoomSetReportPresentation,renderRoomSetComparison,RoomSetReportError} from './room-set-report-render.mjs';
 const freeze=x=>{if(x&&typeof x==='object'){Object.values(x).forEach(freeze);Object.freeze(x);}return x;};
 const need=(ok,message)=>{if(!ok)throw new RoomSetReportError(message);};
@@ -6,7 +7,7 @@ const e=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','
 const n=x=>{need(Number.isFinite(x),'Finite diagram coordinates required.');return String(x===0?0:x);};
 const decimal=x=>Number(x.toFixed(4)).toString();
 export const ROOM_SET_REPORT_V2_PRESENTATION=freeze({
- profile:'fixed-css-scale-callout-rail-v2',canvas:{width:1000,height:580},cssScale:1,
+ profile:'fixed-css-scale-callout-rail-v2-r2',revision:2,leaderRouting:CALLOUT_ROUTING,canvas:{width:1000,height:580},cssScale:1,
  plottedFontPx:14,ordinaryTextMinimumPx:14,maximumCallouts:16,
  calloutRail:{x:620,width:72,firstY:92,rowStep:27,height:22},
  layoutBoundsScope:'SVG/CSS presentation bounds only; no world-query tolerance or geometry certification',
@@ -27,11 +28,10 @@ function diagram(f,body,index){
  const located=markers.map((m,order)=>({...m,order,marker:{x:x(m.localPoint.x),y:y(m.localPoint.y)}}))
   .sort((a,b)=>a.marker.y-b.marker.y||a.marker.x-b.marker.x||a.order-b.order);
  const r=ROOM_SET_REPORT_V2_PRESENTATION.calloutRail;
- const callouts=located.map((m,i)=>{const box={x:r.x,y:r.firstY+i*r.rowStep,width:r.width,height:r.height};
+ const callouts=routeCallouts(located.map((m,i)=>{const box={x:r.x,y:r.firstY+i*r.rowStep,width:r.width,height:r.height};
   return {...m,box,text:{x:box.x+10,y:box.y+16,fontPx:14},
-   leader:[m.marker,{x:600,y:m.marker.y},{x:610,y:box.y+box.height/2},{x:box.x,y:box.y+box.height/2}],
    sameProjectedPointKeys:located.filter(other=>other.marker.x===m.marker.x&&other.marker.y===m.marker.y).map(other=>other.key)};
- });
+ }));
  const supports=g.supports.map(s=>rect('qp-support',s.bounds,`data-support-id="${e(s.id)}"`)).join('');
  const slice=g.blockers.filter(b=>b.bounds.max.h>floor.surfaceH&&b.bounds.min.h<floor.surfaceH+body.heightM);
  const blockers=slice.map(s=>rect('qp-blocker',s.bounds,`data-blocker-id="${e(s.id)}" data-slice-min-h="${n(Math.max(s.bounds.min.h,floor.surfaceH))}" data-slice-max-h="${n(Math.min(s.bounds.max.h,floor.surfaceH+body.heightM))}"`)).join('');
@@ -44,8 +44,8 @@ function diagram(f,body,index){
  const labels=callouts.map(c=>`<g data-label-key="${c.key}" data-label-source-id="${e(c.sourceId)}" data-label-box="${e(JSON.stringify(c.box))}"><rect class="qp-label-box" x="${c.box.x}" y="${c.box.y}" width="${c.box.width}" height="${c.box.height}"/><text class="qp-callout" x="${c.text.x}" y="${c.text.y}">${c.key}</text></g>`).join('');
  const path=f.local.paths[0],points=path.points.map(p=>`${n(x(p.x))},${n(y(p.y))}`).join(' ');
  const headrooms=[...new Set(f.local.ports.map(p=>p.clearHeightM))],widths=[...new Set(f.local.ports.map(p=>p.clearWidthM))];
- const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="${id}-title ${id}-desc" data-form-id="${e(f.archetypeId)}" data-local-floor-h="${n(floor.surfaceH)}" data-origin-x="${n(ox)}" data-origin-y="${n(oy)}" data-pixels-per-metre="${n(scale)}" data-presentation-version="2" data-minimum-css-width="1000">
-<title id="${id}-title">${e(f.archetypeId)} — local query plan, fixed-scale v2</title><desc id="${id}-desc">Finite query regions; local metre axes; 1.75 m body slice, separate declared headroom. Leaders connect exact projected positions to separate stable keys. Coincident points retain distinct identities in the adjacent key. No mesh, movement, campaign or source-entry proof.</desc>
+ const svg=`<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="580" viewBox="0 0 1000 580" role="img" aria-labelledby="${id}-title ${id}-desc" data-form-id="${e(f.archetypeId)}" data-local-floor-h="${n(floor.surfaceH)}" data-origin-x="${n(ox)}" data-origin-y="${n(oy)}" data-pixels-per-metre="${n(scale)}" data-presentation-version="2" data-presentation-revision="2" data-minimum-css-width="1000">
+<title id="${id}-title">${e(f.archetypeId)} — local query plan, fixed-scale v2 revision 2</title><desc id="${id}-desc">Finite query regions; local metre axes; 1.75 m body slice, separate declared headroom. Leaders connect exact projected positions to separate stable keys. Coincident points retain distinct identities in the adjacent key. No mesh, movement, campaign or source-entry proof.</desc>
 <defs><marker id="${id}-normal" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#97422a"/></marker><marker id="${id}-path" markerWidth="8" markerHeight="8" refX="7" refY="4" orient="auto"><path d="M0 0 L8 4 L0 8" fill="#254d67"/></marker></defs>
 <style>.qp-backdrop{fill:#f1e6cf}.qp-title{font:600 18px system-ui;fill:#33291f}.qp-small{font:14px system-ui;fill:#342f27}.qp-key{font:600 14px system-ui;fill:#33291f}.qp-callout{font:600 14px ui-monospace,monospace;fill:#302a22}.qp-label-box{fill:#f8f2df;stroke:#596d69;stroke-width:1}.qp-bounds{fill:none;stroke:#86765f;stroke-dasharray:4 4}.qp-support{fill:#c4bea4;stroke:#6a7359;stroke-width:1}.qp-blocker{fill:#6b4b3a;fill-opacity:.7;stroke:#513b31;stroke-width:.5}.qp-reserved{fill:none;stroke:#9a6f3b;stroke-dasharray:5 3;stroke-width:2}.qp-anchor{fill:#f8f2df;stroke:#305044;stroke-width:2}.qp-landmark{fill:#f8f2df;stroke:#305044;stroke-width:2;stroke-dasharray:2 1}.qp-plane{stroke:#335a76;stroke-width:3}.qp-normal{stroke:#97422a;stroke-width:2}.qp-approach{stroke:#335a76;stroke-dasharray:3 3;stroke-width:1.5}.qp-path{fill:none;stroke:#254d67;stroke-width:2;stroke-dasharray:6 3}.qp-leader{fill:none;stroke:#596d69;stroke-width:1;stroke-opacity:.8}.qp-axis{stroke:#3b3931;stroke-width:1.5}</style>
 <rect class="qp-backdrop" width="1000" height="580"/>${t(24,30,f.archetypeId,'qp-title')}${t(24,55,`Local floor h=${decimal(floor.surfaceH)} m · x/y horizontal, h up · finite query regions`)}
@@ -74,11 +74,12 @@ function replaceOnce(html,needle,value){need(html.split(needle).length===2,'Expe
 /** Same guarded presentation boundary as v1; authentication stays in the factory/model. */
 export function renderRoomSetComparisonV2(input){
  let v;try{v=copyRoomSetReportPresentation(input);}catch(error){if(error instanceof RoomSetReportError)throw error;if(error instanceof TypeError)throw new RoomSetReportError('Malformed comparison presentation.');throw error;}
+ for(const f of v.forms)for(const a of f.local.anchors)need(typeof a.role==='string'&&a.role.length>0&&(a.supportId===null||typeof a.supportId==='string'&&a.supportId.length>0),'Retain plain anchor role/support identities for the v2 key.');
  const original=renderRoomSetComparison(v);
  const diagrams=v.forms.map((f,i)=>diagram(f,v.bodyProfile,i));let html=original.html;
  for(let i=0;i<6;i++)html=replaceOnce(html,original.plans[i].svg,diagrams[i].wrapped);
- html=replaceOnce(html,'<h1>Six measured forms</h1>','<h1>Six measured forms · readable v2</h1><p class="warning">Opt-in presentation v2. Fixed-scale scrollable diagrams and separate callout keys; the accepted v1 report is preserved. Browser layout still awaits a separate review.</p>');
+ html=replaceOnce(html,'<h1>Six measured forms</h1>','<h1>Six measured forms · readable v2, revision 2</h1><p class="warning">Opt-in presentation v2, revision 2. Separate leader paths connect each point key; the earlier v1/v2 reports are preserved. Browser layout still awaits a separate review.</p>');
  html=replaceOnce(html,'</head>',`<style>${css}</style></head>`);
- html=replaceOnce(html,'<title>Six measured forms · offline query comparison</title>','<title>Six measured forms · readable query comparison v2</title>');
+ html=replaceOnce(html,'<title>Six measured forms · offline query comparison</title>','<title>Six measured forms · readable query comparison v2 revision 2</title>');
  return freeze({html,plans:diagrams.map(({path,svg})=>({path,svg})),layouts:diagrams.map(d=>d.layout)});
 }

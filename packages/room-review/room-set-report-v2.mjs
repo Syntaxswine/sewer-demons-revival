@@ -25,20 +25,22 @@ export function createRoomSetReportV2(packet,options={}){
   // ledgers avoids a second source intake or normalization adapter.
   const projected=projectRoomSetComparison(packet,{context});
   if(!projected.ok)return refusal(projected.error,prior);
+  if(JSON.stringify(projected.view.identity)!==JSON.stringify(base.pack.identity))throw new RoomSetReportError('Authenticated report identity changed between projections.','report_artifact_mismatch','/identity');
   const rendered=renderRoomSetComparisonV2(projected.view),files=[];
   const add=(path,text,mediaType)=>files.push({path,text,mediaType,bytes:Buffer.byteLength(text),sha256:sha(text)});
   for(const f of base.pack.files){
    if(f.path==='provenance.json')continue;
    if(f.path==='index.html')add(f.path,rendered.html,f.mediaType);
    else if(f.path.startsWith('plans/'))add(f.path,rendered.plans.find(p=>p.path===f.path).svg,f.mediaType);
-   else if(f.path==='NOTICE.txt')add(f.path,f.text+'\n---\n\nOpt-in presentation v2: fixed-scale diagrams and separate callout keys.\nThe accepted thirteen-resource v1 output is unchanged and is not overwritten.\nThis is a headless layout contract; actual browser review remains separate.\nMeasured query positions, source identities and all false authority flags remain unchanged.\n','text/plain');
+   else if(f.path==='NOTICE.txt')add(f.path,f.text+'\n---\n\nOpt-in presentation v2 revision 2: fixed-scale diagrams and separated leader routes.\nThe accepted thirteen-resource v1 output is unchanged and is not overwritten.\nThis is a headless layout contract; actual browser review remains separate.\nMeasured query positions, source identities and all false authority flags remain unchanged.\n','text/plain');
    else files.push({...f});
   }
   add('layout.json',json({schemaVersion:2,scope:'presentation-coordinate-layout-only',identity:base.pack.identity,presentation:ROOM_SET_REPORT_V2_PRESENTATION,forms:rendered.layouts}),'application/json');
   const original=JSON.parse(base.pack.files.find(f=>f.path==='provenance.json').text);
-  const provenance={...original,schemaVersion:2,profile:'u45-six-form-offline-report-v2',
+  const provenance={...original,schemaVersion:2,profile:'u45-six-form-offline-report-v2-r2',
    presentation:{...original.presentation,version:2,layout:ROOM_SET_REPORT_V2_PRESENTATION,layoutRecord:'layout.json',geometryPositionsChanged:false,worldQueryTolerancesChanged:false},
-   presentationSource:{baseline:'702e0409495ab4653f206458a439dbc4717a1b99',entry:'packages/room-review/room-set-report-v2.mjs'},
+   presentationSource:{baseline:'a30bb68090e509b32a354c63a5bc3cb9976bf709',entry:'packages/room-review/room-set-report-v2.mjs'},
+   previousPresentation:{commit:'a30bb68090e509b32a354c63a5bc3cb9976bf709',folder:'docs/ui/room-review/six-form-comparison-v2',provenanceSHA256:'64577b69e0275f2b45b81adf930efd297946ab9fb4e867b551173c0541089109',zipSHA256:'b82f3c412ba595715192889f1ca6abc1b15ef0f2f0a9648cd705a6fad14fa411'},
    preservedV1:{scope:base.pack.scope,files:base.pack.files.map(({text,...f})=>f)},
    portableClosure:{fileCount:files.length+1,outputs:files.map(({text,...f})=>f).sort((a,b)=>a.path<b.path?-1:a.path>b.path?1:0),self:'provenance.json'}};
   add('provenance.json',json(provenance),'application/json');files.sort((a,b)=>a.path<b.path?-1:a.path>b.path?1:0);
