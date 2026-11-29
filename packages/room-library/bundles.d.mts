@@ -1,4 +1,4 @@
-import type {Point,FileRef,Archetype,BodyProfile,Json,SourceLedger,AliasResolution,Relation} from './index.mjs';
+import type {Point,Box,FileRef,Archetype,BodyProfile,Json,SourceLedger,AliasResolution,Relation,RoomGeometry,Anchor,Port,ReservedZone} from './index.mjs';
 export const L3_BUNDLE_RECIPE_PROFILE:'l3-room-bundle-recipe-v1';
 export const ROOM_BUNDLE_LIMITS:Readonly<{bytes:8000000;nodes:250000;depth:28;instances:4;mates:3;pathChecks:4096;pathSegments:8192;coverageWork:5000000;extentM:128}>;
 export const ROOM_BUNDLE_QUERY_POLICY:Readonly<{id:'bundle-flat-square-aabb-v1';support:'exact-rectangle-union-v1';clearance:'strict-positive-volume-aabb-v1';mating:'exact-outer-plane-v1';permission:'never-evaluated-v1'}>;
@@ -55,3 +55,65 @@ export function createL3BundleRecipe(options?:{quarterTurn?:0|1|2|3;translation?
 export function validateL3BundleRecipe(input:unknown,expectedRecipeId?:string):L3BundleRecipe;
 export function encodeL3BundleRecipe(input:L3BundleRecipe,expectedRecipeId?:string):string;
 export function decodeL3BundleRecipe(text:string,expectedRecipeId?:string):L3BundleRecipe;
+
+/** Additive complete PURE bundle; the fixed recipe above remains recipe-only. */
+export const L3_ROOM_BUNDLE_PROFILE:'l3-room-bundle-v1';
+export interface BundleQueryProfile {readonly profileId:'ordinary-standing-square-v1'|'declared-lane-square-100-240-v1';readonly radiusM:number;readonly heightM:number}
+export const ROOM_BUNDLE_QUERY_PROFILES:readonly BundleQueryProfile[];
+export interface BundleWork {readonly pathChecks:number;readonly pathSegments:number;readonly coverageWork:number}
+export interface L3RoomBundleOptions {readonly quarterTurn?:0|1|2|3;readonly translation?:Point;readonly queryLimits?:Partial<BundleWork>}
+export interface L3RoomBundleContext {
+  readonly schemaVersion:1;readonly profile:typeof L3_ROOM_BUNDLE_PROFILE;readonly contextId:string;readonly recipeId:string;readonly selectionId:string;readonly inputId:string;readonly libraryId:string;readonly sourceLedgerDigest:string;
+  readonly request:L3BundleRecipe['request'];readonly body:BodyProfile;readonly queryPolicy:typeof ROOM_BUNDLE_QUERY_POLICY;readonly limits:typeof ROOM_BUNDLE_LIMITS;readonly queryLimits:BundleWork;
+}
+export interface BundleQueryInstance {
+  readonly instanceId:string;readonly contentId:string;readonly archetypeId:string;readonly geometryRef:FileRef;readonly quarterTurn:0|1|2|3;readonly translation:Point;readonly floorMap:readonly BundleFloorMap[];
+  readonly storyAnchorId:string;readonly anchors:readonly (Anchor&{readonly sourceAnchorId:string})[];readonly ports:readonly (Port&{readonly sourcePortId:string})[];readonly reservedZones:readonly (ReservedZone&{readonly sourceZoneId:string})[];
+}
+export interface BundleReverseId {
+  readonly bundleId:string;readonly kind:'source-element'|'support'|'blocker'|'anchor'|'port'|'reservation';readonly instanceId:string;readonly archetypeId:string;readonly localId:string;readonly geometryRef:FileRef;
+}
+export interface BundleGeometryCandidate {
+  readonly schemaVersion:1;readonly profile:'l3-bundle-geometry-candidate-v1';
+  /** A label only for modified candidate inspection. Complete-bundle validation pins it. */
+  readonly recipeId:string;readonly geometry:RoomGeometry;readonly instances:readonly BundleQueryInstance[];
+  readonly mates:readonly {readonly mateId:string;readonly a:{readonly instanceId:string;readonly portId:string};readonly b:{readonly instanceId:string;readonly portId:string}}[];readonly reverseIds:readonly BundleReverseId[];
+}
+export interface BundleSegment {
+  /** Query metres in the assembly frame, with square full-foot support throughout. */
+  readonly from:Point;readonly to:Point;readonly bundleFloorId:string;readonly envelope:Box;readonly diagnosticCodes:readonly string[];readonly obstructionIds:readonly string[];readonly clear:boolean;
+}
+export interface BundlePath {
+  readonly profileId:BundleQueryProfile['profileId'];readonly bundleFloorId:string;readonly points:readonly Point[];readonly segments:readonly BundleSegment[];
+}
+export interface BundleStoryPath extends BundlePath {
+  readonly mateId:string;readonly fromInstanceId:string;readonly toInstanceId:string;readonly fromAnchorId:string;readonly toAnchorId:string;
+}
+export interface BundleQueryEvidence {
+  readonly schemaVersion:1;readonly profile:'l3-bundle-pure-query-evidence-v1';readonly scope:'candidate-query-only';readonly fixedSourceValidated:false;readonly candidateDigest:string;readonly queryMetresFrame:'bundle-query-x-y-horizontal-h-up-metres';
+  readonly limits:BundleWork;readonly work:BundleWork;readonly pads:readonly (BundleSegment&{readonly instanceId:string;readonly anchorId:string;readonly profileId:BundleQueryProfile['profileId']})[];
+  readonly seams:readonly (BundlePath&{readonly mateId:string;readonly fromInstanceId:string;readonly toInstanceId:string;readonly seamPad:BundleSegment})[];readonly paths:readonly BundleStoryPath[];
+  readonly unmatchedPorts:readonly {readonly instanceId:string;readonly portId:string;readonly status:'unbound';readonly sourceEntryBound:false;readonly query:BundleSegment}[];
+  readonly geometryProved:true;readonly nativeProviderProved:false;readonly sourcePermissionEvaluated:false;readonly sourceEntryBound:false;
+}
+export interface BundleDiagnosticQuery extends BundleSegment {readonly work:BundleWork;readonly scope:'candidate-query-only';readonly sourceEntryBound:false}
+/** Pure modified-candidate inspection does not validate fixed source identity or adopt geometry. */
+export function inspectRoomBundleGeometry(candidate:unknown,limits?:Partial<BundleWork>):BundleQueryEvidence;
+export function queryRoomBundleSegment(candidate:unknown,query:{from:Point;to:Point;bundleFloorId:string;profileId:BundleQueryProfile['profileId']}):BundleDiagnosticQuery;
+export interface L3RoomBundle {
+  readonly schemaVersion:1;readonly profile:typeof L3_ROOM_BUNDLE_PROFILE;readonly scope:'fixed-l3-pure-bundle-query-only';readonly bundleId:string;readonly context:L3RoomBundleContext;readonly recipe:L3BundleRecipe;readonly candidate:BundleGeometryCandidate;
+  readonly evidence:Omit<BundleQueryEvidence,'paths'>&{readonly paths:readonly (BundleStoryPath&{readonly witnessId:string})[]};
+  readonly sourceAssociations:readonly (Omit<BundleRecipeAssociation,'geometryStatus'>&{readonly geometryStatus:'proved'|'unsupported'|'unbuilt';readonly geometryWitnessIds:readonly string[]})[];
+  readonly unavailableCapabilities:readonly {readonly capabilityId:string;readonly sourceExitIds:readonly string[];readonly status:'unsupported'|'unbuilt';readonly reason:string;readonly query:BundleDiagnosticQuery|null;readonly sourcePermissionEvaluated:false;readonly sourceEntryBound:false;readonly effectsExecuted:false}[];
+  readonly work:{readonly geometry:BundleWork;readonly capabilities:BundleWork;readonly total:BundleWork};readonly sourceRouteBindings:readonly [];readonly campaignInstances:readonly [];
+  readonly guarantees:{readonly fixedSelectedGeometryValidated:true;readonly sourceLedgerPreserved:true;readonly wholeFootSupportProved:true;readonly ordinaryBodyPathsProved:true;readonly fullDeclaredLanePathsProved:true;readonly seamUnionProved:true;readonly sourcePermissionEvaluated:false;readonly sourceEntryBound:false;readonly storyExecuted:false;readonly nativeProviderProved:false;readonly renderedGeometryProved:false;readonly campaignPlacementProved:false};
+}
+export function getL3RoomBundleContext(options?:L3RoomBundleOptions):L3RoomBundleContext;
+export function createL3RoomBundle(options?:L3RoomBundleOptions):L3RoomBundle;
+export function validateL3RoomBundle(input:unknown,expectedContextId?:string):L3RoomBundle;
+export function encodeL3RoomBundle(input:L3RoomBundle,expectedContextId?:string):string;
+export function decodeL3RoomBundle(text:string,expectedContextId?:string):L3RoomBundle;
+export type BundleStoreResult=Readonly<{ok:true;bundle:L3RoomBundle}>|Readonly<{ok:false;code:string;diagnostics:readonly {readonly code:string;readonly path:string;readonly message:string}[]}>;
+export interface L3RoomBundleStore {snapshot():L3RoomBundle|null;save():string|null;generate(options?:L3RoomBundleOptions):BundleStoreResult;load(text:string):BundleStoreResult}
+/** persist is synchronous literal-true only. Async outcomes refuse and are observed. */
+export function createL3RoomBundleStore(options?:{saved?:string|null;contextId?:string;persist?:(saved:string)=>unknown}):Readonly<L3RoomBundleStore>;
