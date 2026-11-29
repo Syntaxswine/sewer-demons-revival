@@ -1,0 +1,155 @@
+{
+  "archetypeId": "frontage.open-lost-found-counter",
+  "revision": 1,
+  "levelIds": [
+    "L6"
+  ],
+  "referenceContentIds": [
+    "TheLostAndFound"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/lost-found-frontage-v1/geometry.json",
+    "sha256": "ccf736b6dc3394a96156d3895c283109d2127a56872750d05075b8abe1191362"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.public-front",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -1.4,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.customer-pad",
+      "approachAnchorId": "approach.public-front"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.counter",
+      "role": "story",
+      "position": {
+        "x": 0,
+        "y": -0.65,
+        "h": 0
+      },
+      "supportId": "support.customer-pad"
+    },
+    {
+      "anchorId": "standing.centre",
+      "role": "standing",
+      "position": {
+        "x": 0,
+        "y": -0.65,
+        "h": 0
+      },
+      "supportId": "support.customer-pad"
+    },
+    {
+      "anchorId": "approach.public-front",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": -0.85,
+        "h": 0.0
+      },
+      "supportId": "support.customer-pad"
+    },
+    {
+      "anchorId": "standing.left",
+      "role": "standing",
+      "position": {
+        "x": -0.65,
+        "y": -0.65,
+        "h": 0.0
+      },
+      "supportId": "support.customer-pad"
+    },
+    {
+      "anchorId": "standing.right",
+      "role": "standing",
+      "position": {
+        "x": 0.65,
+        "y": -0.65,
+        "h": 0.0
+      },
+      "supportId": "support.customer-pad"
+    },
+    {
+      "anchorId": "landmark.counter",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": -0.06,
+        "h": 0.97
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "landmark.deferred-staff-space",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 0.9,
+        "h": 1.45
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "item-reserved.deferred-content",
+      "role": "item-reserved",
+      "position": {
+        "x": 0.65,
+        "y": 0.9,
+        "h": 1.2
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty.deferred-content",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.12,
+          "y": 0.65,
+          "h": 1.05
+        },
+        "max": {
+          "x": 1.12,
+          "y": 1.3,
+          "h": 2.65
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "All new dimensions are authored interpretation, not recovered picture scale.",
+    "Only ordinary1.75m body and separate full1x2.4m lane are supplied.",
+    "Counter is not a player doorway or standing floor. Empty stock reservations do not assert a looted state.",
+    "Keeper/loot/fire-tree/rope-story data remain exact and unexecuted; no items/cast/clue grant.",
+    "Two source associations require a later measured common public aisle outside this kit; no direct Quiet/LostAndFound connection.",
+    "No native SDK, campaign/bundle, source entry, physical touch or performance authority.",
+    "No source counterpart at the front; matching lane dimensions do not connect Quiet and this booth.",
+    "The shared seam is geometric; distinct source exit IDs and future story triggers remain separate.",
+    "Counter top/staff space are not declared standing support. The floor exists only at the customer pad."
+  ]
+}

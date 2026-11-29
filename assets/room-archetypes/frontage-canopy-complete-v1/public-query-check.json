@@ -1,0 +1,828 @@
+{
+  "result": "pass",
+  "scope": "detached test-only public individual data/query checks; no assembly or native/source-entry permission",
+  "rawDesign": {
+    "path": "assets/room-archetypes/catalogue-v6.json",
+    "sha256": "b1d4720960b87c1233b9145194231e884b2c41dc1d7bef36cd6705a093f9ed2b",
+    "designDigest": "097d15a2dcd5fb5b5de3fa7d5e4dd952083cadfe22674957de0648952978285c"
+  },
+  "normalization": {
+    "path": "/evidence",
+    "from": {
+      "kind": "authored-candidate",
+      "label": "Two independent measured L6 frontage profiles; real component-only reuse, all prior9 forms fixed",
+      "authoringCommit": null
+    },
+    "to": {
+      "kind": "test-only",
+      "label": "Detached two-independent-frontage data/query check; fixed producer normalization is separate",
+      "authoringCommit": null
+    }
+  },
+  "testOnlyLibraryId": "room-library:3d013a642a5b1fe0f5f26880e5847fba5a049632633681176ba22bcb4d3a7c21",
+  "canonicalEntries": 187,
+  "passageDispositions": 245,
+  "localPathEvidence": [
+    {
+      "schemaVersion": 1,
+      "profile": "room-local-path-evidence-v1",
+      "scope": "conservative-query-only",
+      "frame": "archetype-local-x-y-horizontal-h-up-metres",
+      "libraryId": "room-library:3d013a642a5b1fe0f5f26880e5847fba5a049632633681176ba22bcb4d3a7c21",
+      "archetypeId": "frontage.closed-quiet-awning",
+      "geometryRef": {
+        "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+        "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+      },
+      "bodyProfileId": "human-standing-175-v1",
+      "anchors": [
+        {
+          "anchorId": "story.centre",
+          "role": "story",
+          "position": {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          },
+          "supportId": "support.step.centre",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.centre",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          },
+          "supportId": "support.step.centre",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.midway",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": -0.85,
+            "h": 0
+          },
+          "supportId": "support.step.centre",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "landmark.closed-shutters",
+          "role": "landmark",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "h": 1.5
+          },
+          "supportId": null,
+          "bodyReady": false
+        },
+        {
+          "anchorId": "landmark.unlit-lamp",
+          "role": "landmark",
+          "position": {
+            "x": 0.9,
+            "y": -0.08,
+            "h": 2.2
+          },
+          "supportId": null,
+          "bodyReady": false
+        },
+        {
+          "anchorId": "landmark.old-price-list",
+          "role": "landmark",
+          "position": {
+            "x": 1.25,
+            "y": -0.015,
+            "h": 1.5
+          },
+          "supportId": null,
+          "bodyReady": false
+        },
+        {
+          "anchorId": "item-reserved.deferred-detail",
+          "role": "item-reserved",
+          "position": {
+            "x": -1.25,
+            "y": -0.375,
+            "h": 0
+          },
+          "supportId": "support.step.left",
+          "bodyReady": true
+        }
+      ],
+      "paths": [
+        {
+          "fromAnchorId": "approach.midway",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.quiet-booth-step",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.midway",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.quiet-booth-step",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.midway",
+          "status": "checked",
+          "localFloorId": "floor.quiet-booth-step",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.quiet-booth-step",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.midway",
+          "status": "checked",
+          "localFloorId": "floor.quiet-booth-step",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.quiet-booth-step",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.midway",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": -1.4,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.step.centre",
+          "approachAnchorId": "approach.midway",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheQuietBooth:exit:0"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "work": {
+        "pathChecks": 10,
+        "pathCheckLimit": 8192
+      },
+      "guarantees": {
+        "localQueryPathsOnly": true,
+        "campaignPlacementProved": false,
+        "sourceEntryBound": false,
+        "nativeProviderProved": false,
+        "renderedGeometryProved": false
+      },
+      "evidenceId": "room-local-paths:813a06155f19fe08f321bd85fee6c4dc8d1fddd324be081ab4f4c6afcb670632"
+    },
+    {
+      "schemaVersion": 1,
+      "profile": "room-local-path-evidence-v1",
+      "scope": "conservative-query-only",
+      "frame": "archetype-local-x-y-horizontal-h-up-metres",
+      "libraryId": "room-library:3d013a642a5b1fe0f5f26880e5847fba5a049632633681176ba22bcb4d3a7c21",
+      "archetypeId": "frontage.open-lost-found-counter",
+      "geometryRef": {
+        "path": "assets/room-archetypes/lost-found-frontage-v1/geometry.json",
+        "sha256": "ccf736b6dc3394a96156d3895c283109d2127a56872750d05075b8abe1191362"
+      },
+      "bodyProfileId": "human-standing-175-v1",
+      "anchors": [
+        {
+          "anchorId": "story.counter",
+          "role": "story",
+          "position": {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          },
+          "supportId": "support.customer-pad",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.centre",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": -0.65,
+            "h": 0
+          },
+          "supportId": "support.customer-pad",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.public-front",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": -0.85,
+            "h": 0
+          },
+          "supportId": "support.customer-pad",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.left",
+          "role": "standing",
+          "position": {
+            "x": -0.65,
+            "y": -0.65,
+            "h": 0
+          },
+          "supportId": "support.customer-pad",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.right",
+          "role": "standing",
+          "position": {
+            "x": 0.65,
+            "y": -0.65,
+            "h": 0
+          },
+          "supportId": "support.customer-pad",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "landmark.counter",
+          "role": "landmark",
+          "position": {
+            "x": 0,
+            "y": -0.06,
+            "h": 0.97
+          },
+          "supportId": null,
+          "bodyReady": false
+        },
+        {
+          "anchorId": "landmark.deferred-staff-space",
+          "role": "landmark",
+          "position": {
+            "x": 0,
+            "y": 0.9,
+            "h": 1.45
+          },
+          "supportId": null,
+          "bodyReady": false
+        },
+        {
+          "anchorId": "item-reserved.deferred-content",
+          "role": "item-reserved",
+          "position": {
+            "x": 0.65,
+            "y": 0.9,
+            "h": 1.2
+          },
+          "supportId": null,
+          "bodyReady": false
+        }
+      ],
+      "paths": [
+        {
+          "fromAnchorId": "approach.public-front",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.public-front",
+          "toAnchorId": "standing.left",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            },
+            {
+              "x": -0.65,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.public-front",
+          "toAnchorId": "standing.right",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            },
+            {
+              "x": 0.65,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.public-front",
+          "toAnchorId": "story.counter",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.public-front",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "standing.left",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": -0.65,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "standing.right",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0.65,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "story.counter",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.left",
+          "toAnchorId": "approach.public-front",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": -0.65,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.left",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": -0.65,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.left",
+          "toAnchorId": "standing.right",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": -0.65,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0.65,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.left",
+          "toAnchorId": "story.counter",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": -0.65,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.right",
+          "toAnchorId": "approach.public-front",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0.65,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.right",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0.65,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.right",
+          "toAnchorId": "standing.left",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0.65,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": -0.65,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.right",
+          "toAnchorId": "story.counter",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0.65,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.counter",
+          "toAnchorId": "approach.public-front",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.85,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.counter",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.counter",
+          "toAnchorId": "standing.left",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": -0.65,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.counter",
+          "toAnchorId": "standing.right",
+          "status": "checked",
+          "localFloorId": "floor.lost-found-customer-pad",
+          "points": [
+            {
+              "x": 0,
+              "y": -0.65,
+              "h": 0
+            },
+            {
+              "x": 0.65,
+              "y": -0.65,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.public-front",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": -1.4,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.customer-pad",
+          "approachAnchorId": "approach.public-front",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheLostAndFound:exit:0",
+            "TheLostAndFound:exit:1"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "work": {
+        "pathChecks": 68,
+        "pathCheckLimit": 8192
+      },
+      "guarantees": {
+        "localQueryPathsOnly": true,
+        "campaignPlacementProved": false,
+        "sourceEntryBound": false,
+        "nativeProviderProved": false,
+        "renderedGeometryProved": false
+      },
+      "evidenceId": "room-local-paths:c0deb7052ab19ec3dcf4be98e1f2148b09dd7fae49328269f612d85ff2bdcc98"
+    }
+  ],
+  "negativeCases": [
+    {
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT"
+    },
+    {
+      "case": "false-height",
+      "code": "SUPPORT_HEIGHT"
+    },
+    {
+      "case": "flat-blocker",
+      "code": "INVALID_BOUNDS"
+    },
+    {
+      "case": "invented-back-port",
+      "code": "PORT_REFERENCE"
+    },
+    {
+      "case": "populated-reservation",
+      "code": "RESERVED_ZONE_CONTENTS"
+    },
+    {
+      "case": "unsupported-staff-standing",
+      "code": "ANCHOR_SUPPORT"
+    }
+  ],
+  "measuredIndependentLocations": 2,
+  "twoLocationComponentReuseProved": true,
+  "wholeFormReuseProved": false,
+  "nativeProviderProved": false,
+  "campaignBindingProved": false
+}
