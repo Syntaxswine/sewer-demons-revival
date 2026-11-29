@@ -30,10 +30,10 @@ try{
   npm(['install','--offline','--ignore-scripts','--package-lock=false','--no-audit','--no-fund','--legacy-peer-deps',coreTar,gameTar],consumer);
   const coreMetadata=['package.json','package-provenance.json'].map(path=>{const bytes=execFileSync('tar',['-xOf',coreTar,'package/'+path],{windowsHide:true,maxBuffer:4_000_000,timeout:30_000});return {path,bytes:bytes.length,sha256:hash(bytes)};});
   writeFileSync(join(consumer,'proof-input.json'),JSON.stringify({gameFiles,coreMetadata}));
-  for(const name of ['installed-consumer.mjs','native-scenario.mjs'])copyFileSync(join(root,'tools/room-library',name),join(consumer,name));
+  for(const name of ['installed-consumer.mjs','native-scenario.mjs','native-contacts.mjs'])copyFileSync(join(root,'tools/room-library',name),join(consumer,name));
   console.log(run(['installed-consumer.mjs'],consumer).trim());
-  for(const name of ['native-evidence.json','native-definition.json','installed-report.json'])copyFileSync(join(consumer,name),join(task,name));
-  for(const [produced,saved]of [['native-evidence.json','early-query.json'],['native-definition.json','early-definition.json']]){
+  for(const name of ['native-evidence.json','native-definition.json','native-contact-evidence.json','installed-report.json'])copyFileSync(join(consumer,name),join(task,name));
+  for(const [produced,saved]of [['native-evidence.json','early-query.json'],['native-definition.json','early-definition.json'],['native-contact-evidence.json','contacts.json']]){
     const reference=join(root,'source/room-library/evidence/a5-native',saved);
     if(existsSync(reference))assert.equal(hash(readFileSync(join(task,produced))),hash(readFileSync(reference)),'Committed native checkpoint drift: '+saved);
   }
