@@ -1,0 +1,78 @@
+{
+  "previousDesign": {
+    "path": "assets/room-archetypes/catalogue-v12.json",
+    "sha256": "682239303b95b8ef8caa1840f85a7ad9ede2528b90d3b22cdc3ca8019036f7ef"
+  },
+  "policy": "Complete field-level difference; only revision/reference IDs, Tallow binding/unresolved metadata, library version and evidence label change.",
+  "fields": [
+    {
+      "path": "/libraryVersion",
+      "before": "a5-l9-mineral-complete1",
+      "after": "a5-tallow-empty-template1"
+    },
+    {
+      "path": "/evidence/label",
+      "before": "Two independent mineral sources with measured basal/threshold reuse; all15 earlier forms immutable",
+      "after": "Binding-only empty TallowStore/Cooling experiment;16 immutable geometry templates,17 distinct source roots; no contents/exterior/native authority"
+    },
+    {
+      "path": "/archetypes/12/revision",
+      "before": 1,
+      "after": 2
+    },
+    {
+      "path": "/archetypes/12/referenceContentIds",
+      "before": [
+        "TheCooling"
+      ],
+      "after": [
+        "TheCooling",
+        "TheTallowStore"
+      ]
+    },
+    {
+      "path": "/contentBindings/160/archetypeId",
+      "before": null,
+      "after": "industrial.dry-cooling-store"
+    },
+    {
+      "path": "/contentBindings/160/status",
+      "before": "requires-special",
+      "after": "archetype"
+    },
+    {
+      "path": "/contentBindings/160/reason",
+      "before": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+      "after": "Empty authoring-only exact-template reuse under the selected opposite-aperture hypothesis; original source identity/mechanics remain distinct. Cask/aisle/contents fit, shared-front alternative, exterior counterparts, source entry and native floors remain unproved."
+    },
+    {
+      "path": "/contentBindings/160/storyAnchorId",
+      "before": null,
+      "after": "story.centre"
+    },
+    {
+      "path": "/contentBindings/160/portBindings",
+      "before": [],
+      "after": [
+        {
+          "sourceExitId": "TheTallowStore:exit:0",
+          "portId": "port.tallow-store"
+        },
+        {
+          "sourceExitId": "TheTallowStore:exit:1",
+          "portId": "port.floor-return"
+        }
+      ]
+    },
+    {
+      "path": "/unresolved/131/code",
+      "before": "FORM_NOT_MEASURED",
+      "after": "EMPTY_TEMPLATE_BINDING_ONLY"
+    },
+    {
+      "path": "/unresolved/131/reason",
+      "before": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+      "after": "Opposite-aperture empty template only. Original CandleWorks/Cooling counterparts and exterior support/source entry, casks/chocks/slate/coin, stocked aisle clearance and all CORE find execution remain unbuilt; shared-front alternative is unmeasured."
+    }
+  ]
+}

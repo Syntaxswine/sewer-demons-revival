@@ -1,0 +1,144 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>One empty template / Cooling and TallowStore</title>
+<style>body{max-width:1500px;margin:auto;padding:24px;background:#e9e3d6;color:#303b37;font:19px/1.55 system-ui,sans-serif}h1,h2{line-height:1.2}img{max-width:100%;height:auto}pre{white-space:pre-wrap;overflow-wrap:anywhere;padding:16px;background:#f4efe5;font:16px/1.5 ui-monospace,monospace}article{margin:36px 0;padding:22px;background:#f5f0e5}a{color:#485f61}.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(340px,1fr));gap:25px}table{border-collapse:collapse;width:100%}td,th{border:1px solid #b6baad;padding:10px;text-align:left}summary{cursor:pointer}@media print{body{font-size:11pt}article{break-before:page}details>*{display:block}}</style>
+<h1>One empty template, two source places</h1><p><strong>Artist authoring prototype — pending Architect review.</strong> Sixteen geometry templates now have seventeen distinct source-root bindings. Cooling and TallowStore share the unchanged empty industrial shell; their original identities, exits and effects stay separate.</p>
+<p>The opposite-aperture layout and all metres are authored interpretation. A shared-front alternative remains unmeasured. Casks, aisles, stock, labels, coin, cast and effects are unbuilt; no after-contents, exterior, source-entry, native or performance claim follows.</p>
+<figure><a href="binding-comparison.png">Open full-resolution plan</a><img src="binding-comparison.png" alt="Two independent empty-template panels with source-scoped exits, finite pads and distinct evidence contexts"><figcaption>Source-binding comparison plan. The panels do not establish adjacency or a shared floor.</figcaption></figure>
+<p><a href="../../../../assets/room-archetypes/catalogue-v13.json">Raw v13 design</a> · <a href="../../../../art-source/room-archetypes/tallow-template-v1/metadata-diff.json">Complete metadata diff</a> · <a href="../../../../assets/room-archetypes/tallow-template-v1/public-query-check.json">Provisional public query evidence</a> · <a href="../../../../assets/room-archetypes/tallow-template-v1/costs.json">Costs</a></p>
+<p>The committed design remains authored-candidate/null. The committed query report is explicitly a detached precommit test-only probe. The portable fixed-commit wrapper adds the separate actual-producer proof, with only authoringCommit normalized.</p>
+<div class="grid">
+<article><h2>TheCooling</h2><p>Independent physical/source root: TheCooling. Original art is a source reference, not the empty prototype or a contents-fit claim.</p>
+<a href="../../../../assets/illustrations/rooms/L8/TheCooling-v2.png"><img src="../../../../assets/illustrations/rooms/L8/TheCooling-v2.png" alt="TheCooling selected original illustration"></a>
+<h3>Source-specific associations</h3><table><tr><th>Original exit</th><th>Original target</th><th>Template port</th></tr>
+<tr><td>TheCooling:exit:0</td><td>TheTallowStore</td><td>port.tallow-store</td></tr>
+<tr><td>TheCooling:exit:1</td><td>TheKillingFloor</td><td>port.floor-return</td></tr>
+</table><p>Automatic conditional REST_TIME followed by hp=maxhp remains original unexecuted entry data.</p>
+<details><summary>Complete original passage and source conditions</summary><pre>:: TheCooling [hell]
+A cooling-room, off the heat of the floor: rack on rack of set tallow, the product
+resting, gone from boiling-white to a cold candle-cream, the air for once not wet and not
+reeking but merely cold and faintly waxy, almost clean. Nothing renders here. Nothing
+boils or screams or moves. The Gorgers don&#x27;t come — there is no work in a room where the
+work is already done — and so it is, of all the unlikely places, safe: a cold larder at
+the heart of the abattoir, where you can put your back to a rack of the finished and be,
+for a moment, not next.
+
+You sit in the waxy cold and let the floor&#x27;s heat sweat out of you and the ringing leave
+your ears. The set tallow at your back holds the cold like stone. You try not to read the
+labels on the racks, and you don&#x27;t, and that small refusal is the most of yourself you
+have managed to keep in hours.
+&lt;&lt;if $hp lt $maxhp&gt;&gt;&lt;&lt;run setup.passTime(setup.REST_TIME)&gt;&gt;&lt;&lt;/if&gt;&gt;&lt;&lt;set $hp to $maxhp&gt;&gt;
+
+&lt;&lt;link &quot;Through to the tallow-store&quot;&gt;&gt;&lt;&lt;goto &quot;TheTallowStore&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back to the killing-floor&quot;&gt;&gt;&lt;&lt;goto &quot;TheKillingFloor&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- CACHES ---------- */
+
+</pre><pre>[
+  {
+    &quot;exitId&quot;: &quot;TheCooling:exit:0&quot;,
+    &quot;passageId&quot;: &quot;TheCooling&quot;,
+    &quot;targetPassageId&quot;: &quot;TheTallowStore&quot;,
+    &quot;expression&quot;: null,
+    &quot;fromContentId&quot;: &quot;TheCooling&quot;,
+    &quot;toContentId&quot;: &quot;TheTallowStore&quot;,
+    &quot;kind&quot;: &quot;physical&quot;,
+    &quot;classification&quot;: &quot;local-route&quot;,
+    &quot;conditions&quot;: [],
+    &quot;actionLabel&quot;: &quot;\&quot;Through to the tallow-store\&quot;&quot;,
+    &quot;precedingActionEffects&quot;: [],
+    &quot;source&quot;: {
+      &quot;path&quot;: &quot;src/layer8-rendering-works.twee&quot;,
+      &quot;line&quot;: 255
+    }
+  },
+  {
+    &quot;exitId&quot;: &quot;TheCooling:exit:1&quot;,
+    &quot;passageId&quot;: &quot;TheCooling&quot;,
+    &quot;targetPassageId&quot;: &quot;TheKillingFloor&quot;,
+    &quot;expression&quot;: null,
+    &quot;fromContentId&quot;: &quot;TheCooling&quot;,
+    &quot;toContentId&quot;: &quot;TheKillingFloor&quot;,
+    &quot;kind&quot;: &quot;physical&quot;,
+    &quot;classification&quot;: &quot;local-route&quot;,
+    &quot;conditions&quot;: [],
+    &quot;actionLabel&quot;: &quot;\&quot;Back to the killing-floor\&quot;&quot;,
+    &quot;precedingActionEffects&quot;: [],
+    &quot;source&quot;: {
+      &quot;path&quot;: &quot;src/layer8-rendering-works.twee&quot;,
+      &quot;line&quot;: 256
+    }
+  }
+]</pre></details></article>
+<article><h2>TheTallowStore</h2><p>Independent physical/source root: TheTallowStore. Original art is a source reference, not the empty prototype or a contents-fit claim.</p>
+<a href="../../../../assets/illustrations/rooms/L8/TheTallowStore-v1.png"><img src="../../../../assets/illustrations/rooms/L8/TheTallowStore-v1.png" alt="TheTallowStore selected original illustration"></a>
+<h3>Source-specific associations</h3><table><tr><th>Original exit</th><th>Original target</th><th>Template port</th></tr>
+<tr><td>TheTallowStore:exit:0</td><td>TheCandleWorks</td><td>port.tallow-store</td></tr>
+<tr><td>TheTallowStore:exit:1</td><td>TheCooling</td><td>port.floor-return</td></tr>
+</table><p>The original CORE encounter goodfind fetch has 7..12 coins, fresh:true and tallowStoreLooted. It is not automatic room-entry collection. Original conditional prose remains exact.</p>
+<details><summary>Complete original passage and source conditions</summary><pre>:: TheTallowStore [hell]
+The tallow-store is the Works&#x27; treasury, of a kind: barrel on barrel of the rendered
+product, graded and stamped and waiting for the long haul up to the Shambles markets, and
+salted through the casks — dropped by haulers, shaken loose in the grading, pocketed and
+lost across the long economy of selling people by the barrel — the cold coin the trade
+runs on.
+
+You walk the aisles between the casks the way you&#x27;d walk a bonded warehouse anywhere, and
+that is the unbearable part of it: the order. Every barrel chalked with its grade and its
+weight, the stacks squared off and chocked against rolling, a running-total slate by the
+door kept current to the cask. Somewhere a draught moves through the stacked cold and the
+whole store breathes out at you, faint and even and clean, the rendered hush of a thing
+warehoused and waiting. It does not smell of dying. It smells of inventory.
+
+&lt;&lt;if $tallowStoreLooted&gt;&gt;
+You&#x27;ve been back for the loose coin between the casks. The casks themselves you leave, stamped
+and waiting, and you do not read what they&#x27;re stamped with, and you carry that small mercy
+out with you.
+&lt;&lt;else&gt;&gt;
+The cold coin the trade runs on is salted through the casks — dropped by haulers, shaken loose
+in the grading, pocketed and lost — waiting in the grease for a free hand and a reason to come
+back for it.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Through to the candle-works&quot;&gt;&gt;&lt;&lt;goto &quot;TheCandleWorks&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back to the cooling-room&quot;&gt;&gt;&lt;&lt;goto &quot;TheCooling&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre><pre>[
+  {
+    &quot;exitId&quot;: &quot;TheTallowStore:exit:0&quot;,
+    &quot;passageId&quot;: &quot;TheTallowStore&quot;,
+    &quot;targetPassageId&quot;: &quot;TheCandleWorks&quot;,
+    &quot;expression&quot;: null,
+    &quot;fromContentId&quot;: &quot;TheTallowStore&quot;,
+    &quot;toContentId&quot;: &quot;TheCandleWorks&quot;,
+    &quot;kind&quot;: &quot;physical&quot;,
+    &quot;classification&quot;: &quot;local-route&quot;,
+    &quot;conditions&quot;: [],
+    &quot;actionLabel&quot;: &quot;\&quot;Through to the candle-works\&quot;&quot;,
+    &quot;precedingActionEffects&quot;: [],
+    &quot;source&quot;: {
+      &quot;path&quot;: &quot;src/layer8-rendering-works.twee&quot;,
+      &quot;line&quot;: 285
+    }
+  },
+  {
+    &quot;exitId&quot;: &quot;TheTallowStore:exit:1&quot;,
+    &quot;passageId&quot;: &quot;TheTallowStore&quot;,
+    &quot;targetPassageId&quot;: &quot;TheCooling&quot;,
+    &quot;expression&quot;: null,
+    &quot;fromContentId&quot;: &quot;TheTallowStore&quot;,
+    &quot;toContentId&quot;: &quot;TheCooling&quot;,
+    &quot;kind&quot;: &quot;physical&quot;,
+    &quot;classification&quot;: &quot;local-route&quot;,
+    &quot;conditions&quot;: [],
+    &quot;actionLabel&quot;: &quot;\&quot;Back to the cooling-room\&quot;&quot;,
+    &quot;precedingActionEffects&quot;: [],
+    &quot;source&quot;: {
+      &quot;path&quot;: &quot;src/layer8-rendering-works.twee&quot;,
+      &quot;line&quot;: 286
+    }
+  }
+]</pre></details></article>
+</div><h2>Unchanged donor geometry</h2><figure><a href="../l8-industrial-first-v1/views/cooling-front.png"><img src="../l8-industrial-first-v1/views/cooling-front.png" alt="Original accepted Cooling empty-shell export, unchanged"></a><figcaption>Original Cooling donor export, byte-identical. This is not a newly rendered TallowStore.</figcaption></figure>
+<details><summary>Source/CORE, raw identities, mechanics and local evidence</summary><p><a href="../../../../art-source/room-archetypes/tallow-template-v1/source-binding-evidence.json">Full source-binding evidence</a> · <a href="../../../../art-source/room-archetypes/tallow-template-v1/experiment.json">Independent comparison transforms and explicit limits</a> · <a href="../../../../art-source/room-archetypes/tallow-template-v1/frozen-inputs.json">753 frozen paths</a> · <a href="checks.json">Checks and refusals</a></p></details>
+<p>Donor port/floor/construction names, historical limits and glTF sourceContentId extras remain provenance. They do not grant new place identity, a target, automatic source behavior, contents or floor authority.</p></html>
