@@ -1,0 +1,403 @@
+{
+  "schemaVersion": 1,
+  "profile": "room-native-v3-set-identity-v1",
+  "scope": "fixed-v3-input-identity-only",
+  "nativeProfile": "room-native-six-form-disc-v1",
+  "selectionId": "room-reviewed-set-selection:a3d74c043bcaeedb6ac5dee1b3690657678198513168a761c8309c77de514869",
+  "inputId": "room-set-input:53209678e0e814f7c6b4344fad56e231a7c7fee47cd93e9b05e881e011013b15",
+  "libraryId": "room-library:97e2bc45973feec580fae06bfde1ba68d5515f52b16a8c132aa22b0e1881a295",
+  "sourceIndexId": "room-source:ebfc931807bacd8b433e2ea3c167c4d37740c65c896d5ed9ba862a6c80040b5c",
+  "artistCommit": "039e34279b46198ccece42509cb9c270e1414afe",
+  "sourceLedgerDigest": "5214b6a2b032bd28c969e0eb8188a4b76b0a007292b13139a918fba93f11386e",
+  "engineIdentity": {
+    "packageName": "@nautilus-engine/core",
+    "packageVersion": "0.10.0",
+    "commit": "5d19e6198b25e14ef98caf8dbad04ba739f96506",
+    "tree": "4504277cc6576a7c425c1c6668aa82041403c4bc",
+    "archiveSHA256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+    "payloadSHA256": "16f0c5688a86ac6a84a65db192b0b2b14067df533c54863f18e2589785e77210"
+  },
+  "body": {
+    "bodyProfileId": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25,
+    "speedMps": 2.4,
+    "footprintM": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "movement": {
+    "id": "room-set-native-disc-slide-square-v1",
+    "sdkProfile": "disc-slide-v1",
+    "support": "exact-square-union-v1",
+    "contacts": "public-disc-segments-v1",
+    "unmatedPorts": "whole-step-refusal-v1",
+    "maxInputSeconds": 0.25
+  },
+  "forms": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "revision": 1,
+      "formDigest": "638308d8d7643ba33327909ce67c73ca35d7fc05cd5127c5ef5731d3ecbcf66b",
+      "geometryRef": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+        "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+      },
+      "queryBytes": 76117,
+      "visualManifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+        "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+      },
+      "levelIds": [
+        "L3"
+      ],
+      "contentIds": [
+        "TheLimeVault"
+      ],
+      "passageIds": [
+        "TheLimeVault"
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.dry-bay",
+          "surfaceH": 0
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.return",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": -4,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "approachAnchorId": "approach.return",
+          "localFloorId": "floor.dry-bay"
+        },
+        {
+          "portId": "port.far",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": 4,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "approachAnchorId": "approach.far",
+          "localFloorId": "floor.dry-bay"
+        }
+      ]
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "revision": 1,
+      "formDigest": "6d07712d82d7b7290ff903be308d0a9b9bd86243e124e0291512b0f223de62b8",
+      "geometryRef": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+        "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+      },
+      "queryBytes": 30923,
+      "visualManifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+        "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+      },
+      "levelIds": [
+        "L1"
+      ],
+      "contentIds": [
+        "TheGaugeHouse"
+      ],
+      "passageIds": [
+        "TheGaugeHouse"
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.gauge-house-service-cell-v1",
+          "surfaceH": 0
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.return",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": -2.2,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2,
+          "approachAnchorId": "approach.return",
+          "localFloorId": "floor.gauge-house-service-cell-v1"
+        }
+      ]
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "revision": 1,
+      "formDigest": "cdeb9e074a4feaa6efc322fe1e17f33a61808a27a6cebbc02265514402cabf30",
+      "geometryRef": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+        "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327"
+      },
+      "queryBytes": 74912,
+      "visualManifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/visual-manifest.json",
+        "sha256": "afc55acb7d2b4659e1dc924fcf014117c7cf2ed98d3d6f5f3c78cac964e81d63"
+      },
+      "levelIds": [
+        "L4"
+      ],
+      "contentIds": [
+        "TheSumpVault"
+      ],
+      "passageIds": [
+        "TheSumpVault"
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.sump-vault-service-cell-v1",
+          "surfaceH": 0.6
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.return",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": -1.7,
+            "h": 0.6
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2,
+          "approachAnchorId": "approach.return",
+          "localFloorId": "floor.sump-vault-service-cell-v1"
+        }
+      ]
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "revision": 1,
+      "formDigest": "8c2b3ff24713dd14566ac1c66f8ed0372c46b29e6835969f1df6f8d5806355a7",
+      "geometryRef": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+        "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+      },
+      "queryBytes": 86338,
+      "visualManifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/choked-arch-approach-v1/visual-manifest.json",
+        "sha256": "bf1a697590221d180e0b540055479889b8bebbfb39ae6e44eb8fda12b7f32349"
+      },
+      "levelIds": [
+        "L3"
+      ],
+      "contentIds": [
+        "TheChokedArch"
+      ],
+      "passageIds": [
+        "TheChokedArch"
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.choked-approach",
+          "surfaceH": 0
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.counterweight",
+          "kind": "walk",
+          "position": {
+            "x": -2.5,
+            "y": 0,
+            "h": 0
+          },
+          "normal": {
+            "x": -1,
+            "y": 0
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "approachAnchorId": "approach.counterweight",
+          "localFloorId": "floor.choked-approach"
+        },
+        {
+          "portId": "port.lime-return",
+          "kind": "walk",
+          "position": {
+            "x": 2.5,
+            "y": 0,
+            "h": 0
+          },
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "approachAnchorId": "approach.lime-return",
+          "localFloorId": "floor.choked-approach"
+        },
+        {
+          "portId": "port.great-sink",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": -2.5,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "approachAnchorId": "approach.great-sink",
+          "localFloorId": "floor.choked-approach"
+        }
+      ]
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "revision": 1,
+      "formDigest": "9b3b3d2205ececa920cae39ffd92fd05b6a958fe3fdccec83347ba52475139eb",
+      "geometryRef": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+        "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+      },
+      "queryBytes": 63850,
+      "visualManifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+        "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+      },
+      "levelIds": [
+        "L3"
+      ],
+      "contentIds": [
+        "TheCounterweight"
+      ],
+      "passageIds": [
+        "TheCounterweight"
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.counterweight-side",
+          "surfaceH": 0
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.return",
+          "kind": "walk",
+          "position": {
+            "x": 1.75,
+            "y": 0,
+            "h": 0
+          },
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "approachAnchorId": "approach.return",
+          "localFloorId": "floor.counterweight-side"
+        }
+      ]
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "revision": 1,
+      "formDigest": "5a1397065c3596768a13dfdeb77d2d9ebaafdb12cac4aa441d0064e21e2b9e91",
+      "geometryRef": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+        "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+      },
+      "queryBytes": 62241,
+      "visualManifestRef": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/dead-letter-drain-v1/visual-manifest.json",
+        "sha256": "a01bc206e6e1b150375b51f6f9a9f22f89d130cb762c01703e1439f656ffdf0e"
+      },
+      "levelIds": [
+        "L3"
+      ],
+      "contentIds": [
+        "TheDeadLetterDrain"
+      ],
+      "passageIds": [
+        "TheDeadLetterDrain"
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.dead-letter-margin",
+          "surfaceH": 0
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.lime-far",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "h": 0
+          },
+          "normal": {
+            "x": -1,
+            "y": 0
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "approachAnchorId": "approach.lime-far",
+          "localFloorId": "floor.dead-letter-margin"
+        },
+        {
+          "portId": "port.cistern",
+          "kind": "walk",
+          "position": {
+            "x": 0.85,
+            "y": -1.5,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "approachAnchorId": "approach.cistern",
+          "localFloorId": "floor.dead-letter-margin"
+        }
+      ]
+    }
+  ],
+  "setId": "room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0"
+}
