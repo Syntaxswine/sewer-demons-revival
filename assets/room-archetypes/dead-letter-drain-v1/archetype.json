@@ -1,0 +1,138 @@
+{
+  "archetypeId": "old-drain.dead-letter-terminal",
+  "revision": 1,
+  "levelIds": [
+    "L3"
+  ],
+  "referenceContentIds": [
+    "TheDeadLetterDrain"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+    "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.lime-far",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "normal": {
+        "x": -1,
+        "y": 0
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.finite-margin",
+      "approachAnchorId": "approach.lime-far"
+    },
+    {
+      "portId": "port.cistern",
+      "kind": "walk",
+      "position": {
+        "x": 0.85,
+        "y": -1.5,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.finite-margin",
+      "approachAnchorId": "approach.cistern"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.9,
+        "y": 0.5,
+        "h": 0.0
+      },
+      "supportId": "support.finite-margin"
+    },
+    {
+      "anchorId": "standing.centre",
+      "role": "standing",
+      "position": {
+        "x": 0.9,
+        "y": 0.5,
+        "h": 0.0
+      },
+      "supportId": "support.finite-margin"
+    },
+    {
+      "anchorId": "approach.lime-far",
+      "role": "standing",
+      "position": {
+        "x": 0.55,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.finite-margin"
+    },
+    {
+      "anchorId": "approach.cistern",
+      "role": "standing",
+      "position": {
+        "x": 0.85,
+        "y": -0.95,
+        "h": 0.0
+      },
+      "supportId": "support.finite-margin"
+    },
+    {
+      "anchorId": "landmark.water-margin",
+      "role": "landmark",
+      "position": {
+        "x": 1.5,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "drain.stagnant-volume",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": -0.9,
+          "h": -0.5
+        },
+        "max": {
+          "x": 5.75,
+          "y": 0.9,
+          "h": 0.15
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New measured artist construction against accepted proposal, not image-recovered dimensions.",
+    "Local floor IDs are local only. Assembly/native mappings remain null; the separate arrangement uses an explicitly named authoring evidence floor.",
+    "Guaranteed lane1m x2.4m is separate from the real opening/crown, actor1.75m and isolated outer seam.",
+    "Empty reservations only; no actor, unique item, machinery, source action, loot, rest, corruption or water/air effects execute.",
+    "Actual query, mesh, UV and visual closure are separately checked. No installed SDK, campaign placement, story trigger or playability claim."
+  ]
+}

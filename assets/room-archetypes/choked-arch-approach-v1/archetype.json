@@ -1,0 +1,175 @@
+{
+  "archetypeId": "old-drain.choked-approach",
+  "revision": 1,
+  "levelIds": [
+    "L3"
+  ],
+  "referenceContentIds": [
+    "TheChokedArch"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+    "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.counterweight",
+      "kind": "walk",
+      "position": {
+        "x": -2.5,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "normal": {
+        "x": -1,
+        "y": 0
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.collar.counterweight",
+      "approachAnchorId": "approach.counterweight"
+    },
+    {
+      "portId": "port.lime-return",
+      "kind": "walk",
+      "position": {
+        "x": 2.5,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 1,
+        "y": 0
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.collar.lime-return",
+      "approachAnchorId": "approach.lime-return"
+    },
+    {
+      "portId": "port.great-sink",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -2.5,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.collar.great-sink",
+      "approachAnchorId": "approach.great-sink"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.field-2"
+    },
+    {
+      "anchorId": "standing.centre",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.field-2"
+    },
+    {
+      "anchorId": "approach.counterweight",
+      "role": "standing",
+      "position": {
+        "x": -1.95,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.collar.counterweight"
+    },
+    {
+      "anchorId": "approach.lime-return",
+      "role": "standing",
+      "position": {
+        "x": 1.95,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.collar.lime-return"
+    },
+    {
+      "anchorId": "approach.great-sink",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": -1.95,
+        "h": 0.0
+      },
+      "supportId": "support.collar.great-sink"
+    },
+    {
+      "anchorId": "standing.low-approach",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 1.45,
+        "h": 0.0
+      },
+      "supportId": "support.field-2"
+    },
+    {
+      "anchorId": "landmark.low-squeeze",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 2.1,
+        "h": 1.0
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "choke.state-clearance",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.1,
+          "y": 2.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.1,
+          "y": 2.7,
+          "h": 1.2
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New measured artist construction against accepted proposal, not image-recovered dimensions.",
+    "Local floor IDs are local only. Assembly/native mappings remain null; the separate arrangement uses an explicitly named authoring evidence floor.",
+    "Guaranteed lane1m x2.4m is separate from the real opening/crown, actor1.75m and isolated outer seam.",
+    "Empty reservations only; no actor, unique item, machinery, source action, loot, rest, corruption or water/air effects execute.",
+    "Actual query, mesh, UV and visual closure are separately checked. No installed SDK, campaign placement, story trigger or playability claim."
+  ]
+}

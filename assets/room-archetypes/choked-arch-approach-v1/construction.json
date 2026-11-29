@@ -1,0 +1,604 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "profileId": "choked-arch-approach-v1",
+    "archetypeId": "old-drain.choked-approach",
+    "contentId": "TheChokedArch",
+    "levelId": "L3",
+    "localFloorId": "floor.choked-approach",
+    "floorRect": [
+      -2.5,
+      -2.5,
+      2.5,
+      2.0
+    ],
+    "roof": {
+      "axis": "y",
+      "range": [
+        -2.5,
+        2.2
+      ],
+      "innerHalfWidthM": 2.3,
+      "outerHalfWidthM": 2.5,
+      "springM": 2.8,
+      "innerCrownM": 3.2,
+      "outerCrownM": 3.4,
+      "bays": 3
+    },
+    "doors": [
+      {
+        "id": "counterweight",
+        "axis": "x",
+        "coordinate": -2.5,
+        "outwardSign": -1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "collar": [
+          -2.5,
+          -0.8,
+          -1.3,
+          0.8
+        ]
+      },
+      {
+        "id": "lime-return",
+        "axis": "x",
+        "coordinate": 2.5,
+        "outwardSign": 1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "collar": [
+          1.3,
+          -0.8,
+          2.5,
+          0.8
+        ]
+      },
+      {
+        "id": "great-sink",
+        "axis": "y",
+        "coordinate": -2.5,
+        "outwardSign": -1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "collar": [
+          -0.8,
+          -2.5,
+          0.8,
+          -1.3
+        ]
+      }
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 0.0,
+      "h": 0.0
+    },
+    "lowBoundary": {
+      "axis": "y",
+      "coordinate": 2.0,
+      "depthM": 0.2,
+      "physicalWidthM": 2.2,
+      "springM": 0.75,
+      "riseM": 0.45,
+      "standingApproach": {
+        "x": 0.0,
+        "y": 1.45,
+        "h": 0.0
+      },
+      "typedPort": false,
+      "bothSourceStatesRemainBelowStandingClearance": true
+    },
+    "worldPlacement": {
+      "quarterTurns": 0,
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      }
+    },
+    "materialStyle": "old-brick-and-mud",
+    "notes": [
+      "2.8m is the spring/minimum roof height; the newly measured barrel crown is above it.",
+      "The structural low fall is geometry, not a standing source port. Air/water state behavior and Corkscrew endpoint remain unbuilt."
+    ]
+  },
+  "sharedInstances": [
+    {
+      "moduleId": "floor.tile",
+      "instanceId": "floor.field-2.0.0",
+      "position": {
+        "x": -0.3,
+        "y": -0.8,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "floor.tile",
+      "instanceId": "floor.field-2.1.0",
+      "position": {
+        "x": -0.3,
+        "y": 0.2,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "floor.tile",
+      "instanceId": "floor.field-2.2.0",
+      "position": {
+        "x": -0.3,
+        "y": 1.2,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "floor.tile",
+      "instanceId": "floor.field-3.0.0",
+      "position": {
+        "x": 1.8,
+        "y": -2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "floor.tile",
+      "instanceId": "floor.field-4.0.0",
+      "position": {
+        "x": 1.8,
+        "y": 1.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "floor.tile",
+      "instanceId": "floor.field-5.0.0",
+      "position": {
+        "x": -2.0,
+        "y": -2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "floor.tile",
+      "instanceId": "floor.field-6.0.0",
+      "position": {
+        "x": -2.0,
+        "y": 1.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.west.left.0.0",
+      "position": {
+        "x": -2.4,
+        "y": -1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.west.right.0.0",
+      "position": {
+        "x": -2.4,
+        "y": 1.3,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.east.left.0.0",
+      "position": {
+        "x": 2.4,
+        "y": -1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.east.right.0.0",
+      "position": {
+        "x": 2.4,
+        "y": 1.3,
+        "h": 0.0
+      },
+      "quarterTurn": 1
+    }
+  ],
+  "floorGroups": [
+    {
+      "id": "support.collar.counterweight",
+      "rect": [
+        -2.5,
+        -0.8,
+        -1.3,
+        0.8
+      ],
+      "sourceMeshIds": [
+        "floor.collar.counterweight"
+      ]
+    },
+    {
+      "id": "support.collar.lime-return",
+      "rect": [
+        1.3,
+        -0.8,
+        2.5,
+        0.8
+      ],
+      "sourceMeshIds": [
+        "floor.collar.lime-return"
+      ]
+    },
+    {
+      "id": "support.collar.great-sink",
+      "rect": [
+        -0.8,
+        -2.5,
+        0.8,
+        -1.3
+      ],
+      "sourceMeshIds": [
+        "floor.collar.great-sink"
+      ]
+    },
+    {
+      "id": "support.field-0",
+      "rect": [
+        -1.3,
+        -2.5,
+        -0.8,
+        2.0
+      ],
+      "sourceMeshIds": [
+        "floor.field-0.0.0",
+        "floor.field-0.1.0",
+        "floor.field-0.2.0",
+        "floor.field-0.3.0",
+        "floor.field-0.4.0"
+      ]
+    },
+    {
+      "id": "support.field-1",
+      "rect": [
+        0.8,
+        -2.5,
+        1.3,
+        2.0
+      ],
+      "sourceMeshIds": [
+        "floor.field-1.0.0",
+        "floor.field-1.1.0",
+        "floor.field-1.2.0",
+        "floor.field-1.3.0",
+        "floor.field-1.4.0"
+      ]
+    },
+    {
+      "id": "support.field-2",
+      "rect": [
+        -0.8,
+        -1.3,
+        0.8,
+        2.0
+      ],
+      "sourceMeshIds": [
+        "floor.field-2.0.0.floor.tile",
+        "floor.field-2.0.1",
+        "floor.field-2.1.0.floor.tile",
+        "floor.field-2.1.1",
+        "floor.field-2.2.0.floor.tile",
+        "floor.field-2.2.1",
+        "floor.field-2.3.0",
+        "floor.field-2.3.1"
+      ]
+    },
+    {
+      "id": "support.field-3",
+      "rect": [
+        1.3,
+        -2.5,
+        2.5,
+        -0.8
+      ],
+      "sourceMeshIds": [
+        "floor.field-3.0.0.floor.tile",
+        "floor.field-3.0.1",
+        "floor.field-3.1.0",
+        "floor.field-3.1.1"
+      ]
+    },
+    {
+      "id": "support.field-4",
+      "rect": [
+        1.3,
+        0.8,
+        2.5,
+        2.0
+      ],
+      "sourceMeshIds": [
+        "floor.field-4.0.0.floor.tile",
+        "floor.field-4.0.1",
+        "floor.field-4.1.0",
+        "floor.field-4.1.1"
+      ]
+    },
+    {
+      "id": "support.field-5",
+      "rect": [
+        -2.5,
+        -2.5,
+        -1.3,
+        -0.8
+      ],
+      "sourceMeshIds": [
+        "floor.field-5.0.0.floor.tile",
+        "floor.field-5.0.1",
+        "floor.field-5.1.0",
+        "floor.field-5.1.1"
+      ]
+    },
+    {
+      "id": "support.field-6",
+      "rect": [
+        -2.5,
+        0.8,
+        -1.3,
+        2.0
+      ],
+      "sourceMeshIds": [
+        "floor.field-6.0.0.floor.tile",
+        "floor.field-6.0.1",
+        "floor.field-6.1.0",
+        "floor.field-6.1.1"
+      ]
+    }
+  ],
+  "acceptedSharedConstruction": {
+    "catalogue": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+    "buffer": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+    "usedModuleIds": [
+      "floor.tile",
+      "wall.panel"
+    ],
+    "excludedModuleIds": [
+      "entry.portal"
+    ],
+    "noScaleOrMirror": true
+  },
+  "sharedBufferSha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d",
+  "uniqueMeshIds": [
+    "floor.collar.counterweight",
+    "floor.collar.lime-return",
+    "floor.collar.great-sink",
+    "floor.field-0.0.0",
+    "floor.field-0.1.0",
+    "floor.field-0.2.0",
+    "floor.field-0.3.0",
+    "floor.field-0.4.0",
+    "floor.field-1.0.0",
+    "floor.field-1.1.0",
+    "floor.field-1.2.0",
+    "floor.field-1.3.0",
+    "floor.field-1.4.0",
+    "floor.field-2.0.1",
+    "floor.field-2.1.1",
+    "floor.field-2.2.1",
+    "floor.field-2.3.0",
+    "floor.field-2.3.1",
+    "floor.field-3.0.1",
+    "floor.field-3.1.0",
+    "floor.field-3.1.1",
+    "floor.field-4.0.1",
+    "floor.field-4.1.0",
+    "floor.field-4.1.1",
+    "floor.field-5.0.1",
+    "floor.field-5.1.0",
+    "floor.field-5.1.1",
+    "floor.field-6.0.1",
+    "floor.field-6.1.0",
+    "floor.field-6.1.1",
+    "wall.west.left.1.0",
+    "wall.west.left.0.1",
+    "wall.west.left.1.1",
+    "wall.west.right.1.0",
+    "wall.west.right.0.1",
+    "wall.west.right.1.1",
+    "header.west.000",
+    "header.west.001",
+    "header.west.002",
+    "header.west.003",
+    "header.west.004",
+    "header.west.005",
+    "header.west.006",
+    "header.west.007",
+    "header.west.008",
+    "header.west.009",
+    "header.west.010",
+    "header.west.011",
+    "header.west.012",
+    "header.west.013",
+    "header.west.014",
+    "header.west.015",
+    "header.west.016",
+    "header.west.017",
+    "header.west.018",
+    "header.west.019",
+    "header.west.020",
+    "header.west.021",
+    "header.west.022",
+    "header.west.023",
+    "wall.east.left.1.0",
+    "wall.east.left.0.1",
+    "wall.east.left.1.1",
+    "wall.east.right.1.0",
+    "wall.east.right.0.1",
+    "wall.east.right.1.1",
+    "header.east.000",
+    "header.east.001",
+    "header.east.002",
+    "header.east.003",
+    "header.east.004",
+    "header.east.005",
+    "header.east.006",
+    "header.east.007",
+    "header.east.008",
+    "header.east.009",
+    "header.east.010",
+    "header.east.011",
+    "header.east.012",
+    "header.east.013",
+    "header.east.014",
+    "header.east.015",
+    "header.east.016",
+    "header.east.017",
+    "header.east.018",
+    "header.east.019",
+    "header.east.020",
+    "header.east.021",
+    "header.east.022",
+    "header.east.023",
+    "gable.south.000",
+    "gable.south.001",
+    "gable.south.002",
+    "gable.south.003",
+    "gable.south.004",
+    "gable.south.005",
+    "gable.south.006",
+    "gable.south.007",
+    "gable.south.008",
+    "gable.south.009",
+    "gable.south.010",
+    "gable.south.011",
+    "gable.south.012",
+    "gable.south.013",
+    "gable.south.014",
+    "gable.south.015",
+    "gable.south.016",
+    "gable.south.017",
+    "gable.south.018",
+    "gable.south.019",
+    "gable.south.020",
+    "gable.south.021",
+    "gable.south.022",
+    "gable.south.023",
+    "gable.south.024",
+    "gable.south.025",
+    "gable.low-fall.000",
+    "gable.low-fall.001",
+    "gable.low-fall.002",
+    "gable.low-fall.003",
+    "gable.low-fall.004",
+    "gable.low-fall.005",
+    "gable.low-fall.006",
+    "gable.low-fall.007",
+    "gable.low-fall.008",
+    "gable.low-fall.009",
+    "gable.low-fall.010",
+    "gable.low-fall.011",
+    "gable.low-fall.012",
+    "gable.low-fall.013",
+    "gable.low-fall.014",
+    "gable.low-fall.015",
+    "gable.low-fall.016",
+    "gable.low-fall.017",
+    "gable.low-fall.018",
+    "gable.low-fall.019",
+    "gable.low-fall.020",
+    "gable.low-fall.021",
+    "gable.low-fall.022",
+    "gable.low-fall.023",
+    "gable.low-fall.024",
+    "gable.low-fall.025",
+    "fall.left-rubble",
+    "fall.right-rubble",
+    "roof.bay-0.strip-000",
+    "roof.bay-0.strip-001",
+    "roof.bay-0.strip-002",
+    "roof.bay-0.strip-003",
+    "roof.bay-0.strip-004",
+    "roof.bay-0.strip-005",
+    "roof.bay-0.strip-006",
+    "roof.bay-0.strip-007",
+    "roof.bay-0.strip-008",
+    "roof.bay-0.strip-009",
+    "roof.bay-0.strip-010",
+    "roof.bay-0.strip-011",
+    "roof.bay-0.strip-012",
+    "roof.bay-0.strip-013",
+    "roof.bay-0.strip-014",
+    "roof.bay-0.strip-015",
+    "roof.bay-0.strip-016",
+    "roof.bay-0.strip-017",
+    "roof.bay-0.strip-018",
+    "roof.bay-0.strip-019",
+    "roof.bay-0.strip-020",
+    "roof.bay-0.strip-021",
+    "roof.bay-0.strip-022",
+    "roof.bay-0.strip-023",
+    "roof.bay-1.strip-000",
+    "roof.bay-1.strip-001",
+    "roof.bay-1.strip-002",
+    "roof.bay-1.strip-003",
+    "roof.bay-1.strip-004",
+    "roof.bay-1.strip-005",
+    "roof.bay-1.strip-006",
+    "roof.bay-1.strip-007",
+    "roof.bay-1.strip-008",
+    "roof.bay-1.strip-009",
+    "roof.bay-1.strip-010",
+    "roof.bay-1.strip-011",
+    "roof.bay-1.strip-012",
+    "roof.bay-1.strip-013",
+    "roof.bay-1.strip-014",
+    "roof.bay-1.strip-015",
+    "roof.bay-1.strip-016",
+    "roof.bay-1.strip-017",
+    "roof.bay-1.strip-018",
+    "roof.bay-1.strip-019",
+    "roof.bay-1.strip-020",
+    "roof.bay-1.strip-021",
+    "roof.bay-1.strip-022",
+    "roof.bay-1.strip-023",
+    "roof.bay-2.strip-000",
+    "roof.bay-2.strip-001",
+    "roof.bay-2.strip-002",
+    "roof.bay-2.strip-003",
+    "roof.bay-2.strip-004",
+    "roof.bay-2.strip-005",
+    "roof.bay-2.strip-006",
+    "roof.bay-2.strip-007",
+    "roof.bay-2.strip-008",
+    "roof.bay-2.strip-009",
+    "roof.bay-2.strip-010",
+    "roof.bay-2.strip-011",
+    "roof.bay-2.strip-012",
+    "roof.bay-2.strip-013",
+    "roof.bay-2.strip-014",
+    "roof.bay-2.strip-015",
+    "roof.bay-2.strip-016",
+    "roof.bay-2.strip-017",
+    "roof.bay-2.strip-018",
+    "roof.bay-2.strip-019",
+    "roof.bay-2.strip-020",
+    "roof.bay-2.strip-021",
+    "roof.bay-2.strip-022",
+    "roof.bay-2.strip-023"
+  ]
+}

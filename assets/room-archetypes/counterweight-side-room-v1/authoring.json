@@ -1,0 +1,322 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-l3-measured-authoring-v1",
+  "contentId": "TheCounterweight",
+  "levelId": "L3",
+  "measurements": {
+    "profileId": "counterweight-side-room-v1",
+    "archetypeId": "old-drain.counterweight-side",
+    "contentId": "TheCounterweight",
+    "levelId": "L3",
+    "localFloorId": "floor.counterweight-side",
+    "floorRect": [
+      -1.75,
+      -1.0,
+      1.75,
+      1.0
+    ],
+    "roof": {
+      "axis": "x",
+      "range": [
+        -1.75,
+        1.75
+      ],
+      "innerHalfWidthM": 0.8,
+      "outerHalfWidthM": 1.0,
+      "springM": 4.6,
+      "innerCrownM": 5.0,
+      "outerCrownM": 5.2,
+      "bays": 3
+    },
+    "doors": [
+      {
+        "id": "return",
+        "axis": "x",
+        "coordinate": 1.75,
+        "outwardSign": 1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "collar": [
+          0.55,
+          -0.8,
+          1.75,
+          0.8
+        ]
+      }
+    ],
+    "standingCentre": {
+      "x": 0.8,
+      "y": 0.0,
+      "h": 0.0
+    },
+    "machineReservation": {
+      "min": {
+        "x": -1.55,
+        "y": -0.8,
+        "h": 0.0
+      },
+      "max": {
+        "x": 0.05,
+        "y": 0.8,
+        "h": 4.8
+      }
+    },
+    "worldPlacement": {
+      "quarterTurns": 0,
+      "translation": {
+        "x": -4.25,
+        "y": 0.0,
+        "h": 0.0
+      }
+    },
+    "materialStyle": "old-stone",
+    "notes": [
+      "The full source machine/state volume is reserved empty; no machine, rig, action or reward.",
+      "The source entry gate and unconditional return stay separate semantics."
+    ]
+  },
+  "measurementAuthority": "New native authored measurements against approved proposal; not recovered image scale or SDK proof",
+  "localFloorId": "floor.counterweight-side",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "queryGeometry": {
+    "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+    "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+  },
+  "archetype": {
+    "archetypeId": "old-drain.counterweight-side",
+    "revision": 1,
+    "levelIds": [
+      "L3"
+    ],
+    "referenceContentIds": [
+      "TheCounterweight"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+      "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.return",
+        "kind": "walk",
+        "position": {
+          "x": 1.75,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 1,
+          "y": 0
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.collar.return",
+        "approachAnchorId": "approach.return"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.8,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.collar.return"
+      },
+      {
+        "anchorId": "standing.centre",
+        "role": "standing",
+        "position": {
+          "x": 0.8,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.collar.return"
+      },
+      {
+        "anchorId": "approach.return",
+        "role": "standing",
+        "position": {
+          "x": 1.2,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.collar.return"
+      },
+      {
+        "anchorId": "landmark.machine-reservation",
+        "role": "landmark",
+        "position": {
+          "x": -0.75,
+          "y": 0.0,
+          "h": 2.0
+        },
+        "supportId": null
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "counterweight.machine-state",
+        "role": "clearance-reserved",
+        "bounds": {
+          "min": {
+            "x": -1.55,
+            "y": -0.8,
+            "h": 0.0
+          },
+          "max": {
+            "x": 0.05,
+            "y": 0.8,
+            "h": 4.8
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "New measured artist construction against accepted proposal, not image-recovered dimensions.",
+      "Local floor IDs are local only. Assembly/native mappings remain null; the separate arrangement uses an explicitly named authoring evidence floor.",
+      "Guaranteed lane1m x2.4m is separate from the real opening/crown, actor1.75m and isolated outer seam.",
+      "Empty reservations only; no actor, unique item, machinery, source action, loot, rest, corruption or water/air effects execute.",
+      "Actual query, mesh, UV and visual closure are separately checked. No installed SDK, campaign placement, story trigger or playability claim."
+    ]
+  },
+  "physicalApertures": [
+    {
+      "portId": "port.return",
+      "axis": "x",
+      "outerMatingPlane": {
+        "x": 1.75,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "outward": {
+        "x": 1,
+        "y": 0
+      },
+      "physicalWidthM": 1.6,
+      "physicalSpringM": 2.45,
+      "physicalCrownM": 2.75,
+      "guaranteedRectangularLane": {
+        "widthM": 1.0,
+        "heightM": 2.4
+      },
+      "collarRect": [
+        0.55,
+        -0.8,
+        1.75,
+        0.8
+      ],
+      "approachAnchorId": "approach.return",
+      "inwardSetbackM": 0.55,
+      "matePolicy": "Outer complete collar edges butt without positive-volume floor/blocker overlap; full support uses assembled union and explicit evidence-floor mapping. Unmated seam is not a landing or source trigger."
+    }
+  ],
+  "sourceFeatures": [
+    {
+      "featureId": "machine-state-reservation",
+      "kind": "empty-unimplemented-source-mechanism",
+      "bounds": {
+        "min": {
+          "x": -1.55,
+          "y": -0.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.05,
+          "y": 0.8,
+          "h": 4.8
+        }
+      },
+      "sourceActionImplemented": false,
+      "sourceState": "$archCleared",
+      "reason": "Tall slot retained. Initial seized raised block/later lowered state, sluice, action and coins remain original source only; no rig, machinery or action supplied."
+    }
+  ],
+  "originalSelectedArt": {
+    "contentId": "TheCounterweight",
+    "levelId": "L3",
+    "passageIds": [
+      "TheCounterweight"
+    ],
+    "physicalLocationId": "TheCounterweight",
+    "disposition": {
+      "kind": "room",
+      "physicalLocationId": "TheCounterweight",
+      "reason": "Artist read source and declared the scene kind in the selected image record."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L3/TheCounterweight-v1.png",
+      "sha256": "9487a6edc0bd17276a42f6008f49fa9b57ff1b1a984085accfe1242a91d10e06"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L3/TheCounterweight/v1.record.json",
+      "sha256": "3003bff979a644ca39239bebf64910a0112d32a05f83163a831b63756a8718b2"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer3-old-drains.twee",
+      "span": {
+        "startLine": 134,
+        "endLine": 169
+      },
+      "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
+      "passageSha256": "c64d45602a379e728689b948cf9f27245571dc83c87de601b8124494104b09e0",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheCounterweight.twee"
+    }
+  },
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheCounterweight:exit:0",
+        "passageId": "TheCounterweight",
+        "targetPassageId": "TheChokedArch",
+        "expression": null,
+        "fromContentId": "TheCounterweight",
+        "toContentId": "TheChokedArch",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the choked arch\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 168
+        }
+      },
+      "portId": "port.return",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false,
+      "authoringAssociation": "ordinary measured own-side collar"
+    }
+  ],
+  "constructionManifest": {
+    "path": "assets/room-archetypes/counterweight-side-room-v1/construction.json",
+    "sha256": "2fd678c9eebfcab6bd419c1c8f18d219813c7c2a1f54b6b2b904901035545598"
+  },
+  "limits": [
+    "New measured artist construction against accepted proposal, not image-recovered dimensions.",
+    "Local floor IDs are local only. Assembly/native mappings remain null; the separate arrangement uses an explicitly named authoring evidence floor.",
+    "Guaranteed lane1m x2.4m is separate from the real opening/crown, actor1.75m and isolated outer seam.",
+    "Empty reservations only; no actor, unique item, machinery, source action, loot, rest, corruption or water/air effects execute.",
+    "Actual query, mesh, UV and visual closure are separately checked. No installed SDK, campaign placement, story trigger or playability claim."
+  ]
+}

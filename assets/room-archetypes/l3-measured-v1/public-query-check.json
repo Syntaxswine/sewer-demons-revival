@@ -1,0 +1,1510 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-l3-public-data-query-check-v1",
+  "result": "pass",
+  "assignmentCommit": "51f50427a67c72a691b3b47a241883081147122e",
+  "publicApi": [
+    "validateRoomGeometry",
+    "createRoomLibrary",
+    "validateRoomLibrary",
+    "inspectRoomPaths",
+    "digestRoomData"
+  ],
+  "testOnlyValidationLibraryId": "room-library:c13c40e6f3682050e37c4696c6de1f8e7516c527dc1f3e6a306cad4b90a743b9",
+  "normalization": {
+    "path": "/evidence",
+    "from": {
+      "kind": "authored-candidate",
+      "label": "Six individually measured profiles; L3 arrangement is separate authoring evidence, not a campaign bundle or native provider",
+      "authoringCommit": null
+    },
+    "to": {
+      "kind": "test-only",
+      "label": "Precommit data/query validation of actual Artist geometry; fixed authoring selection pending",
+      "authoringCommit": null
+    },
+    "scope": "validation copy only; original candidate bytes unchanged; not an authored-library adoption"
+  },
+  "design": {
+    "path": "assets/room-archetypes/catalogue-v3.json",
+    "sha256": "b2abe617ced67a2a2045a114048c32d45a0c3a48814561343f3b3545f91bc3c7",
+    "designDigest": "35c61f727bd7db49f9c8595a086e40465ae0bf1f228bd67de950af7fd9232565"
+  },
+  "digestPolicy": "C6 canonicalRoomData complete normalized design/geometry; source catalogueDigest remains the original content digest. Visual closure is separate.",
+  "sourceHashPolicy": "reviewed-code-crlf-to-lf-v1 only for source code; raw media/originals/query hashes stay exact",
+  "schemaSources": [
+    {
+      "path": "packages/room-library/index.mjs",
+      "sha256": "313975420341d7cc0f48080b2919996781e76f80e8825ee999e0ccc2332c9b40"
+    },
+    {
+      "path": "packages/room-library/index.d.mts",
+      "sha256": "f64787f79b906de5c56e0f2d42ea55f54c9a554931d4b1d2c0599f1edbfda5df"
+    },
+    {
+      "path": "packages/room-library/data.mjs",
+      "sha256": "065c2f15045e131c91b4eddd8e7351da551262d34b944cf6a487617ab01c9fc6"
+    },
+    {
+      "path": "packages/room-library/geometry.mjs",
+      "sha256": "4da6012c4cefd3e6c7ecf27e8b5600e0756725f1993380587a651e8c5f70d7d6"
+    },
+    {
+      "path": "packages/room-library/library.mjs",
+      "sha256": "6c9c7f00c571ef442d16988daf1dd5ac02d1dd5baab49ad172d167367133796d"
+    },
+    {
+      "path": "packages/room-library/local-paths.mjs",
+      "sha256": "b8c8425db56f068009baea928634ca72bedc2b34527c5bb10411d5c2efdb81ac"
+    }
+  ],
+  "actualGeometry": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+      "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215",
+      "supports": 5,
+      "blockers": 178
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+      "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955",
+      "supports": 13,
+      "blockers": 58
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+      "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
+      "supports": 10,
+      "blockers": 165
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+      "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2",
+      "supports": 10,
+      "blockers": 190
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+      "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+      "supports": 4,
+      "blockers": 146
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+      "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c",
+      "supports": 1,
+      "blockers": 147
+    }
+  ],
+  "localPathEvidence": [
+    {
+      "schemaVersion": 1,
+      "profile": "room-local-path-evidence-v1",
+      "scope": "conservative-query-only",
+      "frame": "archetype-local-x-y-horizontal-h-up-metres",
+      "libraryId": "room-library:c13c40e6f3682050e37c4696c6de1f8e7516c527dc1f3e6a306cad4b90a743b9",
+      "archetypeId": "old-drain.choked-approach",
+      "geometryRef": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+        "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+      },
+      "bodyProfileId": "human-standing-175-v1",
+      "anchors": [
+        {
+          "anchorId": "story.centre",
+          "role": "story",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.field-2",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.centre",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.field-2",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.counterweight",
+          "role": "standing",
+          "position": {
+            "x": -1.95,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.collar.counterweight",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.lime-return",
+          "role": "standing",
+          "position": {
+            "x": 1.95,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.collar.lime-return",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.great-sink",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": -1.95,
+            "h": 0
+          },
+          "supportId": "support.collar.great-sink",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.low-approach",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": 1.45,
+            "h": 0
+          },
+          "supportId": "support.field-2",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "landmark.low-squeeze",
+          "role": "landmark",
+          "position": {
+            "x": 0,
+            "y": 2.1,
+            "h": 1
+          },
+          "supportId": null,
+          "bodyReady": false
+        }
+      ],
+      "paths": [
+        {
+          "fromAnchorId": "approach.counterweight",
+          "toAnchorId": "approach.great-sink",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.counterweight",
+          "toAnchorId": "approach.lime-return",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.counterweight",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.counterweight",
+          "toAnchorId": "standing.low-approach",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.counterweight",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.great-sink",
+          "toAnchorId": "approach.counterweight",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            },
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.great-sink",
+          "toAnchorId": "approach.lime-return",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            },
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.great-sink",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.great-sink",
+          "toAnchorId": "standing.low-approach",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.great-sink",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.lime-return",
+          "toAnchorId": "approach.counterweight",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.lime-return",
+          "toAnchorId": "approach.great-sink",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.lime-return",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.lime-return",
+          "toAnchorId": "standing.low-approach",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.lime-return",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.counterweight",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.great-sink",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.lime-return",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "standing.low-approach",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.low-approach",
+          "toAnchorId": "approach.counterweight",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            },
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.low-approach",
+          "toAnchorId": "approach.great-sink",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.low-approach",
+          "toAnchorId": "approach.lime-return",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            },
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.low-approach",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.low-approach",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.counterweight",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": -1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.great-sink",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -1.95,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.lime-return",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 1.95,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "standing.low-approach",
+          "status": "checked",
+          "localFloorId": "floor.choked-approach",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 1.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.counterweight",
+          "kind": "walk",
+          "position": {
+            "x": -2.5,
+            "y": 0,
+            "h": 0
+          },
+          "normal": {
+            "x": -1,
+            "y": 0
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.collar.counterweight",
+          "approachAnchorId": "approach.counterweight",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheChokedArch:exit:1"
+          ]
+        },
+        {
+          "portId": "port.lime-return",
+          "kind": "walk",
+          "position": {
+            "x": 2.5,
+            "y": 0,
+            "h": 0
+          },
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.collar.lime-return",
+          "approachAnchorId": "approach.lime-return",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheChokedArch:exit:3"
+          ]
+        },
+        {
+          "portId": "port.great-sink",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": -2.5,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.collar.great-sink",
+          "approachAnchorId": "approach.great-sink",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheChokedArch:exit:4"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "work": {
+        "pathChecks": 130,
+        "pathCheckLimit": 8192
+      },
+      "guarantees": {
+        "localQueryPathsOnly": true,
+        "campaignPlacementProved": false,
+        "sourceEntryBound": false,
+        "nativeProviderProved": false,
+        "renderedGeometryProved": false
+      },
+      "evidenceId": "room-local-paths:b92b5db2904a6b8d8e0dc20113482cdca7008af420e3ad6d07a8098de95a7f56"
+    },
+    {
+      "schemaVersion": 1,
+      "profile": "room-local-path-evidence-v1",
+      "scope": "conservative-query-only",
+      "frame": "archetype-local-x-y-horizontal-h-up-metres",
+      "libraryId": "room-library:c13c40e6f3682050e37c4696c6de1f8e7516c527dc1f3e6a306cad4b90a743b9",
+      "archetypeId": "old-drain.counterweight-side",
+      "geometryRef": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+        "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+      },
+      "bodyProfileId": "human-standing-175-v1",
+      "anchors": [
+        {
+          "anchorId": "story.centre",
+          "role": "story",
+          "position": {
+            "x": 0.8,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.collar.return",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.centre",
+          "role": "standing",
+          "position": {
+            "x": 0.8,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.collar.return",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.return",
+          "role": "standing",
+          "position": {
+            "x": 1.2,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.collar.return",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "landmark.machine-reservation",
+          "role": "landmark",
+          "position": {
+            "x": -0.75,
+            "y": 0,
+            "h": 2
+          },
+          "supportId": null,
+          "bodyReady": false
+        }
+      ],
+      "paths": [
+        {
+          "fromAnchorId": "approach.return",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.counterweight-side",
+          "points": [
+            {
+              "x": 1.2,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0.8,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.return",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.counterweight-side",
+          "points": [
+            {
+              "x": 1.2,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0.8,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.return",
+          "status": "checked",
+          "localFloorId": "floor.counterweight-side",
+          "points": [
+            {
+              "x": 0.8,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 1.2,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.counterweight-side",
+          "points": [
+            {
+              "x": 0.8,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0.8,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.return",
+          "status": "checked",
+          "localFloorId": "floor.counterweight-side",
+          "points": [
+            {
+              "x": 0.8,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 1.2,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.counterweight-side",
+          "points": [
+            {
+              "x": 0.8,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0.8,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.return",
+          "kind": "walk",
+          "position": {
+            "x": 1.75,
+            "y": 0,
+            "h": 0
+          },
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.collar.return",
+          "approachAnchorId": "approach.return",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheCounterweight:exit:0"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "work": {
+        "pathChecks": 10,
+        "pathCheckLimit": 8192
+      },
+      "guarantees": {
+        "localQueryPathsOnly": true,
+        "campaignPlacementProved": false,
+        "sourceEntryBound": false,
+        "nativeProviderProved": false,
+        "renderedGeometryProved": false
+      },
+      "evidenceId": "room-local-paths:08e9d1884943e661426b6e361c3a2265b1fa07e2dc7d2cadb92f00eb9e455026"
+    },
+    {
+      "schemaVersion": 1,
+      "profile": "room-local-path-evidence-v1",
+      "scope": "conservative-query-only",
+      "frame": "archetype-local-x-y-horizontal-h-up-metres",
+      "libraryId": "room-library:c13c40e6f3682050e37c4696c6de1f8e7516c527dc1f3e6a306cad4b90a743b9",
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "geometryRef": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+        "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+      },
+      "bodyProfileId": "human-standing-175-v1",
+      "anchors": [
+        {
+          "anchorId": "story.centre",
+          "role": "story",
+          "position": {
+            "x": 0.9,
+            "y": 0.5,
+            "h": 0
+          },
+          "supportId": "support.finite-margin",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.centre",
+          "role": "standing",
+          "position": {
+            "x": 0.9,
+            "y": 0.5,
+            "h": 0
+          },
+          "supportId": "support.finite-margin",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.lime-far",
+          "role": "standing",
+          "position": {
+            "x": 0.55,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.finite-margin",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.cistern",
+          "role": "standing",
+          "position": {
+            "x": 0.85,
+            "y": -0.95,
+            "h": 0
+          },
+          "supportId": "support.finite-margin",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "landmark.water-margin",
+          "role": "landmark",
+          "position": {
+            "x": 1.5,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": null,
+          "bodyReady": false
+        }
+      ],
+      "paths": [
+        {
+          "fromAnchorId": "approach.cistern",
+          "toAnchorId": "approach.lime-far",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.85,
+              "y": -0.95,
+              "h": 0
+            },
+            {
+              "x": 0.55,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.cistern",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.85,
+              "y": -0.95,
+              "h": 0
+            },
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.cistern",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.85,
+              "y": -0.95,
+              "h": 0
+            },
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.lime-far",
+          "toAnchorId": "approach.cistern",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.55,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0.85,
+              "y": -0.95,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.lime-far",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.55,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.lime-far",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.55,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.cistern",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            },
+            {
+              "x": 0.85,
+              "y": -0.95,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.lime-far",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            },
+            {
+              "x": 0.55,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            },
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.cistern",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            },
+            {
+              "x": 0.85,
+              "y": -0.95,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.lime-far",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            },
+            {
+              "x": 0.55,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.dead-letter-margin",
+          "points": [
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            },
+            {
+              "x": 0.9,
+              "y": 0.5,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.lime-far",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "h": 0
+          },
+          "normal": {
+            "x": -1,
+            "y": 0
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.finite-margin",
+          "approachAnchorId": "approach.lime-far",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheDeadLetterDrain:exit:1"
+          ]
+        },
+        {
+          "portId": "port.cistern",
+          "kind": "walk",
+          "position": {
+            "x": 0.85,
+            "y": -1.5,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.finite-margin",
+          "approachAnchorId": "approach.cistern",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheDeadLetterDrain:exit:0"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "work": {
+        "pathChecks": 30,
+        "pathCheckLimit": 8192
+      },
+      "guarantees": {
+        "localQueryPathsOnly": true,
+        "campaignPlacementProved": false,
+        "sourceEntryBound": false,
+        "nativeProviderProved": false,
+        "renderedGeometryProved": false
+      },
+      "evidenceId": "room-local-paths:cd07a2029da4b0b463f7e9e14c23dbe91e8609d324c6d5ca79cc99acff173dd3"
+    }
+  ],
+  "publicRefusals": [
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT",
+      "path": "/geometry/supports/0/sourceIds"
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "case": "wrong-surface-height",
+      "code": "SUPPORT_HEIGHT",
+      "path": "/geometry/supports/0"
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "case": "zero-volume-blocker",
+      "code": "INVALID_BOUNDS",
+      "path": "/geometry/blockers/0/bounds"
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT",
+      "path": "/geometry/supports/0/sourceIds"
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "case": "wrong-surface-height",
+      "code": "SUPPORT_HEIGHT",
+      "path": "/geometry/supports/0"
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "case": "zero-volume-blocker",
+      "code": "INVALID_BOUNDS",
+      "path": "/geometry/blockers/0/bounds"
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT",
+      "path": "/geometry/supports/0/sourceIds"
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "case": "wrong-surface-height",
+      "code": "SUPPORT_HEIGHT",
+      "path": "/geometry/supports/0"
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "case": "zero-volume-blocker",
+      "code": "INVALID_BOUNDS",
+      "path": "/geometry/blockers/0/bounds"
+    },
+    {
+      "case": "missing-low-port",
+      "code": "PORT_REFERENCE",
+      "path": "/design/contentBindings/45/portBindings/3"
+    },
+    {
+      "case": "populated-reservation",
+      "code": "RESERVED_ZONE_CONTENTS",
+      "path": "/design/archetypes/4/reservedZones/0"
+    },
+    {
+      "case": "source-gate-rewritten",
+      "code": "SOURCE_CATALOGUE_IDENTITY",
+      "path": "/design/catalogueDigest"
+    }
+  ],
+  "guarantees": {
+    "campaignAssemblyClaimed": false,
+    "nativeProviderProved": false,
+    "renderedGeometryProved": false,
+    "sourceEntryBound": false
+  },
+  "limits": [
+    "Individual authored candidates through the fixed public C6 boundary, not a campaign bundle or runtime adoption.",
+    "Local path diagnostics remain intact. Fine mesh/support/arrangement evidence is a separate Artist check; neither is installed SDK motion."
+  ]
+}
