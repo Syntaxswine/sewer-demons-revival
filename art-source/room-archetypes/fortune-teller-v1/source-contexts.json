@@ -1,0 +1,313 @@
+{
+  "policy": "Full original headers/bytes and all indexed outgoing/effect rows per context. Indexed line rows remain exact; actual goto witnesses record observed offsets. No dynamic target or reciprocal edge is invented.",
+  "contexts": [
+    {
+      "passage": {
+        "passageId": "TheCarousel",
+        "classification": "place",
+        "contentId": "TheCarousel",
+        "levelId": "L6",
+        "source": {
+          "path": "src/layer6-shambles.twee",
+          "line": 1347,
+          "bodyDigest": "dfb05ede0ad3f5286b3cc2d0d889781690f3c771aaa85c72c470a8032294c78b"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/linkreplace",
+          "/nobr",
+          "corrupt",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "linkreplace",
+          "nobr",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer6-shambles.twee",
+        "startLine": 1347,
+        "endLine": 1383,
+        "sha256": "58b1882912149680e7f60f7e66b1042938a8087d5b1ca87563bf45814c0b52f6"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheCarousel:exit:0",
+          "passageId": "TheCarousel",
+          "targetPassageId": "TheFortuneTeller",
+          "expression": null,
+          "fromContentId": "TheCarousel",
+          "toContentId": "TheFortuneTeller",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"On, to a fortune-teller's tent\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1381
+          }
+        },
+        {
+          "exitId": "TheCarousel:exit:1",
+          "passageId": "TheCarousel",
+          "targetPassageId": "TheMenagerie",
+          "expression": null,
+          "fromContentId": "TheCarousel",
+          "toContentId": "TheMenagerie",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the menagerie\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1382
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheCarousel:effect:0",
+          "passageId": "TheCarousel",
+          "macro": "corrupt",
+          "source": "\"legL\" \"pig\" 5",
+          "conditions": [],
+          "trigger": "action",
+          "line": 1358
+        },
+        {
+          "effectId": "TheCarousel:effect:1",
+          "passageId": "TheCarousel",
+          "macro": "set",
+          "source": "$wranglerKnown to true",
+          "conditions": [
+            "not $wranglerKnown"
+          ],
+          "trigger": "action",
+          "line": 1368
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheCarousel:exit:0",
+          "actualOriginalLine": 1380,
+          "indexedLine": 1381,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheFortuneTeller\">>"
+        },
+        {
+          "sourceExitId": "TheCarousel:exit:1",
+          "actualOriginalLine": 1381,
+          "indexedLine": 1382,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheMenagerie\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheFortuneTeller",
+        "classification": "place",
+        "contentId": "TheFortuneTeller",
+        "levelId": "L6",
+        "source": {
+          "path": "src/layer6-shambles.twee",
+          "line": 1384,
+          "bodyDigest": "cdb0f555ed3e0d7a0bf780b8e3ebe625c819f9ba338f8067c40d17249a327dda"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/linkreplace",
+          "corrupt",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "linkreplace",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer6-shambles.twee",
+        "startLine": 1384,
+        "endLine": 1442,
+        "sha256": "76a0dfeff82fa8fc87965dd90018c07184c2f78d0296cef2e0ce218ade9e9e3f"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheFortuneTeller:exit:0",
+          "passageId": "TheFortuneTeller",
+          "targetPassageId": "ThePuppetShow",
+          "expression": null,
+          "fromContentId": "TheFortuneTeller",
+          "toContentId": "ThePuppetShow",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"On, to a puppet show\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1440
+          }
+        },
+        {
+          "exitId": "TheFortuneTeller:exit:1",
+          "passageId": "TheFortuneTeller",
+          "targetPassageId": "TheCarousel",
+          "expression": null,
+          "fromContentId": "TheFortuneTeller",
+          "toContentId": "TheCarousel",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the carousel\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1441
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheFortuneTeller:effect:0",
+          "passageId": "TheFortuneTeller",
+          "macro": "set",
+          "source": "$fortuneClue to true",
+          "conditions": [
+            "setup.isDim()",
+            "not ($fortuneClue)"
+          ],
+          "trigger": "entry",
+          "line": 1415
+        },
+        {
+          "effectId": "TheFortuneTeller:effect:1",
+          "passageId": "TheFortuneTeller",
+          "macro": "corrupt",
+          "source": "\"head\" \"pig\" 4",
+          "conditions": [
+            "not (setup.isDim())"
+          ],
+          "trigger": "action",
+          "line": 1432
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheFortuneTeller:exit:0",
+          "actualOriginalLine": 1439,
+          "indexedLine": 1440,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"ThePuppetShow\">>"
+        },
+        {
+          "sourceExitId": "TheFortuneTeller:exit:1",
+          "actualOriginalLine": 1440,
+          "indexedLine": 1441,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheCarousel\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "ThePuppetShow",
+        "classification": "place",
+        "contentId": "ThePuppetShow",
+        "levelId": "L6",
+        "source": {
+          "path": "src/layer6-shambles.twee",
+          "line": 1443,
+          "bodyDigest": "e942badebbe19aebe2414c4c50083bcaa638b06e859bb9198fb758d90c581452"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/link",
+          "/linkreplace",
+          "corrupt",
+          "goto",
+          "link",
+          "linkreplace"
+        ]
+      },
+      "original": {
+        "path": "src/layer6-shambles.twee",
+        "startLine": 1443,
+        "endLine": 1475,
+        "sha256": "2a7f08adce8db7d5e178b67f76664e087f29b689d15798a102315098bb099c92"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "ThePuppetShow:exit:0",
+          "passageId": "ThePuppetShow",
+          "targetPassageId": "TheHallOfMirrors",
+          "expression": null,
+          "fromContentId": "ThePuppetShow",
+          "toContentId": "TheHallOfMirrors",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Into a hall of mirrors\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1471
+          }
+        },
+        {
+          "exitId": "ThePuppetShow:exit:1",
+          "passageId": "ThePuppetShow",
+          "targetPassageId": "TheFortuneTeller",
+          "expression": null,
+          "fromContentId": "ThePuppetShow",
+          "toContentId": "TheFortuneTeller",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the fortune-teller\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1472
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "ThePuppetShow:effect:0",
+          "passageId": "ThePuppetShow",
+          "macro": "corrupt",
+          "source": "\"head\" \"pig\" 4",
+          "conditions": [],
+          "trigger": "action",
+          "line": 1464
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "ThePuppetShow:exit:0",
+          "actualOriginalLine": 1470,
+          "indexedLine": 1471,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheHallOfMirrors\">>"
+        },
+        {
+          "sourceExitId": "ThePuppetShow:exit:1",
+          "actualOriginalLine": 1471,
+          "indexedLine": 1472,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheFortuneTeller\">>"
+        }
+      ]
+    }
+  ]
+}
