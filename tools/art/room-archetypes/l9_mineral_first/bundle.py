@@ -1,4 +1,4 @@
-"""Portable complete industrial authoring: exact raw blobs and564 frozen earlier paths."""
+"""Portable first mineral authoring: exact raw blobs and619 frozen earlier paths."""
 from pathlib import Path
 from html import escape
 import argparse,hashlib,io,json,subprocess,sys,zipfile
