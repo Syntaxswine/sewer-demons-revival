@@ -1,0 +1,893 @@
+{
+  "profile": {
+    "profileId": "stillborn-cold-cell-v1",
+    "archetypeId": "organic.inert-unfinished-cell",
+    "contentId": "TheStillborn",
+    "levelId": "L7",
+    "localFloorId": "floor.stillborn.local",
+    "floorH": 0.0,
+    "clearWidthM": 3.6,
+    "clearLengthM": 3.6,
+    "wallSpringM": 2.5,
+    "wallThicknessM": 0.18,
+    "floorThicknessM": 0.18,
+    "collarDepthM": 0.24,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "apertureWidthM": 1.6,
+    "apertureSpringM": 2.5,
+    "apertureCrownM": 2.8,
+    "roofEndInnerRiseM": 1.15,
+    "roofEndOuterRiseM": 1.29,
+    "roofMiddleDropM": 0.38,
+    "roofAsymmetryM": 0.12,
+    "completeRibCentreY": 3.48,
+    "entryLipCentresY": [
+      -0.15,
+      3.75
+    ],
+    "partialRibs": [
+      {
+        "id": "stopped-rib.left-front",
+        "side": "left",
+        "centreY": 0.66
+      },
+      {
+        "id": "stopped-rib.right",
+        "side": "right",
+        "centreY": 1.62
+      },
+      {
+        "id": "stopped-rib.left-back",
+        "side": "left",
+        "centreY": 2.58
+      }
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 1.8,
+      "h": 0.0
+    },
+    "sourceExitIds": [
+      "TheStillborn:exit:0",
+      "TheStillborn:exit:1"
+    ],
+    "valve": {
+      "centreY": 1.8,
+      "centreH": 1.4,
+      "halfWidthM": 0.48,
+      "halfHeightM": 0.65,
+      "wallX": -1.82,
+      "bulgeM": 0.28,
+      "blind": true,
+      "attachment": "Closed base embeds.02m into the left wall; no opening or source-state capability"
+    }
+  },
+  "sharedOrigin": {
+    "producer": "0a854ee6e04ce51e9b479871e1c66ef6b4d7abd7",
+    "acceptance": "702e0409495ab4653f206458a439dbc4717a1b99",
+    "receiptSha256": "22460946fccbb9a718aeadde9f712be7a91a550a7418870d7af9ec06df8fa502",
+    "sharedBuffer": {
+      "path": "assets/room-archetypes/organic-rib-kit-v1/production.bin",
+      "sha256": "e43448c3857004bd765eb651091d9320bc7f6ddf91028c1abab2c1b3271ff890"
+    },
+    "moduleRecords": {
+      "path": "assets/room-archetypes/organic-rib-kit-v1/modules.json",
+      "sha256": "8afed3625927de1aa7ed8e517f28fa4cc2736a2629eeda73b93059dd52453ea0"
+    },
+    "surgeryVisual": {
+      "path": "assets/room-archetypes/surgery-bone-cell-v1/visual-manifest.json",
+      "sha256": "35b627eb2194e448c8c9cf5dc27cf9de476b21e875d1314b89c8bf6c7ba21aed"
+    }
+  },
+  "sharedInstances": [
+    {
+      "instanceId": "floor.0-0",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -1.5,
+        "y": 0.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.0-1",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -1.5,
+        "y": 0.9,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.0-2",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -1.5,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.0-3",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -1.5,
+        "y": 2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.0-4",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -1.5,
+        "y": 2.7,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.0-5",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -1.5,
+        "y": 3.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.1-0",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.9,
+        "y": 0.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.1-1",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.9,
+        "y": 0.9,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.1-2",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.9,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.1-3",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.9,
+        "y": 2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.1-4",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.9,
+        "y": 2.7,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.1-5",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.9,
+        "y": 3.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.2-0",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.3,
+        "y": 0.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.2-1",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.3,
+        "y": 0.9,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.2-2",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.3,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.2-3",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.3,
+        "y": 2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.2-4",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.3,
+        "y": 2.7,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.2-5",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": -0.3,
+        "y": 3.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.3-0",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.3,
+        "y": 0.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.3-1",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.3,
+        "y": 0.9,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.3-2",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.3,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.3-3",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.3,
+        "y": 2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.3-4",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.3,
+        "y": 2.7,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.3-5",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.3,
+        "y": 3.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.4-0",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.9,
+        "y": 0.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.4-1",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.9,
+        "y": 0.9,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.4-2",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.9,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.4-3",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.9,
+        "y": 2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.4-4",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.9,
+        "y": 2.7,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.4-5",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 0.9,
+        "y": 3.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.5-0",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 1.5,
+        "y": 0.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.5-1",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 1.5,
+        "y": 0.9,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.5-2",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 1.5,
+        "y": 1.5,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.5-3",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 1.5,
+        "y": 2.1,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.5-4",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 1.5,
+        "y": 2.7,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "floor.5-5",
+      "moduleId": "organic.floor-600",
+      "position": {
+        "x": 1.5,
+        "y": 3.3,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "collar.front-0",
+      "moduleId": "organic.floor-collar-column",
+      "position": {
+        "x": -1.2,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "collar.back-0",
+      "moduleId": "organic.floor-collar-column",
+      "position": {
+        "x": -1.2,
+        "y": 3.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "collar.front-1",
+      "moduleId": "organic.floor-collar-column",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "collar.back-1",
+      "moduleId": "organic.floor-collar-column",
+      "position": {
+        "x": 0.0,
+        "y": 3.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "collar.front-2",
+      "moduleId": "organic.floor-collar-column",
+      "position": {
+        "x": 1.2,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "collar.back-2",
+      "moduleId": "organic.floor-collar-column",
+      "position": {
+        "x": 1.2,
+        "y": 3.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "wall.right-0",
+      "moduleId": "organic.sidewall-bay",
+      "position": {
+        "x": 1.8,
+        "y": 0.6,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "wall.left-0",
+      "moduleId": "organic.sidewall-bay",
+      "position": {
+        "x": -1.8,
+        "y": 0.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "wall.right-1",
+      "moduleId": "organic.sidewall-bay",
+      "position": {
+        "x": 1.8,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "wall.left-1",
+      "moduleId": "organic.sidewall-bay",
+      "position": {
+        "x": -1.8,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "wall.right-2",
+      "moduleId": "organic.sidewall-bay",
+      "position": {
+        "x": 1.8,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "wall.left-2",
+      "moduleId": "organic.sidewall-bay",
+      "position": {
+        "x": -1.8,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "cold-arch.rib",
+      "moduleId": "organic.rib-frame",
+      "position": {
+        "x": 0.0,
+        "y": 3.48,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "entry.cloaca",
+      "moduleId": "organic.entry-arch",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "entry.bone-loom",
+      "moduleId": "organic.entry-arch",
+      "position": {
+        "x": 0.0,
+        "y": 3.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "entry.cloaca.rib-lip",
+      "moduleId": "organic.entry-bone-lip",
+      "position": {
+        "x": 0.0,
+        "y": -0.15,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "entry.bone-loom.rib-lip",
+      "moduleId": "organic.entry-bone-lip",
+      "position": {
+        "x": 0.0,
+        "y": 3.75,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    }
+  ],
+  "uniqueMeshIds": [
+    "stalled-roof.0.000",
+    "stalled-roof.0.001",
+    "stalled-roof.0.002",
+    "stalled-roof.0.003",
+    "stalled-roof.0.004",
+    "stalled-roof.0.005",
+    "stalled-roof.0.006",
+    "stalled-roof.0.007",
+    "stalled-roof.0.008",
+    "stalled-roof.0.009",
+    "stalled-roof.0.010",
+    "stalled-roof.0.011",
+    "stalled-roof.0.012",
+    "stalled-roof.0.013",
+    "stalled-roof.0.014",
+    "stalled-roof.0.015",
+    "stalled-roof.0.016",
+    "stalled-roof.0.017",
+    "stalled-roof.0.018",
+    "stalled-roof.0.019",
+    "stalled-roof.0.020",
+    "stalled-roof.0.021",
+    "stalled-roof.0.022",
+    "stalled-roof.0.023",
+    "stalled-roof.1.000",
+    "stalled-roof.1.001",
+    "stalled-roof.1.002",
+    "stalled-roof.1.003",
+    "stalled-roof.1.004",
+    "stalled-roof.1.005",
+    "stalled-roof.1.006",
+    "stalled-roof.1.007",
+    "stalled-roof.1.008",
+    "stalled-roof.1.009",
+    "stalled-roof.1.010",
+    "stalled-roof.1.011",
+    "stalled-roof.1.012",
+    "stalled-roof.1.013",
+    "stalled-roof.1.014",
+    "stalled-roof.1.015",
+    "stalled-roof.1.016",
+    "stalled-roof.1.017",
+    "stalled-roof.1.018",
+    "stalled-roof.1.019",
+    "stalled-roof.1.020",
+    "stalled-roof.1.021",
+    "stalled-roof.1.022",
+    "stalled-roof.1.023",
+    "stalled-roof.2.000",
+    "stalled-roof.2.001",
+    "stalled-roof.2.002",
+    "stalled-roof.2.003",
+    "stalled-roof.2.004",
+    "stalled-roof.2.005",
+    "stalled-roof.2.006",
+    "stalled-roof.2.007",
+    "stalled-roof.2.008",
+    "stalled-roof.2.009",
+    "stalled-roof.2.010",
+    "stalled-roof.2.011",
+    "stalled-roof.2.012",
+    "stalled-roof.2.013",
+    "stalled-roof.2.014",
+    "stalled-roof.2.015",
+    "stalled-roof.2.016",
+    "stalled-roof.2.017",
+    "stalled-roof.2.018",
+    "stalled-roof.2.019",
+    "stalled-roof.2.020",
+    "stalled-roof.2.021",
+    "stalled-roof.2.022",
+    "stalled-roof.2.023",
+    "stalled-roof.3.000",
+    "stalled-roof.3.001",
+    "stalled-roof.3.002",
+    "stalled-roof.3.003",
+    "stalled-roof.3.004",
+    "stalled-roof.3.005",
+    "stalled-roof.3.006",
+    "stalled-roof.3.007",
+    "stalled-roof.3.008",
+    "stalled-roof.3.009",
+    "stalled-roof.3.010",
+    "stalled-roof.3.011",
+    "stalled-roof.3.012",
+    "stalled-roof.3.013",
+    "stalled-roof.3.014",
+    "stalled-roof.3.015",
+    "stalled-roof.3.016",
+    "stalled-roof.3.017",
+    "stalled-roof.3.018",
+    "stalled-roof.3.019",
+    "stalled-roof.3.020",
+    "stalled-roof.3.021",
+    "stalled-roof.3.022",
+    "stalled-roof.3.023",
+    "stalled-roof.4.000",
+    "stalled-roof.4.001",
+    "stalled-roof.4.002",
+    "stalled-roof.4.003",
+    "stalled-roof.4.004",
+    "stalled-roof.4.005",
+    "stalled-roof.4.006",
+    "stalled-roof.4.007",
+    "stalled-roof.4.008",
+    "stalled-roof.4.009",
+    "stalled-roof.4.010",
+    "stalled-roof.4.011",
+    "stalled-roof.4.012",
+    "stalled-roof.4.013",
+    "stalled-roof.4.014",
+    "stalled-roof.4.015",
+    "stalled-roof.4.016",
+    "stalled-roof.4.017",
+    "stalled-roof.4.018",
+    "stalled-roof.4.019",
+    "stalled-roof.4.020",
+    "stalled-roof.4.021",
+    "stalled-roof.4.022",
+    "stalled-roof.4.023",
+    "stalled-roof.5.000",
+    "stalled-roof.5.001",
+    "stalled-roof.5.002",
+    "stalled-roof.5.003",
+    "stalled-roof.5.004",
+    "stalled-roof.5.005",
+    "stalled-roof.5.006",
+    "stalled-roof.5.007",
+    "stalled-roof.5.008",
+    "stalled-roof.5.009",
+    "stalled-roof.5.010",
+    "stalled-roof.5.011",
+    "stalled-roof.5.012",
+    "stalled-roof.5.013",
+    "stalled-roof.5.014",
+    "stalled-roof.5.015",
+    "stalled-roof.5.016",
+    "stalled-roof.5.017",
+    "stalled-roof.5.018",
+    "stalled-roof.5.019",
+    "stalled-roof.5.020",
+    "stalled-roof.5.021",
+    "stalled-roof.5.022",
+    "stalled-roof.5.023",
+    "stopped-rib.left-front.curve-000",
+    "stopped-rib.left-front.curve-001",
+    "stopped-rib.left-front.curve-002",
+    "stopped-rib.left-front.curve-003",
+    "stopped-rib.left-front.curve-004",
+    "stopped-rib.left-front.curve-005",
+    "stopped-rib.left-front.curve-006",
+    "stopped-rib.left-front.curve-007",
+    "stopped-rib.left-front.curve-008",
+    "stopped-rib.left-front.curve-009",
+    "stopped-rib.left-front.curve-010",
+    "stopped-rib.left-front.curve-011",
+    "stopped-rib.left-front.leg-00",
+    "stopped-rib.left-front.leg-01",
+    "stopped-rib.left-front.leg-02",
+    "stopped-rib.left-front.leg-03",
+    "stopped-rib.right.curve-000",
+    "stopped-rib.right.curve-001",
+    "stopped-rib.right.curve-002",
+    "stopped-rib.right.curve-003",
+    "stopped-rib.right.curve-004",
+    "stopped-rib.right.curve-005",
+    "stopped-rib.right.curve-006",
+    "stopped-rib.right.curve-007",
+    "stopped-rib.right.curve-008",
+    "stopped-rib.right.curve-009",
+    "stopped-rib.right.curve-010",
+    "stopped-rib.right.curve-011",
+    "stopped-rib.right.leg-00",
+    "stopped-rib.right.leg-01",
+    "stopped-rib.right.leg-02",
+    "stopped-rib.right.leg-03",
+    "stopped-rib.left-back.curve-000",
+    "stopped-rib.left-back.curve-001",
+    "stopped-rib.left-back.curve-002",
+    "stopped-rib.left-back.curve-003",
+    "stopped-rib.left-back.curve-004",
+    "stopped-rib.left-back.curve-005",
+    "stopped-rib.left-back.curve-006",
+    "stopped-rib.left-back.curve-007",
+    "stopped-rib.left-back.curve-008",
+    "stopped-rib.left-back.curve-009",
+    "stopped-rib.left-back.curve-010",
+    "stopped-rib.left-back.curve-011",
+    "stopped-rib.left-back.leg-00",
+    "stopped-rib.left-back.leg-01",
+    "stopped-rib.left-back.leg-02",
+    "stopped-rib.left-back.leg-03",
+    "blind-valve.closed-00",
+    "blind-valve.closed-01",
+    "blind-valve.closed-02",
+    "blind-valve.closed-03"
+  ],
+  "floorGroups": [
+    {
+      "id": "support.left",
+      "rect": [
+        -1.7999999999999998,
+        -0.24,
+        -0.6,
+        3.84
+      ],
+      "sourceMeshIds": [
+        "floor.0-0.floor-600",
+        "floor.0-1.floor-600",
+        "floor.0-2.floor-600",
+        "floor.0-3.floor-600",
+        "floor.0-4.floor-600",
+        "floor.0-5.floor-600",
+        "floor.1-0.floor-600",
+        "floor.1-1.floor-600",
+        "floor.1-2.floor-600",
+        "floor.1-3.floor-600",
+        "floor.1-4.floor-600",
+        "floor.1-5.floor-600",
+        "collar.front-0.floor-collar-column",
+        "collar.back-0.floor-collar-column"
+      ]
+    },
+    {
+      "id": "support.centre",
+      "rect": [
+        -0.6,
+        -0.24,
+        0.6,
+        3.84
+      ],
+      "sourceMeshIds": [
+        "floor.2-0.floor-600",
+        "floor.2-1.floor-600",
+        "floor.2-2.floor-600",
+        "floor.2-3.floor-600",
+        "floor.2-4.floor-600",
+        "floor.2-5.floor-600",
+        "floor.3-0.floor-600",
+        "floor.3-1.floor-600",
+        "floor.3-2.floor-600",
+        "floor.3-3.floor-600",
+        "floor.3-4.floor-600",
+        "floor.3-5.floor-600",
+        "collar.front-1.floor-collar-column",
+        "collar.back-1.floor-collar-column"
+      ]
+    },
+    {
+      "id": "support.right",
+      "rect": [
+        0.6,
+        -0.24,
+        1.7999999999999998,
+        3.84
+      ],
+      "sourceMeshIds": [
+        "floor.4-0.floor-600",
+        "floor.4-1.floor-600",
+        "floor.4-2.floor-600",
+        "floor.4-3.floor-600",
+        "floor.4-4.floor-600",
+        "floor.4-5.floor-600",
+        "floor.5-0.floor-600",
+        "floor.5-1.floor-600",
+        "floor.5-2.floor-600",
+        "floor.5-3.floor-600",
+        "floor.5-4.floor-600",
+        "floor.5-5.floor-600",
+        "collar.front-2.floor-collar-column",
+        "collar.back-2.floor-collar-column"
+      ]
+    }
+  ],
+  "externalSupportSupplied": false,
+  "movingTissueSupplied": false,
+  "blindValveHasRoute": false
+}
