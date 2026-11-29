@@ -195,6 +195,7 @@ def proof(g,form,design):
  ('vault-not-standing-floor',lambda:need(any(s['surfaceH']==4.5 for s in g['supports']),'No upper standing surface')),
  ('nonrigid-scale',lambda:query.validate_transform(np.diag([2.,1.,1.]))),
  ('mirror-transform',lambda:query.validate_transform(np.diag([-1.,1.,1.]))),
+ ('outside-repository-reference',lambda:ref(ROOT.parent/'not-a-game-resource')),
  ('false-whole-shell-reuse',lambda:need(CFG['claims']['wholeShellReuse'],'New span/caps are configuration')),
  ('false-populated-fit',lambda:need(CFG['claims']['contentsFitProved'],'Reserves are empty/unfitted')),
  ]:deny(name,fn,negatives)
@@ -210,7 +211,11 @@ def visual(write,s,form):
  manifest=dict(profile='artist-query-visual-handoff-v1',archetypeId=FORM,revision=1,queryGeometry=form['geometryRef'],selectedArt=s['art'],visualEntry=entry.relative_to(ROOT).as_posix(),files=[ref(p) for p in dict.fromkeys(files)],runtimeVisualFiles=[ref(p) for p in runtime],frame='Native(x,y,h)->glTF(x,h,-y), positive determinant once',scope='Separate complete visual closure;query hash alone is not visual identity. Final human skin/tiling approval, renderer/native conformance open.')
  output(OUT/'visual-manifest.json',manifest,write)
  cost=short.reference_cost(form);cost['authority']='Actual new production file/accessor costs; no allocated-memory, draw-call, CPU/FPS or renderer-conformance inference.';provenance=read(OUT/'extraction-provenance.json');buffers={r['originBuffer']['path']:r['originBuffer'] for m in provenance['modules'] for r in m['streams']};oldbytes=sum((ROOT/p).stat().st_size for p in buffers)
+ probe=ROOT/'assets/room-archetypes/gauge-house-service-cell-v1/../service-cell-modules-v1/production.bin'
+ need(ref(probe)['path']=='assets/room-archetypes/service-cell-modules-v1/production.bin','Noncanonical reference key')
  for m in provenance['modules']:
+  for row in [m['originalGltf'],*[s['originBuffer'] for s in m['streams']]]:
+   need(row['path']==(ROOT/row['path']).resolve().relative_to(ROOT.resolve()).as_posix(),'Noncanonical origin reference')
   for stream in m['streams']:
    data=(ROOT/stream['originBuffer']['path']).read_bytes();start,end=stream['originByteRange'];copied=(OUT/'reused-extracted.bin').read_bytes()[slice(*stream['newByteRange'])]
    need(data[start:end]==copied and hashlib.sha256(copied).hexdigest()==stream['sha256'],'Exact accessor extraction differs')

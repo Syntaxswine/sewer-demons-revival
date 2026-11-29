@@ -12,7 +12,10 @@ convex=load_tool('pump_convex_cells','tools/art/room-archetypes/l6_frontages/bui
 pt,vec,bounds,box,rotation,dump,sha=old.pt,old.vec,old.bounds,old.box,old.rotation,old.dump,old.sha
 ROLES=['floor','masonry','arch-band'];MATERIALS=['l2-honest-dust','l2-long-masonry','l2-vault-band']
 def read(p):return json.loads(p.read_text(encoding='utf-8-sig'))
-def ref(p):return dict(path=p.relative_to(ROOT).as_posix(),sha256=sha(p))
+def ref(p):
+ q=p.resolve()
+ if not q.is_relative_to(ROOT.resolve()):raise ValueError('Reference outside repository')
+ return dict(path=q.relative_to(ROOT.resolve()).as_posix(),sha256=sha(q))
 
 def extracted():
  """Copy exact raw accessor streams, never decode/re-encode or retain unused buffers."""
