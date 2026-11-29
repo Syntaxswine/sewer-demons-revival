@@ -1,0 +1,710 @@
+{
+  "schemaVersion": 1,
+  "profile": "room-template-binding-first-public-scenario-v1",
+  "input": {
+    "bytes": 5539969,
+    "sha256": "db9e56879e1730cde9a7eb09f99a0854c4f6db3ada523399532e5324749e4c8c"
+  },
+  "identityId": "room-template-binding-identity:a52480337559899af1a3488fc76d591212929d79ae6d698fb4c1dc217dbd665a",
+  "artifacts": [
+    {
+      "path": "input.json",
+      "bytes": 5539969,
+      "sha256": "db9e56879e1730cde9a7eb09f99a0854c4f6db3ada523399532e5324749e4c8c"
+    },
+    {
+      "path": "identity.json",
+      "bytes": 16044,
+      "sha256": "407d2e91a110b66c6d6f523206dbde3e4c722a193edf6481bd16783baf42eb22"
+    },
+    {
+      "path": "template-evidence.json",
+      "bytes": 9585,
+      "sha256": "3959ee91df78d6ed2df5b22d9edb8c56aff961da2e411c90a32dfbfe964d407b"
+    },
+    {
+      "path": "Cooling.view.json",
+      "bytes": 19318,
+      "sha256": "4acaedb5d6752e782d3a541b17809d065c1889c0b67c749bc74240db2a5165c8"
+    },
+    {
+      "path": "Tallow.view.json",
+      "bytes": 23997,
+      "sha256": "6c8fd948c823044a41b6af54c111fa34b5d868652e72a5db6339a29b79a5ec39"
+    }
+  ],
+  "sourceCoverage": {
+    "artReferences": 187,
+    "passageDispositions": 245,
+    "sourceExits": 688,
+    "sourceEffects": 950,
+    "dynamicExits": 42,
+    "rootResolutionRecords": 187,
+    "directAliases": 15,
+    "canonicalPhysicalRoots": 172,
+    "protectedRelations": 42,
+    "measuredSourceRootBindings": 17,
+    "templateCount": 16,
+    "levelIds": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7",
+      "L8",
+      "L9"
+    ]
+  },
+  "stage": {
+    "stage": "first-cooling-tallow-views",
+    "validatedTemplates": 16,
+    "measuredSourceRootBindings": 17,
+    "viewEvidenceContentIds": [
+      "TheCooling",
+      "TheTallowStore"
+    ],
+    "bindingViewsComplete": false,
+    "nativeProviderProved": false
+  },
+  "availability": [
+    {
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "contentId": "TheGalleryOfGrates",
+      "physicalLocationId": "TheGalleryOfGrates",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "contentId": "TheGaugeHouse",
+      "physicalLocationId": "TheGaugeHouse",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "service-run.abandoned-barrel",
+      "contentId": "TheLostConduit",
+      "physicalLocationId": "TheLostConduit",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "contentId": "TheChokedArch",
+      "physicalLocationId": "TheChokedArch",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "contentId": "TheCounterweight",
+      "physicalLocationId": "TheCounterweight",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "contentId": "TheDeadLetterDrain",
+      "physicalLocationId": "TheDeadLetterDrain",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "contentId": "TheLimeVault",
+      "physicalLocationId": "TheLimeVault",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "contentId": "TheSumpVault",
+      "physicalLocationId": "TheSumpVault",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "frontage.open-lost-found-counter",
+      "contentId": "TheLostAndFound",
+      "physicalLocationId": "TheLostAndFound",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "frontage.closed-quiet-awning",
+      "contentId": "TheQuietBooth",
+      "physicalLocationId": "TheQuietBooth",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "organic.inert-unfinished-cell",
+      "contentId": "TheStillborn",
+      "physicalLocationId": "TheStillborn",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "organic.grown-bone-surgery-cell",
+      "contentId": "TheSurgery",
+      "physicalLocationId": "TheSurgery",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "industrial.grey-cold-store",
+      "contentId": "TheColdStore",
+      "physicalLocationId": "TheColdStore",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "industrial.dry-cooling-store",
+      "contentId": "TheCooling",
+      "physicalLocationId": "TheCooling",
+      "enabled": true,
+      "code": "FIRST_PURE_BINDING_VIEW"
+    },
+    {
+      "archetypeId": "industrial.dry-cooling-store",
+      "contentId": "TheTallowStore",
+      "physicalLocationId": "TheTallowStore",
+      "enabled": true,
+      "code": "FIRST_PURE_BINDING_VIEW"
+    },
+    {
+      "archetypeId": "mineral.cold-hard-shelf",
+      "contentId": "TheCrust",
+      "physicalLocationId": "TheCrust",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "mineral.grown-yellow-hall",
+      "contentId": "TheYellowHall",
+      "physicalLocationId": "TheYellowHall",
+      "enabled": false,
+      "code": "BINDING_EVIDENCE_PENDING"
+    }
+  ],
+  "scope": {
+    "templatesValidated": 16,
+    "measuredSourceRootBindings": 17,
+    "viewEvidence": 2,
+    "templateOrdinaryBodyPaths": 20,
+    "fullOwnSideLanes": 2,
+    "fullLaneWidthM": 1,
+    "fullLaneHeightM": 2.4,
+    "isolatedPlanesUnsupported": true
+  },
+  "sharedTemplate": {
+    "geometryRef": {
+      "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+      "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+    },
+    "evidenceId": "room-template-binding-evidence:4f79aec67aedc5d3cd5b6f9aa6d8b311d6104c177b821d17c68945f81533d68c",
+    "aggregateAssociations": [
+      {
+        "portId": "port.tallow-store",
+        "sourceExitIds": [
+          "TheCooling:exit:0",
+          "TheTallowStore:exit:0"
+        ]
+      },
+      {
+        "portId": "port.floor-return",
+        "sourceExitIds": [
+          "TheCooling:exit:1",
+          "TheTallowStore:exit:1"
+        ]
+      }
+    ]
+  },
+  "bindingContexts": [
+    {
+      "contentId": "TheCooling",
+      "contextId": "room-template-binding-view-context:ea204ed78ba2faba6f8775ec8919476f19c2f32b0c25349294970eab1fdf0c80",
+      "physicalRoot": "TheCooling",
+      "scopedAssociations": [
+        {
+          "contentId": "TheCooling",
+          "physicalLocationId": "TheCooling",
+          "sourceExitId": "TheCooling:exit:0",
+          "sourceRow": {
+            "exitId": "TheCooling:exit:0",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheTallowStore",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheTallowStore",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the tallow-store\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 255
+            }
+          },
+          "portId": "port.tallow-store",
+          "approachAnchorId": "approach.tallow-store",
+          "counterpartBound": false,
+          "sourcePermissionEvaluated": false,
+          "sourceEntryBound": false
+        },
+        {
+          "contentId": "TheCooling",
+          "physicalLocationId": "TheCooling",
+          "sourceExitId": "TheCooling:exit:1",
+          "sourceRow": {
+            "exitId": "TheCooling:exit:1",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheKillingFloor",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheKillingFloor",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the killing-floor\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 256
+            }
+          },
+          "portId": "port.floor-return",
+          "approachAnchorId": "approach.floor-return",
+          "counterpartBound": false,
+          "sourcePermissionEvaluated": false,
+          "sourceEntryBound": false
+        }
+      ],
+      "ownedEffects": [
+        {
+          "effectId": "TheCooling:effect:0",
+          "passageId": "TheCooling",
+          "macro": "run",
+          "source": "setup.passTime(setup.REST_TIME)",
+          "conditions": [
+            "$hp lt $maxhp"
+          ],
+          "trigger": "entry",
+          "line": 253
+        },
+        {
+          "effectId": "TheCooling:effect:1",
+          "passageId": "TheCooling",
+          "macro": "set",
+          "source": "$hp to $maxhp",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 253
+        }
+      ],
+      "coreFindBehavior": null,
+      "unbuilt": [
+        {
+          "code": "FORM_NOT_MEASURED",
+          "contentIds": [
+            "TheKillingFloor"
+          ],
+          "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+          "sourceExitIds": [
+            "TheKillingFloor:exit:0",
+            "TheKillingFloor:exit:1",
+            "TheKillingFloor:exit:2",
+            "TheKillingFloor:exit:3",
+            "TheKillingFloor:exit:4",
+            "TheKillingFloor:exit:5"
+          ],
+          "unresolvedId": "pending.135.TheKillingFloor"
+        },
+        {
+          "code": "EMPTY_TEMPLATE_BINDING_ONLY",
+          "contentIds": [
+            "TheTallowStore"
+          ],
+          "reason": "Opposite-aperture empty template only. Original CandleWorks/Cooling counterparts and exterior support/source entry, casks/chocks/slate/coin, stocked aisle clearance and all CORE find execution remain unbuilt; shared-front alternative is unmeasured.",
+          "sourceExitIds": [
+            "TheTallowStore:exit:0",
+            "TheTallowStore:exit:1"
+          ],
+          "unresolvedId": "pending.144.TheTallowStore"
+        },
+        {
+          "code": "UNBUILT_TALLOW_STORE_KILLING_FLOOR_AND_REST",
+          "contentIds": [
+            "TheCooling"
+          ],
+          "reason": "Only local doorways/inward pads; no outside counterparts/floor, automatic rest, source entry, rack/stock or process capability.",
+          "sourceExitIds": [
+            "TheCooling:exit:0",
+            "TheCooling:exit:1"
+          ],
+          "unresolvedId": "industrial.cooling.exterior-and-rest"
+        }
+      ]
+    },
+    {
+      "contentId": "TheTallowStore",
+      "contextId": "room-template-binding-view-context:9a74075280e5c1fd2d86fdf7c4a2d0ca49a69eb48b67974bb799ab6e870ef925",
+      "physicalRoot": "TheTallowStore",
+      "scopedAssociations": [
+        {
+          "contentId": "TheTallowStore",
+          "physicalLocationId": "TheTallowStore",
+          "sourceExitId": "TheTallowStore:exit:0",
+          "sourceRow": {
+            "exitId": "TheTallowStore:exit:0",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCandleWorks",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCandleWorks",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the candle-works\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 285
+            }
+          },
+          "portId": "port.tallow-store",
+          "approachAnchorId": "approach.tallow-store",
+          "counterpartBound": false,
+          "sourcePermissionEvaluated": false,
+          "sourceEntryBound": false
+        },
+        {
+          "contentId": "TheTallowStore",
+          "physicalLocationId": "TheTallowStore",
+          "sourceExitId": "TheTallowStore:exit:1",
+          "sourceRow": {
+            "exitId": "TheTallowStore:exit:1",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCooling",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCooling",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the cooling-room\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 286
+            }
+          },
+          "portId": "port.floor-return",
+          "approachAnchorId": "approach.floor-return",
+          "counterpartBound": false,
+          "sourcePermissionEvaluated": false,
+          "sourceEntryBound": false
+        }
+      ],
+      "ownedEffects": [],
+      "coreFindBehavior": {
+        "eligibilityAndTakeFunctions": [
+          {
+            "name": "eligibleFinds",
+            "source": {
+              "endLine": 2735,
+              "path": "src/sewer-demons.twee",
+              "sha256": "2497d57e353136417dbef7bb3d5397a0653d9e7d073a03034f8dacc424ac6295",
+              "startLine": 2727,
+              "text": "setup.eligibleFinds = function () {\n    var V = State.variables, L = setup.depthOf[V.encounterReturn || State.passage] || 0;\n    var inured = setup.inuredEnough();\n    return setup.FINDS.filter(function (f) {\n        if (f.layer !== L || V[f.flag]) { return false; }\n        if (f.fresh && !inured) { return false; }   /* a `fresh`-gated find is a too-gross-to-reach-into coin: a FRESH body (corruption <= SCENT_RECOIL_AT) won't put a hand in it. It stops being offered while fresh and surfaces once you've inured — delaying easy coin at low levels. (The goodfind encounter weight scales with this count, so a fresh player also gets fewer find-offers overall.) */\n        return true;\n    });\n};\n"
+            }
+          },
+          {
+            "name": "pickFind",
+            "source": {
+              "endLine": 2739,
+              "path": "src/sewer-demons.twee",
+              "sha256": "052b0c535fa45dd0cec81768cbb0ac783abb437bf738d5f4e1682f597c98915f",
+              "startLine": 2736,
+              "text": "setup.pickFind = function () {\n    var pool = setup.eligibleFinds();\n    return pool.length ? pool[Math.floor(Math.random() * pool.length)] : null;\n};\n"
+            }
+          },
+          {
+            "name": "takeFind",
+            "source": {
+              "endLine": 2751,
+              "path": "src/sewer-demons.twee",
+              "sha256": "b96584fd3923e880ba754c23de247ed3495a38f7055349c2ca6658647e52b438",
+              "startLine": 2741,
+              "text": "setup.takeFind = function (f) {\n    var V = State.variables;\n    if (!f || V[f.flag]) { return null; }\n    V[f.flag] = true;\n    var out = { type: f.type, room: f.room };\n    if (f.type === \"coins\") { var c = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.gainCoins ? setup.gainCoins(c) : (V.coins += c); out.coins = c; }\n    else if (f.type === \"item\") { setup.acquire(f.item); out.item = f.item; out.itemName = (setup.items[f.item] || {}).name || f.item; }\n    else if (f.type === \"cleanse\") { var s = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.soothe(s); out.soothe = s; }\n    if (f.cost) { var seg = setup.SEGMENTS.random(), cls = f.costClass || setup.findCostClass[f.layer] || \"filth\"; setup.corrupt(seg, cls, f.cost); out.cost = f.cost; out.costSeg = seg; out.costClass = cls; }\n    return out;\n};\n"
+            }
+          }
+        ],
+        "flagInitializers": [
+          {
+            "flag": "tallowStoreLooted",
+            "source": {
+              "endLine": 354,
+              "path": "src/sewer-demons.twee",
+              "sha256": "4b7d266840c19800aedd878baccb5b791503d84799b9cd2edee8f7d0f921ec48",
+              "startLine": 354,
+              "text": "<<set $tallowStoreLooted to false>>\n"
+            }
+          }
+        ],
+        "goodfindActionBranch": {
+          "endLine": 5548,
+          "path": "src/sewer-demons.twee",
+          "sha256": "53992bc8aaf1ae83c8cb198878f16b407c4d5faaefee233f1d2fb21e1437b0a2",
+          "startLine": 5531,
+          "text": "<<elseif _enc is \"goodfind\">>\n/* POSITIVE: a coin/item/cleanse waiting in a REAL room on this floor (owner 2026-06-17). The\n   blurb names that room; taking it grants the reward where you stand (you slip off and back). */\n<<set _find to setup.pickFind()>>\n<<if _find>>\n<<= _find.blurb>>\n\n<<linkreplace \"Slip off and fetch it\">><<nobr>>\n<<set _r to setup.takeFind(_find)>>\n<<= _find.take>>\n<<if _r.coins>> //(+<<= _r.coins>> coins)//<</if>><<if _r.item>> //(you pocket the <<= _r.itemName>>)//<</if>><<if _r.soothe>> //(a little of the filth lifts — you breathe cleaner)//<</if>><<if _r.cost>> //(it costs you a little: +<<= _r.cost>> corruption)//<</if>>\n<</nobr>><</linkreplace>>\n\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<<else>>\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<</if>>\n\n"
+        },
+        "implemented": false,
+        "note": "Indexed room-passage effects are not all original game effects. These exact original find records/handlers remain data; no physical stock, pickup, automatic grant or route is produced.",
+        "originalFile": {
+          "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/sewer-demons.twee",
+          "sha256": "dd66b6ce32aa4700ccacdcaa1d218cd84f7cf3e59758eee41399d2c3f1af713f"
+        },
+        "records": [
+          {
+            "contentId": "TheTallowStore",
+            "flag": "tallowStoreLooted",
+            "fresh": true,
+            "freshFieldPresent": true,
+            "max": 12,
+            "min": 7,
+            "source": {
+              "endLine": 2695,
+              "path": "src/sewer-demons.twee",
+              "sha256": "1d1ca01aef5e4041c648daf752b5428af5463fb2c154778507bd6a72cc8157a9",
+              "startLine": 2693,
+              "text": "    { layer: 8, room: \"TheTallowStore\", flag: \"tallowStoreLooted\", fresh: true, type: \"coins\", min: 7, max: 12,\n      blurb: \"A reek of rendered fat reminds you: back in the tallow-store, between the great casks, there was loose coin gleaming in the grease. Nobody's counting it. Nobody down here counts anything but bodies.\",\n      take: \"You slip back among the casks and glean the coin out of the grease, wiping it on your rags until it almost looks like money again.\" },\n"
+            },
+            "type": "coins"
+          }
+        ],
+        "spatialBindingSupplied": false,
+        "trigger": "encounter goodfind action, not room entry or a new doorway"
+      },
+      "unbuilt": [
+        {
+          "code": "FORM_NOT_MEASURED",
+          "contentIds": [
+            "TheCandleWorks"
+          ],
+          "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+          "sourceExitIds": [
+            "TheCandleWorks:exit:0",
+            "TheCandleWorks:exit:1"
+          ],
+          "unresolvedId": "pending.127.TheCandleWorks"
+        },
+        {
+          "code": "EMPTY_TEMPLATE_BINDING_ONLY",
+          "contentIds": [
+            "TheTallowStore"
+          ],
+          "reason": "Opposite-aperture empty template only. Original CandleWorks/Cooling counterparts and exterior support/source entry, casks/chocks/slate/coin, stocked aisle clearance and all CORE find execution remain unbuilt; shared-front alternative is unmeasured.",
+          "sourceExitIds": [
+            "TheTallowStore:exit:0",
+            "TheTallowStore:exit:1"
+          ],
+          "unresolvedId": "pending.144.TheTallowStore"
+        },
+        {
+          "code": "UNBUILT_TALLOW_STORE_KILLING_FLOOR_AND_REST",
+          "contentIds": [
+            "TheCooling"
+          ],
+          "reason": "Only local doorways/inward pads; no outside counterparts/floor, automatic rest, source entry, rack/stock or process capability.",
+          "sourceExitIds": [
+            "TheCooling:exit:0",
+            "TheCooling:exit:1"
+          ],
+          "unresolvedId": "industrial.cooling.exterior-and-rest"
+        }
+      ]
+    }
+  ],
+  "cases": [
+    {
+      "kind": "pinned-root-other-view",
+      "code": "BINDING_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "unpinned-valid-context-change",
+      "accepted": true,
+      "scope": "Data-only general store, no physical/source transfer."
+    },
+    {
+      "kind": "collapsed-physical-root",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "foreign-source-exit",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "transferred-core-mechanics",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "deleted-automatic-rest",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "changed-template-query",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "false-floor",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "nonempty-reservations",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "false-source-entry",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "modified-aggregate-report",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "resealed-context",
+      "code": "BINDING_ARTIFACT_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "constructor-load-budget-parity",
+      "acceptedBytes": 8000000,
+      "refusedBytes": 8000001,
+      "code": "DATA_BUDGET",
+      "priorPreserved": true
+    },
+    {
+      "kind": "hostile-getter",
+      "executedGetters": 0,
+      "priorPreserved": true
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheGalleryOfGrates",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheGaugeHouse",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheLostConduit",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheChokedArch",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheCounterweight",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheDeadLetterDrain",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheLimeVault",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheSumpVault",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheLostAndFound",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheQuietBooth",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheStillborn",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheSurgery",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheColdStore",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheCrust",
+      "code": "BINDING_EVIDENCE_PENDING"
+    },
+    {
+      "kind": "pending-view",
+      "contentId": "TheYellowHall",
+      "code": "BINDING_EVIDENCE_PENDING"
+    }
+  ],
+  "costs": {
+    "selectedOriginalSnapshotBytes": 2677821,
+    "querySnapshotBytes": 2179917,
+    "queryUTF8CopiesInInput": 1,
+    "canonicalNewGeometryBytes": 0,
+    "canonicalNewMaterialBytes": 0,
+    "canonicalNewQueryBytes": 0,
+    "byteScope": "Existing exact query/manifest snapshots and new adapter/source/metadata/evidence/package storage are separate; no RAM/CPU/FPS claim."
+  },
+  "sourceEvents": [],
+  "guarantees": {
+    "completeTemplateLibraryValidated": true,
+    "templateCount": 16,
+    "measuredSourceRootBindings": 17,
+    "bindingViewEvidenceCount": 2,
+    "bindingViewsComplete": false,
+    "canonicalNewGeometryBytes": 0,
+    "sourceLedgerPreserved": true,
+    "contentsFitProved": false,
+    "sourcePermissionEvaluated": false,
+    "sourceEntryBound": false,
+    "sourceEffectsExecuted": false,
+    "adjacencyProved": false,
+    "assemblyFloorMapped": false,
+    "nativeProviderProved": false,
+    "campaignPlacementProved": false,
+    "renderedGeometryProved": false,
+    "performanceProved": false
+  }
+}
