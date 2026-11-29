@@ -138,3 +138,39 @@ export function decodeRoomAssembly(text:string,inputs:AssemblyInputs):RoomAssemb
 export function createRoomAssemblyStore(options:AssemblyInputs&{readonly assembly?:RoomAssembly|null;readonly persist?:(completeSave:string)=>boolean}):Readonly<{
   snapshot:()=>RoomAssembly|null;save:()=>string|null;generate:(options:AssemblyOptions)=>AssemblyResult;load:(text:string)=>AssemblyResult;
 }>;
+export interface ReviewedSourceFile {
+  readonly role:'selection'|'design'|'query'|'visual-manifest';readonly archetypeId?:string;
+  readonly source:FileRef&{readonly commit:string};readonly snapshotPath:string;readonly bytes:number;
+}
+export interface ReviewedRoomSelection {
+  readonly schemaVersion:1;readonly profile:'room-reviewed-selection-v1';readonly selectionId:string;
+  readonly authority:FileRef&{readonly commit:string};readonly artistCommit:string;readonly artistTree:string;readonly sourceIndexId:string;
+  readonly files:readonly ReviewedSourceFile[];readonly evidenceReferences:readonly Readonly<Record<string,Json>>[];
+  readonly normalizations:readonly {readonly path:'/design/evidence/authoringCommit';readonly from:null;readonly to:string;readonly reason:string}[];
+  readonly scope:string;
+}
+export interface ReviewedRoomInput {
+  readonly schemaVersion:1;readonly profile:'reviewed-room-input-v1';readonly scope:'reviewed-query-input-only';readonly inputId:string;
+  readonly selection:ReviewedRoomSelection;readonly originalFiles:readonly (ReviewedSourceFile&{readonly utf8:string})[];
+  readonly normalizations:ReviewedRoomSelection['normalizations'];readonly library:RoomLibrary;
+  readonly visualReferences:readonly {readonly archetypeId:string;readonly manifestRef:FileRef&{readonly commit:string};readonly manifest:Readonly<Record<string,Json>>;readonly scope:'reference-only';readonly visualFilesAdopted:false}[];
+  readonly guarantees:{readonly originalInputBytesPinned:true;readonly visualManifestReferenced:true;readonly visualFilesAdopted:false;readonly nativeProviderProved:false;readonly authoredGameplayProved:false};
+}
+export interface RoomLocalPathEvidence {
+  readonly schemaVersion:1;readonly profile:'room-local-path-evidence-v1';readonly scope:'conservative-query-only';readonly evidenceId:string;
+  /** Local source-query metres, not campaign coordinates or SDK solver motion. */
+  readonly frame:'archetype-local-x-y-horizontal-h-up-metres';readonly libraryId:string;readonly archetypeId:string;readonly geometryRef:FileRef;readonly bodyProfileId:'human-standing-175-v1';
+  readonly anchors:readonly (Anchor&{readonly bodyReady:boolean})[];
+  readonly paths:readonly {readonly fromAnchorId:string;readonly toAnchorId:string;readonly status:'checked'|'unbound';readonly localFloorId:string|null;readonly points:readonly Point[];readonly diagnosticCodes:readonly string[]}[];
+  /** Own-side lane readiness does not provide an outboard landing or source exit. */
+  readonly ports:readonly (Port&{readonly ownSideLaneReady:boolean;readonly isolatedPlaneBodyReady:boolean;readonly sourceEntryBound:false;readonly sourceExitIds:readonly string[]})[];
+  readonly diagnostics:readonly RoomDiagnostic[];readonly work:{readonly pathChecks:number;readonly pathCheckLimit:number};
+  readonly guarantees:{readonly localQueryPathsOnly:true;readonly campaignPlacementProved:false;readonly sourceEntryBound:false;readonly nativeProviderProved:false;readonly renderedGeometryProved:false};
+}
+export const reviewedRoomSelection:ReviewedRoomSelection;
+/** Pure pinned-byte constructor. Keys are original source paths in selection.files. */
+export function createReviewedRoomInput(files:Readonly<Record<string,string|Uint8Array>>):ReviewedRoomInput;
+/** Read only the shipped frozen selection snapshots; no Git or visual-file import. */
+export function getReviewedRoomInput():ReviewedRoomInput;
+export function validateReviewedRoomInput(value:unknown):ReviewedRoomInput;
+export function inspectRoomPaths(library:RoomLibrary,archetypeId:string):RoomLocalPathEvidence;

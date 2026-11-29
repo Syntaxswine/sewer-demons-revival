@@ -7,6 +7,10 @@ The current example and complete replay are **test-only rectangles**, not A5
 geometry, a LimeVault reconstruction, rendered-geometry proof or playable rooms.
 The accepted C2/C4/C5 profiles, saves, pins and phone preview are unchanged.
 
+The separate [C6.2 reviewed A5 input](REVIEWED.md) now adds the exact measured
+LimeVault query library and local path evidence. Its campaign candidate remains
+physically unbound; it does not replace or relabel the C6.1 fixture below.
+
 The early schema commit `64bf7b6` remains fixed. The broader API is declared in
 [index.d.mts](index.d.mts). Its shared fields follow
 [room-archetypes-v1](../../docs/contracts/room-archetypes-v1.md).

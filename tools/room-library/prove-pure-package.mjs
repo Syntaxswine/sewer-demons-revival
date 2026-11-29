@@ -5,7 +5,7 @@ import {resolve,dirname,join,basename,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {tmpdir} from 'node:os';
 import {hashBytes} from '../../packages/room-library/data.mjs';
-assert.equal(process.argv.length,2,'No arbitrary output or dependency arguments.');
+const args=process.argv.slice(2);assert.ok(args.length<=1&&args.every(a=>a==='--reviewed'),'Only --reviewed is supported; no arbitrary output or dependency arguments.');const reviewed=args.includes('--reviewed');
 const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..'),taskParent=join(root,'tmp');mkdirSync(taskParent,{recursive:true});
 assert.ok(!lstatSync(taskParent).isSymbolicLink(),'Linked temporary parent refused.');
 // Keep the consumer outside every source checkout so ancestor node_modules
@@ -22,14 +22,15 @@ mkdirSync(archives);mkdirSync(consumer);
 try{
   const packed=JSON.parse(npm(['pack','--ignore-scripts','--json','--pack-destination',archives],root))[0];
   assert.ok(packed.files.some(f=>f.path==='source/room-library/source-index.json'));
-  assert.ok(!packed.files.some(f=>/^(?:art-source\/|assets\/room-illustrations\/|source\/room-library\/fixtures\/|tests\/|tools\/)/.test(f.path)),'Unselected tooling/illustration/fixture payload packed.');
+  assert.ok(!packed.files.some(f=>/^(?:art-source\/|assets\/(?:room-illustrations|illustrations\/rooms|room-archetypes)\/|source\/room-library\/(?:fixtures|evidence)\/|tests\/|tools\/)/.test(f.path)),'Unselected tooling/visual/illustration/evidence payload packed.');
   const archive=join(archives,packed.filename);writeFileSync(join(consumer,'package.json'),JSON.stringify({name:'c6-pure-package-consumer',private:true,type:'module'}));
   npm(['install','--offline','--ignore-scripts','--package-lock=false','--no-audit','--no-fund','--legacy-peer-deps',archive],consumer);
-  for(const name of ['world.json','library.json','assembly.json'])copyFileSync(join(root,'source/room-library/fixtures/test-only-c6-1',name),join(consumer,name));
+  const evidence=reviewed?'source/room-library/evidence/a5-first':'source/room-library/fixtures/test-only-c6-1';
+  for(const name of ['world.json','library.json','assembly.json',...(reviewed?['input.json','local-shell.json']:[])])copyFileSync(join(root,evidence,name),join(consumer,name));
   copyFileSync(join(root,'tools/room-library/pure-package-consumer.mjs'),join(consumer,'proof.mjs'));
-  const output=run(['proof.mjs'],consumer),proof=JSON.parse(readFileSync(join(consumer,'proof.json')));
+  const output=run(['proof.mjs',...(reviewed?['--reviewed']:[])],consumer),proof=JSON.parse(readFileSync(join(consumer,'proof.json')));
   const report={...proof,archive:{path:'archives/'+packed.filename,sha256:hashBytes(readFileSync(archive)),bytes:readFileSync(archive).length},
-    selectedRoomFiles:packed.files.filter(f=>f.path.startsWith('packages/room-library/')||f.path==='source/room-library/source-index.json')};
+    selectedRoomFiles:packed.files.filter(f=>f.path.startsWith('packages/room-library/')||f.path.startsWith('source/room-library/'))};
   writeFileSync(join(task,'report.json'),JSON.stringify(report,null,2)+'\n');
   console.log(output.trim());console.log(JSON.stringify({proofDirectory:task,archive:report.archive,roomFiles:report.selectedRoomFiles.length}));
 }finally{dispose(consumer);dispose(cache);}
