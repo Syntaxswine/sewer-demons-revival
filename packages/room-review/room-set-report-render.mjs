@@ -121,3 +121,6 @@ ${cards}
 <footer><p>Portable query-only comparison · accepted model d376a0e / producer836e27e · browser layout remains a later review.</p></footer></main></body></html>\n`;
  return freeze({html,plans});
 }
+
+// Internal shared guard for the explicitly opt-in v2 renderer; default output is unchanged.
+export {presentation as copyRoomSetReportPresentation};
