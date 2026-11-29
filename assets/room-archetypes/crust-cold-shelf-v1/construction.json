@@ -1,0 +1,211 @@
+{
+  "profile": {
+    "profileId": "crust-cold-shelf-v1",
+    "archetypeId": "mineral.cold-hard-shelf",
+    "contentId": "TheCrust",
+    "levelId": "L9",
+    "localFloorId": "floor.crust.local",
+    "floorH": 0.0,
+    "interiorWidthM": 4.8,
+    "interiorLengthM": 4.8,
+    "floorThicknessM": 0.24,
+    "collarDepthM": 0.3,
+    "collarWidthM": 2.4,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "queryAirTopM": 3.0,
+    "ridgeHeightM": 0.65,
+    "ridgeCentreX": 1.7,
+    "ridgeCentresY": [
+      1.8,
+      3.0
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 2.4,
+      "h": 0.0
+    },
+    "sourceExitIds": [
+      "TheCrust:exit:0",
+      "TheCrust:exit:1"
+    ]
+  },
+  "sharedInstances": [
+    {
+      "instanceId": "floor.core",
+      "moduleId": "mineral.basal-slab-4800",
+      "position": {
+        "x": 0.0,
+        "y": 2.4,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "collar.near",
+      "moduleId": "mineral.threshold-strip-2400",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "collar.far",
+      "moduleId": "mineral.threshold-strip-2400",
+      "position": {
+        "x": 0.0,
+        "y": 4.8,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "rim.right-0",
+      "moduleId": "mineral.scalloped-rim-1200",
+      "position": {
+        "x": 2.4,
+        "y": 0.6,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "rim.left-0",
+      "moduleId": "mineral.scalloped-rim-1200",
+      "position": {
+        "x": -2.4,
+        "y": 0.6,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "rim.right-1",
+      "moduleId": "mineral.scalloped-rim-1200",
+      "position": {
+        "x": 2.4,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "rim.left-1",
+      "moduleId": "mineral.scalloped-rim-1200",
+      "position": {
+        "x": -2.4,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "rim.right-2",
+      "moduleId": "mineral.scalloped-rim-1200",
+      "position": {
+        "x": 2.4,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "rim.left-2",
+      "moduleId": "mineral.scalloped-rim-1200",
+      "position": {
+        "x": -2.4,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "rim.right-3",
+      "moduleId": "mineral.scalloped-rim-1200",
+      "position": {
+        "x": 2.4,
+        "y": 4.2,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "rim.left-3",
+      "moduleId": "mineral.scalloped-rim-1200",
+      "position": {
+        "x": -2.4,
+        "y": 4.2,
+        "h": 0.0
+      },
+      "quarterTurn": 2
+    },
+    {
+      "instanceId": "crust-ridge.0",
+      "moduleId": "mineral.low-crust-ridge-1200",
+      "position": {
+        "x": 1.7,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "crust-ridge.1",
+      "moduleId": "mineral.low-crust-ridge-1200",
+      "position": {
+        "x": 1.7,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    }
+  ],
+  "floorGroups": [
+    {
+      "id": "support.left",
+      "rect": [
+        -2.4,
+        0,
+        -1.2,
+        4.8
+      ],
+      "sourceMeshIds": [
+        "floor.core.basal-slab-4800"
+      ]
+    },
+    {
+      "id": "support.centre",
+      "rect": [
+        -1.2,
+        -0.3,
+        1.2,
+        5.1
+      ],
+      "sourceMeshIds": [
+        "floor.core.basal-slab-4800",
+        "collar.near.threshold-strip-2400",
+        "collar.far.threshold-strip-2400"
+      ]
+    },
+    {
+      "id": "support.right",
+      "rect": [
+        1.2,
+        0,
+        2.4,
+        4.8
+      ],
+      "sourceMeshIds": [
+        "floor.core.basal-slab-4800"
+      ]
+    }
+  ],
+  "uniqueMeshIds": [],
+  "sharedBufferSha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3",
+  "nonSupportRoles": [
+    "edge",
+    "growth"
+  ]
+}

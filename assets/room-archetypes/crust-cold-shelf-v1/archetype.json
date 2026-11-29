@@ -1,0 +1,164 @@
+{
+  "archetypeId": "mineral.cold-hard-shelf",
+  "revision": 1,
+  "levelIds": [
+    "L9"
+  ],
+  "referenceContentIds": [
+    "TheCrust"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+    "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.gypsum-walk",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": 5.1,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": 1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.gypsum-walk"
+    },
+    {
+      "portId": "port.vent-field",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -0.3,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.vent-field"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 2.4,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.gypsum-walk",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 4.55,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.vent-field",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.25,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.left",
+      "role": "standing",
+      "position": {
+        "x": -0.6,
+        "y": 2.4,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.right",
+      "role": "standing",
+      "position": {
+        "x": 0.6,
+        "y": 2.4,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "landmark.crust-ridge",
+      "role": "landmark",
+      "position": {
+        "x": 1.7,
+        "y": 2.4,
+        "h": 0.65
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "landmark.open-fringe",
+      "role": "landmark",
+      "position": {
+        "x": 2.64,
+        "y": 0.6,
+        "h": 0.0
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty.ridge-lee-drift",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": 1.15,
+          "y": 1.4,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.32,
+          "y": 3.4,
+          "h": 0.12
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "All local metres, opposing edge approaches and ridge proportions are NEW authored interpretation, not recovered picture dimensions.",
+    "Only TheCrust is measured; TheYellowHall is an independent proposal-only source. Within-shelf instancing is not two-location or whole-form reuse.",
+    "Hard cold finite shelf differs from ThinCrust, CanaryCrust and vent/heat hazards. Nine major vents, separate lesser Fumarole, aliases and fire-gate/terminal constraints remain source data.",
+    "Query bounds include EMPTY AIR to h3 for public body-envelope queries. Actual native mesh bounds stop at the low ridge. The envelope supplies no ceiling, floor, wall, cliff, destination or environmental physics.",
+    "Only proved core/collar rectangles supply standing support. Irregular fringe and ridge are nonroute: no climb, ledge or exterior crossing is supplied.",
+    "Local h0 is not a narrative-layer elevation, shared assembly floor or SDK datum. Both external source counterparts remain unbuilt/unbound.",
+    "Original conditional REST_TIME then hp=maxhp is automatic unexecuted source data, never an optional rest/action substitution.",
+    "Dust/drift, fine mineral growth, furniture/chandeliers, cast/items, source chemistry, heat/air/light dynamics and source effects remain deferred empty reservations.",
+    "No C6/schema/runtime/native/provider, campaign/source-entry, renderer/Pages or performance adoption.",
+    "Two source-associated edge seams, not doors/walls; no outside support or source trigger. Other open edges and the visual fringe remain unsupported.",
+    "Empty above-mesh query air has no standing surface or ceiling; max.h3 bounds body queries only."
+  ]
+}

@@ -1,0 +1,607 @@
+{
+  "result": "pass",
+  "scope": "Detached first mineral public individual query; no native, connected or source-entry authority",
+  "rawDesign": {
+    "path": "assets/room-archetypes/catalogue-v11.json",
+    "sha256": "677c9a6b050d8da2122afe55b0123d2443feb5825a775ecf7e9eb806d33bec12",
+    "designDigest": "0522bf8f07d04ee06112ad75ddea77f612979b7b92e31b4d1081bc47ef650b56"
+  },
+  "normalization": {
+    "path": "/evidence",
+    "from": {
+      "kind": "authored-candidate",
+      "label": "One measured hard cold finite shelf; independent YellowHall proposal-only; all14 previous forms fixed",
+      "authoringCommit": null
+    },
+    "to": {
+      "kind": "test-only",
+      "label": "Detached first mineral individual-data/query check; fixed producer normalization remains separate",
+      "authoringCommit": null
+    }
+  },
+  "testOnlyLibraryId": "room-library:a8618ea5a0505a8c0e84067d3efff0e92dd00675c792812af415a14781ec4265",
+  "canonicalEntries": 187,
+  "passageDispositions": 245,
+  "physicalMeshTopM": 0.65,
+  "queryAirTopM": 3,
+  "queryAirSuppliesNoCeilingOrSupport": true,
+  "localPathEvidence": {
+    "schemaVersion": 1,
+    "profile": "room-local-path-evidence-v1",
+    "scope": "conservative-query-only",
+    "frame": "archetype-local-x-y-horizontal-h-up-metres",
+    "libraryId": "room-library:a8618ea5a0505a8c0e84067d3efff0e92dd00675c792812af415a14781ec4265",
+    "archetypeId": "mineral.cold-hard-shelf",
+    "geometryRef": {
+      "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+      "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+    },
+    "bodyProfileId": "human-standing-175-v1",
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0,
+          "y": 2.4,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "approach.gypsum-walk",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": 4.55,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "approach.vent-field",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": 0.25,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "standing.left",
+        "role": "standing",
+        "position": {
+          "x": -0.6,
+          "y": 2.4,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "standing.right",
+        "role": "standing",
+        "position": {
+          "x": 0.6,
+          "y": 2.4,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "landmark.crust-ridge",
+        "role": "landmark",
+        "position": {
+          "x": 1.7,
+          "y": 2.4,
+          "h": 0.65
+        },
+        "supportId": null,
+        "bodyReady": false
+      },
+      {
+        "anchorId": "landmark.open-fringe",
+        "role": "landmark",
+        "position": {
+          "x": 2.64,
+          "y": 0.6,
+          "h": 0
+        },
+        "supportId": null,
+        "bodyReady": false
+      }
+    ],
+    "paths": [
+      {
+        "fromAnchorId": "approach.gypsum-walk",
+        "toAnchorId": "approach.vent-field",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 4.55,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.25,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.gypsum-walk",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 4.55,
+            "h": 0
+          },
+          {
+            "x": -0.6,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.gypsum-walk",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 4.55,
+            "h": 0
+          },
+          {
+            "x": 0.6,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.gypsum-walk",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 4.55,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.vent-field",
+        "toAnchorId": "approach.gypsum-walk",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.25,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 4.55,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.vent-field",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.25,
+            "h": 0
+          },
+          {
+            "x": -0.6,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.vent-field",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.25,
+            "h": 0
+          },
+          {
+            "x": 0.6,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.vent-field",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.25,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "approach.gypsum-walk",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": -0.6,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 4.55,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "approach.vent-field",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": -0.6,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.25,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": -0.6,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0.6,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": -0.6,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "approach.gypsum-walk",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0.6,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 4.55,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "approach.vent-field",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0.6,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.25,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0.6,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": -0.6,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0.6,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "approach.gypsum-walk",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 4.55,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "approach.vent-field",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.25,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": -0.6,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.crust.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 2.4,
+            "h": 0
+          },
+          {
+            "x": 0.6,
+            "y": 2.4,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      }
+    ],
+    "ports": [
+      {
+        "portId": "port.gypsum-walk",
+        "kind": "walk",
+        "position": {
+          "x": 0,
+          "y": 5.1,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.gypsum-walk",
+        "ownSideLaneReady": true,
+        "isolatedPlaneBodyReady": false,
+        "sourceEntryBound": false,
+        "sourceExitIds": [
+          "TheCrust:exit:0"
+        ]
+      },
+      {
+        "portId": "port.vent-field",
+        "kind": "walk",
+        "position": {
+          "x": 0,
+          "y": -0.3,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.vent-field",
+        "ownSideLaneReady": true,
+        "isolatedPlaneBodyReady": false,
+        "sourceEntryBound": false,
+        "sourceExitIds": [
+          "TheCrust:exit:1"
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "work": {
+      "pathChecks": 68,
+      "pathCheckLimit": 8192
+    },
+    "guarantees": {
+      "localQueryPathsOnly": true,
+      "campaignPlacementProved": false,
+      "sourceEntryBound": false,
+      "nativeProviderProved": false,
+      "renderedGeometryProved": false
+    },
+    "evidenceId": "room-local-paths:abdcc339aa5d02d72f7e9c418a0b30bbcaa1eee42db227e6e1bfa87fd9aaf9cb"
+  },
+  "negativeCases": [
+    {
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT"
+    },
+    {
+      "case": "false-support-height",
+      "code": "SUPPORT_HEIGHT"
+    },
+    {
+      "case": "flat-blocker",
+      "code": "INVALID_BOUNDS"
+    },
+    {
+      "case": "invented-extra-port",
+      "code": "PORT_REFERENCE"
+    },
+    {
+      "case": "populated-reservation",
+      "code": "RESERVED_ZONE_CONTENTS"
+    },
+    {
+      "case": "ridge-not-standing",
+      "code": "ANCHOR_SUPPORT"
+    },
+    {
+      "case": "physical-top-is-not-query-air",
+      "code": "BODY_SUPPORT_OR_CLEARANCE"
+    },
+    {
+      "case": "cap-below-full-lane-height",
+      "code": "PORT_LANE_SUPPORT_OR_CLEARANCE"
+    },
+    {
+      "case": "real-above-body-overhang",
+      "code": "PORT_LANE_SUPPORT_OR_CLEARANCE"
+    }
+  ],
+  "measuredIndependentLocations": 1,
+  "proposalOnlyIndependentLocations": 1,
+  "twoLocationReuseProved": false,
+  "wholeFormReuseProved": false,
+  "nativeProviderProved": false,
+  "campaignBindingProved": false
+}

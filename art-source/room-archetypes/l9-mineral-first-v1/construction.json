@@ -1,0 +1,89 @@
+{
+  "assignmentCommit": "e8a6db5363192dfb0a8524fb8a6af6209bdcb796",
+  "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+  "priorArtistProducer": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+  "priorAcceptance": {
+    "commit": "e8a6db5363192dfb0a8524fb8a6af6209bdcb796",
+    "receiptSha256": "2c3e6b0b15c77ca2851d37ad68dbd970d6160f46f1d1f90304df9ef6cb3bb6b0"
+  },
+  "chosenIndependentIds": [
+    "TheCrust",
+    "TheYellowHall"
+  ],
+  "activeProfileIds": [
+    "crust-cold-shelf-v1"
+  ],
+  "profiles": [
+    {
+      "profileId": "crust-cold-shelf-v1",
+      "archetypeId": "mineral.cold-hard-shelf",
+      "contentId": "TheCrust",
+      "levelId": "L9",
+      "localFloorId": "floor.crust.local",
+      "floorH": 0.0,
+      "interiorWidthM": 4.8,
+      "interiorLengthM": 4.8,
+      "floorThicknessM": 0.24,
+      "collarDepthM": 0.3,
+      "collarWidthM": 2.4,
+      "laneWidthM": 1.0,
+      "laneHeightM": 2.4,
+      "queryAirTopM": 3.0,
+      "ridgeHeightM": 0.65,
+      "ridgeCentreX": 1.7,
+      "ridgeCentresY": [
+        1.8,
+        3.0
+      ],
+      "standingCentre": {
+        "x": 0.0,
+        "y": 2.4,
+        "h": 0.0
+      },
+      "sourceExitIds": [
+        "TheCrust:exit:0",
+        "TheCrust:exit:1"
+      ]
+    }
+  ],
+  "curves": {
+    "sourceSegments": 72,
+    "productionSegments": 24,
+    "fixedLongitudinalRidgeBays": 4
+  },
+  "body": {
+    "bodyProfileId": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25
+  },
+  "proposalOnly": {
+    "contentId": "TheYellowHall",
+    "status": "source-art-proposal-only",
+    "profileId": null,
+    "newProposedInteriorM": {
+      "width": 4.8,
+      "length": 7.2
+    },
+    "sourceExitTargets": [
+      "TheCastleGate",
+      "TheSulphurHoard",
+      "TheCourt"
+    ],
+    "plannedSharedModules": [
+      "mineral.basal-slab-4800",
+      "mineral.threshold-strip-2400"
+    ],
+    "sourceSpecificWork": "A later continuous grown floor/wall/vault transition, fused columns and three distinct approach regions require unique source-fit authoring. Module segmentation must not imply visible construction joints. Crust rim/ridge reuse and whole-form reuse are not proposed as proved; no second native geometry exists."
+  },
+  "limits": [
+    "All local metres, opposing edge approaches and ridge proportions are NEW authored interpretation, not recovered picture dimensions.",
+    "Only TheCrust is measured; TheYellowHall is an independent proposal-only source. Within-shelf instancing is not two-location or whole-form reuse.",
+    "Hard cold finite shelf differs from ThinCrust, CanaryCrust and vent/heat hazards. Nine major vents, separate lesser Fumarole, aliases and fire-gate/terminal constraints remain source data.",
+    "Query bounds include EMPTY AIR to h3 for public body-envelope queries. Actual native mesh bounds stop at the low ridge. The envelope supplies no ceiling, floor, wall, cliff, destination or environmental physics.",
+    "Only proved core/collar rectangles supply standing support. Irregular fringe and ridge are nonroute: no climb, ledge or exterior crossing is supplied.",
+    "Local h0 is not a narrative-layer elevation, shared assembly floor or SDK datum. Both external source counterparts remain unbuilt/unbound.",
+    "Original conditional REST_TIME then hp=maxhp is automatic unexecuted source data, never an optional rest/action substitution.",
+    "Dust/drift, fine mineral growth, furniture/chandeliers, cast/items, source chemistry, heat/air/light dynamics and source effects remain deferred empty reservations.",
+    "No C6/schema/runtime/native/provider, campaign/source-entry, renderer/Pages or performance adoption."
+  ]
+}
