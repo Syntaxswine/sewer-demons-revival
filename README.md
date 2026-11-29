@@ -53,7 +53,9 @@ The first [measured empty vault](docs/reviews/2026-11-28-a5-first-shell.md),
 [pure room-library assembler](docs/reviews/2026-11-28-c6-pure-library.md) are
 accepted at separate boundaries. The assembler's current route proof uses
 labelled rectangles. The [real vault's local query paths](docs/reviews/2026-11-28-c6-reviewed-vault.md)
-are also checked; installed movement and protected campaign placement follow.
+and [early installed SDK movement](docs/reviews/2026-11-28-c6-native-early.md)
+are checked. Full declared-lane/contact conformance and protected campaign
+placement remain later gates.
 The [development assembly reports](docs/reviews/2026-11-28-u4-room-review.md)
 show source accounting, unbound cases and seed comparisons independently of the
 player overmap.

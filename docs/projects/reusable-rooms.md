@@ -119,6 +119,16 @@ artifacts, source relations, existing profiles, phone preview and engine pins.
 Return a fixed small public interface/evidence checkpoint before broadening to
 service input v2, production campaign placements, browser or story behavior.
 
+The [early installed vault checkpoint](../reviews/2026-11-28-c6-native-early.md)
+is accepted at Coder `832b9c44200840152773e59d6a9a0251782f5002`.
+It compiles the exact first-vault query and proves the ordinary standing body's
+local paths, four real wall slides and unsupported-collar refusal through the
+installed public SDK. This is a stateless query candidate, with no source entry
+or campaign placement authority. Keep that checkpoint fixed. Coder's bounded
+follow-up completes the declared 1 m by 2.4 m lane evidence, broader wall/ceiling
+and budget refusals, and any explicitly test-only common-floor self-mate fixture.
+It does not adopt the service-cell selection or the new L3 measured bundle.
+
 U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
 coverage, source identity, co-location and deterministic ordering headlessly.
 Its later offline report should let the user inspect a form, its reference art,
