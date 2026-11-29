@@ -450,10 +450,13 @@ accepted at their separate boundaries. The current
 has [complete pure local evidence and restore validation](../reviews/2026-11-29-c611-fourteen-catalogue.md),
 preserving its original [low Gallery interface/example](../reviews/2026-11-29-c611-catalogue-interface.md).
 The [first installed low-Gallery pilot](../reviews/2026-11-29-c612-gallery-native-first.md)
-is now accepted: actual movement, both low lanes and complete actor restore.
-The next Coder project is a separate
-[Gallery-only native matrix](../contracts/gallery-native-matrix-v1.md);
-thirteen other catalogue forms remain pending at that new native boundary.
+now has a [complete Gallery-only matrix](../reviews/2026-11-29-c613-gallery-native-matrix.md):
+four proper turns, actual body/low-lane movement and complete checkpoint restore.
+Thirteen other forms remain pending at its unchanged native entry. The next
+Coder project is a separate
+[general-form frontage pilot](../contracts/catalogue-forms-native-first-v1.md),
+first checking LostAndFound's shared-front source associations and finite
+customer pad under its actual 2.4 m lane. The Gallery profile/artifacts stay fixed.
 Artist's [complete mineral pair](../reviews/2026-11-29-a5-l9-mineral-pair.md)
 retains the low shelf and adds independent YellowHall with fixed basal/threshold
 component reuse, distinct local floors and three original source associations.

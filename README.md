@@ -127,11 +127,12 @@ heights and complete bounded restore. Six wider Drain paths remain explicitly
 unbound. Earlier runtime selections and the newer mineral authoring selection
 retain their separate identities; source effects and special items stay deferred.
 Its [first installed Gallery provider](docs/reviews/2026-11-29-c612-gallery-native-first.md)
-now walks the actual low shell, checks both 1.90 m lanes and restores a complete
-mid-walk actor through the public SDK. Thirteen other forms remain pending at
-this new native entry. A separate
-[Gallery-only matrix](docs/contracts/gallery-native-matrix-v1.md) follows;
-campaign and source-entry authority remain unproved.
+now has a [complete Gallery-only matrix](docs/reviews/2026-11-29-c613-gallery-native-matrix.md):
+four proper turns, actual low-lane/contact movement and complete checkpoint
+restores through the public SDK. Thirteen other forms remain pending at that
+entry. The next [general-form frontage pilot](docs/contracts/catalogue-forms-native-first-v1.md)
+keeps its profile/artifacts fixed while checking an independent customer-pad
+form. Campaign and source-entry authority remain separate.
 The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
 joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed
