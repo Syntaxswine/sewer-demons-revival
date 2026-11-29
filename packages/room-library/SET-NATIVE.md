@@ -69,6 +69,16 @@ standing ports or invented locks. Drain's Lime/Cistern identities are distinct;
 its unknown Crawl inlet has no invented native endpoint. Empty reservations
 remain empty. Narrative layers never become SDK floor indices.
 
+Sump incoming toll/wading actions retain the original `TheSluiceFork:effect:1`
+and `TheSluiceFork:effect:3` records, including their conditions, trigger and
+source lines. Referenced action arguments resolve only within the same source
+passage/path, preceding-exit line window and conditional branch. Missing or
+ambiguous matches refuse rather than guessing; this is the bounded fixed-v3
+association policy, not a general Twine interpreter. Source actions remain
+unexecuted. Corrected Sump definitions have new context/binding identities; an
+uncorrected C6.7 Sump definition refuses complete reconstruction. The separate
+old Sump-only entry and all its retained artifacts are unchanged.
+
 ## Validation and bounded restore
 
 The unchanged compiler validates the full transformed finite geometry, anchors,
@@ -139,7 +149,7 @@ its scope as positive compatibility and excludes the historical pending cases.
 either flag the old native proof path remains the default. Neither current
 mode claims to replay the unchanged first historical report.
 
-Complete checkpoint validation: source checks and519/519 regular tests, no skips.
+Complete checkpoint validation: source checks and522/522 regular tests, no skips.
 The installed matrix retains24 proper-turn definitions,288 anchor views
 (248 walking/40 stationary),1,420 human inputs and1,356 real solver segments,
 40 declared full-height lanes/360 lane inputs,24 bent slides and76 contact

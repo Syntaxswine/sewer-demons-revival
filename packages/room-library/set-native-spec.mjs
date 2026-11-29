@@ -2,6 +2,24 @@
 import {checkedNativeSetInput,getRoomNativeSetIdentity,nativeSourceBindings,ROOM_SET_NATIVE_PROFILE,ROOM_SET_NATIVE_MOVEMENT,ROOM_SET_NATIVE_FORM_IDS,ROOM_SET_NATIVE_AVAILABILITY,roomSetEngineIdentity} from './set-identity.mjs';
 import {transformPoint,transformBox,rotatePoint,validateRoomGeometry,validateArchetypeGeometry} from './geometry.mjs';
 import {data,fields,need,point,hashData,freeze,ROOM_BODY_PROFILE} from './data.mjs';
+// Internal fixed-source association. precedingActionEffects contains arguments,
+// not effect IDs. External actions must resolve uniquely in their own passage,
+// conditional branch and preceding-exit source window; never search globally.
+export function nativePrecedingEffectIds(ledger,incident,ownPassageIds){
+  const ids=new Set();
+  for(const exit of incident){
+    if(ownPassageIds.includes(exit.passageId)||!exit.precedingActionEffects.length)continue;
+    const passage=ledger.sourcePassages.find(p=>p.passageId===exit.passageId),exits=ledger.sourceExits.filter(e=>e.passageId===exit.passageId),index=exits.findIndex(e=>e.exitId===exit.exitId);
+    need(passage&&index>=0&&passage.source.path===exit.source.path,'ROOM_SET_NATIVE_ACTION_CONTEXT','/sourceContext/'+exit.exitId);
+    const after=index?exits[index-1].source.line:passage.source.line;
+    for(const raw of exit.precedingActionEffects){
+      const matches=ledger.sourceEffects.filter(e=>e.passageId===exit.passageId&&e.trigger==='action'&&e.line>after&&e.line<=exit.source.line&&e.source===raw&&hashData(e.conditions)===hashData(exit.conditions));
+      need(matches.length===1&&!ids.has(matches[0]?.effectId),'ROOM_SET_NATIVE_ACTION_CONTEXT','/sourceContext/'+exit.exitId,'Expected one unambiguous original preceding action record.');
+      ids.add(matches[0].effectId);
+    }
+  }
+  return ids;
+}
 export function roomSetNativeSpec(options){
   const o=data(options);fields(o,['archetypeId'],'/options',['input','quarterTurn','translation']);
   need(ROOM_SET_NATIVE_FORM_IDS.includes(o.archetypeId),'ROOM_SET_NATIVE_FORM_ID','/archetypeId');
@@ -14,7 +32,7 @@ export function roomSetNativeSpec(options){
   const file=input.library.geometryFiles.find(f=>f.path===form.geometryRef.path),geometry=file.geometry;
   const sourceBindings=nativeSourceBindings(input.library,form.archetypeId);
   const contentIds=sourceBindings.map(b=>b.contentId),passageIds=[...new Set(sourceBindings.flatMap(b=>b.passageIds))];
-  const incident=input.library.sourceLedger.sourceExits.filter(e=>contentIds.includes(e.fromContentId)||contentIds.includes(e.toContentId)),incidentIds=new Set(incident.map(e=>e.exitId)),precedingEffects=new Set(incident.flatMap(e=>e.precedingActionEffects));
+  const incident=input.library.sourceLedger.sourceExits.filter(e=>contentIds.includes(e.fromContentId)||contentIds.includes(e.toContentId)),incidentIds=new Set(incident.map(e=>e.exitId)),precedingEffects=nativePrecedingEffectIds(input.library.sourceLedger,incident,passageIds);
   const sourceContext={contentBindings:sourceBindings,sourceExits:incident,
     sourceEffects:input.library.sourceLedger.sourceEffects.filter(e=>passageIds.includes(e.passageId)||precedingEffects.has(e.effectId)),dynamicExits:input.library.sourceLedger.dynamicExits.filter(e=>passageIds.includes(e.passageId)),
     relations:input.library.design.relations.filter(r=>r.contentIds.some(id=>contentIds.includes(id))||r.passageIds.some(id=>passageIds.includes(id))),unresolved:input.library.design.unresolved.filter(u=>u.contentIds.some(id=>contentIds.includes(id))||u.sourceExitIds.some(id=>incidentIds.has(id)))};
