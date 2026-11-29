@@ -32,6 +32,11 @@ It refuses changes including a pre-normalized design. Some original manifests
 omit schemaVersion, and the original vault query reference has an extra meaning
 field; these exact pinned bytes are retained without normalization. Visual
 reference validation checks their actual query/art identities separately.
+String inputs and native Uint8Array views (including Buffer and offset views)
+are supported. Native brand/span checks charge the actual bytes before copying
+or hashing. The bounded owned copy uses native typed-array set; view metadata,
+constructor and iterator shadows are ignored, and proxy/prototype imitations
+refuse. No caller object is modified. Copy-time native refusal is coded.
 
 `createMeasuredRoomCatalogueLocal(archetypeId, {pathCheckLimit?})` returns the full
 source form/query bytes/geometry, scoped root and co-located view bindings plus

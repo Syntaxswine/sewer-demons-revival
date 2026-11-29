@@ -67,7 +67,9 @@ export interface MeasuredRoomCatalogueDescriptor {
 export type MeasuredRoomCatalogueArtifact=MeasuredRoomCatalogueInput|MeasuredRoomCatalogueLocal|MeasuredRoomCatalogueDescriptor;
 export const MEASURED_ROOM_CATALOGUE_POLICY:CataloguePolicy;
 export const measuredRoomCatalogueContext:CatalogueContext;
-/** Requires exactly the selected original raw UTF8 byte files; a pre-normalized design refuses. */
+/** Exactly the selected raw UTF8 files. Native Uint8Array spans (including Buffer)
+ * use intrinsic length/copy, ignoring metadata/constructor/iterator shadows.
+ * Proxy/prototype imitations and a pre-normalized design refuse. */
 export function createMeasuredRoomCatalogueInput(files:Readonly<Record<string,string|Uint8Array>>):MeasuredRoomCatalogueInput;
 export function getMeasuredRoomCatalogueInput():MeasuredRoomCatalogueInput;
 export function validateMeasuredRoomCatalogueInput(input:unknown,expectedContext?:CatalogueContext):MeasuredRoomCatalogueInput;
