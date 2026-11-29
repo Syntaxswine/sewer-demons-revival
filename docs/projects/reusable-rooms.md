@@ -401,6 +401,27 @@ a deliberate fixed-byte visual-resource ledger and portable relative links;
 packet manifest metadata alone does not import visual files. No new source
 adapter, SDK, renderer, root wiring, schema or publication is assigned.
 
+The [U4.4 pure comparison model](../reviews/2026-11-29-u44-six-form-model.md)
+is accepted at UI `d376a0ec3f9172f4f0315ec0b4e76b8cf926722f`. Architect exposes
+its separate public `room-review/room-set` entry; all previous UI entries and
+fourteen earlier page files remain fixed. It validates the full fixed C6 packet
+before projecting six forms, ordered source/query witnesses and unbound cases.
+
+UI's next bounded project starts from the published Architect acceptance commit
+containing this entry, in a fresh report worktree with the same four UI roots.
+Build one compact offline six-form report through the public model; keep the
+original 836 producer/packet provenance and false campaign/native/render flags.
+Use local metre axes, separate finite supports and an explicitly labelled body-
+height blocker slice if drawing plans. Keep full declared headroom, outer planes
+and inward pads distinct; show all ordered paths and independent proper-turn
+comparisons without claiming seed variation or a connected campaign. Preserve
+the fourteen older resources. Any selected visual bytes need fixed source/hash
+records and a portable UI-owned resource closure; model metadata is not a visual
+import. Test data escaping, coordinates/order, unchanged prior on invalid input
+and every local resource headlessly. Do not add another intake/normalization
+adapter, body query, SDK/browser dependency, player UI, renderer or publication.
+Return one fixed report packet before further form/input adoption.
+
 Each builder returns an early fixed checkpoint before broadening scope: exact
 commit/branch, owned files, concrete public artifacts/types, commands and test
 counts, limitations and helper cleanup. Architect returns reproducible defects
