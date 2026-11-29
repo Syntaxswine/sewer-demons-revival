@@ -208,6 +208,13 @@ local paths/proper transforms and an offline pure game package with no SDK.
 Return that fixed packet before widening native compilation or campaign/bundle
 placement. Existing native/proof tools and public phone preview stay fixed.
 
+The [early C6.5 interface](../reviews/2026-11-28-c65-early-set.md) is accepted
+at Coder `f87fb92be4a7a030a7c7e98ce282ec1ffbd4141c`. Its public selection
+pins all fourteen original references; `getReviewedRoomSetExample()` supplies
+one exact Counterweight form and query with completeSetValidated false.
+Coder continues the complete six-form packet. No missing source body is
+silently replaced by a box, copied example or metadata-only clearance claim.
+
 U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
 coverage, source identity, co-location and deterministic ordering headlessly.
 Its later offline report should let the user inspect a form, its reference art,
@@ -255,6 +262,17 @@ panels, standing-height blocker selection, declared headroom and ordered query
 witnesses are explicit. Browser layout and native/source authority remain
 separate. The next comparative report waits for C6's fixed six-form input rather
 than duplicating its selection/normalization adapter in UI.
+
+UI may start the next early comparison model from exact fixed Coder `f87fb92b`
+in a fresh worktree, using the same four UI roots. Consume only the provided
+selection and actual example through their public types/API. Present six
+referenced identities with one supplied example and five explicitly pending
+bodies; preserve complete-set false and all unproved authority flags. Do not
+infer missing dimensions, floor/level mappings, source bindings or lane results.
+Test immutable/quiet projection, identity/refusal/prior preservation and honest
+availability headlessly. Return a small fixed model/types/tests checkpoint before
+a full report. The later complete C6 input is a separate adoption; no new source
+intake/normalization adapter, SDK, renderer, root wiring or publication is assigned.
 
 Each builder returns an early fixed checkpoint before broadening scope: exact
 commit/branch, owned files, concrete public artifacts/types, commands and test
