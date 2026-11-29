@@ -1,0 +1,2734 @@
+{
+  "result": "pass",
+  "scope": "Detached precommit TEST-ONLY public individual proof",
+  "producerCommit": null,
+  "rawDesign": {
+    "path": "assets/room-archetypes/catalogue-v15.json",
+    "sha256": "37a39cce2f2ceb7c528cc0dbed12d33a9b84885fd688a4c4520a91a8568de68a",
+    "designDigest": "bb31f9d359ff95a9eaa629a94a233763bdd08d720e2ec3ed902567c4a7a4ed75",
+    "authoringCommit": null
+  },
+  "normalization": {
+    "path": "/evidence",
+    "from": {
+      "kind": "authored-candidate",
+      "label": "One empty withdrawn-flap FortuneTeller enclosure;18 templates/19 source-root bindings; no closed-flap/source/native authority",
+      "authoringCommit": null
+    },
+    "to": {
+      "kind": "test-only",
+      "label": "Detached precommit FortuneTeller schema/query check, not accepted authoring",
+      "authoringCommit": null
+    },
+    "policy": "Explicit test-only precommit boundary; never a guessed producer."
+  },
+  "normalizedDesignDigest": "41aa9461b60d4241b828f782abd947beec25993c755ccc017774f7e655d71626",
+  "libraryId": "room-library:458d906e77269a91d9e7801e0f97e2c4857553bdb6a7f9857026fba8e27c6032",
+  "serializedCompleteLibrarySha256": "5b8617bde608dbdb4cf53edbffb5090ac6fb1cb6ce6d0794c20d306c80a68432",
+  "completeLibraryJsonRestore": true,
+  "rawNullAuthoringGateRefused": "AUTHORING_COMMIT_REQUIRED",
+  "bodyProfile": {
+    "bodyProfileId": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25,
+    "speedMps": 2.4,
+    "footprintM": {
+      "x": 0.5,
+      "y": 0.5
+    }
+  },
+  "templates": 18,
+  "distinctSourceRoots": 19,
+  "canonicalArtEntries": 187,
+  "originalDispositions": 245,
+  "protectedRelations": 42,
+  "sourceLedgerDigest": "5214b6a2b032bd28c969e0eb8188a4b76b0a007292b13139a918fba93f11386e",
+  "allGeometryFiles": [
+    {
+      "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+      "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2",
+      "bytes": 86338
+    },
+    {
+      "path": "assets/room-archetypes/cold-grey-store-v1/geometry.json",
+      "sha256": "7775fa4357011e9a6ebbc6c171659b06d0ee0bdebd73b99b91b0cbfa4f7975ed",
+      "bytes": 375584
+    },
+    {
+      "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+      "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f",
+      "bytes": 317018
+    },
+    {
+      "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+      "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+      "bytes": 63850
+    },
+    {
+      "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+      "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65",
+      "bytes": 104914
+    },
+    {
+      "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+      "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c",
+      "bytes": 62241
+    },
+    {
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+      "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215",
+      "bytes": 76117
+    },
+    {
+      "path": "assets/room-archetypes/fortune-teller-v1/geometry.json",
+      "sha256": "06872a880021988042736407224353291a3bdb308f4e345c3a87620edb6d48de",
+      "bytes": 361977
+    },
+    {
+      "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+      "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829",
+      "bytes": 52566
+    },
+    {
+      "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+      "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955",
+      "bytes": 30923
+    },
+    {
+      "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
+      "sha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946",
+      "bytes": 61941
+    },
+    {
+      "path": "assets/room-archetypes/lost-found-frontage-v1/geometry.json",
+      "sha256": "ccf736b6dc3394a96156d3895c283109d2127a56872750d05075b8abe1191362",
+      "bytes": 153886
+    },
+    {
+      "path": "assets/room-archetypes/pump-room-v1/geometry.json",
+      "sha256": "c7a253faaee5cea834db99fa3ee9017ed82379dc7227cfbb9a17d88e448479bc",
+      "bytes": 343303
+    },
+    {
+      "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+      "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea",
+      "bytes": 107496
+    },
+    {
+      "path": "assets/room-archetypes/stillborn-cold-cell-v1/geometry.json",
+      "sha256": "a3bcf645e9ea78027c9d74703c853bbd84205f3a978a358876dabaaae96eae70",
+      "bytes": 160750
+    },
+    {
+      "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+      "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
+      "bytes": 74912
+    },
+    {
+      "path": "assets/room-archetypes/surgery-bone-cell-v1/geometry.json",
+      "sha256": "7b24921b11e7a6b544269ce8dba1310a925f8f9c46c85b6db41fdbf8c653f9cb",
+      "bytes": 155056
+    },
+    {
+      "path": "assets/room-archetypes/yellowhall-grown-vault-v1/geometry.json",
+      "sha256": "3b08f49bb5845b0b4b8742cbfcb2237de005bcc40eea5d3dae8b7e8d1c8eca6f",
+      "bytes": 296325
+    }
+  ],
+  "newCanonicalQueryBytes": 361977,
+  "sourceBinding": {
+    "contentId": "TheFortuneTeller",
+    "passageIds": [
+      "TheFortuneTeller"
+    ],
+    "physicalLocationId": "TheFortuneTeller",
+    "archetypeId": "carnival.enclosed-fortune-velvet",
+    "status": "archetype",
+    "reason": "Measured empty enclosing cloth configuration in withdrawn-flap construction state; closure/conditions/exteriors remain unbound.",
+    "storyAnchorId": "story.teller-approach",
+    "portBindings": [
+      {
+        "sourceExitId": "TheFortuneTeller:exit:0",
+        "portId": "port.public-flap"
+      },
+      {
+        "sourceExitId": "TheFortuneTeller:exit:1",
+        "portId": "port.public-flap"
+      }
+    ]
+  },
+  "local": {
+    "schemaVersion": 1,
+    "profile": "room-local-path-evidence-v1",
+    "scope": "conservative-query-only",
+    "frame": "archetype-local-x-y-horizontal-h-up-metres",
+    "libraryId": "room-library:458d906e77269a91d9e7801e0f97e2c4857553bdb6a7f9857026fba8e27c6032",
+    "archetypeId": "carnival.enclosed-fortune-velvet",
+    "geometryRef": {
+      "path": "assets/room-archetypes/fortune-teller-v1/geometry.json",
+      "sha256": "06872a880021988042736407224353291a3bdb308f4e345c3a87620edb6d48de"
+    },
+    "bodyProfileId": "human-standing-175-v1",
+    "anchors": [
+      {
+        "anchorId": "approach.public-flap",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": 0.6,
+          "h": 0
+        },
+        "supportId": "support.inward-pad",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "story.teller-approach",
+        "role": "story",
+        "position": {
+          "x": 0,
+          "y": 1.5,
+          "h": 0
+        },
+        "supportId": "support.floor",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "standing.left",
+        "role": "standing",
+        "position": {
+          "x": -0.65,
+          "y": 1.5,
+          "h": 0
+        },
+        "supportId": "support.floor",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "standing.right",
+        "role": "standing",
+        "position": {
+          "x": 0.65,
+          "y": 1.5,
+          "h": 0
+        },
+        "supportId": "support.floor",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "standing.rear",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": 2.65,
+          "h": 0
+        },
+        "supportId": "support.floor",
+        "bodyReady": true
+      }
+    ],
+    "paths": [
+      {
+        "fromAnchorId": "approach.public-flap",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.6,
+            "h": 0
+          },
+          {
+            "x": -0.65,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.public-flap",
+        "toAnchorId": "standing.rear",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.6,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 2.65,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.public-flap",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.6,
+            "h": 0
+          },
+          {
+            "x": 0.65,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.public-flap",
+        "toAnchorId": "story.teller-approach",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.6,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "approach.public-flap",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": -0.65,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.6,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "standing.rear",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": -0.65,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 2.65,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": -0.65,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0.65,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "story.teller-approach",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": -0.65,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.rear",
+        "toAnchorId": "approach.public-flap",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 2.65,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.6,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.rear",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 2.65,
+            "h": 0
+          },
+          {
+            "x": -0.65,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.rear",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 2.65,
+            "h": 0
+          },
+          {
+            "x": 0.65,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.rear",
+        "toAnchorId": "story.teller-approach",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 2.65,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "approach.public-flap",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0.65,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.6,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0.65,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": -0.65,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "standing.rear",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0.65,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 2.65,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "story.teller-approach",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0.65,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.teller-approach",
+        "toAnchorId": "approach.public-flap",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.6,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.teller-approach",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": -0.65,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.teller-approach",
+        "toAnchorId": "standing.rear",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 2.65,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.teller-approach",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.fortune.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 1.5,
+            "h": 0
+          },
+          {
+            "x": 0.65,
+            "y": 1.5,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      }
+    ],
+    "ports": [
+      {
+        "portId": "port.public-flap",
+        "kind": "walk",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.4,
+        "supportId": "support.inward-pad",
+        "approachAnchorId": "approach.public-flap",
+        "ownSideLaneReady": true,
+        "isolatedPlaneBodyReady": false,
+        "sourceEntryBound": false,
+        "sourceExitIds": [
+          "TheFortuneTeller:exit:0",
+          "TheFortuneTeller:exit:1"
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "work": {
+      "pathChecks": 68,
+      "pathCheckLimit": 8192
+    },
+    "guarantees": {
+      "localQueryPathsOnly": true,
+      "campaignPlacementProved": false,
+      "sourceEntryBound": false,
+      "nativeProviderProved": false,
+      "renderedGeometryProved": false
+    },
+    "evidenceId": "room-local-paths:251c4cbd346b8b6807cfe2861e2bbbeab189eda3e11e9ead9b245296d4d6a880"
+  },
+  "placements": [
+    {
+      "quarterTurn": 0,
+      "translationM": {
+        "x": 12,
+        "y": 10,
+        "h": 2
+      },
+      "scale": 1,
+      "mirror": false,
+      "determinant": 1,
+      "localFloorId": "floor.fortune.local",
+      "assemblyFloorId": null,
+      "nativeFloorId": null,
+      "derivedQueryDigest": "1864b31391c7f78dd2e564be6f283ed68a06bcadd9716092f0b224e3827d90dd",
+      "fullLibraryRestored": true,
+      "scope": "Detached individual authoring/query comparison only; no assembly/world mapping.",
+      "local": {
+        "schemaVersion": 1,
+        "profile": "room-local-path-evidence-v1",
+        "scope": "conservative-query-only",
+        "frame": "archetype-local-x-y-horizontal-h-up-metres",
+        "libraryId": "room-library:a66ae80fed866983dc44789fc73c01417a146c175af0097c4c825fdcd446ece8",
+        "archetypeId": "carnival.enclosed-fortune-velvet",
+        "geometryRef": {
+          "path": "assets/room-archetypes/fortune-teller-v1/geometry.json",
+          "sha256": "1864b31391c7f78dd2e564be6f283ed68a06bcadd9716092f0b224e3827d90dd"
+        },
+        "bodyProfileId": "human-standing-175-v1",
+        "anchors": [
+          {
+            "anchorId": "approach.public-flap",
+            "role": "standing",
+            "position": {
+              "x": 12,
+              "y": 10.6,
+              "h": 2
+            },
+            "supportId": "support.inward-pad",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "story.teller-approach",
+            "role": "story",
+            "position": {
+              "x": 12,
+              "y": 11.5,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.left",
+            "role": "standing",
+            "position": {
+              "x": 11.35,
+              "y": 11.5,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.right",
+            "role": "standing",
+            "position": {
+              "x": 12.65,
+              "y": 11.5,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.rear",
+            "role": "standing",
+            "position": {
+              "x": 12,
+              "y": 12.65,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          }
+        ],
+        "paths": [
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 10.6,
+                "h": 2
+              },
+              {
+                "x": 11.35,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 10.6,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 12.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 10.6,
+                "h": 2
+              },
+              {
+                "x": 12.65,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 10.6,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.35,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 10.6,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.35,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 12.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.35,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12.65,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.35,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 12.65,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 10.6,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 12.65,
+                "h": 2
+              },
+              {
+                "x": 11.35,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 12.65,
+                "h": 2
+              },
+              {
+                "x": 12.65,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 12.65,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.65,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 10.6,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.65,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 11.35,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.65,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 12.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.65,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 10.6,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 11.35,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 12.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 11.5,
+                "h": 2
+              },
+              {
+                "x": 12.65,
+                "y": 11.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          }
+        ],
+        "ports": [
+          {
+            "portId": "port.public-flap",
+            "kind": "walk",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "h": 2
+            },
+            "normal": {
+              "x": 0,
+              "y": -1
+            },
+            "clearWidthM": 1,
+            "clearHeightM": 2.4,
+            "supportId": "support.inward-pad",
+            "approachAnchorId": "approach.public-flap",
+            "ownSideLaneReady": true,
+            "isolatedPlaneBodyReady": false,
+            "sourceEntryBound": false,
+            "sourceExitIds": [
+              "TheFortuneTeller:exit:0",
+              "TheFortuneTeller:exit:1"
+            ]
+          }
+        ],
+        "diagnostics": [],
+        "work": {
+          "pathChecks": 68,
+          "pathCheckLimit": 8192
+        },
+        "guarantees": {
+          "localQueryPathsOnly": true,
+          "campaignPlacementProved": false,
+          "sourceEntryBound": false,
+          "nativeProviderProved": false,
+          "renderedGeometryProved": false
+        },
+        "evidenceId": "room-local-paths:ba0e3da27bf31543117d82ac32b714c94addb62ff9693a82d7ac787d5ffb77b3"
+      }
+    },
+    {
+      "quarterTurn": 1,
+      "translationM": {
+        "x": 12,
+        "y": 10,
+        "h": 2
+      },
+      "scale": 1,
+      "mirror": false,
+      "determinant": 1,
+      "localFloorId": "floor.fortune.local",
+      "assemblyFloorId": null,
+      "nativeFloorId": null,
+      "derivedQueryDigest": "e787631e8b8aa1c196cec505175ab6516da09d9589660d2cd9c5edc51a0d89a6",
+      "fullLibraryRestored": true,
+      "scope": "Detached individual authoring/query comparison only; no assembly/world mapping.",
+      "local": {
+        "schemaVersion": 1,
+        "profile": "room-local-path-evidence-v1",
+        "scope": "conservative-query-only",
+        "frame": "archetype-local-x-y-horizontal-h-up-metres",
+        "libraryId": "room-library:ff8ebc2efd3c4250735bb8d05a320a99b35b000f16186ed3209ff285c316165f",
+        "archetypeId": "carnival.enclosed-fortune-velvet",
+        "geometryRef": {
+          "path": "assets/room-archetypes/fortune-teller-v1/geometry.json",
+          "sha256": "e787631e8b8aa1c196cec505175ab6516da09d9589660d2cd9c5edc51a0d89a6"
+        },
+        "bodyProfileId": "human-standing-175-v1",
+        "anchors": [
+          {
+            "anchorId": "approach.public-flap",
+            "role": "standing",
+            "position": {
+              "x": 11.4,
+              "y": 10,
+              "h": 2
+            },
+            "supportId": "support.inward-pad",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "story.teller-approach",
+            "role": "story",
+            "position": {
+              "x": 10.5,
+              "y": 10,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.left",
+            "role": "standing",
+            "position": {
+              "x": 10.5,
+              "y": 9.35,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.right",
+            "role": "standing",
+            "position": {
+              "x": 10.5,
+              "y": 10.65,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.rear",
+            "role": "standing",
+            "position": {
+              "x": 9.35,
+              "y": 10,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          }
+        ],
+        "paths": [
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.4,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 9.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.4,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 9.35,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.4,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 10.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.4,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 9.35,
+                "h": 2
+              },
+              {
+                "x": 11.4,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 9.35,
+                "h": 2
+              },
+              {
+                "x": 9.35,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 9.35,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 10.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 9.35,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 9.35,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 11.4,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 9.35,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 9.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 9.35,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 10.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 9.35,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 10.65,
+                "h": 2
+              },
+              {
+                "x": 11.4,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 10.65,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 9.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 10.65,
+                "h": 2
+              },
+              {
+                "x": 9.35,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 10.65,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 11.4,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 9.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 9.35,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 10.5,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 10.5,
+                "y": 10.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          }
+        ],
+        "ports": [
+          {
+            "portId": "port.public-flap",
+            "kind": "walk",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "h": 2
+            },
+            "normal": {
+              "x": 1,
+              "y": 0
+            },
+            "clearWidthM": 1,
+            "clearHeightM": 2.4,
+            "supportId": "support.inward-pad",
+            "approachAnchorId": "approach.public-flap",
+            "ownSideLaneReady": true,
+            "isolatedPlaneBodyReady": false,
+            "sourceEntryBound": false,
+            "sourceExitIds": [
+              "TheFortuneTeller:exit:0",
+              "TheFortuneTeller:exit:1"
+            ]
+          }
+        ],
+        "diagnostics": [],
+        "work": {
+          "pathChecks": 68,
+          "pathCheckLimit": 8192
+        },
+        "guarantees": {
+          "localQueryPathsOnly": true,
+          "campaignPlacementProved": false,
+          "sourceEntryBound": false,
+          "nativeProviderProved": false,
+          "renderedGeometryProved": false
+        },
+        "evidenceId": "room-local-paths:4f22ad58f12ede680b22c2795c623a03f5aeb1e06d0aac7955a6dc8bb7e3ccd5"
+      }
+    },
+    {
+      "quarterTurn": 2,
+      "translationM": {
+        "x": 12,
+        "y": 10,
+        "h": 2
+      },
+      "scale": 1,
+      "mirror": false,
+      "determinant": 1,
+      "localFloorId": "floor.fortune.local",
+      "assemblyFloorId": null,
+      "nativeFloorId": null,
+      "derivedQueryDigest": "9103554675dbde203e6a52c70797e6dfd43861a350eb98fcb42c773308575d99",
+      "fullLibraryRestored": true,
+      "scope": "Detached individual authoring/query comparison only; no assembly/world mapping.",
+      "local": {
+        "schemaVersion": 1,
+        "profile": "room-local-path-evidence-v1",
+        "scope": "conservative-query-only",
+        "frame": "archetype-local-x-y-horizontal-h-up-metres",
+        "libraryId": "room-library:e55f8e21183bdc64d8ae8c8037d359ffd47a79816e16232310d2334a71f9330a",
+        "archetypeId": "carnival.enclosed-fortune-velvet",
+        "geometryRef": {
+          "path": "assets/room-archetypes/fortune-teller-v1/geometry.json",
+          "sha256": "9103554675dbde203e6a52c70797e6dfd43861a350eb98fcb42c773308575d99"
+        },
+        "bodyProfileId": "human-standing-175-v1",
+        "anchors": [
+          {
+            "anchorId": "approach.public-flap",
+            "role": "standing",
+            "position": {
+              "x": 12,
+              "y": 9.4,
+              "h": 2
+            },
+            "supportId": "support.inward-pad",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "story.teller-approach",
+            "role": "story",
+            "position": {
+              "x": 12,
+              "y": 8.5,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.left",
+            "role": "standing",
+            "position": {
+              "x": 12.65,
+              "y": 8.5,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.right",
+            "role": "standing",
+            "position": {
+              "x": 11.35,
+              "y": 8.5,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.rear",
+            "role": "standing",
+            "position": {
+              "x": 12,
+              "y": 7.35,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          }
+        ],
+        "paths": [
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 9.4,
+                "h": 2
+              },
+              {
+                "x": 12.65,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 9.4,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 7.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 9.4,
+                "h": 2
+              },
+              {
+                "x": 11.35,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 9.4,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.65,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 9.4,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.65,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 7.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.65,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 11.35,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.65,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 7.35,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 9.4,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 7.35,
+                "h": 2
+              },
+              {
+                "x": 12.65,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 7.35,
+                "h": 2
+              },
+              {
+                "x": 11.35,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 7.35,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.35,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 9.4,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.35,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12.65,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.35,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 7.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 11.35,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 9.4,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12.65,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 12,
+                "y": 7.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12,
+                "y": 8.5,
+                "h": 2
+              },
+              {
+                "x": 11.35,
+                "y": 8.5,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          }
+        ],
+        "ports": [
+          {
+            "portId": "port.public-flap",
+            "kind": "walk",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "h": 2
+            },
+            "normal": {
+              "x": 0,
+              "y": 1
+            },
+            "clearWidthM": 1,
+            "clearHeightM": 2.4,
+            "supportId": "support.inward-pad",
+            "approachAnchorId": "approach.public-flap",
+            "ownSideLaneReady": true,
+            "isolatedPlaneBodyReady": false,
+            "sourceEntryBound": false,
+            "sourceExitIds": [
+              "TheFortuneTeller:exit:0",
+              "TheFortuneTeller:exit:1"
+            ]
+          }
+        ],
+        "diagnostics": [],
+        "work": {
+          "pathChecks": 68,
+          "pathCheckLimit": 8192
+        },
+        "guarantees": {
+          "localQueryPathsOnly": true,
+          "campaignPlacementProved": false,
+          "sourceEntryBound": false,
+          "nativeProviderProved": false,
+          "renderedGeometryProved": false
+        },
+        "evidenceId": "room-local-paths:5907ed2565188680734b72261ba3801aa9feca42b47adead79efcd126c9537de"
+      }
+    },
+    {
+      "quarterTurn": 3,
+      "translationM": {
+        "x": 12,
+        "y": 10,
+        "h": 2
+      },
+      "scale": 1,
+      "mirror": false,
+      "determinant": 1,
+      "localFloorId": "floor.fortune.local",
+      "assemblyFloorId": null,
+      "nativeFloorId": null,
+      "derivedQueryDigest": "e03613b0dd19bbf47e3f58328c287542eaa6132244a3172fe6558970fa81d8d7",
+      "fullLibraryRestored": true,
+      "scope": "Detached individual authoring/query comparison only; no assembly/world mapping.",
+      "local": {
+        "schemaVersion": 1,
+        "profile": "room-local-path-evidence-v1",
+        "scope": "conservative-query-only",
+        "frame": "archetype-local-x-y-horizontal-h-up-metres",
+        "libraryId": "room-library:d066966826f403782939fd10dcc6fee27f3edda39a2a62096c88e07bafa81ff0",
+        "archetypeId": "carnival.enclosed-fortune-velvet",
+        "geometryRef": {
+          "path": "assets/room-archetypes/fortune-teller-v1/geometry.json",
+          "sha256": "e03613b0dd19bbf47e3f58328c287542eaa6132244a3172fe6558970fa81d8d7"
+        },
+        "bodyProfileId": "human-standing-175-v1",
+        "anchors": [
+          {
+            "anchorId": "approach.public-flap",
+            "role": "standing",
+            "position": {
+              "x": 12.6,
+              "y": 10,
+              "h": 2
+            },
+            "supportId": "support.inward-pad",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "story.teller-approach",
+            "role": "story",
+            "position": {
+              "x": 13.5,
+              "y": 10,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.left",
+            "role": "standing",
+            "position": {
+              "x": 13.5,
+              "y": 10.65,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.right",
+            "role": "standing",
+            "position": {
+              "x": 13.5,
+              "y": 9.35,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          },
+          {
+            "anchorId": "standing.rear",
+            "role": "standing",
+            "position": {
+              "x": 14.65,
+              "y": 10,
+              "h": 2
+            },
+            "supportId": "support.floor",
+            "bodyReady": true
+          }
+        ],
+        "paths": [
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.6,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 10.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.6,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 14.65,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.6,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 9.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "approach.public-flap",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 12.6,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 10.65,
+                "h": 2
+              },
+              {
+                "x": 12.6,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 10.65,
+                "h": 2
+              },
+              {
+                "x": 14.65,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 10.65,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 9.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.left",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 10.65,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 14.65,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 12.6,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 14.65,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 10.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 14.65,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 9.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.rear",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 14.65,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 9.35,
+                "h": 2
+              },
+              {
+                "x": 12.6,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 9.35,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 10.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 9.35,
+                "h": 2
+              },
+              {
+                "x": 14.65,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "standing.right",
+            "toAnchorId": "story.teller-approach",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 9.35,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "approach.public-flap",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 12.6,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.left",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 10.65,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.rear",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 14.65,
+                "y": 10,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          },
+          {
+            "fromAnchorId": "story.teller-approach",
+            "toAnchorId": "standing.right",
+            "status": "checked",
+            "localFloorId": "floor.fortune.local",
+            "points": [
+              {
+                "x": 13.5,
+                "y": 10,
+                "h": 2
+              },
+              {
+                "x": 13.5,
+                "y": 9.35,
+                "h": 2
+              }
+            ],
+            "diagnosticCodes": []
+          }
+        ],
+        "ports": [
+          {
+            "portId": "port.public-flap",
+            "kind": "walk",
+            "position": {
+              "x": 12,
+              "y": 10,
+              "h": 2
+            },
+            "normal": {
+              "x": -1,
+              "y": 0
+            },
+            "clearWidthM": 1,
+            "clearHeightM": 2.4,
+            "supportId": "support.inward-pad",
+            "approachAnchorId": "approach.public-flap",
+            "ownSideLaneReady": true,
+            "isolatedPlaneBodyReady": false,
+            "sourceEntryBound": false,
+            "sourceExitIds": [
+              "TheFortuneTeller:exit:0",
+              "TheFortuneTeller:exit:1"
+            ]
+          }
+        ],
+        "diagnostics": [],
+        "work": {
+          "pathChecks": 68,
+          "pathCheckLimit": 8192
+        },
+        "guarantees": {
+          "localQueryPathsOnly": true,
+          "campaignPlacementProved": false,
+          "sourceEntryBound": false,
+          "nativeProviderProved": false,
+          "renderedGeometryProved": false
+        },
+        "evidenceId": "room-local-paths:990b2cea252e4db365e8d99af1e8035048fae56bca23c36957eb0aa3643d443e"
+      }
+    }
+  ],
+  "negativeCases": [
+    {
+      "case": "Foreign source exit",
+      "code": "SOURCE_EXIT_PORT_REFERENCE"
+    },
+    {
+      "case": "Source alias collapse",
+      "code": "COLOCATION_SOURCE_IDENTITY"
+    },
+    {
+      "case": "Invented door source exit",
+      "code": "SOURCE_EXIT_PORT_REFERENCE"
+    },
+    {
+      "case": "Populated machine reservation",
+      "code": "RESERVED_ZONE_CONTENTS"
+    },
+    {
+      "case": "Changed query identity",
+      "code": "GEOMETRY_IDENTITY"
+    },
+    {
+      "case": "Above ordinary body /below full2.4 lane",
+      "code": "PORT_SEAM_ENVELOPE"
+    },
+    {
+      "case": "TEST-ONLY closed flap must refuse the canonical open lane",
+      "code": "PORT_LANE_SUPPORT_OR_CLEARANCE"
+    },
+    {
+      "case": "Missing finite support",
+      "code": "MISSING_SUPPORT"
+    }
+  ],
+  "ordinaryBodyClearButFullHeightLaneRefused": true,
+  "constructionState": "empty-withdrawn-movable-flap; closure unbuilt",
+  "guarantees": {
+    "closedFlapPassageProved": false,
+    "acousticAttenuationProved": false,
+    "clothPhysicsProved": false,
+    "effectsExecuted": false,
+    "contentsFitProved": false,
+    "sourceEntryBound": false,
+    "sharedWorldFloorProved": false,
+    "campaignPlacementProved": false,
+    "nativeProviderProved": false,
+    "renderConformanceProved": false,
+    "performanceProved": false
+  }
+}

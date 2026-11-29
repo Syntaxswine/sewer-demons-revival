@@ -1,0 +1,247 @@
+{
+  "previousDesign": {
+    "path": "assets/room-archetypes/catalogue-v14.json",
+    "sha256": "6a1da34f3fdf3502f1d3c7d810d3b72ba075a4b9dded40567f1f79b86d1f5f2a"
+  },
+  "newDesign": {
+    "path": "assets/room-archetypes/catalogue-v15.json",
+    "sha256": "37a39cce2f2ceb7c528cc0dbed12d33a9b84885fd688a4c4520a91a8568de68a"
+  },
+  "changes": [
+    {
+      "path": "/archetypes/17",
+      "before": null,
+      "after": {
+        "archetypeId": "carnival.enclosed-fortune-velvet",
+        "revision": 1,
+        "levelIds": [
+          "L6"
+        ],
+        "referenceContentIds": [
+          "TheFortuneTeller"
+        ],
+        "geometryRef": {
+          "path": "assets/room-archetypes/fortune-teller-v1/geometry.json",
+          "sha256": "06872a880021988042736407224353291a3bdb308f4e345c3a87620edb6d48de"
+        },
+        "allowedQuarterTurns": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "materialRoles": [
+          "structure",
+          "surface"
+        ],
+        "ports": [
+          {
+            "portId": "port.public-flap",
+            "kind": "walk",
+            "position": {
+              "x": 0,
+              "y": -0.0,
+              "h": 0
+            },
+            "normal": {
+              "x": 0,
+              "y": -1
+            },
+            "clearWidthM": 1,
+            "clearHeightM": 2.4,
+            "supportId": "support.inward-pad",
+            "approachAnchorId": "approach.public-flap"
+          }
+        ],
+        "anchors": [
+          {
+            "anchorId": "approach.public-flap",
+            "role": "standing",
+            "position": {
+              "x": 0.0,
+              "y": 0.6,
+              "h": 0.0
+            },
+            "supportId": "support.inward-pad"
+          },
+          {
+            "anchorId": "story.teller-approach",
+            "role": "story",
+            "position": {
+              "x": 0.0,
+              "y": 1.5,
+              "h": 0.0
+            },
+            "supportId": "support.floor"
+          },
+          {
+            "anchorId": "standing.left",
+            "role": "standing",
+            "position": {
+              "x": -0.65,
+              "y": 1.5,
+              "h": 0.0
+            },
+            "supportId": "support.floor"
+          },
+          {
+            "anchorId": "standing.right",
+            "role": "standing",
+            "position": {
+              "x": 0.65,
+              "y": 1.5,
+              "h": 0.0
+            },
+            "supportId": "support.floor"
+          },
+          {
+            "anchorId": "standing.rear",
+            "role": "standing",
+            "position": {
+              "x": 0.0,
+              "y": 2.65,
+              "h": 0.0
+            },
+            "supportId": "support.floor"
+          }
+        ],
+        "reservedZones": [
+          {
+            "zoneId": "empty.movable-flap",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -0.74,
+                "y": 0.01,
+                "h": 0.0
+              },
+              "max": {
+                "x": 0.74,
+                "y": 0.2,
+                "h": 2.5
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.teller",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -0.7,
+                "y": 2.8,
+                "h": 0.0
+              },
+              "max": {
+                "x": 0.7,
+                "y": 3.3,
+                "h": 2.3
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.table-glass-candle",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -0.75,
+                "y": 1.9,
+                "h": 0.0
+              },
+              "max": {
+                "x": 0.75,
+                "y": 2.7,
+                "h": 1.8
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.chair",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -1.2,
+                "y": 0.9,
+                "h": 0.0
+              },
+              "max": {
+                "x": -0.55,
+                "y": 1.6,
+                "h": 1.4
+              }
+            },
+            "contents": []
+          }
+        ],
+        "limits": [
+          "New3.6x3.6m/3.1m-peak authoring; no recovered source scale/doorway count or future contents fit.",
+          "Heavy folded velvet sides/back/front header and roof enclose one empty aperture. Canonical construction state withdraws the unbuilt movable flap.",
+          "Clear geometry never authorizes walking through a closed flap. Source falling-flap/hush requirement remains unimplemented; no acoustics or cloth physics proof.",
+          "Separate PuppetShow/Carousel source exit IDs share one proposed seam; both counterparts/exterior support remain unbuilt and source triggers unbound.",
+          "Source isDim/fortuneClue/clue setting/optional head-pig4 branches are exact data, unexecuted. No rest, stock or clue grant copied from donors.",
+          "Teller/table/glass/chair/candle are empty reserves. Local floor has no realm/assembly/native mapping.",
+          "Fixed timber geometry reused; new cloth/floor/skins are configuration, not whole-shell or performance evidence."
+        ]
+      }
+    },
+    {
+      "path": "/contentBindings/99/archetypeId",
+      "before": null,
+      "after": "carnival.enclosed-fortune-velvet"
+    },
+    {
+      "path": "/contentBindings/99/portBindings/0",
+      "before": null,
+      "after": {
+        "sourceExitId": "TheFortuneTeller:exit:0",
+        "portId": "port.public-flap"
+      }
+    },
+    {
+      "path": "/contentBindings/99/portBindings/1",
+      "before": null,
+      "after": {
+        "sourceExitId": "TheFortuneTeller:exit:1",
+        "portId": "port.public-flap"
+      }
+    },
+    {
+      "path": "/contentBindings/99/reason",
+      "before": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+      "after": "Measured empty enclosing cloth configuration in withdrawn-flap construction state; closure/conditions/exteriors remain unbound."
+    },
+    {
+      "path": "/contentBindings/99/status",
+      "before": "requires-special",
+      "after": "archetype"
+    },
+    {
+      "path": "/contentBindings/99/storyAnchorId",
+      "before": null,
+      "after": "story.teller-approach"
+    },
+    {
+      "path": "/evidence/label",
+      "before": "One empty measured tall PumpRoom;17 templates/18 source-root bindings; no contents/native/source authority",
+      "after": "One empty withdrawn-flap FortuneTeller enclosure;18 templates/19 source-root bindings; no closed-flap/source/native authority"
+    },
+    {
+      "path": "/libraryVersion",
+      "before": "artist-v14-pump-configuration",
+      "after": "artist-v15-fortune-enclosure"
+    },
+    {
+      "path": "/unresolved/81/code",
+      "before": "FORM_NOT_MEASURED",
+      "after": "MOVABLE_CLOSURE_AND_EXTERIORS_UNBOUND"
+    },
+    {
+      "path": "/unresolved/81/reason",
+      "before": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+      "after": "Empty withdrawn-flap enclosure measured; movable closure, both outside counterparts, contents fit/source/native execution remain unsupported."
+    }
+  ],
+  "scope": "Only one appended form, Fortune binding/pending note and top-level authoring version/evidence. Other17 form/186 binding/unresolved rows exact."
+}

@@ -1,0 +1,66 @@
+{
+  "profile": "artist-fortune-timber-reuse-cost-v1",
+  "componentDonorSourceRoots": [
+    "TheQuietBooth"
+  ],
+  "newlyMeasuredSourceRoots": [
+    "TheFortuneTeller"
+  ],
+  "wholeShellReuse": false,
+  "geometryOnlyReuse": true,
+  "newSkinConfiguration": true,
+  "fullOriginalReferencedBuffersBytes": 81408,
+  "selectedExtractedGeometryBytes": 1824,
+  "newExtractedContainerBytes": 1824,
+  "newUniqueGeometryBytes": 894096,
+  "oldBackingBytesNotReachableFromNewGltf": 81408,
+  "originReferencesOnly": [
+    {
+      "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+      "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4"
+    }
+  ],
+  "newRuntimeReferenceCost": {
+    "archetypeId": "carnival.enclosed-fortune-velvet",
+    "referenceContentIds": [
+      "TheFortuneTeller"
+    ],
+    "queryGeometry": {
+      "path": "assets/room-archetypes/fortune-teller-v1/geometry.json",
+      "sha256": "06872a880021988042736407224353291a3bdb308f4e345c3a87620edb6d48de"
+    },
+    "visualManifest": {
+      "path": "assets/room-archetypes/fortune-teller-v1/visual-manifest.json",
+      "sha256": "b13ec9a77e680bb0ab1b807695b7fafda34b4619fcd08bbc9ff7710b8881a111"
+    },
+    "visualEntry": {
+      "path": "assets/room-archetypes/fortune-teller-v1/production.gltf",
+      "sha256": "c0e29d014b5beece360bb9201ec22f0ceffe2de529f2f56d454f3e1cb1c4d4e8"
+    },
+    "declaredBuffers": [
+      {
+        "path": "assets/room-archetypes/fortune-teller-v1/reused-timber.bin",
+        "sha256": "35eb93ee1546d56211bef7fc19b853beabd49c33386ab82d6fe8015bc9031e1d",
+        "byteLength": 1824
+      },
+      {
+        "path": "assets/room-archetypes/fortune-teller-v1/unique-enclosure.bin",
+        "sha256": "2586f57495715351c5e4f2fce6d07194519953bd54b6165f27e170a63ed1639d",
+        "byteLength": 894096
+      }
+    ],
+    "declaredGeometryBufferBytes": 895920,
+    "activeSceneAccessorStorageBytes": 895920,
+    "declaredBufferBytesOutsideActiveAccessors": 0,
+    "activeUniquePrimitiveRecords": 723,
+    "activeAccessorIds": 2892,
+    "primitiveNodeUses": 729,
+    "expandedTriangleCount": 8492,
+    "runtimeResourceBytes": 2339278,
+    "runtimeResourceCount": 6,
+    "imageBytes": 88415,
+    "authority": "Actual new production file/accessor costs, no allocated memory/draw-call/CPU/native-render inference."
+  },
+  "preferredOption": "Exact extraction for this bounded authoring: avoids retaining unrelated donor buffer payload while preserving selected streams. This is a file-byte comparison, not measured performance.",
+  "performanceMeasured": false
+}

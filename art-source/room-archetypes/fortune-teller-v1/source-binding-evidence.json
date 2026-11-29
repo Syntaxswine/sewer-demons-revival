@@ -1,0 +1,205 @@
+{
+  "art": {
+    "contentId": "TheFortuneTeller",
+    "levelId": "L6",
+    "passageIds": [
+      "TheFortuneTeller"
+    ],
+    "physicalLocationId": "TheFortuneTeller",
+    "disposition": {
+      "kind": "fortune-teller-tent",
+      "physicalLocationId": "TheFortuneTeller",
+      "reason": "Heavy velvet/star tent with one shrouded teller, clouded glass and an empty visitor chair; opening invitation before reading. Later accurate/doom/dim clue branches remain events in the same tent, not new rooms."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L6/TheFortuneTeller-v1.png",
+      "sha256": "4e8db05e32d4748e03d978c2febb6384c904cb3d0aead3ad1561bdb28388b5bc"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L6/TheFortuneTeller/v1.record.json",
+      "sha256": "5409471f3b09c8caee353a458adc5ab069df06fbddba13e8e73ea3251414675c"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer6-shambles.twee",
+      "span": {
+        "startLine": 1384,
+        "endLine": 1442
+      },
+      "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+      "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+      "passageSha256": "76a0dfeff82fa8fc87965dd90018c07184c2f78d0296cef2e0ce218ade9e9e3f",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheFortuneTeller.twee"
+    }
+  },
+  "aliasChain": [
+    "TheFortuneTeller"
+  ],
+  "resolvedPhysicalRoot": "TheFortuneTeller",
+  "fullOriginalText": ":: TheFortuneTeller [carnival]\nThe fortune-teller's tent is hung with the usual velvet and stars, the cloth heavy enough\nto swallow the midway's noise to a hush the moment the flap falls behind you, and the teller\ninside is the usual shrouded shape over the usual clouded glass, a beckoning hand and a low\n//sit, sit, give me your hand.// Everything about it is the cheap stock-in-trade of every\nfairground seer you have ever walked past and not believed.\n\n<<if setup.isDim()>>\n<<if $fortuneClue>>\nThe shrouded shape turns your way and finds you, still, beyond its reach — the one mark it cannot\nfrighten — and there is nothing more it can do for a mind like yours. It gave you the one true thing\nthat would fit, and it fit, and that is the whole of its trade with you. //Mind the fat,// it says, the\ncandle gutters, and the seance is over.\n<<else>>\nYou give it your hand, and it reads your past back to you — the night by the drain, the sack coming\ndown, the long way down after — surgically, the way it reads everyone. And then it turns your palm to\nthe candle to tell you the rest, the part that has not happened yet, and the patter drops out of its\nvoice, and gently, exactly, it begins to tell you how this ends.\n\nAnd it slides off you like water off oilcloth. You hear the words. You cannot make them into a shape.\nA future is a thing you hold in the mind and turn over, and there is less and less of your mind to turn\nit in, so the worst news a soul could be handed simply will not go in — it beads on the surface of you\nand runs off and is gone. The teller stops. The shroud turns your way, and for the first time the\nterrible gentleness is for *itself*: it has met the one mark it cannot frighten, and that frightens\n*it*, a little, in whatever it keeps where a heart would go.\n\nThen it does the thing it does for no one with the wit left to be wounded by knowing. It leans close\nand gives you, in place of the doom, the one true thing small enough to stick — shaped plain and slow\nto fit what is left of you. //The way up is sealed over with fat,// it says, //and fat takes a fire.\nCarry one up. That much you can hold.// And you can. It is small enough. It stays.\n<<set $fortuneClue to true>>\n<</if>>\n<<else>>\nYou give it your hand because that is what the tent is for, expecting the patter — the tall\ndark warnings, the soft flattering nothings — and instead it tells you your fortune *right*.\nNot vaguely right; not flatteringly right. Specifically, surgically right: about the night\nby the drain and the sack coming down and the long way down after, about the bargains and\nthe marks, about things you have told no one because there has been no one to tell, named\nback to you in order.\n\nThen it turns your palm to the candlelight, and goes quiet, and the patter drops out of its\nvoice entirely. And it tells you the rest — the part that hasn't happened yet — in a voice\ngone suddenly, terribly gentle, the way you'd gentle your voice for someone you had bad news\nfor. You take your hand back fast. Not fast enough. Not nearly fast enough to un-hear how\nthis is likely to end.\n\n<<linkreplace \"Turn your palm back. Ask to hear the rest.\">>\n<<corrupt \"head\" \"pig\" 4>>\nYou give it your hand again and it tells you the rest, all of it, the exact shape of how this ends,\nand the knowing goes into you and cannot be un-known — and the worst of it is the small relief that\ncomes with it, the relief of a thing decided, a part of you glad to stop fighting a finish it can\nfinally see.\n<</linkreplace>>\n<</if>>\n\n<<link \"On, to a puppet show\">><<goto \"ThePuppetShow\">><</link>>\n<<link \"Back to the carousel\">><<goto \"TheCarousel\">><</link>>\n\n\n",
+  "canonicalPlace": {
+    "contentId": "TheFortuneTeller",
+    "levelId": "L6",
+    "passageIds": [
+      "TheFortuneTeller"
+    ],
+    "tags": [
+      "carnival"
+    ],
+    "source": {
+      "path": "src/layer6-shambles.twee",
+      "line": 1384
+    },
+    "requiredPorts": [
+      "TheFortuneTeller:exit:0",
+      "TheFortuneTeller:exit:1"
+    ]
+  },
+  "canonicalPassages": [
+    {
+      "passageId": "TheFortuneTeller",
+      "classification": "place",
+      "contentId": "TheFortuneTeller",
+      "levelId": "L6",
+      "source": {
+        "path": "src/layer6-shambles.twee",
+        "line": 1384,
+        "bodyDigest": "cdb0f555ed3e0d7a0bf780b8e3ebe625c819f9ba338f8067c40d17249a327dda"
+      },
+      "dynamicCombatReturns": [],
+      "macros": [
+        "/if",
+        "/link",
+        "/linkreplace",
+        "corrupt",
+        "else",
+        "goto",
+        "if",
+        "link",
+        "linkreplace",
+        "set"
+      ]
+    }
+  ],
+  "outgoing": [
+    {
+      "exitId": "TheFortuneTeller:exit:0",
+      "passageId": "TheFortuneTeller",
+      "targetPassageId": "ThePuppetShow",
+      "expression": null,
+      "fromContentId": "TheFortuneTeller",
+      "toContentId": "ThePuppetShow",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"On, to a puppet show\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer6-shambles.twee",
+        "line": 1440
+      }
+    },
+    {
+      "exitId": "TheFortuneTeller:exit:1",
+      "passageId": "TheFortuneTeller",
+      "targetPassageId": "TheCarousel",
+      "expression": null,
+      "fromContentId": "TheFortuneTeller",
+      "toContentId": "TheCarousel",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Back to the carousel\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer6-shambles.twee",
+        "line": 1441
+      }
+    }
+  ],
+  "incoming": [
+    {
+      "exitId": "TheCarousel:exit:0",
+      "passageId": "TheCarousel",
+      "targetPassageId": "TheFortuneTeller",
+      "expression": null,
+      "fromContentId": "TheCarousel",
+      "toContentId": "TheFortuneTeller",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"On, to a fortune-teller's tent\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer6-shambles.twee",
+        "line": 1381
+      }
+    },
+    {
+      "exitId": "ThePuppetShow:exit:1",
+      "passageId": "ThePuppetShow",
+      "targetPassageId": "TheFortuneTeller",
+      "expression": null,
+      "fromContentId": "ThePuppetShow",
+      "toContentId": "TheFortuneTeller",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Back to the fortune-teller\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer6-shambles.twee",
+        "line": 1472
+      }
+    }
+  ],
+  "effects": [
+    {
+      "effectId": "TheFortuneTeller:effect:0",
+      "passageId": "TheFortuneTeller",
+      "macro": "set",
+      "source": "$fortuneClue to true",
+      "conditions": [
+        "setup.isDim()",
+        "not ($fortuneClue)"
+      ],
+      "trigger": "entry",
+      "line": 1415
+    },
+    {
+      "effectId": "TheFortuneTeller:effect:1",
+      "passageId": "TheFortuneTeller",
+      "macro": "corrupt",
+      "source": "\"head\" \"pig\" 4",
+      "conditions": [
+        "not (setup.isDim())"
+      ],
+      "trigger": "action",
+      "line": 1432
+    }
+  ],
+  "relevantProtectedRelations": [],
+  "sourceDoorwayCount": null,
+  "assemblyFloorId": null,
+  "nativeFloorId": null,
+  "closedFlapPassageProved": false,
+  "sourceEntryBound": false,
+  "contentsFitProved": false,
+  "constructionState": "empty-withdrawn-movable-flap; closure unbuilt",
+  "closureRequirement": {
+    "original": "the moment the flap falls behind you",
+    "geometrySupplied": false,
+    "closedPassageBound": false,
+    "acousticAttenuationProved": false,
+    "clothPhysicsProved": false
+  },
+  "unexecutedBranches": {
+    "isDim": "setup.isDim()",
+    "clueCondition": "$fortuneClue",
+    "clueSet": "<<set $fortuneClue to true>>",
+    "optionalAction": "<<corrupt \"head\" \"pig\" 4>>",
+    "effectsExecuted": false,
+    "clueGranted": false
+  }
+}

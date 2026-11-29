@@ -1,0 +1,156 @@
+{
+  "profile": "artist-fortune-local-authoring-v1",
+  "queryGeometry": {
+    "path": "assets/room-archetypes/fortune-teller-v1/geometry.json",
+    "sha256": "06872a880021988042736407224353291a3bdb308f4e345c3a87620edb6d48de"
+  },
+  "localFloorId": "floor.fortune.local",
+  "assemblyFloorId": null,
+  "realmElevationM": null,
+  "nativeFloorId": null,
+  "physicalMeshBounds": {
+    "min": {
+      "x": -1.8,
+      "y": 0.0,
+      "h": -0.12
+    },
+    "max": {
+      "x": 1.8,
+      "y": 3.6,
+      "h": 3.1
+    }
+  },
+  "decodedMeshBounds": {
+    "min": {
+      "x": -1.7999999982118606,
+      "y": -0.0,
+      "h": -0.11999999731779099
+    },
+    "max": {
+      "x": 1.7999999982118606,
+      "y": 3.5999999982118607,
+      "h": 3.0999999046325684
+    }
+  },
+  "dimensions": {
+    "floorWidth": 3.6,
+    "floorDepth": 3.6,
+    "clothEave": 2.82,
+    "outerPeak": 3.1,
+    "clothThickness": 0.035,
+    "framePostHeight": 2.65,
+    "flapApertureWidth": 1.5,
+    "minimumHeaderHem": 2.53,
+    "laneWidth": 1,
+    "laneHeight": 2.4
+  },
+  "constructionState": "empty-withdrawn-movable-flap; closure unbuilt",
+  "portMeasurements": [
+    {
+      "portId": "port.public-flap",
+      "outerPlane": {
+        "x": 0,
+        "y": -0.0,
+        "h": 0
+      },
+      "outwardNormal": {
+        "x": 0,
+        "y": -1
+      },
+      "inwardApproachId": "approach.public-flap",
+      "inwardSetbackM": 0.6,
+      "physicalApertureWidthM": 1.5,
+      "minimumHeaderHemM": 2.53,
+      "guaranteedLaneWidthM": 1,
+      "guaranteedLaneHeightM": 2.4,
+      "sourceTriggerPlane": null,
+      "matchedCounterpart": null
+    }
+  ],
+  "closureRequirement": {
+    "original": "the moment the flap falls behind you",
+    "geometrySupplied": false,
+    "closedPassageBound": false,
+    "acousticAttenuationProved": false,
+    "clothPhysicsProved": false
+  },
+  "emptyReservations": [
+    {
+      "zoneId": "empty.movable-flap",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -0.74,
+          "y": 0.01,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.74,
+          "y": 0.2,
+          "h": 2.5
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.teller",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -0.7,
+          "y": 2.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.7,
+          "y": 3.3,
+          "h": 2.3
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.table-glass-candle",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -0.75,
+          "y": 1.9,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.75,
+          "y": 2.7,
+          "h": 1.8
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.chair",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.2,
+          "y": 0.9,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.55,
+          "y": 1.6,
+          "h": 1.4
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New3.6x3.6m/3.1m-peak authoring; no recovered source scale/doorway count or future contents fit.",
+    "Heavy folded velvet sides/back/front header and roof enclose one empty aperture. Canonical construction state withdraws the unbuilt movable flap.",
+    "Clear geometry never authorizes walking through a closed flap. Source falling-flap/hush requirement remains unimplemented; no acoustics or cloth physics proof.",
+    "Separate PuppetShow/Carousel source exit IDs share one proposed seam; both counterparts/exterior support remain unbuilt and source triggers unbound.",
+    "Source isDim/fortuneClue/clue setting/optional head-pig4 branches are exact data, unexecuted. No rest, stock or clue grant copied from donors.",
+    "Teller/table/glass/chair/candle are empty reserves. Local floor has no realm/assembly/native mapping.",
+    "Fixed timber geometry reused; new cloth/floor/skins are configuration, not whole-shell or performance evidence."
+  ]
+}

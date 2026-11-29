@@ -1,0 +1,60 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>FortuneTeller / measured empty enclosure</title><style>body{max-width:1200px;margin:auto;padding:26px;background:#e7dfd1;color:#303a35;font:18px/1.6 system-ui}img{max-width:100%;height:auto}figure{margin:28px 0}pre{white-space:pre-wrap;background:#f2ebdf;padding:20px}a{color:#72516c}@media print{body{padding:0}figure{break-inside:avoid}}</style><h1>FortuneTeller</h1><p>ONE empty measured heavy-cloth enclosure. Construction state: withdrawn movable flap, with the closure UNBUILT. Pending Architect review; final human material/tiling approval remains open.</p><p>Both PuppetShow and Carousel retain their distinct original exit IDs at one proposed seam. Clear construction geometry does not authorize passage through a closed flap. Source conditions/actions, cloth physics and acoustic hush are unimplemented.</p><p><a href="../../../../assets/room-archetypes/catalogue-v15.json">Combined v15 design</a> | <a href="../../../../art-source/room-archetypes/fortune-teller-v1/source-binding-evidence.json">Source/effect ledger</a> | <a href="../../../../assets/room-archetypes/fortune-teller-v1/visual-manifest.json">Separate complete visual closure</a> | <a href="headless-checks.json">Headless evidence</a> | <a href="../../../../assets/room-archetypes/fortune-teller-v1/public-query-check.json">Detached public proof</a> | <a href="artist-review.json">Artist QA</a></p><h2>TheFortuneTeller / L6 / original source and selected art</h2><a href="../../../../assets/illustrations/rooms/L6/TheFortuneTeller-v1.png"><img src="../../../../assets/illustrations/rooms/L6/TheFortuneTeller-v1.png" alt="Accepted source illustration"></a><pre>:: TheFortuneTeller [carnival]
+The fortune-teller&#x27;s tent is hung with the usual velvet and stars, the cloth heavy enough
+to swallow the midway&#x27;s noise to a hush the moment the flap falls behind you, and the teller
+inside is the usual shrouded shape over the usual clouded glass, a beckoning hand and a low
+//sit, sit, give me your hand.// Everything about it is the cheap stock-in-trade of every
+fairground seer you have ever walked past and not believed.
+
+&lt;&lt;if setup.isDim()&gt;&gt;
+&lt;&lt;if $fortuneClue&gt;&gt;
+The shrouded shape turns your way and finds you, still, beyond its reach — the one mark it cannot
+frighten — and there is nothing more it can do for a mind like yours. It gave you the one true thing
+that would fit, and it fit, and that is the whole of its trade with you. //Mind the fat,// it says, the
+candle gutters, and the seance is over.
+&lt;&lt;else&gt;&gt;
+You give it your hand, and it reads your past back to you — the night by the drain, the sack coming
+down, the long way down after — surgically, the way it reads everyone. And then it turns your palm to
+the candle to tell you the rest, the part that has not happened yet, and the patter drops out of its
+voice, and gently, exactly, it begins to tell you how this ends.
+
+And it slides off you like water off oilcloth. You hear the words. You cannot make them into a shape.
+A future is a thing you hold in the mind and turn over, and there is less and less of your mind to turn
+it in, so the worst news a soul could be handed simply will not go in — it beads on the surface of you
+and runs off and is gone. The teller stops. The shroud turns your way, and for the first time the
+terrible gentleness is for *itself*: it has met the one mark it cannot frighten, and that frightens
+*it*, a little, in whatever it keeps where a heart would go.
+
+Then it does the thing it does for no one with the wit left to be wounded by knowing. It leans close
+and gives you, in place of the doom, the one true thing small enough to stick — shaped plain and slow
+to fit what is left of you. //The way up is sealed over with fat,// it says, //and fat takes a fire.
+Carry one up. That much you can hold.// And you can. It is small enough. It stays.
+&lt;&lt;set $fortuneClue to true&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;else&gt;&gt;
+You give it your hand because that is what the tent is for, expecting the patter — the tall
+dark warnings, the soft flattering nothings — and instead it tells you your fortune *right*.
+Not vaguely right; not flatteringly right. Specifically, surgically right: about the night
+by the drain and the sack coming down and the long way down after, about the bargains and
+the marks, about things you have told no one because there has been no one to tell, named
+back to you in order.
+
+Then it turns your palm to the candlelight, and goes quiet, and the patter drops out of its
+voice entirely. And it tells you the rest — the part that hasn&#x27;t happened yet — in a voice
+gone suddenly, terribly gentle, the way you&#x27;d gentle your voice for someone you had bad news
+for. You take your hand back fast. Not fast enough. Not nearly fast enough to un-hear how
+this is likely to end.
+
+&lt;&lt;linkreplace &quot;Turn your palm back. Ask to hear the rest.&quot;&gt;&gt;
+&lt;&lt;corrupt &quot;head&quot; &quot;pig&quot; 4&gt;&gt;
+You give it your hand again and it tells you the rest, all of it, the exact shape of how this ends,
+and the knowing goes into you and cannot be un-known — and the worst of it is the small relief that
+comes with it, the relief of a thing decided, a part of you glad to stop fighting a finish it can
+finally see.
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;On, to a puppet show&quot;&gt;&gt;&lt;&lt;goto &quot;ThePuppetShow&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back to the carousel&quot;&gt;&gt;&lt;&lt;goto &quot;TheCarousel&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre><p><a href="../../../../art-source/room-illustrations/source-passages/L6-TheFortuneTeller.twee">Exact original passage</a> | <a href="../../../../art-source/room-archetypes/fortune-teller-v1/source-contexts.json">PuppetShow/Carousel incoming and return contexts</a> | <a href="../../../../art-source/room-archetypes/fortune-teller-v1/condition-context.json">Original condition-helper context</a></p><h2>Measured construction views</h2><figure><a href="views/01-inside-back.png"><img src="views/01-inside-back.png" alt="01-inside-back.png"></a><figcaption>01-inside-back.png / complete active scene</figcaption></figure><figure><a href="views/02-toward-public-flap.png"><img src="views/02-toward-public-flap.png" alt="02-toward-public-flap.png"></a><figcaption>02-toward-public-flap.png / complete active scene</figcaption></figure><figure><a href="views/03-heavy-roof.png"><img src="views/03-heavy-roof.png" alt="03-heavy-roof.png"></a><figcaption>03-heavy-roof.png / complete active scene</figcaption></figure><figure><a href="views/04-cutaway.png"><img src="views/04-cutaway.png" alt="04-cutaway.png"></a><figcaption>04-cutaway.png / explicit cutaway</figcaption></figure><h2>Finite floor, enclosure and empty reserves</h2><img src="plan.png" alt="Measured local plan"><p>New authored floor 3.6 x 3.6 m, outer peak 3.1 m, eave 2.82 m and lowest front header 2.53 m. Full declared lane 1 x 2.4 m is checked separately from the 1.75 m/r.25 body. The single aperture is an interpretation, with no source doorway-count claim. No exterior aisle, source trigger or counterpart support is supplied.</p><h2>Regional skins</h2><img src="skin-contact.png" alt="Original painted velvet stars and wood skins"><h2>Real component costs</h2><p>25260 source to 8492 production triangles (33.618%). Exact selected timber streams: 1,824 B in a new compact buffer; new unique enclosure/floor geometry 894096 B. Original 81408 B backing is provenance-only, not reachable from this glTF. All new skins and actual runtime resources are charged separately. No whole-shell, draw-call, memory or processor benefit is claimed.</p><p><a href="../../../../assets/room-archetypes/fortune-teller-v1/reuse-costs.json">Reachable/active/unused cost report</a> | <a href="../../../../assets/room-archetypes/fortune-teller-v1/extraction-provenance.json">Exact accessor origins</a> | <a href="../../../../art-source/room-archetypes/fortune-teller-v1/source.obj">Editable dense OBJ</a> | <a href="../../../../assets/room-archetypes/fortune-teller-v1/production.gltf">Production glTF</a> | <a href="view-provenance.json">Cameras and explicit hidden IDs</a></p><p>Teller, table, clouded glass, chair, candle and movable flap are empty reservations. Future customer/contents/closure fit remains unproved. No optional corruption/clue/stat/source branch executes, no QuietBooth or LAF connection is inferred, and no native/provider/campaign/renderer adoption follows from these pictures.</p></html>
