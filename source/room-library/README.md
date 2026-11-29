@@ -1,5 +1,25 @@
 # C6 source selection and fixture evidence
 
+The separate [C6.2 A5 packet](evidence/a5-first/report.json) and
+[adoption guide](../../packages/room-library/REVIEWED.md) retain the first measured
+shell's original design/query/selector/visual-manifest JSON bytes under
+[reviewed-a5](reviewed-a5/design.json). They leave all source routes physically
+unbound; these actual inputs do not replace the older test-only fixture.
+
+```text
+node tools/room-library/select-a5.mjs --check --verify-visual-files
+node tools/room-library/reviewed-scenario.mjs --check
+```
+
+The optional intake command reads exact Git objects from accepted Architect
+`bdcf628a5d6ae8becfe19f4715a8c7baba001973` and Artist
+`1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b`, verifies the full design/query and
+all17 manifest file hashes, and writes nothing with `--check`. Only the four
+original JSON snapshots and their fixed control are selected for runtime use.
+Original authoring data are untouched. The normalized library's sole additional
+field fill binds `evidence.authoringCommit` from the accepted selector; original
+null/hash, normalized digest and complete visual reference remain distinct.
+
 The runtime [source-index.json](source-index.json) is a sanitized reference
 ledger, not imported image payload or a physical-map catalogue. It retains187
 selected image/record references and245 passage dispositions. Original source
@@ -41,8 +61,9 @@ paths and source bindings. Its two rectangles are not Artist A5 geometry or
 newly accepted interpretations of either source room. Eight seeds vary proper
 quarter turns/positions; the full report lists source coverage and limitations.
 
-`geometryRef` identifies strict query-sidecar bytes only. No glTF/mesh/binary,
-UV/material or complete visual closure is selected here. Actual A5 adoption and
-installed SDK conformance remain separate later checkpoints. Only
-`source-index.json` is added to the game package; these fixture/review files are
-excluded. No current campaign/save, Hellmouth binding or Pages file is changed.
+`geometryRef` identifies strict query-sidecar bytes only. C6.2 adds actual A5 query
+input and a separate visual-manifest reference; no glTF/mesh/binary or UV/material
+payload is adopted. Runtime packing includes the source index plus the five
+explicit control/snapshot files described above. Fixture/evidence reports remain
+excluded, and installed SDK conformance is a later gate. No current campaign/save,
+Hellmouth binding or Pages file is changed.

@@ -1,0 +1,292 @@
+{
+  "schemaVersion": 1,
+  "profile": "c6-reviewed-a5-report-v1",
+  "scope": "reviewed-authoring-query-only",
+  "inputId": "room-input:61fa5ea55d4998c7df5f9918e1e3339d28683230ca9f3d6b7b31bd3ec2b2d704",
+  "libraryId": "room-library:d6fafcb7a82423102545c7b360e3590e4ef2a96f446a135d347105f68500f1db",
+  "worldId": "world:1a8820f8617c04200550f88eb38b09254ad1fd8ac0443399a2b85cd8fd1a71f4",
+  "assemblyId": "assembly:481cf3f60ecd834345eb3f3ee07b1a0d7a5c93d04ae353185b929c021582e2e3",
+  "authoring": {
+    "commit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+    "tree": "cfaad504f77136d2a34cf2c7eed43f9972e2f8ae",
+    "authority": {
+      "commit": "bdcf628a5d6ae8becfe19f4715a8c7baba001973",
+      "path": "source/room-archetype-selection.json",
+      "sha256": "759053a66bcb4537378014af668859242e8102776a8c6c8f915606997f92bf3d"
+    },
+    "files": [
+      {
+        "role": "design",
+        "source": {
+          "commit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+          "path": "assets/room-archetypes/catalogue-v1.json",
+          "sha256": "d601595c1edf96125363a682a97e940c652dca1df16ef103c8acbe5f84938c6f"
+        },
+        "snapshotPath": "source/room-library/reviewed-a5/design.json",
+        "bytes": 202338
+      },
+      {
+        "role": "query",
+        "archetypeId": "dry-masonry-vaulted-bay",
+        "source": {
+          "commit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+          "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+          "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+        },
+        "snapshotPath": "source/room-library/reviewed-a5/dry-masonry-vaulted-bay.geometry.json",
+        "bytes": 76117
+      },
+      {
+        "role": "visual-manifest",
+        "archetypeId": "dry-masonry-vaulted-bay",
+        "source": {
+          "commit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+          "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+          "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+        },
+        "snapshotPath": "source/room-library/reviewed-a5/dry-masonry-vaulted-bay.visual-manifest.json",
+        "bytes": 6167
+      },
+      {
+        "role": "selection",
+        "source": {
+          "commit": "bdcf628a5d6ae8becfe19f4715a8c7baba001973",
+          "path": "source/room-archetype-selection.json",
+          "sha256": "759053a66bcb4537378014af668859242e8102776a8c6c8f915606997f92bf3d"
+        },
+        "snapshotPath": "source/room-library/reviewed-a5/selection.json",
+        "bytes": 2621
+      }
+    ],
+    "normalizations": [
+      {
+        "path": "/design/evidence/authoringCommit",
+        "from": null,
+        "to": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+        "reason": "Bind the exact accepted authoring commit from the Architect selector after authoring; preserve original design bytes."
+      }
+    ],
+    "originalDesignByteSHA256": "d601595c1edf96125363a682a97e940c652dca1df16ef103c8acbe5f84938c6f",
+    "normalizedDesignDigest": "1929c9ab92cb943522ce8b9bf30963d168bb0b32a549aa6284cfc4978b8eb223"
+  },
+  "coverage": {
+    "sourcePlaces": 187,
+    "sourceDispositions": 245,
+    "sourceExits": 688,
+    "dynamicExits": 42,
+    "materialProfiles": 9,
+    "relations": 40,
+    "bindingStatuses": {
+      "co-located": 15,
+      "requires-special": 168,
+      "archetype": 1,
+      "protected-native": 3
+    }
+  },
+  "localGeometry": {
+    "archetypeId": "dry-masonry-vaulted-bay",
+    "queryUTF8Bytes": 76117,
+    "supports": 5,
+    "blockers": 178,
+    "localPaths": 12,
+    "checkedLocalPaths": 12,
+    "properRotations": 4,
+    "checkedTransformedPaths": 48,
+    "sourceEntryBound": false,
+    "sourceCounterpartsCreated": false,
+    "nativeProviderProved": false
+  },
+  "visualReferences": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "manifestRef": {
+        "commit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+        "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+      },
+      "declaredFiles": 17,
+      "scope": "reference-only",
+      "visualFilesAdopted": false
+    }
+  ],
+  "campaign": {
+    "instances": 0,
+    "chunks": 0,
+    "boundSourceRoutes": 0,
+    "meaningfulPhysicalPlacementVariation": false,
+    "reason": "The only measured source root retains unresolved prototype/provider requirements and protected ChokedArch/control/near-far ordering without measured bundle witnesses.",
+    "candidates": [
+      {
+        "seed": "c6-a5-0",
+        "assemblyId": "assembly:481cf3f60ecd834345eb3f3ee07b1a0d7a5c93d04ae353185b929c021582e2e3",
+        "instances": 0,
+        "boundRoutes": 0
+      },
+      {
+        "seed": "c6-a5-1",
+        "assemblyId": "assembly:071b0146d13acf069c4b05ccaba9e7b06ebda7481a266857052ff42fc0bcaab8",
+        "instances": 0,
+        "boundRoutes": 0
+      },
+      {
+        "seed": "c6-a5-2",
+        "assemblyId": "assembly:af7d9d2813da1950b740aaa6ac825e7213137521b9f78eb8e17598d861d356ec",
+        "instances": 0,
+        "boundRoutes": 0
+      },
+      {
+        "seed": "c6-a5-3",
+        "assemblyId": "assembly:a7aabf927d3ef512b10c680919ae718952b315fe6651d3fd9e849d8d7486b8f7",
+        "instances": 0,
+        "boundRoutes": 0
+      },
+      {
+        "seed": "c6-a5-4",
+        "assemblyId": "assembly:3bdf1990660ead3e0bc556ba801f838be62540f9190a9cde2d33979abb8fb3c1",
+        "instances": 0,
+        "boundRoutes": 0
+      },
+      {
+        "seed": "c6-a5-5",
+        "assemblyId": "assembly:c0d42f081c1e8bab149e03ad39e45d1106ef40a0c09c91e79afd6ffdbbac8428",
+        "instances": 0,
+        "boundRoutes": 0
+      },
+      {
+        "seed": "c6-a5-6",
+        "assemblyId": "assembly:6517f0a8f9867735fceb5756ebfff87d7cfdce5af40a445136a1f934e9ec2d23",
+        "instances": 0,
+        "boundRoutes": 0
+      },
+      {
+        "seed": "c6-a5-7",
+        "assemblyId": "assembly:3726775978c2cdd36647124f08b94bad4dd449c1e25fc2fc6c1d512ff97d2bd8",
+        "instances": 0,
+        "boundRoutes": 0
+      }
+    ],
+    "perLevel": [
+      {
+        "levelId": "L1",
+        "sourcePlaces": 22,
+        "boundPlaces": 0,
+        "outgoing": {
+          "unbound": 59
+        }
+      },
+      {
+        "levelId": "L2",
+        "sourcePlaces": 21,
+        "boundPlaces": 0,
+        "outgoing": {
+          "unbound": 62
+        }
+      },
+      {
+        "levelId": "L3",
+        "sourcePlaces": 20,
+        "boundPlaces": 0,
+        "outgoing": {
+          "unbound": 62
+        }
+      },
+      {
+        "levelId": "L4",
+        "sourcePlaces": 23,
+        "boundPlaces": 0,
+        "outgoing": {
+          "unbound": 66
+        }
+      },
+      {
+        "levelId": "L5",
+        "sourcePlaces": 4,
+        "boundPlaces": 0,
+        "outgoing": {
+          "unbound": 9,
+          "story-only": 2
+        }
+      },
+      {
+        "levelId": "L6",
+        "sourcePlaces": 27,
+        "boundPlaces": 0,
+        "outgoing": {
+          "unbound": 78
+        }
+      },
+      {
+        "levelId": "L7",
+        "sourcePlaces": 25,
+        "boundPlaces": 0,
+        "outgoing": {
+          "unbound": 70
+        }
+      },
+      {
+        "levelId": "L8",
+        "sourcePlaces": 23,
+        "boundPlaces": 0,
+        "outgoing": {
+          "unbound": 66
+        }
+      },
+      {
+        "levelId": "L9",
+        "sourcePlaces": 22,
+        "boundPlaces": 0,
+        "outgoing": {
+          "unbound": 62
+        }
+      }
+    ]
+  },
+  "limits": {
+    "attemptLimit": 32,
+    "extentM": 256,
+    "pathCheckLimit": 8192
+  },
+  "guarantees": {
+    "allSourceLedgersRetained": true,
+    "allFortyRelationsRetained": true,
+    "localQueryEvidenceOnly": true,
+    "campaignPlacementProved": false,
+    "nativeProviderProved": false,
+    "renderedGeometryProved": false,
+    "authoredGameplayProved": false
+  },
+  "limitations": [
+    "Local path points are shell-local query metres. Derived rotation placements are separate evidence, never source campaign rooms.",
+    "All original source/gated/story/dynamic/generated exits remain semantically retained and physically unbound here.",
+    "Eight empty candidate identities differ by seed; no meaningful physical placement variation is claimed.",
+    "Visual manifest bytes are pinned references; no glTF/material pixels or renderer conversion are adopted. A5 glTF frame differs from the protected Hellmouth kit.",
+    "No installed SDK motion/provider-byte conformance, source entry/action/clock/RNG, rest, inventory, encounter or unique item behavior is executed."
+  ],
+  "files": [
+    {
+      "path": "input.json",
+      "bytes": 1698352,
+      "sha256": "3e2ebb80cf17c0bc26e4ff3d3b30995875c341f695d4acadbce6dd73debdd529"
+    },
+    {
+      "path": "library.json",
+      "bytes": 1371807,
+      "sha256": "37209bdcb10a8ecc3c2d5bc299330266db414e6bb0f5b35cc93226f7743518eb"
+    },
+    {
+      "path": "world.json",
+      "bytes": 104220,
+      "sha256": "0f1fe0f1c50e562d2411ee0a6b1acb458b41990368ad54cf305e939127b443b6"
+    },
+    {
+      "path": "assembly.json",
+      "bytes": 1526627,
+      "sha256": "efc2836b0f39c47652607ee93b42925457ecfa76cddf153f11c23e1990a9bcb4"
+    },
+    {
+      "path": "local-shell.json",
+      "bytes": 14499,
+      "sha256": "99046351a089fad93b32fb38061921beff557cff6f0b56cff48a976a52cee48c"
+    }
+  ]
+}

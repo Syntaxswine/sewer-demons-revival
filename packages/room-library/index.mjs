@@ -4,3 +4,5 @@ export {validateRoomGeometry} from './geometry.mjs';
 export {roomSourceIndex,sourceIndexId,sourceLedger} from './source.mjs';
 export {resolvePhysicalLocations,createRoomLibrary,validateRoomLibrary} from './library.mjs';
 export {ASSEMBLER_VERSION,assembleCampaignRooms,validateRoomAssembly,encodeRoomAssembly,decodeRoomAssembly,createRoomAssemblyStore} from './assembly.mjs';
+export {reviewedRoomSelection,createReviewedRoomInput,getReviewedRoomInput,validateReviewedRoomInput} from './reviewed.mjs';
+export {inspectRoomPaths} from './local-paths.mjs';
