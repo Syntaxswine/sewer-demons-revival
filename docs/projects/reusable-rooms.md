@@ -111,6 +111,18 @@ which locations use it, local ports/supports and why a route is unbound. Keep
 debug knowledge out of the player overmap. No browser UI, renderer or deployment
 dependency is required for the first tests.
 
+The [U4 fixed-producer projection/report](../reviews/2026-11-28-u4-room-review.md)
+is accepted at `bc69bfd4fd730fec95171255bfa30061314c6254`. Its next bounded
+project uses the accepted C6.2 first-vault input and local evidence to build a
+compact offline kit review: exact input/source identities, measured form, empty
+reservations, finite supports/ports, twelve local paths and the correctly unbound
+campaign context. A labelled local query-plan SVG may aid review; it is not a
+mesh render or movement trace. If embedding original art/exported views, select
+fixed bytes and copy them into a portable UI-owned pack with hashes and relative
+links. Keep large source ledgers available separately. Initial projection/export
+tests remain headless; browser layout is a later gate. No service-v2 runtime
+adoption, shared C6 schema change, renderer, phone or Pages work is assigned.
+
 Each builder returns an early fixed checkpoint before broadening scope: exact
 commit/branch, owned files, concrete public artifacts/types, commands and test
 counts, limitations and helper cleanup. Architect returns reproducible defects
