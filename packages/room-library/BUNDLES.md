@@ -1,10 +1,10 @@
-# Selected L3 bundle recipe
+# Selected L3 pure bundle
 
-This first C6.8 checkpoint publishes a concrete SDK-free recipe/types and actual
-example through `sewer-demons-revival/room-library/bundles`. It selects the fixed
-v3 six-form input and reviewed Artist039 L3 arrangement/proposal. It checks
-source associations, proper placements, explicit floor maps and opposing named
-port planes. It does not yet prove assembled seam support, headroom or paths.
+The opt-in `sewer-demons-revival/room-library/bundles` entry selects the fixed v3
+six-form input and reviewed Artist039 L3 arrangement/proposal. Its full pure
+bundle proves finite support, headroom and paths for the four actual instances.
+The original first-checkpoint recipe remains separately reproducible with its
+recipe-only scope and geometry flags false.
 
 ```js
 import {createL3BundleRecipe, encodeL3BundleRecipe, decodeL3BundleRecipe}
@@ -54,8 +54,7 @@ Bounded plain-data reconstruction protects source, maps, mates, limits and
 authority claims even after resealing a digest. Optional `expectedRecipeId`
 pins the complete transform/request context. The8MB/depth28/250000-node boundary
 is unchanged. Outputs are detached/frozen; failed construction or decode cannot
-alter a previously accepted recipe. Full store/geometry witnesses belong to
-the subsequent implementation in this same pure project.
+alter a previously accepted recipe.
 
 ```sh
 node tools/room-library/select-l3-bundle.mjs --check
@@ -71,8 +70,101 @@ every payload and reachable public import, asserts SDK/renderer/Three absence
 and restores the complete recipe. No native proof tool, engine pin, old save,
 Artist/UI lane, campaign assembler, renderer or Pages publication is changed.
 
-First-checkpoint validation: source check and564/564 regular tests/no skips;
+Historical first-checkpoint validation: source check and564/564 regular tests/no skips;
 selected original bytes and example repeat exactly. The offline public recipe
 proof verifies128 game payload files and29 actual module resolutions, with
 SDK/renderer/Three absent. Default complete recipe is1,153,234bytes and round
-trips exactly. No assembled geometric witness has been supplied at this gate.
+trips exactly. No assembled geometric witness was supplied at that first gate.
+
+## Complete pure artifact
+
+```js
+import {createL3RoomBundle, encodeL3RoomBundle, decodeL3RoomBundle,
+  createL3RoomBundleStore} from 'sewer-demons-revival/room-library/bundles';
+const bundle = createL3RoomBundle();
+const completeSave = encodeL3RoomBundle(bundle);
+const restoredBundle = decodeL3RoomBundle(completeSave, bundle.context.contextId);
+const store = createL3RoomBundleStore({
+  saved: completeSave, contextId: bundle.context.contextId,
+  persist: text => writeSynchronously(text) // must return literal true
+});
+```
+
+`l3-room-bundle-v1` binds the complete fixed recipe, selected input/library,
+source ledger, transforms, floor maps, full geometry and reverse ID ledger,
+body/query profiles, explicit limits and every witness. The candidate contains
+20 actual finite supports and661 construction blockers; no panel or blocker is
+removed at a mating plane. Namespace IDs retain their original query/source
+IDs, archetype, instance and query hash. Common-floor maps are explicit physical
+metres, never narrative layer numbers or SDK floor indices.
+
+Each of the three mates has two directed seam witnesses under each of two
+profiles: the1.75m body with.25m square half-width, and the separate full1m by
+2.4m lane. Every source-internal direction also retains a story-anchor to
+story-anchor path. The Lime story anchor remains the original inside-return
+anchor. Witnesses include exact points and a support/clearance envelope for
+each segment. When a diagonal bounding box is too conservative, the bounded
+search tries two orthogonal coordinate elbows and checks both legs. These
+are query waypoints, not new geometry or narrative anchors. The Drain full
+lane needs this explicit bend; no endpoint chord is substituted.
+
+Continuous evidence uses exact finite rectangle-union coverage and strictly
+positive AABB obstruction overlap. It proves the whole swept square envelope,
+not just sampled centres or a connected graph. The three seam planes support
+the complete footprint in the assembled union. Nanometre positive gaps,
+nanometre thin barriers and full-lane headroom deficits refuse without epsilon
+bridges. Touching blocker boundaries are allowed. A barrier across Lime refuses
+the route even when all standing, approach and seam pads remain clear.
+
+The query inspector accepts changed **test candidates** for physical diagnostics.
+Its `fixedSourceValidated:false` and `candidate-query-only` scope remain visible.
+It does not adopt changed source geometry. Only the complete bundle decoder
+reconstructs the pinned input and compares the entire artifact, so resealing a
+digest cannot authorize altered geometry, source, witnesses, maps or claims.
+`queryRoomBundleSegment` is a bounded diagnostic query and never moves an actor.
+Neither pure function provides disc sliding or an installed native proof.
+
+The complete artifact links six directed original exits to geometry witnesses,
+with `permissionStatus:'not-evaluated'`, no source-entry binding and no effects.
+Three low-choke directed edges stay unsupported. The other six external edges
+stay unbuilt. Counterweight reservations and item anchors remain empty. Two
+unmatched ports refuse whole-foot support across their outer planes. The low
+choke, finite Drain water edge and closed terminal retain explicit negative
+query evidence; unknown Crawl arrivals have no invented port or floor.
+
+The8,000,000-byte/depth28/250,000-node boundary applies to complete text and
+objects. Absolute query coordinates and spans are limited to128m. Query work
+defaults to4096 checks,8192 retained segments and5,000,000 charged coverage/
+blocker operations, including capability queries in the complete total. A
+caller can request smaller work limits; they bind the new context identity and
+refuse if insufficient. No work limit can exceed the declared maximum.
+
+Constructor and `load` share the same complete decoder. A context ID pins the
+selected request and limits. The store defaults to the default bundle context;
+use `getL3RoomBundleContext(options).contextId` for another proper transform.
+Candidate validation finishes before persistence. Failed construction,
+wrong-context/tampered/budget load, declined write or reentrant load preserves
+the prior object and exact bytes. Asynchronous persistence is refused; actual
+resolved/rejected Promises are observed without adopting their outcome or
+changing process-wide rejection policy. The isolated strict-child regression
+checks that a rejected write cannot terminate a later event-loop turn.
+
+```sh
+node tools/room-library/bundle-scenario.mjs --check
+node tools/room-library/prove-bundle-package.mjs --full
+node --test tests/room-library/bundle.test.mjs
+npm run check
+npm test
+```
+
+`source/room-library/evidence/l3-bundle-full/` holds the complete default save
+and deterministic report: all four proper turns at positive height,15 actual
+refusal cases, full directed source coverage and exact restores. The offline
+proof verifies every packed payload and reachable public import outside source
+ancestry, restores the complete default and four turned bundles, and asserts
+SDK/renderer/Three absence. Tests and modified-geometry fixtures are excluded
+from the package. The early original recipe/example files remain unchanged.
+
+This evidence does not establish native bundle motion, a rendered visual
+composition, campaign placement, source permission, playable story or items.
+All older native profiles, proofs, engine pins and game saves stay separate.

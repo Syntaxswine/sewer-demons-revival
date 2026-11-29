@@ -1,0 +1,35 @@
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {createL3RoomBundle,encodeL3RoomBundle,decodeL3RoomBundle,inspectRoomBundleGeometry,queryRoomBundleSegment,createL3RoomBundleStore} from 'sewer-demons-revival/room-library/bundles';
+import {addBundleTestBlocker} from './bundle-test-fixtures.mjs';
+const b=createL3RoomBundle(),saved=encodeL3RoomBundle(b),folder='source/room-library/evidence/l3-bundle-full',hash=s=>createHash('sha256').update(s).digest('hex');
+assert.equal(encodeL3RoomBundle(decodeL3RoomBundle(saved,b.context.contextId)),saved);
+const transforms=[0,1,2,3].map(quarterTurn=>{const options={quarterTurn,translation:{x:32,y:32,h:5}},bundle=createL3RoomBundle(options),save=encodeL3RoomBundle(bundle);assert.equal(encodeL3RoomBundle(decodeL3RoomBundle(save,bundle.context.contextId)),save);return{options,contextId:bundle.context.contextId,bundleId:bundle.bundleId,saved:{bytes:Buffer.byteLength(save),sha256:hash(save)},floors:bundle.candidate.geometry.floors,seams:bundle.evidence.seams.map(s=>({mateId:s.mateId,profileId:s.profileId,fromInstanceId:s.fromInstanceId,toInstanceId:s.toInstanceId,points:s.points})),paths:bundle.evidence.paths.map(p=>({witnessId:p.witnessId,profileId:p.profileId,points:p.points})),work:bundle.work};});
+const negatives=[];
+function refuses(name,make,expected){let error;try{make();}catch(e){error=e;}assert.ok(error,name);if(expected)assert.equal(error.code,expected,name);negatives.push({name,code:error.code,path:error.path,acceptedSaveUnchanged:encodeL3RoomBundle(b)===saved});}
+const changed=edit=>{const c=structuredClone(b.candidate);edit(c);return c;},m=b.recipe.mates[0],p=m.a.position;
+refuses('nanometre support gap',()=>inspectRoomBundleGeometry(changed(c=>c.geometry.supports.find(s=>s.id==='choked-arch-approach-v1.support.collar.counterweight').bounds.min.x+=1e-9)),'BUNDLE_SEAM_UNAVAILABLE');
+refuses('nanometre mating plane displacement',()=>inspectRoomBundleGeometry(changed(c=>c.instances[0].ports[0].position.x+=1e-9)),'BUNDLE_MATE_PLANE');
+refuses('same normals',()=>inspectRoomBundleGeometry(changed(c=>c.instances[0].ports[0].normal.x=1)),'BUNDLE_PORT_SETBACK');
+refuses('mismatched full lane',()=>inspectRoomBundleGeometry(changed(c=>c.instances[0].ports[0].clearHeightM=2)),'BUNDLE_PORT_DATA');
+refuses('wrong floor map',()=>inspectRoomBundleGeometry(changed(c=>c.instances[0].floorMap[0].bundleSurfaceH+=1)),'BUNDLE_FLOOR_MAP');
+refuses('nonempty mechanism reservation',()=>inspectRoomBundleGeometry(changed(c=>c.instances[1].reservedZones[0].contents.push('test-only machine'))),'BUNDLE_RESERVED_CONTENTS');
+refuses('thin seam barrier',()=>inspectRoomBundleGeometry(addBundleTestBlocker(structuredClone(b.candidate),m.a.instanceId,{min:{x:p.x-1e-9,y:p.y-.5,h:p.h},max:{x:p.x+1e-9,y:p.y+.5,h:p.h+2.5}})),'BUNDLE_SEAM_UNAVAILABLE');
+const overhead=addBundleTestBlocker(structuredClone(b.candidate),m.a.instanceId,{min:{x:p.x-.02,y:p.y-.5,h:p.h+2.4-1e-9},max:{x:p.x+.02,y:p.y+.5,h:p.h+2.5}}),query={from:p,to:p,bundleFloorId:b.candidate.geometry.floors[0].floorId};
+assert.equal(queryRoomBundleSegment(overhead,{...query,profileId:'ordinary-standing-square-v1'}).clear,true);
+assert.equal(queryRoomBundleSegment(overhead,{...query,profileId:'declared-lane-square-100-240-v1'}).clear,false);
+refuses('nanometre full lane headroom deficit',()=>inspectRoomBundleGeometry(overhead),'BUNDLE_SEAM_UNAVAILABLE');
+const barrier=addBundleTestBlocker(structuredClone(b.candidate),'dry-masonry-vaulted-bay-v1',{min:{x:23.5,y:13.75,h:2},max:{x:23.500000001,y:18.25,h:4.5}});
+for(const i of barrier.instances)for(const a of i.anchors.filter(a=>a.role==='standing'||a.anchorId===i.storyAnchorId))assert.equal(queryRoomBundleSegment(barrier,{...query,from:a.position,to:a.position,profileId:'ordinary-standing-square-v1'}).clear,true);
+refuses('whole barrier despite clear standing pads',()=>inspectRoomBundleGeometry(barrier),'BUNDLE_INTERNAL_PATH_UNAVAILABLE');
+for(const [name,limits,code]of [['path check budget',{pathChecks:1},'BUNDLE_PATH_BUDGET'],['segment budget',{pathSegments:1},'BUNDLE_SEGMENT_BUDGET'],['coverage budget',{coverageWork:1},'BUNDLE_COVERAGE_BUDGET']])refuses(name,()=>inspectRoomBundleGeometry(b.candidate,limits),code);
+refuses('extent budget',()=>createL3RoomBundle({translation:{x:200,y:16,h:2}}),'BUNDLE_EXTENT');
+refuses('wrong context',()=>decodeL3RoomBundle(saved,'other'),'BUNDLE_CONTEXT');
+const oversized=saved+' '.repeat(8_000_001-Buffer.byteLength(saved));refuses('constructor byte budget',()=>createL3RoomBundleStore({saved:oversized}),'DATA_BUDGET');
+const store=createL3RoomBundleStore({saved,persist:()=>false});assert.equal(store.load(oversized).code,'DATA_BUDGET');assert.equal(store.load(saved).code,'PERSISTENCE_REFUSED');assert.equal(store.save(),saved);
+const report={schemaVersion:1,profile:'l3-bundle-pure-scenario-v1',scope:'fixed-v3-plus039-query-only',bundleId:b.bundleId,contextId:b.context.contextId,recipeId:b.recipe.recipeId,selectionId:b.recipe.selection.selectionId,saved:{bytes:Buffer.byteLength(saved),sha256:hash(saved)},geometry:{supports:b.candidate.geometry.supports.length,blockers:b.candidate.geometry.blockers.length,sourceElements:b.candidate.geometry.sourceElements.length,reverseIds:b.candidate.reverseIds.length},profiles:b.evidence.seams.map(s=>s.profileId).filter((p,i,a)=>a.indexOf(p)===i),source:{directedExits:b.sourceAssociations.length,geometryWitnessAssociations:b.sourceAssociations.filter(a=>a.geometryStatus==='proved').length,permissionBindings:0,effects:b.recipe.sourceLedger.sourceEffects.length,aliases:b.recipe.physicalAliases.filter(a=>a.contentId!==a.declaredPhysicalLocationId).length,protectedRelations:b.recipe.protectedRelations.length},transforms,negatives,persistence:{constructorLoadBudgetShared:true,declinedWritePreservesSave:true},work:b.work,guarantees:b.guarantees,limitations:['Pure conservative square swept boxes and exact finite rectangle unions; no installed SDK motion proof.','Candidate inspection never authenticates changed source; complete decoder reconstructs fixed input and compares every field.','Source conditions/actions/effects remain original unevaluated data; all outside counterparts and unsupported low/wet/Crawl capabilities stay unbound.','Visual manifests are separate identities. No composed rendering, campaign, source entry or items.']};
+const files=[['bundle.json',saved],['report.json',JSON.stringify(report,null,2)+'\n']];
+if(process.argv.includes('--check'))for(const[name,text]of files)assert.equal(readFileSync(folder+'/'+name,'utf8'),text);
+else{assert.equal(process.argv.length,2);mkdirSync(folder,{recursive:true});for(const[name,text]of files)writeFileSync(folder+'/'+name,text);}
+console.log(JSON.stringify({bundleId:b.bundleId,...report.saved,transforms:transforms.length,negativeCases:negatives.length,seamsPerTransform:b.evidence.seams.length,pathsPerTransform:b.evidence.paths.length,sourceEntryBound:false,nativeProviderProved:false}));

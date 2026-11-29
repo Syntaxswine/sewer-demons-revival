@@ -1,0 +1,2970 @@
+{
+  "schemaVersion": 1,
+  "profile": "l3-bundle-pure-scenario-v1",
+  "scope": "fixed-v3-plus039-query-only",
+  "bundleId": "room-bundle:51cabcff36d41ad5114ded6f261c9df7f159ada4fd003d5bcacd0797bdf9b227",
+  "contextId": "room-bundle-context:e3e9c645940668bdc0b9ac2cf536dc56a12f6c3a3a2e077a879db037c5fb1181",
+  "recipeId": "room-bundle-recipe:c9ac25544070e0cdf8c38b8600836861d116f980ac787c29ac557cd494935023",
+  "selectionId": "room-bundle-selection:99485a022fe3ff4949be9859c5f787204850b1bbb7edea6d3ef6cb54863f68fa",
+  "saved": {
+    "bytes": 1952863,
+    "sha256": "e594301080e786dc45fa26fb014565a6ca20dbed1c7dea10d8a4ec065405ad38"
+  },
+  "geometry": {
+    "supports": 20,
+    "blockers": 661,
+    "sourceElements": 720,
+    "reverseIds": 1436
+  },
+  "profiles": [
+    "ordinary-standing-square-v1",
+    "declared-lane-square-100-240-v1"
+  ],
+  "source": {
+    "directedExits": 15,
+    "geometryWitnessAssociations": 6,
+    "permissionBindings": 0,
+    "effects": 950,
+    "aliases": 15,
+    "protectedRelations": 42
+  },
+  "transforms": [
+    {
+      "options": {
+        "quarterTurn": 0,
+        "translation": {
+          "x": 32,
+          "y": 32,
+          "h": 5
+        }
+      },
+      "contextId": "room-bundle-context:0a0143f75e640bf0c39177193f466184ec7291654e727e63b61b6a3e0d0135a3",
+      "bundleId": "room-bundle:11821345fd758090375922a2b3dc345ecff395062e7c98696a725a5652d39e5e",
+      "saved": {
+        "bytes": 1953188,
+        "sha256": "7409fc0af38c187da04db76d1b655fe5ff4e696a9d59a41414f6a7602e222398"
+      },
+      "floors": [
+        {
+          "floorId": "bundle.l3-dry-floor",
+          "surfaceH": 5
+        }
+      ],
+      "seams": [
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "counterweight-side-room-v1",
+          "points": [
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "counterweight-side-room-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "counterweight-side-room-v1",
+          "points": [
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "counterweight-side-room-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "dead-letter-drain-v1",
+          "points": [
+            {
+              "x": 41.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 42.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 43.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dead-letter-drain-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 43.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 42.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 41.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "dead-letter-drain-v1",
+          "points": [
+            {
+              "x": 41.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 42.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 43.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dead-letter-drain-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 43.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 42.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 41.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "witnessId": "bundle-path:39072d32b53ff3362d1dea9f95085513f261f7aa477582a24f14fb76cc888027",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.55,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:72f464cd91508b22ad96d6a661298075ebd3b1bae58f3cb6a0ba49effae3e7b6",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 28.55,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:fa175331279735c78f0ea87e9c5f684a977c25616f3154747eeaa18fb31e5e3f",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.55,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:e900af6fa8b9947d8758bd2a31f09056a64bbe8deccdca7e50b65b91daad5aa6",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 28.55,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:4ac53a6e6d0d2a9620ab154cd593ef286d7bfd916f544b0fdb5b804591c2d28a",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 36.5,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:8ea69b0eb11ca13282d06c9aeebf3ce86c317456bad6e0712ff6af5b57e71126",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 36.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:58beb0f30812a55f140a5814bf3c0e053f88994a6bb8d9acce08deeccefa5bab",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 36.5,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:e2b0792c53df1e2d6db027960ae092bc4df490a4755bc7f696c469c996b638d0",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 36.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:305ab53a152cc0bc0c5cd756a4b83f97a16bcd5fa2f2511695cb8c4f787c72ed",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 36.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 41.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 42.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 43.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 43.4,
+              "y": 32.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:70a01186074138c34837a67759be6a01fa1e784209545e55bf3e42447e2204f2",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 43.4,
+              "y": 32.5,
+              "h": 5
+            },
+            {
+              "x": 43.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 42.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 41.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 36.5,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:bfb14d91036e10829a25f6b08aac80b3f9719a4deea6001df829ca2851f51cec",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 36.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 41.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 42.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 43.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 43.4,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 43.4,
+              "y": 32.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:bca73b39310b688453bc74f2f705ccda9d9c420c7f20097a98438bed1378bcaf",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 43.4,
+              "y": 32.5,
+              "h": 5
+            },
+            {
+              "x": 43.4,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 43.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 42.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 41.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 36.5,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        }
+      ],
+      "work": {
+        "geometry": {
+          "pathChecks": 308,
+          "pathSegments": 74,
+          "coverageWork": 212964
+        },
+        "capabilities": {
+          "pathChecks": 3,
+          "pathSegments": 0,
+          "coverageWork": 2055
+        },
+        "total": {
+          "pathChecks": 311,
+          "pathSegments": 74,
+          "coverageWork": 215019
+        }
+      }
+    },
+    {
+      "options": {
+        "quarterTurn": 1,
+        "translation": {
+          "x": 32,
+          "y": 32,
+          "h": 5
+        }
+      },
+      "contextId": "room-bundle-context:dcbbee6624785eb6bfbd9a90fc75353da779134c212e7dd5839a5a1dfebf5f71",
+      "bundleId": "room-bundle:00fa6554c73ef637f6ebaf5eedbf3f899e91c92fd4a888cc2e7c4e5dd3ffabb5",
+      "saved": {
+        "bytes": 1953186,
+        "sha256": "2a0d6d9b11010f033db6c24eabffe18cf72ca31b6d5dc4504f48dcb096340cdd"
+      },
+      "floors": [
+        {
+          "floorId": "bundle.l3-dry-floor",
+          "surfaceH": 5
+        }
+      ],
+      "seams": [
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "counterweight-side-room-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "counterweight-side-room-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "counterweight-side-room-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "counterweight-side-room-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "dead-letter-drain-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 41.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 42.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 43.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dead-letter-drain-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 43.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 42.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 41.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "dead-letter-drain-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 41.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 42.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 43.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dead-letter-drain-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 43.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 42.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 41.95,
+              "h": 5
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "witnessId": "bundle-path:6c47aceb3b471e3df8b22b5c4c495767750fbc4134ad76736a03385d5a349b0c",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.55,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:f7aa98422926f862a90ee9c8c43b95a128eba5a6456f8a6c7717fa7f2d76b084",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 28.55,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:19c3cf27d2472fb95195690eba3f607a20a25dc1d306c8efbebbff2d58bbadd3",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.55,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:b93fd446923d8b3308cfd7d2524e552d681062a51cd209420d814a2f68751b5d",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 28.55,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:45be6135e4d6439cb91ab01c80aa013c9b227553f4cfd869371f8c30cf9e68c6",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 36.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:10ed1253eca3983b5be99098082a2053b79f699f75b60dcaf2fdcd5067e45772",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 36.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:5ed9f923043db3652e64048159874c6804212c21e99438a026243b5e779adf2b",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 36.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:a781908126a39f3746b96bb0ec12c4b41642c48a36eaf617e9f29900dca83d44",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 36.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:a67c6f3d4873c205120d773a01377b544add24e60fd32b3468f9bb8775ca07a6",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 36.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 41.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 42.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 43.05,
+              "h": 5
+            },
+            {
+              "x": 31.5,
+              "y": 43.4,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:5f70525949f2e106407a8f99862267b383fc959ca35036c605e8aa9c5c8084bc",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 31.5,
+              "y": 43.4,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 43.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 42.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 41.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 36.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:3794a6c085afb9462b2b01160e6902f18516a2f72d16dc3689b31f9b43d0c9ee",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 36.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 41.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 42.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 43.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 43.4,
+              "h": 5
+            },
+            {
+              "x": 31.5,
+              "y": 43.4,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:10f94cc5b814af324cf0529ada411f74af8f317dd5dd95dc4d785ee74b2cf226",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 31.5,
+              "y": 43.4,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 43.4,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 43.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 42.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 41.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 36.5,
+              "h": 5
+            }
+          ]
+        }
+      ],
+      "work": {
+        "geometry": {
+          "pathChecks": 314,
+          "pathSegments": 74,
+          "coverageWork": 217106
+        },
+        "capabilities": {
+          "pathChecks": 3,
+          "pathSegments": 0,
+          "coverageWork": 2055
+        },
+        "total": {
+          "pathChecks": 317,
+          "pathSegments": 74,
+          "coverageWork": 219161
+        }
+      }
+    },
+    {
+      "options": {
+        "quarterTurn": 2,
+        "translation": {
+          "x": 32,
+          "y": 32,
+          "h": 5
+        }
+      },
+      "contextId": "room-bundle-context:c67a411fdd2a5d222a5f9f976c107ab8a43ae8ad410219a6fc159842ac3735d6",
+      "bundleId": "room-bundle:2a5c60feb0d348438bb0e5561aa6ae440d4b53bcc95cda613dc252b270a9db41",
+      "saved": {
+        "bytes": 1953186,
+        "sha256": "7dcf544443965387770832e789576291794d3ddd01dda6e7f1aeadd34ba09fd9"
+      },
+      "floors": [
+        {
+          "floorId": "bundle.l3-dry-floor",
+          "surfaceH": 5
+        }
+      ],
+      "seams": [
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "counterweight-side-room-v1",
+          "points": [
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "counterweight-side-room-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "counterweight-side-room-v1",
+          "points": [
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "counterweight-side-room-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "dead-letter-drain-v1",
+          "points": [
+            {
+              "x": 22.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 21.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 20.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dead-letter-drain-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 20.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 21.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 22.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "dead-letter-drain-v1",
+          "points": [
+            {
+              "x": 22.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 21.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 20.95,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dead-letter-drain-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 20.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 21.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 22.05,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "witnessId": "bundle-path:56711c64edb01bc3501458adf3966cbf31b201f6d918ac9c161f2009bffc4d21",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.45,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:1efc48a83d7db0ee03783bf5cf4acabde7153f0754745b33016766ad671bd462",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 35.45,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:7652700bd62d845f31469d6afbab37a6fbe8bc249eaeedbebfdb345099eaca6c",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.45,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:96eb53f585ab20e3e58828ea242dba2243450c9eef07404f8abf1028f2e8f8a1",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 35.45,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 35.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 34.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 33.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:d077a579fdddf6960d75dc8db29ff9e93226f77a6743c947df6399aec7d34b1e",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 27.5,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:fd37ce8b077ef8550687c391ffbcf496d921483238fbcaffd911c46d2a9ede24",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 27.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:e625cca5db32f535a9cf446aa98e3fb21b6043e82d311ca422ec45c1d8f26c11",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 27.5,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:325f4b448226a9f978c0f26f3d6b7eed0d2bb34d4c5c3abea9addc9f6423d6ee",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 27.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 28.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 29.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 30.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:453f6277453a2f07d900b17870e1686aefb155a88368fb1780bd28e1958673b2",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 27.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 22.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 21.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 20.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 20.6,
+              "y": 31.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:d760c15a8888e8adec7dabb7274349207137d875bfdfce3ffef8693c4c74cd10",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 20.6,
+              "y": 31.5,
+              "h": 5
+            },
+            {
+              "x": 20.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 21.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 22.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 27.5,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:a09c8f657f5a42710a864b9868e1b4b2b650452ebea23dd176ea4b8b39da8e0a",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 27.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 22.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 21.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 20.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 20.6,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 20.6,
+              "y": 31.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:97ee5012aedd0b77fa1eb2e58e76fb0218fc86fdd23c72f386d022b986ca1f79",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 20.6,
+              "y": 31.5,
+              "h": 5
+            },
+            {
+              "x": 20.6,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 20.95,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 21.5,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 22.05,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 27.5,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        }
+      ],
+      "work": {
+        "geometry": {
+          "pathChecks": 308,
+          "pathSegments": 74,
+          "coverageWork": 212964
+        },
+        "capabilities": {
+          "pathChecks": 3,
+          "pathSegments": 0,
+          "coverageWork": 2055
+        },
+        "total": {
+          "pathChecks": 311,
+          "pathSegments": 74,
+          "coverageWork": 215019
+        }
+      }
+    },
+    {
+      "options": {
+        "quarterTurn": 3,
+        "translation": {
+          "x": 32,
+          "y": 32,
+          "h": 5
+        }
+      },
+      "contextId": "room-bundle-context:1e233e9a0d4c8a93ba84c514c6cfafd9c115f51ad4dab6640390c1ec01cfc20c",
+      "bundleId": "room-bundle:53ae79ee8c5a3d12a21e1a4a4c33318728439746c758bfd140ad7ab921a33519",
+      "saved": {
+        "bytes": 1953188,
+        "sha256": "e9d12e0a252cdfd06435c23bb81072350da0f951825be25a13011f19fc9b82a5"
+      },
+      "floors": [
+        {
+          "floorId": "bundle.l3-dry-floor",
+          "surfaceH": 5
+        }
+      ],
+      "seams": [
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "counterweight-side-room-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "counterweight-side-room-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "counterweight-side-room-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-counterweight",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "counterweight-side-room-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "choked-arch-approach-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "hub-lime-return",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "choked-arch-approach-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "dead-letter-drain-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 22.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 21.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 20.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "ordinary-standing-square-v1",
+          "fromInstanceId": "dead-letter-drain-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 20.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 21.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 22.05,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dry-masonry-vaulted-bay-v1",
+          "toInstanceId": "dead-letter-drain-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 22.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 21.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 20.95,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "mateId": "lime-far-drain",
+          "profileId": "declared-lane-square-100-240-v1",
+          "fromInstanceId": "dead-letter-drain-v1",
+          "toInstanceId": "dry-masonry-vaulted-bay-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 20.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 21.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 22.05,
+              "h": 5
+            }
+          ]
+        }
+      ],
+      "paths": [
+        {
+          "witnessId": "bundle-path:6e21a015779d7f98283167480a234ecf652395601307f2ec9c0b39975fe0542b",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.45,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:29970f7e63551c1003c4e14cd4c357297bc19477cb6983a0c7fee1733e99ae28",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 35.45,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:5cc8fa7002d1fe3dff0140aeeedd7fbd53d46c770558c78200721a0ac9cbce2f",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.45,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:3bddf8c1653a73c01fd328222abc449c902db84a8ac769d2058fcd556cdb2a09",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 35.45,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 35.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 34.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 33.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:ddf3b9df439f8fea60012bb0d931b927cf264785c3928a2d2413f2c45aee4d57",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 27.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:62d6f1211fc921c14ad9d8c57df56917770deaf1c4eac61d79a5e1ed7e41d578",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 27.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:10859e41207f8397172c464dfb45bc2a7750d84af04ec934935e77c4ca0afee8",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 27.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:535d28f241833fa7aa78913191e42cf8920fb1bb5a646821aaf201eb5f5b72e8",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 27.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 28.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 29.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 30.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 32,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:a6c1a79ea440c4f9883a8de6c6e687826b8c45bce8c6f83a6af20b0cea4887d3",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 27.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 22.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 21.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 20.95,
+              "h": 5
+            },
+            {
+              "x": 32.5,
+              "y": 20.6,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:5b3f104e01130e5bbb4e5bffdbde56c5a1aa71b35519b650e4be83d4c3ad5691",
+          "profileId": "ordinary-standing-square-v1",
+          "points": [
+            {
+              "x": 32.5,
+              "y": 20.6,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 20.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 21.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 22.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 27.5,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:1f2a7deec513a7417cadf2b79c22a8cccd9d0f41579ad03733a5af7e94e82024",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32,
+              "y": 27.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 22.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 21.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 20.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 20.6,
+              "h": 5
+            },
+            {
+              "x": 32.5,
+              "y": 20.6,
+              "h": 5
+            }
+          ]
+        },
+        {
+          "witnessId": "bundle-path:782d570a63ffb50f46124fe66562a7ae8805d83f92ad2cfef3d477ef9a1a29f6",
+          "profileId": "declared-lane-square-100-240-v1",
+          "points": [
+            {
+              "x": 32.5,
+              "y": 20.6,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 20.6,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 20.95,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 21.5,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 22.05,
+              "h": 5
+            },
+            {
+              "x": 32,
+              "y": 27.5,
+              "h": 5
+            }
+          ]
+        }
+      ],
+      "work": {
+        "geometry": {
+          "pathChecks": 314,
+          "pathSegments": 74,
+          "coverageWork": 217106
+        },
+        "capabilities": {
+          "pathChecks": 3,
+          "pathSegments": 0,
+          "coverageWork": 2055
+        },
+        "total": {
+          "pathChecks": 317,
+          "pathSegments": 74,
+          "coverageWork": 219161
+        }
+      }
+    }
+  ],
+  "negatives": [
+    {
+      "name": "nanometre support gap",
+      "code": "BUNDLE_SEAM_UNAVAILABLE",
+      "path": "/seams/hub-counterweight",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "nanometre mating plane displacement",
+      "code": "BUNDLE_MATE_PLANE",
+      "path": "/mates/hub-counterweight",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "same normals",
+      "code": "BUNDLE_PORT_SETBACK",
+      "path": "/instances/choked-arch-approach-v1",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "mismatched full lane",
+      "code": "BUNDLE_PORT_DATA",
+      "path": "/instances/choked-arch-approach-v1",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "wrong floor map",
+      "code": "BUNDLE_FLOOR_MAP",
+      "path": "/instances/choked-arch-approach-v1",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "nonempty mechanism reservation",
+      "code": "BUNDLE_RESERVED_CONTENTS",
+      "path": "/instances/counterweight-side-room-v1",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "thin seam barrier",
+      "code": "BUNDLE_SEAM_UNAVAILABLE",
+      "path": "/seams/hub-counterweight",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "nanometre full lane headroom deficit",
+      "code": "BUNDLE_SEAM_UNAVAILABLE",
+      "path": "/seams/hub-counterweight",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "whole barrier despite clear standing pads",
+      "code": "BUNDLE_INTERNAL_PATH_UNAVAILABLE",
+      "path": "/paths/lime-far-drain",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "path check budget",
+      "code": "BUNDLE_PATH_BUDGET",
+      "path": "/work",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "segment budget",
+      "code": "BUNDLE_SEGMENT_BUDGET",
+      "path": "/work",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "coverage budget",
+      "code": "BUNDLE_COVERAGE_BUDGET",
+      "path": "/work",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "extent budget",
+      "code": "BUNDLE_EXTENT",
+      "path": "/geometry/bounds",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "wrong context",
+      "code": "BUNDLE_CONTEXT",
+      "path": "/context",
+      "acceptedSaveUnchanged": true
+    },
+    {
+      "name": "constructor byte budget",
+      "code": "DATA_BUDGET",
+      "path": "/",
+      "acceptedSaveUnchanged": true
+    }
+  ],
+  "persistence": {
+    "constructorLoadBudgetShared": true,
+    "declinedWritePreservesSave": true
+  },
+  "work": {
+    "geometry": {
+      "pathChecks": 308,
+      "pathSegments": 74,
+      "coverageWork": 212964
+    },
+    "capabilities": {
+      "pathChecks": 3,
+      "pathSegments": 0,
+      "coverageWork": 2055
+    },
+    "total": {
+      "pathChecks": 311,
+      "pathSegments": 74,
+      "coverageWork": 215019
+    }
+  },
+  "guarantees": {
+    "fixedSelectedGeometryValidated": true,
+    "sourceLedgerPreserved": true,
+    "wholeFootSupportProved": true,
+    "ordinaryBodyPathsProved": true,
+    "fullDeclaredLanePathsProved": true,
+    "seamUnionProved": true,
+    "sourcePermissionEvaluated": false,
+    "sourceEntryBound": false,
+    "storyExecuted": false,
+    "nativeProviderProved": false,
+    "renderedGeometryProved": false,
+    "campaignPlacementProved": false
+  },
+  "limitations": [
+    "Pure conservative square swept boxes and exact finite rectangle unions; no installed SDK motion proof.",
+    "Candidate inspection never authenticates changed source; complete decoder reconstructs fixed input and compares every field.",
+    "Source conditions/actions/effects remain original unevaluated data; all outside counterparts and unsupported low/wet/Crawl capabilities stay unbound.",
+    "Visual manifests are separate identities. No composed rendering, campaign, source entry or items."
+  ]
+}
