@@ -444,8 +444,11 @@ Coder's [complete installed bundle matrix](../reviews/2026-11-29-c69-bundle-matr
 and [pure placement matrix](../reviews/2026-11-29-c610-placement-matrix.md) are
 accepted at their separate boundaries. The current
 [fourteen-form catalogue project](../contracts/measured-catalogue-v10-v1.md)
-has a fixed [low Gallery interface/example](../reviews/2026-11-29-c611-catalogue-interface.md);
-complete local input, evidence and restore validation remain in progress.
+has [complete pure local evidence and restore validation](../reviews/2026-11-29-c611-fourteen-catalogue.md),
+preserving its original [low Gallery interface/example](../reviews/2026-11-29-c611-catalogue-interface.md).
+The next Coder project is a separate
+[installed low-Gallery pilot](../contracts/measured-catalogue-native-first-v1.md);
+the other catalogue forms remain pending at that new native boundary.
 Artist's [first mineral shelf](../reviews/2026-11-29-a5-l9-first.md) is accepted
 as empty measured authoring. The next [mineral component pair](../contracts/mineral-room-pair-v1.md)
 adds the independent YellowHall while preserving the shelf and all earlier

@@ -116,9 +116,11 @@ measured authoring form. Its low physical ridge and separate empty-air query
 envelope retain finite support without adding a ceiling or exterior floor.
 YellowHall remains a proposal for the next component pair.
 The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
-pins the fourteen-form v10 input and exposes one actual low Gallery example.
-Complete catalogue validation remains in progress; earlier runtime selections
-and the newer mineral authoring selection retain their separate identities.
+now has [complete fourteen-form pure evidence](docs/reviews/2026-11-29-c611-fourteen-catalogue.md).
+It retains all original source records, independent local floors, actual lane
+heights and complete bounded restore. Six wider Drain paths remain explicitly
+unbound. Earlier runtime selections and the newer mineral authoring selection
+retain their separate identities; source effects and special items stay deferred.
 The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
 joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed
