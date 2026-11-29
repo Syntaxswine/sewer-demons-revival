@@ -115,5 +115,12 @@ export function encodeL3RoomBundle(input:L3RoomBundle,expectedContextId?:string)
 export function decodeL3RoomBundle(text:string,expectedContextId?:string):L3RoomBundle;
 export type BundleStoreResult=Readonly<{ok:true;bundle:L3RoomBundle}>|Readonly<{ok:false;code:string;diagnostics:readonly {readonly code:string;readonly path:string;readonly message:string}[]}>;
 export interface L3RoomBundleStore {snapshot():L3RoomBundle|null;save():string|null;generate(options?:L3RoomBundleOptions):BundleStoreResult;load(text:string):BundleStoreResult}
-/** persist is synchronous literal-true only. Async outcomes refuse and are observed. */
+/**
+ * persist is a trusted synchronous literal-true callback; async outcomes refuse.
+ * Actual Promises are observed only when intrinsic Promise.prototype.then can
+ * attach observers. Throwing/incompatible constructor or Symbol.species may
+ * prevent observation: the save stays unchanged, but host-owned rejection can
+ * still follow the host's unhandled-rejection policy. Unrelated asynchronous
+ * work is also the callback's responsibility. No Promise is modified.
+ */
 export function createL3RoomBundleStore(options?:{saved?:string|null;contextId?:string;persist?:(saved:string)=>unknown}):Readonly<L3RoomBundleStore>;

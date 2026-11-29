@@ -144,10 +144,23 @@ selected request and limits. The store defaults to the default bundle context;
 use `getL3RoomBundleContext(options).contextId` for another proper transform.
 Candidate validation finishes before persistence. Failed construction,
 wrong-context/tampered/budget load, declined write or reentrant load preserves
-the prior object and exact bytes. Asynchronous persistence is refused; actual
-resolved/rejected Promises are observed without adopting their outcome or
-changing process-wide rejection policy. The isolated strict-child regression
-checks that a rejected write cannot terminate a later event-loop turn.
+the prior object and exact bytes. `persist` is a trusted synchronous callback.
+Asynchronous persistence never commits: ordinary actual Promises which permit
+intrinsic `Promise.prototype.then` observation are observed and return
+`PERSISTENCE_REFUSED`. Shadowing their `.then` or `.catch` does not affect that
+intrinsic observation. The ordinary rejected-write strict-child regression
+checks that this supported case continues to a later event-loop turn.
+
+Intrinsic observation still reads the returned Promise's `constructor` and
+`Symbol.species`. If an altered throwing/incompatible constructor or species
+prevents attachment, the result is `PERSISTENCE_FAILED` with the exact prior
+save preserved. An unobserved rejected host Promise can then follow the host's
+unhandled-rejection policy, including Node strict-mode process exit. A separate
+isolated child retains that concrete limitation: it records unchanged bytes
+after refusal, then exits before continuation. No caller Promise is modified
+and no process-global rejection handler is installed. The trusted callback
+also owns any unrelated asynchronous work it starts; this adapter does not
+sandbox arbitrary host callbacks.
 
 ```sh
 node tools/room-library/bundle-scenario.mjs --check
