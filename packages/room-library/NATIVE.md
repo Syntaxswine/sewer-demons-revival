@@ -122,7 +122,77 @@ actual encoded-world byte refusal. Extra actor body/floor/context checks retain
 the same round idle contact policy. An extreme valid translation reaches the
 SDK4096m/2048m extent ceilings without rescaling; larger requests refuse.
 
-No self-mated copy fixture or seam is introduced. No service-v2 input, stairs,
+That single-vault proof introduces no self-mated copy fixture or seam. No service-v2 input, stairs,
 campaign placement, source travel, full authored gameplay or renderer proof is
 claimed. The local native evidence does not upgrade the pure library/assembly's
 `nativeProviderProved:false` envelope for arbitrary campaign chunks.
+
+## C6.4: two-vault joining fixture, test tools only
+
+The separate `tools/room-library/joining-fixture.mjs` composes two **unchanged
+reviewed query copies**. It is not a public runtime export or a production bundle
+schema. `/room-library/nautilus`, its validator, body and movement identity stay
+unchanged; that public validator explicitly refuses this test fixture profile.
+The source, game, renderer and current phone preview are unaffected.
+
+Copy `a` mates its far outer collar to copy `b`'s return outer collar. For each
+proper turn `q`, `a` uses translation(16,16,2)m and `b` adds the rotated(0,8,0)m
+offset. Both full original native definitions, their source/query/library/core
+identities and transforms are retained. There is no mirroring, rescaling, cap
+removal, wall cutting, support filling or geometry repair. These are two geometry
+test instances referencing the **same** original form, with zero new canonical
+places, campaign instances, source-entry triggers, items or gameplay behavior.
+
+Each joined world has366 original surfaces: ten finite flat supports and356
+blockers. Both source-local `floor.dry-bay` identities map through their distinct
+original native floor IDs to **one declared common physical floor** at2m. No
+narrative layer becomes a floor. Derived native/instance IDs have full reverse
+source mappings and fit the SDK96-character limit. The complete world, encoded
+world string, empty interactions, both definitions, floor mappings, ports,
+matched seam, unmatched ends and exact guard policy are immutable identity fields.
+
+Mating checks exact coincident planes, opposite normals, equal1m lanes and2.4m
+headroom. The seam's entire approach-to-approach square swept envelope must have
+exact support union and no positive-volume obstruction at the full declared
+height. Public SDK **box** queries independently check both lane directions and
+all three1m-square landings (two approaches and seam). Ordinary movement retains
+the1.75m/radius0.25m/speed2.4m/s disc-slide policy, conservative square support,
+actual public solver segments and0.25s input bound. Box lane measurement does
+not replace the player's round contact policy.
+
+The installed scenario walks centre-to-centre in both directions under all four
+proper turns. It reaches the **exact seam** by actual SDK movement, saves the
+complete fixture/world and actor, restores quietly, and continues. Four complete
+forward seam checkpoints are retained in
+[checkpoints.json](../../source/room-library/evidence/a5-join-fixture/checkpoints.json);
+eight forward/backward seam restores execute in the proof. The
+[report](../../source/room-library/evidence/a5-join-fixture/report.json) retains
+the real movement segments, reverse mappings, full-lane results, bends and raw
+negative-query outcomes. Both unmatched outer ends remain unavailable.
+
+Restoration independently validates **both original single-vault definitions**,
+rechecks the seam and compares the entire retained fixture against its exact
+composition. An attacker cannot replace an original, weaken a guard, rename a
+floor, remove a distant surface, narrow the saved lane, connect an outer end or
+reseal a modified world. Validation returns the checked saved artifact; a turn
+alone is not a save or a reconstruction fallback. The complete encoded-world
+string must also match public SDK serialization exactly. Checkpoints additionally
+bind fixture/world/actor/body/floor and validate real idle support/contact.
+
+The negative worlds are explicit **unaccepted fault injections**. They include
+mispositioned copies, same-facing ports, lane mismatches, seam gaps, thin blockers
+and headroom deficits. Raw pinned SDK results are reported separately: its
+reference query admits the tested1nm support gap and1nm headroom deficit, while
+the fixture's exact support/positive-volume guards refuse both. A1cm gap/deficit
+is also tested. No tolerance is changed in the engine, and no defect is repaired
+or accepted into a fixture. These observations describe the recorded probes,
+not a general claim that the SDK accepts every gap of a given size.
+
+Run the same offline `npm run test:room-native -- --core-archive PATH/core.tgz`.
+It executes the existing C6.3 scenarios unchanged, then the joining fixture.
+Game packing still excludes all test tools and evidence; the task-owned consumer
+receives the explicitly selected test driver separately. All core/game payload
+hashes, installed file sets and reachable public imports are checked. A replay
+source manifest is retained with the proof archives before disposable consumers
+are removed. No helper/server, new production route, service-v2/L3 input,
+renderer or publication work is introduced by this packet.

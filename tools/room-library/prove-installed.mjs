@@ -30,15 +30,33 @@ try{
   npm(['install','--offline','--ignore-scripts','--package-lock=false','--no-audit','--no-fund','--legacy-peer-deps',coreTar,gameTar],consumer);
   const coreMetadata=['package.json','package-provenance.json'].map(path=>{const bytes=execFileSync('tar',['-xOf',coreTar,'package/'+path],{windowsHide:true,maxBuffer:4_000_000,timeout:30_000});return {path,bytes:bytes.length,sha256:hash(bytes)};});
   writeFileSync(join(consumer,'proof-input.json'),JSON.stringify({gameFiles,coreMetadata}));
-  for(const name of ['installed-consumer.mjs','native-scenario.mjs','native-contacts.mjs'])copyFileSync(join(root,'tools/room-library',name),join(consumer,name));
+  const replay=join(task,'replay');mkdirSync(replay);
+  const proofSources=['installed-consumer.mjs','native-scenario.mjs','native-contacts.mjs','joining-fixture.mjs','joining-scenario.mjs','prove-installed.mjs'].map(name=>{
+    const source=join(root,'tools/room-library',name),bytes=readFileSync(source);copyFileSync(source,join(replay,name));
+    if(name!=='prove-installed.mjs')copyFileSync(source,join(consumer,name));return {path:'replay/'+name,sha256:hash(bytes),bytes:bytes.length};
+  });
+  const consumerInputs=['package.json','proof-input.json'].map(name=>{const source=join(consumer,name),bytes=readFileSync(source);copyFileSync(source,join(replay,name));return {path:'replay/'+name,sha256:hash(bytes),bytes:bytes.length};});
+  writeFileSync(join(replay,'manifest.json'),JSON.stringify({scope:'Task-owned proof source/restart record; not game payload.',node:process.version,
+    archives:[{path:'../archives/nautilus-engine-core-0.10.0.tgz',sha256:hash(readFileSync(coreTar))},{path:'../archives/'+packed.filename,sha256:hash(readFileSync(gameTar))}],proofSources,consumerInputs,
+    restart:{automatic:false,workingDirectory:'Create a fresh task-owned consumer outside every source ancestry.',
+      verify:'Verify retained archive, proof-source and consumer-input hashes before use.',
+      prepare:'Copy package.json, proof-input.json and all replay scripts except prove-installed.mjs into that fresh consumer.',
+      install:['npm','install','--offline','--ignore-scripts','--package-lock=false','--no-audit','--no-fund','--legacy-peer-deps','<absolute retained core archive>','<absolute retained game archive>'],
+      launch:['node','installed-consumer.mjs'],endCondition:'Proof exits; preserve outputs, then remove the owned consumer/cache.',
+      sourceRerun:{workingDirectory:'Exact offered source checkout, not this replay folder.',launch:['node','tools/room-library/prove-installed.mjs','--core-archive','<absolute retained core archive>']}}
+  },null,2)+'\n');
   console.log(run(['installed-consumer.mjs'],consumer).trim());
-  for(const name of ['native-evidence.json','native-definition.json','native-contact-evidence.json','installed-report.json'])copyFileSync(join(consumer,name),join(task,name));
+  for(const name of ['native-evidence.json','native-definition.json','native-contact-evidence.json','joining-checkpoints.json','joining-report.json','installed-report.json'])copyFileSync(join(consumer,name),join(task,name));
   for(const [produced,saved]of [['native-evidence.json','early-query.json'],['native-definition.json','early-definition.json'],['native-contact-evidence.json','contacts.json']]){
     const reference=join(root,'source/room-library/evidence/a5-native',saved);
     if(existsSync(reference))assert.equal(hash(readFileSync(join(task,produced))),hash(readFileSync(reference)),'Committed native checkpoint drift: '+saved);
   }
+  for(const [produced,saved]of [['joining-checkpoints.json','checkpoints.json'],['joining-report.json','report.json']]){
+    const reference=join(root,'source/room-library/evidence/a5-join-fixture',saved);
+    if(existsSync(reference))assert.equal(hash(readFileSync(join(task,produced))),hash(readFileSync(reference)),'Committed TEST ONLY joining fixture drift: '+saved);
+  }
   const report=JSON.parse(readFileSync(join(task,'installed-report.json'),'utf8'));
   report.archives={core:{path:'archives/'+basename(coreTar),sha256:hash(readFileSync(coreTar)),bytes:readFileSync(coreTar).length},game:{path:'archives/'+basename(gameTar),sha256:hash(readFileSync(gameTar)),bytes:readFileSync(gameTar).length}};
-  report.gamePayload=gameFiles;report.toolchain={node:process.version,npm:npm(['--version'],consumer).trim()};
+  report.gamePayload=gameFiles;report.proofSources=proofSources;report.toolchain={node:process.version,npm:npm(['--version'],consumer).trim()};
   writeFileSync(join(task,'installed-report.json'),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify({proofDirectory:task,archives:report.archives}));
 }finally{for(const p of [consumer,stage,cache])dispose(p);}
