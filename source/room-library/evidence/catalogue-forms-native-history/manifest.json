@@ -1,0 +1,88 @@
+{
+  "schemaVersion": 1,
+  "profile": "catalogue-forms-native-first-history-v1",
+  "sourceCommit": "f6d1a3b4d2324c0505162807839f08f5d1595df2",
+  "tree": "b698fd92691423fc3bafbd87a389d29ba83657b5",
+  "gameArchive": {
+    "bytes": 4179284,
+    "sha256": "43141d46ce5ea1faa991b058c98afafad95af12b2d888e3aaa5c48171f9d4d39"
+  },
+  "coreArchive": {
+    "bytes": 1927595,
+    "sha256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20"
+  },
+  "tools": [
+    {
+      "path": "tools/room-library/catalogue-forms-native-consumer.mjs",
+      "bytes": 4477,
+      "sha256": "aceaf041b267a80d3fa92c467475bc3bc9c02ee85705d25f6904f6bb49ddfc03"
+    },
+    {
+      "path": "tools/room-library/catalogue-forms-native-first.mjs",
+      "bytes": 16775,
+      "sha256": "6df2c7f551f4b744ed329ed0e8e8c3ca32dd799c7fab4dac52ad7273a9402054"
+    },
+    {
+      "path": "tools/room-library/catalogue-form-native-audit.mjs",
+      "bytes": 2225,
+      "sha256": "bd9fa090dd7e2af995739686272538849780b69c5b5aa5c1dbbf1d0eefcfbd53"
+    },
+    {
+      "path": "tools/room-library/gallery-matrix-geometry.mjs",
+      "bytes": 3829,
+      "sha256": "4a0d8a5c889c076f235cd0f0400d5e66e7a8f03d037fcf69dd23303ef5fa4d1f"
+    },
+    {
+      "path": "tools/room-library/placement-matrix-geometry.mjs",
+      "bytes": 11428,
+      "sha256": "0c9c2b2ba5bd478bbc0a2494e01d70da3f336c07a3bc7f2d5b81ffabe5c6d4eb"
+    },
+    {
+      "path": "tools/room-library/prove-catalogue-forms-native.mjs",
+      "bytes": 7446,
+      "sha256": "7f393a9ff4bcb05958a56761d292062fc296e2314382eb49a8fd81d5a69103af"
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "source/room-library/evidence/catalogue-forms-native-laf-first/definition.json",
+      "bytes": 1050062,
+      "sha256": "1ca5ee4306f9b66efdf4aa803dfd4101fced18daacde8b11024ca3f01b2bed84"
+    },
+    {
+      "path": "source/room-library/evidence/catalogue-forms-native-laf-first/checkpoint.json",
+      "bytes": 1050852,
+      "sha256": "4090e22abfeb41c87ce0748fff43f9e6b41b095bf40a809f89ff6c3d5cf6d2e1"
+    },
+    {
+      "path": "source/room-library/evidence/catalogue-forms-native-laf-first/contact-checkpoint.json",
+      "bytes": 1050877,
+      "sha256": "d9e6745f989b1d590fab1957813bf7dc19eeaf0341571b41c49bdcb351c3a18f"
+    },
+    {
+      "path": "source/room-library/evidence/catalogue-forms-native-laf-first/report.json",
+      "bytes": 101028,
+      "sha256": "c914ece09dc6f3b0b414806a5e3a5ef6571af5114f4060e4a5fab36c0c494f52"
+    }
+  ],
+  "inputs": [
+    {
+      "path": "source/room-library/evidence/catalogue-forms-native-history/proof-input.original.json",
+      "bytes": 28784,
+      "sha256": "0b166fb527a159e8c583a9e594cf9e10802623ec3a4851f429828b23fb5ff2a8"
+    },
+    {
+      "path": "source/room-library/evidence/catalogue-forms-native-history/consumer-package.original.json",
+      "bytes": 550,
+      "sha256": "81b53470cfdf8e75e921eca28f63bf53034f25900a2d5ec7b318073c9de697d9"
+    }
+  ],
+  "restart": {
+    "prepare": "Supply exact original archives; verify all tools/inputs and install offline in a SEPARATE owned consumer outside source ancestry.",
+    "command": [
+      "node",
+      "catalogue-forms-native-consumer.mjs"
+    ],
+    "scope": "Original one-LAF producer including thirteen pending-form refusals; historical availability only."
+  }
+}

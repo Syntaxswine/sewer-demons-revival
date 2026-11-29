@@ -1,4 +1,9 @@
-# First general catalogue-form native provider
+# Historical first general catalogue-form native provider
+
+This guide describes the preserved FIRST gate. Current fourteen-form evidence
+and availability are documented in [CATALOGUE-FORMS-FULL.md](CATALOGUE-FORMS-FULL.md).
+Run this original first proof against its exact historical package/tools as
+recorded there; its thirteen pending refusals are not current availability.
 
 `sewer-demons-revival/room-library/catalogue/forms/nautilus` is a distinct
 opt-in provider/profile for the accepted fixed-v10 catalogue. Only

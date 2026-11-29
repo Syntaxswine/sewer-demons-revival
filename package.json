@@ -35,6 +35,7 @@
   "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}, "@nautilus-engine/renderer":{"optional":true}},
   "engines": {"node": ">=22"},
   "scripts": {
+    "test:catalogue-forms-full": "node tools/room-library/prove-catalogue-forms-full.mjs",
     "test:catalogue-forms-native": "node tools/room-library/prove-catalogue-forms-native.mjs",
     "test:catalogue-native": "node tools/room-library/prove-catalogue-native.mjs",
     "check": "node tools/migration/check.mjs",
