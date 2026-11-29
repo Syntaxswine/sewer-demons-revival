@@ -314,6 +314,30 @@ goldens and the required legacy installed suite. The newer Artist v4 authoring
 selection, L6 work, production bundles, campaign instances, source entry,
 unique items, renderer and Pages remain outside this assignment.
 
+The [first native-set interface/example](../reviews/2026-11-29-c67-set-interface.md)
+is accepted at Coder `cb3c7b3deb45fa25ada6194be191e5151590d45f`. Its SDK-free
+identity describes exactly the fixed six v3 forms. The new optional SDK entry
+enables Counterweight only; five forms remain explicitly pending. The old Sump
+and single-vault profiles/definitions remain unchanged.
+
+Continue from that exact fixed checkpoint with complete installed per-form
+evidence for this same six-form entry. Preserve all first artifacts and keep the
+positive Counterweight checkpoints/context/binding and set identity reproducible
+with availability outside identity. Its first report's five pending refusals
+remain historical: replay them against the retained exact early archive/source,
+not the later enabled package. Availability may record the other five local query
+forms as enabled after their evidence passes; pure metadata alone still proves
+no SDK conformance. Exercise
+all six forms across four proper turns, explicit local/native floors, supported
+standing paths and each full declared lane. Check real contacts/slides, whole-
+step unsupported boundaries, complete context/actor restore and resealed refusal.
+Retain the unsupported Gauge hatch, low choke, finite dry Drain margin, closed
+terminal and unbuilt water/Crawl/exterior endpoints. Preserve old APIs/profiles,
+selectors, pure packet, all previous goldens and exact core pin. Use per-form
+complete files within8MB, rather than widening the bound or compacting state.
+Return one fixed full evidence packet before production joins, campaign/source
+execution, further Artist input, items, renderer or Pages adoption.
+
 U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
 coverage, source identity, co-location and deterministic ordering headlessly.
 Its later offline report should let the user inspect a form, its reference art,
