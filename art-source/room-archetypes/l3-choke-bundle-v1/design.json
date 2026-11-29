@@ -1,0 +1,87 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-l3-bundle-feasibility-v1",
+  "proposalId": "l3-choke-lime-terminal-drain-v1",
+  "assignmentCommit": "d7f2ac9292d9bdd1e27cc90eb382e5902420867d",
+  "status": "proposal-for-architect-review",
+  "primaryContentIds": ["TheChokedArch", "TheCounterweight", "TheLimeVault", "TheDeadLetterDrain"],
+  "boundaryPassageIds": ["TheGreatSink", "TheCorkscrew", "TheCrawl", "TheCrawlCleared", "TheCisternOverflow"],
+  "frame": {
+    "units": "proposed-metres",
+    "axes": "right-handed x,y horizontal / h up",
+    "origin": "proposed ChokedArch approach-hub centre at h0",
+    "positiveY": "toward proposed low choke, not source compass north",
+    "h0": "comparison datum for this proposal; only unchanged LimeVault has measured floor support",
+    "narrativeLevel": "L3, not a physical-floor number",
+    "allowedWholeBundleTransforms": "translation and quarter turns with determinant+1; no mirror or scale"
+  },
+  "bodyIntent": {"bodyProfileId": "human-standing-175-v1", "heightM": 1.75, "radiusM": 0.25, "laneWidthM": 1.0, "laneHeightM": 2.4, "certifiesMotion": false},
+  "acceptedLimeVault": {
+    "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+    "queryPath": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+    "querySha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215",
+    "authoringPath": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/authoring.json",
+    "visualManifestPath": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+    "physicalFloorId": "floor.dry-bay",
+    "quarterTurns": 3,
+    "translation": {"x": 6.5, "y": 0.0, "h": 0.0},
+    "placementAuthority": "new proposed rigid placement of the unchanged accepted shell",
+    "nearReturn": {"sourceExitId": "TheLimeVault:exit:1", "target": "TheChokedArch", "portId": "port.return", "approachAnchorId": "approach.return"},
+    "farDoor": {"sourceExitId": "TheLimeVault:exit:0", "target": "TheDeadLetterDrain", "portId": "port.far", "approachAnchorId": "approach.far"},
+    "sourceTriggersBound": false,
+    "neighborSeamsMated": false
+  },
+  "regions": [
+    {"id": "choke.approach-hub", "contentId": "TheChokedArch", "role": "proposed-ordinary-standing-space", "bounds": {"min": {"x": -2.5, "y": -2.5, "h": 0.0}, "max": {"x": 2.5, "y": 2.0, "h": 2.8}}, "supportStatus": "unbuilt", "standingClearanceProved": false, "storyAnchor": {"x": 0.0, "y": -0.8, "h": 0.0}, "note": "One approach region of ChokedArch, not an added room. Both side branches remain before the low choke."},
+    {"id": "counterweight.side-room", "contentId": "TheCounterweight", "role": "proposed-tall-side-room", "bounds": {"min": {"x": -6.0, "y": -1.0, "h": 0.0}, "max": {"x": -2.5, "y": 1.0, "h": 5.0}}, "supportStatus": "unbuilt", "standingClearanceProved": false, "storyAnchor": {"x": -3.45, "y": 0.0, "h": 0.0}, "note": "Tall slot and independent return. Exact side, height and footprint are new proposals; upstream relation is retained semantically, without a fluid model."},
+    {"id": "drain.return-side-margin", "contentId": "TheDeadLetterDrain", "role": "possible-firm-silt-margin", "bounds": {"min": {"x": 10.5, "y": -1.5, "h": 0.0}, "max": {"x": 12.0, "y": 1.0, "h": 2.8}}, "supportStatus": "unmeasured-silt-footing; no surface supplied", "standingClearanceProved": false, "storyAnchor": {"x": 11.4, "y": 0.5, "h": 0.0}, "note": "New target for later doorway/footing measurement, not a blanket floor on stagnant water."},
+    {"id": "drain.terminal-chamber", "contentId": "TheDeadLetterDrain", "role": "proposed-enclosure-extent-only", "bounds": {"min": {"x": 10.5, "y": -1.5, "h": -0.5}, "max": {"x": 16.5, "y": 1.5, "h": 2.8}}, "supportStatus": "none", "standingClearanceProved": false, "note": "Outline is not a floor, blocker or measured room. Water/current terminates here; no onward port through the end face."}
+  ],
+  "candidatePortRegions": [
+    {"id": "hub.great-sink", "contentId": "TheChokedArch", "position": {"x": 0.0, "y": -2.5, "h": 0.0}, "outward": {"x": 0, "y": -1}, "inwardAnchor": {"x": 0.0, "y": -1.95, "h": 0.0}, "regionId": "choke.approach-hub", "laneWidthM": 1.0, "laneHeightM": 2.4, "status": "unbuilt-boundary-to-GreatSink"},
+    {"id": "hub.counterweight", "contentId": "TheChokedArch", "position": {"x": -2.5, "y": 0.0, "h": 0.0}, "outward": {"x": -1, "y": 0}, "inwardAnchor": {"x": -1.95, "y": 0.0, "h": 0.0}, "regionId": "choke.approach-hub", "laneWidthM": 1.0, "laneHeightM": 2.4, "status": "proposed-mate-only"},
+    {"id": "counterweight.return", "contentId": "TheCounterweight", "position": {"x": -2.5, "y": 0.0, "h": 0.0}, "outward": {"x": 1, "y": 0}, "inwardAnchor": {"x": -3.05, "y": 0.0, "h": 0.0}, "regionId": "counterweight.side-room", "laneWidthM": 1.0, "laneHeightM": 2.4, "status": "proposed-mate-only"},
+    {"id": "hub.lime-return", "contentId": "TheChokedArch", "position": {"x": 2.5, "y": 0.0, "h": 0.0}, "outward": {"x": 1, "y": 0}, "inwardAnchor": {"x": 1.95, "y": 0.0, "h": 0.0}, "regionId": "choke.approach-hub", "laneWidthM": 1.0, "laneHeightM": 2.4, "status": "proposed-mate-to-unchanged-Lime-port.return"},
+    {"id": "drain.lime-far", "contentId": "TheDeadLetterDrain", "position": {"x": 10.5, "y": 0.0, "h": 0.0}, "outward": {"x": -1, "y": 0}, "inwardAnchor": {"x": 11.05, "y": 0.0, "h": 0.0}, "regionId": "drain.return-side-margin", "laneWidthM": 1.0, "laneHeightM": 2.4, "status": "proposed-mate; actual firm footing/headroom unproved"},
+    {"id": "drain.cistern-turn", "contentId": "TheDeadLetterDrain", "position": {"x": 11.25, "y": -1.5, "h": 0.0}, "outward": {"x": 0, "y": -1}, "inwardAnchor": {"x": 11.25, "y": -0.95, "h": 0.0}, "regionId": "drain.return-side-margin", "laneWidthM": 1.0, "laneHeightM": 2.4, "status": "UNACCEPTED_RETURN_SIDE_JUNCTION; through-silt route and neighbor remain unbound"}
+  ],
+  "reservedVolumes": [
+    {"id": "choke.low-squeeze", "contentId": "TheChokedArch", "role": "unsupported-low-route-envelope", "bounds": {"min": {"x": -1.1, "y": 2.0, "h": 0.0}, "max": {"x": 1.1, "y": 5.0, "h": 1.2}}, "standingAllowed": false, "supportSurface": false, "contents": [], "note": "Proposed low envelope in BOTH source states. No C6 standing port; force/crawl/float capability remains unsupported."},
+    {"id": "choke.air-water-state", "contentId": "TheChokedArch", "role": "future-air-and-fluid-state-reservation", "bounds": {"min": {"x": -1.25, "y": 1.8, "h": -0.4}, "max": {"x": 1.25, "y": 5.2, "h": 1.25}}, "standingAllowed": false, "supportSurface": false, "contents": [], "note": "Bounding reservation is not a fluid plane or air simulation. Dead air remains invisible; archCleared vents it and raises water in original source."},
+    {"id": "counterweight.drop-and-sluice", "contentId": "TheCounterweight", "role": "deferred-machine-state-clearance", "bounds": {"min": {"x": -5.8, "y": -0.8, "h": 0.0}, "max": {"x": -4.2, "y": 0.8, "h": 4.8}}, "standingAllowed": false, "supportSurface": false, "contents": [], "note": "Reserve an empty full-travel envelope. No block, chain, pawls, gate, code, physics, coins or state action is built."},
+    {"id": "drain.stagnant-water-silt", "contentId": "TheDeadLetterDrain", "role": "terminal-wet-volume-reservation", "bounds": {"min": {"x": 12.0, "y": -0.9, "h": -0.5}, "max": {"x": 16.25, "y": 0.9, "h": 0.15}}, "standingAllowed": false, "supportSurface": false, "contents": [], "note": "No moving outflow and no invented water floor. Levels/banks are unmeasured, with no item or collection grant."}
+  ],
+  "terminalFace": {"contentId": "TheDeadLetterDrain", "axis": "x", "coordinate": 16.5, "outwardSign": 1, "continuousBlockedEndIntent": true, "throughPorts": [], "authority": "source terminal stagnant drain and selected picture's unbroken end wall; exact east orientation/plane is proposed"},
+  "externalBoundaries": [
+    {"id": "great-sink", "contentId": "TheGreatSink", "portRegionId": "hub.great-sink", "nativeBinding": "unbuilt neighboring basin/rim"},
+    {"id": "corkscrew", "contentId": "TheCorkscrew", "position": {"x": 0.0, "y": 5.2, "h": 0.0}, "portRegionId": null, "standingPortAllowed": false, "nativeBinding": "unsupported low-route/stair endpoint; source return remains unconditional"},
+    {"id": "cistern", "contentId": "TheCisternOverflow", "portRegionId": "drain.cistern-turn", "nativeBinding": "return-side turn is new interpretation; through-silt connection and external rim/black water unbuilt"},
+    {"id": "crawl", "contentId": "TheCrawl", "passageIds": ["TheCrawl", "TheCrawlCleared"], "position": null, "portRegionId": null, "nativeBinding": "source inbound routes retained; native arrival position/support deliberately unplaced"}
+  ],
+  "stateViews": [
+    {"id": "arch.initial", "passageId": "TheChokedArch", "sourceState": "not ($archCleared)", "description": "Dead air and low squeeze; separate mechanism-side-room choice or force-and-corrupt alternative.", "runtimeImplemented": false},
+    {"id": "arch.cleared", "passageId": "TheChokedArch", "sourceState": "$archCleared", "description": "Vented choke / raised water / floating over worst fall. Source passability is retained, without certifying standing or fluid/crawl motion.", "runtimeImplemented": false},
+    {"id": "counter.initial", "passageId": "TheCounterweight", "sourceState": "not ($archCleared)", "description": "Unoperated seized mechanism; original inline action and random coin behavior remain source only.", "runtimeImplemented": false},
+    {"id": "counter.done", "passageId": "TheCounterweight", "sourceState": "$archCleared", "description": "Block at bottom of travel; same side-room identity and unconditional return.", "runtimeImplemented": false},
+    {"id": "drain.initial", "passageId": "TheDeadLetterDrain", "sourceState": "not ($deadLetterLooted)", "description": "Original coin-bearing silt description; no optional pickup or new collection behavior invented.", "runtimeImplemented": false},
+    {"id": "drain.after-loot", "passageId": "TheDeadLetterDrain", "sourceState": "$deadLetterLooted", "description": "Same terminal drain with original turned-over description; no extra room.", "runtimeImplemented": false}
+  ],
+  "protectedRelations": [
+    {"id": "sides-before-choke", "authority": "source", "text": "Counterweight side room and dry LimeVault approach remain accessible on the approach side of the low choke. The counterweight is upstream in the original system; no precise flow direction is measured."},
+    {"id": "counter-controls-choke", "authority": "source", "text": "The same archCleared state links the side-room action to vented dead air and raised standing water. No art or schema field evaluates it."},
+    {"id": "cleared-and-forced-distinct", "authority": "source", "text": "Arch exit0 requires archCleared. Exit2 is the not-cleared forced alternative and preserves head/filth12 corruption. Both target the same Corkscrew source place, with no standing route certification."},
+    {"id": "near-return-far-door", "authority": "source plus unchanged measured LimeVault", "text": "Lime return/exit1 reaches ChokedArch; far/exit0 reaches DeadLetterDrain. Exact existing port/anchor/mesh bytes stay fixed under one proper rigid placement."},
+    {"id": "drain-terminal", "authority": "source and selected art", "text": "Still water and deposited silt terminate at the blocked end. Overflow remains a distinct source link, not an end-wall opening or a flowing drain."},
+    {"id": "cistern-return-side-turn", "authority": "new proposed interpretation", "text": "Place the through-silt overflow turn near the Lime return approach, before the terminal wet volume. Exact junction/footing/clearance needs acceptance and later measured evidence; otherwise leave the route physically unbound."},
+    {"id": "crawl-inbound-only", "authority": "original source routes", "text": "Both TheCrawl and its TheCrawlCleared state variant enter DeadLetterDrain. Keep exact conditional/asymmetric source edges without inventing a reverse drain-to-Crawl exit or a native arrival point."}
+  ],
+  "materialIntent": {
+    "authority": "new human art direction, not a source geometry constraint",
+    "laterSkinPass": "Use broad split-complementary neutral patches in mud and slime, adapting the hue group to each setting. Let large patches carry emphasis and keep fine marks subordinate.",
+    "targetViews": ["TheChokedArch", "TheDeadLetterDrain"],
+    "sourceDryException": "LimeVault stays dry, caustic and free of wet/soft growth; do not apply slime there.",
+    "acceptedMaterialBytesChanged": false,
+    "newMaterialAssetsProduced": false
+  },
+  "unsupported": ["No new supports, blockers, C6 ports or query/provider geometry exported.", "Every new footprint, headroom and standing pad is an authoring target, not mesh-backed support.", "No standing-clear choke, crawl/float/wade proof, fluid plane, dead-air simulation or source effect execution.", "No counterweight machinery/rig/sequence solution, unique items, cast, rest, collection, coins or rewards.", "No end-wall opening, blanket water floor, fabricated Cistern rim or placed Crawl inlet.", "Source trigger regions/planes and all neighbor bindings remain unbound.", "Proposal is not an extension of the current C6 schema or a four-room production-kit authorization."]
+}
