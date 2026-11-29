@@ -91,6 +91,31 @@ verification policy, separate visual closure, dense/source reduction and
 headless checks. Raise source-fit/interface conflicts early; return one fixed
 two-profile packet before further families or production bundle adoption.
 
+The [full passage-kit pilot](../reviews/2026-11-29-a5-passage-runs.md) is accepted
+at Artist `97481d3d53e94804eeca99bb9a7d59d63e6ab735`. LostConduit and the
+low grated Gallery are independent source places sharing real fixed components;
+AreaGrate remains co-located. The separate v4 selection contains eight measured
+forms, without changing C6's accepted six-form input or native pilot.
+
+Artist's next bounded project starts at exact Architect
+`50ac37d5ecbb6245c0b94f1732a0782cbb6ad125`, preserving all 298 accepted Artist
+paths. Use the same four owned roots for a small L6 frontage/niche/canopy family
+pilot. First choose two genuinely independent source places from full passages
+and accepted pictures, record their original exit requirements, and return a
+fixed choice/proposal plus one small measured example. Do not count co-located
+Smith/Trinket or tavern detail views as independent-room reuse. If source fit
+requires a different bounded pair, raise it before measurement rather than
+forcing a quota. After that example is reviewed, complete the two-profile kit.
+Keep open frontage/partial enclosure distinct from a closed cell, with source-
+specific timber/cloth silhouettes and fixed-size components under proper rigid
+transforms. Measure finite support, actual body/lane envelopes and source-facing
+approaches; unbuilt surroundings stay unsupported. No unique stall stock, cast,
+mechanism, action, inferred lock, shortcut or special item is supplied. Reuse
+current public individual records; no C6 bundle/schema or native extension is
+assigned. Retain dense editable sources, separate query/visual closures, actual
+export views and headless reproduction/refusal evidence. Existing materials,
+source ledgers, prior kits and protected personal work stay separate and fixed.
+
 A5.1 and C6.1 proceed in parallel; Coder publishes concrete types early, Artist
 publishes a fixed small catalogue/sidecar example early, and UI adapts only to
 those reviewed boundaries. Builders can propose a routine data refinement

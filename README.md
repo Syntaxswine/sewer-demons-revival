@@ -77,6 +77,11 @@ now retains the measured originals, local paths, declared lanes and exact comple
 restore. Its proper-turn comparisons are independent local evidence, with zero
 campaign instances or bound source routes. The earlier Counterweight example
 and original vault/native APIs stay fixed.
+The [passage-kit pilot](docs/reviews/2026-11-29-a5-passage-runs.md) adds two
+measured authoring profiles: the low grated Gallery and taller LostConduit.
+They share fixed construction components while keeping different roofs, lane
+heights and source associations. The separate eight-form authoring selection
+does not change the six-form runtime input or introduce special items.
 
 The accepted foundation already supplies constrained seeded overmaps for all
 nine levels, source/gate/provenance ledgers and spoiler-safe overmap/location UI.
