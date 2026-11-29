@@ -431,7 +431,7 @@ unchanged installed/visual suites unless the adopted boundary changes.
 ## Current assembled boundary
 
 The [six independent native forms](../reviews/2026-11-29-c67-six-native-forms.md)
-and [fifteen measured authoring forms](../reviews/2026-11-29-a5-l9-first.md) have
+and [sixteen measured authoring forms](../reviews/2026-11-29-a5-l9-mineral-pair.md) have
 separate accepted scopes. The [portable six-form report](../reviews/2026-11-29-u44-six-form-report.md)
 is headless-checked. Its [revision-3 correction](../reviews/2026-11-29-u45-r3-path-tables.md)
 resolves the narrow ordered-path columns, with source/SVG bytes retained and
@@ -449,14 +449,18 @@ accepted at their separate boundaries. The current
 [fourteen-form catalogue project](../contracts/measured-catalogue-v10-v1.md)
 has [complete pure local evidence and restore validation](../reviews/2026-11-29-c611-fourteen-catalogue.md),
 preserving its original [low Gallery interface/example](../reviews/2026-11-29-c611-catalogue-interface.md).
+The [first installed low-Gallery pilot](../reviews/2026-11-29-c612-gallery-native-first.md)
+is now accepted: actual movement, both low lanes and complete actor restore.
 The next Coder project is a separate
-[installed low-Gallery pilot](../contracts/measured-catalogue-native-first-v1.md);
-the other catalogue forms remain pending at that new native boundary.
-Artist's [first mineral shelf](../reviews/2026-11-29-a5-l9-first.md) is accepted
-as empty measured authoring. The next [mineral component pair](../contracts/mineral-room-pair-v1.md)
-adds the independent YellowHall while preserving the shelf and all earlier
-profiles. Room-specific contents, newer runtime input adoption and publication
-remain separate.
+[Gallery-only native matrix](../contracts/gallery-native-matrix-v1.md);
+thirteen other catalogue forms remain pending at that new native boundary.
+Artist's [complete mineral pair](../reviews/2026-11-29-a5-l9-mineral-pair.md)
+retains the low shelf and adds independent YellowHall with fixed basal/threshold
+component reuse, distinct local floors and three original source associations.
+The next [reuse shortlist](../contracts/room-reuse-shortlist-v1.md) compares six
+additional independent source locations against the existing kit, before more
+measured forms. Room-specific contents, newer runtime input adoption and
+publication remain separate.
 
 ## Design choice
 

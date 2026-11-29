@@ -113,16 +113,25 @@ The [complete industrial pair](docs/reviews/2026-11-29-a5-l8-complete.md) brings
 the authoring catalogue to fourteen measured forms. Cooling and ColdStore share
 fixed components; ColdStore's distinct untied frame preserves space for later
 roof-high contents. Their source routes and automatic behavior remain data.
-The [first mineral shelf](docs/reviews/2026-11-29-a5-l9-first.md) adds a fifteenth
-measured authoring form. Its low physical ridge and separate empty-air query
-envelope retain finite support without adding a ceiling or exterior floor.
-YellowHall remains a proposal for the next component pair.
+The [complete mineral pair](docs/reviews/2026-11-29-a5-l9-mineral-pair.md) brings
+the measured authoring catalogue to sixteen forms. The low Crust shelf retains
+its separate empty-air query envelope; YellowHall adds a real grown roof and
+three distinct source directions. Their shared basal/threshold pieces transfer
+no story effect, floor placement or shortcut. The next
+[reuse shortlist](docs/contracts/room-reuse-shortlist-v1.md) tests how this kit
+can serve additional independent source locations before new shell production.
 The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
 now has [complete fourteen-form pure evidence](docs/reviews/2026-11-29-c611-fourteen-catalogue.md).
 It retains all original source records, independent local floors, actual lane
 heights and complete bounded restore. Six wider Drain paths remain explicitly
 unbound. Earlier runtime selections and the newer mineral authoring selection
 retain their separate identities; source effects and special items stay deferred.
+Its [first installed Gallery provider](docs/reviews/2026-11-29-c612-gallery-native-first.md)
+now walks the actual low shell, checks both 1.90 m lanes and restores a complete
+mid-walk actor through the public SDK. Thirteen other forms remain pending at
+this new native entry. A separate
+[Gallery-only matrix](docs/contracts/gallery-native-matrix-v1.md) follows;
+campaign and source-entry authority remain unproved.
 The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
 joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed

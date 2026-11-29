@@ -1,0 +1,517 @@
+{
+  "schemaVersion": 1,
+  "profile": "reviewed-room-archetype-input-v1",
+  "status": "accepted-measured-authoring-input",
+  "artistCommit": "2ee97fe20f8e92e871dac00c3844cf82dea8bacb",
+  "artistTree": "4180c1b9a48be9ac2106c51dfbdfb0405d968f76",
+  "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+  "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+  "previousSelection": {
+    "commit": "69935dde91f716e4aabb2896447f77bfa3e4613e",
+    "path": "source/room-archetype-selection-v11.json",
+    "sha256": "f55595af13846d8dc1697e132d02aac33e3aa7e7ff1c66e9c89f9a79249043b3"
+  },
+  "design": {
+    "path": "assets/room-archetypes/catalogue-v12.json",
+    "sha256": "682239303b95b8ef8caa1840f85a7ad9ede2528b90d3b22cdc3ca8019036f7ef"
+  },
+  "sourceArtLedger": {
+    "path": "art-source/room-archetypes/l9-mineral-complete-v1/source-art-catalogue.json",
+    "sha256": "893b3e3d83f29625336d86730dda87ae3750112b4fde29d585db24116faff157"
+  },
+  "counts": {
+    "canonicalEntries": 187,
+    "passageDispositions": 245,
+    "realmProfiles": 9,
+    "formFamilies": 7,
+    "directAliases": 15,
+    "protectedRelations": 42,
+    "measuredForms": 16,
+    "measuredOrganicProfiles": 2,
+    "measuredIndustrialProfiles": 2,
+    "newMeasuredIndustrialProfiles": 1,
+    "industrialIndependentSourceChoices": 2,
+    "industrialProposalOnlyProfiles": 0,
+    "industrialOwnedSourceExits": 3,
+    "measuredMineralProfiles": 2,
+    "newMeasuredMineralProfiles": 1,
+    "mineralIndependentSourceChoices": 2,
+    "mineralProposalOnlyProfiles": 0,
+    "mineralOwnedSourceExits": 5
+  },
+  "archetypes": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheLimeVault"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+        "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+        "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/authoring-check.json",
+        "sha256": "77bda7e06348db71675e4b0cce16298deada895ed431a2c6ddde6e69acccd68c"
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheGaugeHouse"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+        "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+        "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/authoring-check.json",
+        "sha256": "71eb1563c73ba476a51f6af2442906d9b7a977a926139242084ae950af6dd2c2"
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheSumpVault"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+        "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/visual-manifest.json",
+        "sha256": "afc55acb7d2b4659e1dc924fcf014117c7cf2ed98d3d6f5f3c78cac964e81d63"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/authoring-check.json",
+        "sha256": "e620ec9d357062be2695838129e1a67c2d21daacf1236f6d027aed1e6ade1d84"
+      }
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheChokedArch"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+        "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/visual-manifest.json",
+        "sha256": "bf1a697590221d180e0b540055479889b8bebbfb39ae6e44eb8fda12b7f32349"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/authoring.json",
+        "sha256": "ca9dd382fdb5f91fee06bfefa8b736eef3e69657f7e0fc924df44236e4608afb"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/complexity.json",
+        "sha256": "6a7e07c73e7b8e603e40779958daa53b589ea31ee747b378b3771fac7a25c5fc"
+      }
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheCounterweight"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+        "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+        "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/authoring.json",
+        "sha256": "c024231f5f2089d6e39f27bf591a34becf28c666b6fca49d1fbf7c1d967b6a24"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/complexity.json",
+        "sha256": "42a2aaf04fa0d7e0d66973cb4f4ba74100d5c208868ad91d4f847e1c6238fca4"
+      }
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheDeadLetterDrain"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+        "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/visual-manifest.json",
+        "sha256": "a01bc206e6e1b150375b51f6f9a9f22f89d130cb762c01703e1439f656ffdf0e"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/authoring.json",
+        "sha256": "c54086f5a0421dbb05d89389b3f1003f991f4f96c5b159d360c98f0bc089e88e"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/complexity.json",
+        "sha256": "8fb7dd2fc1f9d8a9032e22d62d10d727706ce7a885467be0964679ebd31e19ab"
+      }
+    },
+    {
+      "archetypeId": "service-run.abandoned-barrel",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheLostConduit"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
+        "sha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/lost-conduit-service-run-v1/visual-manifest.json",
+        "sha256": "7e9952970a0514a71b8a0ba37b2a95b3425351bb8b48e12f86ac6597c1ba01c1"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/lost-conduit-service-run-v1/authoring.json",
+        "sha256": "621136f43a5c77a44dc7243acc0c4d7243483b254ff355518a50ace0c7ec895d"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/lost-conduit-service-run-v1/complexity.json",
+        "sha256": "2a456be63fbd2641e6acf480afbf193ef800de8c975c44038060134f74c9d5c8"
+      }
+    },
+    {
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheGalleryOfGrates"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+        "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/gallery-grates-service-run-v1/visual-manifest.json",
+        "sha256": "02a3e3814df70772500c5bb06f5adec782ea30a04873c1e0d4ea72b8976abe43"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/gallery-grates-service-run-v1/authoring.json",
+        "sha256": "ae5ff0496451cb90fb462261e1dfd3f6d54fcadc22b567edb806aeac86ab20e7"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/gallery-grates-service-run-v1/complexity.json",
+        "sha256": "aba190407fdb18ff389c87dbdc8ce91b27235ca6b517ee8fcf903939f6de50b5"
+      }
+    },
+    {
+      "archetypeId": "frontage.closed-quiet-awning",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheQuietBooth"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+        "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json",
+        "sha256": "a53e827de0cdc6698c4d798e95f45dceea240ee6fae81c2cb980ad08f4f2ae8a"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/quiet-booth-frontage-v1/authoring.json",
+        "sha256": "7c52b5f939822d35c0ac097bc345724b06810d9e3751ab3437e268708dee50ee"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/quiet-booth-frontage-v1/complexity.json",
+        "sha256": "8b7f1f174bd11f2872a3d79e79b227f8db9cb91c5d475d5bb78c9dab82cefbd7"
+      }
+    },
+    {
+      "archetypeId": "frontage.open-lost-found-counter",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheLostAndFound"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/lost-found-frontage-v1/geometry.json",
+        "sha256": "ccf736b6dc3394a96156d3895c283109d2127a56872750d05075b8abe1191362"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/lost-found-frontage-v1/visual-manifest.json",
+        "sha256": "78c35df4fa8163568d93c0fc2bbd4cbc8e6f69fb6d2d49d68096b7b960a62fd0"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/lost-found-frontage-v1/authoring.json",
+        "sha256": "6729d7218561bbf6390868055db5f9ab85ee34aa5701c7928fcb9ac4f14cf19e"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/lost-found-frontage-v1/complexity.json",
+        "sha256": "c354e726292323bec8a0186ed051a1abb0105bfeec370f1ce27a3884766c0ac8"
+      }
+    },
+    {
+      "archetypeId": "organic.grown-bone-surgery-cell",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheSurgery"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/surgery-bone-cell-v1/geometry.json",
+        "sha256": "7b24921b11e7a6b544269ce8dba1310a925f8f9c46c85b6db41fdbf8c653f9cb"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/surgery-bone-cell-v1/visual-manifest.json",
+        "sha256": "35b627eb2194e448c8c9cf5dc27cf9de476b21e875d1314b89c8bf6c7ba21aed"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/surgery-bone-cell-v1/authoring.json",
+        "sha256": "3e164eb990b2bf00d889ad56aaebef0cd213e9cb2d5dd0904cfefee957921eeb"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/surgery-bone-cell-v1/complexity.json",
+        "sha256": "e99c17e3bdc0a366f7cbe31f3eb87d83339798480e743b5747372a24a8c4d727"
+      }
+    },
+    {
+      "archetypeId": "organic.inert-unfinished-cell",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheStillborn"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/stillborn-cold-cell-v1/geometry.json",
+        "sha256": "a3bcf645e9ea78027c9d74703c853bbd84205f3a978a358876dabaaae96eae70"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/stillborn-cold-cell-v1/visual-manifest.json",
+        "sha256": "57904773d20c735bfeef12a17240d31cf6253b00536bab8f5b9d8a2cc6340389"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/stillborn-cold-cell-v1/authoring.json",
+        "sha256": "a51109f23a71413e8a90a43cee87b1332cdd03692109533126ae5563795127ae"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/stillborn-cold-cell-v1/complexity.json",
+        "sha256": "4db135aa0d0dae6eba9fe997a718d5fb3b24f9f2811ee4441bd09159a773b876"
+      }
+    },
+    {
+      "archetypeId": "industrial.dry-cooling-store",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheCooling"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+        "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/cooling-iron-store-v1/visual-manifest.json",
+        "sha256": "6958e075c6be01a220243832ad74eb375934f4d9a994f177efd3d91966a393f8"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/cooling-iron-store-v1/authoring.json",
+        "sha256": "a1a9eb864e9211d5fa9d9b20e70b30209273985d3c538d43fa4ec72e7b481aad"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/cooling-iron-store-v1/complexity.json",
+        "sha256": "59746b98b60cf2f66c12ff50e3f628427f4c0abafd5854e3763c78bcf096517f"
+      }
+    },
+    {
+      "archetypeId": "industrial.grey-cold-store",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheColdStore"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/cold-grey-store-v1/geometry.json",
+        "sha256": "7775fa4357011e9a6ebbc6c171659b06d0ee0bdebd73b99b91b0cbfa4f7975ed"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/cold-grey-store-v1/visual-manifest.json",
+        "sha256": "f957f565484c86e7124843a932a88ae470afbceabc2d5876fd44b8e309093089"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/cold-grey-store-v1/authoring.json",
+        "sha256": "8ca7844d62613d7a5d5e26d93a33cb19ab33496d618d1bd821021407484d0e06"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/cold-grey-store-v1/complexity.json",
+        "sha256": "31e3000b6dbd0da88e1e424206f1cf1b54add35fc0c432a3e3bb51006e16dd09"
+      }
+    },
+    {
+      "archetypeId": "mineral.cold-hard-shelf",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheCrust"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+        "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/crust-cold-shelf-v1/visual-manifest.json",
+        "sha256": "8270fc47b3fa029f885edd5674144b2ea4f1e2afe111c6840f455e52ed31d0be"
+      },
+      "authoring": {
+        "path": "assets/room-archetypes/crust-cold-shelf-v1/authoring.json",
+        "sha256": "7fc65c07e25a22dbf276eb3a299db9a6da2b7ec6d72844a9892400ccae6a6164"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/crust-cold-shelf-v1/complexity.json",
+        "sha256": "3bace47f9c3e6f0baee31bc53736ca5a41fcb9388bb40d21fb950b5f02cfe5fe"
+      }
+    },
+    {
+      "archetypeId": "mineral.grown-yellow-hall",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheYellowHall"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/yellowhall-grown-vault-v1/geometry.json",
+        "sha256": "3b08f49bb5845b0b4b8742cbfcb2237de005bcc40eea5d3dae8b7e8d1c8eca6f"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/yellowhall-grown-vault-v1/visual-manifest.json",
+        "sha256": "0c14974ba6d5d7a6ed971a1acad223bab688d0728539fcd4425bee41cfb7ebfd"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/yellowhall-grown-vault-v1/authoring.json",
+        "sha256": "04f34e0128eef3b9b6f3a5402879296541f01c6849f8242dfbbfe25eba223ee2"
+      },
+      "complexity": {
+        "path": "assets/room-archetypes/yellowhall-grown-vault-v1/complexity.json",
+        "sha256": "27002a310b608b8870336f88701c56c1e00095745b39c45efd46007780e198d1"
+      }
+    }
+  ],
+  "evidence": {
+    "headless": {
+      "path": "docs/art/room-archetypes/l9-mineral-complete-v1/headless-evidence.json",
+      "sha256": "95549241ea76ffe59edb19516958238d162875ad7ce19f81ec293c8758787eb2"
+    },
+    "publicQuery": {
+      "path": "assets/room-archetypes/mineral-grown-complete-v1/public-query-check.json",
+      "sha256": "4756fb7483310cd1aee2c31f9eab1d3b2a857f0c29a44b8fcb7c4fecb3213b99"
+    },
+    "sourceChoices": {
+      "path": "assets/room-archetypes/mineral-grown-complete-v1/source-choice.json",
+      "sha256": "ee45e99fc7e8040cdbf6f07f9e17fcac46fc2c44b3254b6bc44d1b9c1cce7537"
+    },
+    "sourceMechanics": {
+      "path": "art-source/room-archetypes/l9-mineral-complete-v1/source-choice.json",
+      "sha256": "ee45e99fc7e8040cdbf6f07f9e17fcac46fc2c44b3254b6bc44d1b9c1cce7537"
+    },
+    "views": {
+      "path": "docs/art/room-archetypes/l9-mineral-complete-v1/view-provenance.json",
+      "sha256": "f3ff5dc2f07e0df7a624bc378a565b690cd071f70e05bbcd4deb75a61c9422a4"
+    },
+    "frozenEarlierInputs": {
+      "path": "art-source/room-archetypes/l9-mineral-complete-v1/frozen-inputs.json",
+      "sha256": "f4a057e7df1bba9e5e0471276a967231dc6655f642f6b1967e922fec94ba7664"
+    },
+    "twoSourceComponentReuse": {
+      "path": "assets/room-archetypes/mineral-grown-complete-v1/reuse.json",
+      "sha256": "a248259ff8e619ccb0c9c8c540c3505b73dad01d3700b9c22cf890c8bec9932e"
+    }
+  },
+  "authoringVerification": {
+    "rawDesignAuthoringCommit": null,
+    "originalRawBytesUnchanged": true,
+    "normalization": {
+      "path": "/design/evidence/authoringCommit",
+      "from": null,
+      "to": "2ee97fe20f8e92e871dac00c3844cf82dea8bacb",
+      "scope": "External public data/query verification only; no C6 runtime input adoption"
+    },
+    "normalizedDesignDigest": "5354182da39ab476f0d60a886815a05b4c3500a6dbfa350dfa11424866d8010a",
+    "normalizedLibraryId": "room-library:9c7e5760b10fa0a3487c17524b5b918efd8913ab63f1150f417b1311e06a9430",
+    "checkedLocalPaths": {
+      "mineral.cold-hard-shelf": 20,
+      "mineral.grown-yellow-hall": 30
+    }
+  },
+  "decisions": {
+    "Crust": "The accepted low hard/cold shelf, its finite supports, two unmatched source directions and query-air h3 domain remain exact.",
+    "YellowHall": "New authored 4.8 by 9.6m empty grown hall, local floor h0, curved floor coves, fused columns and real roof outer crown 5.2m. Three source-associated seams retain CastleGate, SulphurHoard and Court as distinct unbuilt counterparts.",
+    "source": "Original routes, conditions, action effects and CourtCleared state remain exact unexecuted data. Basal reuse transfers no Crust rest, source trigger, shortcut, story permission or shared world floor.",
+    "queryBounds": "The Crust physical top .65m and explicit empty-air query cap h3 remain distinct; Hall has an actual roof. Neither isolated shell supplies exterior support or realm/native floor placement.",
+    "support": "Body 1.75m/r.25 and full 1 by 2.4m lanes pass separate strict finite decoded-mesh checks with an extra 1mm admission margin. Format deltas never bridge gaps or thin blockers.",
+    "growth": "All 1536 sampled dense/decoded column root/head cap vertices lie strictly in actual floor/cove/roof solid unions. This certifies sampled cap burial, not a whole-form manifold or structural proof.",
+    "reuse": "Two exact original basal/threshold primitives and eight accessors reuse 1824 geometry bytes across two independent sources. Hall reaches all 157344 old bytes, including 155520 unused bytes, plus 1346784 unique bytes. Its new grown pieces are unique world-projected data even where recipes repeat.",
+    "materials": "Four original Hall vector/phase skins and sixty matching decoded shared-surface samples preserve the first profile and its UVs. Broad grown neutral/gold prototype composition is accepted; human material/tiling approval remains separate.",
+    "sourceLineLocations": "Actual lexical original line witnesses, including repeated conditional destinations, remain separate from inherited catalogue offsets; original rows and bytes are unchanged."
+  },
+  "guarantees": {
+    "earlierArtAndProposalBytesUnchanged": true,
+    "sourceAssociationsRetained": true,
+    "measuredAuthoringReviewed": true,
+    "localQueryEvidenceChecked": true,
+    "nativeProviderProved": false,
+    "connectedCampaignProved": false,
+    "authoredGameplayProved": false,
+    "runtimeVisualFilesAdopted": false,
+    "wholeFormReuseProved": false,
+    "twoLocationReuseProved": false,
+    "twoLocationComponentReuseProved": true,
+    "currentPacketScope": "Complete independent Crust/YellowHall measured authoring and fixed-component reuse; whole-shell reuse and runtime adoption remain unproved"
+  },
+  "limits": [
+    "Sixteen measured authoring forms are not sixteen connected campaign rooms.",
+    "All 673 earlier Artist paths/fifteen forms and named packets remain exact; every C6 runtime input, native profile, save and engine pin stays unchanged.",
+    "The two mineral local floors are independent. Isolated outer planes, counterpart support, realm/assembly/SDK floor maps and source entry remain unbound.",
+    "Source chemistry, heat, air, furniture, cast, fine ornament, chandeliers, inventory and special items remain unbuilt. Original automatic rest is data and does not execute or transfer.",
+    "Component reuse is measured; whole-form reuse, lower memory/CPU/draw calls/FPS and provider/rendered conformance are not proved. Reachable unused buffer bytes are charged.",
+    "Human material/tiling, browser layout, source permission and complete playable campaign acceptance remain separate."
+  ],
+  "sharedKit": {
+    "commonModuleTypes": 2,
+    "commonPrimitiveRecords": 2,
+    "commonAccessorRecords": 8,
+    "commonGeometryBytes": 1824,
+    "sharedHallPlacements": 5,
+    "wholeReachableOriginalBufferBytes": 157344,
+    "originalBufferBytesUnusedByHall": 155520,
+    "uniqueHallBufferBytes": 1346784,
+    "totalHallReachableBufferBytes": 1504128,
+    "expandedHallRawGeometryBytes": 1351344,
+    "modules": {
+      "path": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+      "sha256": "d8054d6d1568e1d707d9cf0a3074c3948195a3c56d0fd46e6d24d7ed93b257ba"
+    },
+    "buffer": {
+      "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+      "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3"
+    },
+    "reuse": {
+      "path": "assets/room-archetypes/mineral-grown-complete-v1/reuse.json",
+      "sha256": "a248259ff8e619ccb0c9c8c540c3505b73dad01d3700b9c22cf890c8bec9932e"
+    },
+    "origin": {
+      "path": "assets/room-archetypes/mineral-grown-complete-v1/shared-origin.json",
+      "sha256": "194553e40ca2f2e6ae55bf382aba4e77c3b1c8c598a910a8e4c9b74afd29a265"
+    },
+    "scope": "Exact basal and threshold geometry/accessors across two independent sources; no shared world floor or whole-shell/performance claim",
+    "twoLocationComponentReuseProved": true,
+    "wholeFormReuseProved": false,
+    "phonePerformanceProved": false
+  },
+  "exportTool": {
+    "path": "tools/art/room-archetypes/l9_mineral_complete/bundle.py",
+    "sha256": "6b3e5f3a0aa9890435ff978b8664c39a04807582dedbb08c34f79c46b3e21353",
+    "commit": "2ee97fe20f8e92e871dac00c3844cf82dea8bacb",
+    "policy": "Raw fixed Git blobs/object IDs under both actual ambient autocrlf settings; no EOL normalization"
+  }
+}
