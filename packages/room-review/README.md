@@ -164,3 +164,14 @@ and query-plan APIs and portable pack remain unchanged. This checkpoint stops at
 the pure model/types/tests; the compact report follows model review.
 
 See [the U4.4 boundary and direct commands](../../docs/ui/room-review/u44-model.md).
+
+## Portable six-form report
+
+The [offline six-form comparison](../../docs/ui/room-review/six-form-comparison/index.html)
+uses the accepted public `/room-review/room-set` model and the original fixed
+C6.5 v3 packet. Six embedded query plans and expandable local/comparison records
+keep the main page compact; full geometry and source ledgers remain separate.
+The thirteen-file pack carries relative links, exact hashes and the original
+false native/render/campaign/source-entry claims. No visual-resource bytes or
+new provider are adopted. [Scope, types, IO bounds and reproduction commands](../../docs/ui/room-review/u44-report.md)
+cover the direct `room-set-report.mjs` builder and explicit capture tool.
