@@ -1,0 +1,35 @@
+// Shared controls over the eight separately serialized, genuinely moved worlds.
+import assert from 'node:assert/strict';
+import {types} from 'node:util';
+import * as api from 'sewer-demons-revival/room-library/bindings/nautilus';
+import {digestRoomData,RoomLibraryError} from 'sewer-demons-revival/room-library';
+import {BINDING_MATRIX_ROOTS,BINDING_MATRIX_FRAMES,bindingCaseId} from './bindings-matrix-plan.mjs';
+const rejected=(run,code)=>{let e;try{run();}catch(x){e=x;}assert.ok(e);if(code)assert.equal(e.code,code);return{code:e.code,path:e.path??null};};
+export function runBindingMatrixControls(read){
+ const cases=[],ids=[],definitions=[],saved=[];
+ for(const root of BINDING_MATRIX_ROOTS)for(const f of BINDING_MATRIX_FRAMES){const id=bindingCaseId(root,f.quarterTurn),text=read(id+'/mid-walk.json'),value=api.decodeRoomBindingNativeArtifact(text),def=value.definition;assert.equal(api.encodeRoomBindingNativeArtifact(value),text);ids.push({id,contentId:root,contextId:def.contextId,bindingId:def.bindingId,worldId:def.world.id,actorId:def.actorId,nativeFloorId:def.floorMapping[0].nativeFloorId});definitions.push(def);saved.push(text);}
+ for(const k of ['contextId','bindingId','worldId','actorId','nativeFloorId'])assert.equal(new Set(ids.map(i=>i[k])).size,8);
+ for(let i=0;i<8;i++){
+  const d=definitions[i],pin=api.createRoomBindingNativeStore({saved:saved[i],contextId:d.contextId}),foreign=[i<4?i+4:i-4,Math.floor(i/4)*4+(i+1)%4];
+  for(const j of foreign){const before=pin.save(),r=pin.load(saved[j]);assert.equal(r.code,'ROOM_BINDING_NATIVE_CONTEXT');assert.equal(pin.save(),before);cases.push({kind:'pinned-foreign-root-or-frame',from:ids[i].id,to:ids[j].id,code:r.code,priorPreserved:true});}
+  const general=api.createRoomBindingNativeStore({saved:saved[i]});assert.equal(general.load(saved[foreign[0]]).ok,true);assert.equal(general.save(),saved[foreign[0]]);cases.push({kind:'explicit-unpinned',from:ids[i].id,to:ids[foreign[0]].id,accepted:true});
+ }
+ const [cool,tallow]=[definitions[0],definitions[4]],base=api.decodeRoomBindingNativeArtifact(saved[0]),store=api.createRoomBindingNativeStore({saved:saved[0],contextId:cool.contextId}),probe=api.createRoomBindingNativeProbe(cool);
+ assert.deepEqual(cool.queryFile,tallow.queryFile);assert.deepEqual(cool.templateEvidence,tallow.templateEvidence);assert.notDeepEqual(cool.sourceView.scopedPortAssociations,tallow.sourceView.scopedPortAssociations);assert.notDeepEqual(cool.sourceView.sourceContext.ownedEffects,tallow.sourceView.sourceContext.ownedEffects);
+ const reseal=v=>{const{bindingId,...body}=v;return{...body,bindingId:'room-binding-native:'+digestRoomData(body)};};
+ for(const[k,change]of[
+  ['source-root',v=>v.source.contentId='TheTallowStore'],['scoped-ports',v=>v.ports[0].sourceExitIds=tallow.ports[0].sourceExitIds],['source-rest',v=>v.sourceView.sourceContext.ownedEffects=[]],['CORE',v=>v.sourceView.authoringSourceRecord.coreFindBehavior=tallow.sourceView.authoringSourceRecord.coreFindBehavior],
+  ['floor-map',v=>v.floorMapping[0].nativeFloorIndex=8],['reverse-source',v=>v.reverseIds[0].contentId='TheTallowStore'],['body',v=>v.body.radiusM=.2],['movement',v=>v.movement.support='changed'],['limits',v=>v.limits.pathChecks++],['query',v=>v.queryFile.utf8+=' '],['world',v=>v.world.surfaces.pop()],['context',v=>v.contextId=tallow.contextId]
+ ]){const v=structuredClone(cool);change(v);const r=store.accept(reseal(v),base.actor);assert.equal(r.ok,false);assert.equal(store.save(),saved[0]);cases.push({kind:'resealed-'+k,code:r.code,priorPreserved:true});}
+ for(const[k,change]of[['foreign-id',v=>v.id=tallow.actorId],['foreign-floor',v=>v.floorId=tallow.floorMapping[0].nativeFloorId],['body',v=>v.heightM=2.4],['unsupported-position',v=>v.position.x+=10],['unsupported-height',v=>v.position.h+=.01]]){const v=structuredClone(base.actor);change(v);const r=store.accept(cool,v);assert.equal(r.ok,false);assert.equal(store.save(),saved[0]);cases.push({kind:'actor-'+k,code:r.code,priorPreserved:true});}
+ for(const options of[{queryLimits:{pathChecks:1}},{queryLimits:{coverageWork:1}},{queryLimits:{pathChecks:4097}},{quarterTurn:4}])cases.push({kind:'work-or-transform-budget',options,...rejected(()=>api.compileRoomBindingNative(options))});
+ for(const [kind,text]of[['bytes',' '.repeat(8_000_001)],['nodes',JSON.stringify(Array(250000).fill(0))],['depth','['.repeat(30)+'0'+']'.repeat(30)]]){assert.equal(store.load(text).code,'DATA_BUDGET');assert.equal(store.save(),saved[0]);cases.push({kind:'data-'+kind,code:'DATA_BUDGET',priorPreserved:true});}
+ const limitText=' '.repeat(8_000_000-Buffer.byteLength(saved[0]))+saved[0];assert.equal(api.createRoomBindingNativeStore({saved:limitText,contextId:cool.contextId}).save(),saved[0]);assert.equal(store.load(limitText).ok,true);assert.equal(store.save(),saved[0]);cases.push({kind:'exact-byte-boundary',acceptedBytes:8_000_000,refusedBytes:8_000_001});
+ let reads=0;const options={saved:saved[0],contextId:cool.contextId};cases.push({kind:'options-proxy',...rejected(()=>api.createRoomBindingNativeStore(new Proxy(options,{get(){reads++;throw Error('not-read');}})),'PLAIN_DATA_REQUIRED')});
+ const opaque=new Proxy({},{get(){reads++;throw 0;},getPrototypeOf(){reads++;throw 0;},ownKeys(){reads++;throw 0;}}),bad=new Proxy({},{ownKeys(){throw opaque;}});assert.equal(store.accept(bad,base.actor).code,'ROOM_BINDING_NATIVE_REFUSED');assert.equal(reads,0);assert.equal(store.save(),saved[0]);
+ const genuine=new RoomLibraryError('MATRIX_TEST_ONLY','/matrix');Object.defineProperty(genuine,'message',{get(){reads++;throw 0;}});assert.ok(types.isNativeError(genuine));assert.equal(store.accept(new Proxy({},{ownKeys(){throw genuine;}}),base.actor).code,'MATRIX_TEST_ONLY');assert.equal(reads,0);assert.equal(store.save(),saved[0]);cases.push({kind:'opaque-and-genuine-errors',arbitraryReads:reads,priorPreserved:true});assert.equal(options.contextId,cool.contextId);
+ for(const anchor of cool.anchors.filter(a=>!['story','standing'].includes(a.role)))cases.push({kind:'non-standing-landmark',anchorId:anchor.anchorId,...rejected(()=>probe.actorAt(anchor.anchorId),'ROOM_BINDING_NATIVE_ANCHOR')});
+ const zero={direction:{x:0,y:0},seconds:.25},actor=probe.actorAt('story.centre'),r=probe.walk(actor,zero);assert.equal(r.ok,true);assert.deepEqual(r.actor,actor);assert.equal(r.motion,undefined);assert.equal(r.solverDiagnostic,undefined);cases.push({kind:'zero-input',command:zero,actorUnchanged:true,solverInvoked:false});
+ for(const pending of api.ROOM_BINDING_NATIVE_AVAILABILITY.filter(r=>!r.enabled))cases.push({kind:'pending-root',contentId:pending.contentId,...rejected(()=>api.compileRoomBindingNative({contentId:pending.contentId}),'BINDING_NATIVE_EVIDENCE_PENDING')});
+ return{schemaVersion:1,profile:'shared-binding-native-matrix-controls-v1',independentContexts:ids,cases,sourcePermissionEvaluated:false,sourceEvents:[],limits:api.ROOM_BINDING_NATIVE_LIMITS,coverageScope:'Exact current eight-world controls; no source history, source interpreter or arbitrary translation guarantee.'};
+}

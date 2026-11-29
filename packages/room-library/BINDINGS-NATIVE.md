@@ -93,3 +93,55 @@ sharing does not prove allocated-memory, draw-call or CPU savings. Modified worl
 used for literal provider-limit diagnostics are never admitted definitions.
 The required unchanged `test:installed` and SDK-absent complete pure proof remain
 separate checks. No publication or broader roots/matrix follows from this pilot.
+
+## Separate current two-root matrix
+
+`source/room-library/evidence/bindings-native-matrix/index.json` records the
+subsequent headless matrix. The original ten pilot files, first-stage metadata,
+runtime, types, identity, limits and availability stay unchanged. Only Cooling
+and Tallow are enabled; the other fifteen roots still refuse. These are eight
+independent query worlds, not joined rooms or new source routes.
+
+Both roots use all four proper turns at the explicit positive frames in the
+index. Each of the twenty existing directed ordinary anchor paths is walked in
+each world, with five stationary anchor checks recorded separately. This gives
+160 path witnesses and forty stationary views. Every world retains a complete
+definition, an actually moved mid-walk checkpoint and a supported contact
+checkpoint, with common-decoder restoration and real continuation. The two
+own-side 1 m by 2.4 m box lanes per world are separately driven both ways:
+sixteen lanes, thirty-two directions. These do not prove full-width internal
+paths. Ordinary internal paths retain the 1.75 m / r0.25 disc body.
+
+Each path begins at its recorded validated source anchor; these independent
+walks are not a single continuous tour. The retained prefix identifies every
+command before each moved checkpoint. The packet has 856 accepted human inputs,
+872 committed segments and thirty-two bent inputs; its sixteen tiny quiet
+requests encountered zero nonzero-candidate/no-bump cases. The largest current
+referenced artifact is 2,074,832 bytes. Complete worlds are repeated only in
+separately bounded definitions/checkpoints, not an oversized runtime aggregate.
+
+The case reports retain the real command prefixes, public SDK actors, contacts,
+ordered solver segments and independent exact square-support/disc/box queries.
+Sidewall, corner and jamb cases include actual bent paths. Port requests at the
+exact safe-foot centre include tiny nonunit and maximum valid outward inputs;
+they refuse the whole request without a slide fallback. Quiet raw candidates
+are diagnostics; admitted motion must end at the exact committed actor.
+Nonzero-candidate/no-bump coverage is reported only if actually encountered.
+
+Run `npm run test:bindings-matrix -- --core-archive PATH --full`. It installs the
+packed game and exact core outside source ancestry, verifies every payload and
+public import, streams finite root/turn chunks, requires the entire current
+reference set, and replays all ten first files byte for byte. `--regenerate` is
+an explicit evidence-selection mode, not acceptance. Restart sources, hashes,
+archives, child deadlines and cleanup receipts remain outside runtime packages.
+The unchanged SDK-free pure forty-one-file replay and `test:installed` remain
+required separate gates.
+
+Only the selected numeric frames are tested. No tolerance, snap or geometry
+repair is introduced, and no universal translation, source history or gameplay
+guarantee follows. Context/store/tamper/work/data controls preserve accepted
+bytes. Query/template sharing does not merge scoped source mechanics or native
+world/actor/floor IDs, and serialized storage is not an allocated-memory claim.
+Rest and CORE data remain unexecuted; source permissions are unevaluated and
+source events remain empty. No exterior, joining, new root or rendered scope is
+added by this evidence packet.
