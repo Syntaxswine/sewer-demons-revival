@@ -431,7 +431,7 @@ unchanged installed/visual suites unless the adopted boundary changes.
 ## Current assembled boundary
 
 The [six independent native forms](../reviews/2026-11-29-c67-six-native-forms.md)
-and [eleven measured authoring forms](../reviews/2026-11-29-a5-l7-first.md) have
+and [twelve measured authoring forms](../reviews/2026-11-29-a5-l7-organic-pair.md) have
 separate accepted scopes. The [portable six-form report](../reviews/2026-11-29-u44-six-form-report.md)
 is headless-checked, with its first hidden-browser layout audit assigned to UI.
 The [first pure L3 bundle](../reviews/2026-11-29-c68-l3-bundle.md) now retains
@@ -439,13 +439,14 @@ four original forms, three actual joins, full finite support/headroom paths and
 all incident directed source links. It does not adopt campaign placement or
 execute conditions, effects, items or source entry.
 
-Coder's next [installed bundle adapter](../contracts/room-bundle-native-v1.md)
-starts from the fixed acceptance commit supplied with that assignment. Return
-one concrete native definition/example before completing the movement matrix.
-Artist's [first organic Surgery checkpoint](../reviews/2026-11-29-a5-l7-first.md)
-is accepted as measured empty authoring. The next
-[bounded Artist project](../contracts/organic-room-pair-v1.md) adds
-Stillborn and demonstrates component reuse across the two independent locations.
+Coder's [first installed bundle example](../reviews/2026-11-29-c69-bundle-first.md)
+is accepted at its one-seam boundary. The remaining
+[native movement matrix](../contracts/room-bundle-native-v1.md) follows from the
+fixed acceptance baseline, preserving the first artifacts and their exact scope.
+Artist's [complete organic pair](../reviews/2026-11-29-a5-l7-organic-pair.md)
+is accepted as measured empty authoring and two-source component reuse. The next
+[bounded Artist project](../contracts/industrial-room-pilot-v1.md) chooses two
+independent L8 standing sources and returns one measured first industrial profile.
 Room-specific
 contents, newer runtime input adoption and publication remain separate.
 
