@@ -212,8 +212,30 @@ The [early C6.5 interface](../reviews/2026-11-28-c65-early-set.md) is accepted
 at Coder `f87fb92be4a7a030a7c7e98ce282ec1ffbd4141c`. Its public selection
 pins all fourteen original references; `getReviewedRoomSetExample()` supplies
 one exact Counterweight form and query with completeSetValidated false.
-Coder continues the complete six-form packet. No missing source body is
-silently replaced by a box, copied example or metadata-only clearance claim.
+The [complete C6.5 packet](../reviews/2026-11-28-c65-six-forms.md) is now
+accepted at Coder `836e27e87bcb3ac9e178188db8ec8b65cedabb42`, including
+15fe29f and its separate rejected-Promise correction. All six original queries,
+local paths, proper-turn comparisons and complete restores are retained. No
+missing source body is replaced by a box or copied example. Campaign placement
+and source-entry authority remain unbound.
+
+Coder's next bounded project starts at that exact corrected commit in a fresh
+worktree. Add an explicitly identified opt-in per-form native compiler/probe
+for this reviewed set within the existing four Coder roots and additive package
+wiring. Preserve the old single-vault API, profile, definition, saves, joining
+fixture, all previous evidence and engine pin. First return concrete additive
+types and a complete Sump pilot; its raised local floor and 2.0 m lane must
+survive the explicit SDK floor map and complete definition restore. Subsequent
+six-form evidence remains within this assignment, after the pilot boundary is
+reviewed. Use actual public SDK movement, existing disc sliding/square support
+and real solver segments. Check ordinary body and each declared full lane
+separately, proper turns/positive translations, contacts and unsupported outer
+planes. Bind exact original query/source/set/form identities, reverse native
+IDs and encoded-world limits. Retain full definitions and require context and
+tamper refusal through the common decoder. Extend the offline installed proof
+and run the required existing installed suite with the unchanged byte-pinned
+core. No Artist arrangement, production join/bundle, campaign instance, source
+trigger, special item, renderer or deployment is assigned.
 
 U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
 coverage, source identity, co-location and deterministic ordering headlessly.
@@ -263,16 +285,20 @@ witnesses are explicit. Browser layout and native/source authority remain
 separate. The next comparative report waits for C6's fixed six-form input rather
 than duplicating its selection/normalization adapter in UI.
 
-UI may start the next early comparison model from exact fixed Coder `f87fb92b`
-in a fresh worktree, using the same four UI roots. Consume only the provided
-selection and actual example through their public types/API. Present six
-referenced identities with one supplied example and five explicitly pending
-bodies; preserve complete-set false and all unproved authority flags. Do not
-infer missing dimensions, floor/level mappings, source bindings or lane results.
-Test immutable/quiet projection, identity/refusal/prior preservation and honest
-availability headlessly. Return a small fixed model/types/tests checkpoint before
-a full report. The later complete C6 input is a separate adoption; no new source
-intake/normalization adapter, SDK, renderer, root wiring or publication is assigned.
+UI's next comparison project starts at exact corrected Coder `836e27e8` in a
+fresh worktree, using the same four UI roots. Consume the complete validated
+packet through the public room-library API; do not duplicate intake or design
+normalization. First return a small pure model/types/tests checkpoint, then a
+compact offline six-form report. Show original source bindings, local/evidence
+floor distinction, measured supports/ports, actual declared lane heights,
+72 local paths and the unbound campaign/source cases. Keep independent proper
+turns separate from a connected arrangement or seed variation. Test immutable,
+quiet projection, changed-context/artifact refusal, exact ordering, escaping
+and prior-state preservation headlessly. Preserve the earlier fourteen-file
+vault/query-plan packet unchanged. Any selected art or exported view must have
+a deliberate fixed-byte visual-resource ledger and portable relative links;
+packet manifest metadata alone does not import visual files. No new source
+adapter, SDK, renderer, root wiring, schema or publication is assigned.
 
 Each builder returns an early fixed checkpoint before broadening scope: exact
 commit/branch, owned files, concrete public artifacts/types, commands and test

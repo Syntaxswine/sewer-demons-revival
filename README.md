@@ -72,9 +72,11 @@ The [protected L3 layout](docs/reviews/2026-11-28-a5-l3-proposal.md) now has
 [three measured empty profiles](docs/reviews/2026-11-28-a5-l3-measured.md),
 preserving the choke, side-room system, vault near/far doors and terminal drain.
 Their authoring joins are checked; campaign/native adoption remains separate.
-The [early six-form interface](docs/reviews/2026-11-28-c65-early-set.md) pins
-the selection and supplies one actual Counterweight example. Complete-set
-validation and local evidence remain in progress; the original vault API stays fixed.
+The [complete six-form query packet](docs/reviews/2026-11-28-c65-six-forms.md)
+now retains the measured originals, local paths, declared lanes and exact complete
+restore. Its proper-turn comparisons are independent local evidence, with zero
+campaign instances or bound source routes. The earlier Counterweight example
+and original vault/native APIs stay fixed.
 
 The accepted foundation already supplies constrained seeded overmaps for all
 nine levels, source/gate/provenance ledgers and spoiler-safe overmap/location UI.
