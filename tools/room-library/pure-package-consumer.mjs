@@ -2,9 +2,11 @@
 // This deliberately proves no SDK adoption; C6.3 is a separate later gate.
 import assert from 'node:assert/strict';
 import {readFileSync,writeFileSync} from 'node:fs';
-import {createRoomLibrary,validateRoomLibrary,decodeRoomAssembly,encodeRoomAssembly,sourceIndexId,getReviewedRoomInput,validateReviewedRoomInput,inspectRoomPaths,canonicalRoomData} from 'sewer-demons-revival/room-library';
+import {createRoomLibrary,validateRoomLibrary,decodeRoomAssembly,encodeRoomAssembly,sourceIndexId,getReviewedRoomInput,validateReviewedRoomInput,inspectRoomPaths,canonicalRoomData,reviewedRoomSetSelection,getReviewedRoomSetExample} from 'sewer-demons-revival/room-library';
 import {validateSourceWorld} from 'sewer-demons-revival/campaign';
 assert.throws(()=>import.meta.resolve('@nautilus-engine/core/world'),{code:'ERR_MODULE_NOT_FOUND'});
+assert.equal(reviewedRoomSetSelection.files.length,14);
+assert.equal(getReviewedRoomSetExample().archetype.archetypeId,'old-drain.counterweight-side');
 const reviewed=process.argv.includes('--reviewed');
 const read=name=>readFileSync(new URL(name,import.meta.url),'utf8');
 const world=validateSourceWorld(JSON.parse(read('world.json'))),library=validateRoomLibrary(read('library.json'));
