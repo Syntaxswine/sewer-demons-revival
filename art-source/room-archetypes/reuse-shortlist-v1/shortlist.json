@@ -1,0 +1,1526 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-existing-kit-source-fit-proposal-v1",
+  "assignmentCommit": "bfb7aed023f210805da274dbee076f500f4258dd",
+  "stage": "early-six-shortlist-one-detailed-comparison",
+  "bodyProfile": {
+    "id": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25,
+    "guaranteedLaneIsDonorEvidenceOnly": true
+  },
+  "acceptedKitSelection": {
+    "path": "source/room-archetype-selection-v12.json",
+    "sha256": "63a7670d8a73e2159e3f6fd690f465050dbc4ddd87cfa0682fedf494e277c421"
+  },
+  "candidates": [
+    {
+      "contentId": "TheTallowStore",
+      "classification": "exact-shell-candidate",
+      "comparisonStage": "detailed-conditional",
+      "donorIds": [
+        "industrial.dry-cooling-store",
+        "industrial.grey-cold-store"
+      ],
+      "sourceWitnesses": [
+        "You walk the aisles between the casks",
+        "stacks squared off and chocked against rolling",
+        "Through to the candle-works",
+        "Back to the cooling-room"
+      ],
+      "sourceRequirements": [
+        "Orderly graded/stamped/chocked casks, aisles and a current slate by a doorway.",
+        "Two original directed exit identities; the text does not count physical doorways.",
+        "Keep tallowStoreLooted descriptive branches; there is no Cooling rest effect to transfer."
+      ],
+      "artReading": "Long orderly dry flagstone aisles, riveted curved iron structure, cask stacks and a slate by the near doorway. Exact length, cask size/count, grades/weights and doorway geometry are art interpretation.",
+      "proposal": "Test the entire unchanged Cooling shell as one bounded warehouse interpretation. Keep its dimensions, curved roof, ties, floor, handedness, skins and both openings. Cask/aisle fit and source-specific placement remain unmeasured.",
+      "approachRequirements": [
+        "Proposed near return toward TheCooling and far onward toward TheCandleWorks use the two existing inward pads.",
+        "Opposing placement is an authoring hypothesis, not source-recovered geometry; a shared-front alternative stays unmeasured.",
+        "A story view and slate association can reference existing donor anchors; no source trigger or new standing support is supplied."
+      ],
+      "emptyReservations": [
+        "Cask stacks and chocks",
+        "Running-total slate near a doorway",
+        "Loose-coin narrative"
+      ],
+      "requiresStoop": false,
+      "requiresYieldingSupport": false,
+      "openQuestions": [
+        "Can future cask sizes/aisles preserve the unchanged 4.8 by 6m core and 2.88m tie underside?",
+        "Does later measured routing support the proposed opposing arrangement or a different shared-front arrangement?",
+        "Any needed geometry, opening, roof, skin or dimension change ends this exact-shell candidate."
+      ],
+      "source": {
+        "art": {
+          "contentId": "TheTallowStore",
+          "levelId": "L8",
+          "passageIds": [
+            "TheTallowStore"
+          ],
+          "physicalLocationId": "TheTallowStore",
+          "disposition": {
+            "kind": "graded-cask-warehouse",
+            "physicalLocationId": "TheTallowStore",
+            "reason": "Orderly closed stamped/chalk-graded casks, squared/chocked stacks, running-total slate by a doorway and initial ungleaned cold coin. Illustrative grades/weight units/counts are not source inventory data. Upward haul remains narrative, no new lift or L6 doorway."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L8/TheTallowStore-v1.png",
+            "sha256": "5e39fdf65f03adb088350f9680ca03b482fab9e56742651e883c186c6963a1bc"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L8/TheTallowStore/v1.record.json",
+            "sha256": "85406c5c63c0ac39515c65c0fc098bf259926e8e2e7f2c58d83dd367b2f99ca4"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer8-rendering-works.twee",
+            "span": {
+              "startLine": 260,
+              "endLine": 287
+            },
+            "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+            "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+            "passageSha256": "3b8f14c29134606883268e2ceb21c9319927a4cd4eed7a6ff1f8d1d47646ab6b",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheTallowStore.twee"
+          }
+        },
+        "aliasChain": [
+          "TheTallowStore"
+        ],
+        "resolvedPhysicalRoot": "TheTallowStore",
+        "fullOriginalText": ":: TheTallowStore [hell]\nThe tallow-store is the Works' treasury, of a kind: barrel on barrel of the rendered\nproduct, graded and stamped and waiting for the long haul up to the Shambles markets, and\nsalted through the casks — dropped by haulers, shaken loose in the grading, pocketed and\nlost across the long economy of selling people by the barrel — the cold coin the trade\nruns on.\n\nYou walk the aisles between the casks the way you'd walk a bonded warehouse anywhere, and\nthat is the unbearable part of it: the order. Every barrel chalked with its grade and its\nweight, the stacks squared off and chocked against rolling, a running-total slate by the\ndoor kept current to the cask. Somewhere a draught moves through the stacked cold and the\nwhole store breathes out at you, faint and even and clean, the rendered hush of a thing\nwarehoused and waiting. It does not smell of dying. It smells of inventory.\n\n<<if $tallowStoreLooted>>\nYou've been back for the loose coin between the casks. The casks themselves you leave, stamped\nand waiting, and you do not read what they're stamped with, and you carry that small mercy\nout with you.\n<<else>>\nThe cold coin the trade runs on is salted through the casks — dropped by haulers, shaken loose\nin the grading, pocketed and lost — waiting in the grease for a free hand and a reason to come\nback for it.\n<</if>>\n\n<<link \"Through to the candle-works\">><<goto \"TheCandleWorks\">><</link>>\n<<link \"Back to the cooling-room\">><<goto \"TheCooling\">><</link>>\n\n\n",
+        "canonicalPlace": {
+          "contentId": "TheTallowStore",
+          "levelId": "L8",
+          "passageIds": [
+            "TheTallowStore"
+          ],
+          "tags": [
+            "hell"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 260
+          },
+          "requiredPorts": [
+            "TheTallowStore:exit:0",
+            "TheTallowStore:exit:1"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheTallowStore",
+            "classification": "place",
+            "contentId": "TheTallowStore",
+            "levelId": "L8",
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 260,
+              "bodyDigest": "7c93227a68e2abc89a18d30b2b781f787386141957755e7d2667e07b0b2fc2f9"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/if",
+              "/link",
+              "else",
+              "goto",
+              "if",
+              "link"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheTallowStore:exit:0",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCandleWorks",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCandleWorks",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the candle-works\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 285
+            }
+          },
+          {
+            "exitId": "TheTallowStore:exit:1",
+            "passageId": "TheTallowStore",
+            "targetPassageId": "TheCooling",
+            "expression": null,
+            "fromContentId": "TheTallowStore",
+            "toContentId": "TheCooling",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the cooling-room\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 286
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheCooling:exit:0",
+            "passageId": "TheCooling",
+            "targetPassageId": "TheTallowStore",
+            "expression": null,
+            "fromContentId": "TheCooling",
+            "toContentId": "TheTallowStore",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Through to the tallow-store\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 255
+            }
+          },
+          {
+            "exitId": "TheCandleWorks:exit:1",
+            "passageId": "TheCandleWorks",
+            "targetPassageId": "TheTallowStore",
+            "expression": null,
+            "fromContentId": "TheCandleWorks",
+            "toContentId": "TheTallowStore",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the tallow-store\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer8-rendering-works.twee",
+              "line": 325
+            }
+          }
+        ],
+        "effects": [],
+        "relevantProtectedRelations": []
+      },
+      "levelId": "L8",
+      "reservations": [
+        {
+          "feature": "Cask stacks and chocks",
+          "bounds": null,
+          "contents": []
+        },
+        {
+          "feature": "Running-total slate near a doorway",
+          "bounds": null,
+          "contents": []
+        },
+        {
+          "feature": "Loose-coin narrative",
+          "bounds": null,
+          "contents": []
+        }
+      ],
+      "physicalBinding": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "contentId": "ThePumpRoom",
+      "classification": "fixed-module-configuration-candidate",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "dry-masonry-vaulted-bay",
+        "dry-service-cell.gauge-flat",
+        "industrial.dry-cooling-store"
+      ],
+      "sourceWitnesses": [
+        "a dry room",
+        "The door still shuts.",
+        "through the far door",
+        "Back to the confluence"
+      ],
+      "sourceRequirements": [
+        "Dry dust-covered refuge with cold enormous lift-pumps in a row; a closable entry.",
+        "Far door to TheBackflow distinct from the Confluence return.",
+        "Automatic conditional REST_TIME then hp=maxhp remains original entry data."
+      ],
+      "artReading": "Tall brick vault, dead green machinery on plinths, dry aisle, near closable entry and separate far doorway. Neither pump dimensions nor building metres are recovered.",
+      "proposal": "Fixed floor/threshold or masonry components may inform a new tall configuration. The small one-return Gauge shell and its nonstanding hatch cannot supply this room unchanged.",
+      "approachRequirements": [
+        "Confluence-return approach and separate far-Backflow approach remain logically distinct.",
+        "Keep dry machine-row space reserved; no machinery, plinth collision, rest or exterior support is provided."
+      ],
+      "emptyReservations": [
+        "Dead lift-pump row and plinths",
+        "Control board, tipped chair and jacket"
+      ],
+      "requiresStoop": false,
+      "requiresYieldingSupport": false,
+      "openQuestions": [
+        "New source-specific roof/span and machine-aisle geometry need measured authoring.",
+        "Gauge's lower 2m lane is not silently promoted to a tall 2.4m lane."
+      ],
+      "source": {
+        "art": {
+          "contentId": "ThePumpRoom",
+          "levelId": "L2",
+          "passageIds": [
+            "ThePumpRoom"
+          ],
+          "physicalLocationId": "ThePumpRoom",
+          "disposition": {
+            "kind": "room",
+            "physicalLocationId": "ThePumpRoom",
+            "reason": "Artist read source and declared the scene kind in the selected image record."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L2/ThePumpRoom-v1.png",
+            "sha256": "1302b4acfcabb5578b35474f18b98481192d347f588ca2484fae3dad3f7dbf68"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L2/ThePumpRoom/v1.record.json",
+            "sha256": "3f654a96e1123aa84ab70142cfc42c330dc864f85e31e22ee5bf634eaeb040ef"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer2-trunk-mains.twee",
+            "span": {
+              "startLine": 89,
+              "endLine": 112
+            },
+            "fileSha256": "ed472643c70d91d95b0c3166a7258698f91b5274505dcbd714f749bd443bd57d",
+            "gitBlob": "bd5b7c283365e9db4b646a8d55f076b61aa390c3",
+            "passageSha256": "99c28dcb5ef699b3b387493d044f829278189c241b12c5704cdfb3ee2fbc7981",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L2-ThePumpRoom.twee"
+          }
+        },
+        "aliasChain": [
+          "ThePumpRoom"
+        ],
+        "resolvedPhysicalRoot": "ThePumpRoom",
+        "fullOriginalText": ":: ThePumpRoom [upper]\nOff the sump there is a dry room — actually dry, the first dry floor since the\nsack — where the old lift-pumps sit cold and enormous under a film of honest dust\ninstead of slime. The air is merely stale, not poisonous. The door still shuts.\n\nDeeper in, the room is a quiet cathedral of dead machinery: the pumps rise on their\nplinths in a row, painted a green that has only faded and not rotted, their great\ncasings stencilled with serial numbers and a maker's name and the date of a last\ninspection that someone, once, was paid to come down and sign. A chair is tipped over\nby the control board. A jacket hangs on a hook. Whoever kept this room walked out of\nit one ordinary shift and was simply never replaced, and the dust has been settling,\npolitely, undisturbed, ever since.\n\nYou put your back to a machine that has not turned in fifty years and, for a\nlittle while, you are nobody's prey. The shaking in your hands settles. The\nshallow burns and the chemical stings stop mattering quite so much. You breathe.\n<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n\n<<link \"A clean-looking basin, through the far door\">><<goto \"TheBackflow\">><</link>>\n<<link \"Back to the confluence\">><<goto \"Confluence\">><</link>>\n\n\n/* ---------- CACHES / PUZZLE ---------- */\n\n",
+        "canonicalPlace": {
+          "contentId": "ThePumpRoom",
+          "levelId": "L2",
+          "passageIds": [
+            "ThePumpRoom"
+          ],
+          "tags": [
+            "upper"
+          ],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 89
+          },
+          "requiredPorts": [
+            "ThePumpRoom:exit:0",
+            "ThePumpRoom:exit:1"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "ThePumpRoom",
+            "classification": "place",
+            "contentId": "ThePumpRoom",
+            "levelId": "L2",
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 89,
+              "bodyDigest": "3340853d775a5d32456be9db722588859c4f57c5805f9d9cd495aa4ef9440116"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/if",
+              "/link",
+              "goto",
+              "if",
+              "link",
+              "run",
+              "set"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "ThePumpRoom:exit:0",
+            "passageId": "ThePumpRoom",
+            "targetPassageId": "TheBackflow",
+            "expression": null,
+            "fromContentId": "ThePumpRoom",
+            "toContentId": "TheBackflow",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A clean-looking basin, through the far door\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 108
+            }
+          },
+          {
+            "exitId": "ThePumpRoom:exit:1",
+            "passageId": "ThePumpRoom",
+            "targetPassageId": "Confluence",
+            "expression": null,
+            "fromContentId": "ThePumpRoom",
+            "toContentId": "Confluence",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the confluence\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 109
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheBackflow:exit:0",
+            "passageId": "TheBackflow",
+            "targetPassageId": "ThePumpRoom",
+            "expression": null,
+            "fromContentId": "TheBackflow",
+            "toContentId": "ThePumpRoom",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back away from the basin\"",
+            "precedingActionEffects": [
+              "2"
+            ],
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 315
+            }
+          },
+          {
+            "exitId": "Confluence:exit:4",
+            "passageId": "Confluence",
+            "targetPassageId": "ThePumpRoom",
+            "expression": null,
+            "fromContentId": "Confluence",
+            "toContentId": "ThePumpRoom",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A dry pump-room, off the sump\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 837
+            }
+          }
+        ],
+        "effects": [
+          {
+            "effectId": "ThePumpRoom:effect:0",
+            "passageId": "ThePumpRoom",
+            "macro": "run",
+            "source": "setup.passTime(setup.REST_TIME)",
+            "conditions": [
+              "$hp lt $maxhp"
+            ],
+            "trigger": "entry",
+            "line": 106
+          },
+          {
+            "effectId": "ThePumpRoom:effect:1",
+            "passageId": "ThePumpRoom",
+            "macro": "set",
+            "source": "$hp to $maxhp",
+            "conditions": [],
+            "trigger": "entry",
+            "line": 106
+          }
+        ],
+        "relevantProtectedRelations": [
+          "l2.pump-far-door"
+        ]
+      },
+      "levelId": "L2",
+      "reservations": [
+        {
+          "feature": "Dead lift-pump row and plinths",
+          "bounds": null,
+          "contents": []
+        },
+        {
+          "feature": "Control board, tipped chair and jacket",
+          "bounds": null,
+          "contents": []
+        }
+      ],
+      "physicalBinding": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "contentId": "TheFortuneTeller",
+      "classification": "fixed-module-configuration-candidate",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "frontage.closed-quiet-awning",
+        "frontage.open-lost-found-counter"
+      ],
+      "sourceWitnesses": [
+        "cloth heavy enough",
+        "the flap falls behind you",
+        "On, to a puppet show",
+        "Back to the carousel"
+      ],
+      "sourceRequirements": [
+        "Enclosed heavy velvet/star tent with falling flap and a hushed interior.",
+        "Original PuppetShow and Carousel directions remain distinct source IDs; one flap may serve both, without proving outside routing.",
+        "Retain all setup.isDim/fortuneClue branches, automatic clue setting and optional head/pig corruption as data."
+      ],
+      "artReading": "Heavy draped enclosure, one shrouded teller, table/clouded glass and empty visitor chair. Exact cloth drape, stage/table/chair dimensions and cast are interpretation.",
+      "proposal": "Reuse useful fixed timber supports only if their actual dimensions fit a new enclosing cloth configuration. Closed Quiet boards/open awning are not an exact tent reskin; the LAF counter is not a player doorway.",
+      "approachRequirements": [
+        "Proposed public-flap region may associate both source directions, with counterparts unbound.",
+        "Visitor/chair and teller/glass locations are empty narrative reservations, not routes."
+      ],
+      "emptyReservations": [
+        "Heavy cloth/flap",
+        "Visitor chair and teller/table/glass",
+        "Candle and reading encounter"
+      ],
+      "requiresStoop": false,
+      "requiresYieldingSupport": false,
+      "openQuestions": [
+        "Tent footing, enclosing fabric and minimum headroom need later measurement.",
+        "No extra back door or new lock is inferred from the picture."
+      ],
+      "source": {
+        "art": {
+          "contentId": "TheFortuneTeller",
+          "levelId": "L6",
+          "passageIds": [
+            "TheFortuneTeller"
+          ],
+          "physicalLocationId": "TheFortuneTeller",
+          "disposition": {
+            "kind": "fortune-teller-tent",
+            "physicalLocationId": "TheFortuneTeller",
+            "reason": "Heavy velvet/star tent with one shrouded teller, clouded glass and an empty visitor chair; opening invitation before reading. Later accurate/doom/dim clue branches remain events in the same tent, not new rooms."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L6/TheFortuneTeller-v1.png",
+            "sha256": "4e8db05e32d4748e03d978c2febb6384c904cb3d0aead3ad1561bdb28388b5bc"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L6/TheFortuneTeller/v1.record.json",
+            "sha256": "5409471f3b09c8caee353a458adc5ab069df06fbddba13e8e73ea3251414675c"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer6-shambles.twee",
+            "span": {
+              "startLine": 1384,
+              "endLine": 1442
+            },
+            "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+            "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+            "passageSha256": "76a0dfeff82fa8fc87965dd90018c07184c2f78d0296cef2e0ce218ade9e9e3f",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheFortuneTeller.twee"
+          }
+        },
+        "aliasChain": [
+          "TheFortuneTeller"
+        ],
+        "resolvedPhysicalRoot": "TheFortuneTeller",
+        "fullOriginalText": ":: TheFortuneTeller [carnival]\nThe fortune-teller's tent is hung with the usual velvet and stars, the cloth heavy enough\nto swallow the midway's noise to a hush the moment the flap falls behind you, and the teller\ninside is the usual shrouded shape over the usual clouded glass, a beckoning hand and a low\n//sit, sit, give me your hand.// Everything about it is the cheap stock-in-trade of every\nfairground seer you have ever walked past and not believed.\n\n<<if setup.isDim()>>\n<<if $fortuneClue>>\nThe shrouded shape turns your way and finds you, still, beyond its reach — the one mark it cannot\nfrighten — and there is nothing more it can do for a mind like yours. It gave you the one true thing\nthat would fit, and it fit, and that is the whole of its trade with you. //Mind the fat,// it says, the\ncandle gutters, and the seance is over.\n<<else>>\nYou give it your hand, and it reads your past back to you — the night by the drain, the sack coming\ndown, the long way down after — surgically, the way it reads everyone. And then it turns your palm to\nthe candle to tell you the rest, the part that has not happened yet, and the patter drops out of its\nvoice, and gently, exactly, it begins to tell you how this ends.\n\nAnd it slides off you like water off oilcloth. You hear the words. You cannot make them into a shape.\nA future is a thing you hold in the mind and turn over, and there is less and less of your mind to turn\nit in, so the worst news a soul could be handed simply will not go in — it beads on the surface of you\nand runs off and is gone. The teller stops. The shroud turns your way, and for the first time the\nterrible gentleness is for *itself*: it has met the one mark it cannot frighten, and that frightens\n*it*, a little, in whatever it keeps where a heart would go.\n\nThen it does the thing it does for no one with the wit left to be wounded by knowing. It leans close\nand gives you, in place of the doom, the one true thing small enough to stick — shaped plain and slow\nto fit what is left of you. //The way up is sealed over with fat,// it says, //and fat takes a fire.\nCarry one up. That much you can hold.// And you can. It is small enough. It stays.\n<<set $fortuneClue to true>>\n<</if>>\n<<else>>\nYou give it your hand because that is what the tent is for, expecting the patter — the tall\ndark warnings, the soft flattering nothings — and instead it tells you your fortune *right*.\nNot vaguely right; not flatteringly right. Specifically, surgically right: about the night\nby the drain and the sack coming down and the long way down after, about the bargains and\nthe marks, about things you have told no one because there has been no one to tell, named\nback to you in order.\n\nThen it turns your palm to the candlelight, and goes quiet, and the patter drops out of its\nvoice entirely. And it tells you the rest — the part that hasn't happened yet — in a voice\ngone suddenly, terribly gentle, the way you'd gentle your voice for someone you had bad news\nfor. You take your hand back fast. Not fast enough. Not nearly fast enough to un-hear how\nthis is likely to end.\n\n<<linkreplace \"Turn your palm back. Ask to hear the rest.\">>\n<<corrupt \"head\" \"pig\" 4>>\nYou give it your hand again and it tells you the rest, all of it, the exact shape of how this ends,\nand the knowing goes into you and cannot be un-known — and the worst of it is the small relief that\ncomes with it, the relief of a thing decided, a part of you glad to stop fighting a finish it can\nfinally see.\n<</linkreplace>>\n<</if>>\n\n<<link \"On, to a puppet show\">><<goto \"ThePuppetShow\">><</link>>\n<<link \"Back to the carousel\">><<goto \"TheCarousel\">><</link>>\n\n\n",
+        "canonicalPlace": {
+          "contentId": "TheFortuneTeller",
+          "levelId": "L6",
+          "passageIds": [
+            "TheFortuneTeller"
+          ],
+          "tags": [
+            "carnival"
+          ],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1384
+          },
+          "requiredPorts": [
+            "TheFortuneTeller:exit:0",
+            "TheFortuneTeller:exit:1"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheFortuneTeller",
+            "classification": "place",
+            "contentId": "TheFortuneTeller",
+            "levelId": "L6",
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1384,
+              "bodyDigest": "cdb0f555ed3e0d7a0bf780b8e3ebe625c819f9ba338f8067c40d17249a327dda"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/if",
+              "/link",
+              "/linkreplace",
+              "corrupt",
+              "else",
+              "goto",
+              "if",
+              "link",
+              "linkreplace",
+              "set"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheFortuneTeller:exit:0",
+            "passageId": "TheFortuneTeller",
+            "targetPassageId": "ThePuppetShow",
+            "expression": null,
+            "fromContentId": "TheFortuneTeller",
+            "toContentId": "ThePuppetShow",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"On, to a puppet show\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1440
+            }
+          },
+          {
+            "exitId": "TheFortuneTeller:exit:1",
+            "passageId": "TheFortuneTeller",
+            "targetPassageId": "TheCarousel",
+            "expression": null,
+            "fromContentId": "TheFortuneTeller",
+            "toContentId": "TheCarousel",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the carousel\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1441
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheCarousel:exit:0",
+            "passageId": "TheCarousel",
+            "targetPassageId": "TheFortuneTeller",
+            "expression": null,
+            "fromContentId": "TheCarousel",
+            "toContentId": "TheFortuneTeller",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"On, to a fortune-teller's tent\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1381
+            }
+          },
+          {
+            "exitId": "ThePuppetShow:exit:1",
+            "passageId": "ThePuppetShow",
+            "targetPassageId": "TheFortuneTeller",
+            "expression": null,
+            "fromContentId": "ThePuppetShow",
+            "toContentId": "TheFortuneTeller",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the fortune-teller\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1472
+            }
+          }
+        ],
+        "effects": [
+          {
+            "effectId": "TheFortuneTeller:effect:0",
+            "passageId": "TheFortuneTeller",
+            "macro": "set",
+            "source": "$fortuneClue to true",
+            "conditions": [
+              "setup.isDim()",
+              "not ($fortuneClue)"
+            ],
+            "trigger": "entry",
+            "line": 1415
+          },
+          {
+            "effectId": "TheFortuneTeller:effect:1",
+            "passageId": "TheFortuneTeller",
+            "macro": "corrupt",
+            "source": "\"head\" \"pig\" 4",
+            "conditions": [
+              "not (setup.isDim())"
+            ],
+            "trigger": "action",
+            "line": 1432
+          }
+        ],
+        "relevantProtectedRelations": []
+      },
+      "levelId": "L6",
+      "reservations": [
+        {
+          "feature": "Heavy cloth/flap",
+          "bounds": null,
+          "contents": []
+        },
+        {
+          "feature": "Visitor chair and teller/table/glass",
+          "bounds": null,
+          "contents": []
+        },
+        {
+          "feature": "Candle and reading encounter",
+          "bounds": null,
+          "contents": []
+        }
+      ],
+      "physicalBinding": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "contentId": "TheSulphurHoard",
+      "classification": "fixed-module-configuration-candidate",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "mineral.grown-yellow-hall",
+        "mineral.cold-hard-shelf"
+      ],
+      "sourceWitnesses": [
+        "Nothing here was placed.",
+        "floor crunches with the shards",
+        "Toward the court of the pigs",
+        "Back to the yellow hall"
+      ],
+      "sourceRequirements": [
+        "An accreted grown chamber, intergrown tooth-to-door-scale crystal and fallen shards.",
+        "Court direction and YellowHall return remain two original directed source identities.",
+        "sulphurHoardLooted branches and coin prose remain data; no pictured grant or source action is added."
+      ],
+      "artReading": "Overlapping golden growth, roof and side accretions with a rough central passage. Exact facets, dimensions, growth/stock counts and physical directions remain unmeasured.",
+      "proposal": "Existing fixed basal/threshold or grown-bay components are reference candidates for a new two-direction configuration. Hall's three openings are not erased or trimmed to claim exact shell reuse.",
+      "approachRequirements": [
+        "Keep Court and YellowHall approach associations separate without assuming their measured angles.",
+        "Firm standing strips and clearance around future growth/shards remain unproved; no invented support or bridge."
+      ],
+      "emptyReservations": [
+        "Intergrown crystal and fallen-shard volumes",
+        "Cold-coin narrative"
+      ],
+      "requiresStoop": false,
+      "requiresYieldingSupport": false,
+      "openQuestions": [
+        "Source-specific growth enclosure, safe margins and two-direction placement need measurement.",
+        "No chemistry, heat, self-light or collectible crystal implementation."
+      ],
+      "source": {
+        "art": {
+          "contentId": "TheSulphurHoard",
+          "levelId": "L9",
+          "passageIds": [
+            "TheSulphurHoard"
+          ],
+          "physicalLocationId": "TheSulphurHoard",
+          "disposition": {
+            "kind": "grown-crystal-hoard-chamber",
+            "physicalLocationId": "TheSulphurHoard",
+            "reason": "Initial unlooted chamber of clear golden faceted accretions from tooth to door scale, fallen shards and dull trade coin. No guard, container shop display, collecting hand or performed loot. Court/YellowHall connections remain source; exact facets/habit, stock count and physical layout are illustrative."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L9/TheSulphurHoard-v1.png",
+            "sha256": "a4a12fb247dfe22f8b18ff9ed0a8b41ccf0ef10b8c5e18e33eda245d50259865"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L9/TheSulphurHoard/v1.record.json",
+            "sha256": "9085c4844d8527d027d7920df689809bab2159c6b069cf706397cfbf9ec51cf6"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer9-sulphur-deep.twee",
+            "span": {
+              "startLine": 235,
+              "endLine": 264
+            },
+            "fileSha256": "59e8e8b09e6a90d419d485cb7357314ab9f1c4180a676bcdbc56eb69c9a1539c",
+            "gitBlob": "94afe2a8c0e1ff960b4dc04896e148ab50ff8246",
+            "passageSha256": "f961ebc73b985359ce1913d5119bc555d3bf5c53d417f1a1f6a46589ffadc851",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L9-TheSulphurHoard.twee"
+          }
+        },
+        "aliasChain": [
+          "TheSulphurHoard"
+        ],
+        "resolvedPhysicalRoot": "TheSulphurHoard",
+        "fullOriginalText": ":: TheSulphurHoard [hell]\nThe castle keeps a hoard, the way the deep things all keep hoards, and the lord's is\nsulphur made jewel: native crystals grown clear and golden in the vents' slow heat, the one\nbeautiful thing the poison makes, racked and heaped and glittering.\n\nCloser, the scale of it opens out — not a chest of treasure but a chamber of it, crystals the\nsize of teeth and crystals the size of doors, faceted and lamp-yellow and lit from inside by\nnothing, throwing back the vent-glow in ten thousand small fires. They have grown into and over\neach other the way the whole castle grew, slow and patient and never once disturbed, and the\nfloor crunches with the shards of the ones that grew too heavy and fell. Nothing here was placed.\nIt accreted, the way wealth accretes, by simply never spending.\n\nAnd salted through it, because down here everything is salted through with it, the cold coin of\nthe farm's long trade — dull metal among the golden glitter, the only thing in the room a hand\nfrom the world above would know how to use, and the only thing in the room nobody down here ever\nwants.\n\n<<if $sulphurHoardLooted>>\nYou've been back for the coin and left the crystal. It is beautiful, and it is sulphur, and you\nhave learned to leave the beautiful things of hell exactly where they lie.\n<<else>>\nThe cold coin of the farm's long trade is salted through the hoard, bright among the canary-\nyellow jewels of crusted sulphur — nobody guarding what nobody down here can spend, for whoever's\nmoved to come back and take it.\n<</if>>\n\n<<link \"Toward the court of the pigs\">><<goto \"TheCourt\">><</link>>\n<<link \"Back to the yellow hall\">><<goto \"TheYellowHall\">><</link>>\n\n\n",
+        "canonicalPlace": {
+          "contentId": "TheSulphurHoard",
+          "levelId": "L9",
+          "passageIds": [
+            "TheSulphurHoard"
+          ],
+          "tags": [
+            "hell"
+          ],
+          "source": {
+            "path": "src/layer9-sulphur-deep.twee",
+            "line": 235
+          },
+          "requiredPorts": [
+            "TheSulphurHoard:exit:0",
+            "TheSulphurHoard:exit:1"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheSulphurHoard",
+            "classification": "place",
+            "contentId": "TheSulphurHoard",
+            "levelId": "L9",
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 235,
+              "bodyDigest": "ed2f0a6b23e07ffeb814c0ea9fadce6ab5b3b580aa1710806956dcdac8d5bf50"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/if",
+              "/link",
+              "else",
+              "goto",
+              "if",
+              "link"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheSulphurHoard:exit:0",
+            "passageId": "TheSulphurHoard",
+            "targetPassageId": "TheCourt",
+            "expression": null,
+            "fromContentId": "TheSulphurHoard",
+            "toContentId": "TheCourt",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Toward the court of the pigs\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 262
+            }
+          },
+          {
+            "exitId": "TheSulphurHoard:exit:1",
+            "passageId": "TheSulphurHoard",
+            "targetPassageId": "TheYellowHall",
+            "expression": null,
+            "fromContentId": "TheSulphurHoard",
+            "toContentId": "TheYellowHall",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the yellow hall\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 263
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheTribute:exit:1",
+            "passageId": "TheTribute",
+            "targetPassageId": "TheSulphurHoard",
+            "expression": null,
+            "fromContentId": "TheTribute",
+            "toContentId": "TheSulphurHoard",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the sulphur-hoard\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 323
+            }
+          },
+          {
+            "exitId": "TheYellowHall:exit:1",
+            "passageId": "TheYellowHall",
+            "targetPassageId": "TheSulphurHoard",
+            "expression": null,
+            "fromContentId": "TheYellowHall",
+            "toContentId": "TheSulphurHoard",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A glittering hoard, off the hall\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 457
+            }
+          }
+        ],
+        "effects": [],
+        "relevantProtectedRelations": []
+      },
+      "levelId": "L9",
+      "reservations": [
+        {
+          "feature": "Intergrown crystal and fallen-shard volumes",
+          "bounds": null,
+          "contents": []
+        },
+        {
+          "feature": "Cold-coin narrative",
+          "bounds": null,
+          "contents": []
+        }
+      ],
+      "physicalBinding": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "contentId": "TheCulvertRun",
+      "classification": "protected-unsupported-no-fit",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "service-run.daylight-grate-gallery",
+        "service-run.abandoned-barrel"
+      ],
+      "sourceWitnesses": [
+        "You have to stoop",
+        "the run is straight and grey",
+        "floor's worn channel"
+      ],
+      "sourceRequirements": [
+        "Expressly stooping low run with close grey walls, a worn floor channel and repeated overhead gulley mouths.",
+        "Preserve RatDrift, Larder side-bay, Gulley and RainShaft directions.",
+        "Overhead light/grit slots are not added standing exits or climb support."
+      ],
+      "artReading": "Long low municipal run with a narrow worn channel, side-bay and repeated roof grates. No metre height or standing permission is recovered.",
+      "proposal": "Refuse current standing-shell use. The existing Gallery's 1.90m guaranteed lane was authored for ordinary low walking, not this explicit stooping source.",
+      "approachRequirements": [
+        "Four original directional regions remain source-only; current body lacks an authored stooping route.",
+        "No raised roof, automatic crouch, side-bay bypass or new floor is supplied."
+      ],
+      "emptyReservations": [
+        "Roof gulley/daylight slots",
+        "Worn channel and larder side approach"
+      ],
+      "requiresStoop": true,
+      "requiresYieldingSupport": false,
+      "openQuestions": [
+        "A later explicit low-body/clearance boundary and measured profile would be separate work."
+      ],
+      "source": {
+        "art": {
+          "contentId": "TheCulvertRun",
+          "levelId": "L1",
+          "passageIds": [
+            "TheCulvertRun"
+          ],
+          "physicalLocationId": "TheCulvertRun",
+          "disposition": {
+            "kind": "room",
+            "physicalLocationId": "TheCulvertRun",
+            "reason": "Low straight run under the street, connecting silt-gulley, rat-drift/rain-shaft and larder side-bay."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L1/TheCulvertRun-v1.png",
+            "sha256": "fc108b1ecd45b4eb861c5ef53d2332f7822f13370859caec1ce2ea85f388cc8b"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L1/TheCulvertRun/v1.record.json",
+            "sha256": "bf435849aaa00ded59bc5d73df31f46b6a2079c853f8f66c34b1f948ea360476"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer1-storm-drains.twee",
+            "span": {
+              "startLine": 527,
+              "endLine": 554
+            },
+            "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
+            "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
+            "passageSha256": "df02521534bb3c43f49363de7ac80d7849e58a26fc7618eeb588dc9f7e6b5719",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheCulvertRun.twee"
+          }
+        },
+        "aliasChain": [
+          "TheCulvertRun"
+        ],
+        "resolvedPhysicalRoot": "TheCulvertRun",
+        "fullOriginalText": ":: TheCulvertRun [upper]\nA long low culvert carries you under what must be a street — you can hear it\noverhead, the grind and hiss of traffic, the rhythm of a city that has somewhere to\nbe — and the run is straight and grey and almost clean, walked once a year by a man\nwith a torch and a clipboard who is not due for eleven months. Painted on the wall\nat intervals, fading, the cheerful institutional code of the surface: a number, an\narrow, a date long past, the breadcrumbs of people who came down here on purpose and\nwent home after.\n\nYou have to stoop, and the stooping makes the run feel longer than it is, the grey\nwalls sliding past close on both sides, the floor's worn channel guiding your feet.\nEvery so often a gulley-mouth in the ceiling lets down a shaft of weak day and a\npatter of street-grit, and you pass through the falling light and out the other side,\nback into the dim, and the traffic-grind overhead rises and ebbs as the road above\ncrosses and recrosses your unseen path. It is the most ordinary stretch of the whole\ndescent. That is almost what makes it frightening — how easily a thing could walk\nhere once a year and never know what shares it.\n\nOff a side-bay, under the smell of wet brick and old water, there is another smell —\nwarm, animal, fermented, a reek with a *hunger* in it that your stomach answers before\nyour nose has finished deciding whether it's foul.\n\n<<link \"Toward a slack-water bay, full of drift\">><<goto \"TheRatDrift\">><</link>>\n<<link \"Toward the warm, hungry reek in the side-bay\">><<goto \"TheLarder\">><</link>>\n<<link \"Along a silt-gulley\">><<goto \"TheGulley\">><</link>>\n<<link \"On toward a rain-shaft\">><<goto \"TheRainShaft\">><</link>>\n\n\n",
+        "canonicalPlace": {
+          "contentId": "TheCulvertRun",
+          "levelId": "L1",
+          "passageIds": [
+            "TheCulvertRun"
+          ],
+          "tags": [
+            "upper"
+          ],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 527
+          },
+          "requiredPorts": [
+            "TheCulvertRun:exit:0",
+            "TheCulvertRun:exit:1",
+            "TheCulvertRun:exit:2",
+            "TheCulvertRun:exit:3"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheCulvertRun",
+            "classification": "place",
+            "contentId": "TheCulvertRun",
+            "levelId": "L1",
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 527,
+              "bodyDigest": "0510752ec75e7af6945a3717af1e0b95e5e8fc65063e19d11799ce569dcd8bc4"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/link",
+              "goto",
+              "link"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheCulvertRun:exit:0",
+            "passageId": "TheCulvertRun",
+            "targetPassageId": "TheRatDrift",
+            "expression": null,
+            "fromContentId": "TheCulvertRun",
+            "toContentId": "TheRatDrift",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Toward a slack-water bay, full of drift\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 550
+            }
+          },
+          {
+            "exitId": "TheCulvertRun:exit:1",
+            "passageId": "TheCulvertRun",
+            "targetPassageId": "TheLarder",
+            "expression": null,
+            "fromContentId": "TheCulvertRun",
+            "toContentId": "TheLarder",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Toward the warm, hungry reek in the side-bay\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 551
+            }
+          },
+          {
+            "exitId": "TheCulvertRun:exit:2",
+            "passageId": "TheCulvertRun",
+            "targetPassageId": "TheGulley",
+            "expression": null,
+            "fromContentId": "TheCulvertRun",
+            "toContentId": "TheGulley",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Along a silt-gulley\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 552
+            }
+          },
+          {
+            "exitId": "TheCulvertRun:exit:3",
+            "passageId": "TheCulvertRun",
+            "targetPassageId": "TheRainShaft",
+            "expression": null,
+            "fromContentId": "TheCulvertRun",
+            "toContentId": "TheRainShaft",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"On toward a rain-shaft\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 553
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheGulley:exit:0",
+            "passageId": "TheGulley",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheGulley",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Toward a culvert running under a street\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 252
+            }
+          },
+          {
+            "exitId": "TheRatDrift:exit:1",
+            "passageId": "TheRatDrift",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheRatDrift",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [
+              "$ratDriftCleared"
+            ],
+            "actionLabel": "\"Back along the culvert\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 381
+            }
+          },
+          {
+            "exitId": "TheRatDrift:exit:3",
+            "passageId": "TheRatDrift",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheRatDrift",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [
+              "not ($ratDriftCleared)"
+            ],
+            "actionLabel": "\"Back along the culvert, away from the drift\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 393
+            }
+          },
+          {
+            "exitId": "TheRatDriftCleared:exit:1",
+            "passageId": "TheRatDriftCleared",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheRatDrift",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back along the culvert\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 406
+            }
+          },
+          {
+            "exitId": "TheLarder:exit:1",
+            "passageId": "TheLarder",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheLarder",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back along the culvert, away from the pallet\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 644
+            }
+          },
+          {
+            "exitId": "TheRainShaft:exit:1",
+            "passageId": "TheRainShaft",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheRainShaft",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back along the culvert\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 769
+            }
+          }
+        ],
+        "effects": [],
+        "relevantProtectedRelations": []
+      },
+      "levelId": "L1",
+      "reservations": [
+        {
+          "feature": "Roof gulley/daylight slots",
+          "bounds": null,
+          "contents": []
+        },
+        {
+          "feature": "Worn channel and larder side approach",
+          "bounds": null,
+          "contents": []
+        }
+      ],
+      "physicalBinding": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "contentId": "TheWarmSilt",
+      "classification": "protected-unsupported-no-fit",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "dry-masonry-vaulted-bay",
+        "organic.inert-unfinished-cell"
+      ],
+      "sourceWitnesses": [
+        "It gives under your boot",
+        "a depression near the middle",
+        "Lie down. Just for a moment. Just rest."
+      ],
+      "sourceRequirements": [
+        "A yielding warm silt bay with a body-length depression, before any lying-down outcome.",
+        "Sole original return to TheSumpGalleries.",
+        "Lie-down torso/filth28 corruption is an action in the same place, not a new room, ordinary rest or doorway."
+      ],
+      "artReading": "Empty human-length depression within soft silt and damp old masonry. The picture's round grate is incidental background, not a source lock or new route.",
+      "proposal": "Refuse rigid flat-support substitution. None of the sixteen accepted empty standing forms proves this yielding initial surface or its state volume.",
+      "approachRequirements": [
+        "Return region remains source-only; any firm margin requires new evidence.",
+        "Reserve the depression/action volume empty; do not floor it over or copy Stillborn/Cooling automatic rest."
+      ],
+      "emptyReservations": [
+        "Yielding silt and body-length depression",
+        "Unexecuted lie-down state volume"
+      ],
+      "requiresStoop": false,
+      "requiresYieldingSupport": true,
+      "openQuestions": [
+        "A separately measured firm approach and source-faithful soft-volume boundary would be required."
+      ],
+      "source": {
+        "art": {
+          "contentId": "TheWarmSilt",
+          "levelId": "L3",
+          "passageIds": [
+            "TheWarmSilt"
+          ],
+          "physicalLocationId": "TheWarmSilt",
+          "disposition": {
+            "kind": "room",
+            "physicalLocationId": "TheWarmSilt",
+            "reason": "Artist read source and declared the scene kind in the selected image record."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L3/TheWarmSilt-v1.png",
+            "sha256": "1b250cb268941db2c3d4c4405e0d3404e8afcf21d84c414f3b0f05cfd3efadf8"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L3/TheWarmSilt/v1.record.json",
+            "sha256": "4c018eb66950525ed45813304250410ad489d5fb7033415d2cf7a0b4ee48a2ce"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer3-old-drains.twee",
+            "span": {
+              "startLine": 290,
+              "endLine": 323
+            },
+            "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+            "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
+            "passageSha256": "33ac480809b6e039b64e2fb1f4c387457269f660355a924f6fe7df975de98412",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheWarmSilt.twee"
+          }
+        },
+        "aliasChain": [
+          "TheWarmSilt"
+        ],
+        "resolvedPhysicalRoot": "TheWarmSilt",
+        "fullOriginalText": ":: TheWarmSilt [deep]\nThe gallery bottoms out in a bay of silt, and the silt is *warm* — blood-warm,\nbody-warm, a heat that has no business in this cold deep and asks no permission to\nfeel wonderful. It gives under your boot like a made bed.\n\nYou crouch and put your hand to it before you've decided to, and the warmth comes\nup through your palm the way warmth comes up off a sleeping animal, even and slow\nand somehow breathing. There is a depression near the middle, you notice, a long\nshallow trough pressed into the silt the exact length of a lying person, its edges\ngone smooth — as if someone rested here before you and the bed remembers the shape,\nand has kept it ready, and faintly warm, against the next tired thing to come this\nfar down.\n\nAfter the standing cold of the drowned places, after the ache the deep has worked\ninto every joint of you, the urge to simply lie down in it, to let the warmth come\nup around you and take the weight of being upright and afraid, is enormous, and\npatient, and exactly your size.\n\n<<linkreplace \"Lie down. Just for a moment. Just rest.\">>\n<<corrupt \"torso\" \"filth\" 28>>\nYou lie back into the warmth and it closes over you soft as silt and warm as a\nmouth, and the rest is so total and so undeserved that you are nearly under before\nyou understand the heat for what it is: not the ground's, but *yours* — your own\nheat, leaving you, drawn down into the patient warm dark a degree at a time, and\nthe silt no colder for the taking. You drag yourself up out of it on the last of\nyour alarm. You leave something of yourself in the bed-shape behind you. It keeps\nyour warmth. It will keep your place.\n<</linkreplace>>\n\n<<link \"Back to the branching galleries\">><<goto \"TheSumpGalleries\">><</link>>\n\n\n/* ---------- COMBAT ---------- */\n\n",
+        "canonicalPlace": {
+          "contentId": "TheWarmSilt",
+          "levelId": "L3",
+          "passageIds": [
+            "TheWarmSilt"
+          ],
+          "tags": [
+            "deep"
+          ],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 290
+          },
+          "requiredPorts": [
+            "TheWarmSilt:exit:0"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheWarmSilt",
+            "classification": "place",
+            "contentId": "TheWarmSilt",
+            "levelId": "L3",
+            "source": {
+              "path": "src/layer3-old-drains.twee",
+              "line": 290,
+              "bodyDigest": "9c442cb1a92e0f7a033851ea5da4bb61adf324ed8c5653c0d30b064a37030999"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/link",
+              "/linkreplace",
+              "corrupt",
+              "goto",
+              "link",
+              "linkreplace"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheWarmSilt:exit:0",
+            "passageId": "TheWarmSilt",
+            "targetPassageId": "TheSumpGalleries",
+            "expression": null,
+            "fromContentId": "TheWarmSilt",
+            "toContentId": "TheSumpGalleries",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the branching galleries\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer3-old-drains.twee",
+              "line": 320
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheSumpGalleries:exit:1",
+            "passageId": "TheSumpGalleries",
+            "targetPassageId": "TheWarmSilt",
+            "expression": null,
+            "fromContentId": "TheSumpGalleries",
+            "toContentId": "TheWarmSilt",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A bed of warm silt, in a side-bay\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer3-old-drains.twee",
+              "line": 688
+            }
+          }
+        ],
+        "effects": [
+          {
+            "effectId": "TheWarmSilt:effect:0",
+            "passageId": "TheWarmSilt",
+            "macro": "corrupt",
+            "source": "\"torso\" \"filth\" 28",
+            "conditions": [],
+            "trigger": "action",
+            "line": 310
+          }
+        ],
+        "relevantProtectedRelations": []
+      },
+      "levelId": "L3",
+      "reservations": [
+        {
+          "feature": "Yielding silt and body-length depression",
+          "bounds": null,
+          "contents": []
+        },
+        {
+          "feature": "Unexecuted lie-down state volume",
+          "bounds": null,
+          "contents": []
+        }
+      ],
+      "physicalBinding": "unbound",
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "counts": {
+    "independentAdditionalRoots": 6,
+    "detailedComparisons": 1,
+    "pendingDetailedComparisons": 5,
+    "classifications": {
+      "exact-shell-candidate": 1,
+      "fixed-module-configuration-candidate": 3,
+      "protected-unsupported-no-fit": 2
+    },
+    "acceptedForms": 16,
+    "priorArtistPaths": 734
+  },
+  "aliasPolicy": "Resolve all15 direct declarations transitively across187 entries; canonical state/action/end identities do not add physical roots.",
+  "sourceDispositionCount": 245,
+  "sourceRelationsUnchanged": 42,
+  "sourceCoreFinds": {
+    "originalFile": {
+      "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/sewer-demons.twee",
+      "sha256": "dd66b6ce32aa4700ccacdcaa1d218cd84f7cf3e59758eee41399d2c3f1af713f"
+    },
+    "trigger": "encounter goodfind action, not room entry or a new doorway",
+    "records": [
+      {
+        "contentId": "TheTallowStore",
+        "flag": "tallowStoreLooted",
+        "type": "coins",
+        "min": 7,
+        "max": 12,
+        "freshFieldPresent": true,
+        "fresh": true,
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2693,
+          "endLine": 2695,
+          "sha256": "1d1ca01aef5e4041c648daf752b5428af5463fb2c154778507bd6a72cc8157a9",
+          "text": "    { layer: 8, room: \"TheTallowStore\", flag: \"tallowStoreLooted\", fresh: true, type: \"coins\", min: 7, max: 12,\n      blurb: \"A reek of rendered fat reminds you: back in the tallow-store, between the great casks, there was loose coin gleaming in the grease. Nobody's counting it. Nobody down here counts anything but bodies.\",\n      take: \"You slip back among the casks and glean the coin out of the grease, wiping it on your rags until it almost looks like money again.\" },\n"
+        }
+      },
+      {
+        "contentId": "TheSulphurHoard",
+        "flag": "sulphurHoardLooted",
+        "type": "coins",
+        "min": 8,
+        "max": 13,
+        "freshFieldPresent": false,
+        "fresh": null,
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2703,
+          "endLine": 2705,
+          "sha256": "c9359a631e30ccdb93d934c99531471a2a0b1303680ba486da399b443222d50c",
+          "text": "    { layer: 9, room: \"TheSulphurHoard\", flag: \"sulphurHoardLooted\", type: \"coins\", min: 8, max: 13,\n      blurb: \"It rises in you with the brimstone stink: the sulphur-hoard back along the shore, coin lying bright among the canary-yellow jewels of crusted sulphur, nobody guarding what nobody down here can spend.\",\n      take: \"You go back and take the coin from among the sulphur-jewels, and it is warm, and it stays warm in your fist longer than coin should.\" },\n"
+        }
+      }
+    ],
+    "eligibilityAndTakeFunctions": [
+      {
+        "name": "eligibleFinds",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2727,
+          "endLine": 2735,
+          "sha256": "2497d57e353136417dbef7bb3d5397a0653d9e7d073a03034f8dacc424ac6295",
+          "text": "setup.eligibleFinds = function () {\n    var V = State.variables, L = setup.depthOf[V.encounterReturn || State.passage] || 0;\n    var inured = setup.inuredEnough();\n    return setup.FINDS.filter(function (f) {\n        if (f.layer !== L || V[f.flag]) { return false; }\n        if (f.fresh && !inured) { return false; }   /* a `fresh`-gated find is a too-gross-to-reach-into coin: a FRESH body (corruption <= SCENT_RECOIL_AT) won't put a hand in it. It stops being offered while fresh and surfaces once you've inured — delaying easy coin at low levels. (The goodfind encounter weight scales with this count, so a fresh player also gets fewer find-offers overall.) */\n        return true;\n    });\n};\n"
+        }
+      },
+      {
+        "name": "pickFind",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2736,
+          "endLine": 2739,
+          "sha256": "052b0c535fa45dd0cec81768cbb0ac783abb437bf738d5f4e1682f597c98915f",
+          "text": "setup.pickFind = function () {\n    var pool = setup.eligibleFinds();\n    return pool.length ? pool[Math.floor(Math.random() * pool.length)] : null;\n};\n"
+        }
+      },
+      {
+        "name": "takeFind",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2741,
+          "endLine": 2751,
+          "sha256": "b96584fd3923e880ba754c23de247ed3495a38f7055349c2ca6658647e52b438",
+          "text": "setup.takeFind = function (f) {\n    var V = State.variables;\n    if (!f || V[f.flag]) { return null; }\n    V[f.flag] = true;\n    var out = { type: f.type, room: f.room };\n    if (f.type === \"coins\") { var c = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.gainCoins ? setup.gainCoins(c) : (V.coins += c); out.coins = c; }\n    else if (f.type === \"item\") { setup.acquire(f.item); out.item = f.item; out.itemName = (setup.items[f.item] || {}).name || f.item; }\n    else if (f.type === \"cleanse\") { var s = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.soothe(s); out.soothe = s; }\n    if (f.cost) { var seg = setup.SEGMENTS.random(), cls = f.costClass || setup.findCostClass[f.layer] || \"filth\"; setup.corrupt(seg, cls, f.cost); out.cost = f.cost; out.costSeg = seg; out.costClass = cls; }\n    return out;\n};\n"
+        }
+      }
+    ],
+    "goodfindActionBranch": {
+      "path": "src/sewer-demons.twee",
+      "startLine": 5531,
+      "endLine": 5548,
+      "sha256": "53992bc8aaf1ae83c8cb198878f16b407c4d5faaefee233f1d2fb21e1437b0a2",
+      "text": "<<elseif _enc is \"goodfind\">>\n/* POSITIVE: a coin/item/cleanse waiting in a REAL room on this floor (owner 2026-06-17). The\n   blurb names that room; taking it grants the reward where you stand (you slip off and back). */\n<<set _find to setup.pickFind()>>\n<<if _find>>\n<<= _find.blurb>>\n\n<<linkreplace \"Slip off and fetch it\">><<nobr>>\n<<set _r to setup.takeFind(_find)>>\n<<= _find.take>>\n<<if _r.coins>> //(+<<= _r.coins>> coins)//<</if>><<if _r.item>> //(you pocket the <<= _r.itemName>>)//<</if>><<if _r.soothe>> //(a little of the filth lifts — you breathe cleaner)//<</if>><<if _r.cost>> //(it costs you a little: +<<= _r.cost>> corruption)//<</if>>\n<</nobr>><</linkreplace>>\n\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<<else>>\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<</if>>\n\n"
+    },
+    "flagInitializers": [
+      {
+        "flag": "tallowStoreLooted",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 354,
+          "endLine": 354,
+          "sha256": "4b7d266840c19800aedd878baccb5b791503d84799b9cd2edee8f7d0f921ec48",
+          "text": "<<set $tallowStoreLooted to false>>\n"
+        }
+      },
+      {
+        "flag": "sulphurHoardLooted",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 361,
+          "endLine": 361,
+          "sha256": "aa7574cb71573a568583f3ddec8c7dcd92de8fc201ac9bd93f9bed27d66f7ace",
+          "text": "<<set $sulphurHoardLooted to false>>\n"
+        }
+      }
+    ],
+    "implemented": false,
+    "spatialBindingSupplied": false,
+    "note": "Indexed room-passage effects are not all original game effects. These exact original find records/handlers remain data; no physical stock, pickup, automatic grant or route is produced."
+  },
+  "limits": [
+    "Proposal only: six independent roots and one detailed comparison, not six measured rooms.",
+    "All sixteen accepted forms,734 earlier Artist paths,A3 source/image/prompt bytes and protected A2 remain unchanged.",
+    "No new mesh,material,v13 catalogue,runtime selector,C6 schema,SDK/provider,source execution,renderer or publication.",
+    "Only proper rigid donor transforms are candidates. No scale,mirror,cutting,bypass,terminal opening or water/void floor.",
+    "No whole-form reuse,content fit,connected support/headroom,native or CPU/FPS proof follows."
+  ]
+}

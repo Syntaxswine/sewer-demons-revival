@@ -1,0 +1,331 @@
+{
+  "contentId": "TheTallowStore",
+  "status": "conditional exact-shell candidate, not measured reuse",
+  "donorArchetypeId": "industrial.dry-cooling-store",
+  "geometryIdentity": {
+    "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+    "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+  },
+  "visualManifest": {
+    "path": "assets/room-archetypes/cooling-iron-store-v1/visual-manifest.json",
+    "sha256": "6958e075c6be01a220243832ad74eb375934f4d9a994f177efd3d91966a393f8"
+  },
+  "donorMeasurements": {
+    "profileId": "cooling-iron-store-v1",
+    "archetypeId": "industrial.dry-cooling-store",
+    "contentId": "TheCooling",
+    "levelId": "L8",
+    "localFloorId": "floor.cooling.local",
+    "floorH": 0.0,
+    "wallThicknessM": 0.18,
+    "wallSpringM": 3.0,
+    "floorThicknessM": 0.18,
+    "collarDepthM": 0.24,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "doorWidthM": 1.6,
+    "doorHeightM": 2.7,
+    "innerRoofHalfWidthM": 2.4,
+    "innerRoofRiseM": 1.1,
+    "outerRoofHalfWidthM": 2.58,
+    "outerRoofRiseM": 1.32,
+    "bentHalfSpanM": 2.3,
+    "bentRiseM": 1.1,
+    "bentCentresY": [
+      0.12,
+      1.32,
+      2.52,
+      3.72,
+      4.92,
+      5.88
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 3.0,
+      "h": 0.0
+    },
+    "sourceExitIds": [
+      "TheCooling:exit:0",
+      "TheCooling:exit:1"
+    ],
+    "interiorWallSpanM": 4.8,
+    "interiorLengthM": 6.0,
+    "minimumColumnOpeningWidthM": 4.36
+  },
+  "donorPorts": [
+    {
+      "portId": "port.tallow-store",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": 6.24,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": 1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.tallow-store"
+    },
+    {
+      "portId": "port.floor-return",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -0.24,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.floor-return"
+    }
+  ],
+  "donorAnchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.tallow-store",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 5.69,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.floor-return",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.31,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.left",
+      "role": "standing",
+      "position": {
+        "x": -0.9,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.right",
+      "role": "standing",
+      "position": {
+        "x": 0.9,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "landmark.roof-tie",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 2.52,
+        "h": 3.0
+      },
+      "supportId": null
+    }
+  ],
+  "donorEmptyZones": [
+    {
+      "zoneId": "empty.rack-stock-left",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.9,
+          "y": 0.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.5,
+          "y": 5.2,
+          "h": 2.8
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.rack-stock-right",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": 0.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.9,
+          "y": 5.2,
+          "h": 2.8
+        }
+      },
+      "contents": []
+    }
+  ],
+  "donorLocalFloorId": "floor.cooling.local",
+  "proposedContentFloorId": null,
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "proposedRigidTransform": {
+    "quarterTurn": 0,
+    "translationM": {
+      "x": 0,
+      "y": 0,
+      "h": 0
+    },
+    "scale": 1,
+    "mirror": false,
+    "authority": "Explanatory donor-local arrangement only"
+  },
+  "geometryEdits": {
+    "dimensions": false,
+    "openings": false,
+    "roof": false,
+    "handedness": false,
+    "materials": false
+  },
+  "proposedAssociations": [
+    {
+      "sourceExitId": "TheTallowStore:exit:0",
+      "targetPassageId": "TheCandleWorks",
+      "donorPortId": "port.tallow-store",
+      "donorApproachAnchorId": "approach.tallow-store"
+    },
+    {
+      "sourceExitId": "TheTallowStore:exit:1",
+      "targetPassageId": "TheCooling",
+      "donorPortId": "port.floor-return",
+      "donorApproachAnchorId": "approach.floor-return"
+    }
+  ],
+  "associationAuthority": "Two source exits are facts; opposite apertures are a proposed interpretation. Source links alone do not establish door count. A single public-front alternative stays unmeasured.",
+  "storyAnchorProposal": {
+    "donorAnchorId": "story.centre",
+    "sourceFeature": "Orderly warehouse aisle; slate near a door is a separate unplaced reserve",
+    "sourceTriggerBound": false
+  },
+  "sourceFeatureReservations": [
+    {
+      "feature": "Cask stacks and chocks",
+      "bounds": null,
+      "contents": [],
+      "measuredFit": false
+    },
+    {
+      "feature": "Running-total slate near a doorway",
+      "bounds": null,
+      "contents": [],
+      "measuredFit": false
+    },
+    {
+      "feature": "Loose-coin narrative",
+      "bounds": null,
+      "contents": [],
+      "measuredFit": false
+    }
+  ],
+  "mustStayEmpty": true,
+  "caskAisleFitProved": false,
+  "bodyAfterContentsProved": false,
+  "exteriorSupportProved": false,
+  "sourceEntryBound": false,
+  "sourceEffectsImplemented": false,
+  "wholeFormReuseProved": false,
+  "performanceProved": false,
+  "donorEffectsNotTransferred": [
+    {
+      "effectId": "TheCooling:effect:0",
+      "passageId": "TheCooling",
+      "macro": "run",
+      "source": "setup.passTime(setup.REST_TIME)",
+      "conditions": [
+        "$hp lt $maxhp"
+      ],
+      "trigger": "entry",
+      "line": 253
+    },
+    {
+      "effectId": "TheCooling:effect:1",
+      "passageId": "TheCooling",
+      "macro": "set",
+      "source": "$hp to $maxhp",
+      "conditions": [],
+      "trigger": "entry",
+      "line": 253
+    }
+  ],
+  "sourceOriginalEffects": [],
+  "referenceCost": {
+    "archetypeId": "industrial.dry-cooling-store",
+    "referenceContentIds": [
+      "TheCooling"
+    ],
+    "queryGeometry": {
+      "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+      "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+    },
+    "visualManifest": {
+      "path": "assets/room-archetypes/cooling-iron-store-v1/visual-manifest.json",
+      "sha256": "6958e075c6be01a220243832ad74eb375934f4d9a994f177efd3d91966a393f8"
+    },
+    "visualEntry": {
+      "path": "assets/room-archetypes/cooling-iron-store-v1/production.gltf",
+      "sha256": "9e872677b0d28913d2ca6a4ac6faff3aaaea5a0ea7cfd8a8f5b699cbc89f9600"
+    },
+    "declaredBuffers": [
+      {
+        "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+        "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f",
+        "byteLength": 172368
+      }
+    ],
+    "declaredGeometryBufferBytes": 172368,
+    "activeSceneAccessorStorageBytes": 172368,
+    "declaredBufferBytesOutsideActiveAccessors": 0,
+    "activeUniquePrimitiveRecords": 139,
+    "activeAccessorIds": 556,
+    "primitiveNodeUses": 730,
+    "expandedTriangleCount": 8712,
+    "runtimeResourceBytes": 810285,
+    "runtimeResourceCount": 5,
+    "imageBytes": 103193,
+    "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+  },
+  "proposalGeometryPayloadProducedBytes": 0,
+  "futureUniqueEncodedGeometryBytes": null,
+  "alternatives": [
+    {
+      "archetypeId": "industrial.grey-cold-store",
+      "decision": "Not this opposite-ended hypothesis: its rear is closed and it has one geometric port. That is not a theorem that the source requires two doors; a separately evidenced shared-front layout remains open."
+    },
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "decision": "Two opposite openings alone do not preserve the accepted L8 iron/industrial silhouette. A masonry reskin is not this exact-shell candidate."
+    }
+  ],
+  "downgradeRule": "Any required geometry, opening, roof, handedness, dimension or skin change becomes configuration. A failed future stock/aisle/headroom fit is a refusal, not permission to scale, trim or delete a tie."
+}
