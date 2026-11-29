@@ -1,0 +1,1376 @@
+{
+  "profile": "artist-l8-first-industrial-source-handoff-v1",
+  "assignmentCommit": "1f0436fe35c904c263e5e3110cd866ed97de87f2",
+  "priorAcceptedOrganic": {
+    "producer": "eb313b83a7b05899a3355747b2a490ee6125e4ef",
+    "acceptance": {
+      "commit": "1f0436fe35c904c263e5e3110cd866ed97de87f2",
+      "receiptSha256": "c7afbbd7c8b6cda00ce2a084268bca9f7e6d9bf8bb87c7b9c60f519fe6666b4d"
+    }
+  },
+  "chosenIndependentIds": [
+    "TheCooling",
+    "TheColdStore"
+  ],
+  "firstMeasuredContentId": "TheCooling",
+  "sourceRecords": [
+    {
+      "contentId": "TheCooling",
+      "selectedArt": {
+        "contentId": "TheCooling",
+        "levelId": "L8",
+        "passageIds": [
+          "TheCooling"
+        ],
+        "physicalLocationId": "TheCooling",
+        "disposition": {
+          "kind": "cold-tallow-refuge",
+          "physicalLocationId": "TheCooling",
+          "reason": "Dry empty cold larder of set candle-cream tallow on racks. Selected v2 adds unreadable old rack tags while preserving the quiet unoccupied floor; no worker, boil, steam, daylight/surface exit or executed rest/healing."
+        },
+        "version": 2,
+        "image": {
+          "path": "assets/illustrations/rooms/L8/TheCooling-v2.png",
+          "sha256": "b76cfb44d7bb31ec5fcbaabbc7605a06574de5cbcac218add6fbf89bf8f0b997"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L8/TheCooling/v2.record.json",
+          "sha256": "ca3b0ff15db0ef67adcb7fad74fc1ac32af9d157502873aee4d806289bcac877"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer8-rendering-works.twee",
+          "span": {
+            "startLine": 239,
+            "endLine": 259
+          },
+          "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+          "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+          "passageSha256": "8c22838d3bbf1b9462269fd87cd0762931c7cec084b4f9ffffe99897793f87f8",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheCooling.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer8-rendering-works.twee",
+        "sha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheCooling:exit:0",
+          "passageId": "TheCooling",
+          "targetPassageId": "TheTallowStore",
+          "expression": null,
+          "fromContentId": "TheCooling",
+          "toContentId": "TheTallowStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Through to the tallow-store\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 255
+          }
+        },
+        {
+          "exitId": "TheCooling:exit:1",
+          "passageId": "TheCooling",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheCooling",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 256
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheKillingFloor:exit:3",
+          "passageId": "TheKillingFloor",
+          "targetPassageId": "TheCooling",
+          "expression": null,
+          "fromContentId": "TheKillingFloor",
+          "toContentId": "TheCooling",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A cooling-room, where the tallow sets\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 74
+          }
+        },
+        {
+          "exitId": "TheTallowStore:exit:1",
+          "passageId": "TheTallowStore",
+          "targetPassageId": "TheCooling",
+          "expression": null,
+          "fromContentId": "TheTallowStore",
+          "toContentId": "TheCooling",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the cooling-room\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 286
+          }
+        }
+      ],
+      "originalEffects": [
+        {
+          "effectId": "TheCooling:effect:0",
+          "passageId": "TheCooling",
+          "macro": "run",
+          "source": "setup.passTime(setup.REST_TIME)",
+          "conditions": [
+            "$hp lt $maxhp"
+          ],
+          "trigger": "entry",
+          "line": 253
+        },
+        {
+          "effectId": "TheCooling:effect:1",
+          "passageId": "TheCooling",
+          "macro": "set",
+          "source": "$hp to $maxhp",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 253
+        }
+      ],
+      "actualExitLineWitnesses": [
+        {
+          "sourceExitId": "TheCooling:exit:0",
+          "actualOriginalLine": 254,
+          "originalLineSha256": "467674bb3622c1bfaa9f812003b7ff0e3d9041c664219be3dcd8911a2cd93c9b",
+          "exactOriginalLine": "<<link \"Through to the tallow-store\">><<goto \"TheTallowStore\">><</link>>\n",
+          "inheritedCatalogueLine": 255,
+          "catalogueMinusActual": 1
+        },
+        {
+          "sourceExitId": "TheCooling:exit:1",
+          "actualOriginalLine": 255,
+          "originalLineSha256": "c789b17c1d8e7b458ea27553708eaba1ec341af0e2cadfb3d6d894907964f76c",
+          "exactOriginalLine": "<<link \"Back to the killing-floor\">><<goto \"TheKillingFloor\">><</link>>\n",
+          "inheritedCatalogueLine": 256,
+          "catalogueMinusActual": 1
+        }
+      ],
+      "actualEffectLineWitnesses": [
+        {
+          "sourceEffectId": "TheCooling:effect:0",
+          "actualOriginalLine": 252,
+          "originalLineSha256": "4164e5efe35f158267bb84cbb3ab6ee8cf2d3bf35d53aa632944740e3d17a77c",
+          "exactOriginalLine": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n",
+          "inheritedCatalogueLine": 253,
+          "catalogueMinusActual": 1
+        },
+        {
+          "sourceEffectId": "TheCooling:effect:1",
+          "actualOriginalLine": 252,
+          "originalLineSha256": "4164e5efe35f158267bb84cbb3ab6ee8cf2d3bf35d53aa632944740e3d17a77c",
+          "exactOriginalLine": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n",
+          "inheritedCatalogueLine": 253,
+          "catalogueMinusActual": 1
+        }
+      ]
+    },
+    {
+      "contentId": "TheColdStore",
+      "selectedArt": {
+        "contentId": "TheColdStore",
+        "levelId": "L8",
+        "passageIds": [
+          "TheColdStore"
+        ],
+        "physicalLocationId": "TheColdStore",
+        "disposition": {
+          "kind": "roof-high-grey-tallow-store",
+          "physicalLocationId": "TheColdStore",
+          "reason": "First-entry description of roof-high true-cornered stamped grey set-tallow blocks and ungleaned oddments: buckle, button and green-edge coin. Original automatic coldStoreLooted/coin grant immediately follows that description and remains intact, not optionalized. Later stripped stock is the same place. Stamp motifs, stock count, racks and aisle geometry are illustration choices."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L8/TheColdStore-v1.png",
+          "sha256": "74a3c6a04246b10155a04a3c45a257ec155a1188088b22dabeced613c0e7a0b9"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L8/TheColdStore/v1.record.json",
+          "sha256": "7ed64fa9d7420accd94e98851f78dadfd9b9b1f7ac3a21b663d17ea352d737c4"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer8-rendering-works.twee",
+          "span": {
+            "startLine": 837,
+            "endLine": 864
+          },
+          "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+          "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+          "passageSha256": "693c80948c64a194a39c281e390ee58647033d17cd563bfb232010a5abe9ed7a",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheColdStore.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer8-rendering-works.twee",
+        "sha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheColdStore:exit:0",
+          "passageId": "TheColdStore",
+          "targetPassageId": "TheForemansWalk",
+          "expression": null,
+          "fromContentId": "TheColdStore",
+          "toContentId": "TheForemansWalk",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back along the catwalk\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 861
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheConveyorFork:exit:0",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheColdStore",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheColdStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$coldStoreLooted"
+          ],
+          "actionLabel": "\"Across to the cold-store\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 791
+          }
+        },
+        {
+          "exitId": "TheConveyorFork:exit:2",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheColdStore",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheColdStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($coldStoreLooted)",
+            "$coins gte 22"
+          ],
+          "actionLabel": "\"The guarded way — pay the gorger-foreman its 22 coins, cross the gantry\"",
+          "precedingActionEffects": [
+            "$coins to $coins - 22"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 801
+          }
+        },
+        {
+          "exitId": "TheConveyorFork:exit:3",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheColdStore",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheColdStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($coldStoreLooted)",
+            "$ductVented"
+          ],
+          "actionLabel": "\"The discreet way — walk the belt (the steam's vented, it runs cool)\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 806
+          }
+        },
+        {
+          "exitId": "TheConveyorFork:exit:4",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheColdStore",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheColdStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($coldStoreLooted)",
+            "not ($ductVented)"
+          ],
+          "actionLabel": "_tlbl",
+          "precedingActionEffects": [
+            "\"torso\" \"filth\" 18"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 811
+          }
+        }
+      ],
+      "originalEffects": [
+        {
+          "effectId": "TheColdStore:effect:0",
+          "passageId": "TheColdStore",
+          "macro": "set",
+          "source": "$coldStoreLooted to true",
+          "conditions": [
+            "not $coldStoreLooted"
+          ],
+          "trigger": "entry",
+          "line": 854
+        },
+        {
+          "effectId": "TheColdStore:effect:1",
+          "passageId": "TheColdStore",
+          "macro": "set",
+          "source": "_g to setup.gainCoins(random(14, 20))",
+          "conditions": [
+            "not $coldStoreLooted"
+          ],
+          "trigger": "entry",
+          "line": 855
+        }
+      ],
+      "actualExitLineWitnesses": [
+        {
+          "sourceExitId": "TheColdStore:exit:0",
+          "actualOriginalLine": 860,
+          "originalLineSha256": "3c3ad66dfce473f2f5544437f8ee6d101c4f223cea1b8ee03a634f7acf09be00",
+          "exactOriginalLine": "<<link \"Back along the catwalk\">><<goto \"TheForemansWalk\">><</link>>\n",
+          "inheritedCatalogueLine": 861,
+          "catalogueMinusActual": 1
+        }
+      ],
+      "actualEffectLineWitnesses": [
+        {
+          "sourceEffectId": "TheColdStore:effect:0",
+          "actualOriginalLine": 853,
+          "originalLineSha256": "ef0351173b7a257a4d9e12ccce76e5b0815208ba501ed1c1e7172ed58cae7eaf",
+          "exactOriginalLine": "<<set $coldStoreLooted to true>>\n",
+          "inheritedCatalogueLine": 854,
+          "catalogueMinusActual": 1
+        },
+        {
+          "sourceEffectId": "TheColdStore:effect:1",
+          "actualOriginalLine": 854,
+          "originalLineSha256": "60798b6b248321d52584e382a806ce998191ec347f131ded056f0904eba4ade5",
+          "exactOriginalLine": "<<set _g to setup.gainCoins(random(14, 20))>>\n",
+          "inheritedCatalogueLine": 855,
+          "catalogueMinusActual": 1
+        }
+      ]
+    }
+  ],
+  "approachContexts": [
+    {
+      "contentId": "TheTallowStore",
+      "fullOriginalPassage": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer8-rendering-works.twee",
+        "span": {
+          "startLine": 260,
+          "endLine": 287
+        },
+        "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+        "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+        "passageSha256": "3b8f14c29134606883268e2ceb21c9319927a4cd4eed7a6ff1f8d1d47646ab6b",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheTallowStore.twee"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheTallowStore:exit:0",
+          "passageId": "TheTallowStore",
+          "targetPassageId": "TheCandleWorks",
+          "expression": null,
+          "fromContentId": "TheTallowStore",
+          "toContentId": "TheCandleWorks",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Through to the candle-works\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 285
+          }
+        },
+        {
+          "exitId": "TheTallowStore:exit:1",
+          "passageId": "TheTallowStore",
+          "targetPassageId": "TheCooling",
+          "expression": null,
+          "fromContentId": "TheTallowStore",
+          "toContentId": "TheCooling",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the cooling-room\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 286
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheCooling:exit:0",
+          "passageId": "TheCooling",
+          "targetPassageId": "TheTallowStore",
+          "expression": null,
+          "fromContentId": "TheCooling",
+          "toContentId": "TheTallowStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Through to the tallow-store\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 255
+          }
+        },
+        {
+          "exitId": "TheCandleWorks:exit:1",
+          "passageId": "TheCandleWorks",
+          "targetPassageId": "TheTallowStore",
+          "expression": null,
+          "fromContentId": "TheCandleWorks",
+          "toContentId": "TheTallowStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the tallow-store\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 325
+          }
+        }
+      ],
+      "originalEffects": [],
+      "physicalGeometrySupplied": false,
+      "sourceEffectsImplemented": false
+    },
+    {
+      "contentId": "TheKillingFloor",
+      "fullOriginalPassage": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer8-rendering-works.twee",
+        "span": {
+          "startLine": 43,
+          "endLine": 79
+        },
+        "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+        "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+        "passageSha256": "b8a0825f866420141f111ef8ab1b1c1142ee4004e8f5c9942580f46ebb00dc49",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheKillingFloor.twee"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheKillingFloor:exit:0",
+          "passageId": "TheKillingFloor",
+          "targetPassageId": "TheManway",
+          "expression": null,
+          "fromContentId": "TheKillingFloor",
+          "toContentId": "TheManway",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Up a service climb, back toward the belly\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 71
+          }
+        },
+        {
+          "exitId": "TheKillingFloor:exit:1",
+          "passageId": "TheKillingFloor",
+          "targetPassageId": "TheLine",
+          "expression": null,
+          "fromContentId": "TheKillingFloor",
+          "toContentId": "TheLine",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Along the disassembly line\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 72
+          }
+        },
+        {
+          "exitId": "TheKillingFloor:exit:2",
+          "passageId": "TheKillingFloor",
+          "targetPassageId": "TheTally",
+          "expression": null,
+          "fromContentId": "TheKillingFloor",
+          "toContentId": "TheTally",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"The foreman's office, up an iron stair\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 73
+          }
+        },
+        {
+          "exitId": "TheKillingFloor:exit:3",
+          "passageId": "TheKillingFloor",
+          "targetPassageId": "TheCooling",
+          "expression": null,
+          "fromContentId": "TheKillingFloor",
+          "toContentId": "TheCooling",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A cooling-room, where the tallow sets\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 74
+          }
+        },
+        {
+          "exitId": "TheKillingFloor:exit:4",
+          "passageId": "TheKillingFloor",
+          "targetPassageId": "TheBoilHouse",
+          "expression": null,
+          "fromContentId": "TheKillingFloor",
+          "toContentId": "TheBoilHouse",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"The boil-house, where the vats run\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 75
+          }
+        },
+        {
+          "exitId": "TheKillingFloor:exit:5",
+          "passageId": "TheKillingFloor",
+          "targetPassageId": "TheRunoff",
+          "expression": null,
+          "fromContentId": "TheKillingFloor",
+          "toContentId": "TheRunoff",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A runoff sluice, draining lower still\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 76
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheIntake:exit:0",
+          "passageId": "TheIntake",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheIntake",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Onto the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 41
+          }
+        },
+        {
+          "exitId": "TheManway:exit:1",
+          "passageId": "TheManway",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheManway",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back down to the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 103
+          }
+        },
+        {
+          "exitId": "TheRunoff:exit:1",
+          "passageId": "TheRunoff",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheRunoff",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 122
+          }
+        },
+        {
+          "exitId": "TheRenderLock:exit:4",
+          "passageId": "TheRenderLock",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheRenderLock",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 155
+          }
+        },
+        {
+          "exitId": "TheTally:exit:2",
+          "passageId": "TheTally",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheTally",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 235
+          }
+        },
+        {
+          "exitId": "TheCooling:exit:1",
+          "passageId": "TheCooling",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheCooling",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 256
+          }
+        },
+        {
+          "exitId": "TheLine:exit:3",
+          "passageId": "TheLine",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheLine",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 519
+          }
+        },
+        {
+          "exitId": "TheBoilHouse:exit:2",
+          "passageId": "TheBoilHouse",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheBoilHouse",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($pressedReturn)",
+            "$workOwed and $workStation == \"vats\""
+          ],
+          "actionLabel": "\"Off the floor, back to the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 610
+          }
+        },
+        {
+          "exitId": "TheBoilHouse:exit:6",
+          "passageId": "TheBoilHouse",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheBoilHouse",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($pressedReturn)",
+            "not ($workOwed and $workStation == \"vats\")"
+          ],
+          "actionLabel": "\"Back to the killing-floor\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 644
+          }
+        },
+        {
+          "exitId": "TheRunback:exit:0",
+          "passageId": "TheRunback",
+          "targetPassageId": "TheKillingFloor",
+          "expression": null,
+          "fromContentId": "TheRunback",
+          "toContentId": "TheKillingFloor",
+          "kind": "physical",
+          "classification": "cross-level-shortcut",
+          "conditions": [],
+          "actionLabel": "\"Up, into the rendering works\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer9-sulphur-deep.twee",
+            "line": 104
+          }
+        }
+      ],
+      "originalEffects": [],
+      "physicalGeometrySupplied": false,
+      "sourceEffectsImplemented": false
+    },
+    {
+      "contentId": "TheConveyorFork",
+      "fullOriginalPassage": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer8-rendering-works.twee",
+        "span": {
+          "startLine": 777,
+          "endLine": 816
+        },
+        "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+        "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+        "passageSha256": "4b9ee527d9c86e58d3e84cd4b288a1bfbfa764650ab5adf5f035181199e98095",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheConveyorFork.twee"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheConveyorFork:exit:0",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheColdStore",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheColdStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$coldStoreLooted"
+          ],
+          "actionLabel": "\"Across to the cold-store\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 791
+          }
+        },
+        {
+          "exitId": "TheConveyorFork:exit:1",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($coldStoreLooted)"
+          ],
+          "actionLabel": "\"The guarded way — pull the gorger off its gantry and cross dry\"",
+          "precedingActionEffects": [
+            "setup.startFight(\"gorger\", \"TheColdStore\")"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 797
+          }
+        },
+        {
+          "exitId": "TheConveyorFork:exit:2",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheColdStore",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheColdStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($coldStoreLooted)",
+            "$coins gte 22"
+          ],
+          "actionLabel": "\"The guarded way — pay the gorger-foreman its 22 coins, cross the gantry\"",
+          "precedingActionEffects": [
+            "$coins to $coins - 22"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 801
+          }
+        },
+        {
+          "exitId": "TheConveyorFork:exit:3",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheColdStore",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheColdStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($coldStoreLooted)",
+            "$ductVented"
+          ],
+          "actionLabel": "\"The discreet way — walk the belt (the steam's vented, it runs cool)\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 806
+          }
+        },
+        {
+          "exitId": "TheConveyorFork:exit:4",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheColdStore",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheColdStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($coldStoreLooted)",
+            "not ($ductVented)"
+          ],
+          "actionLabel": "_tlbl",
+          "precedingActionEffects": [
+            "\"torso\" \"filth\" 18"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 811
+          }
+        },
+        {
+          "exitId": "TheConveyorFork:exit:5",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheForemansWalk",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheForemansWalk",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back along the catwalk\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 815
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheForemansWalk:exit:2",
+          "passageId": "TheForemansWalk",
+          "targetPassageId": "TheConveyorFork",
+          "expression": null,
+          "fromContentId": "TheForemansWalk",
+          "toContentId": "TheConveyorFork",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Out along the conveyor, toward a cold-store off the line\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 744
+          }
+        }
+      ],
+      "originalEffects": [
+        {
+          "effectId": "TheConveyorFork:effect:0",
+          "passageId": "TheConveyorFork",
+          "macro": "run",
+          "source": "setup.startFight(\"gorger\", \"TheColdStore\")",
+          "conditions": [
+            "not ($coldStoreLooted)"
+          ],
+          "trigger": "action",
+          "line": 797
+        },
+        {
+          "effectId": "TheConveyorFork:effect:1",
+          "passageId": "TheConveyorFork",
+          "macro": "set",
+          "source": "$coins to $coins - 22",
+          "conditions": [
+            "not ($coldStoreLooted)",
+            "$coins gte 22"
+          ],
+          "trigger": "action",
+          "line": 801
+        },
+        {
+          "effectId": "TheConveyorFork:effect:2",
+          "passageId": "TheConveyorFork",
+          "macro": "set",
+          "source": "_tlbl to \"The discreet way — cross the belt through the live steam (\" + setup.tollTag(\"torso\", \"filth\", 18) + \")\"",
+          "conditions": [
+            "not ($coldStoreLooted)",
+            "not ($ductVented)"
+          ],
+          "trigger": "entry",
+          "line": 809
+        },
+        {
+          "effectId": "TheConveyorFork:effect:3",
+          "passageId": "TheConveyorFork",
+          "macro": "corrupt",
+          "source": "\"torso\" \"filth\" 18",
+          "conditions": [
+            "not ($coldStoreLooted)",
+            "not ($ductVented)"
+          ],
+          "trigger": "action",
+          "line": 810
+        }
+      ],
+      "physicalGeometrySupplied": false,
+      "sourceEffectsImplemented": false
+    },
+    {
+      "contentId": "TheForemansWalk",
+      "fullOriginalPassage": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer8-rendering-works.twee",
+        "span": {
+          "startLine": 687,
+          "endLine": 747
+        },
+        "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+        "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+        "passageSha256": "7889031e2e807415dc1c9196c3fdd6b03d63b8a9dbfe909acb7268dc754f94e7",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheForemansWalk.twee"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheForemansWalk:exit:0",
+          "passageId": "TheForemansWalk",
+          "targetPassageId": "TheForemansWalk",
+          "expression": null,
+          "fromContentId": "TheForemansWalk",
+          "toContentId": "TheForemansWalk",
+          "kind": "physical",
+          "classification": "state-variant",
+          "conditions": [
+            "not $tallykeepPaid",
+            "$coins gte 2"
+          ],
+          "actionLabel": "\"Let it read you into the ledger — a couple of coin\"",
+          "precedingActionEffects": [
+            "$coins to $coins - 2",
+            "$tallykeepPaid to true",
+            "\"head\" \"filth\" 3"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 714
+          }
+        },
+        {
+          "exitId": "TheForemansWalk:exit:1",
+          "passageId": "TheForemansWalk",
+          "targetPassageId": "TheBoilHouse",
+          "expression": null,
+          "fromContentId": "TheForemansWalk",
+          "toContentId": "TheBoilHouse",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Toward the boil-house, down the catwalk stair\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 743
+          }
+        },
+        {
+          "exitId": "TheForemansWalk:exit:2",
+          "passageId": "TheForemansWalk",
+          "targetPassageId": "TheConveyorFork",
+          "expression": null,
+          "fromContentId": "TheForemansWalk",
+          "toContentId": "TheConveyorFork",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Out along the conveyor, toward a cold-store off the line\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 744
+          }
+        },
+        {
+          "exitId": "TheForemansWalk:exit:3",
+          "passageId": "TheForemansWalk",
+          "targetPassageId": "TheVentControl",
+          "expression": null,
+          "fromContentId": "TheForemansWalk",
+          "toContentId": "TheVentControl",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"To a duct-control station, off the catwalk\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 745
+          }
+        },
+        {
+          "exitId": "TheForemansWalk:exit:4",
+          "passageId": "TheForemansWalk",
+          "targetPassageId": "TheTally",
+          "expression": null,
+          "fromContentId": "TheForemansWalk",
+          "toContentId": "TheTally",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the foreman's office\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 746
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheTally:exit:1",
+          "passageId": "TheTally",
+          "targetPassageId": "TheForemansWalk",
+          "expression": null,
+          "fromContentId": "TheTally",
+          "toContentId": "TheForemansWalk",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Out onto the foreman's catwalk\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 234
+          }
+        },
+        {
+          "exitId": "TheForemansWalk:exit:0",
+          "passageId": "TheForemansWalk",
+          "targetPassageId": "TheForemansWalk",
+          "expression": null,
+          "fromContentId": "TheForemansWalk",
+          "toContentId": "TheForemansWalk",
+          "kind": "physical",
+          "classification": "state-variant",
+          "conditions": [
+            "not $tallykeepPaid",
+            "$coins gte 2"
+          ],
+          "actionLabel": "\"Let it read you into the ledger — a couple of coin\"",
+          "precedingActionEffects": [
+            "$coins to $coins - 2",
+            "$tallykeepPaid to true",
+            "\"head\" \"filth\" 3"
+          ],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 714
+          }
+        },
+        {
+          "exitId": "TheConveyorFork:exit:5",
+          "passageId": "TheConveyorFork",
+          "targetPassageId": "TheForemansWalk",
+          "expression": null,
+          "fromContentId": "TheConveyorFork",
+          "toContentId": "TheForemansWalk",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back along the catwalk\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 815
+          }
+        },
+        {
+          "exitId": "TheVentControl:exit:0",
+          "passageId": "TheVentControl",
+          "targetPassageId": "TheForemansWalk",
+          "expression": null,
+          "fromContentId": "TheVentControl",
+          "toContentId": "TheForemansWalk",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back along the catwalk\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 835
+          }
+        },
+        {
+          "exitId": "TheColdStore:exit:0",
+          "passageId": "TheColdStore",
+          "targetPassageId": "TheForemansWalk",
+          "expression": null,
+          "fromContentId": "TheColdStore",
+          "toContentId": "TheForemansWalk",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back along the catwalk\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer8-rendering-works.twee",
+            "line": 861
+          }
+        }
+      ],
+      "originalEffects": [
+        {
+          "effectId": "TheForemansWalk:effect:0",
+          "passageId": "TheForemansWalk",
+          "macro": "set",
+          "source": "$coins to $coins - 2",
+          "conditions": [
+            "not $tallykeepPaid",
+            "$coins gte 2"
+          ],
+          "trigger": "action",
+          "line": 713
+        },
+        {
+          "effectId": "TheForemansWalk:effect:1",
+          "passageId": "TheForemansWalk",
+          "macro": "set",
+          "source": "$tallykeepPaid to true",
+          "conditions": [
+            "not $tallykeepPaid",
+            "$coins gte 2"
+          ],
+          "trigger": "action",
+          "line": 713
+        },
+        {
+          "effectId": "TheForemansWalk:effect:2",
+          "passageId": "TheForemansWalk",
+          "macro": "corrupt",
+          "source": "\"head\" \"filth\" 3",
+          "conditions": [
+            "not $tallykeepPaid",
+            "$coins gte 2"
+          ],
+          "trigger": "action",
+          "line": 713
+        },
+        {
+          "effectId": "TheForemansWalk:effect:3",
+          "passageId": "TheForemansWalk",
+          "macro": "set",
+          "source": "_rg to setup.regardOf(passage())",
+          "conditions": [
+            "not (not $tallykeepPaid)"
+          ],
+          "trigger": "entry",
+          "line": 735
+        },
+        {
+          "effectId": "TheForemansWalk:effect:4",
+          "passageId": "TheForemansWalk",
+          "macro": "set",
+          "source": "$tallykeepReturned to true",
+          "conditions": [
+            "not (not $tallykeepPaid)",
+            "_rg and _rg.line",
+            "not $tallykeepReturned"
+          ],
+          "trigger": "action",
+          "line": 738
+        }
+      ],
+      "physicalGeometrySupplied": false,
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "chosenPhysicalAliases": [
+    {
+      "contentId": "TheColdStore",
+      "alias": {
+        "directTargetContentId": null,
+        "physicalLocationId": "TheColdStore",
+        "aliasChain": [
+          "TheColdStore"
+        ]
+      }
+    },
+    {
+      "contentId": "TheCooling",
+      "alias": {
+        "directTargetContentId": null,
+        "physicalLocationId": "TheCooling",
+        "aliasChain": [
+          "TheCooling"
+        ]
+      }
+    }
+  ],
+  "proposalOnly": {
+    "contentId": "TheColdStore",
+    "status": "source-art-proposal-only",
+    "profileId": null,
+    "newProposedInteriorM": {
+      "width": 4.8,
+      "length": 7.2
+    },
+    "sourceExitTargets": [
+      "TheForemansWalk"
+    ],
+    "plannedSharedModules": [
+      "industrial.floor-1200",
+      "industrial.floor-collar-column",
+      "industrial.iron-bent",
+      "industrial.roof-bay",
+      "industrial.wall-bay",
+      "industrial.longitudinal-angle"
+    ],
+    "sourceSpecificWork": "Single catwalk return with unbuilt outside elevation; proposed longer bay sequence/closed rear treatment. Roof-high grey block stock and oddments remain deferred. Original automatic coldStoreLooted/gainCoins(random(14,20)) entry behavior retained, not optionalized. No second native profile exists. Full bent reuse is conditional on future roof-high stock fitting around its2.88m tie underside; otherwise use a source-specific unchanged-size frame and retain only genuinely compatible fixed modules."
+  },
+  "sourceConstraints": [
+    "Cooling has dry cold still aisles, two distinct TallowStore/KillingFloor source exits and automatic conditional REST_TIME then hp=maxhp. Original rack labels and set tallow remain source data, not modeled stock.",
+    "ColdStore is an independent grey-block store with original automatic first-entry coldStoreLooted/gainCoins(random(14,20)); later stripped text is same place. Its sole outgoing return is ForemansWalk, while incoming Fork high/low/cost/steam routes remain exact and unbuilt.",
+    "Ward/Hooks are co-located, not the chosen pair. Vat/Line shared-volume uncertainty remains unchanged. No timing, conveyor, gantry, ladder, thermal/fluid or special-body capability is supplied."
+  ],
+  "acceptedArtInterpretation": [
+    "Exact Coolingv2 picture supplies dry stone floor and iron industrial framing/riveted construction cues; cream stock, rack tags and lamps are deferred.",
+    "Exact ColdStorev1 supplies the separate grey-block, roof-high storage identity and old iron construction family; no second native form exists."
+  ],
+  "proposedMeasurement": {
+    "Cooling": {
+      "profileId": "cooling-iron-store-v1",
+      "archetypeId": "industrial.dry-cooling-store",
+      "contentId": "TheCooling",
+      "levelId": "L8",
+      "localFloorId": "floor.cooling.local",
+      "floorH": 0.0,
+      "wallThicknessM": 0.18,
+      "wallSpringM": 3.0,
+      "floorThicknessM": 0.18,
+      "collarDepthM": 0.24,
+      "laneWidthM": 1.0,
+      "laneHeightM": 2.4,
+      "doorWidthM": 1.6,
+      "doorHeightM": 2.7,
+      "innerRoofHalfWidthM": 2.4,
+      "innerRoofRiseM": 1.1,
+      "outerRoofHalfWidthM": 2.58,
+      "outerRoofRiseM": 1.32,
+      "bentHalfSpanM": 2.3,
+      "bentRiseM": 1.1,
+      "bentCentresY": [
+        0.12,
+        1.32,
+        2.52,
+        3.72,
+        4.92,
+        5.88
+      ],
+      "standingCentre": {
+        "x": 0.0,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "sourceExitIds": [
+        "TheCooling:exit:0",
+        "TheCooling:exit:1"
+      ],
+      "interiorWallSpanM": 4.8,
+      "interiorLengthM": 6.0,
+      "minimumColumnOpeningWidthM": 4.36
+    },
+    "ColdStore": {
+      "width": 4.8,
+      "length": 7.2
+    }
+  },
+  "sourceLinePolicy": "Indexed canonical rows/line offsets stay exact. Separate actual-original line numbers and exact-byte witnesses are supplied.",
+  "reuse": {
+    "plannedComponentIds": [
+      "industrial.floor-1200",
+      "industrial.floor-collar-column",
+      "industrial.iron-bent",
+      "industrial.roof-bay",
+      "industrial.wall-bay",
+      "industrial.longitudinal-angle"
+    ],
+    "measuredIndependentLocations": 1,
+    "twoLocationReuseProved": false,
+    "wholeFormReuseProved": false
+  },
+  "limits": [
+    "Metre dimensions and two opposing doorway positions are new art interpretation, not picture-derived measurements.",
+    "Only Cooling is measured; ColdStore is proposal-only. Two-location and whole-form reuse remain unproved.",
+    "Stock, racks, unread rack tags, lamps, workers, machines, heat/steam/fluids and source effects are unbuilt. Empty architectural reservations do not assert a stripped, looted or achieved-rest state.",
+    "Cooling original automatic conditional REST_TIME then hp=maxhp and ColdStore original automatic coldStoreLooted/14–20 coin code remain exact unexecuted source data.",
+    "No conveyor/gantry, press timing, catwalk height, water floor, climb/jump/heat ability or reciprocal source edge is invented.",
+    "Local h0 is not a realm, assembly or SDK elevation; all exterior counterparts and support remain unbuilt.",
+    "No C6 schema/runtime/native/provider, campaign/source-entry, renderer/Pages or performance adoption."
+  ]
+}

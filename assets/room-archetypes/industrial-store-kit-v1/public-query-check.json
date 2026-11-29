@@ -1,0 +1,581 @@
+{
+  "result": "pass",
+  "scope": "Detached first industrial public individual data/query checks; no connected/native/source-entry permission",
+  "rawDesign": {
+    "path": "assets/room-archetypes/catalogue-v9.json",
+    "sha256": "4501e9d8112fa377db00629a7829b154c3702dd6c409d2c018f65b35a99d0e39",
+    "designDigest": "17e40be97a6bdc10f9c04483b4b0fe2538b4ef4e2204e998e84510e3fcdc7d09"
+  },
+  "normalization": {
+    "path": "/evidence",
+    "from": {
+      "kind": "authored-candidate",
+      "label": "One measured dry industrial Cooling cell; independent ColdStore remains proposal-only; all12 earlier forms fixed",
+      "authoringCommit": null
+    },
+    "to": {
+      "kind": "test-only",
+      "label": "Detached first industrial data/query check; actual producer normalization remains separate",
+      "authoringCommit": null
+    }
+  },
+  "testOnlyLibraryId": "room-library:5ccd2a38216e890948f3d944e28315f57a6d57f7df98e995d70ed9596bdafd86",
+  "canonicalEntries": 187,
+  "passageDispositions": 245,
+  "localPathEvidence": {
+    "schemaVersion": 1,
+    "profile": "room-local-path-evidence-v1",
+    "scope": "conservative-query-only",
+    "frame": "archetype-local-x-y-horizontal-h-up-metres",
+    "libraryId": "room-library:5ccd2a38216e890948f3d944e28315f57a6d57f7df98e995d70ed9596bdafd86",
+    "archetypeId": "industrial.dry-cooling-store",
+    "geometryRef": {
+      "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+      "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+    },
+    "bodyProfileId": "human-standing-175-v1",
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0,
+          "y": 3,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "approach.tallow-store",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": 5.69,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "approach.floor-return",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": 0.31,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "standing.left",
+        "role": "standing",
+        "position": {
+          "x": -0.9,
+          "y": 3,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "standing.right",
+        "role": "standing",
+        "position": {
+          "x": 0.9,
+          "y": 3,
+          "h": 0
+        },
+        "supportId": "support.centre",
+        "bodyReady": true
+      },
+      {
+        "anchorId": "landmark.roof-tie",
+        "role": "landmark",
+        "position": {
+          "x": 0,
+          "y": 2.52,
+          "h": 3
+        },
+        "supportId": null,
+        "bodyReady": false
+      }
+    ],
+    "paths": [
+      {
+        "fromAnchorId": "approach.floor-return",
+        "toAnchorId": "approach.tallow-store",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.31,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 5.69,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.floor-return",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.31,
+            "h": 0
+          },
+          {
+            "x": -0.9,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.floor-return",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.31,
+            "h": 0
+          },
+          {
+            "x": 0.9,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.floor-return",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 0.31,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.tallow-store",
+        "toAnchorId": "approach.floor-return",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 5.69,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.31,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.tallow-store",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 5.69,
+            "h": 0
+          },
+          {
+            "x": -0.9,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.tallow-store",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 5.69,
+            "h": 0
+          },
+          {
+            "x": 0.9,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "approach.tallow-store",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 5.69,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "approach.floor-return",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": -0.9,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.31,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "approach.tallow-store",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": -0.9,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 5.69,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": -0.9,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0.9,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.left",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": -0.9,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "approach.floor-return",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0.9,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.31,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "approach.tallow-store",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0.9,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 5.69,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0.9,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": -0.9,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "standing.right",
+        "toAnchorId": "story.centre",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0.9,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "approach.floor-return",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 0.31,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "approach.tallow-store",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0,
+            "y": 5.69,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "standing.left",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": -0.9,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      },
+      {
+        "fromAnchorId": "story.centre",
+        "toAnchorId": "standing.right",
+        "status": "checked",
+        "localFloorId": "floor.cooling.local",
+        "points": [
+          {
+            "x": 0,
+            "y": 3,
+            "h": 0
+          },
+          {
+            "x": 0.9,
+            "y": 3,
+            "h": 0
+          }
+        ],
+        "diagnosticCodes": []
+      }
+    ],
+    "ports": [
+      {
+        "portId": "port.tallow-store",
+        "kind": "walk",
+        "position": {
+          "x": 0,
+          "y": 6.24,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.tallow-store",
+        "ownSideLaneReady": true,
+        "isolatedPlaneBodyReady": false,
+        "sourceEntryBound": false,
+        "sourceExitIds": [
+          "TheCooling:exit:0"
+        ]
+      },
+      {
+        "portId": "port.floor-return",
+        "kind": "walk",
+        "position": {
+          "x": 0,
+          "y": -0.24,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.floor-return",
+        "ownSideLaneReady": true,
+        "isolatedPlaneBodyReady": false,
+        "sourceEntryBound": false,
+        "sourceExitIds": [
+          "TheCooling:exit:1"
+        ]
+      }
+    ],
+    "diagnostics": [],
+    "work": {
+      "pathChecks": 68,
+      "pathCheckLimit": 8192
+    },
+    "guarantees": {
+      "localQueryPathsOnly": true,
+      "campaignPlacementProved": false,
+      "sourceEntryBound": false,
+      "nativeProviderProved": false,
+      "renderedGeometryProved": false
+    },
+    "evidenceId": "room-local-paths:828b52fcaccec6270f94166ed499c8d57f4bd482203dd7b8826f909a87e13dfa"
+  },
+  "negativeCases": [
+    {
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT"
+    },
+    {
+      "case": "false-height",
+      "code": "SUPPORT_HEIGHT"
+    },
+    {
+      "case": "flat-blocker",
+      "code": "INVALID_BOUNDS"
+    },
+    {
+      "case": "invented-extra-port",
+      "code": "PORT_REFERENCE"
+    },
+    {
+      "case": "populated-reservation",
+      "code": "RESERVED_ZONE_CONTENTS"
+    },
+    {
+      "case": "overhead-tie-not-standing",
+      "code": "ANCHOR_SUPPORT"
+    }
+  ],
+  "measuredIndependentLocations": 1,
+  "proposalOnlyIndependentLocations": 1,
+  "twoLocationReuseProved": false,
+  "wholeFormReuseProved": false,
+  "nativeProviderProved": false,
+  "campaignBindingProved": false
+}
