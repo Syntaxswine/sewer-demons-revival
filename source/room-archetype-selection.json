@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "profile": "reviewed-room-archetype-input-v1",
+  "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b",
+  "artistTree": "cfaad504f77136d2a34cf2c7eed43f9972e2f8ae",
+  "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+  "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+  "design": {
+    "path": "assets/room-archetypes/catalogue-v1.json",
+    "sha256": "d601595c1edf96125363a682a97e940c652dca1df16ef103c8acbe5f84938c6f"
+  },
+  "sourceArtLedger": {
+    "path": "art-source/room-archetypes/source-art-catalogue.json",
+    "sha256": "372618b578b7f45e269812a2629a7425dc4efe88fb8be1b669e64f75abeac8b0"
+  },
+  "counts": {
+    "canonicalEntries": 187,
+    "passageDispositions": 245,
+    "realmProfiles": 9,
+    "formFamilies": 7,
+    "directAliases": 15,
+    "protectedRelations": 40,
+    "measuredForms": 1
+  },
+  "archetypes": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheLimeVault"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+        "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+        "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/authoring-check.json",
+        "sha256": "77bda7e06348db71675e4b0cce16298deada895ed431a2c6ddde6e69acccd68c"
+      },
+      "publicSchemaCheck": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/c6-schema-check.json",
+        "sha256": "55d172e4a652e3d8641b56e3023963437855c4380f4629dc9fc2f1df4ddfadf9"
+      }
+    }
+  ],
+  "acceptance": "Reviewed source/art classification and one measured empty shell, as authoring input for C6 headless validation and assembly.",
+  "guarantees": {
+    "nativeProviderProved": false,
+    "authoredGameplayProved": false,
+    "connectedCampaignProved": false,
+    "genuineMultiLocationReuseProved": false
+  },
+  "limits": [
+    "Query geometry identity is distinct from the complete visual manifest.",
+    "Archetype classification is not permission to traverse, execute story or populate reserved items.",
+    "One real LimeVault shell and a self-mate fixture do not instantiate the whole nine-level campaign.",
+    "Original rest/loot/gates/effects remain source semantics, not implemented by empty geometry."
+  ]
+}

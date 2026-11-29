@@ -23,7 +23,22 @@ work. Read fixed Git objects, never another builder's in-progress checkout.
 The [early C6 authoring schema](../reviews/2026-11-28-c6-schema.md) is accepted
 for A5/U4 coordination. It supplies concrete types and a labelled local geometry
 example, not a production library or complete assembler. The actual A5 shell
-and full C6.1 source/assembly validation remain separate pending checkpoints.
+is now [accepted as measured input](../reviews/2026-11-28-a5-first-shell.md) at
+Artist `1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b`. Full C6.1 source/assembly
+validation and installed motion remain separate pending checkpoints.
+
+The next bounded A5 checkpoint continues from that fixed Artist commit in the
+same owned directories: a dry service-cell module set with separately measured
+GaugeHouse and SumpVault profiles. Preserve GaugeHouse's high non-travel daylight
+slot, ordinary catchbasin return and distinct back utility hatch to JunctionVault.
+Keep SumpVault single-ended, dry above the flooded approach and returning to
+DeepHub. Do not infer standing passage through a hatch or create a dry floor
+across floodwater; unsupported approaches remain explicit. Demonstrate genuine
+construction reuse between the measured variants while retaining their different
+enclosures/ports. Empty reservations only; no benches, instruments, cot, loot,
+rest or source effects are implemented in this geometry pass. Return one fixed
+two-profile checkpoint before adding more families. Artist chooses routine
+dimensions/modules from the accepted art and declares new measurements honestly.
 
 A5.1 and C6.1 proceed in parallel; Coder publishes concrete types early, Artist
 publishes a fixed small catalogue/sidecar example early, and UI adapts only to

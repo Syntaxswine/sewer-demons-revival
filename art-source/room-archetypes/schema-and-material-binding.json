@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "publicSchemaCommit": "64bf7b604477cab02cc2fc391df6005d0a1998e5",
+  "typesPath": "packages/room-library/index.d.mts",
+  "schemaURL": "https://github.com/Syntaxswine/sewer-demons-revival/blob/64bf7b604477cab02cc2fc391df6005d0a1998e5/packages/room-library/index.d.mts",
+  "artifact": {
+    "path": "assets/room-archetypes/catalogue-v1.json",
+    "sha256": "d601595c1edf96125363a682a97e940c652dca1df16ef103c8acbe5f84938c6f"
+  },
+  "geometry": {
+    "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+    "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+  },
+  "frameMapping": {
+    "authoring": "native x,y,h metres",
+    "gltf": "(x,h,-y), determinant+1 once",
+    "queryWorld": "owned by Coder; no A5 translation"
+  },
+  "materialRoleBindings": [
+    {
+      "gltfMaterial": "old-stone",
+      "roleId": "structure",
+      "profileId": "old-masonry-lime"
+    },
+    {
+      "gltfMaterial": "rib-stone",
+      "roleId": "structure",
+      "profileId": "old-masonry-lime"
+    },
+    {
+      "gltfMaterial": "dry-floor",
+      "roleId": "surface",
+      "profileId": "old-masonry-lime"
+    }
+  ],
+  "sourceArtReference": "art-source/room-archetypes/source-art-catalogue.json",
+  "limits": [
+    "Only validateRoomGeometry and canonical helpers are public at this C6 checkpoint. Full library validation/assembly/installed SDK proof belongs to Coder.",
+    "No self-referential current commit is invented. Fixed delivery SHA and geometry byte hashes establish the checkpoint."
+  ]
+}

@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "scope": "actual-A5-geometry public-schema validation only",
+  "publicSchemaCommit": "64bf7b604477cab02cc2fc391df6005d0a1998e5",
+  "acceptedSharedComponent": "a73728937b05481b62558c75ac212ebfc8f0792c",
+  "publicApi": [
+    "validateRoomGeometry",
+    "canonicalRoomData",
+    "digestRoomData"
+  ],
+  "schemaSourceHashPolicy": "reviewed-c6-code-crlf-to-lf-v1; geometry and original source/media byte identities are not normalized",
+  "schemaSources": [
+    {
+      "path": "packages/room-library/index.mjs",
+      "sha256": "146eb3b23fa46e9669177230c58f76a4839664cc17339ff37ab0feca2d44cb75"
+    },
+    {
+      "path": "packages/room-library/data.mjs",
+      "sha256": "a8f4c836b55f8d058ebd3ccec79218677715916a9c005222ef13aa7e00f23b01"
+    },
+    {
+      "path": "packages/room-library/geometry.mjs",
+      "sha256": "6d630638cb920ee9262de70193c823b97b23345d57b91f936a3e0dccf884b1ad"
+    },
+    {
+      "path": "packages/room-library/index.d.mts",
+      "sha256": "399feb4beee3c04f4d25227c0e6c8a537c07fedab894adeb39413be0f5ae176d"
+    }
+  ],
+  "geometry": {
+    "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+    "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215",
+    "supports": 5,
+    "blockers": 178,
+    "sourceElements": 183
+  },
+  "design": {
+    "path": "assets/room-archetypes/catalogue-v1.json",
+    "sha256": "d601595c1edf96125363a682a97e940c652dca1df16ef103c8acbe5f84938c6f",
+    "designDigest": "9eb88ec42052918567361c6fcf7dcc9b30b02f7f39d3c55e23d6287b68d2e137",
+    "designDigestPolicy": "C6 canonicalRoomData sorted-object-keys/array-order v1 at fixed64bf7b6; separate from source catalogueDigest and future libraryId"
+  },
+  "negativeCases": [
+    {
+      "case": "missing-source",
+      "result": "refused",
+      "code": "MISSING_SOURCE_ELEMENT",
+      "path": "/geometry/supports/0/sourceIds"
+    },
+    {
+      "case": "invented-floor-height",
+      "result": "refused",
+      "code": "SUPPORT_HEIGHT",
+      "path": "/geometry/supports/0"
+    },
+    {
+      "case": "empty-supports",
+      "result": "refused",
+      "code": "MISSING_SUPPORT",
+      "path": "/geometry/supports"
+    },
+    {
+      "case": "outside-bounds",
+      "result": "refused",
+      "code": "GEOMETRY_OUTSIDE_BOUNDS",
+      "path": "/geometry/blockers/0"
+    },
+    {
+      "case": "negative-blocker-volume",
+      "result": "refused",
+      "code": "INVALID_BOUNDS",
+      "path": "/geometry/blockers/0/bounds"
+    }
+  ],
+  "limits": [
+    "C6 public API at this checkpoint validates geometry/data shape, not the full catalogue/archetype library.",
+    "Artist source/mesh/clearance evidence is in authoring-check.json; no private C6 envelope helpers are imported.",
+    "No installed SDK movement, complete assembly, provider, story execution or renderer claim."
+  ]
+}

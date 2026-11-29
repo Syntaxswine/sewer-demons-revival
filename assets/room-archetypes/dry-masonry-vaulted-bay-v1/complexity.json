@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "designId": "dry-masonry-vaulted-bay",
+  "source": {
+    "meshes": 519,
+    "vertices": 12456,
+    "triangles": 6228,
+    "bounds": {
+      "min": {
+        "x": -2.25,
+        "y": -4.0,
+        "h": -0.15
+      },
+      "max": {
+        "x": 2.25,
+        "y": 4.0,
+        "h": 3.65
+      }
+    }
+  },
+  "production": {
+    "meshes": 183,
+    "vertices": 4392,
+    "triangles": 2196,
+    "bounds": {
+      "min": {
+        "x": -2.25,
+        "y": -4.0,
+        "h": -0.15
+      },
+      "max": {
+        "x": 2.25,
+        "y": 4.0,
+        "h": 3.65
+      }
+    }
+  },
+  "productionTriangleRatio": 0.35260115606936415,
+  "curveChordDeviationMaxM": 0.00426596,
+  "method": "Retain every third analytic arch sample; keep flat solids, extrema, origin, apertures and collars.",
+  "measurementStatus": "proposed artist native geometry; no installed SDK proof",
+  "fixedDimensionsM": {
+    "clearWidth": 4,
+    "clearLength": 6,
+    "spring": 2.2,
+    "crown": 3.4,
+    "doorWidth": 1.6,
+    "doorHeight": 2.4,
+    "queryLaneWidth": 1,
+    "collarSeamsY": [
+      -4,
+      4
+    ]
+  },
+  "artifacts": [
+    {
+      "path": "art-source/room-archetypes/source-mesh.json",
+      "sha256": "35bac9e6637da553e98e4de1517d877b641b3c4cc8d51047a3d71af04c45731e"
+    },
+    {
+      "path": "art-source/room-archetypes/source.obj",
+      "sha256": "68dd8d69140211a975fc672070aeda32de0b10d8b1a25de077dbde7ec1cc8768"
+    },
+    {
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production-mesh.json",
+      "sha256": "0ae00b09f0ce58899081280daf406fd96e569c366e290cbf7ae41015bc1e5ba1"
+    },
+    {
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production.obj",
+      "sha256": "5ce06508b43f1de9048067fdb59d9720145f15162f5ef122b46ae42bc21934b0"
+    },
+    {
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production.gltf",
+      "sha256": "cefb08cbcb70c75b591e3a14f0973990460755ca8049458cb7c42b0ef492835e"
+    },
+    {
+      "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production.bin",
+      "sha256": "0a1c5e687e635ce27f0bfa81bdb72960257a14186150bb78b669d46625959c77"
+    }
+  ],
+  "limits": [
+    "Source is a dense editable architectural construction, not a unique item sculpt.",
+    "Source prose rest, loot, cast, gates and other effects are not implemented.",
+    "Mesh bounds are not collision/support by themselves. Sidecar authoring and independent public SDK proof remain separate."
+  ]
+}
