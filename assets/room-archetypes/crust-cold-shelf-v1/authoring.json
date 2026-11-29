@@ -1,0 +1,464 @@
+{
+  "profile": "artist-l9-first-mineral-authoring-v1",
+  "measurements": {
+    "profileId": "crust-cold-shelf-v1",
+    "archetypeId": "mineral.cold-hard-shelf",
+    "contentId": "TheCrust",
+    "levelId": "L9",
+    "localFloorId": "floor.crust.local",
+    "floorH": 0.0,
+    "interiorWidthM": 4.8,
+    "interiorLengthM": 4.8,
+    "floorThicknessM": 0.24,
+    "collarDepthM": 0.3,
+    "collarWidthM": 2.4,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "queryAirTopM": 3.0,
+    "ridgeHeightM": 0.65,
+    "ridgeCentreX": 1.7,
+    "ridgeCentresY": [
+      1.8,
+      3.0
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 2.4,
+      "h": 0.0
+    },
+    "sourceExitIds": [
+      "TheCrust:exit:0",
+      "TheCrust:exit:1"
+    ]
+  },
+  "physicalMeshBounds": {
+    "min": {
+      "x": -2.7,
+      "y": -0.3,
+      "h": -0.24
+    },
+    "max": {
+      "x": 2.7,
+      "y": 5.1,
+      "h": 0.65
+    }
+  },
+  "queryAirEnvelope": {
+    "min": {
+      "x": -2.7,
+      "y": -0.3,
+      "h": -0.24
+    },
+    "max": {
+      "x": 2.7,
+      "y": 5.1,
+      "h": 3.0
+    }
+  },
+  "queryAirPolicy": "Only explicit supports/blockers have material meaning. Query max.h3 is bounded empty-air body containment; no ceiling or extra support.",
+  "queryGeometry": {
+    "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+    "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+  },
+  "archetype": {
+    "archetypeId": "mineral.cold-hard-shelf",
+    "revision": 1,
+    "levelIds": [
+      "L9"
+    ],
+    "referenceContentIds": [
+      "TheCrust"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+      "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.gypsum-walk",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": 5.1,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.gypsum-walk"
+      },
+      {
+        "portId": "port.vent-field",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": -0.3,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.vent-field"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.0,
+          "y": 2.4,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "approach.gypsum-walk",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 4.55,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "approach.vent-field",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 0.25,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "standing.left",
+        "role": "standing",
+        "position": {
+          "x": -0.6,
+          "y": 2.4,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "standing.right",
+        "role": "standing",
+        "position": {
+          "x": 0.6,
+          "y": 2.4,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "landmark.crust-ridge",
+        "role": "landmark",
+        "position": {
+          "x": 1.7,
+          "y": 2.4,
+          "h": 0.65
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "landmark.open-fringe",
+        "role": "landmark",
+        "position": {
+          "x": 2.64,
+          "y": 0.6,
+          "h": 0.0
+        },
+        "supportId": null
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "empty.ridge-lee-drift",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": 1.15,
+            "y": 1.4,
+            "h": 0.0
+          },
+          "max": {
+            "x": 1.32,
+            "y": 3.4,
+            "h": 0.12
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "All local metres, opposing edge approaches and ridge proportions are NEW authored interpretation, not recovered picture dimensions.",
+      "Only TheCrust is measured; TheYellowHall is an independent proposal-only source. Within-shelf instancing is not two-location or whole-form reuse.",
+      "Hard cold finite shelf differs from ThinCrust, CanaryCrust and vent/heat hazards. Nine major vents, separate lesser Fumarole, aliases and fire-gate/terminal constraints remain source data.",
+      "Query bounds include EMPTY AIR to h3 for public body-envelope queries. Actual native mesh bounds stop at the low ridge. The envelope supplies no ceiling, floor, wall, cliff, destination or environmental physics.",
+      "Only proved core/collar rectangles supply standing support. Irregular fringe and ridge are nonroute: no climb, ledge or exterior crossing is supplied.",
+      "Local h0 is not a narrative-layer elevation, shared assembly floor or SDK datum. Both external source counterparts remain unbuilt/unbound.",
+      "Original conditional REST_TIME then hp=maxhp is automatic unexecuted source data, never an optional rest/action substitution.",
+      "Dust/drift, fine mineral growth, furniture/chandeliers, cast/items, source chemistry, heat/air/light dynamics and source effects remain deferred empty reservations.",
+      "No C6/schema/runtime/native/provider, campaign/source-entry, renderer/Pages or performance adoption.",
+      "Two source-associated edge seams, not doors/walls; no outside support or source trigger. Other open edges and the visual fringe remain unsupported.",
+      "Empty above-mesh query air has no standing surface or ceiling; max.h3 bounds body queries only."
+    ]
+  },
+  "originalSelectedArt": {
+    "contentId": "TheCrust",
+    "levelId": "L9",
+    "passageIds": [
+      "TheCrust"
+    ],
+    "physicalLocationId": "TheCrust",
+    "disposition": {
+      "kind": "old-cold-rest-shelf",
+      "physicalLocationId": "TheCrust",
+      "reason": "Pale old cold crust shelf with lee dust, scuffs and worn sitting smoothness, initial unoccupied view. No bed, prop, performed rest or automatic HP/time effect is adopted. Distant diffuse haze is not a new local vent or measured ring."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L9/TheCrust-v1.png",
+      "sha256": "6e0cca61222e793debeb2894dc33efefdac928285c0590daa477fcbb4da49132"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L9/TheCrust/v1.record.json",
+      "sha256": "ef09be0da40b640551eed128fa57260bc392804ed17087967a606c0a49254182"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer9-sulphur-deep.twee",
+      "span": {
+        "startLine": 210,
+        "endLine": 234
+      },
+      "fileSha256": "59e8e8b09e6a90d419d485cb7357314ab9f1c4180a676bcdbc56eb69c9a1539c",
+      "gitBlob": "94afe2a8c0e1ff960b4dc04896e148ab50ff8246",
+      "passageSha256": "f8938bdd52a4ac38a25a3a83ff2ddeb3995b25aa4976130d9cc2b197c2a41bbf",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L9-TheCrust.twee"
+    }
+  },
+  "localFloorId": "floor.crust.local",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheCrust:exit:0",
+        "passageId": "TheCrust",
+        "targetPassageId": "TheGypsumWalk",
+        "expression": null,
+        "fromContentId": "TheCrust",
+        "toContentId": "TheGypsumWalk",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Across a walk of yellow gypsum\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer9-sulphur-deep.twee",
+          "line": 230
+        }
+      },
+      "portId": "port.gypsum-walk",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheCrust:exit:1",
+        "passageId": "TheCrust",
+        "targetPassageId": "TheVentField",
+        "expression": null,
+        "fromContentId": "TheCrust",
+        "toContentId": "TheVentField",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the field of vents\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer9-sulphur-deep.twee",
+          "line": 231
+        }
+      },
+      "portId": "port.vent-field",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "incomingSourceExits": [
+    {
+      "exitId": "TheVentField:exit:3",
+      "passageId": "TheVentField",
+      "targetPassageId": "TheCrust",
+      "expression": null,
+      "fromContentId": "TheVentField",
+      "toContentId": "TheCrust",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"A stable shelf of cold yellow crust\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer9-sulphur-deep.twee",
+        "line": 78
+      }
+    },
+    {
+      "exitId": "TheGypsumWalk:exit:1",
+      "passageId": "TheGypsumWalk",
+      "targetPassageId": "TheCrust",
+      "expression": null,
+      "fromContentId": "TheGypsumWalk",
+      "toContentId": "TheCrust",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Back to the cold shelf\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer9-sulphur-deep.twee",
+        "line": 617
+      }
+    }
+  ],
+  "originalEffects": [
+    {
+      "effectId": "TheCrust:effect:0",
+      "passageId": "TheCrust",
+      "macro": "run",
+      "source": "setup.passTime(setup.REST_TIME)",
+      "conditions": [
+        "$hp lt $maxhp"
+      ],
+      "trigger": "entry",
+      "line": 228
+    },
+    {
+      "effectId": "TheCrust:effect:1",
+      "passageId": "TheCrust",
+      "macro": "set",
+      "source": "$hp to $maxhp",
+      "conditions": [],
+      "trigger": "entry",
+      "line": 228
+    }
+  ],
+  "actualSourceWitnesses": [
+    {
+      "sourceExitId": "TheCrust:exit:0",
+      "actualOriginalLine": 229,
+      "originalLineSha256": "6b6a33714d6e73035469b1324a0e17468bc6a2841431daa88d4ddb8ec38530af",
+      "exactOriginalLine": "<<link \"Across a walk of yellow gypsum\">><<goto \"TheGypsumWalk\">><</link>>\n",
+      "inheritedCatalogueLine": 230,
+      "catalogueMinusActual": 1
+    },
+    {
+      "sourceExitId": "TheCrust:exit:1",
+      "actualOriginalLine": 230,
+      "originalLineSha256": "9aabfec6c2dce9a8e6da5b4e4360428867c419909958dff6b4b8583b1116f02e",
+      "exactOriginalLine": "<<link \"Back to the field of vents\">><<goto \"TheVentField\">><</link>>\n",
+      "inheritedCatalogueLine": 231,
+      "catalogueMinusActual": 1
+    }
+  ],
+  "actualEffectWitnesses": [
+    {
+      "sourceEffectId": "TheCrust:effect:0",
+      "actualOriginalLine": 227,
+      "originalLineSha256": "4164e5efe35f158267bb84cbb3ab6ee8cf2d3bf35d53aa632944740e3d17a77c",
+      "exactOriginalLine": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n",
+      "inheritedCatalogueLine": 228,
+      "catalogueMinusActual": 1
+    },
+    {
+      "sourceEffectId": "TheCrust:effect:1",
+      "actualOriginalLine": 227,
+      "originalLineSha256": "4164e5efe35f158267bb84cbb3ab6ee8cf2d3bf35d53aa632944740e3d17a77c",
+      "exactOriginalLine": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n",
+      "inheritedCatalogueLine": 228,
+      "catalogueMinusActual": 1
+    }
+  ],
+  "sourceMechanics": {
+    "automaticConditionalRestTimeRetained": true,
+    "hpEqualsMaxOnEntryRetained": true,
+    "optionalRestSubstitution": false,
+    "implemented": false,
+    "emptyGeometryIsNotRestedLootedOrCleared": true
+  },
+  "openEdgeRegions": [
+    {
+      "portId": "port.gypsum-walk",
+      "collarWidthM": 2.4,
+      "collarDepthM": 0.3,
+      "guaranteedLaneWidthM": 1.0,
+      "guaranteedLaneHeightM": 2.4,
+      "outerMatingPlane": {
+        "x": 0.0,
+        "y": 5.1,
+        "h": 0.0
+      },
+      "inwardApproachAnchorId": "approach.gypsum-walk",
+      "inwardSetbackM": 0.55,
+      "externalSupportSupplied": false,
+      "doorOrWallSupplied": false
+    },
+    {
+      "portId": "port.vent-field",
+      "collarWidthM": 2.4,
+      "collarDepthM": 0.3,
+      "guaranteedLaneWidthM": 1.0,
+      "guaranteedLaneHeightM": 2.4,
+      "outerMatingPlane": {
+        "x": 0.0,
+        "y": -0.3,
+        "h": 0.0
+      },
+      "inwardApproachAnchorId": "approach.vent-field",
+      "inwardSetbackM": 0.55,
+      "externalSupportSupplied": false,
+      "doorOrWallSupplied": false
+    }
+  ],
+  "nonrouteGeometryRoles": [
+    "growth",
+    "edge"
+  ],
+  "limits": [
+    "All local metres, opposing edge approaches and ridge proportions are NEW authored interpretation, not recovered picture dimensions.",
+    "Only TheCrust is measured; TheYellowHall is an independent proposal-only source. Within-shelf instancing is not two-location or whole-form reuse.",
+    "Hard cold finite shelf differs from ThinCrust, CanaryCrust and vent/heat hazards. Nine major vents, separate lesser Fumarole, aliases and fire-gate/terminal constraints remain source data.",
+    "Query bounds include EMPTY AIR to h3 for public body-envelope queries. Actual native mesh bounds stop at the low ridge. The envelope supplies no ceiling, floor, wall, cliff, destination or environmental physics.",
+    "Only proved core/collar rectangles supply standing support. Irregular fringe and ridge are nonroute: no climb, ledge or exterior crossing is supplied.",
+    "Local h0 is not a narrative-layer elevation, shared assembly floor or SDK datum. Both external source counterparts remain unbuilt/unbound.",
+    "Original conditional REST_TIME then hp=maxhp is automatic unexecuted source data, never an optional rest/action substitution.",
+    "Dust/drift, fine mineral growth, furniture/chandeliers, cast/items, source chemistry, heat/air/light dynamics and source effects remain deferred empty reservations.",
+    "No C6/schema/runtime/native/provider, campaign/source-entry, renderer/Pages or performance adoption.",
+    "Two source-associated edge seams, not doors/walls; no outside support or source trigger. Other open edges and the visual fringe remain unsupported.",
+    "Empty above-mesh query air has no standing surface or ceiling; max.h3 bounds body queries only."
+  ]
+}
