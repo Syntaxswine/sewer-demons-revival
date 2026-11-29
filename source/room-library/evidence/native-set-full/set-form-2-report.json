@@ -6,7 +6,7 @@
   "setId": "room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0",
   "source": {
     "setId": "room-native-set:835b54f7b4544bd8ed2b232bd98ba95e15caf705ec9637de5361845deb5d88f0",
-    "contextDigest": "ef972cd90ff093144a6b9206329db90b7e1306cb075a7a16e148bf13f6750ac5",
+    "contextDigest": "c86eccc2ad3aff067e9f65e57b1b0ddb84acc07988c1e6d945013686a02db08c",
     "inputId": "room-set-input:53209678e0e814f7c6b4344fad56e231a7c7fee47cd93e9b05e881e011013b15",
     "libraryId": "room-library:97e2bc45973feec580fae06bfde1ba68d5515f52b16a8c132aa22b0e1881a295",
     "selectionId": "room-reviewed-set-selection:a3d74c043bcaeedb6ac5dee1b3690657678198513168a761c8309c77de514869",
@@ -161,6 +161,30 @@
     ],
     "sourceEffects": [
       {
+        "effectId": "TheSluiceFork:effect:1",
+        "passageId": "TheSluiceFork",
+        "macro": "set",
+        "source": "$coins to $coins - 12",
+        "conditions": [
+          "not ($sumpVaultLooted)",
+          "$coins gte 12"
+        ],
+        "trigger": "action",
+        "line": 950
+      },
+      {
+        "effectId": "TheSluiceFork:effect:3",
+        "passageId": "TheSluiceFork",
+        "macro": "corrupt",
+        "source": "\"legL\" \"filth\" 16",
+        "conditions": [
+          "not ($sumpVaultLooted)",
+          "not (setup.has(\"waders\"))"
+        ],
+        "trigger": "action",
+        "line": 959
+      },
+      {
         "effectId": "TheSumpVault:effect:0",
         "passageId": "TheSumpVault",
         "macro": "set",
@@ -277,28 +301,28 @@
       "quarterTurn": 0,
       "kind": "sidewall-slide",
       "from": {
-        "id": "rsn.actor.b74826c47df886e07fbbaa53167e0130a7f7c34a001692142b93741ec8002b91",
+        "id": "rsn.actor.7c68808b3e19849fe6276b4f952748f4f9a3f0acc9b0ce6532efadcb9e3cd5fd",
         "revision": 2,
         "position": {
           "x": 17.1,
           "y": 16,
           "h": 2.6
         },
-        "floorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+        "floorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.b74826c47df886e07fbbaa53167e0130a7f7c34a001692142b93741ec8002b91",
+        "id": "rsn.actor.7c68808b3e19849fe6276b4f952748f4f9a3f0acc9b0ce6532efadcb9e3cd5fd",
         "revision": 3,
         "position": {
           "x": 17.249999292893218,
           "y": 16.34746993148269,
           "h": 2.6
         },
-        "floorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+        "floorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -332,7 +356,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.e9f4b772394744b78e9d2d948d5b7a0a04d4f9b980c12b42756f5897d7df39c9",
+          "id": "rsn.blocker.2a98c5c28ac8d78c78756573ecfac87ce5d053a070bb9080a4ee1cb66821aaf8",
           "time": 0.3535533905932711,
           "normal": {
             "x": -1,
@@ -340,7 +364,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.e9f4b772394744b78e9d2d948d5b7a0a04d4f9b980c12b42756f5897d7df39c9",
+            "nativeId": "rsn.blocker.2a98c5c28ac8d78c78756573ecfac87ce5d053a070bb9080a4ee1cb66821aaf8",
             "kind": "blocker",
             "localId": "blocker.wall.right.1.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -356,28 +380,28 @@
       "quarterTurn": 0,
       "kind": "closed-corner",
       "from": {
-        "id": "rsn.actor.b74826c47df886e07fbbaa53167e0130a7f7c34a001692142b93741ec8002b91",
+        "id": "rsn.actor.7c68808b3e19849fe6276b4f952748f4f9a3f0acc9b0ce6532efadcb9e3cd5fd",
         "revision": 3,
         "position": {
           "x": 17.1,
           "y": 17.1,
           "h": 2.6
         },
-        "floorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+        "floorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.b74826c47df886e07fbbaa53167e0130a7f7c34a001692142b93741ec8002b91",
+        "id": "rsn.actor.7c68808b3e19849fe6276b4f952748f4f9a3f0acc9b0ce6532efadcb9e3cd5fd",
         "revision": 4,
         "position": {
           "x": 17.249999292893218,
           "y": 17.249999292893218,
           "h": 2.6
         },
-        "floorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+        "floorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -399,40 +423,40 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.0d90537bc194916e0e506917608126307e74a83fb696027b386f4282b29b6af5",
+          "id": "rsn.blocker.14c0f7c9cfd74d934c35340292dbd847c6e15c01e5370664e164c5de0e5ddc74",
           "time": 0.3535533905932711,
-          "normal": {
-            "x": 0,
-            "y": -1
-          },
-          "initialOverlap": false,
-          "source": {
-            "nativeId": "rsn.blocker.0d90537bc194916e0e506917608126307e74a83fb696027b386f4282b29b6af5",
-            "kind": "blocker",
-            "localId": "blocker.wall.back.2.wall.panel",
-            "archetypeId": "dry-service-cell.sump-vaulted",
-            "querySHA256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
-            "sourceIds": [
-              "wall.back.2.wall.panel"
-            ]
-          }
-        },
-        {
-          "id": "rsn.blocker.e429f454e534523adcf58018c8275e88338a6d3dbc25b882e9285c62ad9c56a1",
-          "time": 0.0000035808198477870043,
           "normal": {
             "x": -1,
             "y": 0
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.e429f454e534523adcf58018c8275e88338a6d3dbc25b882e9285c62ad9c56a1",
+            "nativeId": "rsn.blocker.14c0f7c9cfd74d934c35340292dbd847c6e15c01e5370664e164c5de0e5ddc74",
             "kind": "blocker",
             "localId": "blocker.wall.right.2.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
             "querySHA256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
             "sourceIds": [
               "wall.right.2.wall.panel"
+            ]
+          }
+        },
+        {
+          "id": "rsn.blocker.b5200bd0885e78b603aad39658d64b94b7cbdc1f03fe1cd12b28a2d1c44783b2",
+          "time": 0.0000035808198477870043,
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "initialOverlap": false,
+          "source": {
+            "nativeId": "rsn.blocker.b5200bd0885e78b603aad39658d64b94b7cbdc1f03fe1cd12b28a2d1c44783b2",
+            "kind": "blocker",
+            "localId": "blocker.wall.back.2.wall.panel",
+            "archetypeId": "dry-service-cell.sump-vaulted",
+            "querySHA256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
+            "sourceIds": [
+              "wall.back.2.wall.panel"
             ]
           }
         }
@@ -442,28 +466,28 @@
       "quarterTurn": 0,
       "kind": "thin-front-wall",
       "from": {
-        "id": "rsn.actor.b74826c47df886e07fbbaa53167e0130a7f7c34a001692142b93741ec8002b91",
+        "id": "rsn.actor.7c68808b3e19849fe6276b4f952748f4f9a3f0acc9b0ce6532efadcb9e3cd5fd",
         "revision": 3,
         "position": {
           "x": 17,
           "y": 15,
           "h": 2.6
         },
-        "floorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+        "floorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.b74826c47df886e07fbbaa53167e0130a7f7c34a001692142b93741ec8002b91",
+        "id": "rsn.actor.7c68808b3e19849fe6276b4f952748f4f9a3f0acc9b0ce6532efadcb9e3cd5fd",
         "revision": 4,
         "position": {
           "x": 17,
           "y": 14.750001,
           "h": 2.6
         },
-        "floorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+        "floorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -485,7 +509,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.0b64d7d6b39aaaa39b5207e86ae4e2fdf17a639d9209b8b06f547ed3706e25ad",
+          "id": "rsn.blocker.48afb88a4e25e8c4a9f21265c92fbe5b70a4a5341e44725a2eac5b4cd0a3c6e8",
           "time": 0.4166666666666669,
           "normal": {
             "x": 0,
@@ -493,7 +517,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.0b64d7d6b39aaaa39b5207e86ae4e2fdf17a639d9209b8b06f547ed3706e25ad",
+            "nativeId": "rsn.blocker.48afb88a4e25e8c4a9f21265c92fbe5b70a4a5341e44725a2eac5b4cd0a3c6e8",
             "kind": "blocker",
             "localId": "blocker.entry.wing.right",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -514,7 +538,7 @@
         "h": 3.0599999999999996
       },
       "source": {
-        "nativeId": "rsn.blocker.3437867b53bc426f66ba9ffec2921277317d32613fef694bf2407af8a348efdb",
+        "nativeId": "rsn.blocker.f89f20f1ae17d558a3b19c0c034d844082685c00e76fbf55a309e2d195ea126e",
         "kind": "blocker",
         "localId": "blocker.roof.bay-0.segment-000",
         "archetypeId": "dry-service-cell.sump-vaulted",
@@ -526,7 +550,7 @@
       "raw": {
         "ok": false,
         "code": "BLOCKED",
-        "reason": "The way is blocked by rsn.blocker.3437867b53bc426f66ba9ffec2921277317d32613fef694bf2407af8a348efdb."
+        "reason": "The way is blocked by rsn.blocker.f89f20f1ae17d558a3b19c0c034d844082685c00e76fbf55a309e2d195ea126e."
       },
       "probeCode": "ROOM_SET_NATIVE_FLOOR"
     },
@@ -534,28 +558,28 @@
       "quarterTurn": 1,
       "kind": "sidewall-slide",
       "from": {
-        "id": "rsn.actor.ecc3ec1f75ee9789fc0f52dfe506faaeb94a6e86bd6091ae17b030479ccb00d9",
+        "id": "rsn.actor.e9794bac2f95fce0eca092d872b816455789bc957c2f2a7e5e22cd77346797a7",
         "revision": 2,
         "position": {
           "x": 16,
           "y": 17.1,
           "h": 2.6
         },
-        "floorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+        "floorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.ecc3ec1f75ee9789fc0f52dfe506faaeb94a6e86bd6091ae17b030479ccb00d9",
+        "id": "rsn.actor.e9794bac2f95fce0eca092d872b816455789bc957c2f2a7e5e22cd77346797a7",
         "revision": 3,
         "position": {
           "x": 15.652530068517311,
           "y": 17.249999292893218,
           "h": 2.6
         },
-        "floorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+        "floorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -589,7 +613,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.b83c06ddc75846e23abab12a1965ea556cafac094c62b419ad0f0e42d1db5e1b",
+          "id": "rsn.blocker.479e84244acc3b4d12eb04d71a7df966c532da1a58e9c53fb26227b722afdb4a",
           "time": 0.3535533905932711,
           "normal": {
             "x": 0,
@@ -597,7 +621,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.b83c06ddc75846e23abab12a1965ea556cafac094c62b419ad0f0e42d1db5e1b",
+            "nativeId": "rsn.blocker.479e84244acc3b4d12eb04d71a7df966c532da1a58e9c53fb26227b722afdb4a",
             "kind": "blocker",
             "localId": "blocker.wall.right.1.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -613,28 +637,28 @@
       "quarterTurn": 1,
       "kind": "closed-corner",
       "from": {
-        "id": "rsn.actor.ecc3ec1f75ee9789fc0f52dfe506faaeb94a6e86bd6091ae17b030479ccb00d9",
+        "id": "rsn.actor.e9794bac2f95fce0eca092d872b816455789bc957c2f2a7e5e22cd77346797a7",
         "revision": 3,
         "position": {
           "x": 14.9,
           "y": 17.1,
           "h": 2.6
         },
-        "floorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+        "floorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.ecc3ec1f75ee9789fc0f52dfe506faaeb94a6e86bd6091ae17b030479ccb00d9",
+        "id": "rsn.actor.e9794bac2f95fce0eca092d872b816455789bc957c2f2a7e5e22cd77346797a7",
         "revision": 4,
         "position": {
-          "x": 14.750000707106782,
-          "y": 17.24999929289322,
+          "x": 14.750000707106784,
+          "y": 17.249999292893218,
           "h": 2.6
         },
-        "floorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+        "floorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -648,48 +672,48 @@
             "h": 2.6
           },
           "to": {
-            "x": 14.750000707106782,
-            "y": 17.24999929289322,
+            "x": 14.750000707106784,
+            "y": 17.249999292893218,
             "h": 2.6
           }
         }
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.0f767be336fc21d2920be46099dcba88ffb42872b5c26dca190d7e324647e37b",
-          "time": 0.3535533905932753,
-          "normal": {
-            "x": 1,
-            "y": 0
-          },
-          "initialOverlap": false,
-          "source": {
-            "nativeId": "rsn.blocker.0f767be336fc21d2920be46099dcba88ffb42872b5c26dca190d7e324647e37b",
-            "kind": "blocker",
-            "localId": "blocker.wall.back.2.wall.panel",
-            "archetypeId": "dry-service-cell.sump-vaulted",
-            "querySHA256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
-            "sourceIds": [
-              "wall.back.2.wall.panel"
-            ]
-          }
-        },
-        {
-          "id": "rsn.blocker.4961975aec56bbab5c1b0b2d48f9a48d83b07a17e29e8a73dbc083851967bf41",
-          "time": 0.000003580819829795929,
+          "id": "rsn.blocker.36fc31351d84f70ab73e95ac312aa09f6d12fa2730e0688609f3e7b9565b9876",
+          "time": 0.3535533905932711,
           "normal": {
             "x": 0,
             "y": -1
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.4961975aec56bbab5c1b0b2d48f9a48d83b07a17e29e8a73dbc083851967bf41",
+            "nativeId": "rsn.blocker.36fc31351d84f70ab73e95ac312aa09f6d12fa2730e0688609f3e7b9565b9876",
             "kind": "blocker",
             "localId": "blocker.wall.right.2.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
             "querySHA256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
             "sourceIds": [
               "wall.right.2.wall.panel"
+            ]
+          }
+        },
+        {
+          "id": "rsn.blocker.cf9a155cbbdd569f7fcfd2244f946bd1ac2ca0dc375d195ff53c6fcd548273ea",
+          "time": 0.0000035808198567825535,
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "initialOverlap": false,
+          "source": {
+            "nativeId": "rsn.blocker.cf9a155cbbdd569f7fcfd2244f946bd1ac2ca0dc375d195ff53c6fcd548273ea",
+            "kind": "blocker",
+            "localId": "blocker.wall.back.2.wall.panel",
+            "archetypeId": "dry-service-cell.sump-vaulted",
+            "querySHA256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
+            "sourceIds": [
+              "wall.back.2.wall.panel"
             ]
           }
         }
@@ -699,28 +723,28 @@
       "quarterTurn": 1,
       "kind": "thin-front-wall",
       "from": {
-        "id": "rsn.actor.ecc3ec1f75ee9789fc0f52dfe506faaeb94a6e86bd6091ae17b030479ccb00d9",
+        "id": "rsn.actor.e9794bac2f95fce0eca092d872b816455789bc957c2f2a7e5e22cd77346797a7",
         "revision": 3,
         "position": {
           "x": 17,
           "y": 17,
           "h": 2.6
         },
-        "floorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+        "floorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.ecc3ec1f75ee9789fc0f52dfe506faaeb94a6e86bd6091ae17b030479ccb00d9",
+        "id": "rsn.actor.e9794bac2f95fce0eca092d872b816455789bc957c2f2a7e5e22cd77346797a7",
         "revision": 4,
         "position": {
           "x": 17.249999,
           "y": 17,
           "h": 2.6
         },
-        "floorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+        "floorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -742,7 +766,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.88be933345c2e9519456838344b095f4a657b8bfe7921b86d2ec01ccb2d9d364",
+          "id": "rsn.blocker.0192aee21f8d3413c3fd58c9d185ee8e34705cfcf929ab2d30b8be42c1f27eb3",
           "time": 0.4166666666666657,
           "normal": {
             "x": -1,
@@ -750,7 +774,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.88be933345c2e9519456838344b095f4a657b8bfe7921b86d2ec01ccb2d9d364",
+            "nativeId": "rsn.blocker.0192aee21f8d3413c3fd58c9d185ee8e34705cfcf929ab2d30b8be42c1f27eb3",
             "kind": "blocker",
             "localId": "blocker.entry.portal.portal.strip-025",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -771,7 +795,7 @@
         "h": 3.0599999999999996
       },
       "source": {
-        "nativeId": "rsn.blocker.0958063a4277c54abda1ff4753b437e5b031150253c1584fbc5294b99f10e60d",
+        "nativeId": "rsn.blocker.440da851227f9ee0332c9099142dd7a6b48401bd2d8f6ee8169dbf61ce3faa48",
         "kind": "blocker",
         "localId": "blocker.roof.bay-0.segment-000",
         "archetypeId": "dry-service-cell.sump-vaulted",
@@ -783,7 +807,7 @@
       "raw": {
         "ok": false,
         "code": "BLOCKED",
-        "reason": "The way is blocked by rsn.blocker.0958063a4277c54abda1ff4753b437e5b031150253c1584fbc5294b99f10e60d."
+        "reason": "The way is blocked by rsn.blocker.440da851227f9ee0332c9099142dd7a6b48401bd2d8f6ee8169dbf61ce3faa48."
       },
       "probeCode": "ROOM_SET_NATIVE_FLOOR"
     },
@@ -791,28 +815,28 @@
       "quarterTurn": 2,
       "kind": "sidewall-slide",
       "from": {
-        "id": "rsn.actor.87b378bca63594c64c549b1a2e16d078c329d2ef996d0c8483af678d0fc27624",
+        "id": "rsn.actor.d9edf7e42fccdb0ce494b78715a645a29d63a18e1cbdfa668e130320ae5966f0",
         "revision": 2,
         "position": {
           "x": 14.9,
           "y": 16,
           "h": 2.6
         },
-        "floorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+        "floorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.87b378bca63594c64c549b1a2e16d078c329d2ef996d0c8483af678d0fc27624",
+        "id": "rsn.actor.d9edf7e42fccdb0ce494b78715a645a29d63a18e1cbdfa668e130320ae5966f0",
         "revision": 3,
         "position": {
           "x": 14.750000707106782,
           "y": 15.652530068517311,
           "h": 2.6
         },
-        "floorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+        "floorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -846,7 +870,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.e1b55081bd23b3ea98c11c6e2a858119f5c3da2e8b95bcb310990ed0852ee390",
+          "id": "rsn.blocker.76623dd58c0b53a7def4bb00b284dfdd533fcf79b8d1d4716240caf2cc9f6766",
           "time": 0.3535533905932753,
           "normal": {
             "x": 1,
@@ -854,7 +878,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.e1b55081bd23b3ea98c11c6e2a858119f5c3da2e8b95bcb310990ed0852ee390",
+            "nativeId": "rsn.blocker.76623dd58c0b53a7def4bb00b284dfdd533fcf79b8d1d4716240caf2cc9f6766",
             "kind": "blocker",
             "localId": "blocker.wall.right.1.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -870,28 +894,28 @@
       "quarterTurn": 2,
       "kind": "closed-corner",
       "from": {
-        "id": "rsn.actor.87b378bca63594c64c549b1a2e16d078c329d2ef996d0c8483af678d0fc27624",
+        "id": "rsn.actor.d9edf7e42fccdb0ce494b78715a645a29d63a18e1cbdfa668e130320ae5966f0",
         "revision": 3,
         "position": {
           "x": 14.9,
           "y": 14.9,
           "h": 2.6
         },
-        "floorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+        "floorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.87b378bca63594c64c549b1a2e16d078c329d2ef996d0c8483af678d0fc27624",
+        "id": "rsn.actor.d9edf7e42fccdb0ce494b78715a645a29d63a18e1cbdfa668e130320ae5966f0",
         "revision": 4,
         "position": {
           "x": 14.750000707106782,
           "y": 14.750000707106782,
           "h": 2.6
         },
-        "floorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+        "floorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -913,7 +937,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.06d2dd5a1e7fe5ec4943cc1223ecb7a461753debc0738c09b56fa7055e1b976a",
+          "id": "rsn.blocker.e6b9f4cf85e5c6c64818ea67b9d4830a36cefaf72846fa574ce0290aa58fe224",
           "time": 0.3535533905932753,
           "normal": {
             "x": 1,
@@ -921,7 +945,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.06d2dd5a1e7fe5ec4943cc1223ecb7a461753debc0738c09b56fa7055e1b976a",
+            "nativeId": "rsn.blocker.e6b9f4cf85e5c6c64818ea67b9d4830a36cefaf72846fa574ce0290aa58fe224",
             "kind": "blocker",
             "localId": "blocker.wall.right.2.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -932,7 +956,7 @@
           }
         },
         {
-          "id": "rsn.blocker.d9fbadddade7a337048ceddd59dd3f8743c9f04242a64b27c48f316c4751515f",
+          "id": "rsn.blocker.ff3feeb8e388f688b3b7bc78f0b59044bcc7d0fb875eb0655053946ac716f203",
           "time": 0.000003580819847787027,
           "normal": {
             "x": 0,
@@ -940,7 +964,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.d9fbadddade7a337048ceddd59dd3f8743c9f04242a64b27c48f316c4751515f",
+            "nativeId": "rsn.blocker.ff3feeb8e388f688b3b7bc78f0b59044bcc7d0fb875eb0655053946ac716f203",
             "kind": "blocker",
             "localId": "blocker.wall.back.2.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -956,28 +980,28 @@
       "quarterTurn": 2,
       "kind": "thin-front-wall",
       "from": {
-        "id": "rsn.actor.87b378bca63594c64c549b1a2e16d078c329d2ef996d0c8483af678d0fc27624",
+        "id": "rsn.actor.d9edf7e42fccdb0ce494b78715a645a29d63a18e1cbdfa668e130320ae5966f0",
         "revision": 3,
         "position": {
           "x": 15,
           "y": 17,
           "h": 2.6
         },
-        "floorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+        "floorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.87b378bca63594c64c549b1a2e16d078c329d2ef996d0c8483af678d0fc27624",
+        "id": "rsn.actor.d9edf7e42fccdb0ce494b78715a645a29d63a18e1cbdfa668e130320ae5966f0",
         "revision": 4,
         "position": {
           "x": 15,
           "y": 17.249999,
           "h": 2.6
         },
-        "floorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+        "floorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -999,7 +1023,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.45902fd59332d9112d7fde5caf0820c8b1122783b99292b73a88a7ca693c1ad6",
+          "id": "rsn.blocker.5a44e0c9878bf64b6dfed294dff0ab5b84affc91461c77bd2de4cec2359c7df6",
           "time": 0.4166666666666657,
           "normal": {
             "x": 0,
@@ -1007,13 +1031,13 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.45902fd59332d9112d7fde5caf0820c8b1122783b99292b73a88a7ca693c1ad6",
+            "nativeId": "rsn.blocker.5a44e0c9878bf64b6dfed294dff0ab5b84affc91461c77bd2de4cec2359c7df6",
             "kind": "blocker",
-            "localId": "blocker.entry.portal.portal.strip-025",
+            "localId": "blocker.entry.wing.right",
             "archetypeId": "dry-service-cell.sump-vaulted",
             "querySHA256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
             "sourceIds": [
-              "entry.portal.portal.strip-025"
+              "entry.wing.right"
             ]
           }
         }
@@ -1028,7 +1052,7 @@
         "h": 3.0599999999999996
       },
       "source": {
-        "nativeId": "rsn.blocker.48b9a379b4e49830484b3bb9edaccc2797c7ba5f0d537519d14f6dfb45639eac",
+        "nativeId": "rsn.blocker.898dfa5dea75c1c9215c660431198717c573d4f8f85b3481bb963850709de107",
         "kind": "blocker",
         "localId": "blocker.roof.bay-0.segment-000",
         "archetypeId": "dry-service-cell.sump-vaulted",
@@ -1040,7 +1064,7 @@
       "raw": {
         "ok": false,
         "code": "BLOCKED",
-        "reason": "The way is blocked by rsn.blocker.18f1e8dbd85b2b4fa0d7cd3915f2a77a09618da13dc7a8d576b28c93bddcf4be."
+        "reason": "The way is blocked by rsn.blocker.898dfa5dea75c1c9215c660431198717c573d4f8f85b3481bb963850709de107."
       },
       "probeCode": "ROOM_SET_NATIVE_FLOOR"
     },
@@ -1048,28 +1072,28 @@
       "quarterTurn": 3,
       "kind": "sidewall-slide",
       "from": {
-        "id": "rsn.actor.77cf5931b5eb3ab04df7cd3ac989ae07b68a5a32f3b5bb0e78bb7a7bf997093d",
+        "id": "rsn.actor.329242952378b052baaa64bcdf2ed8f7277139d138542c3392a7f7201e7feab1",
         "revision": 2,
         "position": {
           "x": 16,
           "y": 14.9,
           "h": 2.6
         },
-        "floorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+        "floorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.77cf5931b5eb3ab04df7cd3ac989ae07b68a5a32f3b5bb0e78bb7a7bf997093d",
+        "id": "rsn.actor.329242952378b052baaa64bcdf2ed8f7277139d138542c3392a7f7201e7feab1",
         "revision": 3,
         "position": {
           "x": 16.34746993148269,
           "y": 14.750000707106782,
           "h": 2.6
         },
-        "floorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+        "floorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1103,7 +1127,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.8574b82056f13c8e22049da06e6508339dfa66afe73c7ea51834fc02b130cb45",
+          "id": "rsn.blocker.226ca791afdda4a4ef21604f392c8d78fd188d3916d81bf5d5538616c2711a6b",
           "time": 0.3535533905932753,
           "normal": {
             "x": 0,
@@ -1111,7 +1135,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.8574b82056f13c8e22049da06e6508339dfa66afe73c7ea51834fc02b130cb45",
+            "nativeId": "rsn.blocker.226ca791afdda4a4ef21604f392c8d78fd188d3916d81bf5d5538616c2711a6b",
             "kind": "blocker",
             "localId": "blocker.wall.right.1.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -1127,28 +1151,28 @@
       "quarterTurn": 3,
       "kind": "closed-corner",
       "from": {
-        "id": "rsn.actor.77cf5931b5eb3ab04df7cd3ac989ae07b68a5a32f3b5bb0e78bb7a7bf997093d",
+        "id": "rsn.actor.329242952378b052baaa64bcdf2ed8f7277139d138542c3392a7f7201e7feab1",
         "revision": 3,
         "position": {
           "x": 17.1,
           "y": 14.9,
           "h": 2.6
         },
-        "floorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+        "floorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.77cf5931b5eb3ab04df7cd3ac989ae07b68a5a32f3b5bb0e78bb7a7bf997093d",
+        "id": "rsn.actor.329242952378b052baaa64bcdf2ed8f7277139d138542c3392a7f7201e7feab1",
         "revision": 4,
         "position": {
           "x": 17.249999292893218,
           "y": 14.750000707106784,
           "h": 2.6
         },
-        "floorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+        "floorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1170,7 +1194,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.a43a97fdf7dc1dd222ea3d356b9291af8ff6ba43d93e3fabb4c44054a5255f6c",
+          "id": "rsn.blocker.96d3f57ddae568f321f7c00816a3442865f93c86f000add0cc16cbf1bb7a1e33",
           "time": 0.3535533905932711,
           "normal": {
             "x": -1,
@@ -1178,7 +1202,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.a43a97fdf7dc1dd222ea3d356b9291af8ff6ba43d93e3fabb4c44054a5255f6c",
+            "nativeId": "rsn.blocker.96d3f57ddae568f321f7c00816a3442865f93c86f000add0cc16cbf1bb7a1e33",
             "kind": "blocker",
             "localId": "blocker.wall.back.2.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -1189,7 +1213,7 @@
           }
         },
         {
-          "id": "rsn.blocker.d6c509207cc2d73e26f1f448e6b0256e94b57d0ff47c331eb9f3c62cfeef50b2",
+          "id": "rsn.blocker.e183ea33fc8b77abf4bc17561eecf58b5ac02d3630bc3e70d499d6ccc773a19a",
           "time": 0.0000035808198567825535,
           "normal": {
             "x": 0,
@@ -1197,7 +1221,7 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.d6c509207cc2d73e26f1f448e6b0256e94b57d0ff47c331eb9f3c62cfeef50b2",
+            "nativeId": "rsn.blocker.e183ea33fc8b77abf4bc17561eecf58b5ac02d3630bc3e70d499d6ccc773a19a",
             "kind": "blocker",
             "localId": "blocker.wall.right.2.wall.panel",
             "archetypeId": "dry-service-cell.sump-vaulted",
@@ -1213,28 +1237,28 @@
       "quarterTurn": 3,
       "kind": "thin-front-wall",
       "from": {
-        "id": "rsn.actor.77cf5931b5eb3ab04df7cd3ac989ae07b68a5a32f3b5bb0e78bb7a7bf997093d",
+        "id": "rsn.actor.329242952378b052baaa64bcdf2ed8f7277139d138542c3392a7f7201e7feab1",
         "revision": 3,
         "position": {
           "x": 15,
           "y": 15,
           "h": 2.6
         },
-        "floorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+        "floorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
         "traversal": null
       },
       "to": {
-        "id": "rsn.actor.77cf5931b5eb3ab04df7cd3ac989ae07b68a5a32f3b5bb0e78bb7a7bf997093d",
+        "id": "rsn.actor.329242952378b052baaa64bcdf2ed8f7277139d138542c3392a7f7201e7feab1",
         "revision": 4,
         "position": {
           "x": 14.750001,
           "y": 15,
           "h": 2.6
         },
-        "floorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+        "floorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1256,7 +1280,7 @@
       ],
       "contacts": [
         {
-          "id": "rsn.blocker.1a8c48eac5f34020dfc87dc2314e98b4fdc130bfb358ba4c5f1b2e1bebea7375",
+          "id": "rsn.blocker.6c9aa0c8ce0ca7486e0da8aa320c4e9c838916a7913f57efd7549fb9cd89af26",
           "time": 0.4166666666666669,
           "normal": {
             "x": 1,
@@ -1264,13 +1288,13 @@
           },
           "initialOverlap": false,
           "source": {
-            "nativeId": "rsn.blocker.1a8c48eac5f34020dfc87dc2314e98b4fdc130bfb358ba4c5f1b2e1bebea7375",
+            "nativeId": "rsn.blocker.6c9aa0c8ce0ca7486e0da8aa320c4e9c838916a7913f57efd7549fb9cd89af26",
             "kind": "blocker",
-            "localId": "blocker.entry.wing.right",
+            "localId": "blocker.entry.portal.portal.strip-025",
             "archetypeId": "dry-service-cell.sump-vaulted",
             "querySHA256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
             "sourceIds": [
-              "entry.wing.right"
+              "entry.portal.portal.strip-025"
             ]
           }
         }
@@ -1285,7 +1309,7 @@
         "h": 3.0599999999999996
       },
       "source": {
-        "nativeId": "rsn.blocker.2a6395ca9159ebe9fadcafa37cfee7537fd4983f01ecc2ec9e2922815a141096",
+        "nativeId": "rsn.blocker.f97655eb5012204c71e5aa1d74765d5e93f3eddff3cc65532f264cf9e934e766",
         "kind": "blocker",
         "localId": "blocker.roof.bay-0.segment-000",
         "archetypeId": "dry-service-cell.sump-vaulted",
@@ -1297,7 +1321,7 @@
       "raw": {
         "ok": false,
         "code": "BLOCKED",
-        "reason": "The way is blocked by rsn.blocker.2a6395ca9159ebe9fadcafa37cfee7537fd4983f01ecc2ec9e2922815a141096."
+        "reason": "The way is blocked by rsn.blocker.8025ac1714190c967878c7a8960f850224cf4f1bb95f3ad473fb11574278a9be."
       },
       "probeCode": "ROOM_SET_NATIVE_FLOOR"
     }
@@ -1308,14 +1332,14 @@
       "portId": "port.return",
       "kind": "one-nanometre-foot-overrun-standing-measurement-only",
       "measurement": {
-        "id": "rsn.actor.b74826c47df886e07fbbaa53167e0130a7f7c34a001692142b93741ec8002b91",
+        "id": "rsn.actor.7c68808b3e19849fe6276b4f952748f4f9a3f0acc9b0ce6532efadcb9e3cd5fd",
         "revision": 1,
         "position": {
           "x": 16,
           "y": 14.549999999,
           "h": 2.6
         },
-        "floorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+        "floorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1335,14 +1359,14 @@
       "portId": "port.return",
       "magnitude": 0.0001,
       "from": {
-        "id": "rsn.actor.b74826c47df886e07fbbaa53167e0130a7f7c34a001692142b93741ec8002b91",
+        "id": "rsn.actor.7c68808b3e19849fe6276b4f952748f4f9a3f0acc9b0ce6532efadcb9e3cd5fd",
         "revision": 1,
         "position": {
           "x": 16,
           "y": 14.55001,
           "h": 2.6
         },
-        "floorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+        "floorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1360,14 +1384,14 @@
       "portId": "port.return",
       "magnitude": 1,
       "from": {
-        "id": "rsn.actor.b74826c47df886e07fbbaa53167e0130a7f7c34a001692142b93741ec8002b91",
+        "id": "rsn.actor.7c68808b3e19849fe6276b4f952748f4f9a3f0acc9b0ce6532efadcb9e3cd5fd",
         "revision": 1,
         "position": {
           "x": 16,
           "y": 14.55001,
           "h": 2.6
         },
-        "floorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+        "floorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1385,14 +1409,14 @@
       "portId": "port.return",
       "kind": "one-nanometre-foot-overrun-standing-measurement-only",
       "measurement": {
-        "id": "rsn.actor.ecc3ec1f75ee9789fc0f52dfe506faaeb94a6e86bd6091ae17b030479ccb00d9",
+        "id": "rsn.actor.e9794bac2f95fce0eca092d872b816455789bc957c2f2a7e5e22cd77346797a7",
         "revision": 1,
         "position": {
           "x": 17.450000001,
           "y": 16,
           "h": 2.6
         },
-        "floorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+        "floorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1412,14 +1436,14 @@
       "portId": "port.return",
       "magnitude": 0.0001,
       "from": {
-        "id": "rsn.actor.ecc3ec1f75ee9789fc0f52dfe506faaeb94a6e86bd6091ae17b030479ccb00d9",
+        "id": "rsn.actor.e9794bac2f95fce0eca092d872b816455789bc957c2f2a7e5e22cd77346797a7",
         "revision": 1,
         "position": {
           "x": 17.44999,
           "y": 16,
           "h": 2.6
         },
-        "floorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+        "floorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1437,14 +1461,14 @@
       "portId": "port.return",
       "magnitude": 1,
       "from": {
-        "id": "rsn.actor.ecc3ec1f75ee9789fc0f52dfe506faaeb94a6e86bd6091ae17b030479ccb00d9",
+        "id": "rsn.actor.e9794bac2f95fce0eca092d872b816455789bc957c2f2a7e5e22cd77346797a7",
         "revision": 1,
         "position": {
           "x": 17.44999,
           "y": 16,
           "h": 2.6
         },
-        "floorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+        "floorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1462,14 +1486,14 @@
       "portId": "port.return",
       "kind": "one-nanometre-foot-overrun-standing-measurement-only",
       "measurement": {
-        "id": "rsn.actor.87b378bca63594c64c549b1a2e16d078c329d2ef996d0c8483af678d0fc27624",
+        "id": "rsn.actor.d9edf7e42fccdb0ce494b78715a645a29d63a18e1cbdfa668e130320ae5966f0",
         "revision": 1,
         "position": {
           "x": 16,
           "y": 17.450000001,
           "h": 2.6
         },
-        "floorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+        "floorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1489,14 +1513,14 @@
       "portId": "port.return",
       "magnitude": 0.0001,
       "from": {
-        "id": "rsn.actor.87b378bca63594c64c549b1a2e16d078c329d2ef996d0c8483af678d0fc27624",
+        "id": "rsn.actor.d9edf7e42fccdb0ce494b78715a645a29d63a18e1cbdfa668e130320ae5966f0",
         "revision": 1,
         "position": {
           "x": 16,
           "y": 17.44999,
           "h": 2.6
         },
-        "floorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+        "floorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1514,14 +1538,14 @@
       "portId": "port.return",
       "magnitude": 1,
       "from": {
-        "id": "rsn.actor.87b378bca63594c64c549b1a2e16d078c329d2ef996d0c8483af678d0fc27624",
+        "id": "rsn.actor.d9edf7e42fccdb0ce494b78715a645a29d63a18e1cbdfa668e130320ae5966f0",
         "revision": 1,
         "position": {
           "x": 16,
           "y": 17.44999,
           "h": 2.6
         },
-        "floorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+        "floorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1539,14 +1563,14 @@
       "portId": "port.return",
       "kind": "one-nanometre-foot-overrun-standing-measurement-only",
       "measurement": {
-        "id": "rsn.actor.77cf5931b5eb3ab04df7cd3ac989ae07b68a5a32f3b5bb0e78bb7a7bf997093d",
+        "id": "rsn.actor.329242952378b052baaa64bcdf2ed8f7277139d138542c3392a7f7201e7feab1",
         "revision": 1,
         "position": {
           "x": 14.549999999,
           "y": 16,
           "h": 2.6
         },
-        "floorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+        "floorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1566,14 +1590,14 @@
       "portId": "port.return",
       "magnitude": 0.0001,
       "from": {
-        "id": "rsn.actor.77cf5931b5eb3ab04df7cd3ac989ae07b68a5a32f3b5bb0e78bb7a7bf997093d",
+        "id": "rsn.actor.329242952378b052baaa64bcdf2ed8f7277139d138542c3392a7f7201e7feab1",
         "revision": 1,
         "position": {
           "x": 14.55001,
           "y": 16,
           "h": 2.6
         },
-        "floorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+        "floorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1591,14 +1615,14 @@
       "portId": "port.return",
       "magnitude": 1,
       "from": {
-        "id": "rsn.actor.77cf5931b5eb3ab04df7cd3ac989ae07b68a5a32f3b5bb0e78bb7a7bf997093d",
+        "id": "rsn.actor.329242952378b052baaa64bcdf2ed8f7277139d138542c3392a7f7201e7feab1",
         "revision": 1,
         "position": {
           "x": 14.55001,
           "y": 16,
           "h": 2.6
         },
-        "floorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+        "floorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
         "radiusM": 0.25,
         "heightM": 1.75,
         "speedMps": 2.4,
@@ -1657,14 +1681,14 @@
   "encodedWorlds": [
     {
       "quarterTurn": 0,
-      "contextId": "room-set-form-context:8d34e60e95bd99f5cee3d18d3cf6af4597bf4cdbe918a037e048cded5c24b504",
-      "bindingId": "room-set-native:4c0e9a81bfff090a45a73a0c9332c01e83c8aeadd8c699d7db3717e4d516dec1",
+      "contextId": "room-set-form-context:f74ec1ab67cc0d747e3f65e4ed13fa3d689c12fc09258fa4f93101bb4a359bef",
+      "bindingId": "room-set-native:88b722d73378e141f4f4ed2b807b89cae39fe98a7741ef1161135e647c298a5d",
       "encodedBytes": 58459,
       "surfaces": 175,
       "floors": [
         {
           "localFloorId": "floor.sump-vault-service-cell-v1",
-          "nativeFloorId": "rsn.floor.046e7c411f777bee85c22506f51c107ff5eb72063f03d53ea52938cea8276ffd",
+          "nativeFloorId": "rsn.floor.73a8cf13632dbc67b36fbf6476007f9e715f165a17e95ab8b08a9e471dfe41a7",
           "localSurfaceH": 0.6,
           "elevationM": 2.6,
           "index": 0
@@ -1686,14 +1710,14 @@
     },
     {
       "quarterTurn": 1,
-      "contextId": "room-set-form-context:e07086c4874f6afb6af4795017ff72dd4002202d78eba3cb3c30a68e17595b42",
-      "bindingId": "room-set-native:a349a3a32bef4bcabc21b8968890409c5fe977ab5dadcd854a0bc499d6d2e446",
+      "contextId": "room-set-form-context:b91abad5ff4ecba1b9dfd7a971cafcff6610bba50a367472262f1b9991c26831",
+      "bindingId": "room-set-native:55c2c01c3a6f6d1320ce1141a1cf200e858e472a47e4d07bfc440bd94c652c80",
       "encodedBytes": 58459,
       "surfaces": 175,
       "floors": [
         {
           "localFloorId": "floor.sump-vault-service-cell-v1",
-          "nativeFloorId": "rsn.floor.b7fc9cf3856fc819e59856fe88cf58de9aa90ad4faa1fce2784b72dc3e091b9d",
+          "nativeFloorId": "rsn.floor.b37e20a20f43e1998f53e317e91339be6cd635e068e6e2a09c8b4a61fa4cdc6e",
           "localSurfaceH": 0.6,
           "elevationM": 2.6,
           "index": 0
@@ -1715,14 +1739,14 @@
     },
     {
       "quarterTurn": 2,
-      "contextId": "room-set-form-context:2368b999384c5c2093a135bd49a153797cdd0b33031ead81c63e0eb2dab36938",
-      "bindingId": "room-set-native:aaf9874733b0757e84d7428a092d26218b73c943c7509fdf78a51ccfd32542a0",
+      "contextId": "room-set-form-context:25fe9c1d7e51044ad280fb33643ba558284780381694df7d2266bbd7f2341a6b",
+      "bindingId": "room-set-native:f983f8dd9be1e9c7976fde64578a2abb5e340830cc7c2427eeca47afebebb97c",
       "encodedBytes": 58459,
       "surfaces": 175,
       "floors": [
         {
           "localFloorId": "floor.sump-vault-service-cell-v1",
-          "nativeFloorId": "rsn.floor.29d7bae13adb90c8a5e4075e3505556de6dd4d29da44b01b8e4e14cda0512123",
+          "nativeFloorId": "rsn.floor.f66dae6bf00f1afbc8ed78b9ccba680c0401264512b092861ae39b2e2877290f",
           "localSurfaceH": 0.6,
           "elevationM": 2.6,
           "index": 0
@@ -1744,14 +1768,14 @@
     },
     {
       "quarterTurn": 3,
-      "contextId": "room-set-form-context:10278a371881a2b1ce3076d9771ad513647fd0bd95dd56488f06c8f57d1ea853",
-      "bindingId": "room-set-native:da392c4c3df422c9d5d65633479e05fd31ddbfb37402ff00e8146615fad9e53a",
+      "contextId": "room-set-form-context:f28e1d31e036c37725fa52f9ea6dff36635485e8bd2d03883cdc48609b533ad2",
+      "bindingId": "room-set-native:474992e81008e99a6aa40ecd5366745d72b752271a4298731ff87372bd59e8ce",
       "encodedBytes": 58459,
       "surfaces": 175,
       "floors": [
         {
           "localFloorId": "floor.sump-vault-service-cell-v1",
-          "nativeFloorId": "rsn.floor.7d4794ea667e422719775f2b5c555245493c8c1e7f3e876826b846c0fe79511d",
+          "nativeFloorId": "rsn.floor.d06183d7a2bbff315ea3c9f2a35c65f1af300e4d5e05244035a5a1cf5c5fb9ac",
           "localSurfaceH": 0.6,
           "elevationM": 2.6,
           "index": 0
