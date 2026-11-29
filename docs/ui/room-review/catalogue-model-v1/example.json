@@ -1,0 +1,4127 @@
+{
+  "exampleVersion": 1,
+  "scope": "actual-fixed-v10-catalogue-model-examples",
+  "baseline": "989b4b787f35fa7cd2a962f50b0bddb8a55e3255",
+  "identity": {
+    "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+    "artistCommit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+    "artistTree": "6d8d3eb875a73f87aa1623eb08633235bbff6fc2",
+    "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+    "context": {
+      "contextId": "measured-catalogue-context:854b285af50f34c2bb6140e6dc0c84e46904cc8639713c55211757187c83edd6",
+      "designDigest": "0362bba491e086c43d4afdf18806d8eeee7c0988f7aaec01b66c91d888842f8a",
+      "libraryId": "room-library:2aed0d328d15473afb3ede404d5cb70c47cd1462375f06ff995b36db04271701",
+      "originalFilesDigest": "5016eb03fb7ff295d1bf33986ddeb6fa53b3dc65fc95b74ecfd98c840ec6f434",
+      "policyDigest": "614440e7e31f11a058abd70b6d4626becc3aa1d3fbb0d6968430785db2113639",
+      "selectionId": "measured-catalogue-selection:4a098dddb7c8f3d4fe686388c338c4af1ac6016bdca515acde78472bfff67d8f",
+      "sourceIndexId": "room-source:ebfc931807bacd8b433e2ea3c167c4d37740c65c896d5ed9ba862a6c80040b5c"
+    },
+    "descriptorId": "measured-catalogue-descriptor:1e208bba8ce990cf3278ea00c09b6edf28755cf902c95edf7954c9f0f4cd8cec",
+    "inputId": "measured-catalogue-input:8c491a7f624c74dbd89c71f18eef91f1b418e40aca26876a7ee3753301c74648",
+    "selectionAuthority": {
+      "commit": "e8a6db5363192dfb0a8524fb8a6af6209bdcb796",
+      "path": "source/room-archetype-selection-v10.json",
+      "sha256": "b9a0b497099f1805cccb8747a354cb91f78a687fa022b7efec111a831a65da42"
+    },
+    "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae"
+  },
+  "inputReference": {
+    "artifactId": "measured-catalogue-input:8c491a7f624c74dbd89c71f18eef91f1b418e40aca26876a7ee3753301c74648",
+    "bytes": 6894087,
+    "sha256": "958c3e2c3fb4a425a4abde747d75fc181a8d1df85c0122388a40b2c9363b58c8"
+  },
+  "overview": {
+    "view": {
+      "path": "overview.json",
+      "bytes": 1299393,
+      "sha256": "025296ff086b47bccf762bbc6b1403780434e744251e508229661fd69e828489"
+    },
+    "counts": {
+      "checkedBodyPaths": 202,
+      "checkedFullLanePaths": 196,
+      "forms": 14,
+      "ownSidePorts": 22
+    },
+    "sourceCoverage": {
+      "artReferences": 187,
+      "directAliases": 15,
+      "levelIds": [
+        "L1",
+        "L2",
+        "L3",
+        "L4",
+        "L5",
+        "L6",
+        "L7",
+        "L8",
+        "L9"
+      ],
+      "passageDispositions": 245,
+      "physicalRoots": 172,
+      "protectedRelations": 42,
+      "rootResolutionRecords": 187,
+      "sourceEffects": 950,
+      "sourceExits": 688
+    }
+  },
+  "forms": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "view": {
+        "path": "forms/dry-masonry-vaulted-bay.json",
+        "bytes": 89666,
+        "sha256": "594b35e5bc76d59166844f525a12e4b29b72b73127720d03d9869a4c0c747a79"
+      },
+      "localArtifact": {
+        "archetypeId": "dry-masonry-vaulted-bay",
+        "artifactId": "measured-catalogue-local:ac472ef9698957fc1256791b587f158e3ab4f3d1abbde1a3a216826b4c753b3c",
+        "bytes": 173021,
+        "sha256": "ce2497d7e6a679386b6f64dca6480721afa081ea0d0ff690ffd82c34257cd50c",
+        "geometryRef": {
+          "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+          "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+        },
+        "sourceContextDigest": "dce6576e4a6e1395f8ccbfb145ee4273fe867a72b14201e48c48c3ef170af7cd",
+        "localFloors": [
+          {
+            "floorId": "floor.dry-bay",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 12,
+        "fullLanePaths": 12,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 2,
+        "pathChecks": 108
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "dry-masonry-vaulted-bay",
+          "contentId": "TheLimeVault",
+          "passageIds": [
+            "TheLimeVault"
+          ],
+          "physicalLocationId": "TheLimeVault",
+          "portBindings": [
+            {
+              "portId": "port.return",
+              "sourceExitId": "TheLimeVault:exit:1"
+            },
+            {
+              "portId": "port.far",
+              "sourceExitId": "TheLimeVault:exit:0"
+            }
+          ],
+          "reason": "First EMPTY dry 4x6m artist-proposed shell; shelf contents and original rest behavior remain outside this geometric prototype.",
+          "status": "archetype",
+          "storyAnchorId": "story.inside-return"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheLimeVault"
+          ],
+          "contentId": "TheLimeVault",
+          "declaredPhysicalLocationId": "TheLimeVault",
+          "physicalLocationId": "TheLimeVault"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+          "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+        },
+        "floors": [
+          {
+            "floorId": "floor.dry-bay",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 5,
+        "blockers": 178
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 12,
+        "bodyChecked": 12,
+        "fullLaneRecords": 12,
+        "fullLaneChecked": 12,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.return",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.return",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -4
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheLimeVault:exit:1"
+          ],
+          "supportId": "support.return-collar"
+        },
+        {
+          "approachAnchorId": "approach.far",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.far",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": 4
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheLimeVault:exit:0"
+          ],
+          "supportId": "support.far-collar"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.dry-bay",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.dry-masonry-vaulted-bay.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.dry-bay",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.dry-masonry-vaulted-bay.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.dry-bay",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.dry-masonry-vaulted-bay.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.dry-bay",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.dry-masonry-vaulted-bay.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheChokedArch:exit:3",
+          "TheDeadLetterDrain:exit:1",
+          "TheLimeVault:exit:0",
+          "TheLimeVault:exit:1"
+        ],
+        "effectIds": [
+          "TheLimeVault:effect:0",
+          "TheLimeVault:effect:1"
+        ],
+        "unresolved": [
+          {
+            "code": "A5_SIX_PROFILE_CHECKPOINT",
+            "contentIds": [
+              "TheLimeVault"
+            ],
+            "reason": "Six measured individual profiles. Protected L3 local arrangement is a separate headless authoring fixture; campaign/native binding remains unproved.",
+            "sourceExitIds": [],
+            "unresolvedId": "prototype.first-only"
+          },
+          {
+            "code": "INSTALLED_PROVIDER_UNPROVED",
+            "contentIds": [
+              "TheLimeVault"
+            ],
+            "reason": "Later assembled mates need explicit common physical-floor binding and independent public SDK motion proof; this record supplies neither.",
+            "sourceExitIds": [],
+            "unresolvedId": "native.floor-map"
+          },
+          {
+            "code": "AUTHORING_FIXTURE_ONLY",
+            "contentIds": [
+              "TheChokedArch",
+              "TheCounterweight",
+              "TheLimeVault",
+              "TheDeadLetterDrain"
+            ],
+            "reason": "Separate arrangement has explicit evidence floor and three measured collar mates; no C6 bundle/campaign/native mapping or source-entry trigger.",
+            "sourceExitIds": [],
+            "unresolvedId": "l3-measured.campaign"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "dry-masonry-vaulted-bay",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+          "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "view": {
+        "path": "forms/dry-service-cell.gauge-flat.json",
+        "bytes": 53738,
+        "sha256": "d4739200e88d2e376e4b789170972132b520118fda03ebc7a91f02306fca091f"
+      },
+      "localArtifact": {
+        "archetypeId": "dry-service-cell.gauge-flat",
+        "artifactId": "measured-catalogue-local:5705cd7259022e8a8f6ff0f119c635aa60394a63959aaba047a8da79fafced52",
+        "bytes": 85667,
+        "sha256": "17f7554764b1aee3c99b84eac4b1b02ed914b851e86e623bee5d42f61e26563c",
+        "geometryRef": {
+          "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+          "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+        },
+        "sourceContextDigest": "a3c2e9e70fdf0ab5b9c9b96ed03de2b72c21a7366389d317f556abedae1e0610",
+        "localFloors": [
+          {
+            "floorId": "floor.gauge-house-service-cell-v1",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 6,
+        "fullLanePaths": 6,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 1,
+        "pathChecks": 54
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "dry-service-cell.gauge-flat",
+          "contentId": "TheGaugeHouse",
+          "passageIds": [
+            "TheGaugeHouse"
+          ],
+          "physicalLocationId": "TheGaugeHouse",
+          "portBindings": [
+            {
+              "portId": "port.return",
+              "sourceExitId": "TheGaugeHouse:exit:1"
+            }
+          ],
+          "reason": "Separately measured service-cell candidate using exact shared modules; enclosure/unsupported source approaches remain profile-specific.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheGaugeHouse"
+          ],
+          "contentId": "TheGaugeHouse",
+          "declaredPhysicalLocationId": "TheGaugeHouse",
+          "physicalLocationId": "TheGaugeHouse"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+          "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+        },
+        "floors": [
+          {
+            "floorId": "floor.gauge-house-service-cell-v1",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 13,
+        "blockers": 58
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 6,
+        "bodyChecked": 6,
+        "fullLaneRecords": 6,
+        "fullLaneChecked": 6,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.return",
+          "clearHeightM": 2,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.return",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -2.2
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheGaugeHouse:exit:1"
+          ],
+          "supportId": "support.floor.return-collar.floor.collar"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.gauge-house-service-cell-v1",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.dry-service-cell.gauge-flat.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.gauge-house-service-cell-v1",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.dry-service-cell.gauge-flat.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.gauge-house-service-cell-v1",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.dry-service-cell.gauge-flat.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.gauge-house-service-cell-v1",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.dry-service-cell.gauge-flat.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheCatchbasin:exit:2",
+          "TheGaugeHouse:exit:0",
+          "TheGaugeHouse:exit:1",
+          "TheJunctionVault:exit:1"
+        ],
+        "effectIds": [
+          "TheGaugeHouse:effect:0",
+          "TheGaugeHouse:effect:1"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheCatchbasin"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheCatchbasin:exit:0",
+              "TheCatchbasin:exit:1",
+              "TheCatchbasin:exit:2",
+              "TheCatchbasin:exit:3",
+              "TheCatchbasin:exit:4",
+              "TheCatchbasin:exit:5",
+              "TheCatchbasin:exit:6"
+            ],
+            "unresolvedId": "pending.002.TheCatchbasin"
+          },
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheJunctionVault"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheJunctionVault:exit:0",
+              "TheJunctionVault:exit:1"
+            ],
+            "unresolvedId": "pending.008.TheJunctionVault"
+          },
+          {
+            "code": "UNBUILT_CATCHBASIN_APPROACH",
+            "contentIds": [
+              "TheGaugeHouse"
+            ],
+            "reason": "Return source identity retained; local collar ends at wall. Neighbor support/approach is unbuilt, with no external/water floor supplied.",
+            "sourceExitIds": [
+              "TheGaugeHouse:exit:1"
+            ],
+            "unresolvedId": "service.TheGaugeHouse.1"
+          },
+          {
+            "code": "UNSUPPORTED_STANDING_HATCH",
+            "contentIds": [
+              "TheGaugeHouse"
+            ],
+            "reason": "Original unconditional hatch route retained; provisional recess is not a source lock. No typed walk port/neighbor support.",
+            "sourceExitIds": [
+              "TheGaugeHouse:exit:0"
+            ],
+            "unresolvedId": "service.TheGaugeHouse.0"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "dry-service-cell.gauge-flat",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+          "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "view": {
+        "path": "forms/dry-service-cell.sump-vaulted.json",
+        "bytes": 77420,
+        "sha256": "96c5c89f4acd3af68826089c250d6b392702f88b0c07203b6bcc71a01be6d2f7"
+      },
+      "localArtifact": {
+        "archetypeId": "dry-service-cell.sump-vaulted",
+        "artifactId": "measured-catalogue-local:7e1f0499463d5dd5aed971b1438a6ddf5349da8f2eeb4f4d6fbbf3105f5482cf",
+        "bytes": 159134,
+        "sha256": "a4241f424271325240e89cc4e4268df8c40e24f33f68a6d24bebccd15813f0c7",
+        "geometryRef": {
+          "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+          "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327"
+        },
+        "sourceContextDigest": "4cb0fc2e089b19655f6c5a3ba0438e2758aa6c1613a6c8d65bd77f65d050d768",
+        "localFloors": [
+          {
+            "floorId": "floor.sump-vault-service-cell-v1",
+            "surfaceH": 0.6
+          }
+        ],
+        "ordinaryPaths": 6,
+        "fullLanePaths": 6,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 1,
+        "pathChecks": 54
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "dry-service-cell.sump-vaulted",
+          "contentId": "TheSumpVault",
+          "passageIds": [
+            "TheSumpVault"
+          ],
+          "physicalLocationId": "TheSumpVault",
+          "portBindings": [
+            {
+              "portId": "port.return",
+              "sourceExitId": "TheSumpVault:exit:0"
+            }
+          ],
+          "reason": "Separately measured service-cell candidate using exact shared modules; enclosure/unsupported source approaches remain profile-specific.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheSumpVault"
+          ],
+          "contentId": "TheSumpVault",
+          "declaredPhysicalLocationId": "TheSumpVault",
+          "physicalLocationId": "TheSumpVault"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+          "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327"
+        },
+        "floors": [
+          {
+            "floorId": "floor.sump-vault-service-cell-v1",
+            "surfaceH": 0.6
+          }
+        ],
+        "supportPanels": 10,
+        "blockers": 165
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 6,
+        "bodyChecked": 6,
+        "fullLaneRecords": 6,
+        "fullLaneChecked": 6,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.return",
+          "clearHeightM": 2,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.return",
+          "position": {
+            "h": 0.6,
+            "x": 0,
+            "y": -1.7
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheSumpVault:exit:0"
+          ],
+          "supportId": "support.floor.return-collar.floor.collar"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.sump-vault-service-cell-v1",
+              "localSurfaceH": 0.6,
+              "queryFloorId": "catalogue.dry-service-cell.sump-vaulted.q0.f0",
+              "querySurfaceH": 2.6
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.sump-vault-service-cell-v1",
+              "localSurfaceH": 0.6,
+              "queryFloorId": "catalogue.dry-service-cell.sump-vaulted.q1.f0",
+              "querySurfaceH": 3.6
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.sump-vault-service-cell-v1",
+              "localSurfaceH": 0.6,
+              "queryFloorId": "catalogue.dry-service-cell.sump-vaulted.q2.f0",
+              "querySurfaceH": 4.6
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.sump-vault-service-cell-v1",
+              "localSurfaceH": 0.6,
+              "queryFloorId": "catalogue.dry-service-cell.sump-vaulted.q3.f0",
+              "querySurfaceH": 5.6
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheSluiceFork:exit:0",
+          "TheSluiceFork:exit:2",
+          "TheSluiceFork:exit:3",
+          "TheSluiceFork:exit:4",
+          "TheSumpVault:exit:0"
+        ],
+        "effectIds": [
+          "TheSluiceFork:effect:1",
+          "TheSluiceFork:effect:3",
+          "TheSumpVault:effect:0",
+          "TheSumpVault:effect:1",
+          "TheSumpVault:effect:2"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheSluiceFork"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheSluiceFork:exit:0",
+              "TheSluiceFork:exit:2",
+              "TheSluiceFork:exit:3",
+              "TheSluiceFork:exit:4",
+              "TheSluiceFork:exit:5"
+            ],
+            "unresolvedId": "pending.073.TheSluiceFork"
+          },
+          {
+            "code": "UNBUILT_RAISED_DRY_APPROACH",
+            "contentIds": [
+              "TheSumpVault"
+            ],
+            "reason": "Return source identity retained; local collar ends at wall. Neighbor support/approach is unbuilt, with no external/water floor supplied.",
+            "sourceExitIds": [
+              "TheSumpVault:exit:0"
+            ],
+            "unresolvedId": "service.TheSumpVault.0"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "dry-service-cell.sump-vaulted",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/sump-vault-service-cell-v1/visual-manifest.json",
+          "sha256": "afc55acb7d2b4659e1dc924fcf014117c7cf2ed98d3d6f5f3c78cac964e81d63"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "view": {
+        "path": "forms/old-drain.choked-approach.json",
+        "bytes": 138925,
+        "sha256": "4dd2e5b8cca6f8f33c8b7dfc2c56012b657c99817daf7d157d537fdbc25e3ea1"
+      },
+      "localArtifact": {
+        "archetypeId": "old-drain.choked-approach",
+        "artifactId": "measured-catalogue-local:723bbaa3b0d1c45ea16359359401c91eee3166bf22d6f9b0b155b792aff696bb",
+        "bytes": 233892,
+        "sha256": "9c9f3484cbe51d3a3bfcf995a378577a3ffad9c22b1c71b5815937a824420109",
+        "geometryRef": {
+          "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+          "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+        },
+        "sourceContextDigest": "4f49de55490204823990f129d87958aab91261406f786f90154fe431263c306b",
+        "localFloors": [
+          {
+            "floorId": "floor.choked-approach",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 30,
+        "fullLanePaths": 30,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 3,
+        "pathChecks": 302
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "old-drain.choked-approach",
+          "contentId": "TheChokedArch",
+          "passageIds": [
+            "TheChokedArch"
+          ],
+          "physicalLocationId": "TheChokedArch",
+          "portBindings": [
+            {
+              "portId": "port.counterweight",
+              "sourceExitId": "TheChokedArch:exit:1"
+            },
+            {
+              "portId": "port.lime-return",
+              "sourceExitId": "TheChokedArch:exit:3"
+            },
+            {
+              "portId": "port.great-sink",
+              "sourceExitId": "TheChokedArch:exit:4"
+            }
+          ],
+          "reason": "Measured ordinary empty region with protected low/terminal/machine/source boundaries explicitly unbound; authoring arrangement separate.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheChokedArch"
+          ],
+          "contentId": "TheChokedArch",
+          "declaredPhysicalLocationId": "TheChokedArch",
+          "physicalLocationId": "TheChokedArch"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+          "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+        },
+        "floors": [
+          {
+            "floorId": "floor.choked-approach",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 10,
+        "blockers": 190
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 30,
+        "bodyChecked": 30,
+        "fullLaneRecords": 30,
+        "fullLaneChecked": 30,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.counterweight",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": -1,
+            "y": 0
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.counterweight",
+          "position": {
+            "h": 0,
+            "x": -2.5,
+            "y": 0
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheChokedArch:exit:1"
+          ],
+          "supportId": "support.collar.counterweight"
+        },
+        {
+          "approachAnchorId": "approach.lime-return",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.lime-return",
+          "position": {
+            "h": 0,
+            "x": 2.5,
+            "y": 0
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheChokedArch:exit:3"
+          ],
+          "supportId": "support.collar.lime-return"
+        },
+        {
+          "approachAnchorId": "approach.great-sink",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.great-sink",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -2.5
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheChokedArch:exit:4"
+          ],
+          "supportId": "support.collar.great-sink"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.choked-approach",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.choked-approach.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.choked-approach",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.choked-approach.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.choked-approach",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.choked-approach.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.choked-approach",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.choked-approach.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheGreatSink:exit:0",
+          "TheCorkscrew:exit:1",
+          "TheChokedArch:exit:0",
+          "TheChokedArch:exit:1",
+          "TheChokedArch:exit:2",
+          "TheChokedArch:exit:3",
+          "TheChokedArch:exit:4",
+          "TheCounterweight:exit:0",
+          "TheLimeVault:exit:1"
+        ],
+        "effectIds": [
+          "TheChokedArch:effect:0",
+          "TheChokedArch:effect:1"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheCorkscrew"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheCorkscrew:exit:0",
+              "TheCorkscrew:exit:1"
+            ],
+            "unresolvedId": "pending.043.TheCorkscrew"
+          },
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheGreatSink"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheGreatSink:exit:0",
+              "TheGreatSink:exit:1",
+              "TheGreatSink:exit:2",
+              "TheGreatSink:exit:3",
+              "TheGreatSink:exit:4",
+              "TheGreatSink:exit:5",
+              "TheGreatSink:exit:6"
+            ],
+            "unresolvedId": "pending.048.TheGreatSink"
+          },
+          {
+            "code": "UNSUPPORTED_LOW_SOURCE_BOUNDARY",
+            "contentIds": [
+              "TheChokedArch",
+              "TheCorkscrew"
+            ],
+            "reason": "Both source states stay below standing clearance. Preserve original directed conditions/corruption and unconditional reverse, with no source lock.",
+            "sourceExitIds": [
+              "TheChokedArch:exit:0",
+              "TheChokedArch:exit:2",
+              "TheCorkscrew:exit:1"
+            ],
+            "unresolvedId": "l3-measured.low-standing"
+          },
+          {
+            "code": "UNBUILT_EXTERNAL_APPROACH",
+            "contentIds": [
+              "TheChokedArch",
+              "TheGreatSink"
+            ],
+            "reason": "Own-side port only; GreatSink is unbuilt.",
+            "sourceExitIds": [
+              "TheChokedArch:exit:4",
+              "TheGreatSink:exit:0"
+            ],
+            "unresolvedId": "l3-measured.external-sink"
+          },
+          {
+            "code": "SOURCE_STATE_NOT_IMPLEMENTED",
+            "contentIds": [
+              "TheCounterweight",
+              "TheChokedArch"
+            ],
+            "reason": "Empty machine/state clearance does not execute archCleared, corruption, water/air, source gates, rest, loot or rewards.",
+            "sourceExitIds": [],
+            "unresolvedId": "l3-measured.source-state"
+          },
+          {
+            "code": "AUTHORING_FIXTURE_ONLY",
+            "contentIds": [
+              "TheChokedArch",
+              "TheCounterweight",
+              "TheLimeVault",
+              "TheDeadLetterDrain"
+            ],
+            "reason": "Separate arrangement has explicit evidence floor and three measured collar mates; no C6 bundle/campaign/native mapping or source-entry trigger.",
+            "sourceExitIds": [],
+            "unresolvedId": "l3-measured.campaign"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "old-drain.choked-approach",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/choked-arch-approach-v1/visual-manifest.json",
+          "sha256": "bf1a697590221d180e0b540055479889b8bebbfb39ae6e44eb8fda12b7f32349"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "view": {
+        "path": "forms/old-drain.counterweight-side.json",
+        "bytes": 67447,
+        "sha256": "08fc4ddacbecf9d2122cabdec778eba4f24ac9bd50ddaf8429ef8288e229f334"
+      },
+      "localArtifact": {
+        "archetypeId": "old-drain.counterweight-side",
+        "artifactId": "measured-catalogue-local:2cb6588896ea9658deb4369f388389a7e20148c97fd384b95249531b2544ae1a",
+        "bytes": 136766,
+        "sha256": "f31f8e30f3f8d60cd0e7bd73dd6ad6228861f19be391630f0fe873869238d62c",
+        "geometryRef": {
+          "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+          "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+        },
+        "sourceContextDigest": "0dd9754ec6e6fbba6f6b6b3aa6b314ff2448f0fb87b54b5fe8888cfa49ca891a",
+        "localFloors": [
+          {
+            "floorId": "floor.counterweight-side",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 6,
+        "fullLanePaths": 6,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 1,
+        "pathChecks": 54
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "old-drain.counterweight-side",
+          "contentId": "TheCounterweight",
+          "passageIds": [
+            "TheCounterweight"
+          ],
+          "physicalLocationId": "TheCounterweight",
+          "portBindings": [
+            {
+              "portId": "port.return",
+              "sourceExitId": "TheCounterweight:exit:0"
+            }
+          ],
+          "reason": "Measured ordinary empty region with protected low/terminal/machine/source boundaries explicitly unbound; authoring arrangement separate.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheCounterweight"
+          ],
+          "contentId": "TheCounterweight",
+          "declaredPhysicalLocationId": "TheCounterweight",
+          "physicalLocationId": "TheCounterweight"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+          "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+        },
+        "floors": [
+          {
+            "floorId": "floor.counterweight-side",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 4,
+        "blockers": 146
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 6,
+        "bodyChecked": 6,
+        "fullLaneRecords": 6,
+        "fullLaneChecked": 6,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.return",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.return",
+          "position": {
+            "h": 0,
+            "x": 1.75,
+            "y": 0
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheCounterweight:exit:0"
+          ],
+          "supportId": "support.collar.return"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.counterweight-side",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.counterweight-side.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.counterweight-side",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.counterweight-side.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.counterweight-side",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.counterweight-side.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.counterweight-side",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.counterweight-side.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheChokedArch:exit:1",
+          "TheCounterweight:exit:0"
+        ],
+        "effectIds": [
+          "TheCounterweight:effect:0",
+          "TheCounterweight:effect:1",
+          "TheCounterweight:effect:2"
+        ],
+        "unresolved": [
+          {
+            "code": "SOURCE_STATE_NOT_IMPLEMENTED",
+            "contentIds": [
+              "TheCounterweight",
+              "TheChokedArch"
+            ],
+            "reason": "Empty machine/state clearance does not execute archCleared, corruption, water/air, source gates, rest, loot or rewards.",
+            "sourceExitIds": [],
+            "unresolvedId": "l3-measured.source-state"
+          },
+          {
+            "code": "AUTHORING_FIXTURE_ONLY",
+            "contentIds": [
+              "TheChokedArch",
+              "TheCounterweight",
+              "TheLimeVault",
+              "TheDeadLetterDrain"
+            ],
+            "reason": "Separate arrangement has explicit evidence floor and three measured collar mates; no C6 bundle/campaign/native mapping or source-entry trigger.",
+            "sourceExitIds": [],
+            "unresolvedId": "l3-measured.campaign"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "old-drain.counterweight-side",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+          "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "view": {
+        "path": "forms/old-drain.dead-letter-terminal.json",
+        "bytes": 78828,
+        "sha256": "4264c2bcbcd09e4354e25d5f52754cdedf854fa9130883707f933a75bcbe1406"
+      },
+      "localArtifact": {
+        "archetypeId": "old-drain.dead-letter-terminal",
+        "artifactId": "measured-catalogue-local:2b7d25102f08c6ec95120dfc81275d5fb3692dc2c30c4b88105e6bea533e257f",
+        "bytes": 146379,
+        "sha256": "8cb0e227334f23ee43e274af903109a14f4ad519f73b41acd185b2157c2080c4",
+        "geometryRef": {
+          "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+          "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+        },
+        "sourceContextDigest": "ede99683ffc5a49286dcf1df1eb20af97325cacefdbaf9e9fd368a3efcdb049c",
+        "localFloors": [
+          {
+            "floorId": "floor.dead-letter-margin",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 12,
+        "fullLanePaths": 6,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 2,
+        "pathChecks": 84
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "old-drain.dead-letter-terminal",
+          "contentId": "TheDeadLetterDrain",
+          "passageIds": [
+            "TheDeadLetterDrain"
+          ],
+          "physicalLocationId": "TheDeadLetterDrain",
+          "portBindings": [
+            {
+              "portId": "port.cistern",
+              "sourceExitId": "TheDeadLetterDrain:exit:0"
+            },
+            {
+              "portId": "port.lime-far",
+              "sourceExitId": "TheDeadLetterDrain:exit:1"
+            }
+          ],
+          "reason": "Measured ordinary empty region with protected low/terminal/machine/source boundaries explicitly unbound; authoring arrangement separate.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheDeadLetterDrain"
+          ],
+          "contentId": "TheDeadLetterDrain",
+          "declaredPhysicalLocationId": "TheDeadLetterDrain",
+          "physicalLocationId": "TheDeadLetterDrain"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+          "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+        },
+        "floors": [
+          {
+            "floorId": "floor.dead-letter-margin",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 1,
+        "blockers": 147
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 12,
+        "bodyChecked": 12,
+        "fullLaneRecords": 12,
+        "fullLaneChecked": 6,
+        "fullLaneUnbound": [
+          {
+            "fromAnchorId": "approach.cistern",
+            "toAnchorId": "approach.lime-far",
+            "diagnosticCodes": [
+              "LOCAL_PROFILE_PATH_UNBOUND"
+            ]
+          },
+          {
+            "fromAnchorId": "approach.lime-far",
+            "toAnchorId": "approach.cistern",
+            "diagnosticCodes": [
+              "LOCAL_PROFILE_PATH_UNBOUND"
+            ]
+          },
+          {
+            "fromAnchorId": "approach.lime-far",
+            "toAnchorId": "standing.centre",
+            "diagnosticCodes": [
+              "LOCAL_PROFILE_PATH_UNBOUND"
+            ]
+          },
+          {
+            "fromAnchorId": "approach.lime-far",
+            "toAnchorId": "story.centre",
+            "diagnosticCodes": [
+              "LOCAL_PROFILE_PATH_UNBOUND"
+            ]
+          },
+          {
+            "fromAnchorId": "standing.centre",
+            "toAnchorId": "approach.lime-far",
+            "diagnosticCodes": [
+              "LOCAL_PROFILE_PATH_UNBOUND"
+            ]
+          },
+          {
+            "fromAnchorId": "story.centre",
+            "toAnchorId": "approach.lime-far",
+            "diagnosticCodes": [
+              "LOCAL_PROFILE_PATH_UNBOUND"
+            ]
+          }
+        ]
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.lime-far",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": -1,
+            "y": 0
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.lime-far",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": 0
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheDeadLetterDrain:exit:1"
+          ],
+          "supportId": "support.finite-margin"
+        },
+        {
+          "approachAnchorId": "approach.cistern",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.cistern",
+          "position": {
+            "h": 0,
+            "x": 0.85,
+            "y": -1.5
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheDeadLetterDrain:exit:0"
+          ],
+          "supportId": "support.finite-margin"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.dead-letter-margin",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.dead-letter-terminal.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.dead-letter-margin",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.dead-letter-terminal.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.dead-letter-margin",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.dead-letter-terminal.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.dead-letter-margin",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.old-drain.dead-letter-terminal.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheDeadLetterDrain:exit:0",
+          "TheDeadLetterDrain:exit:1",
+          "TheLimeVault:exit:0",
+          "TheCrawl:exit:0",
+          "TheCrawlCleared:exit:0",
+          "TheCisternOverflow:exit:1"
+        ],
+        "effectIds": [],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheCisternOverflow"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheCisternOverflow:exit:0",
+              "TheCisternOverflow:exit:1"
+            ],
+            "unresolvedId": "pending.042.TheCisternOverflow"
+          },
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheCrawl"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheCrawl:exit:0",
+              "TheCrawl:exit:1",
+              "TheCrawl:exit:3",
+              "TheCrawlCleared:exit:0",
+              "TheCrawlCleared:exit:1"
+            ],
+            "unresolvedId": "pending.045.TheCrawl"
+          },
+          {
+            "code": "UNBUILT_CISTERN_ENDPOINT",
+            "contentIds": [
+              "TheDeadLetterDrain",
+              "TheCisternOverflow"
+            ],
+            "reason": "Measured finite return-side margin is not the external rim, floor or crossing.",
+            "sourceExitIds": [
+              "TheDeadLetterDrain:exit:0",
+              "TheCisternOverflow:exit:1"
+            ],
+            "unresolvedId": "l3-measured.external-cistern"
+          },
+          {
+            "code": "UNPLACED_CRAWL_INLET",
+            "contentIds": [
+              "TheCrawl",
+              "TheDeadLetterDrain"
+            ],
+            "reason": "Original directed inlet retained; no unknown native inlet position or reverse exit supplied.",
+            "sourceExitIds": [
+              "TheCrawl:exit:0",
+              "TheCrawlCleared:exit:0"
+            ],
+            "unresolvedId": "l3-measured.crawl-inlet"
+          },
+          {
+            "code": "AUTHORING_FIXTURE_ONLY",
+            "contentIds": [
+              "TheChokedArch",
+              "TheCounterweight",
+              "TheLimeVault",
+              "TheDeadLetterDrain"
+            ],
+            "reason": "Separate arrangement has explicit evidence floor and three measured collar mates; no C6 bundle/campaign/native mapping or source-entry trigger.",
+            "sourceExitIds": [],
+            "unresolvedId": "l3-measured.campaign"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "old-drain.dead-letter-terminal",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/dead-letter-drain-v1/visual-manifest.json",
+          "sha256": "a01bc206e6e1b150375b51f6f9a9f22f89d130cb762c01703e1439f656ffdf0e"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "service-run.abandoned-barrel",
+      "view": {
+        "path": "forms/service-run.abandoned-barrel.json",
+        "bytes": 81477,
+        "sha256": "29cb8ff9ecfb4d8fe9408cdd0b7de38837b7829ddc47c884dda0f46e8cde9b17"
+      },
+      "localArtifact": {
+        "archetypeId": "service-run.abandoned-barrel",
+        "artifactId": "measured-catalogue-local:d1ecaa708ab2e38f3bcb524a5422779c090641f0b801fba607155ce37de9c220",
+        "bytes": 148379,
+        "sha256": "d6901b7ab834e0293a44afd61723699b093d1ce3f4834fd6034299f73679ef87",
+        "geometryRef": {
+          "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
+          "sha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946"
+        },
+        "sourceContextDigest": "9dc065363ca1bea18bd938960d4b975129c829f609132d4682e9f93703412511",
+        "localFloors": [
+          {
+            "floorId": "floor.lost-conduit-run",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 12,
+        "fullLanePaths": 12,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 2,
+        "pathChecks": 108
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "service-run.abandoned-barrel",
+          "contentId": "TheLostConduit",
+          "passageIds": [
+            "TheLostConduit"
+          ],
+          "physicalLocationId": "TheLostConduit",
+          "portBindings": [
+            {
+              "portId": "port.rat-return",
+              "sourceExitId": "TheLostConduit:exit:0"
+            },
+            {
+              "portId": "port.grit-onward",
+              "sourceExitId": "TheLostConduit:exit:1"
+            }
+          ],
+          "reason": "Measured empty service-run profile; outside source endpoints remain unbuilt and cast/items/effects deferred.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheLostConduit"
+          ],
+          "contentId": "TheLostConduit",
+          "declaredPhysicalLocationId": "TheLostConduit",
+          "physicalLocationId": "TheLostConduit"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
+          "sha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946"
+        },
+        "floors": [
+          {
+            "floorId": "floor.lost-conduit-run",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 3,
+        "blockers": 140
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 12,
+        "bodyChecked": 12,
+        "fullLaneRecords": 12,
+        "fullLaneChecked": 12,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.rat-return",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.rat-return",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -3
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheLostConduit:exit:0"
+          ],
+          "supportId": "support.floor.0"
+        },
+        {
+          "approachAnchorId": "approach.grit-onward",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.grit-onward",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": 3
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheLostConduit:exit:1"
+          ],
+          "supportId": "support.floor.2"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.lost-conduit-run",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.service-run.abandoned-barrel.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.lost-conduit-run",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.service-run.abandoned-barrel.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.lost-conduit-run",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.service-run.abandoned-barrel.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.lost-conduit-run",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.service-run.abandoned-barrel.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheLostConduit:exit:0",
+          "TheLostConduit:exit:1",
+          "GritChamber:exit:3",
+          "GritChamberCleared:exit:1"
+        ],
+        "effectIds": [
+          "TheLostConduit:effect:0"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "GritChamber"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "GritChamber:exit:1",
+              "GritChamber:exit:2",
+              "GritChamber:exit:3",
+              "GritChamber:exit:4",
+              "GritChamberCleared:exit:0",
+              "GritChamberCleared:exit:1",
+              "GritChamberCleared:exit:2"
+            ],
+            "unresolvedId": "pending.020.GritChamber"
+          },
+          {
+            "code": "UNBUILT_RUN_NEIGHBORS",
+            "contentIds": [
+              "TheLostConduit"
+            ],
+            "reason": "Finite authored core/own-side lanes only; neighboring source geometry/body ability and story binding remain unbuilt. No source lock or shortcut invented.",
+            "sourceExitIds": [
+              "TheLostConduit:exit:0",
+              "TheLostConduit:exit:1"
+            ],
+            "unresolvedId": "passage.TheLostConduit.external"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "service-run.abandoned-barrel",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/lost-conduit-service-run-v1/visual-manifest.json",
+          "sha256": "7e9952970a0514a71b8a0ba37b2a95b3425351bb8b48e12f86ac6597c1ba01c1"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "view": {
+        "path": "forms/service-run.daylight-grate-gallery.json",
+        "bytes": 99650,
+        "sha256": "b0282e6e8d6efebeecd6f70551d658c81613b320789e3dbc4dd2932605d62aac"
+      },
+      "localArtifact": {
+        "archetypeId": "service-run.daylight-grate-gallery",
+        "artifactId": "measured-catalogue-local:9f56f2c336893de0f661b66cac9335fbab93dea08364f3c83c384355585050a8",
+        "bytes": 156295,
+        "sha256": "51080b65ac50e0886803c6058dc5cfe4a50fb9f435614fc8da068327aa86babc",
+        "geometryRef": {
+          "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+          "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+        },
+        "sourceContextDigest": "b5f94825d307e9eae422bc2d360e6e27aa68e2eae97a6d7407d430c2f74fa50d",
+        "localFloors": [
+          {
+            "floorId": "floor.grate-gallery-run",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 20,
+        "fullLanePaths": 20,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 1.9,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 2,
+        "pathChecks": 196
+      },
+      "contentBindings": [
+        {
+          "archetypeId": null,
+          "contentId": "TheAreaGrate",
+          "passageIds": [
+            "TheAreaGrate"
+          ],
+          "physicalLocationId": "TheGalleryOfGrates",
+          "portBindings": [],
+          "reason": "Same Gallery low endpoint: supported near-end story approach only; overhead landmark/helper/reach/effects remain unbound, not a second room.",
+          "status": "co-located",
+          "storyAnchorId": "story.area-grate"
+        },
+        {
+          "archetypeId": "service-run.daylight-grate-gallery",
+          "contentId": "TheGalleryOfGrates",
+          "passageIds": [
+            "TheGalleryOfGrates"
+          ],
+          "physicalLocationId": "TheGalleryOfGrates",
+          "portBindings": [
+            {
+              "portId": "port.catch-return",
+              "sourceExitId": "TheGalleryOfGrates:exit:2"
+            },
+            {
+              "portId": "port.street-stair",
+              "sourceExitId": "TheGalleryOfGrates:exit:1"
+            }
+          ],
+          "reason": "Measured empty service-run profile; outside source endpoints remain unbuilt and cast/items/effects deferred.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheAreaGrate",
+            "TheGalleryOfGrates"
+          ],
+          "contentId": "TheAreaGrate",
+          "declaredPhysicalLocationId": "TheGalleryOfGrates",
+          "physicalLocationId": "TheGalleryOfGrates"
+        },
+        {
+          "chain": [
+            "TheGalleryOfGrates"
+          ],
+          "contentId": "TheGalleryOfGrates",
+          "declaredPhysicalLocationId": "TheGalleryOfGrates",
+          "physicalLocationId": "TheGalleryOfGrates"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+          "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+        },
+        "floors": [
+          {
+            "floorId": "floor.grate-gallery-run",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 5,
+        "blockers": 122
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 1.9,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 20,
+        "bodyChecked": 20,
+        "fullLaneRecords": 20,
+        "fullLaneChecked": 20,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.catch-return",
+          "clearHeightM": 1.9,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.catch-return",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -6
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheGalleryOfGrates:exit:2"
+          ],
+          "supportId": "support.floor.0"
+        },
+        {
+          "approachAnchorId": "approach.street-stair",
+          "clearHeightM": 1.9,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.street-stair",
+          "position": {
+            "h": 0,
+            "x": 1.4,
+            "y": 0
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheGalleryOfGrates:exit:1"
+          ],
+          "supportId": "support.floor.middle-pair"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.grate-gallery-run",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.service-run.daylight-grate-gallery.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.grate-gallery-run",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.service-run.daylight-grate-gallery.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.grate-gallery-run",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.service-run.daylight-grate-gallery.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.grate-gallery-run",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.service-run.daylight-grate-gallery.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheCatchbasin:exit:5",
+          "TheAreaGrate:exit:0",
+          "TheAreaGrate:exit:1",
+          "TheGalleryOfGrates:exit:0",
+          "TheGalleryOfGrates:exit:1",
+          "TheGalleryOfGrates:exit:2",
+          "TheStreetStair:exit:0",
+          "TheStreetStair:exit:1",
+          "TheStreetStair:exit:2"
+        ],
+        "effectIds": [
+          "TheAreaGrate:effect:0",
+          "TheStreetStair:effect:1",
+          "TheStreetStair:effect:2"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheCatchbasin"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheCatchbasin:exit:0",
+              "TheCatchbasin:exit:1",
+              "TheCatchbasin:exit:2",
+              "TheCatchbasin:exit:3",
+              "TheCatchbasin:exit:4",
+              "TheCatchbasin:exit:5",
+              "TheCatchbasin:exit:6"
+            ],
+            "unresolvedId": "pending.002.TheCatchbasin"
+          },
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheStreetStair"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheStreetStair:exit:0",
+              "TheStreetStair:exit:1",
+              "TheStreetStair:exit:2",
+              "TheStreetStair:exit:3"
+            ],
+            "unresolvedId": "pending.016.TheStreetStair"
+          },
+          {
+            "code": "PHYSICAL_ALIAS_UNBOUND",
+            "contentIds": [
+              "TheAreaGrate"
+            ],
+            "reason": "Retain direct alias and transitive root; no flattening of passage/action/trigger identities.",
+            "sourceExitIds": [
+              "TheAreaGrate:exit:1"
+            ],
+            "unresolvedId": "pending.170.TheAreaGrate"
+          },
+          {
+            "code": "UNBUILT_RUN_NEIGHBORS",
+            "contentIds": [
+              "TheGalleryOfGrates"
+            ],
+            "reason": "Finite authored core/own-side lanes only; neighboring source geometry/body ability and story binding remain unbuilt. No source lock or shortcut invented.",
+            "sourceExitIds": [
+              "TheGalleryOfGrates:exit:2",
+              "TheGalleryOfGrates:exit:1"
+            ],
+            "unresolvedId": "passage.TheGalleryOfGrates.external"
+          },
+          {
+            "code": "COLOCATED_OVERHEAD_ACTIONS_UNBOUND",
+            "contentIds": [
+              "TheGalleryOfGrates",
+              "TheAreaGrate"
+            ],
+            "reason": "Near-end supported story approach belongs to this same gallery. Overhead helper/retreat/ending effects remain original source data, not a physical upward port or executed action.",
+            "sourceExitIds": [
+              "TheGalleryOfGrates:exit:0",
+              "TheAreaGrate:exit:0",
+              "TheAreaGrate:exit:1"
+            ],
+            "unresolvedId": "passage.gallery.overhead-scene"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "service-run.daylight-grate-gallery",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/gallery-grates-service-run-v1/visual-manifest.json",
+          "sha256": "02a3e3814df70772500c5bb06f5adec782ea30a04873c1e0d4ea72b8976abe43"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "frontage.closed-quiet-awning",
+      "view": {
+        "path": "forms/frontage.closed-quiet-awning.json",
+        "bytes": 94503,
+        "sha256": "44d22af1b99695d9d20ba62eab11ab9e9fff1ef699f5dd679756fa14cb89e826"
+      },
+      "localArtifact": {
+        "archetypeId": "frontage.closed-quiet-awning",
+        "artifactId": "measured-catalogue-local:f49af95c842fcc854e14f8975425396911b4a3f3a61d25f074b26bd9bd63b0b5",
+        "bytes": 212978,
+        "sha256": "303304fd9f4f825eb6a5ca579c4a791c3efaf1933c1693172feb40f8e48dc6a3",
+        "geometryRef": {
+          "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+          "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+        },
+        "sourceContextDigest": "9ae2edb77e4f6c81aa5c9255a01c4563b22fd433b1c82c7c4e5b419b8827709e",
+        "localFloors": [
+          {
+            "floorId": "floor.quiet-booth-step",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 6,
+        "fullLanePaths": 6,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 1,
+        "pathChecks": 54
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "frontage.closed-quiet-awning",
+          "contentId": "TheQuietBooth",
+          "passageIds": [
+            "TheQuietBooth"
+          ],
+          "physicalLocationId": "TheQuietBooth",
+          "portBindings": [
+            {
+              "portId": "port.midway",
+              "sourceExitId": "TheQuietBooth:exit:0"
+            }
+          ],
+          "reason": "Finite empty awning-shadow step at a closed frontage; original automatic rest retained as unexecuted source data, exterior unbuilt.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheQuietBooth"
+          ],
+          "contentId": "TheQuietBooth",
+          "declaredPhysicalLocationId": "TheQuietBooth",
+          "physicalLocationId": "TheQuietBooth"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+          "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+        },
+        "floors": [
+          {
+            "floorId": "floor.quiet-booth-step",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 3,
+        "blockers": 247
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 6,
+        "bodyChecked": 6,
+        "fullLaneRecords": 6,
+        "fullLaneChecked": 6,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.midway",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.midway",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -1.4
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheQuietBooth:exit:0"
+          ],
+          "supportId": "support.step.centre"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.quiet-booth-step",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.frontage.closed-quiet-awning.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.quiet-booth-step",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.frontage.closed-quiet-awning.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.quiet-booth-step",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.frontage.closed-quiet-awning.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.quiet-booth-step",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.frontage.closed-quiet-awning.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheMidway:exit:5",
+          "TheTill:exit:0",
+          "TheQuietBooth:exit:0"
+        ],
+        "effectIds": [
+          "TheQuietBooth:effect:0",
+          "TheQuietBooth:effect:1"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheMidway"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheMidway:exit:0",
+              "TheMidway:exit:1",
+              "TheMidway:exit:2",
+              "TheMidway:exit:3",
+              "TheMidway:exit:4",
+              "TheMidway:exit:5",
+              "TheMidway:exit:6"
+            ],
+            "unresolvedId": "pending.097.TheMidway"
+          },
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheTill"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheTill:exit:0",
+              "TheTill:exit:1"
+            ],
+            "unresolvedId": "pending.102.TheTill"
+          },
+          {
+            "code": "UNBUILT_MIDWAY_AND_STEP_DATUM",
+            "contentIds": [
+              "TheQuietBooth"
+            ],
+            "reason": "Supported local step only. Exterior ground/height, step-down, source trigger/rest implementation and Midway counterpart remain unbound. Closed back face is not a source lock.",
+            "sourceExitIds": [
+              "TheQuietBooth:exit:0"
+            ],
+            "unresolvedId": "frontage.quiet.external"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "frontage.closed-quiet-awning",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json",
+          "sha256": "a53e827de0cdc6698c4d798e95f45dceea240ee6fae81c2cb980ad08f4f2ae8a"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "frontage.open-lost-found-counter",
+      "view": {
+        "path": "forms/frontage.open-lost-found-counter.json",
+        "bytes": 149167,
+        "sha256": "4b108e661ee253accd3d571c1e379b33be5806d4172759c47ade8c12e085c302"
+      },
+      "localArtifact": {
+        "archetypeId": "frontage.open-lost-found-counter",
+        "artifactId": "measured-catalogue-local:97c11373a45c5202e248222d10c9f3a739adcfbe2cfcffa8e5794a438042babc",
+        "bytes": 320623,
+        "sha256": "bff56bd4ccfe10651bae04ed17826631ae3b39c4e1b9c9464d32ab7f01be0f1a",
+        "geometryRef": {
+          "path": "assets/room-archetypes/lost-found-frontage-v1/geometry.json",
+          "sha256": "ccf736b6dc3394a96156d3895c283109d2127a56872750d05075b8abe1191362"
+        },
+        "sourceContextDigest": "0d856243a98651f719239c646604008e2f9865f2757b8f0ae37183b8847fbae7",
+        "localFloors": [
+          {
+            "floorId": "floor.lost-found-customer-pad",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 20,
+        "fullLanePaths": 20,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 1,
+        "pathChecks": 180
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "frontage.open-lost-found-counter",
+          "contentId": "TheLostAndFound",
+          "passageIds": [
+            "TheLostAndFound"
+          ],
+          "physicalLocationId": "TheLostAndFound",
+          "portBindings": [
+            {
+              "portId": "port.public-front",
+              "sourceExitId": "TheLostAndFound:exit:0"
+            },
+            {
+              "portId": "port.public-front",
+              "sourceExitId": "TheLostAndFound:exit:1"
+            }
+          ],
+          "reason": "Finite customer pad and solid counter beneath an open partial-enclosure service hood; source stock/keeper/actions and exterior remain unbound.",
+          "status": "archetype",
+          "storyAnchorId": "story.counter"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheLostAndFound"
+          ],
+          "contentId": "TheLostAndFound",
+          "declaredPhysicalLocationId": "TheLostAndFound",
+          "physicalLocationId": "TheLostAndFound"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/lost-found-frontage-v1/geometry.json",
+          "sha256": "ccf736b6dc3394a96156d3895c283109d2127a56872750d05075b8abe1191362"
+        },
+        "floors": [
+          {
+            "floorId": "floor.lost-found-customer-pad",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 1,
+        "blockers": 367
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 20,
+        "bodyChecked": 20,
+        "fullLaneRecords": 20,
+        "fullLaneChecked": 20,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.public-front",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.public-front",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -1.4
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheLostAndFound:exit:0",
+            "TheLostAndFound:exit:1"
+          ],
+          "supportId": "support.customer-pad"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.lost-found-customer-pad",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.frontage.open-lost-found-counter.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.lost-found-customer-pad",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.frontage.open-lost-found-counter.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.lost-found-customer-pad",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.frontage.open-lost-found-counter.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.lost-found-customer-pad",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.frontage.open-lost-found-counter.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheWheel:exit:0",
+          "TheLostAndFound:exit:0",
+          "TheLostAndFound:exit:1",
+          "TheTill:exit:1"
+        ],
+        "effectIds": [
+          "TheLostAndFound:effect:0"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheTill"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheTill:exit:0",
+              "TheTill:exit:1"
+            ],
+            "unresolvedId": "pending.102.TheTill"
+          },
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheWheel"
+            ],
+            "reason": "Wheel-of-fortune gambling station at the Games row end, with onward LostAndFound and return Games links. The upright wheel object is not a vertical navigation link. Distinct original wagering actions/links are retained; no item or behavior is supplied.",
+            "sourceExitIds": [
+              "TheWheel:exit:0",
+              "TheWheel:exit:1"
+            ],
+            "unresolvedId": "pending.103.TheWheel"
+          },
+          {
+            "code": "UNBUILT_PUBLIC_AISLE_AND_STAFF_SUPPORT",
+            "contentIds": [
+              "TheLostAndFound"
+            ],
+            "reason": "Both original destinations share a public-front association only; no outside/staff floor, counterpart, source trigger, cast/stock, keeper action or loot execution is supplied.",
+            "sourceExitIds": [
+              "TheLostAndFound:exit:0",
+              "TheLostAndFound:exit:1"
+            ],
+            "unresolvedId": "frontage.laf.external-and-content"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "frontage.open-lost-found-counter",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/lost-found-frontage-v1/visual-manifest.json",
+          "sha256": "78c35df4fa8163568d93c0fc2bbd4cbc8e6f69fb6d2d49d68096b7b960a62fd0"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "organic.grown-bone-surgery-cell",
+      "view": {
+        "path": "forms/organic.grown-bone-surgery-cell.json",
+        "bytes": 134962,
+        "sha256": "f8b2d490ad714e4599773628988cfc2d36bf58118cd776c71cf78648ce054115"
+      },
+      "localArtifact": {
+        "archetypeId": "organic.grown-bone-surgery-cell",
+        "artifactId": "measured-catalogue-local:fed48ca515d09f43ae09bf655e0489152efa55f64bd7278256917d820d0a8c0c",
+        "bytes": 307358,
+        "sha256": "2a0457c9c8a3fc5b9f6c0c68d7e579f06acab3d63c30086631ab0018a49321aa",
+        "geometryRef": {
+          "path": "assets/room-archetypes/surgery-bone-cell-v1/geometry.json",
+          "sha256": "7b24921b11e7a6b544269ce8dba1310a925f8f9c46c85b6db41fdbf8c653f9cb"
+        },
+        "sourceContextDigest": "a340c87f16c4051982a93e61eb70beb5d64f15af0310966ea6334b8e68f03860",
+        "localFloors": [
+          {
+            "floorId": "floor.surgery.local",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 12,
+        "fullLanePaths": 12,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 1,
+        "pathChecks": 124
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "organic.grown-bone-surgery-cell",
+          "contentId": "TheSurgery",
+          "passageIds": [
+            "TheSurgery"
+          ],
+          "physicalLocationId": "TheSurgery",
+          "portBindings": [
+            {
+              "portId": "port.meat-row-return",
+              "sourceExitId": "TheSurgery:exit:0"
+            }
+          ],
+          "reason": "Empty pale grown-bone standing cell off MeatRow, preserving decline/soothe8 and deferred graft/actor/fixture source mechanics; exterior unbound.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheSurgery"
+          ],
+          "contentId": "TheSurgery",
+          "declaredPhysicalLocationId": "TheSurgery",
+          "physicalLocationId": "TheSurgery"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/surgery-bone-cell-v1/geometry.json",
+          "sha256": "7b24921b11e7a6b544269ce8dba1310a925f8f9c46c85b6db41fdbf8c653f9cb"
+        },
+        "floors": [
+          {
+            "floorId": "floor.surgery.local",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 3,
+        "blockers": 348
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 12,
+        "bodyChecked": 12,
+        "fullLaneRecords": 12,
+        "fullLaneChecked": 12,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.return",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.meat-row-return",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -0.24
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheSurgery:exit:0"
+          ],
+          "supportId": "support.centre"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.surgery.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.organic.grown-bone-surgery-cell.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.surgery.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.organic.grown-bone-surgery-cell.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.surgery.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.organic.grown-bone-surgery-cell.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.surgery.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.organic.grown-bone-surgery-cell.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheMeatRow:exit:2",
+          "TheSurgery:exit:0"
+        ],
+        "effectIds": [
+          "TheSurgery:effect:0",
+          "TheSurgery:effect:1",
+          "TheSurgery:effect:2",
+          "TheSurgery:effect:3",
+          "TheSurgery:effect:4"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheMeatRow"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheMeatRow:exit:0",
+              "TheMeatRow:exit:1",
+              "TheMeatRow:exit:2",
+              "TheMeatRow:exit:3"
+            ],
+            "unresolvedId": "pending.114.TheMeatRow"
+          },
+          {
+            "code": "UNBUILT_MEAT_ROW_AND_TREATMENT",
+            "contentIds": [
+              "TheSurgery"
+            ],
+            "reason": "Geometric arch only; MeatRow counterpart, declined-appointment effects, graft treatment, cast and fixtures remain unbound.",
+            "sourceExitIds": [
+              "TheSurgery:exit:0"
+            ],
+            "unresolvedId": "organic.surgery.external-and-treatment"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "organic.grown-bone-surgery-cell",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/surgery-bone-cell-v1/visual-manifest.json",
+          "sha256": "35b627eb2194e448c8c9cf5dc27cf9de476b21e875d1314b89c8bf6c7ba21aed"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "organic.inert-unfinished-cell",
+      "view": {
+        "path": "forms/organic.inert-unfinished-cell.json",
+        "bytes": 157376,
+        "sha256": "b72481ae16d27d93f8c79c93b96780fd796aeecfc5a3849fc1f6083235d93b0f"
+      },
+      "localArtifact": {
+        "archetypeId": "organic.inert-unfinished-cell",
+        "artifactId": "measured-catalogue-local:e4de563f451ce80a406cdcf6c666e839f9ce36408b5b1606cb70785ae80068d6",
+        "bytes": 335441,
+        "sha256": "2b0f76487db8811932af057ea64bd83dc5fe67e8703f4ff5973ed5d7dcb973b0",
+        "geometryRef": {
+          "path": "assets/room-archetypes/stillborn-cold-cell-v1/geometry.json",
+          "sha256": "a3bcf645e9ea78027c9d74703c853bbd84205f3a978a358876dabaaae96eae70"
+        },
+        "sourceContextDigest": "fb744e80b8917acae3836bde8148e5c61f279a50e726430b7727281a9b5a33c4",
+        "localFloors": [
+          {
+            "floorId": "floor.stillborn.local",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 20,
+        "fullLanePaths": 20,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 2,
+        "pathChecks": 212
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "organic.inert-unfinished-cell",
+          "contentId": "TheStillborn",
+          "passageIds": [
+            "TheStillborn"
+          ],
+          "physicalLocationId": "TheStillborn",
+          "portBindings": [
+            {
+              "portId": "port.cold-arch",
+              "sourceExitId": "TheStillborn:exit:0"
+            },
+            {
+              "portId": "port.cloaca-return",
+              "sourceExitId": "TheStillborn:exit:1"
+            }
+          ],
+          "reason": "Cold grey inert unfinished cell with two distinct source-associated arches and one blind nonroute valve; automatic entry rest and all exterior travel remain unimplemented.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheStillborn"
+          ],
+          "contentId": "TheStillborn",
+          "declaredPhysicalLocationId": "TheStillborn",
+          "physicalLocationId": "TheStillborn"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/stillborn-cold-cell-v1/geometry.json",
+          "sha256": "a3bcf645e9ea78027c9d74703c853bbd84205f3a978a358876dabaaae96eae70"
+        },
+        "floors": [
+          {
+            "floorId": "floor.stillborn.local",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 3,
+        "blockers": 350
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 20,
+        "bodyChecked": 20,
+        "fullLaneRecords": 20,
+        "fullLaneChecked": 20,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.cold-arch",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.cold-arch",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": 3.84
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheStillborn:exit:0"
+          ],
+          "supportId": "support.centre"
+        },
+        {
+          "approachAnchorId": "approach.cloaca",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.cloaca-return",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -0.24
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheStillborn:exit:1"
+          ],
+          "supportId": "support.centre"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.stillborn.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.organic.inert-unfinished-cell.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.stillborn.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.organic.inert-unfinished-cell.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.stillborn.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.organic.inert-unfinished-cell.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.stillborn.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.organic.inert-unfinished-cell.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheCloaca:exit:2",
+          "TheStillborn:exit:0",
+          "TheStillborn:exit:1"
+        ],
+        "effectIds": [
+          "TheStillborn:effect:0",
+          "TheStillborn:effect:1"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheCloaca"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheCloaca:exit:0",
+              "TheCloaca:exit:1",
+              "TheCloaca:exit:2"
+            ],
+            "unresolvedId": "pending.108.TheCloaca"
+          },
+          {
+            "code": "UNBUILT_CLOACA_BONE_LOOM_AND_ENTRY_REST",
+            "contentIds": [
+              "TheStillborn"
+            ],
+            "reason": "Local arches and inward pads only; no neighbour geometry/support, reciprocal route, common floor or automatic-rest execution is supplied. Blind valve remains nonroute.",
+            "sourceExitIds": [
+              "TheStillborn:exit:0",
+              "TheStillborn:exit:1"
+            ],
+            "unresolvedId": "organic.stillborn.exterior-and-rest"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "organic.inert-unfinished-cell",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/stillborn-cold-cell-v1/visual-manifest.json",
+          "sha256": "57904773d20c735bfeef12a17240d31cf6253b00536bab8f5b9d8a2cc6340389"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "industrial.dry-cooling-store",
+      "view": {
+        "path": "forms/industrial.dry-cooling-store.json",
+        "bytes": 248319,
+        "sha256": "053f77e252d27c5a6e48e2308400221a5b32bee4c96db195d0e92eb0c4ab7023"
+      },
+      "localArtifact": {
+        "archetypeId": "industrial.dry-cooling-store",
+        "artifactId": "measured-catalogue-local:25e05fd42e7121ead44dcc7e589ed4339dcc9d31e16d6f5638870cf5a0c8b980",
+        "bytes": 602160,
+        "sha256": "3372ecf64ae777f04ea5684ff4c17cab4e559446cd1aefefe3a6c772c8941425",
+        "geometryRef": {
+          "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+          "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+        },
+        "sourceContextDigest": "b99fb535f410089976084e8fa3a3a51b65fbaffdc00d2fdb28afcfca12426b7d",
+        "localFloors": [
+          {
+            "floorId": "floor.cooling.local",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 20,
+        "fullLanePaths": 20,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 2,
+        "pathChecks": 212
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "industrial.dry-cooling-store",
+          "contentId": "TheCooling",
+          "passageIds": [
+            "TheCooling"
+          ],
+          "physicalLocationId": "TheCooling",
+          "portBindings": [
+            {
+              "portId": "port.tallow-store",
+              "sourceExitId": "TheCooling:exit:0"
+            },
+            {
+              "portId": "port.floor-return",
+              "sourceExitId": "TheCooling:exit:1"
+            }
+          ],
+          "reason": "Dry industrial iron-bent cooling architecture with finite stone floor and distinct TallowStore/KillingFloor door associations; stock/racks, automatic entry rest and all exterior support remain deferred.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheCooling"
+          ],
+          "contentId": "TheCooling",
+          "declaredPhysicalLocationId": "TheCooling",
+          "physicalLocationId": "TheCooling"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+          "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+        },
+        "floors": [
+          {
+            "floorId": "floor.cooling.local",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 3,
+        "blockers": 702
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 20,
+        "bodyChecked": 20,
+        "fullLaneRecords": 20,
+        "fullLaneChecked": 20,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.tallow-store",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.tallow-store",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": 6.24
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheCooling:exit:0"
+          ],
+          "supportId": "support.centre"
+        },
+        {
+          "approachAnchorId": "approach.floor-return",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.floor-return",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -0.24
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheCooling:exit:1"
+          ],
+          "supportId": "support.centre"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.cooling.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.industrial.dry-cooling-store.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.cooling.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.industrial.dry-cooling-store.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.cooling.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.industrial.dry-cooling-store.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.cooling.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.industrial.dry-cooling-store.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheKillingFloor:exit:3",
+          "TheCooling:exit:0",
+          "TheCooling:exit:1",
+          "TheTallowStore:exit:1"
+        ],
+        "effectIds": [
+          "TheCooling:effect:0",
+          "TheCooling:effect:1"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheKillingFloor"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheKillingFloor:exit:0",
+              "TheKillingFloor:exit:1",
+              "TheKillingFloor:exit:2",
+              "TheKillingFloor:exit:3",
+              "TheKillingFloor:exit:4",
+              "TheKillingFloor:exit:5"
+            ],
+            "unresolvedId": "pending.135.TheKillingFloor"
+          },
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheTallowStore"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheTallowStore:exit:0",
+              "TheTallowStore:exit:1"
+            ],
+            "unresolvedId": "pending.144.TheTallowStore"
+          },
+          {
+            "code": "UNBUILT_TALLOW_STORE_KILLING_FLOOR_AND_REST",
+            "contentIds": [
+              "TheCooling"
+            ],
+            "reason": "Only local doorways/inward pads; no outside counterparts/floor, automatic rest, source entry, rack/stock or process capability.",
+            "sourceExitIds": [
+              "TheCooling:exit:0",
+              "TheCooling:exit:1"
+            ],
+            "unresolvedId": "industrial.cooling.exterior-and-rest"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "industrial.dry-cooling-store",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/cooling-iron-store-v1/visual-manifest.json",
+          "sha256": "6958e075c6be01a220243832ad74eb375934f4d9a994f177efd3d91966a393f8"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    },
+    {
+      "archetypeId": "industrial.grey-cold-store",
+      "view": {
+        "path": "forms/industrial.grey-cold-store.json",
+        "bytes": 287979,
+        "sha256": "9e72a40ccdc4705ebc2c750e8f8b9f8972dc663ff04c946dec73fb693cc40897"
+      },
+      "localArtifact": {
+        "archetypeId": "industrial.grey-cold-store",
+        "artifactId": "measured-catalogue-local:0a38cf6349434d665738728d217b804372c0e4e110e8eee50ef2056ad857aae9",
+        "bytes": 705377,
+        "sha256": "c3b6f358d9c99904ba5e132eacfdb984567339d20fd426351c15396308684da4",
+        "geometryRef": {
+          "path": "assets/room-archetypes/cold-grey-store-v1/geometry.json",
+          "sha256": "7775fa4357011e9a6ebbc6c171659b06d0ee0bdebd73b99b91b0cbfa4f7975ed"
+        },
+        "sourceContextDigest": "5418f8b80f3d507264bf19e3bb9b4a619c4675527569089ad493bd9c1c3dbf15",
+        "localFloors": [
+          {
+            "floorId": "floor.cold-store.local",
+            "surfaceH": 0
+          }
+        ],
+        "ordinaryPaths": 20,
+        "fullLanePaths": 20,
+        "declaredLane": {
+          "widthM": 1,
+          "heightM": 2.4,
+          "footprint": "conservative-square"
+        },
+        "ownSidePorts": 1,
+        "pathChecks": 196
+      },
+      "contentBindings": [
+        {
+          "archetypeId": "industrial.grey-cold-store",
+          "contentId": "TheColdStore",
+          "passageIds": [
+            "TheColdStore"
+          ],
+          "physicalLocationId": "TheColdStore",
+          "portBindings": [
+            {
+              "portId": "port.catwalk-return",
+              "sourceExitId": "TheColdStore:exit:0"
+            }
+          ],
+          "reason": "Dry grey industrial store with one original return, unique untied frames and solid rear; stock/loot/effects/outside arrivals remain unbuilt.",
+          "status": "archetype",
+          "storyAnchorId": "story.centre"
+        }
+      ],
+      "aliases": [
+        {
+          "chain": [
+            "TheColdStore"
+          ],
+          "contentId": "TheColdStore",
+          "declaredPhysicalLocationId": "TheColdStore",
+          "physicalLocationId": "TheColdStore"
+        }
+      ],
+      "geometry": {
+        "ref": {
+          "path": "assets/room-archetypes/cold-grey-store-v1/geometry.json",
+          "sha256": "7775fa4357011e9a6ebbc6c171659b06d0ee0bdebd73b99b91b0cbfa4f7975ed"
+        },
+        "floors": [
+          {
+            "floorId": "floor.cold-store.local",
+            "surfaceH": 0
+          }
+        ],
+        "supportPanels": 3,
+        "blockers": 791
+      },
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        },
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4
+      },
+      "laneProfile": {
+        "footprint": "conservative-square",
+        "heightM": 2.4,
+        "widthM": 1
+      },
+      "paths": {
+        "bodyRecords": 20,
+        "bodyChecked": 20,
+        "fullLaneRecords": 20,
+        "fullLaneChecked": 20,
+        "fullLaneUnbound": []
+      },
+      "ports": [
+        {
+          "approachAnchorId": "approach.catwalk-return",
+          "clearHeightM": 2.4,
+          "clearWidthM": 1,
+          "isolatedPlaneBodyReady": false,
+          "kind": "walk",
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "ownSideLaneReady": true,
+          "portId": "port.catwalk-return",
+          "position": {
+            "h": 0,
+            "x": 0,
+            "y": -0.24
+          },
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheColdStore:exit:0"
+          ],
+          "supportId": "support.centre"
+        }
+      ],
+      "comparisonFrames": [
+        {
+          "quarterTurn": 0,
+          "translation": {
+            "h": 2,
+            "x": 24,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.cold-store.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.industrial.grey-cold-store.q0.f0",
+              "querySurfaceH": 2
+            }
+          ]
+        },
+        {
+          "quarterTurn": 1,
+          "translation": {
+            "h": 3,
+            "x": 40,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.cold-store.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.industrial.grey-cold-store.q1.f0",
+              "querySurfaceH": 3
+            }
+          ]
+        },
+        {
+          "quarterTurn": 2,
+          "translation": {
+            "h": 4,
+            "x": 56,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.cold-store.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.industrial.grey-cold-store.q2.f0",
+              "querySurfaceH": 4
+            }
+          ]
+        },
+        {
+          "quarterTurn": 3,
+          "translation": {
+            "h": 5,
+            "x": 72,
+            "y": 24
+          },
+          "frame": "independent-query-evidence-x-y-horizontal-h-up-metres",
+          "floorMapping": [
+            {
+              "localFloorId": "floor.cold-store.local",
+              "localSurfaceH": 0,
+              "queryFloorId": "catalogue.industrial.grey-cold-store.q3.f0",
+              "querySurfaceH": 5
+            }
+          ]
+        }
+      ],
+      "source": {
+        "exitIds": [
+          "TheConveyorFork:exit:0",
+          "TheConveyorFork:exit:2",
+          "TheConveyorFork:exit:3",
+          "TheConveyorFork:exit:4",
+          "TheColdStore:exit:0"
+        ],
+        "effectIds": [
+          "TheConveyorFork:effect:1",
+          "TheConveyorFork:effect:3",
+          "TheColdStore:effect:0",
+          "TheColdStore:effect:1"
+        ],
+        "unresolved": [
+          {
+            "code": "FORM_NOT_MEASURED",
+            "contentIds": [
+              "TheConveyorFork"
+            ],
+            "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+            "sourceExitIds": [
+              "TheConveyorFork:exit:0",
+              "TheConveyorFork:exit:2",
+              "TheConveyorFork:exit:3",
+              "TheConveyorFork:exit:4",
+              "TheConveyorFork:exit:5"
+            ],
+            "unresolvedId": "pending.129.TheConveyorFork"
+          },
+          {
+            "code": "UNBUILT_CATWALK_FORK_AND_AUTO_LOOT",
+            "contentIds": [
+              "TheColdStore"
+            ],
+            "reason": "Local one-return geometry only. Original Fork incoming contexts, exterior support/elevation, source entry/automatic coin effects and all future roof-high stock shapes remain unbound.",
+            "sourceExitIds": [
+              "TheColdStore:exit:0"
+            ],
+            "unresolvedId": "industrial.cold-store.external-and-auto-loot"
+          }
+        ]
+      },
+      "visualReference": {
+        "archetypeId": "industrial.grey-cold-store",
+        "manifestRef": {
+          "commit": "e8274b265adff7d8bf51fe72ac6738220ca10283",
+          "path": "assets/room-archetypes/cold-grey-store-v1/visual-manifest.json",
+          "sha256": "f957f565484c86e7124843a932a88ae470afbceabc2d5876fd44b8e309093089"
+        },
+        "scope": "reference-only",
+        "visualFilesAdopted": false
+      },
+      "guarantees": {
+        "campaignPlacementProved": false,
+        "nativeProviderProved": false,
+        "ordinaryAndDeclaredLaneSeparate": true,
+        "renderedGeometryProved": false,
+        "sourceEffectsExecuted": false,
+        "sourcePermissionEvaluated": false,
+        "strictFiniteSupport": true
+      }
+    }
+  ],
+  "campaign": {
+    "instanceCount": 0,
+    "reason": "Independent measured shells and query comparisons supply no connected campaign, common world floor, neighbour or source-entry trigger.",
+    "sourceRouteBindingCount": 0
+  },
+  "guarantees": {
+    "campaignPlacementProved": false,
+    "completeCatalogueValidated": true,
+    "independentShellsOnly": true,
+    "localCatalogueEvidenceComplete": true,
+    "nativeProviderProved": false,
+    "renderedGeometryProved": false,
+    "sourceEffectsExecuted": false,
+    "sourceLedgerPreserved": true,
+    "sourcePermissionEvaluated": false
+  },
+  "limits": [
+    "Each producer artifact and each model view is separately bounded below 8 MB; no concatenated collection is created.",
+    "This compact example receipt omits complete raw conditions/effects; every full projected view retains those exact data through its source ledger/context.",
+    "Full models can be exported individually with --out tmp/<directory>. No HTML, SVG, browser or runtime adoption is produced."
+  ]
+}
