@@ -1,0 +1,134 @@
+{
+  "archetypeId": "organic.inert-unfinished-cell",
+  "revision": 1,
+  "levelIds": [
+    "L7"
+  ],
+  "referenceContentIds": [
+    "TheStillborn"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/stillborn-cold-cell-v1/geometry.json",
+    "sha256": "a3bcf645e9ea78027c9d74703c853bbd84205f3a978a358876dabaaae96eae70"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.cold-arch",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": 3.84,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": 1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.cold-arch"
+    },
+    {
+      "portId": "port.cloaca-return",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -0.24,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.cloaca"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.cold-arch",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 3.29,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.cloaca",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.31,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.left",
+      "role": "standing",
+      "position": {
+        "x": -0.6,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "supportId": "support.left"
+    },
+    {
+      "anchorId": "standing.right",
+      "role": "standing",
+      "position": {
+        "x": 0.6,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "supportId": "support.right"
+    },
+    {
+      "anchorId": "landmark.blind-valve",
+      "role": "landmark",
+      "position": {
+        "x": -1.54,
+        "y": 1.8,
+        "h": 1.4
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [],
+  "limits": [
+    "New metre dimensions and opposite front/back source associations are authored interpretation, not recovered picture measurements.",
+    "Independent locations; no common world floor, adjacency, Surgery shortcut or reciprocal BoneLoom return is supplied.",
+    "The original automatic conditional REST_TIME followed by hp=maxhp remains exact unexecuted source data; it is not an optionalized action.",
+    "The dead tissue is static, cold, grey and inert. Blind valve is an architectural nonroute; there is no moving tissue, cast, stock, item or biology.",
+    "All exterior counterparts/support and assembly/native floors are unbuilt. Local h0 does not establish a realm elevation.",
+    "Component reuse and local authoring/query evidence do not prove whole-form reuse, performance, campaign/source entry, SDK/provider or renderer conformance.",
+    "Only the two source-associated arches have geometric ports; the blind closed valve has no standing support behind it.",
+    "Opposite front/back orientation is a new local layout choice, not an adopted external route plan.",
+    "All room surfaces are static in this empty kit. Original automatic rest is retained as data but no rest/entry action is executed."
+  ]
+}

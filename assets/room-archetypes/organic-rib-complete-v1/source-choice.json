@@ -1,0 +1,806 @@
+{
+  "profile": "artist-l7-complete-organic-source-handoff-v1",
+  "assignmentCommit": "702e0409495ab4653f206458a439dbc4717a1b99",
+  "firstFixed": {
+    "producer": "0a854ee6e04ce51e9b479871e1c66ef6b4d7abd7",
+    "acceptance": "702e0409495ab4653f206458a439dbc4717a1b99",
+    "receiptSha256": "22460946fccbb9a718aeadde9f712be7a91a550a7418870d7af9ec06df8fa502",
+    "sharedBuffer": {
+      "path": "assets/room-archetypes/organic-rib-kit-v1/production.bin",
+      "sha256": "e43448c3857004bd765eb651091d9320bc7f6ddf91028c1abab2c1b3271ff890"
+    },
+    "moduleRecords": {
+      "path": "assets/room-archetypes/organic-rib-kit-v1/modules.json",
+      "sha256": "8afed3625927de1aa7ed8e517f28fa4cc2736a2629eeda73b93059dd52453ea0"
+    },
+    "surgeryVisual": {
+      "path": "assets/room-archetypes/surgery-bone-cell-v1/visual-manifest.json",
+      "sha256": "35b627eb2194e448c8c9cf5dc27cf9de476b21e875d1314b89c8bf6c7ba21aed"
+    }
+  },
+  "chosenIndependentIds": [
+    "TheSurgery",
+    "TheStillborn"
+  ],
+  "sourceRecords": [
+    {
+      "contentId": "TheSurgery",
+      "selectedArt": {
+        "contentId": "TheSurgery",
+        "levelId": "L7",
+        "passageIds": [
+          "TheSurgery"
+        ],
+        "physicalLocationId": "TheSurgery",
+        "disposition": {
+          "kind": "grown-bone-surgery",
+          "physicalLocationId": "TheSurgery",
+          "reason": "Clean white grown-bone room off the back of MeatRow, empty slab, finger instruments and one gentle many-handed Cutter at its initial offer. No operation/graft, new onward exit or approved equipment inventory."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L7/TheSurgery-v1.png",
+          "sha256": "ae9bd6b1266719935a2fa82a8026d2c3f7b2255e5ec9b46ef338bfa38326166b"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L7/TheSurgery/v1.record.json",
+          "sha256": "ccfe9ecd36254c76f8d44c9f0b71d10c734aa0293609112bc06f33414c47befd"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer7-belly.twee",
+          "span": {
+            "startLine": 386,
+            "endLine": 429
+          },
+          "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
+          "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
+          "passageSha256": "97c7776e9a8b9d769c34d1baf3a9de993a20c1a9b6e2d26979c236437f4dfecc",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheSurgery.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer7-belly.twee",
+        "sha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheSurgery:exit:0",
+          "passageId": "TheSurgery",
+          "targetPassageId": "TheMeatRow",
+          "expression": null,
+          "fromContentId": "TheSurgery",
+          "toContentId": "TheMeatRow",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Decline the appointment. Keep the body you came in.\"",
+          "precedingActionEffects": [
+            "8"
+          ],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 427
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheMeatRow:exit:2",
+          "passageId": "TheMeatRow",
+          "targetPassageId": "TheSurgery",
+          "expression": null,
+          "fromContentId": "TheMeatRow",
+          "toContentId": "TheSurgery",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A surgery, lit and waiting, off the back\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 251
+          }
+        }
+      ],
+      "originalEffects": [
+        {
+          "effectId": "TheSurgery:effect:0",
+          "passageId": "TheSurgery",
+          "macro": "set",
+          "source": "_grafts to setup.graftsAvailable()",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 402
+        },
+        {
+          "effectId": "TheSurgery:effect:1",
+          "passageId": "TheSurgery",
+          "macro": "set",
+          "source": "_git to setup.items[_gid]",
+          "conditions": [
+            "not (_grafts.length is 0)"
+          ],
+          "trigger": "entry",
+          "line": 413
+        },
+        {
+          "effectId": "TheSurgery:effect:2",
+          "passageId": "TheSurgery",
+          "macro": "set",
+          "source": "_glbl to \"The \" + _git.name + \" (\" + setup.graftBrief(_gid) + \") — \" + setup.tollTag(_git.graftSeg, \"pig\", _git.graftAmt) + \", and there is no taking it back\"",
+          "conditions": [
+            "not (_grafts.length is 0)"
+          ],
+          "trigger": "entry",
+          "line": 414
+        },
+        {
+          "effectId": "TheSurgery:effect:3",
+          "passageId": "TheSurgery",
+          "macro": "set",
+          "source": "_stage to setup.installGraft(_gid)",
+          "conditions": [
+            "not (_grafts.length is 0)"
+          ],
+          "trigger": "action",
+          "line": 416
+        },
+        {
+          "effectId": "TheSurgery:effect:4",
+          "passageId": "TheSurgery",
+          "macro": "soothe",
+          "source": "8",
+          "conditions": [],
+          "trigger": "action",
+          "line": 426
+        }
+      ],
+      "actualExitLineWitnesses": [
+        {
+          "sourceExitId": "TheSurgery:exit:0",
+          "actualOriginalLine": 426,
+          "originalLineSha256": "9ce85963de7cd5883d102e4e0a14a6193ed29526dacc7a41abe5452f954c9f7f",
+          "exactOriginalLine": "  <<goto \"TheMeatRow\">>\n",
+          "inheritedCatalogueLine": 427,
+          "catalogueMinusActual": 1
+        }
+      ],
+      "actualEffectLineWitnesses": [
+        {
+          "sourceEffectId": "TheSurgery:effect:0",
+          "actualOriginalLine": 401,
+          "originalLineSha256": "2aff5a26390d973c5c893604b56f88dce6316b35d55ecee2ce80b385272d24af",
+          "exactOriginalLine": "<<set _grafts to setup.graftsAvailable()>>\n",
+          "inheritedCatalogueLine": 402,
+          "catalogueMinusActual": 1
+        },
+        {
+          "sourceEffectId": "TheSurgery:effect:1",
+          "actualOriginalLine": 412,
+          "originalLineSha256": "9d23580f5c6b23dddfe7d083851699b710742dddf8b5eb56b5ce148cd2407665",
+          "exactOriginalLine": "<<set _git to setup.items[_gid]>>\n",
+          "inheritedCatalogueLine": 413,
+          "catalogueMinusActual": 1
+        },
+        {
+          "sourceEffectId": "TheSurgery:effect:2",
+          "actualOriginalLine": 413,
+          "originalLineSha256": "e94e544074298a89b82d7df1ec4600779a60515b797ee7cc25ba5ecb2497296b",
+          "exactOriginalLine": "<<set _glbl to \"The \" + _git.name + \" (\" + setup.graftBrief(_gid) + \") — \" + setup.tollTag(_git.graftSeg, \"pig\", _git.graftAmt) + \", and there is no taking it back\">>\n",
+          "inheritedCatalogueLine": 414,
+          "catalogueMinusActual": 1
+        },
+        {
+          "sourceEffectId": "TheSurgery:effect:3",
+          "actualOriginalLine": 415,
+          "originalLineSha256": "e8b89d7d82b402c6695bffe4fee692a40119257b42c95c057b85d55521e902d6",
+          "exactOriginalLine": "<<set _stage to setup.installGraft(_gid)>>\n",
+          "inheritedCatalogueLine": 416,
+          "catalogueMinusActual": 1
+        },
+        {
+          "sourceEffectId": "TheSurgery:effect:4",
+          "actualOriginalLine": 425,
+          "originalLineSha256": "eb2b49c3679a811859a2d3e59ab0ed1ed18faccf38bc1d02a4a4bd4958531340",
+          "exactOriginalLine": "  <<soothe 8>>\n",
+          "inheritedCatalogueLine": 426,
+          "catalogueMinusActual": 1
+        }
+      ]
+    },
+    {
+      "contentId": "TheStillborn",
+      "selectedArt": {
+        "contentId": "TheStillborn",
+        "levelId": "L7",
+        "passageIds": [
+          "TheStillborn"
+        ],
+        "physicalLocationId": "TheStillborn",
+        "disposition": {
+          "kind": "unfinished-refuge-room",
+          "physicalLocationId": "TheStillborn",
+          "reason": "Cold grey inert unfinished chamber off Cloaca, sealed aborted valve distinct from the real cold arch toward BoneLoom. No infant/organ specimen, new furnished rest room or extra doorway."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L7/TheStillborn-v1.png",
+          "sha256": "56909299a74c3eff915587c769acf776c9ba49632b1c1ac564d9330724191c64"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L7/TheStillborn/v1.record.json",
+          "sha256": "6b24c9adf36cd2c686edd325e2c2b58b42321661f417811d7b2096c9b37abddd"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer7-belly.twee",
+          "span": {
+            "startLine": 189,
+            "endLine": 217
+          },
+          "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
+          "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
+          "passageSha256": "9ac81e85ba477af6527ad93c46cb2d1449e8617228c9c7ddda77d79823d0cc66",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheStillborn.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer7-belly.twee",
+        "sha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheStillborn:exit:0",
+          "passageId": "TheStillborn",
+          "targetPassageId": "TheBoneLoom",
+          "expression": null,
+          "fromContentId": "TheStillborn",
+          "toContentId": "TheBoneLoom",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A loom of bone, through the cold arch\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 213
+          }
+        },
+        {
+          "exitId": "TheStillborn:exit:1",
+          "passageId": "TheStillborn",
+          "targetPassageId": "TheCloaca",
+          "expression": null,
+          "fromContentId": "TheStillborn",
+          "toContentId": "TheCloaca",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the cloaca\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 214
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheCloaca:exit:2",
+          "passageId": "TheCloaca",
+          "targetPassageId": "TheStillborn",
+          "expression": null,
+          "fromContentId": "TheCloaca",
+          "toContentId": "TheStillborn",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A still, cold room where nothing grows\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 53
+          }
+        }
+      ],
+      "originalEffects": [
+        {
+          "effectId": "TheStillborn:effect:0",
+          "passageId": "TheStillborn",
+          "macro": "run",
+          "source": "setup.passTime(setup.REST_TIME)",
+          "conditions": [
+            "$hp lt $maxhp"
+          ],
+          "trigger": "entry",
+          "line": 211
+        },
+        {
+          "effectId": "TheStillborn:effect:1",
+          "passageId": "TheStillborn",
+          "macro": "set",
+          "source": "$hp to $maxhp",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 211
+        }
+      ],
+      "actualExitLineWitnesses": [
+        {
+          "sourceExitId": "TheStillborn:exit:0",
+          "actualOriginalLine": 212,
+          "originalLineSha256": "32797f53a25b274b23b83cef666e4c8269d77621fcb3bc0ab0e4f790a88e315e",
+          "exactOriginalLine": "<<link \"A loom of bone, through the cold arch\">><<goto \"TheBoneLoom\">><</link>>\n",
+          "inheritedCatalogueLine": 213,
+          "catalogueMinusActual": 1
+        },
+        {
+          "sourceExitId": "TheStillborn:exit:1",
+          "actualOriginalLine": 213,
+          "originalLineSha256": "9a7125f06e5db517bcd4aab802f21bcdf0e490f6d2b94277cf0192357ba6cc26",
+          "exactOriginalLine": "<<link \"Back to the cloaca\">><<goto \"TheCloaca\">><</link>>\n",
+          "inheritedCatalogueLine": 214,
+          "catalogueMinusActual": 1
+        }
+      ],
+      "actualEffectLineWitnesses": [
+        {
+          "sourceEffectId": "TheStillborn:effect:0",
+          "actualOriginalLine": 210,
+          "originalLineSha256": "4164e5efe35f158267bb84cbb3ab6ee8cf2d3bf35d53aa632944740e3d17a77c",
+          "exactOriginalLine": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n",
+          "inheritedCatalogueLine": 211,
+          "catalogueMinusActual": 1
+        },
+        {
+          "sourceEffectId": "TheStillborn:effect:1",
+          "actualOriginalLine": 210,
+          "originalLineSha256": "4164e5efe35f158267bb84cbb3ab6ee8cf2d3bf35d53aa632944740e3d17a77c",
+          "exactOriginalLine": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n",
+          "inheritedCatalogueLine": 211,
+          "catalogueMinusActual": 1
+        }
+      ]
+    }
+  ],
+  "approachContexts": [
+    {
+      "contentId": "TheCloaca",
+      "fullOriginalPassage": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer7-belly.twee",
+        "span": {
+          "startLine": 18,
+          "endLine": 56
+        },
+        "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
+        "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
+        "passageSha256": "3adc1e3c6493382e7de2d68811d3617a2d262041187a10df07aaf9c4b67ca8c6",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheCloaca.twee"
+      },
+      "selectedArt": {
+        "path": "assets/illustrations/rooms/L7/TheCloaca-v1.png",
+        "sha256": "40a7e9b58f40c390d08812f640946d894fd67c16ab8356b7e6d08855d5ac1dd0"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheCloaca:exit:0",
+          "passageId": "TheCloaca",
+          "targetPassageId": "TheGullet",
+          "expression": null,
+          "fromContentId": "TheCloaca",
+          "toContentId": "TheGullet",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Up the gullet, back toward the Shambles\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 51
+          }
+        },
+        {
+          "exitId": "TheCloaca:exit:1",
+          "passageId": "TheCloaca",
+          "targetPassageId": "TheGutway",
+          "expression": null,
+          "fromContentId": "TheCloaca",
+          "toContentId": "TheGutway",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Along the gutway, the belly's main drag\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 52
+          }
+        },
+        {
+          "exitId": "TheCloaca:exit:2",
+          "passageId": "TheCloaca",
+          "targetPassageId": "TheStillborn",
+          "expression": null,
+          "fromContentId": "TheCloaca",
+          "toContentId": "TheStillborn",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A still, cold room where nothing grows\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 53
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheGullet:exit:1",
+          "passageId": "TheGullet",
+          "targetPassageId": "TheCloaca",
+          "expression": null,
+          "fromContentId": "TheGullet",
+          "toContentId": "TheCloaca",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Down, into the cloaca\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 77
+          }
+        },
+        {
+          "exitId": "TheStillborn:exit:1",
+          "passageId": "TheStillborn",
+          "targetPassageId": "TheCloaca",
+          "expression": null,
+          "fromContentId": "TheStillborn",
+          "toContentId": "TheCloaca",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the cloaca\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 214
+          }
+        },
+        {
+          "exitId": "TheGutway:exit:4",
+          "passageId": "TheGutway",
+          "targetPassageId": "TheCloaca",
+          "expression": null,
+          "fromContentId": "TheGutway",
+          "toContentId": "TheCloaca",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the cloaca\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 637
+          }
+        }
+      ],
+      "originalEffects": [
+        {
+          "effectId": "TheCloaca:effect:0",
+          "passageId": "TheCloaca",
+          "macro": "corrupt",
+          "source": "\"torso\" \"filth\" 2",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 20
+        }
+      ],
+      "physicalGeometrySupplied": false
+    },
+    {
+      "contentId": "TheBoneLoom",
+      "fullOriginalPassage": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer7-belly.twee",
+        "span": {
+          "startLine": 548,
+          "endLine": 583
+        },
+        "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
+        "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
+        "passageSha256": "4f0c1ea515f3a464bc174a18bb04f43b0050cfdfc2931a3c5299d007f260798c",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheBoneLoom.twee"
+      },
+      "selectedArt": {
+        "path": "assets/illustrations/rooms/L7/TheBoneLoom-v1.png",
+        "sha256": "b471cc247ee80851e99f14576718d0b10d9dd29ad390f715c10e0c591eefd6bb"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheBoneLoom:exit:0",
+          "passageId": "TheBoneLoom",
+          "targetPassageId": "TheWeepingWall",
+          "expression": null,
+          "fromContentId": "TheBoneLoom",
+          "toContentId": "TheWeepingWall",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$boneLoomCleared"
+          ],
+          "actionLabel": "\"On, to a weeping wall\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 573
+          }
+        },
+        {
+          "exitId": "TheBoneLoom:exit:1",
+          "passageId": "TheBoneLoom",
+          "targetPassageId": "TheGutway",
+          "expression": null,
+          "fromContentId": "TheBoneLoom",
+          "toContentId": "TheGutway",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$boneLoomCleared"
+          ],
+          "actionLabel": "\"Back to the gutway\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 574
+          }
+        },
+        {
+          "exitId": "TheBoneLoom:exit:2",
+          "passageId": "TheBoneLoom",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": "TheBoneLoom",
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($boneLoomCleared)"
+          ],
+          "actionLabel": "\"Cut the grafted out of the loom\"",
+          "precedingActionEffects": [
+            "setup.startFight(\"grafted\", \"TheBoneLoomCleared\")"
+          ],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 579
+          }
+        },
+        {
+          "exitId": "TheBoneLoom:exit:3",
+          "passageId": "TheBoneLoom",
+          "targetPassageId": "TheGutway",
+          "expression": null,
+          "fromContentId": "TheBoneLoom",
+          "toContentId": "TheGutway",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($boneLoomCleared)"
+          ],
+          "actionLabel": "\"Back to the gutway, away from the loom\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 581
+          }
+        },
+        {
+          "exitId": "TheBoneLoomCleared:exit:0",
+          "passageId": "TheBoneLoomCleared",
+          "targetPassageId": "TheWeepingWall",
+          "expression": null,
+          "fromContentId": "TheBoneLoom",
+          "toContentId": "TheWeepingWall",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"On, to a weeping wall\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 593
+          }
+        },
+        {
+          "exitId": "TheBoneLoomCleared:exit:1",
+          "passageId": "TheBoneLoomCleared",
+          "targetPassageId": "TheGutway",
+          "expression": null,
+          "fromContentId": "TheBoneLoom",
+          "toContentId": "TheGutway",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the gutway\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 594
+          }
+        }
+      ],
+      "incomingExits": [
+        {
+          "exitId": "TheStillborn:exit:0",
+          "passageId": "TheStillborn",
+          "targetPassageId": "TheBoneLoom",
+          "expression": null,
+          "fromContentId": "TheStillborn",
+          "toContentId": "TheBoneLoom",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A loom of bone, through the cold arch\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 213
+          }
+        },
+        {
+          "exitId": "TheGutway:exit:1",
+          "passageId": "TheGutway",
+          "targetPassageId": "TheBoneLoom",
+          "expression": null,
+          "fromContentId": "TheGutway",
+          "toContentId": "TheBoneLoom",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A loom of living bone\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 634
+          }
+        },
+        {
+          "exitId": "TheWeepingWall:exit:0",
+          "passageId": "TheWeepingWall",
+          "targetPassageId": "TheBoneLoom",
+          "expression": null,
+          "fromContentId": "TheWeepingWall",
+          "toContentId": "TheBoneLoom",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the loom of bone\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer7-belly.twee",
+            "line": 987
+          }
+        }
+      ],
+      "originalEffects": [
+        {
+          "effectId": "TheBoneLoom:effect:0",
+          "passageId": "TheBoneLoom",
+          "macro": "run",
+          "source": "setup.startFight(\"grafted\", \"TheBoneLoomCleared\")",
+          "conditions": [
+            "not ($boneLoomCleared)"
+          ],
+          "trigger": "action",
+          "line": 578
+        },
+        {
+          "effectId": "TheBoneLoomCleared:effect:0",
+          "passageId": "TheBoneLoomCleared",
+          "macro": "set",
+          "source": "$boneLoomCleared to true",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 587
+        }
+      ],
+      "physicalGeometrySupplied": false
+    }
+  ],
+  "measuredIndependentLocations": 2,
+  "physicalConnectionBetweenProfilesProved": false,
+  "sourceConstraints": [
+    "Stillborn is the cold, grey, dead and inert exception: floor texture is cold tallow, wall growth stopped half-made, nothing moves/breathes/weeps.",
+    "Cold arch->BoneLoom and return->Cloaca are distinct unconditional original routes; no reciprocal BoneLoom edge, Surgery shortcut or neighbour layouts are invented.",
+    "The never-opened valve is a blind architectural feature, not a travel opening.",
+    "Original conditional REST_TIME then hp=maxhp remains automatic unexecuted entry data. Surgery decline/soothe8 and graft data remain unchanged."
+  ],
+  "acceptedArtInterpretation": [
+    "Grey unfinished rib beginnings, stalled coved lining and closed valve family follow the selected Stillborn illustration. Exact metre layout and opposing doorway directions are new interpretation.",
+    "Surgery retains its accepted pale complete ribbed enclosure and every original skin/native/query/source byte."
+  ],
+  "proposedMeasurements": {
+    "Stillborn": {
+      "profileId": "stillborn-cold-cell-v1",
+      "archetypeId": "organic.inert-unfinished-cell",
+      "contentId": "TheStillborn",
+      "levelId": "L7",
+      "localFloorId": "floor.stillborn.local",
+      "floorH": 0.0,
+      "clearWidthM": 3.6,
+      "clearLengthM": 3.6,
+      "wallSpringM": 2.5,
+      "wallThicknessM": 0.18,
+      "floorThicknessM": 0.18,
+      "collarDepthM": 0.24,
+      "laneWidthM": 1.0,
+      "laneHeightM": 2.4,
+      "apertureWidthM": 1.6,
+      "apertureSpringM": 2.5,
+      "apertureCrownM": 2.8,
+      "roofEndInnerRiseM": 1.15,
+      "roofEndOuterRiseM": 1.29,
+      "roofMiddleDropM": 0.38,
+      "roofAsymmetryM": 0.12,
+      "completeRibCentreY": 3.48,
+      "entryLipCentresY": [
+        -0.15,
+        3.75
+      ],
+      "partialRibs": [
+        {
+          "id": "stopped-rib.left-front",
+          "side": "left",
+          "centreY": 0.66
+        },
+        {
+          "id": "stopped-rib.right",
+          "side": "right",
+          "centreY": 1.62
+        },
+        {
+          "id": "stopped-rib.left-back",
+          "side": "left",
+          "centreY": 2.58
+        }
+      ],
+      "standingCentre": {
+        "x": 0.0,
+        "y": 1.8,
+        "h": 0.0
+      },
+      "sourceExitIds": [
+        "TheStillborn:exit:0",
+        "TheStillborn:exit:1"
+      ],
+      "valve": {
+        "centreY": 1.8,
+        "centreH": 1.4,
+        "halfWidthM": 0.48,
+        "halfHeightM": 0.65,
+        "wallX": -1.82,
+        "bulgeM": 0.28,
+        "blind": true,
+        "attachment": "Closed base embeds.02m into the left wall; no opening or source-state capability"
+      }
+    },
+    "SurgeryUnchanged": {
+      "path": "assets/room-archetypes/surgery-bone-cell-v1/authoring.json",
+      "sha256": "3e164eb990b2bf00d889ad56aaebef0cd213e9cb2d5dd0904cfefee957921eeb"
+    }
+  },
+  "sourceLinePolicy": "Original catalogue exit/effect rows are preserved exactly, including inherited line offsets. Separate witnesses give actual original-file line numbers and exact bytes; no canonical line edits.",
+  "limits": [
+    "New metre dimensions and opposite front/back source associations are authored interpretation, not recovered picture measurements.",
+    "Independent locations; no common world floor, adjacency, Surgery shortcut or reciprocal BoneLoom return is supplied.",
+    "The original automatic conditional REST_TIME followed by hp=maxhp remains exact unexecuted source data; it is not an optionalized action.",
+    "The dead tissue is static, cold, grey and inert. Blind valve is an architectural nonroute; there is no moving tissue, cast, stock, item or biology.",
+    "All exterior counterparts/support and assembly/native floors are unbuilt. Local h0 does not establish a realm elevation.",
+    "Component reuse and local authoring/query evidence do not prove whole-form reuse, performance, campaign/source entry, SDK/provider or renderer conformance."
+  ]
+}

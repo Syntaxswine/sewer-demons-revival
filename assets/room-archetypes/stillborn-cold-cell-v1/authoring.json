@@ -1,0 +1,432 @@
+{
+  "profile": "artist-complete-organic-authoring-v1",
+  "measurements": {
+    "profileId": "stillborn-cold-cell-v1",
+    "archetypeId": "organic.inert-unfinished-cell",
+    "contentId": "TheStillborn",
+    "levelId": "L7",
+    "localFloorId": "floor.stillborn.local",
+    "floorH": 0.0,
+    "clearWidthM": 3.6,
+    "clearLengthM": 3.6,
+    "wallSpringM": 2.5,
+    "wallThicknessM": 0.18,
+    "floorThicknessM": 0.18,
+    "collarDepthM": 0.24,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "apertureWidthM": 1.6,
+    "apertureSpringM": 2.5,
+    "apertureCrownM": 2.8,
+    "roofEndInnerRiseM": 1.15,
+    "roofEndOuterRiseM": 1.29,
+    "roofMiddleDropM": 0.38,
+    "roofAsymmetryM": 0.12,
+    "completeRibCentreY": 3.48,
+    "entryLipCentresY": [
+      -0.15,
+      3.75
+    ],
+    "partialRibs": [
+      {
+        "id": "stopped-rib.left-front",
+        "side": "left",
+        "centreY": 0.66
+      },
+      {
+        "id": "stopped-rib.right",
+        "side": "right",
+        "centreY": 1.62
+      },
+      {
+        "id": "stopped-rib.left-back",
+        "side": "left",
+        "centreY": 2.58
+      }
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 1.8,
+      "h": 0.0
+    },
+    "sourceExitIds": [
+      "TheStillborn:exit:0",
+      "TheStillborn:exit:1"
+    ],
+    "valve": {
+      "centreY": 1.8,
+      "centreH": 1.4,
+      "halfWidthM": 0.48,
+      "halfHeightM": 0.65,
+      "wallX": -1.82,
+      "bulgeM": 0.28,
+      "blind": true,
+      "attachment": "Closed base embeds.02m into the left wall; no opening or source-state capability"
+    }
+  },
+  "queryGeometry": {
+    "path": "assets/room-archetypes/stillborn-cold-cell-v1/geometry.json",
+    "sha256": "a3bcf645e9ea78027c9d74703c853bbd84205f3a978a358876dabaaae96eae70"
+  },
+  "archetype": {
+    "archetypeId": "organic.inert-unfinished-cell",
+    "revision": 1,
+    "levelIds": [
+      "L7"
+    ],
+    "referenceContentIds": [
+      "TheStillborn"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/stillborn-cold-cell-v1/geometry.json",
+      "sha256": "a3bcf645e9ea78027c9d74703c853bbd84205f3a978a358876dabaaae96eae70"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.cold-arch",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": 3.84,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.cold-arch"
+      },
+      {
+        "portId": "port.cloaca-return",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": -0.24,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.cloaca"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.0,
+          "y": 1.8,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "approach.cold-arch",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 3.29,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "approach.cloaca",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 0.31,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "standing.left",
+        "role": "standing",
+        "position": {
+          "x": -0.6,
+          "y": 1.8,
+          "h": 0.0
+        },
+        "supportId": "support.left"
+      },
+      {
+        "anchorId": "standing.right",
+        "role": "standing",
+        "position": {
+          "x": 0.6,
+          "y": 1.8,
+          "h": 0.0
+        },
+        "supportId": "support.right"
+      },
+      {
+        "anchorId": "landmark.blind-valve",
+        "role": "landmark",
+        "position": {
+          "x": -1.54,
+          "y": 1.8,
+          "h": 1.4
+        },
+        "supportId": null
+      }
+    ],
+    "reservedZones": [],
+    "limits": [
+      "New metre dimensions and opposite front/back source associations are authored interpretation, not recovered picture measurements.",
+      "Independent locations; no common world floor, adjacency, Surgery shortcut or reciprocal BoneLoom return is supplied.",
+      "The original automatic conditional REST_TIME followed by hp=maxhp remains exact unexecuted source data; it is not an optionalized action.",
+      "The dead tissue is static, cold, grey and inert. Blind valve is an architectural nonroute; there is no moving tissue, cast, stock, item or biology.",
+      "All exterior counterparts/support and assembly/native floors are unbuilt. Local h0 does not establish a realm elevation.",
+      "Component reuse and local authoring/query evidence do not prove whole-form reuse, performance, campaign/source entry, SDK/provider or renderer conformance.",
+      "Only the two source-associated arches have geometric ports; the blind closed valve has no standing support behind it.",
+      "Opposite front/back orientation is a new local layout choice, not an adopted external route plan.",
+      "All room surfaces are static in this empty kit. Original automatic rest is retained as data but no rest/entry action is executed."
+    ]
+  },
+  "originalSelectedArt": {
+    "contentId": "TheStillborn",
+    "levelId": "L7",
+    "passageIds": [
+      "TheStillborn"
+    ],
+    "physicalLocationId": "TheStillborn",
+    "disposition": {
+      "kind": "unfinished-refuge-room",
+      "physicalLocationId": "TheStillborn",
+      "reason": "Cold grey inert unfinished chamber off Cloaca, sealed aborted valve distinct from the real cold arch toward BoneLoom. No infant/organ specimen, new furnished rest room or extra doorway."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L7/TheStillborn-v1.png",
+      "sha256": "56909299a74c3eff915587c769acf776c9ba49632b1c1ac564d9330724191c64"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L7/TheStillborn/v1.record.json",
+      "sha256": "6b24c9adf36cd2c686edd325e2c2b58b42321661f417811d7b2096c9b37abddd"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer7-belly.twee",
+      "span": {
+        "startLine": 189,
+        "endLine": 217
+      },
+      "fileSha256": "01a390fee9003a629af494df154a9cb9cb33baddc3b2b5c4194a6a45a758f377",
+      "gitBlob": "8500eeb15166ae4c02f77a6c2d805493f87ddbe6",
+      "passageSha256": "9ac81e85ba477af6527ad93c46cb2d1449e8617228c9c7ddda77d79823d0cc66",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L7-TheStillborn.twee"
+    }
+  },
+  "localFloorId": "floor.stillborn.local",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheStillborn:exit:0",
+        "passageId": "TheStillborn",
+        "targetPassageId": "TheBoneLoom",
+        "expression": null,
+        "fromContentId": "TheStillborn",
+        "toContentId": "TheBoneLoom",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"A loom of bone, through the cold arch\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer7-belly.twee",
+          "line": 213
+        }
+      },
+      "portId": "port.cold-arch",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheStillborn:exit:1",
+        "passageId": "TheStillborn",
+        "targetPassageId": "TheCloaca",
+        "expression": null,
+        "fromContentId": "TheStillborn",
+        "toContentId": "TheCloaca",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the cloaca\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer7-belly.twee",
+          "line": 214
+        }
+      },
+      "portId": "port.cloaca-return",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "incomingSourceExits": [
+    {
+      "exitId": "TheCloaca:exit:2",
+      "passageId": "TheCloaca",
+      "targetPassageId": "TheStillborn",
+      "expression": null,
+      "fromContentId": "TheCloaca",
+      "toContentId": "TheStillborn",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"A still, cold room where nothing grows\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer7-belly.twee",
+        "line": 53
+      }
+    }
+  ],
+  "originalEffects": [
+    {
+      "effectId": "TheStillborn:effect:0",
+      "passageId": "TheStillborn",
+      "macro": "run",
+      "source": "setup.passTime(setup.REST_TIME)",
+      "conditions": [
+        "$hp lt $maxhp"
+      ],
+      "trigger": "entry",
+      "line": 211
+    },
+    {
+      "effectId": "TheStillborn:effect:1",
+      "passageId": "TheStillborn",
+      "macro": "set",
+      "source": "$hp to $maxhp",
+      "conditions": [],
+      "trigger": "entry",
+      "line": 211
+    }
+  ],
+  "actualSourceWitnesses": [
+    {
+      "sourceExitId": "TheStillborn:exit:0",
+      "actualOriginalLine": 212,
+      "originalLineSha256": "32797f53a25b274b23b83cef666e4c8269d77621fcb3bc0ab0e4f790a88e315e",
+      "exactOriginalLine": "<<link \"A loom of bone, through the cold arch\">><<goto \"TheBoneLoom\">><</link>>\n",
+      "inheritedCatalogueLine": 213,
+      "catalogueMinusActual": 1
+    },
+    {
+      "sourceExitId": "TheStillborn:exit:1",
+      "actualOriginalLine": 213,
+      "originalLineSha256": "9a7125f06e5db517bcd4aab802f21bcdf0e490f6d2b94277cf0192357ba6cc26",
+      "exactOriginalLine": "<<link \"Back to the cloaca\">><<goto \"TheCloaca\">><</link>>\n",
+      "inheritedCatalogueLine": 214,
+      "catalogueMinusActual": 1
+    }
+  ],
+  "actualEffectWitnesses": [
+    {
+      "sourceEffectId": "TheStillborn:effect:0",
+      "actualOriginalLine": 210,
+      "originalLineSha256": "4164e5efe35f158267bb84cbb3ab6ee8cf2d3bf35d53aa632944740e3d17a77c",
+      "exactOriginalLine": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n",
+      "inheritedCatalogueLine": 211,
+      "catalogueMinusActual": 1
+    },
+    {
+      "sourceEffectId": "TheStillborn:effect:1",
+      "actualOriginalLine": 210,
+      "originalLineSha256": "4164e5efe35f158267bb84cbb3ab6ee8cf2d3bf35d53aa632944740e3d17a77c",
+      "exactOriginalLine": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n",
+      "inheritedCatalogueLine": 211,
+      "catalogueMinusActual": 1
+    }
+  ],
+  "sourceMechanics": {
+    "automaticConditionalRestTimeRetained": true,
+    "hpEqualsMaxOnEntryRetained": true,
+    "optionalRestSubstitution": false,
+    "implemented": false,
+    "emptyGeometryIsNotAchievedRest": true
+  },
+  "physicalApertures": [
+    {
+      "portId": "port.cold-arch",
+      "widthM": 1.6,
+      "springM": 2.5,
+      "crownM": 2.8,
+      "guaranteedLaneWidthM": 1.0,
+      "guaranteedLaneHeightM": 2.4,
+      "outerMatingPlane": {
+        "x": 0.0,
+        "y": 3.84,
+        "h": 0.0
+      },
+      "inwardApproachAnchorId": "approach.cold-arch",
+      "inwardSetbackM": 0.55,
+      "collarDepthM": 0.24,
+      "externalSupportSupplied": false
+    },
+    {
+      "portId": "port.cloaca-return",
+      "widthM": 1.6,
+      "springM": 2.5,
+      "crownM": 2.8,
+      "guaranteedLaneWidthM": 1.0,
+      "guaranteedLaneHeightM": 2.4,
+      "outerMatingPlane": {
+        "x": 0.0,
+        "y": -0.24,
+        "h": 0.0
+      },
+      "inwardApproachAnchorId": "approach.cloaca",
+      "inwardSetbackM": 0.55,
+      "collarDepthM": 0.24,
+      "externalSupportSupplied": false
+    }
+  ],
+  "blindValve": {
+    "landmarkAnchorId": "landmark.blind-valve",
+    "sourceMeshIds": [
+      "blind-valve.closed-00",
+      "blind-valve.closed-01",
+      "blind-valve.closed-02",
+      "blind-valve.closed-03"
+    ],
+    "hasTravelPort": false,
+    "openingOrStateAnimationSupplied": false
+  },
+  "limits": [
+    "New metre dimensions and opposite front/back source associations are authored interpretation, not recovered picture measurements.",
+    "Independent locations; no common world floor, adjacency, Surgery shortcut or reciprocal BoneLoom return is supplied.",
+    "The original automatic conditional REST_TIME followed by hp=maxhp remains exact unexecuted source data; it is not an optionalized action.",
+    "The dead tissue is static, cold, grey and inert. Blind valve is an architectural nonroute; there is no moving tissue, cast, stock, item or biology.",
+    "All exterior counterparts/support and assembly/native floors are unbuilt. Local h0 does not establish a realm elevation.",
+    "Component reuse and local authoring/query evidence do not prove whole-form reuse, performance, campaign/source entry, SDK/provider or renderer conformance.",
+    "Only the two source-associated arches have geometric ports; the blind closed valve has no standing support behind it.",
+    "Opposite front/back orientation is a new local layout choice, not an adopted external route plan.",
+    "All room surfaces are static in this empty kit. Original automatic rest is retained as data but no rest/entry action is executed."
+  ]
+}

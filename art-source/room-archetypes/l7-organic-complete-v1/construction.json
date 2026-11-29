@@ -1,0 +1,125 @@
+{
+  "assignmentCommit": "702e0409495ab4653f206458a439dbc4717a1b99",
+  "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+  "fixedFirst": {
+    "producer": "0a854ee6e04ce51e9b479871e1c66ef6b4d7abd7",
+    "acceptance": "702e0409495ab4653f206458a439dbc4717a1b99",
+    "receiptSha256": "22460946fccbb9a718aeadde9f712be7a91a550a7418870d7af9ec06df8fa502",
+    "sharedBuffer": {
+      "path": "assets/room-archetypes/organic-rib-kit-v1/production.bin",
+      "sha256": "e43448c3857004bd765eb651091d9320bc7f6ddf91028c1abab2c1b3271ff890"
+    },
+    "moduleRecords": {
+      "path": "assets/room-archetypes/organic-rib-kit-v1/modules.json",
+      "sha256": "8afed3625927de1aa7ed8e517f28fa4cc2736a2629eeda73b93059dd52453ea0"
+    },
+    "surgeryVisual": {
+      "path": "assets/room-archetypes/surgery-bone-cell-v1/visual-manifest.json",
+      "sha256": "35b627eb2194e448c8c9cf5dc27cf9de476b21e875d1314b89c8bf6c7ba21aed"
+    }
+  },
+  "chosenIndependentIds": [
+    "TheSurgery",
+    "TheStillborn"
+  ],
+  "sharedModuleIds": [
+    "organic.floor-600",
+    "organic.floor-collar-column",
+    "organic.sidewall-bay",
+    "organic.rib-frame",
+    "organic.entry-arch",
+    "organic.entry-bone-lip"
+  ],
+  "newProfile": {
+    "profileId": "stillborn-cold-cell-v1",
+    "archetypeId": "organic.inert-unfinished-cell",
+    "contentId": "TheStillborn",
+    "levelId": "L7",
+    "localFloorId": "floor.stillborn.local",
+    "floorH": 0.0,
+    "clearWidthM": 3.6,
+    "clearLengthM": 3.6,
+    "wallSpringM": 2.5,
+    "wallThicknessM": 0.18,
+    "floorThicknessM": 0.18,
+    "collarDepthM": 0.24,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "apertureWidthM": 1.6,
+    "apertureSpringM": 2.5,
+    "apertureCrownM": 2.8,
+    "roofEndInnerRiseM": 1.15,
+    "roofEndOuterRiseM": 1.29,
+    "roofMiddleDropM": 0.38,
+    "roofAsymmetryM": 0.12,
+    "completeRibCentreY": 3.48,
+    "entryLipCentresY": [
+      -0.15,
+      3.75
+    ],
+    "partialRibs": [
+      {
+        "id": "stopped-rib.left-front",
+        "side": "left",
+        "centreY": 0.66
+      },
+      {
+        "id": "stopped-rib.right",
+        "side": "right",
+        "centreY": 1.62
+      },
+      {
+        "id": "stopped-rib.left-back",
+        "side": "left",
+        "centreY": 2.58
+      }
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 1.8,
+      "h": 0.0
+    },
+    "sourceExitIds": [
+      "TheStillborn:exit:0",
+      "TheStillborn:exit:1"
+    ],
+    "valve": {
+      "centreY": 1.8,
+      "centreH": 1.4,
+      "halfWidthM": 0.48,
+      "halfHeightM": 0.65,
+      "wallX": -1.82,
+      "bulgeM": 0.28,
+      "blind": true,
+      "attachment": "Closed base embeds.02m into the left wall; no opening or source-state capability"
+    }
+  },
+  "curves": {
+    "sourceAcrossSegments": 60,
+    "productionAcrossSegments": 24,
+    "roofDepthBays": 6,
+    "sourcePartialRibSegments": 30,
+    "productionPartialRibSegments": 12,
+    "sourceRadialSegments": 12,
+    "productionRadialSegments": 8,
+    "sourceLegSegments": 10,
+    "productionLegSegments": 4,
+    "sourceValveRings": 8,
+    "productionValveRings": 4,
+    "sourceValveAround": 60,
+    "productionValveAround": 24
+  },
+  "body": {
+    "bodyProfileId": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25
+  },
+  "limits": [
+    "New metre dimensions and opposite front/back source associations are authored interpretation, not recovered picture measurements.",
+    "Independent locations; no common world floor, adjacency, Surgery shortcut or reciprocal BoneLoom return is supplied.",
+    "The original automatic conditional REST_TIME followed by hp=maxhp remains exact unexecuted source data; it is not an optionalized action.",
+    "The dead tissue is static, cold, grey and inert. Blind valve is an architectural nonroute; there is no moving tissue, cast, stock, item or biology.",
+    "All exterior counterparts/support and assembly/native floors are unbuilt. Local h0 does not establish a realm elevation.",
+    "Component reuse and local authoring/query evidence do not prove whole-form reuse, performance, campaign/source entry, SDK/provider or renderer conformance."
+  ]
+}
