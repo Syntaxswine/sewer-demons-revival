@@ -1,0 +1,138 @@
+{
+  "archetypeId": "service-run.abandoned-barrel",
+  "revision": 1,
+  "levelIds": [
+    "L2"
+  ],
+  "referenceContentIds": [
+    "TheLostConduit"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
+    "sha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.rat-return",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -3.0,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.floor.0",
+      "approachAnchorId": "approach.rat-return"
+    },
+    {
+      "portId": "port.grit-onward",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": 1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.floor.2",
+      "approachAnchorId": "approach.grit-onward"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.floor.1"
+    },
+    {
+      "anchorId": "standing.centre",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.floor.1"
+    },
+    {
+      "anchorId": "approach.rat-return",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": -2.45,
+        "h": 0.0
+      },
+      "supportId": "support.floor.0"
+    },
+    {
+      "anchorId": "approach.grit-onward",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 2.45,
+        "h": 0.0
+      },
+      "supportId": "support.floor.2"
+    },
+    {
+      "anchorId": "item-reserved.source-contents",
+      "role": "item-reserved",
+      "position": {
+        "x": 0.9,
+        "y": 1.0,
+        "h": 0.0
+      },
+      "supportId": "support.floor.1"
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty.source-contents",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": 0.65,
+          "y": 0.1,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.15,
+          "y": 1.9,
+          "h": 1.4
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New native authored measurements, not recovered image scale or provider/campaign permission.",
+    "Finite floor and own-side collars only; no support in unbuilt neighbors or liquid paint.",
+    "Shared fixed-size construction differs from whole-form interchangeability; roof/end closures and source bindings remain profile-specific.",
+    "No items, actors, machines, actual shortcut, loot/rest/corruption/story action or special-body capability is implemented.",
+    "Query geometry hash and complete visual closure are separate identities. Assembly/native floor mappings remain null."
+  ]
+}

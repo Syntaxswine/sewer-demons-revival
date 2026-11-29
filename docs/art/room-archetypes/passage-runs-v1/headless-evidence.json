@@ -1,0 +1,138 @@
+{
+  "result": "pass",
+  "profile": "artist-passage-source-mesh-evidence-v1",
+  "frozenEarlierPaths": 218,
+  "canonicalEntries": 187,
+  "dispositions": 245,
+  "profiles": [
+    {
+      "profileId": "lost-conduit-service-run-v1",
+      "source": {
+        "triangles": 5300,
+        "meshes": 443,
+        "bounds": {
+          "min": {
+            "x": -1.4,
+            "y": -3.0,
+            "h": -0.15
+          },
+          "max": {
+            "x": 1.4,
+            "y": 3.0,
+            "h": 3.0
+          }
+        }
+      },
+      "production": {
+        "triangles": 1700,
+        "meshes": 143,
+        "bounds": {
+          "min": {
+            "x": -1.4,
+            "y": -3.0,
+            "h": -0.15
+          },
+          "max": {
+            "x": 1.4,
+            "y": 3.0,
+            "h": 3.0
+          }
+        }
+      },
+      "productionFraction": 0.32075471698113206,
+      "retentionSourceIndices": [
+        0,
+        4,
+        7,
+        10,
+        14,
+        18,
+        21,
+        24,
+        28,
+        32,
+        35,
+        38,
+        42,
+        46,
+        49,
+        52,
+        56,
+        60,
+        63,
+        66,
+        70,
+        74,
+        77,
+        80,
+        84
+      ],
+      "method": "Dense retained barrel/arch source, production retained3/4 intervals; flat fixed-size core unchanged. Dimensions/silhouette kept, no quota subdivisions.",
+      "localPortRoutes": [
+        {
+          "portId": "port.rat-return",
+          "fromAnchor": [
+            0.0,
+            -2.45,
+            0.0
+          ],
+          "toCentre": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bothDirections": true,
+          "laneWidthM": 1.0,
+          "laneHeightM": 2.4
+        },
+        {
+          "portId": "port.grit-onward",
+          "fromAnchor": [
+            0.0,
+            2.45,
+            0.0
+          ],
+          "toCentre": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bothDirections": true,
+          "laneWidthM": 1.0,
+          "laneHeightM": 2.4
+        }
+      ],
+      "properWholeProfileTransforms": 4,
+      "supports": 3,
+      "blockers": 140,
+      "sourceElements": 143
+    }
+  ],
+  "negativeCases": [
+    {
+      "case": "lost-conduit-service-run-v1:declared-height-blocker",
+      "result": "refused"
+    },
+    {
+      "case": "lost-conduit-service-run-v1:missing-neighbor-floor",
+      "result": "refused"
+    },
+    {
+      "case": "mirror",
+      "result": "refused"
+    },
+    {
+      "case": "scale",
+      "result": "refused"
+    },
+    {
+      "case": "real-catalogue-content-change",
+      "result": "refused"
+    }
+  ],
+  "sourceCatalogueLfCrlfEquivalent": true,
+  "wholeFormReuseProved": false,
+  "nativeProviderProved": false,
+  "campaignBindingProved": false,
+  "retainedHelpers": []
+}

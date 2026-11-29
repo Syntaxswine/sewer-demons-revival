@@ -1,0 +1,415 @@
+{
+  "result": "pass",
+  "scope": "detached test-only individual public data/query proof",
+  "rawDesign": {
+    "path": "assets/room-archetypes/catalogue-v4.json",
+    "sha256": "7e926b18a7b11f10e86415b0642aa9a77e09af0398e2e83b8a80010731c0f832",
+    "designDigest": "dfc23b6eddba1dc748aa4139e21f39df15a0766a81b8c46a2fdcb4dfdb0955d5"
+  },
+  "normalization": {
+    "path": "/evidence",
+    "from": {
+      "kind": "authored-candidate",
+      "label": "Early measured LostConduit service-run; L1 source/body fit pending, prior6 forms frozen",
+      "authoringCommit": null
+    },
+    "to": {
+      "kind": "test-only",
+      "label": "Detached precommit service-run data/query check; exact fixed producer selection remains separate",
+      "authoringCommit": null
+    }
+  },
+  "testOnlyLibraryId": "room-library:71e67b3021ba0dd976ddfc56966d2a59600fc289911b1dc7ee96cad237885e40",
+  "canonicalEntries": 187,
+  "passageDispositions": 245,
+  "localPathEvidence": [
+    {
+      "schemaVersion": 1,
+      "profile": "room-local-path-evidence-v1",
+      "scope": "conservative-query-only",
+      "frame": "archetype-local-x-y-horizontal-h-up-metres",
+      "libraryId": "room-library:71e67b3021ba0dd976ddfc56966d2a59600fc289911b1dc7ee96cad237885e40",
+      "archetypeId": "service-run.abandoned-barrel",
+      "geometryRef": {
+        "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
+        "sha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946"
+      },
+      "bodyProfileId": "human-standing-175-v1",
+      "anchors": [
+        {
+          "anchorId": "story.centre",
+          "role": "story",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.floor.1",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.centre",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.floor.1",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.rat-return",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": -2.45,
+            "h": 0
+          },
+          "supportId": "support.floor.0",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.grit-onward",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": 2.45,
+            "h": 0
+          },
+          "supportId": "support.floor.2",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "item-reserved.source-contents",
+          "role": "item-reserved",
+          "position": {
+            "x": 0.9,
+            "y": 1,
+            "h": 0
+          },
+          "supportId": "support.floor.1",
+          "bodyReady": true
+        }
+      ],
+      "paths": [
+        {
+          "fromAnchorId": "approach.grit-onward",
+          "toAnchorId": "approach.rat-return",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 2.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -2.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.grit-onward",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 2.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.grit-onward",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 2.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.rat-return",
+          "toAnchorId": "approach.grit-onward",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": -2.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 2.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.rat-return",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": -2.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.rat-return",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": -2.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.grit-onward",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 2.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.rat-return",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -2.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.grit-onward",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 2.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.rat-return",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -2.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.lost-conduit-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.rat-return",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": -3,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.floor.0",
+          "approachAnchorId": "approach.rat-return",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheLostConduit:exit:0"
+          ]
+        },
+        {
+          "portId": "port.grit-onward",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": 3,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": 1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 2.4,
+          "supportId": "support.floor.2",
+          "approachAnchorId": "approach.grit-onward",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheLostConduit:exit:1"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "work": {
+        "pathChecks": 30,
+        "pathCheckLimit": 8192
+      },
+      "guarantees": {
+        "localQueryPathsOnly": true,
+        "campaignPlacementProved": false,
+        "sourceEntryBound": false,
+        "nativeProviderProved": false,
+        "renderedGeometryProved": false
+      },
+      "evidenceId": "room-local-paths:2df6f20177825efa5adc1db691f1d890fa6a11934ca10cfa6c36b8f00a45daa5"
+    }
+  ],
+  "negativeCases": [
+    {
+      "archetypeId": "service-run.abandoned-barrel",
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT"
+    },
+    {
+      "archetypeId": "service-run.abandoned-barrel",
+      "case": "false-height",
+      "code": "SUPPORT_HEIGHT"
+    },
+    {
+      "archetypeId": "service-run.abandoned-barrel",
+      "case": "flat-blocker",
+      "code": "INVALID_BOUNDS"
+    },
+    {
+      "case": "invented-shortcut-port",
+      "code": "DUPLICATE_ID"
+    },
+    {
+      "case": "populated-reservation",
+      "code": "RESERVED_ZONE_CONTENTS"
+    }
+  ],
+  "nativeProviderProved": false,
+  "campaignBindingProved": false
+}
