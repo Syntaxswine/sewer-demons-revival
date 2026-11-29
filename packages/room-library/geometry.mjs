@@ -23,14 +23,15 @@ export function validateRoomGeometry(value){
 
 /** Exact rectangle-union coverage, independent of the later installed provider. */
 export function supportCovered(rect,supports,floorId,h){
-  const panels=supports.filter(s=>s.floorId===floorId&&Math.abs(s.surfaceH-h)<=epsilon);
+  const panels=supports.filter(s=>s.floorId===floorId&&s.surfaceH===h&&s.bounds.min.x<rect.max.x&&s.bounds.max.x>rect.min.x&&s.bounds.min.y<rect.max.y&&s.bounds.max.y>rect.min.y);
   const cuts=[rect.min.x,rect.max.x,...panels.flatMap(s=>[Math.max(rect.min.x,s.bounds.min.x),Math.min(rect.max.x,s.bounds.max.x)])]
     .filter(x=>x>=rect.min.x&&x<=rect.max.x).sort((a,b)=>a-b);
+  need(cuts.length*Math.max(1,panels.length)<=ROOM_LIMITS.coverageWork,'GEOMETRY_WORK_BUDGET','/supports');
   for(let i=1;i<cuts.length;i++){
-    if(cuts[i]-cuts[i-1]<=epsilon)continue;const x=(cuts[i]+cuts[i-1])/2;
-    const intervals=panels.filter(s=>s.bounds.min.x<=x&&s.bounds.max.x>=x).map(s=>[s.bounds.min.y,s.bounds.max.y]).sort((a,b)=>a[0]-b[0]);
-    let end=rect.min.y;for(const [min,max] of intervals){if(min>end+epsilon)break;end=Math.max(end,max);}
-    if(end<rect.max.y-epsilon)return false;
+    if(cuts[i]===cuts[i-1])continue;
+    const intervals=panels.filter(s=>s.bounds.min.x<=cuts[i-1]&&s.bounds.max.x>=cuts[i]).map(s=>[s.bounds.min.y,s.bounds.max.y]).sort((a,b)=>a[0]-b[0]);
+    let end=rect.min.y;for(const [min,max] of intervals){if(min>end)break;end=Math.max(end,max);}
+    if(end<rect.max.y)return false;
   }
   return true;
 }
@@ -57,7 +58,10 @@ export function validateArchetypeGeometry(archetype,g,path='/archetype'){
     number(p.clearWidthM,at+'/clearWidthM',.5,32);number(p.clearHeightM,at+'/clearHeightM',1.75,32);
     need(inside(p.position,g.bounds),'PORT_OUTSIDE',at);const axis=p.normal.x?'x':'y',side=p.normal[axis]>0?'max':'min';
     need(p.position[axis]===g.bounds[side][axis],'PORT_NOT_OUTER_PLANE',at);
-    if(p.kind!=='walk')continue;
+    if(p.kind==='capability-boundary'){
+      need(p.supportId===null||g.supports.some(s=>s.id===p.supportId),'PORT_SUPPORT_REFERENCE',at);
+      need(p.approachAnchorId===null||anchors.has(p.approachAnchorId),'PORT_ANCHOR_REFERENCE',at);continue;
+    }
     const approach=anchors.get(p.approachAnchorId),support=g.supports.find(s=>s.id===p.supportId),half=p.clearWidthM/2;
     need(approach?.role==='standing'&&support&&approach.supportId===p.supportId&&inside(p.position,support.bounds)&&p.position.h===support.surfaceH,'PORT_APPROACH',at);
     const setback=(p.position.x-approach.position.x)*p.normal.x+(p.position.y-approach.position.y)*p.normal.y;
