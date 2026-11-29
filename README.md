@@ -132,8 +132,12 @@ provides seventeen independent empty source bindings over sixteen unchanged
 templates. Source behavior stays separate; stock/aisle fit remains unproved.
 The [complete six-case comparison](docs/reviews/2026-11-29-a5-reuse-complete.md)
 now preserves three configuration proposals and two protected capability no-fits,
-linked with the fixed Tallow case. Artist next measures one
-[empty tall PumpRoom configuration](docs/contracts/pump-room-configuration-v1.md).
+linked with the fixed Tallow case. The accepted
+[empty tall PumpRoom configuration](docs/reviews/2026-11-29-a5-pump-room.md) brings
+authoring to seventeen templates and eighteen independent empty bindings. Its
+extracted paving/threshold data avoids unused donor buffers; machinery and
+outside support remain unbuilt. Artist next measures one
+[heavy-cloth FortuneTeller enclosure](docs/contracts/fortune-teller-configuration-v1.md).
 The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
 now has [complete fourteen-form pure evidence](docs/reviews/2026-11-29-c611-fourteen-catalogue.md).
 It retains all original source records, independent local floors, actual lane
@@ -151,9 +155,12 @@ counter slide and complete walked restores under its 2.4 m lane. Its next
 now checks all fixed-v10 forms across 56 selected frames, full lanes and complete
 restores while keeping older providers/artifacts fixed. Strict numeric-frame
 refusals remain explicit; joining, newer input and source entry stay separate.
-The next [pure template-binding project](docs/contracts/room-template-bindings-v1.md)
-will distinguish Cooling/Tallow source contexts over the shared v13 shell without
-changing these native inputs or executing story behavior.
+The [first pure template-binding packet](docs/reviews/2026-11-29-c616-template-bindings-first.md)
+now distinguishes Cooling/Tallow source contexts over the shared v13 shell and
+preserves pinned saves under hostile input. The next
+[full binding catalogue](docs/contracts/room-binding-catalogue-v1.md) covers all
+seventeen v13 bindings while preserving this first packet. Native inputs and
+story execution remain separate.
 The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
 joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed
