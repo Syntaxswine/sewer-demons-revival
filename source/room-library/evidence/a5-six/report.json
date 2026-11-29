@@ -1,0 +1,422 @@
+{
+  "schemaVersion": 1,
+  "profile": "reviewed-six-form-pure-evidence-v1",
+  "scope": "individual-local-query-only",
+  "packetId": "room-set-packet:77272e1c426eca5b118ceee0bad395ddd248553267c0d7a265bbaaa79f4924e7",
+  "inputId": "room-set-input:53209678e0e814f7c6b4344fad56e231a7c7fee47cd93e9b05e881e011013b15",
+  "selectionId": "room-reviewed-set-selection:a3d74c043bcaeedb6ac5dee1b3690657678198513168a761c8309c77de514869",
+  "libraryId": "room-library:97e2bc45973feec580fae06bfde1ba68d5515f52b16a8c132aa22b0e1881a295",
+  "packet": {
+    "path": "source/room-library/evidence/a5-six/packet.json",
+    "sha256": "7464dd19e60151b26ed6a2231a63f2c2a50ba3d4bb56fa202fd4679f0edd8ce8",
+    "bytes": 2998588
+  },
+  "sourceCoverage": {
+    "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+    "sourceIndexId": "room-source:ebfc931807bacd8b433e2ea3c167c4d37740c65c896d5ed9ba862a6c80040b5c",
+    "levelIds": [
+      "L1",
+      "L2",
+      "L3",
+      "L4",
+      "L5",
+      "L6",
+      "L7",
+      "L8",
+      "L9"
+    ],
+    "artReferences": 187,
+    "passageDispositions": 245,
+    "contentBindings": 187,
+    "directAliases": 15,
+    "protectedRelations": 42,
+    "sourceExits": 688,
+    "sourceEffects": 950,
+    "dynamicExits": 42
+  },
+  "originalFiles": [
+    {
+      "role": "selection",
+      "source": {
+        "commit": "3f953fd4d6f2ab5b181a3916200206447f52b1d9",
+        "path": "source/room-archetype-selection-v3.json",
+        "sha256": "7a29c02edbfb5da33d7bc1f424bdee46eb7057cb070cce570538813e452ff9b8"
+      },
+      "bytes": 10048
+    },
+    {
+      "role": "design",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/catalogue-v3.json",
+        "sha256": "b2abe617ced67a2a2045a114048c32d45a0c3a48814561343f3b3545f91bc3c7"
+      },
+      "bytes": 224411
+    },
+    {
+      "role": "query",
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+        "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+      },
+      "bytes": 76117
+    },
+    {
+      "role": "visual-manifest",
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+        "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+      },
+      "bytes": 6167
+    },
+    {
+      "role": "query",
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+        "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+      },
+      "bytes": 30923
+    },
+    {
+      "role": "visual-manifest",
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+        "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+      },
+      "bytes": 7989
+    },
+    {
+      "role": "query",
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+        "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327"
+      },
+      "bytes": 74912
+    },
+    {
+      "role": "visual-manifest",
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/visual-manifest.json",
+        "sha256": "afc55acb7d2b4659e1dc924fcf014117c7cf2ed98d3d6f5f3c78cac964e81d63"
+      },
+      "bytes": 6792
+    },
+    {
+      "role": "query",
+      "archetypeId": "old-drain.choked-approach",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+        "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+      },
+      "bytes": 86338
+    },
+    {
+      "role": "visual-manifest",
+      "archetypeId": "old-drain.choked-approach",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/choked-arch-approach-v1/visual-manifest.json",
+        "sha256": "bf1a697590221d180e0b540055479889b8bebbfb39ae6e44eb8fda12b7f32349"
+      },
+      "bytes": 7760
+    },
+    {
+      "role": "query",
+      "archetypeId": "old-drain.counterweight-side",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+        "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+      },
+      "bytes": 63850
+    },
+    {
+      "role": "visual-manifest",
+      "archetypeId": "old-drain.counterweight-side",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+        "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+      },
+      "bytes": 7833
+    },
+    {
+      "role": "query",
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+        "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+      },
+      "bytes": 62241
+    },
+    {
+      "role": "visual-manifest",
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "source": {
+        "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+        "path": "assets/room-archetypes/dead-letter-drain-v1/visual-manifest.json",
+        "sha256": "a01bc206e6e1b150375b51f6f9a9f22f89d130cb762c01703e1439f656ffdf0e"
+      },
+      "bytes": 7755
+    }
+  ],
+  "forms": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "querySHA256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215",
+      "localPaths": 12,
+      "checkedLocalPaths": 12,
+      "properTurns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rotatedPathWitnesses": 48,
+      "declaredLanes": [
+        {
+          "portId": "port.return",
+          "widthM": 1,
+          "heightM": 2.4,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        },
+        {
+          "portId": "port.far",
+          "widthM": 1,
+          "heightM": 2.4,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        }
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.dry-bay",
+          "surfaceH": 0
+        }
+      ]
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "querySHA256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955",
+      "localPaths": 6,
+      "checkedLocalPaths": 6,
+      "properTurns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rotatedPathWitnesses": 24,
+      "declaredLanes": [
+        {
+          "portId": "port.return",
+          "widthM": 1,
+          "heightM": 2,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        }
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.gauge-house-service-cell-v1",
+          "surfaceH": 0
+        }
+      ]
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "querySHA256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327",
+      "localPaths": 6,
+      "checkedLocalPaths": 6,
+      "properTurns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rotatedPathWitnesses": 24,
+      "declaredLanes": [
+        {
+          "portId": "port.return",
+          "widthM": 1,
+          "heightM": 2,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        }
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.sump-vault-service-cell-v1",
+          "surfaceH": 0.6
+        }
+      ]
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "querySHA256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2",
+      "localPaths": 30,
+      "checkedLocalPaths": 30,
+      "properTurns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rotatedPathWitnesses": 120,
+      "declaredLanes": [
+        {
+          "portId": "port.counterweight",
+          "widthM": 1,
+          "heightM": 2.4,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        },
+        {
+          "portId": "port.lime-return",
+          "widthM": 1,
+          "heightM": 2.4,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        },
+        {
+          "portId": "port.great-sink",
+          "widthM": 1,
+          "heightM": 2.4,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        }
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.choked-approach",
+          "surfaceH": 0
+        }
+      ]
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "querySHA256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f",
+      "localPaths": 6,
+      "checkedLocalPaths": 6,
+      "properTurns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rotatedPathWitnesses": 24,
+      "declaredLanes": [
+        {
+          "portId": "port.return",
+          "widthM": 1,
+          "heightM": 2.4,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        }
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.counterweight-side",
+          "surfaceH": 0
+        }
+      ]
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "querySHA256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c",
+      "localPaths": 12,
+      "checkedLocalPaths": 12,
+      "properTurns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "rotatedPathWitnesses": 48,
+      "declaredLanes": [
+        {
+          "portId": "port.lime-far",
+          "widthM": 1,
+          "heightM": 2.4,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        },
+        {
+          "portId": "port.cistern",
+          "widthM": 1,
+          "heightM": 2.4,
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false
+        }
+      ],
+      "localFloors": [
+        {
+          "floorId": "floor.dead-letter-margin",
+          "surfaceH": 0
+        }
+      ]
+    }
+  ],
+  "sourceRouteStatuses": {
+    "story-only": 9,
+    "co-located": 54,
+    "unbound": 625
+  },
+  "pathChecks": 508,
+  "pathCheckLimit": 8192,
+  "exactCompleteRestore": true,
+  "refusalCases": [
+    {
+      "name": "persistence-declined",
+      "code": "PERSISTENCE_REFUSED",
+      "acceptedPacketUnchanged": true
+    },
+    {
+      "name": "path-work-507",
+      "code": "PATH_WORK_BUDGET",
+      "acceptedPacketUnchanged": true
+    },
+    {
+      "name": "oversized-constructor-and-load",
+      "code": "DATA_BUDGET",
+      "acceptedPacketUnchanged": true
+    },
+    {
+      "name": "context-changed",
+      "code": "ROOM_SET_CONTEXT",
+      "acceptedPacketUnchanged": true
+    }
+  ],
+  "guarantees": {
+    "originalInputsRetained": true,
+    "sourceLedgerPreserved": true,
+    "localQueryEvidenceChecked": true,
+    "artistArrangementAdopted": false,
+    "campaignPlacementProved": false,
+    "sourceEntryBound": false,
+    "nativeProviderProved": false,
+    "renderedGeometryProved": false,
+    "authoredGameplayProved": false
+  },
+  "limitations": [
+    "Pure conservative local paths and declared lanes; no installed SDK movement or visual-resource adoption.",
+    "Zero campaign instances and source-route bindings. Rotations are independent comparison placements, not seed variation or a connected arrangement.",
+    "Gauge hatch/low choke are not standing ports. No Sump exterior/flood, Drain water, Crawl inlet, or unbuilt neighbor support.",
+    "All source gates/effects/actions/endings and protected relations remain data, without new host execution."
+  ]
+}

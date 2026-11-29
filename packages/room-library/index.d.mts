@@ -192,3 +192,47 @@ export interface ReviewedRoomSetExample {
 }
 export const reviewedRoomSetSelection:ReviewedRoomSetSelection;
 export function getReviewedRoomSetExample():ReviewedRoomSetExample;
+export interface ReviewedRoomSetInput {
+  readonly schemaVersion:1;readonly profile:'reviewed-room-set-input-v1';readonly scope:'six-individual-query-inputs-only';readonly inputId:string;
+  readonly selection:ReviewedRoomSetSelection;readonly originalFiles:readonly (ReviewedSourceFile&{readonly utf8:string})[];
+  readonly normalizations:ReviewedRoomSelection['normalizations'];readonly library:RoomLibrary;
+  readonly visualReferences:ReviewedRoomInput['visualReferences'];
+  readonly guarantees:{readonly originalInputBytesPinned:true;readonly sourceLedgerPreserved:true;readonly visualManifestReferenced:true;readonly visualFilesAdopted:false;readonly campaignPlacementProved:false;readonly sourceEntryBound:false;readonly nativeProviderProved:false;readonly authoredGameplayProved:false};
+}
+export interface RoomSetLocalForm {
+  readonly archetypeId:string;readonly geometryRef:FileRef;readonly local:RoomLocalPathEvidence;
+  readonly placementFrame:'derived-query-evidence-x-y-horizontal-h-up-metres';
+  /** Independent rotated comparison placements. These are NOT campaign instances,
+   * a connected arrangement, native floor IDs or source-entry authority. */
+  readonly placements:readonly {
+    readonly quarterTurn:0|1|2|3;readonly translation:Point;readonly determinant:1;readonly geometryDigest:string;readonly bounds:Box;
+    readonly floorMapping:readonly {readonly localFloorId:string;readonly evidenceFloorId:string;readonly localSurfaceH:number;readonly surfaceH:number}[];
+    readonly paths:readonly {readonly fromAnchorId:string;readonly toAnchorId:string;readonly evidenceFloorId:string;readonly points:readonly Point[]}[];
+    readonly lanes:readonly {readonly portId:string;readonly evidenceFloorId:string;readonly plane:Point;readonly normal:{readonly x:number;readonly y:number};readonly approachAnchorId:string;readonly approach:Point;readonly clearWidthM:number;readonly clearHeightM:number;readonly ownSideEnvelope:Box;readonly fullDeclaredLaneChecked:true;readonly sourceEntryBound:false}[];
+    readonly pathChecks:number;
+  }[];
+}
+export interface RoomSetContext {readonly selectionId:string;readonly libraryId:string}
+export interface RoomSetPacketOptions {readonly pathCheckLimit?:number}
+export interface ReviewedRoomSetPacket {
+  readonly schemaVersion:1;readonly profile:'reviewed-room-set-packet-v1';readonly scope:'six-local-query-forms-only';readonly packetId:string;
+  readonly context:RoomSetContext;readonly bodyProfile:BodyProfile;readonly limits:{readonly bytes:8000000;readonly pathCheckLimit:number};
+  readonly input:ReviewedRoomSetInput;readonly forms:readonly RoomSetLocalForm[];
+  readonly sourceCoverage:Readonly<{catalogueDigest:string;sourceIndexId:string;levelIds:readonly LevelId[];artReferences:number;passageDispositions:number;contentBindings:number;directAliases:number;protectedRelations:number;sourceExits:number;sourceEffects:number;dynamicExits:number}>;
+  /** Every original exit remains in input.library.sourceLedger with its conditions
+   * and effects. These status records grant no source-entry or geometric route. */
+  readonly sourceRoutes:readonly {readonly sourceExitId:string;readonly fromContentId:string|null;readonly toContentId:string|null;readonly status:'story-only'|'co-located'|'unbound';readonly sourceEntryBound:false;readonly diagnosticCodes:readonly string[];readonly unresolvedIds:readonly string[]}[];
+  readonly work:{readonly pathChecks:number};readonly campaignInstances:readonly [];readonly sourceRouteBindings:readonly [];
+  readonly guarantees:{readonly originalInputsRetained:true;readonly sourceLedgerPreserved:true;readonly localQueryEvidenceChecked:true;readonly artistArrangementAdopted:false;readonly campaignPlacementProved:false;readonly sourceEntryBound:false;readonly nativeProviderProved:false;readonly renderedGeometryProved:false;readonly authoredGameplayProved:false};
+}
+export function createReviewedRoomSetInput(files:Readonly<Record<string,string|Uint8Array>>):ReviewedRoomSetInput;
+export function getReviewedRoomSetInput():ReviewedRoomSetInput;
+export function validateReviewedRoomSetInput(value:unknown):ReviewedRoomSetInput;
+export function createReviewedRoomSetPacket(input:ReviewedRoomSetInput,options?:RoomSetPacketOptions):ReviewedRoomSetPacket;
+export function validateReviewedRoomSetPacket(value:unknown,context?:RoomSetContext):ReviewedRoomSetPacket;
+export function encodeReviewedRoomSetPacket(value:unknown,context?:RoomSetContext):string;
+export function decodeReviewedRoomSetPacket(text:string,context?:RoomSetContext):ReviewedRoomSetPacket;
+export type RoomSetResult={readonly ok:true;readonly packet:ReviewedRoomSetPacket}|{readonly ok:false;readonly code:string;readonly diagnostics:readonly RoomDiagnostic[]};
+export function createReviewedRoomSetStore(options?:{readonly saved?:string|null;readonly context?:RoomSetContext;readonly persist?:(completeSave:string)=>boolean}):Readonly<{
+  snapshot:()=>ReviewedRoomSetPacket|null;save:()=>string|null;generate:(options?:RoomSetPacketOptions)=>RoomSetResult;load:(text:string)=>RoomSetResult;
+}>;
