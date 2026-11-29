@@ -91,9 +91,38 @@ public SDK walking in Node, with no DOM, Three, private SDK import or sibling
 runtime. Its consumer/cache/snapshot exit and are removed; exact archives and
 reports remain in its printed ignored task directory. No server is started.
 
-The early scenario proves all twelve directed local paths in all four proper
-rotations, a real two-segment sidewall slide per rotation with direct public SDK
-parity, exact definition round trips and both unmated-port refusals. Declared
-lane-width, broader contact/negative-budget tests and any common-floor self-mate
-fixture are separate follow-up evidence. No service-v2 input, stairs, campaign
-placement, source travel, full authored gameplay or renderer proof is claimed.
+The frozen early scenario proves all twelve directed local paths in all four
+proper rotations, a real two-segment sidewall slide per rotation with direct
+public SDK parity, exact definition round trips and both unmated-port refusals.
+The complete definition and early results live in
+[a5-native](../../source/room-library/evidence/a5-native/early-query.json).
+The dedicated proof reproduces those bytes and the separate
+[contact evidence](../../source/room-library/evidence/a5-native/contacts.json).
+
+The follow-up uses108 further native walking inputs. It checks all eight actual
+own-side port lanes at their full1m square footprint and2.4m headroom, including
+centre-to-approach sweeps. The SDK's legacy box query is deliberately used for
+these **square lane-clearance checks**; actual player movement stays round with
+square support. Both isolated outer planes refuse lane landing. Wall head-on,
+tangent, closed-corner and actual0.25m doorway-strip tests run in all four turns.
+Tiny non-unit and full outward vectors refuse wholly near both unsupported
+collars, while tangent motion retains full support. A round-clear jamb pose
+whose square foot overhangs the finite panels is explicitly refused.
+
+The selected flat floor has sufficient standing headroom. The separate real-roof
+overlap test raises a **contact-only geometric probe** into an actual roof box;
+the public SDK blocks that overlap, and the native adapter refuses the unsupported
+height. This does not claim a supported elevated stance, jump, new floor or
+ordinary standing head strike that the authored shell does not contain.
+
+Twenty-three negative cases cover resealed geometry/source/floor/policy/body/
+capability/limit/reverse-ID/port-authority changes, bounded JSON/object decode,
+invalid transforms/step times, wrong static world binding and the public SDK's
+actual encoded-world byte refusal. Extra actor body/floor/context checks retain
+the same round idle contact policy. An extreme valid translation reaches the
+SDK4096m/2048m extent ceilings without rescaling; larger requests refuse.
+
+No self-mated copy fixture or seam is introduced. No service-v2 input, stairs,
+campaign placement, source travel, full authored gameplay or renderer proof is
+claimed. The local native evidence does not upgrade the pure library/assembly's
+`nativeProviderProved:false` envelope for arbitrary campaign chunks.
