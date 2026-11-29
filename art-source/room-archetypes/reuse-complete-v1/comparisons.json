@@ -1,0 +1,2709 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-complete-six-source-reuse-proposal-v1",
+  "assignmentCommit": "e871353d41fbf18bf32ed51a3d1ff636e5519acb",
+  "counts": {
+    "detailedCases": 6,
+    "newDetailedComparisons": 5,
+    "fixedLinkedComparisons": 1,
+    "configurationProposals": 3,
+    "protectedCapabilityNoFits": 2,
+    "currentTemplates": 16,
+    "currentEmptyBindings": 17,
+    "newBindings": 0,
+    "newGeometryBytes": 0
+  },
+  "comparisons": [
+    {
+      "contentId": "ThePumpRoom",
+      "decision": "configuration",
+      "preferredOption": "tall-masonry-processing-configuration",
+      "preferredDonor": "dry-masonry-vaulted-bay",
+      "sourceFit": "Keep a tall, long, dry masonry processing enclosure with a cold enormous pump row on plinths, a closable entry and a distinct FAR Backflow door. The return is Confluence.",
+      "sourceWitnesses": [
+        "a dry room",
+        "The door still shuts.",
+        "quiet cathedral of dead machinery",
+        "through the far door",
+        "Back to the confluence"
+      ],
+      "options": [
+        {
+          "archetypeId": "dry-masonry-vaulted-bay",
+          "decision": "preferred configuration reference",
+          "accuracy": "Vaulted dry masonry fits the room character, but the existing 4.5m outer width /3.65m crown and footprint are not a measured enormous pump enclosure.",
+          "reuse": "Fixed floor/threshold construction is useful; new span/height/length and source-specific masonry/industrial detail are unbuilt.",
+          "referenceCost": {
+            "archetypeId": "dry-masonry-vaulted-bay",
+            "referenceContentIds": [
+              "TheLimeVault"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+              "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+              "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production.gltf",
+              "sha256": "cefb08cbcb70c75b591e3a14f0973990460755ca8049458cb7c42b0ef492835e"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production.bin",
+                "sha256": "0a1c5e687e635ce27f0bfa81bdb72960257a14186150bb78b669d46625959c77",
+                "byteLength": 166896
+              }
+            ],
+            "declaredGeometryBufferBytes": 166896,
+            "activeSceneAccessorStorageBytes": 166896,
+            "declaredBufferBytesOutsideActiveAccessors": 0,
+            "activeUniquePrimitiveRecords": 183,
+            "activeAccessorIds": 732,
+            "primitiveNodeUses": 183,
+            "expandedTriangleCount": 2196,
+            "runtimeResourceBytes": 656748,
+            "runtimeResourceCount": 5,
+            "imageBytes": 158896,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        },
+        {
+          "archetypeId": "dry-service-cell.gauge-flat",
+          "decision": "reject exact shell",
+          "accuracy": "Small 3x4m service cell with one standing return and a nonstanding back hatch loses the pump-row scale and FAR Backflow relation.",
+          "reuse": "Its exact1m floor.tile is a useful geometry candidate only; its1x2m entry/hatch does not become a2.4m route.",
+          "referenceCost": {
+            "archetypeId": "dry-service-cell.gauge-flat",
+            "referenceContentIds": [
+              "TheGaugeHouse"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+              "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+              "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/gauge-house-service-cell-v1/production.gltf",
+              "sha256": "c04790e166a445e0eaa056484be11cb94ce87d5b2e1c94364f0c1220e6f53d8c"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+                "sha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d",
+                "byteLength": 29184
+              },
+              {
+                "path": "assets/room-archetypes/gauge-house-service-cell-v1/production-extra.bin",
+                "sha256": "2d9c51c7ff37c9b867881825316247e8cd81f73280bfc0beb8c9800c3d397baa",
+                "byteLength": 20064
+              }
+            ],
+            "declaredGeometryBufferBytes": 49248,
+            "activeSceneAccessorStorageBytes": 49248,
+            "declaredBufferBytesOutsideActiveAccessors": 0,
+            "activeUniquePrimitiveRecords": 54,
+            "activeAccessorIds": 216,
+            "primitiveNodeUses": 71,
+            "expandedTriangleCount": 852,
+            "runtimeResourceBytes": 258894,
+            "runtimeResourceCount": 7,
+            "imageBytes": 106026,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        },
+        {
+          "archetypeId": "industrial.dry-cooling-store",
+          "decision": "alternative configuration reference",
+          "accuracy": "Industrial structural language fits machinery context, but its4.8m span/2.88m tie underside and L8 skins do not establish this taller L2 cathedral.",
+          "reuse": "Fixed floor and doorway geometry may be referenced. No bent/roof scaling, Cooling rest transfer or unchanged skin claim.",
+          "referenceCost": {
+            "archetypeId": "industrial.dry-cooling-store",
+            "referenceContentIds": [
+              "TheCooling",
+              "TheTallowStore"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+              "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/cooling-iron-store-v1/visual-manifest.json",
+              "sha256": "6958e075c6be01a220243832ad74eb375934f4d9a994f177efd3d91966a393f8"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/cooling-iron-store-v1/production.gltf",
+              "sha256": "9e872677b0d28913d2ca6a4ac6faff3aaaea5a0ea7cfd8a8f5b699cbc89f9600"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f",
+                "byteLength": 172368
+              }
+            ],
+            "declaredGeometryBufferBytes": 172368,
+            "activeSceneAccessorStorageBytes": 172368,
+            "declaredBufferBytesOutsideActiveAccessors": 0,
+            "activeUniquePrimitiveRecords": 139,
+            "activeAccessorIds": 556,
+            "primitiveNodeUses": 730,
+            "expandedTriangleCount": 8712,
+            "runtimeResourceBytes": 810285,
+            "runtimeResourceCount": 5,
+            "imageBytes": 103193,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        }
+      ],
+      "components": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+          "moduleId": "floor.tile",
+          "donorForm": "dry-service-cell.gauge-flat",
+          "purpose": "Proposed dry paving geometry only; source-specific dust/brick skin and native proof remain unbuilt."
+        },
+        {
+          "moduleCatalogue": "assets/room-archetypes/industrial-store-kit-v1/modules.json",
+          "moduleId": "industrial.door-frame",
+          "donorForm": "industrial.dry-cooling-store",
+          "purpose": "Exact frame geometry as a candidate for later source-specific closable doors; no door leaf/state or source crossing supplied."
+        }
+      ],
+      "proposedMeasure": {
+        "widthM": 6,
+        "lengthM": 12,
+        "springM": 4.5,
+        "crownM": 6,
+        "targetLaneWidthM": 1,
+        "targetLaneHeightM": 2.4,
+        "policy": "New planning hypothesis only. Machines/plinth dimensions and stocked aisle/support/headroom are unmeasured."
+      },
+      "approachRoles": [
+        "FAR doorway toward TheBackflow",
+        "Separate return approach toward Confluence"
+      ],
+      "emptyReservations": [
+        "Dead green lift-pump row and plinths",
+        "Control board, tipped chair, hook and jacket",
+        "Closable door leaf and machine maintenance details"
+      ],
+      "futureEvidence": [
+        "Measure actual source-faithful roof/span and finite floor around future pump/plinth bounds.",
+        "Prove both approaches and1x2.4m lane/body clearances after a separate geometry authoring gate.",
+        "Keep exact conditional REST_TIME then hp=maxhp as data; geometry supplies no rest."
+      ],
+      "artAppearanceReading": "Accepted art reads as dusty brick vaulting with faded green dead machinery. New metres/counts/serials remain interpretation; L8 skins are not silently transferred.",
+      "costConclusion": "The two selected geometry references charge201,552B for3,648B of accessors. Keep the industrial door frame optional; prefer the source-specific masonry configuration and measure its doors before deciding whether retaining that whole buffer is useful. No delivery/performance saving is established.",
+      "source": {
+        "art": {
+          "contentId": "ThePumpRoom",
+          "levelId": "L2",
+          "passageIds": [
+            "ThePumpRoom"
+          ],
+          "physicalLocationId": "ThePumpRoom",
+          "disposition": {
+            "kind": "room",
+            "physicalLocationId": "ThePumpRoom",
+            "reason": "Artist read source and declared the scene kind in the selected image record."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L2/ThePumpRoom-v1.png",
+            "sha256": "1302b4acfcabb5578b35474f18b98481192d347f588ca2484fae3dad3f7dbf68"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L2/ThePumpRoom/v1.record.json",
+            "sha256": "3f654a96e1123aa84ab70142cfc42c330dc864f85e31e22ee5bf634eaeb040ef"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer2-trunk-mains.twee",
+            "span": {
+              "startLine": 89,
+              "endLine": 112
+            },
+            "fileSha256": "ed472643c70d91d95b0c3166a7258698f91b5274505dcbd714f749bd443bd57d",
+            "gitBlob": "bd5b7c283365e9db4b646a8d55f076b61aa390c3",
+            "passageSha256": "99c28dcb5ef699b3b387493d044f829278189c241b12c5704cdfb3ee2fbc7981",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L2-ThePumpRoom.twee"
+          }
+        },
+        "aliasChain": [
+          "ThePumpRoom"
+        ],
+        "resolvedPhysicalRoot": "ThePumpRoom",
+        "fullOriginalText": ":: ThePumpRoom [upper]\nOff the sump there is a dry room — actually dry, the first dry floor since the\nsack — where the old lift-pumps sit cold and enormous under a film of honest dust\ninstead of slime. The air is merely stale, not poisonous. The door still shuts.\n\nDeeper in, the room is a quiet cathedral of dead machinery: the pumps rise on their\nplinths in a row, painted a green that has only faded and not rotted, their great\ncasings stencilled with serial numbers and a maker's name and the date of a last\ninspection that someone, once, was paid to come down and sign. A chair is tipped over\nby the control board. A jacket hangs on a hook. Whoever kept this room walked out of\nit one ordinary shift and was simply never replaced, and the dust has been settling,\npolitely, undisturbed, ever since.\n\nYou put your back to a machine that has not turned in fifty years and, for a\nlittle while, you are nobody's prey. The shaking in your hands settles. The\nshallow burns and the chemical stings stop mattering quite so much. You breathe.\n<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n\n<<link \"A clean-looking basin, through the far door\">><<goto \"TheBackflow\">><</link>>\n<<link \"Back to the confluence\">><<goto \"Confluence\">><</link>>\n\n\n/* ---------- CACHES / PUZZLE ---------- */\n\n",
+        "canonicalPlace": {
+          "contentId": "ThePumpRoom",
+          "levelId": "L2",
+          "passageIds": [
+            "ThePumpRoom"
+          ],
+          "tags": [
+            "upper"
+          ],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 89
+          },
+          "requiredPorts": [
+            "ThePumpRoom:exit:0",
+            "ThePumpRoom:exit:1"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "ThePumpRoom",
+            "classification": "place",
+            "contentId": "ThePumpRoom",
+            "levelId": "L2",
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 89,
+              "bodyDigest": "3340853d775a5d32456be9db722588859c4f57c5805f9d9cd495aa4ef9440116"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/if",
+              "/link",
+              "goto",
+              "if",
+              "link",
+              "run",
+              "set"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "ThePumpRoom:exit:0",
+            "passageId": "ThePumpRoom",
+            "targetPassageId": "TheBackflow",
+            "expression": null,
+            "fromContentId": "ThePumpRoom",
+            "toContentId": "TheBackflow",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A clean-looking basin, through the far door\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 108
+            }
+          },
+          {
+            "exitId": "ThePumpRoom:exit:1",
+            "passageId": "ThePumpRoom",
+            "targetPassageId": "Confluence",
+            "expression": null,
+            "fromContentId": "ThePumpRoom",
+            "toContentId": "Confluence",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the confluence\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 109
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheBackflow:exit:0",
+            "passageId": "TheBackflow",
+            "targetPassageId": "ThePumpRoom",
+            "expression": null,
+            "fromContentId": "TheBackflow",
+            "toContentId": "ThePumpRoom",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back away from the basin\"",
+            "precedingActionEffects": [
+              "2"
+            ],
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 315
+            }
+          },
+          {
+            "exitId": "Confluence:exit:4",
+            "passageId": "Confluence",
+            "targetPassageId": "ThePumpRoom",
+            "expression": null,
+            "fromContentId": "Confluence",
+            "toContentId": "ThePumpRoom",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A dry pump-room, off the sump\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer2-trunk-mains.twee",
+              "line": 837
+            }
+          }
+        ],
+        "effects": [
+          {
+            "effectId": "ThePumpRoom:effect:0",
+            "passageId": "ThePumpRoom",
+            "macro": "run",
+            "source": "setup.passTime(setup.REST_TIME)",
+            "conditions": [
+              "$hp lt $maxhp"
+            ],
+            "trigger": "entry",
+            "line": 106
+          },
+          {
+            "effectId": "ThePumpRoom:effect:1",
+            "passageId": "ThePumpRoom",
+            "macro": "set",
+            "source": "$hp to $maxhp",
+            "conditions": [],
+            "trigger": "entry",
+            "line": 106
+          }
+        ],
+        "relevantProtectedRelations": [
+          "l2.pump-far-door"
+        ]
+      },
+      "physicalRoot": "ThePumpRoom",
+      "levelId": "L2",
+      "requiresStoop": false,
+      "requiresYieldingSupport": false,
+      "requiredConfigurationChanges": {
+        "footprint": true,
+        "roof": true,
+        "enclosure": true,
+        "openings": true,
+        "materials": true
+      },
+      "componentMeasurements": {
+        "modules": [
+          {
+            "moduleCatalogue": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+            "moduleId": "floor.tile",
+            "donorForm": "dry-service-cell.gauge-flat",
+            "purpose": "Proposed dry paving geometry only; source-specific dust/brick skin and native proof remain unbuilt.",
+            "moduleCatalogueRef": {
+              "path": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+              "sha256": "d34a73627c45ec657df320ff68938bc3456fc224b0642434543fb2d8764f7553"
+            },
+            "donorGeometry": {
+              "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+              "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+            },
+            "donorVisualManifest": {
+              "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+              "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/gauge-house-service-cell-v1/production.gltf",
+              "sha256": "c04790e166a445e0eaa056484be11cb94ce87d5b2e1c94364f0c1220e6f53d8c"
+            },
+            "moduleRecordSha256": "8be0678203ca7514a131eed86ba0b9fdbbb011b17b53ea21b72b01db7881b7df",
+            "decodedFixedLocalBounds": {
+              "min": {
+                "x": -0.5,
+                "y": -0.5,
+                "h": -0.15000000596046448
+              },
+              "max": {
+                "x": 0.5,
+                "y": 0.5,
+                "h": 0.0
+              }
+            },
+            "decodedFixedSizeM": {
+              "x": 1.0,
+              "y": 1.0,
+              "h": 0.15000000596046448
+            },
+            "uniquePrimitiveRecords": 1,
+            "uniqueTriangles": 12,
+            "originalDonorNodeUses": 9,
+            "activeAccessorIds": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "selectedAccessorStorageBytes": 912,
+            "completeBackingBuffers": [
+              {
+                "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+                "sha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d",
+                "bytes": 29184
+              }
+            ],
+            "completeBackingBytes": 29184,
+            "backingBytesOutsideSelectedAccessors": 28272,
+            "accessorRanges": [
+              {
+                "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+                "start": 0,
+                "end": 288
+              },
+              {
+                "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+                "start": 288,
+                "end": 576
+              },
+              {
+                "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+                "start": 576,
+                "end": 768
+              },
+              {
+                "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+                "start": 768,
+                "end": 912
+              }
+            ],
+            "producedForCandidate": false,
+            "sourceGeometryReuseProved": false,
+            "materialsReusedProved": false,
+            "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+          },
+          {
+            "moduleCatalogue": "assets/room-archetypes/industrial-store-kit-v1/modules.json",
+            "moduleId": "industrial.door-frame",
+            "donorForm": "industrial.dry-cooling-store",
+            "purpose": "Exact frame geometry as a candidate for later source-specific closable doors; no door leaf/state or source crossing supplied.",
+            "moduleCatalogueRef": {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/modules.json",
+              "sha256": "28d2c5e7a6238cd4399479ec4ae8b9a17fc1f9fb513792f4a89d7dec720400c6"
+            },
+            "donorGeometry": {
+              "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+              "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+            },
+            "donorVisualManifest": {
+              "path": "assets/room-archetypes/cooling-iron-store-v1/visual-manifest.json",
+              "sha256": "6958e075c6be01a220243832ad74eb375934f4d9a994f177efd3d91966a393f8"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/cooling-iron-store-v1/production.gltf",
+              "sha256": "9e872677b0d28913d2ca6a4ac6faff3aaaea5a0ea7cfd8a8f5b699cbc89f9600"
+            },
+            "moduleRecordSha256": "a8d1c1eb3591dcc4657f0223cef6db2c467a900ca9405198e0179ff8a323dc7c",
+            "decodedFixedLocalBounds": {
+              "min": {
+                "x": -0.9300000071525574,
+                "y": -0.23999999463558197,
+                "h": 0.0
+              },
+              "max": {
+                "x": 0.9300000071525574,
+                "y": 0.02500000037252903,
+                "h": 2.8299999237060547
+              }
+            },
+            "decodedFixedSizeM": {
+              "x": 1.8600000143051147,
+              "y": 0.264999995008111,
+              "h": 2.8299999237060547
+            },
+            "uniquePrimitiveRecords": 3,
+            "uniqueTriangles": 36,
+            "originalDonorNodeUses": 6,
+            "activeAccessorIds": [
+              536,
+              537,
+              538,
+              539,
+              540,
+              541,
+              542,
+              543,
+              544,
+              545,
+              546,
+              547
+            ],
+            "selectedAccessorStorageBytes": 2736,
+            "completeBackingBuffers": [
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f",
+                "bytes": 172368
+              }
+            ],
+            "completeBackingBytes": 172368,
+            "backingBytesOutsideSelectedAccessors": 169632,
+            "accessorRanges": [
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 167808,
+                "end": 168096
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 168096,
+                "end": 168384
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 168384,
+                "end": 168576
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 168576,
+                "end": 168720
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 168720,
+                "end": 169008
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 169008,
+                "end": 169296
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 169296,
+                "end": 169488
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 169488,
+                "end": 169632
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 169632,
+                "end": 169920
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 169920,
+                "end": 170208
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 170208,
+                "end": 170400
+              },
+              {
+                "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+                "start": 170400,
+                "end": 170544
+              }
+            ],
+            "producedForCandidate": false,
+            "sourceGeometryReuseProved": false,
+            "materialsReusedProved": false,
+            "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+          }
+        ],
+        "total": {
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+              "sha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d",
+              "bytes": 29184
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f",
+              "bytes": 172368
+            }
+          ],
+          "selectedAccessorStorageBytes": 3648,
+          "completeReachableBackingBufferBytes": 201552,
+          "backingBytesOutsideSelectedAccessors": 197904,
+          "uniqueFutureEncodedGeometryBytes": null,
+          "newGeometryProducedBytes": 0,
+          "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+        }
+      },
+      "sourceDoorwayCount": null,
+      "transformPolicy": {
+        "scale": 1,
+        "mirror": false,
+        "properQuarterTurnsOnly": true
+      },
+      "localProposedFloorId": null,
+      "assemblyFloorId": null,
+      "nativeFloorId": null,
+      "queryWitnesses": [],
+      "futureUniqueEncodedGeometryBytes": null,
+      "bodyPathProved": false,
+      "fullLaneProved": false,
+      "contentsFitProved": false,
+      "sourceEntryBound": false,
+      "effectsExecuted": false,
+      "nativeProviderProved": false,
+      "performanceProved": false,
+      "newBindingAdopted": false,
+      "wholeRoomFitProved": false,
+      "materialReuseProved": false
+    },
+    {
+      "contentId": "TheFortuneTeller",
+      "decision": "configuration",
+      "preferredOption": "enclosed-velvet-tent-configuration",
+      "preferredDonor": "frontage.closed-quiet-awning",
+      "sourceFit": "A full heavy velvet/star enclosure with a falling flap and a hushed interior. Timber frontage pieces are construction references, not an exact tent.",
+      "sourceWitnesses": [
+        "cloth heavy enough",
+        "the flap falls behind you",
+        "setup.isDim()",
+        "$fortuneClue",
+        "<<corrupt \"head\" \"pig\" 4>>"
+      ],
+      "options": [
+        {
+          "archetypeId": "frontage.closed-quiet-awning",
+          "decision": "preferred component configuration reference",
+          "accuracy": "Useful fixed timber posts/beam, but the old closed boards plus open awning cannot become an enclosed heavy cloth tent by reskinning.",
+          "reuse": "Keep post/3.6m beam geometry at fixed size where it fits; full cloth enclosure, sag, flap, star/velvet skins and finite interior support require new authoring.",
+          "referenceCost": {
+            "archetypeId": "frontage.closed-quiet-awning",
+            "referenceContentIds": [
+              "TheQuietBooth"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+              "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json",
+              "sha256": "a53e827de0cdc6698c4d798e95f45dceea240ee6fae81c2cb980ad08f4f2ae8a"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/production.gltf",
+              "sha256": "9dbb285e0f98feed98ed8c348ac65e69755c3d4c9129546ab82663e91676104d"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4",
+                "byteLength": 81408
+              }
+            ],
+            "declaredGeometryBufferBytes": 81408,
+            "activeSceneAccessorStorageBytes": 81408,
+            "declaredBufferBytesOutsideActiveAccessors": 0,
+            "activeUniquePrimitiveRecords": 64,
+            "activeAccessorIds": 256,
+            "primitiveNodeUses": 251,
+            "expandedTriangleCount": 3012,
+            "runtimeResourceBytes": 433795,
+            "runtimeResourceCount": 6,
+            "imageBytes": 147691,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        },
+        {
+          "archetypeId": "frontage.open-lost-found-counter",
+          "decision": "reject exact shell",
+          "accuracy": "The open customer frontage and0.97m counter are not a player doorway or the tent interior.",
+          "reuse": "Shared post geometry may be referenced; no behind-counter standing passage, back door or Keeper/loot/rope semantics transfer.",
+          "referenceCost": {
+            "archetypeId": "frontage.open-lost-found-counter",
+            "referenceContentIds": [
+              "TheLostAndFound"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/lost-found-frontage-v1/geometry.json",
+              "sha256": "ccf736b6dc3394a96156d3895c283109d2127a56872750d05075b8abe1191362"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/lost-found-frontage-v1/visual-manifest.json",
+              "sha256": "78c35df4fa8163568d93c0fc2bbd4cbc8e6f69fb6d2d49d68096b7b960a62fd0"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/lost-found-frontage-v1/production.gltf",
+              "sha256": "ba8863e30a3aa2d2d10c9362f6f82de2db5823ed39577db2c85ef3b0b335d6a5"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4",
+                "byteLength": 81408
+              },
+              {
+                "path": "assets/room-archetypes/lost-found-frontage-v1/production-unique.bin",
+                "sha256": "5ed25fc23b6de8e7f7b630f7891b37e1ee4b0122284227229bf9f517e99a48ae",
+                "byteLength": 237840
+              }
+            ],
+            "declaredGeometryBufferBytes": 319248,
+            "activeSceneAccessorStorageBytes": 317424,
+            "declaredBufferBytesOutsideActiveAccessors": 1824,
+            "activeUniquePrimitiveRecords": 247,
+            "activeAccessorIds": 988,
+            "primitiveNodeUses": 370,
+            "expandedTriangleCount": 4440,
+            "runtimeResourceBytes": 945456,
+            "runtimeResourceCount": 7,
+            "imageBytes": 146704,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        }
+      ],
+      "components": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+          "moduleId": "frontage.post",
+          "donorForm": "frontage.closed-quiet-awning",
+          "purpose": "Fixed timber geometry candidate; no claim that cloth sag/standing clearance is already proved."
+        },
+        {
+          "moduleCatalogue": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+          "moduleId": "frontage.front-beam",
+          "donorForm": "frontage.closed-quiet-awning",
+          "purpose": "Existing3.6m beam at fixed size for the new enclosing tent interpretation; no scaling of the shorter LAF beam."
+        }
+      ],
+      "proposedMeasure": {
+        "widthM": 3.6,
+        "lengthM": 3.6,
+        "peakM": 3.1,
+        "targetLaneWidthM": 1,
+        "targetLaneHeightM": 2.4,
+        "policy": "New plan target, not measured cloth clearance. Lowest roof/hem/flap and floor need authoring."
+      },
+      "approachRoles": [
+        "Proposed single public flap for both source directions; actual exterior routes remain independent and unbound"
+      ],
+      "emptyReservations": [
+        "Heavy enclosing velvet/star cloth and falling flap",
+        "Shrouded teller, clouded glass, table, visitor chair and candle"
+      ],
+      "futureEvidence": [
+        "Measure enclosing fabric/sag, beam/post solids and finite interior/customer support before any standing path claim.",
+        "Preserve setup.isDim/fortuneClue branches, clue-setting and optional head/pig4 action as exact unexecuted data.",
+        "Two semantic exits can share the proposed flap; source text does not prove doorway count or outside routing."
+      ],
+      "artAppearanceReading": "Heavy grimy plum/rust velvet with worn gold stars and a hushed full enclosure, distinct from an open timber/canvas frontage. Cast/props are reserved.",
+      "costConclusion": "Two timber parts use1,824B but retain81,408B of backing data. Useful fixed construction references do not prove whole-tent fit or file/runtime savings; new enclosing cloth and skins remain unproduced.",
+      "source": {
+        "art": {
+          "contentId": "TheFortuneTeller",
+          "levelId": "L6",
+          "passageIds": [
+            "TheFortuneTeller"
+          ],
+          "physicalLocationId": "TheFortuneTeller",
+          "disposition": {
+            "kind": "fortune-teller-tent",
+            "physicalLocationId": "TheFortuneTeller",
+            "reason": "Heavy velvet/star tent with one shrouded teller, clouded glass and an empty visitor chair; opening invitation before reading. Later accurate/doom/dim clue branches remain events in the same tent, not new rooms."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L6/TheFortuneTeller-v1.png",
+            "sha256": "4e8db05e32d4748e03d978c2febb6384c904cb3d0aead3ad1561bdb28388b5bc"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L6/TheFortuneTeller/v1.record.json",
+            "sha256": "5409471f3b09c8caee353a458adc5ab069df06fbddba13e8e73ea3251414675c"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer6-shambles.twee",
+            "span": {
+              "startLine": 1384,
+              "endLine": 1442
+            },
+            "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+            "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+            "passageSha256": "76a0dfeff82fa8fc87965dd90018c07184c2f78d0296cef2e0ce218ade9e9e3f",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheFortuneTeller.twee"
+          }
+        },
+        "aliasChain": [
+          "TheFortuneTeller"
+        ],
+        "resolvedPhysicalRoot": "TheFortuneTeller",
+        "fullOriginalText": ":: TheFortuneTeller [carnival]\nThe fortune-teller's tent is hung with the usual velvet and stars, the cloth heavy enough\nto swallow the midway's noise to a hush the moment the flap falls behind you, and the teller\ninside is the usual shrouded shape over the usual clouded glass, a beckoning hand and a low\n//sit, sit, give me your hand.// Everything about it is the cheap stock-in-trade of every\nfairground seer you have ever walked past and not believed.\n\n<<if setup.isDim()>>\n<<if $fortuneClue>>\nThe shrouded shape turns your way and finds you, still, beyond its reach — the one mark it cannot\nfrighten — and there is nothing more it can do for a mind like yours. It gave you the one true thing\nthat would fit, and it fit, and that is the whole of its trade with you. //Mind the fat,// it says, the\ncandle gutters, and the seance is over.\n<<else>>\nYou give it your hand, and it reads your past back to you — the night by the drain, the sack coming\ndown, the long way down after — surgically, the way it reads everyone. And then it turns your palm to\nthe candle to tell you the rest, the part that has not happened yet, and the patter drops out of its\nvoice, and gently, exactly, it begins to tell you how this ends.\n\nAnd it slides off you like water off oilcloth. You hear the words. You cannot make them into a shape.\nA future is a thing you hold in the mind and turn over, and there is less and less of your mind to turn\nit in, so the worst news a soul could be handed simply will not go in — it beads on the surface of you\nand runs off and is gone. The teller stops. The shroud turns your way, and for the first time the\nterrible gentleness is for *itself*: it has met the one mark it cannot frighten, and that frightens\n*it*, a little, in whatever it keeps where a heart would go.\n\nThen it does the thing it does for no one with the wit left to be wounded by knowing. It leans close\nand gives you, in place of the doom, the one true thing small enough to stick — shaped plain and slow\nto fit what is left of you. //The way up is sealed over with fat,// it says, //and fat takes a fire.\nCarry one up. That much you can hold.// And you can. It is small enough. It stays.\n<<set $fortuneClue to true>>\n<</if>>\n<<else>>\nYou give it your hand because that is what the tent is for, expecting the patter — the tall\ndark warnings, the soft flattering nothings — and instead it tells you your fortune *right*.\nNot vaguely right; not flatteringly right. Specifically, surgically right: about the night\nby the drain and the sack coming down and the long way down after, about the bargains and\nthe marks, about things you have told no one because there has been no one to tell, named\nback to you in order.\n\nThen it turns your palm to the candlelight, and goes quiet, and the patter drops out of its\nvoice entirely. And it tells you the rest — the part that hasn't happened yet — in a voice\ngone suddenly, terribly gentle, the way you'd gentle your voice for someone you had bad news\nfor. You take your hand back fast. Not fast enough. Not nearly fast enough to un-hear how\nthis is likely to end.\n\n<<linkreplace \"Turn your palm back. Ask to hear the rest.\">>\n<<corrupt \"head\" \"pig\" 4>>\nYou give it your hand again and it tells you the rest, all of it, the exact shape of how this ends,\nand the knowing goes into you and cannot be un-known — and the worst of it is the small relief that\ncomes with it, the relief of a thing decided, a part of you glad to stop fighting a finish it can\nfinally see.\n<</linkreplace>>\n<</if>>\n\n<<link \"On, to a puppet show\">><<goto \"ThePuppetShow\">><</link>>\n<<link \"Back to the carousel\">><<goto \"TheCarousel\">><</link>>\n\n\n",
+        "canonicalPlace": {
+          "contentId": "TheFortuneTeller",
+          "levelId": "L6",
+          "passageIds": [
+            "TheFortuneTeller"
+          ],
+          "tags": [
+            "carnival"
+          ],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1384
+          },
+          "requiredPorts": [
+            "TheFortuneTeller:exit:0",
+            "TheFortuneTeller:exit:1"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheFortuneTeller",
+            "classification": "place",
+            "contentId": "TheFortuneTeller",
+            "levelId": "L6",
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1384,
+              "bodyDigest": "cdb0f555ed3e0d7a0bf780b8e3ebe625c819f9ba338f8067c40d17249a327dda"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/if",
+              "/link",
+              "/linkreplace",
+              "corrupt",
+              "else",
+              "goto",
+              "if",
+              "link",
+              "linkreplace",
+              "set"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheFortuneTeller:exit:0",
+            "passageId": "TheFortuneTeller",
+            "targetPassageId": "ThePuppetShow",
+            "expression": null,
+            "fromContentId": "TheFortuneTeller",
+            "toContentId": "ThePuppetShow",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"On, to a puppet show\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1440
+            }
+          },
+          {
+            "exitId": "TheFortuneTeller:exit:1",
+            "passageId": "TheFortuneTeller",
+            "targetPassageId": "TheCarousel",
+            "expression": null,
+            "fromContentId": "TheFortuneTeller",
+            "toContentId": "TheCarousel",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the carousel\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1441
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheCarousel:exit:0",
+            "passageId": "TheCarousel",
+            "targetPassageId": "TheFortuneTeller",
+            "expression": null,
+            "fromContentId": "TheCarousel",
+            "toContentId": "TheFortuneTeller",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"On, to a fortune-teller's tent\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1381
+            }
+          },
+          {
+            "exitId": "ThePuppetShow:exit:1",
+            "passageId": "ThePuppetShow",
+            "targetPassageId": "TheFortuneTeller",
+            "expression": null,
+            "fromContentId": "ThePuppetShow",
+            "toContentId": "TheFortuneTeller",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the fortune-teller\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer6-shambles.twee",
+              "line": 1472
+            }
+          }
+        ],
+        "effects": [
+          {
+            "effectId": "TheFortuneTeller:effect:0",
+            "passageId": "TheFortuneTeller",
+            "macro": "set",
+            "source": "$fortuneClue to true",
+            "conditions": [
+              "setup.isDim()",
+              "not ($fortuneClue)"
+            ],
+            "trigger": "entry",
+            "line": 1415
+          },
+          {
+            "effectId": "TheFortuneTeller:effect:1",
+            "passageId": "TheFortuneTeller",
+            "macro": "corrupt",
+            "source": "\"head\" \"pig\" 4",
+            "conditions": [
+              "not (setup.isDim())"
+            ],
+            "trigger": "action",
+            "line": 1432
+          }
+        ],
+        "relevantProtectedRelations": []
+      },
+      "physicalRoot": "TheFortuneTeller",
+      "levelId": "L6",
+      "requiresStoop": false,
+      "requiresYieldingSupport": false,
+      "requiredConfigurationChanges": {
+        "footprint": true,
+        "roof": true,
+        "enclosure": true,
+        "openings": true,
+        "materials": true
+      },
+      "componentMeasurements": {
+        "modules": [
+          {
+            "moduleCatalogue": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+            "moduleId": "frontage.post",
+            "donorForm": "frontage.closed-quiet-awning",
+            "purpose": "Fixed timber geometry candidate; no claim that cloth sag/standing clearance is already proved.",
+            "moduleCatalogueRef": {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+              "sha256": "dc307b930533c32fa560e2769bac42ec2b85af7f9397640e7936f950cbfc4b5d"
+            },
+            "donorGeometry": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+              "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+            },
+            "donorVisualManifest": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json",
+              "sha256": "a53e827de0cdc6698c4d798e95f45dceea240ee6fae81c2cb980ad08f4f2ae8a"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/production.gltf",
+              "sha256": "9dbb285e0f98feed98ed8c348ac65e69755c3d4c9129546ab82663e91676104d"
+            },
+            "moduleRecordSha256": "6b8d0bff03aa2354f4e381aaffb805804aa987a83851ea30f2cd10757cbab7f8",
+            "decodedFixedLocalBounds": {
+              "min": {
+                "x": -0.07999999821186066,
+                "y": -0.07999999821186066,
+                "h": 0.0
+              },
+              "max": {
+                "x": 0.07999999821186066,
+                "y": 0.07999999821186066,
+                "h": 2.6500000953674316
+              }
+            },
+            "decodedFixedSizeM": {
+              "x": 0.1599999964237213,
+              "y": 0.1599999964237213,
+              "h": 2.6500000953674316
+            },
+            "uniquePrimitiveRecords": 1,
+            "uniqueTriangles": 12,
+            "originalDonorNodeUses": 2,
+            "activeAccessorIds": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "selectedAccessorStorageBytes": 912,
+            "completeBackingBuffers": [
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4",
+                "bytes": 81408
+              }
+            ],
+            "completeBackingBytes": 81408,
+            "backingBytesOutsideSelectedAccessors": 80496,
+            "accessorRanges": [
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "start": 912,
+                "end": 1200
+              },
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "start": 1200,
+                "end": 1488
+              },
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "start": 1488,
+                "end": 1680
+              },
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "start": 1680,
+                "end": 1824
+              }
+            ],
+            "producedForCandidate": false,
+            "sourceGeometryReuseProved": false,
+            "materialsReusedProved": false,
+            "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+          },
+          {
+            "moduleCatalogue": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+            "moduleId": "frontage.front-beam",
+            "donorForm": "frontage.closed-quiet-awning",
+            "purpose": "Existing3.6m beam at fixed size for the new enclosing tent interpretation; no scaling of the shorter LAF beam.",
+            "moduleCatalogueRef": {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+              "sha256": "dc307b930533c32fa560e2769bac42ec2b85af7f9397640e7936f950cbfc4b5d"
+            },
+            "donorGeometry": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+              "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+            },
+            "donorVisualManifest": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json",
+              "sha256": "a53e827de0cdc6698c4d798e95f45dceea240ee6fae81c2cb980ad08f4f2ae8a"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/quiet-booth-frontage-v1/production.gltf",
+              "sha256": "9dbb285e0f98feed98ed8c348ac65e69755c3d4c9129546ab82663e91676104d"
+            },
+            "moduleRecordSha256": "37fb6c58af07143d4bb3823b60b6d87097676bad1b02f0a7a4338f97512508b4",
+            "decodedFixedLocalBounds": {
+              "min": {
+                "x": -1.7999999523162842,
+                "y": -0.07000000029802322,
+                "h": 0.0
+              },
+              "max": {
+                "x": 1.7999999523162842,
+                "y": 0.07000000029802322,
+                "h": 0.11999999731779099
+              }
+            },
+            "decodedFixedSizeM": {
+              "x": 3.5999999046325684,
+              "y": 0.14000000059604645,
+              "h": 0.11999999731779099
+            },
+            "uniquePrimitiveRecords": 1,
+            "uniqueTriangles": 12,
+            "originalDonorNodeUses": 1,
+            "activeAccessorIds": [
+              8,
+              9,
+              10,
+              11
+            ],
+            "selectedAccessorStorageBytes": 912,
+            "completeBackingBuffers": [
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4",
+                "bytes": 81408
+              }
+            ],
+            "completeBackingBytes": 81408,
+            "backingBytesOutsideSelectedAccessors": 80496,
+            "accessorRanges": [
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "start": 1824,
+                "end": 2112
+              },
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "start": 2112,
+                "end": 2400
+              },
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "start": 2400,
+                "end": 2592
+              },
+              {
+                "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+                "start": 2592,
+                "end": 2736
+              }
+            ],
+            "producedForCandidate": false,
+            "sourceGeometryReuseProved": false,
+            "materialsReusedProved": false,
+            "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+          }
+        ],
+        "total": {
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4",
+              "bytes": 81408
+            }
+          ],
+          "selectedAccessorStorageBytes": 1824,
+          "completeReachableBackingBufferBytes": 81408,
+          "backingBytesOutsideSelectedAccessors": 79584,
+          "uniqueFutureEncodedGeometryBytes": null,
+          "newGeometryProducedBytes": 0,
+          "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+        }
+      },
+      "sourceDoorwayCount": null,
+      "transformPolicy": {
+        "scale": 1,
+        "mirror": false,
+        "properQuarterTurnsOnly": true
+      },
+      "localProposedFloorId": null,
+      "assemblyFloorId": null,
+      "nativeFloorId": null,
+      "queryWitnesses": [],
+      "futureUniqueEncodedGeometryBytes": null,
+      "bodyPathProved": false,
+      "fullLaneProved": false,
+      "contentsFitProved": false,
+      "sourceEntryBound": false,
+      "effectsExecuted": false,
+      "nativeProviderProved": false,
+      "performanceProved": false,
+      "newBindingAdopted": false,
+      "wholeRoomFitProved": false,
+      "materialReuseProved": false
+    },
+    {
+      "contentId": "TheSulphurHoard",
+      "decision": "configuration",
+      "preferredOption": "grown-hoard-configuration",
+      "preferredDonor": "mineral.grown-yellow-hall",
+      "sourceFit": "An accreted chamber of intergrown tooth-to-door-scale crystals and fallen shards; two independent Court/YellowHall directions and exact CORE fetch behavior.",
+      "sourceWitnesses": [
+        "Nothing here was placed.",
+        "floor crunches with the shards",
+        "Toward the court of the pigs",
+        "Back to the yellow hall"
+      ],
+      "options": [
+        {
+          "archetypeId": "mineral.grown-yellow-hall",
+          "decision": "preferred grown configuration reference",
+          "accuracy": "The continuous grown enclosure is a suitable regional reference; its exact three apertures/long hall and smooth empty margins are not a measured hoard of intergrowth and shards.",
+          "reuse": "Consider basal/threshold geometry at fixed size and unique grown transitions; do not erase a Hall aperture to label the result exact. Two source links alone are not a door-count theorem.",
+          "referenceCost": {
+            "archetypeId": "mineral.grown-yellow-hall",
+            "referenceContentIds": [
+              "TheYellowHall"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/yellowhall-grown-vault-v1/geometry.json",
+              "sha256": "3b08f49bb5845b0b4b8742cbfcb2237de005bcc40eea5d3dae8b7e8d1c8eca6f"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/yellowhall-grown-vault-v1/visual-manifest.json",
+              "sha256": "0c14974ba6d5d7a6ed971a1acad223bab688d0728539fcd4425bee41cfb7ebfd"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/yellowhall-grown-vault-v1/production.gltf",
+              "sha256": "f0481021f826ce7e3c67f4281e82871e98bf1ee66d9e5c608ca0469d083fdd5d"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3",
+                "byteLength": 157344
+              },
+              {
+                "path": "assets/room-archetypes/yellowhall-grown-vault-v1/production-unique.bin",
+                "sha256": "e5c0c921be796cdc465303e7c022d5170d2ea9c11e5c57b5451f0934503b8095",
+                "byteLength": 1346784
+              }
+            ],
+            "declaredGeometryBufferBytes": 1504128,
+            "activeSceneAccessorStorageBytes": 1348608,
+            "declaredBufferBytesOutsideActiveAccessors": 155520,
+            "activeUniquePrimitiveRecords": 674,
+            "activeAccessorIds": 2688,
+            "primitiveNodeUses": 675,
+            "expandedTriangleCount": 12580,
+            "runtimeResourceBytes": 2958072,
+            "runtimeResourceCount": 7,
+            "imageBytes": 141073,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        },
+        {
+          "archetypeId": "mineral.cold-hard-shelf",
+          "decision": "reject exact shell",
+          "accuracy": "An open hard cold shelf does not enclose the grown chamber or supply source-specific fragment/growth footing.",
+          "reuse": "Its basal slab and threshold are exact fixed geometry candidates only; no hard-floor support/automatic rest or source permission transfers.",
+          "referenceCost": {
+            "archetypeId": "mineral.cold-hard-shelf",
+            "referenceContentIds": [
+              "TheCrust"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+              "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/crust-cold-shelf-v1/visual-manifest.json",
+              "sha256": "8270fc47b3fa029f885edd5674144b2ea4f1e2afe111c6840f455e52ed31d0be"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/crust-cold-shelf-v1/production.gltf",
+              "sha256": "1a45bcb0704788f06f5ea71d2d17a5c1a7fff94cce11e69b690238e39d1e0130"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3",
+                "byteLength": 157344
+              }
+            ],
+            "declaredGeometryBufferBytes": 157344,
+            "activeSceneAccessorStorageBytes": 157344,
+            "declaredBufferBytesOutsideActiveAccessors": 0,
+            "activeUniquePrimitiveRecords": 122,
+            "activeAccessorIds": 488,
+            "primitiveNodeUses": 387,
+            "expandedTriangleCount": 4644,
+            "runtimeResourceBytes": 621254,
+            "runtimeResourceCount": 5,
+            "imageBytes": 107709,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        }
+      ],
+      "components": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+          "moduleId": "mineral.basal-slab-4800",
+          "donorForm": "mineral.cold-hard-shelf",
+          "purpose": "Candidate underlying4.8m basal construction only; firm paths around shards/growth are unproved."
+        },
+        {
+          "moduleCatalogue": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+          "moduleId": "mineral.threshold-strip-2400",
+          "donorForm": "mineral.cold-hard-shelf",
+          "purpose": "Fixed2.4m threshold geometry candidate; no Court/YellowHall counterpart, outer support or source crossing is bound."
+        }
+      ],
+      "proposedMeasure": {
+        "widthM": 9.6,
+        "lengthM": 9.6,
+        "crownM": 6.8,
+        "targetLaneWidthM": 1,
+        "targetLaneHeightM": 2.4,
+        "policy": "New growth-chamber hypothesis. Four unchanged4.8m slabs could inform a basal configuration, but no floor/stock/path is supplied. Crystal size, firm margins and material behavior remain unmeasured."
+      },
+      "approachRoles": [
+        "Court approach region",
+        "Independent YellowHall return region; their angles/count of physical doors are unknown"
+      ],
+      "emptyReservations": [
+        "Intergrown crystal and fallen-shard volumes",
+        "Coin narrative and vent glow/material response"
+      ],
+      "futureEvidence": [
+        "Measure grown enclosure/transitions and actual firm clearance around future intergrowth/shards; no automatic water/void bridging.",
+        "Retain Court/YellowHall source IDs and sulphurHoardLooted branches.",
+        "Original CORE find is8..13coins with no fresh field, through goodfind fetch; no automatic entry or Tallow fresh:true transfer."
+      ],
+      "artAppearanceReading": "Overlapping golden facets and grown crust with rough shard-strewn footing; crystal extent/counts and material glow are illustration choices, not implemented optics or items.",
+      "costConclusion": "Basal/threshold references use1,824B while charging157,344B, including155,520B unused. Prefer unique grown transitions and honest full-buffer accounting; no automatic packing/trim or whole-room saving.",
+      "source": {
+        "art": {
+          "contentId": "TheSulphurHoard",
+          "levelId": "L9",
+          "passageIds": [
+            "TheSulphurHoard"
+          ],
+          "physicalLocationId": "TheSulphurHoard",
+          "disposition": {
+            "kind": "grown-crystal-hoard-chamber",
+            "physicalLocationId": "TheSulphurHoard",
+            "reason": "Initial unlooted chamber of clear golden faceted accretions from tooth to door scale, fallen shards and dull trade coin. No guard, container shop display, collecting hand or performed loot. Court/YellowHall connections remain source; exact facets/habit, stock count and physical layout are illustrative."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L9/TheSulphurHoard-v1.png",
+            "sha256": "a4a12fb247dfe22f8b18ff9ed0a8b41ccf0ef10b8c5e18e33eda245d50259865"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L9/TheSulphurHoard/v1.record.json",
+            "sha256": "9085c4844d8527d027d7920df689809bab2159c6b069cf706397cfbf9ec51cf6"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer9-sulphur-deep.twee",
+            "span": {
+              "startLine": 235,
+              "endLine": 264
+            },
+            "fileSha256": "59e8e8b09e6a90d419d485cb7357314ab9f1c4180a676bcdbc56eb69c9a1539c",
+            "gitBlob": "94afe2a8c0e1ff960b4dc04896e148ab50ff8246",
+            "passageSha256": "f961ebc73b985359ce1913d5119bc555d3bf5c53d417f1a1f6a46589ffadc851",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L9-TheSulphurHoard.twee"
+          }
+        },
+        "aliasChain": [
+          "TheSulphurHoard"
+        ],
+        "resolvedPhysicalRoot": "TheSulphurHoard",
+        "fullOriginalText": ":: TheSulphurHoard [hell]\nThe castle keeps a hoard, the way the deep things all keep hoards, and the lord's is\nsulphur made jewel: native crystals grown clear and golden in the vents' slow heat, the one\nbeautiful thing the poison makes, racked and heaped and glittering.\n\nCloser, the scale of it opens out — not a chest of treasure but a chamber of it, crystals the\nsize of teeth and crystals the size of doors, faceted and lamp-yellow and lit from inside by\nnothing, throwing back the vent-glow in ten thousand small fires. They have grown into and over\neach other the way the whole castle grew, slow and patient and never once disturbed, and the\nfloor crunches with the shards of the ones that grew too heavy and fell. Nothing here was placed.\nIt accreted, the way wealth accretes, by simply never spending.\n\nAnd salted through it, because down here everything is salted through with it, the cold coin of\nthe farm's long trade — dull metal among the golden glitter, the only thing in the room a hand\nfrom the world above would know how to use, and the only thing in the room nobody down here ever\nwants.\n\n<<if $sulphurHoardLooted>>\nYou've been back for the coin and left the crystal. It is beautiful, and it is sulphur, and you\nhave learned to leave the beautiful things of hell exactly where they lie.\n<<else>>\nThe cold coin of the farm's long trade is salted through the hoard, bright among the canary-\nyellow jewels of crusted sulphur — nobody guarding what nobody down here can spend, for whoever's\nmoved to come back and take it.\n<</if>>\n\n<<link \"Toward the court of the pigs\">><<goto \"TheCourt\">><</link>>\n<<link \"Back to the yellow hall\">><<goto \"TheYellowHall\">><</link>>\n\n\n",
+        "canonicalPlace": {
+          "contentId": "TheSulphurHoard",
+          "levelId": "L9",
+          "passageIds": [
+            "TheSulphurHoard"
+          ],
+          "tags": [
+            "hell"
+          ],
+          "source": {
+            "path": "src/layer9-sulphur-deep.twee",
+            "line": 235
+          },
+          "requiredPorts": [
+            "TheSulphurHoard:exit:0",
+            "TheSulphurHoard:exit:1"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheSulphurHoard",
+            "classification": "place",
+            "contentId": "TheSulphurHoard",
+            "levelId": "L9",
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 235,
+              "bodyDigest": "ed2f0a6b23e07ffeb814c0ea9fadce6ab5b3b580aa1710806956dcdac8d5bf50"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/if",
+              "/link",
+              "else",
+              "goto",
+              "if",
+              "link"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheSulphurHoard:exit:0",
+            "passageId": "TheSulphurHoard",
+            "targetPassageId": "TheCourt",
+            "expression": null,
+            "fromContentId": "TheSulphurHoard",
+            "toContentId": "TheCourt",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Toward the court of the pigs\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 262
+            }
+          },
+          {
+            "exitId": "TheSulphurHoard:exit:1",
+            "passageId": "TheSulphurHoard",
+            "targetPassageId": "TheYellowHall",
+            "expression": null,
+            "fromContentId": "TheSulphurHoard",
+            "toContentId": "TheYellowHall",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the yellow hall\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 263
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheTribute:exit:1",
+            "passageId": "TheTribute",
+            "targetPassageId": "TheSulphurHoard",
+            "expression": null,
+            "fromContentId": "TheTribute",
+            "toContentId": "TheSulphurHoard",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the sulphur-hoard\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 323
+            }
+          },
+          {
+            "exitId": "TheYellowHall:exit:1",
+            "passageId": "TheYellowHall",
+            "targetPassageId": "TheSulphurHoard",
+            "expression": null,
+            "fromContentId": "TheYellowHall",
+            "toContentId": "TheSulphurHoard",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A glittering hoard, off the hall\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer9-sulphur-deep.twee",
+              "line": 457
+            }
+          }
+        ],
+        "effects": [],
+        "relevantProtectedRelations": []
+      },
+      "physicalRoot": "TheSulphurHoard",
+      "levelId": "L9",
+      "requiresStoop": false,
+      "requiresYieldingSupport": false,
+      "requiredConfigurationChanges": {
+        "footprint": true,
+        "roof": true,
+        "enclosure": true,
+        "openings": true,
+        "materials": true
+      },
+      "componentMeasurements": {
+        "modules": [
+          {
+            "moduleCatalogue": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+            "moduleId": "mineral.basal-slab-4800",
+            "donorForm": "mineral.cold-hard-shelf",
+            "purpose": "Candidate underlying4.8m basal construction only; firm paths around shards/growth are unproved.",
+            "moduleCatalogueRef": {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+              "sha256": "d8054d6d1568e1d707d9cf0a3074c3948195a3c56d0fd46e6d24d7ed93b257ba"
+            },
+            "donorGeometry": {
+              "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+              "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+            },
+            "donorVisualManifest": {
+              "path": "assets/room-archetypes/crust-cold-shelf-v1/visual-manifest.json",
+              "sha256": "8270fc47b3fa029f885edd5674144b2ea4f1e2afe111c6840f455e52ed31d0be"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/crust-cold-shelf-v1/production.gltf",
+              "sha256": "1a45bcb0704788f06f5ea71d2d17a5c1a7fff94cce11e69b690238e39d1e0130"
+            },
+            "moduleRecordSha256": "3751ef99a9b8d2411aedf5e036f65519b8a117a1c50eca2e220bd5d3324fc00e",
+            "decodedFixedLocalBounds": {
+              "min": {
+                "x": -2.4000000953674316,
+                "y": -2.4000000953674316,
+                "h": -0.23999999463558197
+              },
+              "max": {
+                "x": 2.4000000953674316,
+                "y": 2.4000000953674316,
+                "h": 0.0
+              }
+            },
+            "decodedFixedSizeM": {
+              "x": 4.800000190734863,
+              "y": 4.800000190734863,
+              "h": 0.23999999463558197
+            },
+            "uniquePrimitiveRecords": 1,
+            "uniqueTriangles": 12,
+            "originalDonorNodeUses": 1,
+            "activeAccessorIds": [
+              0,
+              1,
+              2,
+              3
+            ],
+            "selectedAccessorStorageBytes": 912,
+            "completeBackingBuffers": [
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3",
+                "bytes": 157344
+              }
+            ],
+            "completeBackingBytes": 157344,
+            "backingBytesOutsideSelectedAccessors": 156432,
+            "accessorRanges": [
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "start": 0,
+                "end": 288
+              },
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "start": 288,
+                "end": 576
+              },
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "start": 576,
+                "end": 768
+              },
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "start": 768,
+                "end": 912
+              }
+            ],
+            "producedForCandidate": false,
+            "sourceGeometryReuseProved": false,
+            "materialsReusedProved": false,
+            "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+          },
+          {
+            "moduleCatalogue": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+            "moduleId": "mineral.threshold-strip-2400",
+            "donorForm": "mineral.cold-hard-shelf",
+            "purpose": "Fixed2.4m threshold geometry candidate; no Court/YellowHall counterpart, outer support or source crossing is bound.",
+            "moduleCatalogueRef": {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+              "sha256": "d8054d6d1568e1d707d9cf0a3074c3948195a3c56d0fd46e6d24d7ed93b257ba"
+            },
+            "donorGeometry": {
+              "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+              "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+            },
+            "donorVisualManifest": {
+              "path": "assets/room-archetypes/crust-cold-shelf-v1/visual-manifest.json",
+              "sha256": "8270fc47b3fa029f885edd5674144b2ea4f1e2afe111c6840f455e52ed31d0be"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/crust-cold-shelf-v1/production.gltf",
+              "sha256": "1a45bcb0704788f06f5ea71d2d17a5c1a7fff94cce11e69b690238e39d1e0130"
+            },
+            "moduleRecordSha256": "8ac1ce8c583f90701a701622b52466d4be8db1e11ae383f5792821404a605893",
+            "decodedFixedLocalBounds": {
+              "min": {
+                "x": -1.2000000476837158,
+                "y": -0.30000001192092896,
+                "h": -0.23999999463558197
+              },
+              "max": {
+                "x": 1.2000000476837158,
+                "y": 0.0,
+                "h": 0.0
+              }
+            },
+            "decodedFixedSizeM": {
+              "x": 2.4000000953674316,
+              "y": 0.30000001192092896,
+              "h": 0.23999999463558197
+            },
+            "uniquePrimitiveRecords": 1,
+            "uniqueTriangles": 12,
+            "originalDonorNodeUses": 2,
+            "activeAccessorIds": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "selectedAccessorStorageBytes": 912,
+            "completeBackingBuffers": [
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3",
+                "bytes": 157344
+              }
+            ],
+            "completeBackingBytes": 157344,
+            "backingBytesOutsideSelectedAccessors": 156432,
+            "accessorRanges": [
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "start": 912,
+                "end": 1200
+              },
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "start": 1200,
+                "end": 1488
+              },
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "start": 1488,
+                "end": 1680
+              },
+              {
+                "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+                "start": 1680,
+                "end": 1824
+              }
+            ],
+            "producedForCandidate": false,
+            "sourceGeometryReuseProved": false,
+            "materialsReusedProved": false,
+            "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+          }
+        ],
+        "total": {
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3",
+              "bytes": 157344
+            }
+          ],
+          "selectedAccessorStorageBytes": 1824,
+          "completeReachableBackingBufferBytes": 157344,
+          "backingBytesOutsideSelectedAccessors": 155520,
+          "uniqueFutureEncodedGeometryBytes": null,
+          "newGeometryProducedBytes": 0,
+          "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+        }
+      },
+      "sourceDoorwayCount": null,
+      "transformPolicy": {
+        "scale": 1,
+        "mirror": false,
+        "properQuarterTurnsOnly": true
+      },
+      "localProposedFloorId": null,
+      "assemblyFloorId": null,
+      "nativeFloorId": null,
+      "queryWitnesses": [],
+      "futureUniqueEncodedGeometryBytes": null,
+      "bodyPathProved": false,
+      "fullLaneProved": false,
+      "contentsFitProved": false,
+      "sourceEntryBound": false,
+      "effectsExecuted": false,
+      "nativeProviderProved": false,
+      "performanceProved": false,
+      "newBindingAdopted": false,
+      "wholeRoomFitProved": false,
+      "materialReuseProved": false
+    },
+    {
+      "contentId": "TheCulvertRun",
+      "decision": "protected-unsupported-no-fit",
+      "preferredOption": "hold-for-explicit-stooping-capability",
+      "preferredDonor": "service-run.daylight-grate-gallery",
+      "sourceFit": "The source expressly requires stooping in a long low close-sided grey run. Current ordinary standing1.75m body/flat kit has no adopted stoop capability.",
+      "sourceWitnesses": [
+        "You have to stoop",
+        "the run is straight and grey",
+        "floor's worn channel"
+      ],
+      "options": [
+        {
+          "archetypeId": "service-run.daylight-grate-gallery",
+          "decision": "reject standing-shell reuse",
+          "accuracy": "Its1.90m guaranteed lane was authored for ordinary low walking. It does not satisfy the explicit stooping source merely by looking low.",
+          "reuse": "Wall-strip geometry is a visual reference only. Roof grates/light are nonroute; no raised roof, body shrink or automatic crouch.",
+          "referenceCost": {
+            "archetypeId": "service-run.daylight-grate-gallery",
+            "referenceContentIds": [
+              "TheGalleryOfGrates"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+              "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/gallery-grates-service-run-v1/visual-manifest.json",
+              "sha256": "02a3e3814df70772500c5bb06f5adec782ea30a04873c1e0d4ea72b8976abe43"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/gallery-grates-service-run-v1/production.gltf",
+              "sha256": "f84760881da69abdcb91c1748a491d9ce8821d1a0742d79dd3627fefb5b55c17"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+                "sha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad",
+                "byteLength": 2736
+              },
+              {
+                "path": "assets/room-archetypes/gallery-grates-service-run-v1/production-extra.bin",
+                "sha256": "9dc57385368a41b8fc8aa753dc05cbebafdb498276db610d353e7efd81e09c93",
+                "byteLength": 400224
+              }
+            ],
+            "declaredGeometryBufferBytes": 402960,
+            "activeSceneAccessorStorageBytes": 402960,
+            "declaredBufferBytesOutsideActiveAccessors": 0,
+            "activeUniquePrimitiveRecords": 105,
+            "activeAccessorIds": 420,
+            "primitiveNodeUses": 128,
+            "expandedTriangleCount": 6656,
+            "runtimeResourceBytes": 685696,
+            "runtimeResourceCount": 6,
+            "imageBytes": 96405,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        },
+        {
+          "archetypeId": "service-run.abandoned-barrel",
+          "decision": "reject standing-shell reuse",
+          "accuracy": "Its2.4m lanes and older barrel-vault silhouette do not preserve this close grey stooping culvert.",
+          "reuse": "Shared lower-wall strips may be useful only after a separate low-body/roof/channel measurement gate.",
+          "referenceCost": {
+            "archetypeId": "service-run.abandoned-barrel",
+            "referenceContentIds": [
+              "TheLostConduit"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
+              "sha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/lost-conduit-service-run-v1/visual-manifest.json",
+              "sha256": "7e9952970a0514a71b8a0ba37b2a95b3425351bb8b48e12f86ac6597c1ba01c1"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/lost-conduit-service-run-v1/production.gltf",
+              "sha256": "612a3343b78e3aa11e129d41d83f9b0b5170f452513913970abbbde4d1940df0"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+                "sha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad",
+                "byteLength": 2736
+              },
+              {
+                "path": "assets/room-archetypes/lost-conduit-service-run-v1/production-extra.bin",
+                "sha256": "66640a8d7626403b38231d901fd2266d55cdaff35ece1e39c874337806823a1d",
+                "byteLength": 115776
+              }
+            ],
+            "declaredGeometryBufferBytes": 118512,
+            "activeSceneAccessorStorageBytes": 118512,
+            "declaredBufferBytesOutsideActiveAccessors": 0,
+            "activeUniquePrimitiveRecords": 131,
+            "activeAccessorIds": 524,
+            "primitiveNodeUses": 143,
+            "expandedTriangleCount": 1700,
+            "runtimeResourceBytes": 407807,
+            "runtimeResourceCount": 5,
+            "imageBytes": 62568,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        }
+      ],
+      "components": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/passage-run-kit-v1/modules.json",
+          "moduleId": "run.wall-lower",
+          "donorForm": "service-run.daylight-grate-gallery",
+          "purpose": "Visual-only fixed geometry reference; it supplies no stoop clearance or current source path."
+        }
+      ],
+      "proposedMeasure": null,
+      "approachRoles": [
+        "RatDrift direction",
+        "Larder SIDE-BAY direction",
+        "Gulley direction",
+        "RainShaft direction"
+      ],
+      "emptyReservations": [
+        "Roof gulley/daylight mouths and street-grit fall",
+        "Worn floor channel and side-bay approach"
+      ],
+      "futureEvidence": [
+        "Adopt an explicit source-faithful low/stooping body and entry/exit transition contract separately.",
+        "Measure finite support/roof/grate/jamb and side-bay clearances for that body in both directions.",
+        "Keep four original exits source-only; no Larder bypass, daylight climb or invented support."
+      ],
+      "artAppearanceReading": "Low straight municipal grey enclosure, worn channel and repeated weak roof light; the photograph-like depth does not erase explicit stooping.",
+      "costConclusion": "A912B visual wall reference touches a2,736B backing buffer. Its small cost does not resolve the required stooping capability.",
+      "source": {
+        "art": {
+          "contentId": "TheCulvertRun",
+          "levelId": "L1",
+          "passageIds": [
+            "TheCulvertRun"
+          ],
+          "physicalLocationId": "TheCulvertRun",
+          "disposition": {
+            "kind": "room",
+            "physicalLocationId": "TheCulvertRun",
+            "reason": "Low straight run under the street, connecting silt-gulley, rat-drift/rain-shaft and larder side-bay."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L1/TheCulvertRun-v1.png",
+            "sha256": "fc108b1ecd45b4eb861c5ef53d2332f7822f13370859caec1ce2ea85f388cc8b"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L1/TheCulvertRun/v1.record.json",
+            "sha256": "bf435849aaa00ded59bc5d73df31f46b6a2079c853f8f66c34b1f948ea360476"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer1-storm-drains.twee",
+            "span": {
+              "startLine": 527,
+              "endLine": 554
+            },
+            "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
+            "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
+            "passageSha256": "df02521534bb3c43f49363de7ac80d7849e58a26fc7618eeb588dc9f7e6b5719",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheCulvertRun.twee"
+          }
+        },
+        "aliasChain": [
+          "TheCulvertRun"
+        ],
+        "resolvedPhysicalRoot": "TheCulvertRun",
+        "fullOriginalText": ":: TheCulvertRun [upper]\nA long low culvert carries you under what must be a street — you can hear it\noverhead, the grind and hiss of traffic, the rhythm of a city that has somewhere to\nbe — and the run is straight and grey and almost clean, walked once a year by a man\nwith a torch and a clipboard who is not due for eleven months. Painted on the wall\nat intervals, fading, the cheerful institutional code of the surface: a number, an\narrow, a date long past, the breadcrumbs of people who came down here on purpose and\nwent home after.\n\nYou have to stoop, and the stooping makes the run feel longer than it is, the grey\nwalls sliding past close on both sides, the floor's worn channel guiding your feet.\nEvery so often a gulley-mouth in the ceiling lets down a shaft of weak day and a\npatter of street-grit, and you pass through the falling light and out the other side,\nback into the dim, and the traffic-grind overhead rises and ebbs as the road above\ncrosses and recrosses your unseen path. It is the most ordinary stretch of the whole\ndescent. That is almost what makes it frightening — how easily a thing could walk\nhere once a year and never know what shares it.\n\nOff a side-bay, under the smell of wet brick and old water, there is another smell —\nwarm, animal, fermented, a reek with a *hunger* in it that your stomach answers before\nyour nose has finished deciding whether it's foul.\n\n<<link \"Toward a slack-water bay, full of drift\">><<goto \"TheRatDrift\">><</link>>\n<<link \"Toward the warm, hungry reek in the side-bay\">><<goto \"TheLarder\">><</link>>\n<<link \"Along a silt-gulley\">><<goto \"TheGulley\">><</link>>\n<<link \"On toward a rain-shaft\">><<goto \"TheRainShaft\">><</link>>\n\n\n",
+        "canonicalPlace": {
+          "contentId": "TheCulvertRun",
+          "levelId": "L1",
+          "passageIds": [
+            "TheCulvertRun"
+          ],
+          "tags": [
+            "upper"
+          ],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 527
+          },
+          "requiredPorts": [
+            "TheCulvertRun:exit:0",
+            "TheCulvertRun:exit:1",
+            "TheCulvertRun:exit:2",
+            "TheCulvertRun:exit:3"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheCulvertRun",
+            "classification": "place",
+            "contentId": "TheCulvertRun",
+            "levelId": "L1",
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 527,
+              "bodyDigest": "0510752ec75e7af6945a3717af1e0b95e5e8fc65063e19d11799ce569dcd8bc4"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/link",
+              "goto",
+              "link"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheCulvertRun:exit:0",
+            "passageId": "TheCulvertRun",
+            "targetPassageId": "TheRatDrift",
+            "expression": null,
+            "fromContentId": "TheCulvertRun",
+            "toContentId": "TheRatDrift",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Toward a slack-water bay, full of drift\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 550
+            }
+          },
+          {
+            "exitId": "TheCulvertRun:exit:1",
+            "passageId": "TheCulvertRun",
+            "targetPassageId": "TheLarder",
+            "expression": null,
+            "fromContentId": "TheCulvertRun",
+            "toContentId": "TheLarder",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Toward the warm, hungry reek in the side-bay\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 551
+            }
+          },
+          {
+            "exitId": "TheCulvertRun:exit:2",
+            "passageId": "TheCulvertRun",
+            "targetPassageId": "TheGulley",
+            "expression": null,
+            "fromContentId": "TheCulvertRun",
+            "toContentId": "TheGulley",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Along a silt-gulley\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 552
+            }
+          },
+          {
+            "exitId": "TheCulvertRun:exit:3",
+            "passageId": "TheCulvertRun",
+            "targetPassageId": "TheRainShaft",
+            "expression": null,
+            "fromContentId": "TheCulvertRun",
+            "toContentId": "TheRainShaft",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"On toward a rain-shaft\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 553
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheGulley:exit:0",
+            "passageId": "TheGulley",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheGulley",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Toward a culvert running under a street\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 252
+            }
+          },
+          {
+            "exitId": "TheRatDrift:exit:1",
+            "passageId": "TheRatDrift",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheRatDrift",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [
+              "$ratDriftCleared"
+            ],
+            "actionLabel": "\"Back along the culvert\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 381
+            }
+          },
+          {
+            "exitId": "TheRatDrift:exit:3",
+            "passageId": "TheRatDrift",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheRatDrift",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [
+              "not ($ratDriftCleared)"
+            ],
+            "actionLabel": "\"Back along the culvert, away from the drift\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 393
+            }
+          },
+          {
+            "exitId": "TheRatDriftCleared:exit:1",
+            "passageId": "TheRatDriftCleared",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheRatDrift",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back along the culvert\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 406
+            }
+          },
+          {
+            "exitId": "TheLarder:exit:1",
+            "passageId": "TheLarder",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheLarder",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back along the culvert, away from the pallet\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 644
+            }
+          },
+          {
+            "exitId": "TheRainShaft:exit:1",
+            "passageId": "TheRainShaft",
+            "targetPassageId": "TheCulvertRun",
+            "expression": null,
+            "fromContentId": "TheRainShaft",
+            "toContentId": "TheCulvertRun",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back along the culvert\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer1-storm-drains.twee",
+              "line": 769
+            }
+          }
+        ],
+        "effects": [],
+        "relevantProtectedRelations": []
+      },
+      "physicalRoot": "TheCulvertRun",
+      "levelId": "L1",
+      "requiresStoop": true,
+      "requiresYieldingSupport": false,
+      "requiredConfigurationChanges": {
+        "footprint": false,
+        "roof": false,
+        "enclosure": false,
+        "openings": false,
+        "materials": false
+      },
+      "componentMeasurements": {
+        "modules": [
+          {
+            "moduleCatalogue": "assets/room-archetypes/passage-run-kit-v1/modules.json",
+            "moduleId": "run.wall-lower",
+            "donorForm": "service-run.daylight-grate-gallery",
+            "purpose": "Visual-only fixed geometry reference; it supplies no stoop clearance or current source path.",
+            "moduleCatalogueRef": {
+              "path": "assets/room-archetypes/passage-run-kit-v1/modules.json",
+              "sha256": "17dc4a9a1f9815fad5609f9af61526377e50e3a102b197f4e77ee7bc18fc8b47"
+            },
+            "donorGeometry": {
+              "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+              "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+            },
+            "donorVisualManifest": {
+              "path": "assets/room-archetypes/gallery-grates-service-run-v1/visual-manifest.json",
+              "sha256": "02a3e3814df70772500c5bb06f5adec782ea30a04873c1e0d4ea72b8976abe43"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/gallery-grates-service-run-v1/production.gltf",
+              "sha256": "f84760881da69abdcb91c1748a491d9ce8821d1a0742d79dd3627fefb5b55c17"
+            },
+            "moduleRecordSha256": "5b0cec9dbabd30319dc7e20151c3961c342cf760bb0b82577f886df3ca84075d",
+            "decodedFixedLocalBounds": {
+              "min": {
+                "x": -0.10000000149011612,
+                "y": -1.0,
+                "h": 0.0
+              },
+              "max": {
+                "x": 0.10000000149011612,
+                "y": 1.0,
+                "h": 1.7999999523162842
+              }
+            },
+            "decodedFixedSizeM": {
+              "x": 0.20000000298023224,
+              "y": 2.0,
+              "h": 1.7999999523162842
+            },
+            "uniquePrimitiveRecords": 1,
+            "uniqueTriangles": 12,
+            "originalDonorNodeUses": 10,
+            "activeAccessorIds": [
+              4,
+              5,
+              6,
+              7
+            ],
+            "selectedAccessorStorageBytes": 912,
+            "completeBackingBuffers": [
+              {
+                "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+                "sha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad",
+                "bytes": 2736
+              }
+            ],
+            "completeBackingBytes": 2736,
+            "backingBytesOutsideSelectedAccessors": 1824,
+            "accessorRanges": [
+              {
+                "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+                "start": 912,
+                "end": 1200
+              },
+              {
+                "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+                "start": 1200,
+                "end": 1488
+              },
+              {
+                "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+                "start": 1488,
+                "end": 1680
+              },
+              {
+                "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+                "start": 1680,
+                "end": 1824
+              }
+            ],
+            "producedForCandidate": false,
+            "sourceGeometryReuseProved": false,
+            "materialsReusedProved": false,
+            "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+          }
+        ],
+        "total": {
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+              "sha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad",
+              "bytes": 2736
+            }
+          ],
+          "selectedAccessorStorageBytes": 912,
+          "completeReachableBackingBufferBytes": 2736,
+          "backingBytesOutsideSelectedAccessors": 1824,
+          "uniqueFutureEncodedGeometryBytes": null,
+          "newGeometryProducedBytes": 0,
+          "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+        }
+      },
+      "sourceDoorwayCount": null,
+      "transformPolicy": {
+        "scale": 1,
+        "mirror": false,
+        "properQuarterTurnsOnly": true
+      },
+      "localProposedFloorId": null,
+      "assemblyFloorId": null,
+      "nativeFloorId": null,
+      "queryWitnesses": [],
+      "futureUniqueEncodedGeometryBytes": null,
+      "bodyPathProved": false,
+      "fullLaneProved": false,
+      "contentsFitProved": false,
+      "sourceEntryBound": false,
+      "effectsExecuted": false,
+      "nativeProviderProved": false,
+      "performanceProved": false,
+      "newBindingAdopted": false,
+      "wholeRoomFitProved": false,
+      "materialReuseProved": false
+    },
+    {
+      "contentId": "TheWarmSilt",
+      "decision": "protected-unsupported-no-fit",
+      "preferredOption": "hold-for-yielding-surface-and-firm-approach-evidence",
+      "preferredDonor": "dry-masonry-vaulted-bay",
+      "sourceFit": "The initial silt gives under the boot and holds an empty body-length depression. Rigid flat standing floors and unrelated safe-rest semantics do not provide it.",
+      "sourceWitnesses": [
+        "It gives under your boot",
+        "a depression near the middle",
+        "<<corrupt \"torso\" \"filth\" 28>>"
+      ],
+      "options": [
+        {
+          "archetypeId": "dry-masonry-vaulted-bay",
+          "decision": "reject rigid-floor substitution",
+          "accuracy": "A hard dry floor and empty vaulted bay erase the source yielding surface/depression. Masonry is only an enclosure reference.",
+          "reuse": "Surrounding wall geometry may later be considered if a real firm margin is demonstrated; no floor panel over the soft volume.",
+          "referenceCost": {
+            "archetypeId": "dry-masonry-vaulted-bay",
+            "referenceContentIds": [
+              "TheLimeVault"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+              "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+              "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production.gltf",
+              "sha256": "cefb08cbcb70c75b591e3a14f0973990460755ca8049458cb7c42b0ef492835e"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/production.bin",
+                "sha256": "0a1c5e687e635ce27f0bfa81bdb72960257a14186150bb78b669d46625959c77",
+                "byteLength": 166896
+              }
+            ],
+            "declaredGeometryBufferBytes": 166896,
+            "activeSceneAccessorStorageBytes": 166896,
+            "declaredBufferBytesOutsideActiveAccessors": 0,
+            "activeUniquePrimitiveRecords": 183,
+            "activeAccessorIds": 732,
+            "primitiveNodeUses": 183,
+            "expandedTriangleCount": 2196,
+            "runtimeResourceBytes": 656748,
+            "runtimeResourceCount": 5,
+            "imageBytes": 158896,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        },
+        {
+          "archetypeId": "organic.inert-unfinished-cell",
+          "decision": "reject rigid-floor/rest substitution",
+          "accuracy": "A cold inert cell with a fixed floor is not warm yielding silt. Its automatic conditional rest must not replace the optional harmful lie-down action.",
+          "reuse": "No organic geometry/body or rest transfer is proposed; source bay and state volume remain unmeasured.",
+          "referenceCost": {
+            "archetypeId": "organic.inert-unfinished-cell",
+            "referenceContentIds": [
+              "TheStillborn"
+            ],
+            "queryGeometry": {
+              "path": "assets/room-archetypes/stillborn-cold-cell-v1/geometry.json",
+              "sha256": "a3bcf645e9ea78027c9d74703c853bbd84205f3a978a358876dabaaae96eae70"
+            },
+            "visualManifest": {
+              "path": "assets/room-archetypes/stillborn-cold-cell-v1/visual-manifest.json",
+              "sha256": "57904773d20c735bfeef12a17240d31cf6253b00536bab8f5b9d8a2cc6340389"
+            },
+            "visualEntry": {
+              "path": "assets/room-archetypes/stillborn-cold-cell-v1/production.gltf",
+              "sha256": "c57e9659a402a43e13b235427242fa2ceecdcc0aaebee629d093f00a987e319b"
+            },
+            "declaredBuffers": [
+              {
+                "path": "assets/room-archetypes/organic-rib-kit-v1/production.bin",
+                "sha256": "e43448c3857004bd765eb651091d9320bc7f6ddf91028c1abab2c1b3271ff890",
+                "byteLength": 293232
+              },
+              {
+                "path": "assets/room-archetypes/stillborn-cold-cell-v1/production-unique.bin",
+                "sha256": "82d56edfb5f6803f52381ee07dd0a5c93cad88892db1efbdc6f827db825d9c4a",
+                "byteLength": 371520
+              }
+            ],
+            "declaredGeometryBufferBytes": 664752,
+            "activeSceneAccessorStorageBytes": 600720,
+            "declaredBufferBytesOutsideActiveAccessors": 64032,
+            "activeUniquePrimitiveRecords": 289,
+            "activeAccessorIds": 1156,
+            "primitiveNodeUses": 392,
+            "expandedTriangleCount": 7328,
+            "runtimeResourceBytes": 1381223,
+            "runtimeResourceCount": 6,
+            "imageBytes": 95403,
+            "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+          }
+        }
+      ],
+      "components": [],
+      "proposedMeasure": null,
+      "approachRoles": [
+        "Sole return region to TheSumpGalleries; firm approach unproved"
+      ],
+      "emptyReservations": [
+        "Yielding silt/body-length depression",
+        "Unexecuted lie-down state volume"
+      ],
+      "futureEvidence": [
+        "Measure a source-faithful soft-volume boundary and any actual firm approach; leave crossing unsupported if no margin is demonstrated.",
+        "A later physical yielding/settling/body-interaction contract is separate from current rigid support and picture interpretation.",
+        "Preserve same-place lie-down torso/filth28 corruption. No ordinary healing/rest, new room, round-grate lock, water floor or bypass."
+      ],
+      "artAppearanceReading": "An empty body-length hollow in warm muted silt under damp masonry. Broad warm/cool neutral patches may guide a later skin; the round picture grate is incidental, not a source lock or route.",
+      "costConclusion": "No usable support component is selected. The measured donor closure costs remain comparisons, not a zero-cost yielding room.",
+      "source": {
+        "art": {
+          "contentId": "TheWarmSilt",
+          "levelId": "L3",
+          "passageIds": [
+            "TheWarmSilt"
+          ],
+          "physicalLocationId": "TheWarmSilt",
+          "disposition": {
+            "kind": "room",
+            "physicalLocationId": "TheWarmSilt",
+            "reason": "Artist read source and declared the scene kind in the selected image record."
+          },
+          "version": 1,
+          "image": {
+            "path": "assets/illustrations/rooms/L3/TheWarmSilt-v1.png",
+            "sha256": "1b250cb268941db2c3d4c4405e0d3404e8afcf21d84c414f3b0f05cfd3efadf8"
+          },
+          "record": {
+            "path": "art-source/room-illustrations/L3/TheWarmSilt/v1.record.json",
+            "sha256": "4c018eb66950525ed45813304250410ad489d5fb7033415d2cf7a0b4ee48a2ce"
+          },
+          "source": {
+            "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+            "path": "src/layer3-old-drains.twee",
+            "span": {
+              "startLine": 290,
+              "endLine": 323
+            },
+            "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+            "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
+            "passageSha256": "33ac480809b6e039b64e2fb1f4c387457269f660355a924f6fe7df975de98412",
+            "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheWarmSilt.twee"
+          }
+        },
+        "aliasChain": [
+          "TheWarmSilt"
+        ],
+        "resolvedPhysicalRoot": "TheWarmSilt",
+        "fullOriginalText": ":: TheWarmSilt [deep]\nThe gallery bottoms out in a bay of silt, and the silt is *warm* — blood-warm,\nbody-warm, a heat that has no business in this cold deep and asks no permission to\nfeel wonderful. It gives under your boot like a made bed.\n\nYou crouch and put your hand to it before you've decided to, and the warmth comes\nup through your palm the way warmth comes up off a sleeping animal, even and slow\nand somehow breathing. There is a depression near the middle, you notice, a long\nshallow trough pressed into the silt the exact length of a lying person, its edges\ngone smooth — as if someone rested here before you and the bed remembers the shape,\nand has kept it ready, and faintly warm, against the next tired thing to come this\nfar down.\n\nAfter the standing cold of the drowned places, after the ache the deep has worked\ninto every joint of you, the urge to simply lie down in it, to let the warmth come\nup around you and take the weight of being upright and afraid, is enormous, and\npatient, and exactly your size.\n\n<<linkreplace \"Lie down. Just for a moment. Just rest.\">>\n<<corrupt \"torso\" \"filth\" 28>>\nYou lie back into the warmth and it closes over you soft as silt and warm as a\nmouth, and the rest is so total and so undeserved that you are nearly under before\nyou understand the heat for what it is: not the ground's, but *yours* — your own\nheat, leaving you, drawn down into the patient warm dark a degree at a time, and\nthe silt no colder for the taking. You drag yourself up out of it on the last of\nyour alarm. You leave something of yourself in the bed-shape behind you. It keeps\nyour warmth. It will keep your place.\n<</linkreplace>>\n\n<<link \"Back to the branching galleries\">><<goto \"TheSumpGalleries\">><</link>>\n\n\n/* ---------- COMBAT ---------- */\n\n",
+        "canonicalPlace": {
+          "contentId": "TheWarmSilt",
+          "levelId": "L3",
+          "passageIds": [
+            "TheWarmSilt"
+          ],
+          "tags": [
+            "deep"
+          ],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 290
+          },
+          "requiredPorts": [
+            "TheWarmSilt:exit:0"
+          ]
+        },
+        "canonicalPassages": [
+          {
+            "passageId": "TheWarmSilt",
+            "classification": "place",
+            "contentId": "TheWarmSilt",
+            "levelId": "L3",
+            "source": {
+              "path": "src/layer3-old-drains.twee",
+              "line": 290,
+              "bodyDigest": "9c442cb1a92e0f7a033851ea5da4bb61adf324ed8c5653c0d30b064a37030999"
+            },
+            "dynamicCombatReturns": [],
+            "macros": [
+              "/link",
+              "/linkreplace",
+              "corrupt",
+              "goto",
+              "link",
+              "linkreplace"
+            ]
+          }
+        ],
+        "outgoing": [
+          {
+            "exitId": "TheWarmSilt:exit:0",
+            "passageId": "TheWarmSilt",
+            "targetPassageId": "TheSumpGalleries",
+            "expression": null,
+            "fromContentId": "TheWarmSilt",
+            "toContentId": "TheSumpGalleries",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"Back to the branching galleries\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer3-old-drains.twee",
+              "line": 320
+            }
+          }
+        ],
+        "incoming": [
+          {
+            "exitId": "TheSumpGalleries:exit:1",
+            "passageId": "TheSumpGalleries",
+            "targetPassageId": "TheWarmSilt",
+            "expression": null,
+            "fromContentId": "TheSumpGalleries",
+            "toContentId": "TheWarmSilt",
+            "kind": "physical",
+            "classification": "local-route",
+            "conditions": [],
+            "actionLabel": "\"A bed of warm silt, in a side-bay\"",
+            "precedingActionEffects": [],
+            "source": {
+              "path": "src/layer3-old-drains.twee",
+              "line": 688
+            }
+          }
+        ],
+        "effects": [
+          {
+            "effectId": "TheWarmSilt:effect:0",
+            "passageId": "TheWarmSilt",
+            "macro": "corrupt",
+            "source": "\"torso\" \"filth\" 28",
+            "conditions": [],
+            "trigger": "action",
+            "line": 310
+          }
+        ],
+        "relevantProtectedRelations": []
+      },
+      "physicalRoot": "TheWarmSilt",
+      "levelId": "L3",
+      "requiresStoop": false,
+      "requiresYieldingSupport": true,
+      "requiredConfigurationChanges": {
+        "footprint": false,
+        "roof": false,
+        "enclosure": false,
+        "openings": false,
+        "materials": false
+      },
+      "componentMeasurements": {
+        "modules": [],
+        "total": {
+          "completeBackingBuffers": [],
+          "selectedAccessorStorageBytes": 0,
+          "completeReachableBackingBufferBytes": 0,
+          "backingBytesOutsideSelectedAccessors": 0,
+          "uniqueFutureEncodedGeometryBytes": null,
+          "newGeometryProducedBytes": 0,
+          "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+        }
+      },
+      "sourceDoorwayCount": null,
+      "transformPolicy": {
+        "scale": 1,
+        "mirror": false,
+        "properQuarterTurnsOnly": true
+      },
+      "localProposedFloorId": null,
+      "assemblyFloorId": null,
+      "nativeFloorId": null,
+      "queryWitnesses": [],
+      "futureUniqueEncodedGeometryBytes": null,
+      "bodyPathProved": false,
+      "fullLaneProved": false,
+      "contentsFitProved": false,
+      "sourceEntryBound": false,
+      "effectsExecuted": false,
+      "nativeProviderProved": false,
+      "performanceProved": false,
+      "newBindingAdopted": false,
+      "wholeRoomFitProved": false,
+      "materialReuseProved": false
+    }
+  ],
+  "fixedSixth": {
+    "contentId": "TheTallowStore",
+    "status": "fixed accepted empty-template authoring reference, not a new proposal/binding",
+    "originalDetailedComparison": {
+      "path": "art-source/room-archetypes/reuse-shortlist-v1/detailed-tallow-store.json",
+      "sha256": "1275eceef30eeee0a697692caaa719ddc32a04445b3c7e932e77df4032f92d96"
+    },
+    "fixedBindingEvidence": {
+      "path": "art-source/room-archetypes/tallow-template-v1/source-binding-evidence.json",
+      "sha256": "0ef7b9243379beebf78152ec4c22a24f3eac9e23213a34beb98c15da9de37cbe"
+    },
+    "rawDesign": {
+      "path": "assets/room-archetypes/catalogue-v13.json",
+      "sha256": "9e0d915853ef9d71e8e0aa708f0cb8473ff11e552a36e56d2495ae7fb2ab4987"
+    },
+    "acceptedSelection": {
+      "path": "source/room-archetype-selection-v13.json",
+      "sha256": "9c65d4f020496fcf359b90d30f0df8f9390e7b1fe5db8a4513149100e82cd9ed"
+    },
+    "originalProducer": "c383110c31228100ee7c3c3f44fa68bd4f3e01ac",
+    "binding": {
+      "contentId": "TheTallowStore",
+      "passageIds": [
+        "TheTallowStore"
+      ],
+      "physicalLocationId": "TheTallowStore",
+      "archetypeId": "industrial.dry-cooling-store",
+      "status": "archetype",
+      "reason": "Empty authoring-only exact-template reuse under the selected opposite-aperture hypothesis; original source identity/mechanics remain distinct. Cask/aisle/contents fit, shared-front alternative, exterior counterparts, source entry and native floors remain unproved.",
+      "storyAnchorId": "story.centre",
+      "portBindings": [
+        {
+          "sourceExitId": "TheTallowStore:exit:0",
+          "portId": "port.tallow-store"
+        },
+        {
+          "sourceExitId": "TheTallowStore:exit:1",
+          "portId": "port.floor-return"
+        }
+      ]
+    },
+    "currentTemplateId": "industrial.dry-cooling-store",
+    "unchangedPhysicalTemplate": true,
+    "contentsOrAisleFitProved": false,
+    "sharedFrontAlternativeMeasured": false,
+    "nativeOrSourceAdoption": false
+  },
+  "coreFinds": {
+    "originalFile": {
+      "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/sewer-demons.twee",
+      "sha256": "dd66b6ce32aa4700ccacdcaa1d218cd84f7cf3e59758eee41399d2c3f1af713f"
+    },
+    "trigger": "encounter goodfind action, not room entry or a new doorway",
+    "records": [
+      {
+        "contentId": "TheTallowStore",
+        "flag": "tallowStoreLooted",
+        "type": "coins",
+        "min": 7,
+        "max": 12,
+        "freshFieldPresent": true,
+        "fresh": true,
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2693,
+          "endLine": 2695,
+          "sha256": "1d1ca01aef5e4041c648daf752b5428af5463fb2c154778507bd6a72cc8157a9",
+          "text": "    { layer: 8, room: \"TheTallowStore\", flag: \"tallowStoreLooted\", fresh: true, type: \"coins\", min: 7, max: 12,\n      blurb: \"A reek of rendered fat reminds you: back in the tallow-store, between the great casks, there was loose coin gleaming in the grease. Nobody's counting it. Nobody down here counts anything but bodies.\",\n      take: \"You slip back among the casks and glean the coin out of the grease, wiping it on your rags until it almost looks like money again.\" },\n"
+        }
+      },
+      {
+        "contentId": "TheSulphurHoard",
+        "flag": "sulphurHoardLooted",
+        "type": "coins",
+        "min": 8,
+        "max": 13,
+        "freshFieldPresent": false,
+        "fresh": null,
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2703,
+          "endLine": 2705,
+          "sha256": "c9359a631e30ccdb93d934c99531471a2a0b1303680ba486da399b443222d50c",
+          "text": "    { layer: 9, room: \"TheSulphurHoard\", flag: \"sulphurHoardLooted\", type: \"coins\", min: 8, max: 13,\n      blurb: \"It rises in you with the brimstone stink: the sulphur-hoard back along the shore, coin lying bright among the canary-yellow jewels of crusted sulphur, nobody guarding what nobody down here can spend.\",\n      take: \"You go back and take the coin from among the sulphur-jewels, and it is warm, and it stays warm in your fist longer than coin should.\" },\n"
+        }
+      }
+    ],
+    "eligibilityAndTakeFunctions": [
+      {
+        "name": "eligibleFinds",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2727,
+          "endLine": 2735,
+          "sha256": "2497d57e353136417dbef7bb3d5397a0653d9e7d073a03034f8dacc424ac6295",
+          "text": "setup.eligibleFinds = function () {\n    var V = State.variables, L = setup.depthOf[V.encounterReturn || State.passage] || 0;\n    var inured = setup.inuredEnough();\n    return setup.FINDS.filter(function (f) {\n        if (f.layer !== L || V[f.flag]) { return false; }\n        if (f.fresh && !inured) { return false; }   /* a `fresh`-gated find is a too-gross-to-reach-into coin: a FRESH body (corruption <= SCENT_RECOIL_AT) won't put a hand in it. It stops being offered while fresh and surfaces once you've inured — delaying easy coin at low levels. (The goodfind encounter weight scales with this count, so a fresh player also gets fewer find-offers overall.) */\n        return true;\n    });\n};\n"
+        }
+      },
+      {
+        "name": "pickFind",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2736,
+          "endLine": 2739,
+          "sha256": "052b0c535fa45dd0cec81768cbb0ac783abb437bf738d5f4e1682f597c98915f",
+          "text": "setup.pickFind = function () {\n    var pool = setup.eligibleFinds();\n    return pool.length ? pool[Math.floor(Math.random() * pool.length)] : null;\n};\n"
+        }
+      },
+      {
+        "name": "takeFind",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2741,
+          "endLine": 2751,
+          "sha256": "b96584fd3923e880ba754c23de247ed3495a38f7055349c2ca6658647e52b438",
+          "text": "setup.takeFind = function (f) {\n    var V = State.variables;\n    if (!f || V[f.flag]) { return null; }\n    V[f.flag] = true;\n    var out = { type: f.type, room: f.room };\n    if (f.type === \"coins\") { var c = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.gainCoins ? setup.gainCoins(c) : (V.coins += c); out.coins = c; }\n    else if (f.type === \"item\") { setup.acquire(f.item); out.item = f.item; out.itemName = (setup.items[f.item] || {}).name || f.item; }\n    else if (f.type === \"cleanse\") { var s = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.soothe(s); out.soothe = s; }\n    if (f.cost) { var seg = setup.SEGMENTS.random(), cls = f.costClass || setup.findCostClass[f.layer] || \"filth\"; setup.corrupt(seg, cls, f.cost); out.cost = f.cost; out.costSeg = seg; out.costClass = cls; }\n    return out;\n};\n"
+        }
+      }
+    ],
+    "goodfindActionBranch": {
+      "path": "src/sewer-demons.twee",
+      "startLine": 5531,
+      "endLine": 5548,
+      "sha256": "53992bc8aaf1ae83c8cb198878f16b407c4d5faaefee233f1d2fb21e1437b0a2",
+      "text": "<<elseif _enc is \"goodfind\">>\n/* POSITIVE: a coin/item/cleanse waiting in a REAL room on this floor (owner 2026-06-17). The\n   blurb names that room; taking it grants the reward where you stand (you slip off and back). */\n<<set _find to setup.pickFind()>>\n<<if _find>>\n<<= _find.blurb>>\n\n<<linkreplace \"Slip off and fetch it\">><<nobr>>\n<<set _r to setup.takeFind(_find)>>\n<<= _find.take>>\n<<if _r.coins>> //(+<<= _r.coins>> coins)//<</if>><<if _r.item>> //(you pocket the <<= _r.itemName>>)//<</if>><<if _r.soothe>> //(a little of the filth lifts — you breathe cleaner)//<</if>><<if _r.cost>> //(it costs you a little: +<<= _r.cost>> corruption)//<</if>>\n<</nobr>><</linkreplace>>\n\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<<else>>\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<</if>>\n\n"
+    },
+    "flagInitializers": [
+      {
+        "flag": "tallowStoreLooted",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 354,
+          "endLine": 354,
+          "sha256": "4b7d266840c19800aedd878baccb5b791503d84799b9cd2edee8f7d0f921ec48",
+          "text": "<<set $tallowStoreLooted to false>>\n"
+        }
+      },
+      {
+        "flag": "sulphurHoardLooted",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 361,
+          "endLine": 361,
+          "sha256": "aa7574cb71573a568583f3ddec8c7dcd92de8fc201ac9bd93f9bed27d66f7ace",
+          "text": "<<set $sulphurHoardLooted to false>>\n"
+        }
+      }
+    ],
+    "implemented": false,
+    "spatialBindingSupplied": false,
+    "note": "Indexed room-passage effects are not all original game effects. These exact original find records/handlers remain data; no physical stock, pickup, automatic grant or route is produced."
+  },
+  "sourceCoverage": {
+    "canonicalEntries": 187,
+    "originalPassageDispositions": 245,
+    "directAliases": 15,
+    "protectedRelations": 42
+  },
+  "limits": [
+    "Proposal only; all774 existing Artist files, v13,16 templates and17 empty source-root bindings stay exact.",
+    "No new geometry/material/query/binding/stock/item/C6 schema/selector/runtime/native/source execution/publication.",
+    "Only source requirements and measured donor/component costs are factual; proposed metres, layouts and future configurations are hypotheses.",
+    "No scale/mirror/cut/terminal opening/water or void support; no whole-room fit, source entry, query witness, GPU/CPU/FPS inference."
+  ]
+}

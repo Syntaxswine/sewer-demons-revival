@@ -1,0 +1,316 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-complete-reuse-comparison-input-v1",
+  "assignmentCommit": "e871353d41fbf18bf32ed51a3d1ff636e5519acb",
+  "newDetailedIds": [
+    "ThePumpRoom",
+    "TheFortuneTeller",
+    "TheSulphurHoard",
+    "TheCulvertRun",
+    "TheWarmSilt"
+  ],
+  "fixedSixthContentId": "TheTallowStore",
+  "cases": [
+    {
+      "contentId": "ThePumpRoom",
+      "decision": "configuration",
+      "preferredOption": "tall-masonry-processing-configuration",
+      "preferredDonor": "dry-masonry-vaulted-bay",
+      "sourceFit": "Keep a tall, long, dry masonry processing enclosure with a cold enormous pump row on plinths, a closable entry and a distinct FAR Backflow door. The return is Confluence.",
+      "sourceWitnesses": [
+        "a dry room",
+        "The door still shuts.",
+        "quiet cathedral of dead machinery",
+        "through the far door",
+        "Back to the confluence"
+      ],
+      "options": [
+        {
+          "archetypeId": "dry-masonry-vaulted-bay",
+          "decision": "preferred configuration reference",
+          "accuracy": "Vaulted dry masonry fits the room character, but the existing 4.5m outer width /3.65m crown and footprint are not a measured enormous pump enclosure.",
+          "reuse": "Fixed floor/threshold construction is useful; new span/height/length and source-specific masonry/industrial detail are unbuilt."
+        },
+        {
+          "archetypeId": "dry-service-cell.gauge-flat",
+          "decision": "reject exact shell",
+          "accuracy": "Small 3x4m service cell with one standing return and a nonstanding back hatch loses the pump-row scale and FAR Backflow relation.",
+          "reuse": "Its exact1m floor.tile is a useful geometry candidate only; its1x2m entry/hatch does not become a2.4m route."
+        },
+        {
+          "archetypeId": "industrial.dry-cooling-store",
+          "decision": "alternative configuration reference",
+          "accuracy": "Industrial structural language fits machinery context, but its4.8m span/2.88m tie underside and L8 skins do not establish this taller L2 cathedral.",
+          "reuse": "Fixed floor and doorway geometry may be referenced. No bent/roof scaling, Cooling rest transfer or unchanged skin claim."
+        }
+      ],
+      "components": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+          "moduleId": "floor.tile",
+          "donorForm": "dry-service-cell.gauge-flat",
+          "purpose": "Proposed dry paving geometry only; source-specific dust/brick skin and native proof remain unbuilt."
+        },
+        {
+          "moduleCatalogue": "assets/room-archetypes/industrial-store-kit-v1/modules.json",
+          "moduleId": "industrial.door-frame",
+          "donorForm": "industrial.dry-cooling-store",
+          "purpose": "Exact frame geometry as a candidate for later source-specific closable doors; no door leaf/state or source crossing supplied."
+        }
+      ],
+      "proposedMeasure": {
+        "widthM": 6,
+        "lengthM": 12,
+        "springM": 4.5,
+        "crownM": 6,
+        "targetLaneWidthM": 1,
+        "targetLaneHeightM": 2.4,
+        "policy": "New planning hypothesis only. Machines/plinth dimensions and stocked aisle/support/headroom are unmeasured."
+      },
+      "approachRoles": [
+        "FAR doorway toward TheBackflow",
+        "Separate return approach toward Confluence"
+      ],
+      "emptyReservations": [
+        "Dead green lift-pump row and plinths",
+        "Control board, tipped chair, hook and jacket",
+        "Closable door leaf and machine maintenance details"
+      ],
+      "futureEvidence": [
+        "Measure actual source-faithful roof/span and finite floor around future pump/plinth bounds.",
+        "Prove both approaches and1x2.4m lane/body clearances after a separate geometry authoring gate.",
+        "Keep exact conditional REST_TIME then hp=maxhp as data; geometry supplies no rest."
+      ],
+      "artAppearanceReading": "Accepted art reads as dusty brick vaulting with faded green dead machinery. New metres/counts/serials remain interpretation; L8 skins are not silently transferred.",
+      "costConclusion": "The two selected geometry references charge201,552B for3,648B of accessors. Keep the industrial door frame optional; prefer the source-specific masonry configuration and measure its doors before deciding whether retaining that whole buffer is useful. No delivery/performance saving is established."
+    },
+    {
+      "contentId": "TheFortuneTeller",
+      "decision": "configuration",
+      "preferredOption": "enclosed-velvet-tent-configuration",
+      "preferredDonor": "frontage.closed-quiet-awning",
+      "sourceFit": "A full heavy velvet/star enclosure with a falling flap and a hushed interior. Timber frontage pieces are construction references, not an exact tent.",
+      "sourceWitnesses": [
+        "cloth heavy enough",
+        "the flap falls behind you",
+        "setup.isDim()",
+        "$fortuneClue",
+        "<<corrupt \"head\" \"pig\" 4>>"
+      ],
+      "options": [
+        {
+          "archetypeId": "frontage.closed-quiet-awning",
+          "decision": "preferred component configuration reference",
+          "accuracy": "Useful fixed timber posts/beam, but the old closed boards plus open awning cannot become an enclosed heavy cloth tent by reskinning.",
+          "reuse": "Keep post/3.6m beam geometry at fixed size where it fits; full cloth enclosure, sag, flap, star/velvet skins and finite interior support require new authoring."
+        },
+        {
+          "archetypeId": "frontage.open-lost-found-counter",
+          "decision": "reject exact shell",
+          "accuracy": "The open customer frontage and0.97m counter are not a player doorway or the tent interior.",
+          "reuse": "Shared post geometry may be referenced; no behind-counter standing passage, back door or Keeper/loot/rope semantics transfer."
+        }
+      ],
+      "components": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+          "moduleId": "frontage.post",
+          "donorForm": "frontage.closed-quiet-awning",
+          "purpose": "Fixed timber geometry candidate; no claim that cloth sag/standing clearance is already proved."
+        },
+        {
+          "moduleCatalogue": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+          "moduleId": "frontage.front-beam",
+          "donorForm": "frontage.closed-quiet-awning",
+          "purpose": "Existing3.6m beam at fixed size for the new enclosing tent interpretation; no scaling of the shorter LAF beam."
+        }
+      ],
+      "proposedMeasure": {
+        "widthM": 3.6,
+        "lengthM": 3.6,
+        "peakM": 3.1,
+        "targetLaneWidthM": 1,
+        "targetLaneHeightM": 2.4,
+        "policy": "New plan target, not measured cloth clearance. Lowest roof/hem/flap and floor need authoring."
+      },
+      "approachRoles": [
+        "Proposed single public flap for both source directions; actual exterior routes remain independent and unbound"
+      ],
+      "emptyReservations": [
+        "Heavy enclosing velvet/star cloth and falling flap",
+        "Shrouded teller, clouded glass, table, visitor chair and candle"
+      ],
+      "futureEvidence": [
+        "Measure enclosing fabric/sag, beam/post solids and finite interior/customer support before any standing path claim.",
+        "Preserve setup.isDim/fortuneClue branches, clue-setting and optional head/pig4 action as exact unexecuted data.",
+        "Two semantic exits can share the proposed flap; source text does not prove doorway count or outside routing."
+      ],
+      "artAppearanceReading": "Heavy grimy plum/rust velvet with worn gold stars and a hushed full enclosure, distinct from an open timber/canvas frontage. Cast/props are reserved.",
+      "costConclusion": "Two timber parts use1,824B but retain81,408B of backing data. Useful fixed construction references do not prove whole-tent fit or file/runtime savings; new enclosing cloth and skins remain unproduced."
+    },
+    {
+      "contentId": "TheSulphurHoard",
+      "decision": "configuration",
+      "preferredOption": "grown-hoard-configuration",
+      "preferredDonor": "mineral.grown-yellow-hall",
+      "sourceFit": "An accreted chamber of intergrown tooth-to-door-scale crystals and fallen shards; two independent Court/YellowHall directions and exact CORE fetch behavior.",
+      "sourceWitnesses": [
+        "Nothing here was placed.",
+        "floor crunches with the shards",
+        "Toward the court of the pigs",
+        "Back to the yellow hall"
+      ],
+      "options": [
+        {
+          "archetypeId": "mineral.grown-yellow-hall",
+          "decision": "preferred grown configuration reference",
+          "accuracy": "The continuous grown enclosure is a suitable regional reference; its exact three apertures/long hall and smooth empty margins are not a measured hoard of intergrowth and shards.",
+          "reuse": "Consider basal/threshold geometry at fixed size and unique grown transitions; do not erase a Hall aperture to label the result exact. Two source links alone are not a door-count theorem."
+        },
+        {
+          "archetypeId": "mineral.cold-hard-shelf",
+          "decision": "reject exact shell",
+          "accuracy": "An open hard cold shelf does not enclose the grown chamber or supply source-specific fragment/growth footing.",
+          "reuse": "Its basal slab and threshold are exact fixed geometry candidates only; no hard-floor support/automatic rest or source permission transfers."
+        }
+      ],
+      "components": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+          "moduleId": "mineral.basal-slab-4800",
+          "donorForm": "mineral.cold-hard-shelf",
+          "purpose": "Candidate underlying4.8m basal construction only; firm paths around shards/growth are unproved."
+        },
+        {
+          "moduleCatalogue": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+          "moduleId": "mineral.threshold-strip-2400",
+          "donorForm": "mineral.cold-hard-shelf",
+          "purpose": "Fixed2.4m threshold geometry candidate; no Court/YellowHall counterpart, outer support or source crossing is bound."
+        }
+      ],
+      "proposedMeasure": {
+        "widthM": 9.6,
+        "lengthM": 9.6,
+        "crownM": 6.8,
+        "targetLaneWidthM": 1,
+        "targetLaneHeightM": 2.4,
+        "policy": "New growth-chamber hypothesis. Four unchanged4.8m slabs could inform a basal configuration, but no floor/stock/path is supplied. Crystal size, firm margins and material behavior remain unmeasured."
+      },
+      "approachRoles": [
+        "Court approach region",
+        "Independent YellowHall return region; their angles/count of physical doors are unknown"
+      ],
+      "emptyReservations": [
+        "Intergrown crystal and fallen-shard volumes",
+        "Coin narrative and vent glow/material response"
+      ],
+      "futureEvidence": [
+        "Measure grown enclosure/transitions and actual firm clearance around future intergrowth/shards; no automatic water/void bridging.",
+        "Retain Court/YellowHall source IDs and sulphurHoardLooted branches.",
+        "Original CORE find is8..13coins with no fresh field, through goodfind fetch; no automatic entry or Tallow fresh:true transfer."
+      ],
+      "artAppearanceReading": "Overlapping golden facets and grown crust with rough shard-strewn footing; crystal extent/counts and material glow are illustration choices, not implemented optics or items.",
+      "costConclusion": "Basal/threshold references use1,824B while charging157,344B, including155,520B unused. Prefer unique grown transitions and honest full-buffer accounting; no automatic packing/trim or whole-room saving."
+    },
+    {
+      "contentId": "TheCulvertRun",
+      "decision": "protected-unsupported-no-fit",
+      "preferredOption": "hold-for-explicit-stooping-capability",
+      "preferredDonor": "service-run.daylight-grate-gallery",
+      "sourceFit": "The source expressly requires stooping in a long low close-sided grey run. Current ordinary standing1.75m body/flat kit has no adopted stoop capability.",
+      "sourceWitnesses": [
+        "You have to stoop",
+        "the run is straight and grey",
+        "floor's worn channel"
+      ],
+      "options": [
+        {
+          "archetypeId": "service-run.daylight-grate-gallery",
+          "decision": "reject standing-shell reuse",
+          "accuracy": "Its1.90m guaranteed lane was authored for ordinary low walking. It does not satisfy the explicit stooping source merely by looking low.",
+          "reuse": "Wall-strip geometry is a visual reference only. Roof grates/light are nonroute; no raised roof, body shrink or automatic crouch."
+        },
+        {
+          "archetypeId": "service-run.abandoned-barrel",
+          "decision": "reject standing-shell reuse",
+          "accuracy": "Its2.4m lanes and older barrel-vault silhouette do not preserve this close grey stooping culvert.",
+          "reuse": "Shared lower-wall strips may be useful only after a separate low-body/roof/channel measurement gate."
+        }
+      ],
+      "components": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/passage-run-kit-v1/modules.json",
+          "moduleId": "run.wall-lower",
+          "donorForm": "service-run.daylight-grate-gallery",
+          "purpose": "Visual-only fixed geometry reference; it supplies no stoop clearance or current source path."
+        }
+      ],
+      "proposedMeasure": null,
+      "approachRoles": [
+        "RatDrift direction",
+        "Larder SIDE-BAY direction",
+        "Gulley direction",
+        "RainShaft direction"
+      ],
+      "emptyReservations": [
+        "Roof gulley/daylight mouths and street-grit fall",
+        "Worn floor channel and side-bay approach"
+      ],
+      "futureEvidence": [
+        "Adopt an explicit source-faithful low/stooping body and entry/exit transition contract separately.",
+        "Measure finite support/roof/grate/jamb and side-bay clearances for that body in both directions.",
+        "Keep four original exits source-only; no Larder bypass, daylight climb or invented support."
+      ],
+      "artAppearanceReading": "Low straight municipal grey enclosure, worn channel and repeated weak roof light; the photograph-like depth does not erase explicit stooping.",
+      "costConclusion": "A912B visual wall reference touches a2,736B backing buffer. Its small cost does not resolve the required stooping capability."
+    },
+    {
+      "contentId": "TheWarmSilt",
+      "decision": "protected-unsupported-no-fit",
+      "preferredOption": "hold-for-yielding-surface-and-firm-approach-evidence",
+      "preferredDonor": "dry-masonry-vaulted-bay",
+      "sourceFit": "The initial silt gives under the boot and holds an empty body-length depression. Rigid flat standing floors and unrelated safe-rest semantics do not provide it.",
+      "sourceWitnesses": [
+        "It gives under your boot",
+        "a depression near the middle",
+        "<<corrupt \"torso\" \"filth\" 28>>"
+      ],
+      "options": [
+        {
+          "archetypeId": "dry-masonry-vaulted-bay",
+          "decision": "reject rigid-floor substitution",
+          "accuracy": "A hard dry floor and empty vaulted bay erase the source yielding surface/depression. Masonry is only an enclosure reference.",
+          "reuse": "Surrounding wall geometry may later be considered if a real firm margin is demonstrated; no floor panel over the soft volume."
+        },
+        {
+          "archetypeId": "organic.inert-unfinished-cell",
+          "decision": "reject rigid-floor/rest substitution",
+          "accuracy": "A cold inert cell with a fixed floor is not warm yielding silt. Its automatic conditional rest must not replace the optional harmful lie-down action.",
+          "reuse": "No organic geometry/body or rest transfer is proposed; source bay and state volume remain unmeasured."
+        }
+      ],
+      "components": [],
+      "proposedMeasure": null,
+      "approachRoles": [
+        "Sole return region to TheSumpGalleries; firm approach unproved"
+      ],
+      "emptyReservations": [
+        "Yielding silt/body-length depression",
+        "Unexecuted lie-down state volume"
+      ],
+      "futureEvidence": [
+        "Measure a source-faithful soft-volume boundary and any actual firm approach; leave crossing unsupported if no margin is demonstrated.",
+        "A later physical yielding/settling/body-interaction contract is separate from current rigid support and picture interpretation.",
+        "Preserve same-place lie-down torso/filth28 corruption. No ordinary healing/rest, new room, round-grate lock, water floor or bypass."
+      ],
+      "artAppearanceReading": "An empty body-length hollow in warm muted silt under damp masonry. Broad warm/cool neutral patches may guide a later skin; the round picture grate is incidental, not a source lock or route.",
+      "costConclusion": "No usable support component is selected. The measured donor closure costs remain comparisons, not a zero-cost yielding room."
+    }
+  ],
+  "limits": [
+    "Proposal only; all774 existing Artist files, v13,16 templates and17 empty source-root bindings stay exact.",
+    "No new geometry/material/query/binding/stock/item/C6 schema/selector/runtime/native/source execution/publication.",
+    "Only source requirements and measured donor/component costs are factual; proposed metres, layouts and future configurations are hypotheses.",
+    "No scale/mirror/cut/terminal opening/water or void support; no whole-room fit, source entry, query witness, GPU/CPU/FPS inference."
+  ]
+}

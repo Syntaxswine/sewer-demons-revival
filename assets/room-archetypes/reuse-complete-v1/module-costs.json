@@ -1,0 +1,744 @@
+{
+  "profile": "existing-component-candidate-costs-v1",
+  "cases": {
+    "ThePumpRoom": {
+      "modules": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+          "moduleId": "floor.tile",
+          "donorForm": "dry-service-cell.gauge-flat",
+          "purpose": "Proposed dry paving geometry only; source-specific dust/brick skin and native proof remain unbuilt.",
+          "moduleCatalogueRef": {
+            "path": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+            "sha256": "d34a73627c45ec657df320ff68938bc3456fc224b0642434543fb2d8764f7553"
+          },
+          "donorGeometry": {
+            "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+            "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+          },
+          "donorVisualManifest": {
+            "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+            "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+          },
+          "visualEntry": {
+            "path": "assets/room-archetypes/gauge-house-service-cell-v1/production.gltf",
+            "sha256": "c04790e166a445e0eaa056484be11cb94ce87d5b2e1c94364f0c1220e6f53d8c"
+          },
+          "moduleRecordSha256": "8be0678203ca7514a131eed86ba0b9fdbbb011b17b53ea21b72b01db7881b7df",
+          "decodedFixedLocalBounds": {
+            "min": {
+              "x": -0.5,
+              "y": -0.5,
+              "h": -0.15000000596046448
+            },
+            "max": {
+              "x": 0.5,
+              "y": 0.5,
+              "h": 0.0
+            }
+          },
+          "decodedFixedSizeM": {
+            "x": 1.0,
+            "y": 1.0,
+            "h": 0.15000000596046448
+          },
+          "uniquePrimitiveRecords": 1,
+          "uniqueTriangles": 12,
+          "originalDonorNodeUses": 9,
+          "activeAccessorIds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "selectedAccessorStorageBytes": 912,
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+              "sha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d",
+              "bytes": 29184
+            }
+          ],
+          "completeBackingBytes": 29184,
+          "backingBytesOutsideSelectedAccessors": 28272,
+          "accessorRanges": [
+            {
+              "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+              "start": 0,
+              "end": 288
+            },
+            {
+              "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+              "start": 288,
+              "end": 576
+            },
+            {
+              "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+              "start": 576,
+              "end": 768
+            },
+            {
+              "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+              "start": 768,
+              "end": 912
+            }
+          ],
+          "producedForCandidate": false,
+          "sourceGeometryReuseProved": false,
+          "materialsReusedProved": false,
+          "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+        },
+        {
+          "moduleCatalogue": "assets/room-archetypes/industrial-store-kit-v1/modules.json",
+          "moduleId": "industrial.door-frame",
+          "donorForm": "industrial.dry-cooling-store",
+          "purpose": "Exact frame geometry as a candidate for later source-specific closable doors; no door leaf/state or source crossing supplied.",
+          "moduleCatalogueRef": {
+            "path": "assets/room-archetypes/industrial-store-kit-v1/modules.json",
+            "sha256": "28d2c5e7a6238cd4399479ec4ae8b9a17fc1f9fb513792f4a89d7dec720400c6"
+          },
+          "donorGeometry": {
+            "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+            "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+          },
+          "donorVisualManifest": {
+            "path": "assets/room-archetypes/cooling-iron-store-v1/visual-manifest.json",
+            "sha256": "6958e075c6be01a220243832ad74eb375934f4d9a994f177efd3d91966a393f8"
+          },
+          "visualEntry": {
+            "path": "assets/room-archetypes/cooling-iron-store-v1/production.gltf",
+            "sha256": "9e872677b0d28913d2ca6a4ac6faff3aaaea5a0ea7cfd8a8f5b699cbc89f9600"
+          },
+          "moduleRecordSha256": "a8d1c1eb3591dcc4657f0223cef6db2c467a900ca9405198e0179ff8a323dc7c",
+          "decodedFixedLocalBounds": {
+            "min": {
+              "x": -0.9300000071525574,
+              "y": -0.23999999463558197,
+              "h": 0.0
+            },
+            "max": {
+              "x": 0.9300000071525574,
+              "y": 0.02500000037252903,
+              "h": 2.8299999237060547
+            }
+          },
+          "decodedFixedSizeM": {
+            "x": 1.8600000143051147,
+            "y": 0.264999995008111,
+            "h": 2.8299999237060547
+          },
+          "uniquePrimitiveRecords": 3,
+          "uniqueTriangles": 36,
+          "originalDonorNodeUses": 6,
+          "activeAccessorIds": [
+            536,
+            537,
+            538,
+            539,
+            540,
+            541,
+            542,
+            543,
+            544,
+            545,
+            546,
+            547
+          ],
+          "selectedAccessorStorageBytes": 2736,
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f",
+              "bytes": 172368
+            }
+          ],
+          "completeBackingBytes": 172368,
+          "backingBytesOutsideSelectedAccessors": 169632,
+          "accessorRanges": [
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 167808,
+              "end": 168096
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 168096,
+              "end": 168384
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 168384,
+              "end": 168576
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 168576,
+              "end": 168720
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 168720,
+              "end": 169008
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 169008,
+              "end": 169296
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 169296,
+              "end": 169488
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 169488,
+              "end": 169632
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 169632,
+              "end": 169920
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 169920,
+              "end": 170208
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 170208,
+              "end": 170400
+            },
+            {
+              "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+              "start": 170400,
+              "end": 170544
+            }
+          ],
+          "producedForCandidate": false,
+          "sourceGeometryReuseProved": false,
+          "materialsReusedProved": false,
+          "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+        }
+      ],
+      "total": {
+        "completeBackingBuffers": [
+          {
+            "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+            "sha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d",
+            "bytes": 29184
+          },
+          {
+            "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+            "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f",
+            "bytes": 172368
+          }
+        ],
+        "selectedAccessorStorageBytes": 3648,
+        "completeReachableBackingBufferBytes": 201552,
+        "backingBytesOutsideSelectedAccessors": 197904,
+        "uniqueFutureEncodedGeometryBytes": null,
+        "newGeometryProducedBytes": 0,
+        "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+      }
+    },
+    "TheFortuneTeller": {
+      "modules": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+          "moduleId": "frontage.post",
+          "donorForm": "frontage.closed-quiet-awning",
+          "purpose": "Fixed timber geometry candidate; no claim that cloth sag/standing clearance is already proved.",
+          "moduleCatalogueRef": {
+            "path": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+            "sha256": "dc307b930533c32fa560e2769bac42ec2b85af7f9397640e7936f950cbfc4b5d"
+          },
+          "donorGeometry": {
+            "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+            "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+          },
+          "donorVisualManifest": {
+            "path": "assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json",
+            "sha256": "a53e827de0cdc6698c4d798e95f45dceea240ee6fae81c2cb980ad08f4f2ae8a"
+          },
+          "visualEntry": {
+            "path": "assets/room-archetypes/quiet-booth-frontage-v1/production.gltf",
+            "sha256": "9dbb285e0f98feed98ed8c348ac65e69755c3d4c9129546ab82663e91676104d"
+          },
+          "moduleRecordSha256": "6b8d0bff03aa2354f4e381aaffb805804aa987a83851ea30f2cd10757cbab7f8",
+          "decodedFixedLocalBounds": {
+            "min": {
+              "x": -0.07999999821186066,
+              "y": -0.07999999821186066,
+              "h": 0.0
+            },
+            "max": {
+              "x": 0.07999999821186066,
+              "y": 0.07999999821186066,
+              "h": 2.6500000953674316
+            }
+          },
+          "decodedFixedSizeM": {
+            "x": 0.1599999964237213,
+            "y": 0.1599999964237213,
+            "h": 2.6500000953674316
+          },
+          "uniquePrimitiveRecords": 1,
+          "uniqueTriangles": 12,
+          "originalDonorNodeUses": 2,
+          "activeAccessorIds": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "selectedAccessorStorageBytes": 912,
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4",
+              "bytes": 81408
+            }
+          ],
+          "completeBackingBytes": 81408,
+          "backingBytesOutsideSelectedAccessors": 80496,
+          "accessorRanges": [
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "start": 912,
+              "end": 1200
+            },
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "start": 1200,
+              "end": 1488
+            },
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "start": 1488,
+              "end": 1680
+            },
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "start": 1680,
+              "end": 1824
+            }
+          ],
+          "producedForCandidate": false,
+          "sourceGeometryReuseProved": false,
+          "materialsReusedProved": false,
+          "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+        },
+        {
+          "moduleCatalogue": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+          "moduleId": "frontage.front-beam",
+          "donorForm": "frontage.closed-quiet-awning",
+          "purpose": "Existing3.6m beam at fixed size for the new enclosing tent interpretation; no scaling of the shorter LAF beam.",
+          "moduleCatalogueRef": {
+            "path": "assets/room-archetypes/frontage-canopy-kit-v1/modules.json",
+            "sha256": "dc307b930533c32fa560e2769bac42ec2b85af7f9397640e7936f950cbfc4b5d"
+          },
+          "donorGeometry": {
+            "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+            "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+          },
+          "donorVisualManifest": {
+            "path": "assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json",
+            "sha256": "a53e827de0cdc6698c4d798e95f45dceea240ee6fae81c2cb980ad08f4f2ae8a"
+          },
+          "visualEntry": {
+            "path": "assets/room-archetypes/quiet-booth-frontage-v1/production.gltf",
+            "sha256": "9dbb285e0f98feed98ed8c348ac65e69755c3d4c9129546ab82663e91676104d"
+          },
+          "moduleRecordSha256": "37fb6c58af07143d4bb3823b60b6d87097676bad1b02f0a7a4338f97512508b4",
+          "decodedFixedLocalBounds": {
+            "min": {
+              "x": -1.7999999523162842,
+              "y": -0.07000000029802322,
+              "h": 0.0
+            },
+            "max": {
+              "x": 1.7999999523162842,
+              "y": 0.07000000029802322,
+              "h": 0.11999999731779099
+            }
+          },
+          "decodedFixedSizeM": {
+            "x": 3.5999999046325684,
+            "y": 0.14000000059604645,
+            "h": 0.11999999731779099
+          },
+          "uniquePrimitiveRecords": 1,
+          "uniqueTriangles": 12,
+          "originalDonorNodeUses": 1,
+          "activeAccessorIds": [
+            8,
+            9,
+            10,
+            11
+          ],
+          "selectedAccessorStorageBytes": 912,
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4",
+              "bytes": 81408
+            }
+          ],
+          "completeBackingBytes": 81408,
+          "backingBytesOutsideSelectedAccessors": 80496,
+          "accessorRanges": [
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "start": 1824,
+              "end": 2112
+            },
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "start": 2112,
+              "end": 2400
+            },
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "start": 2400,
+              "end": 2592
+            },
+            {
+              "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+              "start": 2592,
+              "end": 2736
+            }
+          ],
+          "producedForCandidate": false,
+          "sourceGeometryReuseProved": false,
+          "materialsReusedProved": false,
+          "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+        }
+      ],
+      "total": {
+        "completeBackingBuffers": [
+          {
+            "path": "assets/room-archetypes/frontage-canopy-kit-v1/production.bin",
+            "sha256": "b4fb5027a67daaf002e5beb9cd252f8ca8bc6f64fd298290714d97dc8d6241a4",
+            "bytes": 81408
+          }
+        ],
+        "selectedAccessorStorageBytes": 1824,
+        "completeReachableBackingBufferBytes": 81408,
+        "backingBytesOutsideSelectedAccessors": 79584,
+        "uniqueFutureEncodedGeometryBytes": null,
+        "newGeometryProducedBytes": 0,
+        "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+      }
+    },
+    "TheSulphurHoard": {
+      "modules": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+          "moduleId": "mineral.basal-slab-4800",
+          "donorForm": "mineral.cold-hard-shelf",
+          "purpose": "Candidate underlying4.8m basal construction only; firm paths around shards/growth are unproved.",
+          "moduleCatalogueRef": {
+            "path": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+            "sha256": "d8054d6d1568e1d707d9cf0a3074c3948195a3c56d0fd46e6d24d7ed93b257ba"
+          },
+          "donorGeometry": {
+            "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+            "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+          },
+          "donorVisualManifest": {
+            "path": "assets/room-archetypes/crust-cold-shelf-v1/visual-manifest.json",
+            "sha256": "8270fc47b3fa029f885edd5674144b2ea4f1e2afe111c6840f455e52ed31d0be"
+          },
+          "visualEntry": {
+            "path": "assets/room-archetypes/crust-cold-shelf-v1/production.gltf",
+            "sha256": "1a45bcb0704788f06f5ea71d2d17a5c1a7fff94cce11e69b690238e39d1e0130"
+          },
+          "moduleRecordSha256": "3751ef99a9b8d2411aedf5e036f65519b8a117a1c50eca2e220bd5d3324fc00e",
+          "decodedFixedLocalBounds": {
+            "min": {
+              "x": -2.4000000953674316,
+              "y": -2.4000000953674316,
+              "h": -0.23999999463558197
+            },
+            "max": {
+              "x": 2.4000000953674316,
+              "y": 2.4000000953674316,
+              "h": 0.0
+            }
+          },
+          "decodedFixedSizeM": {
+            "x": 4.800000190734863,
+            "y": 4.800000190734863,
+            "h": 0.23999999463558197
+          },
+          "uniquePrimitiveRecords": 1,
+          "uniqueTriangles": 12,
+          "originalDonorNodeUses": 1,
+          "activeAccessorIds": [
+            0,
+            1,
+            2,
+            3
+          ],
+          "selectedAccessorStorageBytes": 912,
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3",
+              "bytes": 157344
+            }
+          ],
+          "completeBackingBytes": 157344,
+          "backingBytesOutsideSelectedAccessors": 156432,
+          "accessorRanges": [
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "start": 0,
+              "end": 288
+            },
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "start": 288,
+              "end": 576
+            },
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "start": 576,
+              "end": 768
+            },
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "start": 768,
+              "end": 912
+            }
+          ],
+          "producedForCandidate": false,
+          "sourceGeometryReuseProved": false,
+          "materialsReusedProved": false,
+          "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+        },
+        {
+          "moduleCatalogue": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+          "moduleId": "mineral.threshold-strip-2400",
+          "donorForm": "mineral.cold-hard-shelf",
+          "purpose": "Fixed2.4m threshold geometry candidate; no Court/YellowHall counterpart, outer support or source crossing is bound.",
+          "moduleCatalogueRef": {
+            "path": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+            "sha256": "d8054d6d1568e1d707d9cf0a3074c3948195a3c56d0fd46e6d24d7ed93b257ba"
+          },
+          "donorGeometry": {
+            "path": "assets/room-archetypes/crust-cold-shelf-v1/geometry.json",
+            "sha256": "e010b23207816f905ac0b589459c6ba848afc5d6233fa0148a732d540390ed65"
+          },
+          "donorVisualManifest": {
+            "path": "assets/room-archetypes/crust-cold-shelf-v1/visual-manifest.json",
+            "sha256": "8270fc47b3fa029f885edd5674144b2ea4f1e2afe111c6840f455e52ed31d0be"
+          },
+          "visualEntry": {
+            "path": "assets/room-archetypes/crust-cold-shelf-v1/production.gltf",
+            "sha256": "1a45bcb0704788f06f5ea71d2d17a5c1a7fff94cce11e69b690238e39d1e0130"
+          },
+          "moduleRecordSha256": "8ac1ce8c583f90701a701622b52466d4be8db1e11ae383f5792821404a605893",
+          "decodedFixedLocalBounds": {
+            "min": {
+              "x": -1.2000000476837158,
+              "y": -0.30000001192092896,
+              "h": -0.23999999463558197
+            },
+            "max": {
+              "x": 1.2000000476837158,
+              "y": 0.0,
+              "h": 0.0
+            }
+          },
+          "decodedFixedSizeM": {
+            "x": 2.4000000953674316,
+            "y": 0.30000001192092896,
+            "h": 0.23999999463558197
+          },
+          "uniquePrimitiveRecords": 1,
+          "uniqueTriangles": 12,
+          "originalDonorNodeUses": 2,
+          "activeAccessorIds": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "selectedAccessorStorageBytes": 912,
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3",
+              "bytes": 157344
+            }
+          ],
+          "completeBackingBytes": 157344,
+          "backingBytesOutsideSelectedAccessors": 156432,
+          "accessorRanges": [
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "start": 912,
+              "end": 1200
+            },
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "start": 1200,
+              "end": 1488
+            },
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "start": 1488,
+              "end": 1680
+            },
+            {
+              "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+              "start": 1680,
+              "end": 1824
+            }
+          ],
+          "producedForCandidate": false,
+          "sourceGeometryReuseProved": false,
+          "materialsReusedProved": false,
+          "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+        }
+      ],
+      "total": {
+        "completeBackingBuffers": [
+          {
+            "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+            "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3",
+            "bytes": 157344
+          }
+        ],
+        "selectedAccessorStorageBytes": 1824,
+        "completeReachableBackingBufferBytes": 157344,
+        "backingBytesOutsideSelectedAccessors": 155520,
+        "uniqueFutureEncodedGeometryBytes": null,
+        "newGeometryProducedBytes": 0,
+        "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+      }
+    },
+    "TheCulvertRun": {
+      "modules": [
+        {
+          "moduleCatalogue": "assets/room-archetypes/passage-run-kit-v1/modules.json",
+          "moduleId": "run.wall-lower",
+          "donorForm": "service-run.daylight-grate-gallery",
+          "purpose": "Visual-only fixed geometry reference; it supplies no stoop clearance or current source path.",
+          "moduleCatalogueRef": {
+            "path": "assets/room-archetypes/passage-run-kit-v1/modules.json",
+            "sha256": "17dc4a9a1f9815fad5609f9af61526377e50e3a102b197f4e77ee7bc18fc8b47"
+          },
+          "donorGeometry": {
+            "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+            "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+          },
+          "donorVisualManifest": {
+            "path": "assets/room-archetypes/gallery-grates-service-run-v1/visual-manifest.json",
+            "sha256": "02a3e3814df70772500c5bb06f5adec782ea30a04873c1e0d4ea72b8976abe43"
+          },
+          "visualEntry": {
+            "path": "assets/room-archetypes/gallery-grates-service-run-v1/production.gltf",
+            "sha256": "f84760881da69abdcb91c1748a491d9ce8821d1a0742d79dd3627fefb5b55c17"
+          },
+          "moduleRecordSha256": "5b0cec9dbabd30319dc7e20151c3961c342cf760bb0b82577f886df3ca84075d",
+          "decodedFixedLocalBounds": {
+            "min": {
+              "x": -0.10000000149011612,
+              "y": -1.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 0.10000000149011612,
+              "y": 1.0,
+              "h": 1.7999999523162842
+            }
+          },
+          "decodedFixedSizeM": {
+            "x": 0.20000000298023224,
+            "y": 2.0,
+            "h": 1.7999999523162842
+          },
+          "uniquePrimitiveRecords": 1,
+          "uniqueTriangles": 12,
+          "originalDonorNodeUses": 10,
+          "activeAccessorIds": [
+            4,
+            5,
+            6,
+            7
+          ],
+          "selectedAccessorStorageBytes": 912,
+          "completeBackingBuffers": [
+            {
+              "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+              "sha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad",
+              "bytes": 2736
+            }
+          ],
+          "completeBackingBytes": 2736,
+          "backingBytesOutsideSelectedAccessors": 1824,
+          "accessorRanges": [
+            {
+              "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+              "start": 912,
+              "end": 1200
+            },
+            {
+              "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+              "start": 1200,
+              "end": 1488
+            },
+            {
+              "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+              "start": 1488,
+              "end": 1680
+            },
+            {
+              "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+              "start": 1680,
+              "end": 1824
+            }
+          ],
+          "producedForCandidate": false,
+          "sourceGeometryReuseProved": false,
+          "materialsReusedProved": false,
+          "authority": "Measured immutable module/reference bytes and decoded glTF-local component bounds. No new instance, fitting, support, skin, allocation, draw-call or performance claim."
+        }
+      ],
+      "total": {
+        "completeBackingBuffers": [
+          {
+            "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+            "sha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad",
+            "bytes": 2736
+          }
+        ],
+        "selectedAccessorStorageBytes": 912,
+        "completeReachableBackingBufferBytes": 2736,
+        "backingBytesOutsideSelectedAccessors": 1824,
+        "uniqueFutureEncodedGeometryBytes": null,
+        "newGeometryProducedBytes": 0,
+        "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+      }
+    },
+    "TheWarmSilt": {
+      "modules": [],
+      "total": {
+        "completeBackingBuffers": [],
+        "selectedAccessorStorageBytes": 0,
+        "completeReachableBackingBufferBytes": 0,
+        "backingBytesOutsideSelectedAccessors": 0,
+        "uniqueFutureEncodedGeometryBytes": null,
+        "newGeometryProducedBytes": 0,
+        "authority": "Union of selected component accessor ranges, with every touched original backing buffer charged completely. No GPU/CPU/FPS inference or new configured room cost."
+      }
+    }
+  },
+  "newGeometryProducedBytes": 0,
+  "futureUniqueEncodedGeometryBytes": null,
+  "scope": "Full backing buffers charged, including unused bytes. No new instances, material compatibility, support or whole-room/performance proof."
+}
