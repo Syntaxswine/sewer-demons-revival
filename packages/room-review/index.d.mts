@@ -1,5 +1,5 @@
 /** UI output over accepted C6 authoring records; no A5/native proof is implied. */
-import type {RoomLibrary,RoomAssembly,SourceLedger} from 'sewer-demons-revival/room-library';
+import type {RoomLibrary,RoomAssembly,SourceLedger,Point} from 'sewer-demons-revival/room-library';
 import type {RunOvermap} from 'sewer-demons-revival/campaign';
 export type LevelId = 'L1'|'L2'|'L3'|'L4'|'L5'|'L6'|'L7'|'L8'|'L9';
 export type Json = null | boolean | number | string | readonly Json[] | {readonly [key:string]:Json};
@@ -16,19 +16,37 @@ export interface PlaceReview {
   readonly contentStatus:string; readonly status:'bound'|'unbound'; readonly reason:string;
 }
 export interface ReviewIdentity {
-  readonly assemblyId:string; readonly worldId:string; readonly seed:string; readonly libraryId:string;
+  readonly assemblyId:string; readonly worldId:string; readonly worldSeed:string; readonly assemblySeed:string; readonly libraryId:string;
   readonly catalogueDigest:string; readonly artSelectionCommit:string; readonly assemblerVersion:string;
   readonly bodyProfileId:string; readonly contentDigest:string; readonly generatorVersion:string; readonly generationProfile:string;
+}
+export interface QueryEndpointReview {
+  readonly instanceId:string; readonly chunkId:string|null;
+  readonly floorBindings:readonly {readonly localFloorId:string;readonly assemblyFloorId:string;readonly elevationM:number}[];
+  readonly chunkFloor:{readonly floorId:string;readonly elevationM:number}|null;
+}
+export interface RouteReview {
+  readonly routeId:string; readonly fromPlaceId:string|null; readonly toPlaceId:string|null;
+  readonly fromLevelId:LevelId|null; readonly toLevelId:LevelId|null;
+  readonly kind:'physical'|'story'|null; readonly bindingKind:'physical'|'story'|null; readonly gateId:string|null;
+  readonly status:'bound'|'co-located'|'story-only'|'unbound'; readonly reason:string;
+  readonly sourceExitId:string|null; readonly generatedProvenance:Readonly<Record<string,Json>>|null;
+  readonly fromInstanceId:string|null; readonly toInstanceId:string|null; readonly fromPortId:string|null; readonly toPortId:string|null;
+  readonly conditions:readonly string[]; readonly precedingActionEffects:readonly string[]; readonly direction:'directed';
+  /** Declared query metres, retained in order; no geometry/native/host authority. */
+  readonly geometryPath:readonly Point[]; readonly physicalFloorId:string|null;
+  readonly queryEndpoints:{readonly from:QueryEndpointReview|null;readonly to:QueryEndpointReview|null};
+  readonly diagnosticCodes:readonly string[];
 }
 export interface AssemblyReview {
   readonly reviewVersion:1; readonly scope:'development-room-assembly-review'; readonly selectedLevelId:LevelId|null;
   readonly identity:ReviewIdentity; readonly totals:Readonly<Record<string,number|null>>;
-  readonly levels:readonly {readonly levelId:LevelId;readonly title:string;readonly band:string;readonly canonicalPlaceCount:number;readonly placeIds:readonly string[]}[];
+  readonly levels:readonly {readonly levelId:LevelId;readonly title:string;readonly band:string;readonly canonicalPlaceCount:number;readonly boundPlaceCount:number;readonly outgoingRouteCounts:Readonly<Record<'bound'|'co-located'|'story-only'|'unbound',number>>;readonly placeIds:readonly string[]}[];
   readonly evidence:Json; readonly chunks:readonly Json[];
-  readonly sourceLedger:Pick<SourceLedger,'catalogueDigest'|'sourceCommit'|'sourceIndexId'|'passageDispositions'|'dynamicExits'|'sourcePassages'|'sourceExits'|'sourceEffects'> & {readonly sourcePassageCount:number;readonly sourceExitCount:number;readonly sourceEffectCount:number};
+  readonly sourceLedger:Pick<SourceLedger,'catalogueDigest'|'sourceCommit'|'sourceIndexId'|'passageDispositions'|'dynamicExits'|'sourcePassages'|'sourceExits'|'sourceEffects'|'artReferences'|'generationPolicyDigest'|'protectedBundles'> & {readonly sourcePassageCount:number;readonly sourceExitCount:number;readonly sourceEffectCount:number};
   readonly materialProfiles:readonly Json[]; readonly contentBindings:readonly Json[];
   readonly forms:readonly Json[]; readonly instances:readonly Json[]; readonly places:readonly PlaceReview[];
-  readonly routes:readonly Json[]; readonly diagnostics:readonly Diagnostic[];
+  readonly routes:readonly RouteReview[]; readonly diagnostics:readonly Diagnostic[];
   readonly relations:readonly Json[]; readonly unresolved:readonly Json[]; readonly limits:readonly string[];
 }
 export interface AssemblyComparison {

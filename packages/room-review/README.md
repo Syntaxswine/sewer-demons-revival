@@ -19,9 +19,9 @@ const comparison = compareAssemblyReviews(leftPacket, rightPacket);
 const html = renderAssemblyReport(previousReview);
 ```
 
-Inputs use the fixed public C6 authoring records from
-`64bf7b604477cab02cc2fc391df6005d0a1998e5`, adopted as the accepted component
-`a73728937b05481b62558c75ac212ebfc8f0792c` (local cherry-pick `b00c2c1`).
+Inputs use the accepted public C6.1 records from fixed producer
+`c81251909c8fbc0bf844540110127494f14d52c6`, adopted in the follow-up baseline
+`bdcf628a5d6ae8becfe19f4715a8c7baba001973`.
 `library` is `RoomLibrary`: its `design`, `sourceLedger`, `aliases` and
 `geometryFiles` are separate. `assembly` is `RoomAssembly`; `world` retains C2
 v1. Runtime projection imports no C6 internals. Declaration types and the
@@ -30,9 +30,9 @@ fixture's geometry check use only the public `/room-library` boundary.
 `artSelection`, if provided, is the normalized selected-reference ledger shape
 already in `source/room-art-selection.json`. It cross-checks the normalized
 source ledger; the latter supplies the displayed reference/source metadata.
-Raw ImageGen records/provider paths are not needed. All current assemblies are
-explicitly labelled UI protocol fixtures. Concrete authoring-record compatibility
-is not accepted A5 geometry, a completed C6 producer or a production map.
+Raw ImageGen records/provider paths are not needed. The initial UI fixtures remain protocol specimens. The actual fixed C6.1
+producer triple is now covered and reported separately as TEST-ONLY: two
+rectangular bays, not adopted A5 geometry or a production map.
 
 Success is `{ok:true,view}` with fresh detached deeply frozen data. Refusal is
 `{ok:false,error:{code,message},view:acceptedView}` or null without a valid
@@ -43,6 +43,13 @@ structured diagnostics. `ok` means a review was produced, not that its artifact
 is physically valid. The projection cross-checks consumed identity/reference fields, normalized
 alias hops and the retained library/assembly source ledgers; it does not recompute Coder's complete canonical library/assembly hashes,
 run geometry validation, evaluate a gate or grant capability.
+
+Context matching requires `assembly.worldId === world.worldId`. The retained
+world seed and physical-layout seed may differ: the review exposes distinct
+`identity.worldSeed` and `identity.assemblySeed`, replacing the earlier ambiguous
+`identity.seed`. No seed is rewritten to make a packet match. A true foreign
+world/library refusal preserves the exact prior accepted view. Same-world
+comparisons with different assembly seeds are supported.
 
 The design's semantic source `catalogueDigest` must match the world's `contentDigest`
 and the art ledger's `catalogue.contentDigest`. It is distinct from a file SHA256
@@ -65,8 +72,10 @@ and native/geometric evidence not demonstrated by this projection. Missing
 measurements/supports, unknown form/port/anchor references, incomplete routes,
 source/gate changes and split co-location remain visible. Item-reserved anchors
 stay empty; a supplied item identity is diagnosed. No item population occurs.
-All supplied source passage dispositions, dynamic exits, source-exit/effect
-records and source identities are retained. Their input-record counts do not
+All supplied selected references, source passage dispositions, dynamic exits,
+source-exit/effect records and source identities are retained and exported as
+text. The world place-passage subset and complete source passage ledger have
+different counts; neither is relabelled as the other. Their input-record counts do not
 certify complete authored gameplay. C6 diagnostic paths and singular place/route
 references remain visible. Conditions and preceding effects retain their order
 and repetitions; they are never evaluated.
@@ -83,19 +92,28 @@ Query sidecars are not glTF/mesh/binary/UV/material identities. This checkpoint
 consumes no visual/authoring manifest and claims no exact rendered geometry.
 Instances show the producer's position/quarter-turn and explicit local-to-assembly
 floor bindings/chunks without inferring metre elevation from narrative levels.
+Routes retain `geometryPath` in producer order, `physicalFloorId`, binding kind
+and `queryEndpoints.{from,to}` with instance/chunk IDs, mappings for that common
+floor and its chunk-floor record. Malformed path/floor shapes refuse; missing
+or inconsistent declared references remain diagnostics. These are query witnesses
+in transformed assembly metres, not movement traces, source-entry triggers, gate
+permission or native conformance. Empty paths stay empty. Declared assembly work
+limits and generation-policy/protected-bundle ledgers remain visible.
 Content `storyAnchorId` and `portBindings` retain narrative view/source-exit
 identity separately from reusable form anchors and ports. Reserved-zone
 `contents` must remain empty; populated candidates are diagnosed.
 
 The static HTML contains inline style, escaped text and a restrictive CSP. There
 are no scripts, images, external resource loads, forms or travel controls.
-Reference IDs, project paths and hashes are textual. Embedded reference pictures
-and an actual-producer report remain later U4.2 work; this checkpoint makes no
-browser layout or geometry rendering claim.
+Reference IDs, project paths and hashes are textual. The [actual C6.1 test-only overview](../../docs/ui/room-review/c6-1-test-only/overview.html)
+and [same-world seed comparison](../../docs/ui/room-review/c6-1-test-only/seed-comparison.html)
+are self-contained text reports. No reference pictures are loaded. This
+checkpoint makes no browser layout, adopted A5 assembly or geometry rendering claim.
 
 ```powershell
 node --test tests/room-review/*.test.mjs
 node --check tools/room-review/report.mjs
+node tools/room-review/capture-c6-fixture.mjs --check
 node tools/room-review/report.mjs --input PACKET.json --level L1 --out REPORT.html
 node tools/room-review/report.mjs --input LEFT.json --compare RIGHT.json --out COMPARE.html
 npm run check
@@ -106,3 +124,11 @@ The offline command requires explicit input/output paths, bounds input files to
 16 MB, and writes only after a successful projection and complete render. It
 refuses resolved-path and existing hard-link aliases of an input. No preview/server is needed. Keep
 protocol fixtures clearly labelled; they do not certify physical assemblies.
+
+The fixed-fixture capture hashes UTF-8/LF source Git text, calls only public C6
+validators/assembler, then projects/compares the unchanged original triple and
+a separately produced `variation-0` assembly. It writes only UI-owned static
+reports with explicit provenance; `--check` reproduces them without writing.
+Generation occurs in this offline adapter, never in the review projection.
+See the [bounded producer handoff](../../docs/ui/room-review/c6-1-follow-up.md)
+for accounting, commands and limitations.
