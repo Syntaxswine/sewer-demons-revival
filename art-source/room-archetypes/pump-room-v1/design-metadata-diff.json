@@ -1,0 +1,263 @@
+{
+  "previousDesign": {
+    "path": "assets/room-archetypes/catalogue-v13.json",
+    "sha256": "9e0d915853ef9d71e8e0aa708f0cb8473ff11e552a36e56d2495ae7fb2ab4987"
+  },
+  "newDesign": {
+    "path": "assets/room-archetypes/catalogue-v14.json",
+    "sha256": "6a1da34f3fdf3502f1d3c7d810d3b72ba075a4b9dded40567f1f79b86d1f5f2a"
+  },
+  "changes": [
+    {
+      "path": "/archetypes/16",
+      "before": null,
+      "after": {
+        "archetypeId": "processing.tall-dry-pump-hall",
+        "revision": 1,
+        "levelIds": [
+          "L2"
+        ],
+        "referenceContentIds": [
+          "ThePumpRoom"
+        ],
+        "geometryRef": {
+          "path": "assets/room-archetypes/pump-room-v1/geometry.json",
+          "sha256": "c7a253faaee5cea834db99fa3ee9017ed82379dc7227cfbb9a17d88e448479bc"
+        },
+        "allowedQuarterTurns": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "materialRoles": [
+          "structure",
+          "surface"
+        ],
+        "ports": [
+          {
+            "portId": "port.confluence",
+            "kind": "walk",
+            "position": {
+              "x": 0,
+              "y": -0.23999999463558197,
+              "h": 0
+            },
+            "normal": {
+              "x": 0,
+              "y": -1
+            },
+            "clearWidthM": 1,
+            "clearHeightM": 2.4,
+            "supportId": "support.return-pad",
+            "approachAnchorId": "approach.confluence"
+          },
+          {
+            "portId": "port.far-backflow",
+            "kind": "walk",
+            "position": {
+              "x": 0,
+              "y": 12.239999994635582,
+              "h": 0
+            },
+            "normal": {
+              "x": 0,
+              "y": 1
+            },
+            "clearWidthM": 1,
+            "clearHeightM": 2.4,
+            "supportId": "support.far-pad",
+            "approachAnchorId": "approach.backflow"
+          }
+        ],
+        "anchors": [
+          {
+            "anchorId": "approach.confluence",
+            "role": "standing",
+            "position": {
+              "x": 0.0,
+              "y": 0.6,
+              "h": 0.0
+            },
+            "supportId": "support.return-pad"
+          },
+          {
+            "anchorId": "approach.backflow",
+            "role": "standing",
+            "position": {
+              "x": 0.0,
+              "y": 11.4,
+              "h": 0.0
+            },
+            "supportId": "support.far-pad"
+          },
+          {
+            "anchorId": "story.pump-hall",
+            "role": "story",
+            "position": {
+              "x": 0.6,
+              "y": 6.0,
+              "h": 0.0
+            },
+            "supportId": "support.floor"
+          },
+          {
+            "anchorId": "standing.right-aisle",
+            "role": "standing",
+            "position": {
+              "x": 1.6,
+              "y": 6.0,
+              "h": 0.0
+            },
+            "supportId": "support.floor"
+          },
+          {
+            "anchorId": "standing.rear-aisle",
+            "role": "standing",
+            "position": {
+              "x": 0.6,
+              "y": 9.0,
+              "h": 0.0
+            },
+            "supportId": "support.floor"
+          }
+        ],
+        "reservedZones": [
+          {
+            "zoneId": "empty.pump-row-plinths",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -2.85,
+                "y": 1.6,
+                "h": 0.0
+              },
+              "max": {
+                "x": -0.65,
+                "y": 10.4,
+                "h": 4.5
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.overhead-pipes",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -2.6,
+                "y": 1.0,
+                "h": 4.5
+              },
+              "max": {
+                "x": 2.6,
+                "y": 11.0,
+                "h": 5.0
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.controls-chair-jacket",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": 2.2,
+                "y": 1.4,
+                "h": 0.0
+              },
+              "max": {
+                "x": 2.9,
+                "y": 3.4,
+                "h": 2.3
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.entry-closure-leaf",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -0.89,
+                "y": 0.0,
+                "h": 0.0
+              },
+              "max": {
+                "x": 0.89,
+                "y": 1.1,
+                "h": 2.85
+              }
+            },
+            "contents": []
+          }
+        ],
+        "limits": [
+          "New6x12m local authoring, spring4.5/crown6.0; not recovered source scale or machine fit.",
+          "Empty architectural configuration. Source enormous machines, plinths, control board/chair/jacket/door leaf and overhead pipes reserved, unbuilt.",
+          "Source automatic conditional rest retained as data; no effects, door state, lock or source-entry trigger executed.",
+          "Port source associations preserve far Backflow and distinct Confluence return; unmatched exteriors/basin/support remain unbuilt.",
+          "Local floor only. No shared realm/assembly/SDK floor mapping or native/campaign adoption.",
+          "Fixed extracted component geometry reused; new whole shell/skins/buffer containers; no whole-form/performance or after-contents path claim."
+        ]
+      }
+    },
+    {
+      "path": "/contentBindings/33/archetypeId",
+      "before": null,
+      "after": "processing.tall-dry-pump-hall"
+    },
+    {
+      "path": "/contentBindings/33/portBindings/0",
+      "before": null,
+      "after": {
+        "sourceExitId": "ThePumpRoom:exit:0",
+        "portId": "port.far-backflow"
+      }
+    },
+    {
+      "path": "/contentBindings/33/portBindings/1",
+      "before": null,
+      "after": {
+        "sourceExitId": "ThePumpRoom:exit:1",
+        "portId": "port.confluence"
+      }
+    },
+    {
+      "path": "/contentBindings/33/reason",
+      "before": "Enormous dry industrial pump hall and far Backflow door need larger scale and separate basin relationship.",
+      "after": "Measured empty tall masonry configuration; opposite near/far openings are new authored interpretation, no source doorway-count or machine fit claim."
+    },
+    {
+      "path": "/contentBindings/33/status",
+      "before": "requires-special",
+      "after": "archetype"
+    },
+    {
+      "path": "/contentBindings/33/storyAnchorId",
+      "before": null,
+      "after": "story.pump-hall"
+    },
+    {
+      "path": "/evidence/label",
+      "before": "Binding-only empty TallowStore/Cooling experiment;16 immutable geometry templates,17 distinct source roots; no contents/exterior/native authority",
+      "after": "One empty measured tall PumpRoom;17 templates/18 source-root bindings; no contents/native/source authority"
+    },
+    {
+      "path": "/libraryVersion",
+      "before": "a5-tallow-empty-template1",
+      "after": "artist-v14-pump-configuration"
+    },
+    {
+      "path": "/unresolved/26/code",
+      "before": "FORM_NOT_MEASURED",
+      "after": "MEASURED_EMPTY_EXTERIORS_UNBOUND"
+    },
+    {
+      "path": "/unresolved/26/reason",
+      "before": "Enormous dry industrial pump hall and far Backflow door need larger scale and separate basin relationship.",
+      "after": "Empty tall PumpRoom measured; both outside counterparts, machinery/contents fit and source/native authority remain unbound."
+    }
+  ],
+  "scope": "One new form and PumpRoom binding; source-specific pending note now describes unbound exteriors instead of falsely saying unmeasured. All other16 form/186 binding/unresolved rows exact."
+}

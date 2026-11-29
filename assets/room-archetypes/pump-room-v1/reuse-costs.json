@@ -1,0 +1,76 @@
+{
+  "profile": "artist-pump-component-reuse-cost-v1",
+  "measuredIndependentSourceLocations": [
+    "TheGaugeHouse",
+    "TheCooling",
+    "ThePumpRoom"
+  ],
+  "componentDonorSourceRoots": [
+    "TheGaugeHouse",
+    "TheCooling"
+  ],
+  "newlyMeasuredSourceRoots": [
+    "ThePumpRoom"
+  ],
+  "wholeShellReuse": false,
+  "geometryOnlyReuse": true,
+  "newSkinConfiguration": true,
+  "fullOriginalReferencedBuffersBytes": 201552,
+  "selectedExtractedGeometryBytes": 1824,
+  "newExtractedContainerBytes": 1824,
+  "newUniqueGeometryBytes": 170928,
+  "oldBackingBytesNotReachableFromNewGltf": 201552,
+  "originReferencesOnly": [
+    {
+      "path": "assets/room-archetypes/gauge-house-service-cell-v1/../service-cell-modules-v1/production.bin",
+      "sha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d"
+    },
+    {
+      "path": "assets/room-archetypes/cooling-iron-store-v1/../industrial-store-kit-v1/production.bin",
+      "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f"
+    }
+  ],
+  "newRuntimeReferenceCost": {
+    "archetypeId": "processing.tall-dry-pump-hall",
+    "referenceContentIds": [
+      "ThePumpRoom"
+    ],
+    "queryGeometry": {
+      "path": "assets/room-archetypes/pump-room-v1/geometry.json",
+      "sha256": "c7a253faaee5cea834db99fa3ee9017ed82379dc7227cfbb9a17d88e448479bc"
+    },
+    "visualManifest": {
+      "path": "assets/room-archetypes/pump-room-v1/visual-manifest.json",
+      "sha256": "c6699e3b45adb564da746f8fbcbfb2186cf15d0286139948a598bc716c13c2cd"
+    },
+    "visualEntry": {
+      "path": "assets/room-archetypes/pump-room-v1/production.gltf",
+      "sha256": "d6338c5a65526f91c2680d1c0486de4bb13f8e00630788183861ea221b2df82f"
+    },
+    "declaredBuffers": [
+      {
+        "path": "assets/room-archetypes/pump-room-v1/reused-extracted.bin",
+        "sha256": "588077a5d3c261523b2483028ea68bc96d58b307ceaae565c7ee31fdb93223c2",
+        "byteLength": 1824
+      },
+      {
+        "path": "assets/room-archetypes/pump-room-v1/unique-architecture.bin",
+        "sha256": "f643b6ea0777dc81756e1513336577aef4dffc24c8d27772e964d2bd9750a76e",
+        "byteLength": 170928
+      }
+    ],
+    "declaredGeometryBufferBytes": 172752,
+    "activeSceneAccessorStorageBytes": 172752,
+    "declaredBufferBytesOutsideActiveAccessors": 0,
+    "activeUniquePrimitiveRecords": 149,
+    "activeAccessorIds": 596,
+    "primitiveNodeUses": 720,
+    "expandedTriangleCount": 8640,
+    "runtimeResourceBytes": 782364,
+    "runtimeResourceCount": 6,
+    "imageBytes": 83745,
+    "authority": "Actual new production file/accessor costs; no allocated-memory, draw-call, CPU/FPS or renderer-conformance inference."
+  },
+  "fullReachableBytesAndActiveUnusedCharged": true,
+  "performanceMeasured": false
+}

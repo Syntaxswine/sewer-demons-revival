@@ -1,0 +1,190 @@
+{
+  "archetypeId": "processing.tall-dry-pump-hall",
+  "revision": 1,
+  "levelIds": [
+    "L2"
+  ],
+  "referenceContentIds": [
+    "ThePumpRoom"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/pump-room-v1/geometry.json",
+    "sha256": "c7a253faaee5cea834db99fa3ee9017ed82379dc7227cfbb9a17d88e448479bc"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.confluence",
+      "kind": "walk",
+      "position": {
+        "x": 0,
+        "y": -0.23999999463558197,
+        "h": 0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1,
+      "clearHeightM": 2.4,
+      "supportId": "support.return-pad",
+      "approachAnchorId": "approach.confluence"
+    },
+    {
+      "portId": "port.far-backflow",
+      "kind": "walk",
+      "position": {
+        "x": 0,
+        "y": 12.239999994635582,
+        "h": 0
+      },
+      "normal": {
+        "x": 0,
+        "y": 1
+      },
+      "clearWidthM": 1,
+      "clearHeightM": 2.4,
+      "supportId": "support.far-pad",
+      "approachAnchorId": "approach.backflow"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "approach.confluence",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.6,
+        "h": 0.0
+      },
+      "supportId": "support.return-pad"
+    },
+    {
+      "anchorId": "approach.backflow",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 11.4,
+        "h": 0.0
+      },
+      "supportId": "support.far-pad"
+    },
+    {
+      "anchorId": "story.pump-hall",
+      "role": "story",
+      "position": {
+        "x": 0.6,
+        "y": 6.0,
+        "h": 0.0
+      },
+      "supportId": "support.floor"
+    },
+    {
+      "anchorId": "standing.right-aisle",
+      "role": "standing",
+      "position": {
+        "x": 1.6,
+        "y": 6.0,
+        "h": 0.0
+      },
+      "supportId": "support.floor"
+    },
+    {
+      "anchorId": "standing.rear-aisle",
+      "role": "standing",
+      "position": {
+        "x": 0.6,
+        "y": 9.0,
+        "h": 0.0
+      },
+      "supportId": "support.floor"
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty.pump-row-plinths",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -2.85,
+          "y": 1.6,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.65,
+          "y": 10.4,
+          "h": 4.5
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.overhead-pipes",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -2.6,
+          "y": 1.0,
+          "h": 4.5
+        },
+        "max": {
+          "x": 2.6,
+          "y": 11.0,
+          "h": 5.0
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.controls-chair-jacket",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": 2.2,
+          "y": 1.4,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.9,
+          "y": 3.4,
+          "h": 2.3
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.entry-closure-leaf",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -0.89,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.89,
+          "y": 1.1,
+          "h": 2.85
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New6x12m local authoring, spring4.5/crown6.0; not recovered source scale or machine fit.",
+    "Empty architectural configuration. Source enormous machines, plinths, control board/chair/jacket/door leaf and overhead pipes reserved, unbuilt.",
+    "Source automatic conditional rest retained as data; no effects, door state, lock or source-entry trigger executed.",
+    "Port source associations preserve far Backflow and distinct Confluence return; unmatched exteriors/basin/support remain unbuilt.",
+    "Local floor only. No shared realm/assembly/SDK floor mapping or native/campaign adoption.",
+    "Fixed extracted component geometry reused; new whole shell/skins/buffer containers; no whole-form/performance or after-contents path claim."
+  ]
+}
