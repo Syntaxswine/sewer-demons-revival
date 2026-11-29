@@ -142,3 +142,13 @@ unchanged and review-only. See the [scope/API/reproduction notes](../../docs/ui/
 This new entry is deliberately Node-only (`node:crypto` for exact original-file
 hashes), has no filesystem/host/SDK dependency, and adds no root export or browser
 layout acceptance claim.
+
+The bounded U4.3 presentation entry is [query-plan.mjs](query-plan.mjs), with
+`projectLocalQueryPlan`, `renderLocalQueryPlanSvg` and `renderLocalQueryPlanPage`.
+It consumes the existing vault view and draws literal finite local-query data.
+The [small labelled SVG/review page](../../docs/ui/room-review/query-plan/index.html)
+reuses the nine accepted vault files through a fourteen-file combined closure,
+without copying its image or large ledgers again. The1.75m body slice remains
+separate from2.4m declared port headroom; this presentation grants no native or
+story authority. [Scope, types and commands](../../docs/ui/room-review/query-plan.md)
+record the exact boundary. Existing APIs and accepted packet bytes are unchanged.
