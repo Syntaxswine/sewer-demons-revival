@@ -6,17 +6,18 @@ import {fileURLToPath} from 'node:url';
 import {tmpdir} from 'node:os';
 import {hashBytes} from '../../packages/room-library/data.mjs';
 assert.equal(process.argv.length,2,'No arbitrary output or dependency arguments.');
-const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..'),taskParent=resolve(tmpdir());
+const root=resolve(dirname(fileURLToPath(import.meta.url)),'../..'),taskParent=join(root,'tmp');mkdirSync(taskParent,{recursive:true});
 assert.ok(!lstatSync(taskParent).isSymbolicLink(),'Linked temporary parent refused.');
 // Keep the consumer outside every source checkout so ancestor node_modules
 // cannot supply an undeclared SDK. The consumer itself asserts SDK absence.
-const task=mkdtempSync(join(taskParent,'sdr-room-pure-')),archives=join(task,'archives'),consumer=join(task,'consumer'),cache=join(task,'npm-cache');
+const isolated=mkdtempSync(join(resolve(tmpdir()),'sdr-room-consumer-'));
+const task=mkdtempSync(join(taskParent,'c6-pure-package-')),archives=join(task,'archives'),consumer=join(isolated,'consumer'),cache=join(isolated,'npm-cache');
 const npmCli=[process.env.npm_execpath,join(dirname(process.execPath),'node_modules/npm/bin/npm-cli.js')].find(p=>p&&basename(p)==='npm-cli.js'&&existsSync(p));assert.ok(npmCli,'Run through npm or a Node installation with npm.');
 const env={...process.env,npm_config_offline:'true',npm_config_cache:cache,npm_config_audit:'false',npm_config_fund:'false'};
 const run=(args,cwd)=>execFileSync(process.execPath,args,{cwd,env,encoding:'utf8',windowsHide:true,maxBuffer:8_000_000,timeout:120_000});
 const npm=(args,cwd)=>run([npmCli,...args],cwd);
 function noLinks(path){assert.ok(!lstatSync(path).isSymbolicLink(),'Linked disposable tree refused.');if(lstatSync(path).isDirectory())for(const name of readdirSync(path))noLinks(join(path,name));}
-function dispose(path){if(!existsSync(path))return;const actual=realpathSync(path),owned=realpathSync(task);assert.ok(actual.startsWith(owned+sep)&&['consumer','npm-cache'].includes(basename(actual)));noLinks(actual);rmSync(actual,{recursive:true});}
+function dispose(path){if(!existsSync(path))return;const actual=realpathSync(path),owned=realpathSync(isolated);assert.ok(actual.startsWith(owned+sep)&&['consumer','npm-cache'].includes(basename(actual)));noLinks(actual);rmSync(actual,{recursive:true});}
 mkdirSync(archives);mkdirSync(consumer);
 try{
   const packed=JSON.parse(npm(['pack','--ignore-scripts','--json','--pack-destination',archives],root))[0];
