@@ -1,0 +1,101 @@
+{
+  "assignmentCommit": "1f0436fe35c904c263e5e3110cd866ed97de87f2",
+  "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+  "priorArtistProducer": "eb313b83a7b05899a3355747b2a490ee6125e4ef",
+  "priorAcceptance": {
+    "commit": "1f0436fe35c904c263e5e3110cd866ed97de87f2",
+    "receiptSha256": "c7afbbd7c8b6cda00ce2a084268bca9f7e6d9bf8bb87c7b9c60f519fe6666b4d"
+  },
+  "chosenIndependentIds": [
+    "TheCooling",
+    "TheColdStore"
+  ],
+  "activeProfileIds": [
+    "cooling-iron-store-v1"
+  ],
+  "profiles": [
+    {
+      "profileId": "cooling-iron-store-v1",
+      "archetypeId": "industrial.dry-cooling-store",
+      "contentId": "TheCooling",
+      "levelId": "L8",
+      "localFloorId": "floor.cooling.local",
+      "floorH": 0.0,
+      "wallThicknessM": 0.18,
+      "wallSpringM": 3.0,
+      "floorThicknessM": 0.18,
+      "collarDepthM": 0.24,
+      "laneWidthM": 1.0,
+      "laneHeightM": 2.4,
+      "doorWidthM": 1.6,
+      "doorHeightM": 2.7,
+      "innerRoofHalfWidthM": 2.4,
+      "innerRoofRiseM": 1.1,
+      "outerRoofHalfWidthM": 2.58,
+      "outerRoofRiseM": 1.32,
+      "bentHalfSpanM": 2.3,
+      "bentRiseM": 1.1,
+      "bentCentresY": [
+        0.12,
+        1.32,
+        2.52,
+        3.72,
+        4.92,
+        5.88
+      ],
+      "standingCentre": {
+        "x": 0.0,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "sourceExitIds": [
+        "TheCooling:exit:0",
+        "TheCooling:exit:1"
+      ],
+      "interiorWallSpanM": 4.8,
+      "interiorLengthM": 6.0,
+      "minimumColumnOpeningWidthM": 4.36
+    }
+  ],
+  "curves": {
+    "sourceAcrossSegments": 72,
+    "productionAcrossSegments": 24,
+    "sourceCapPerSpan": 24,
+    "productionCapPerSpan": 8
+  },
+  "body": {
+    "bodyProfileId": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25
+  },
+  "proposalOnly": {
+    "contentId": "TheColdStore",
+    "status": "source-art-proposal-only",
+    "profileId": null,
+    "newProposedInteriorM": {
+      "width": 4.8,
+      "length": 7.2
+    },
+    "sourceExitTargets": [
+      "TheForemansWalk"
+    ],
+    "plannedSharedModules": [
+      "industrial.floor-1200",
+      "industrial.floor-collar-column",
+      "industrial.iron-bent",
+      "industrial.roof-bay",
+      "industrial.wall-bay",
+      "industrial.longitudinal-angle"
+    ],
+    "sourceSpecificWork": "Single catwalk return with unbuilt outside elevation; proposed longer bay sequence/closed rear treatment. Roof-high grey block stock and oddments remain deferred. Original automatic coldStoreLooted/gainCoins(random(14,20)) entry behavior retained, not optionalized. No second native profile exists. Full bent reuse is conditional on future roof-high stock fitting around its2.88m tie underside; otherwise use a source-specific unchanged-size frame and retain only genuinely compatible fixed modules."
+  },
+  "limits": [
+    "Metre dimensions and two opposing doorway positions are new art interpretation, not picture-derived measurements.",
+    "Only Cooling is measured; ColdStore is proposal-only. Two-location and whole-form reuse remain unproved.",
+    "Stock, racks, unread rack tags, lamps, workers, machines, heat/steam/fluids and source effects are unbuilt. Empty architectural reservations do not assert a stripped, looted or achieved-rest state.",
+    "Cooling original automatic conditional REST_TIME then hp=maxhp and ColdStore original automatic coldStoreLooted/14\u201320 coin code remain exact unexecuted source data.",
+    "No conveyor/gantry, press timing, catwalk height, water floor, climb/jump/heat ability or reciprocal source edge is invented.",
+    "Local h0 is not a realm, assembly or SDK elevation; all exterior counterparts and support remain unbuilt.",
+    "No C6 schema/runtime/native/provider, campaign/source-entry, renderer/Pages or performance adoption."
+  ]
+}

@@ -1,0 +1,169 @@
+{
+  "archetypeId": "industrial.dry-cooling-store",
+  "revision": 1,
+  "levelIds": [
+    "L8"
+  ],
+  "referenceContentIds": [
+    "TheCooling"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/cooling-iron-store-v1/geometry.json",
+    "sha256": "ef801fac7ed7275fb68d27d4ef8a2b39b64ff4bcd2ade86641d7ded92dfd442f"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.tallow-store",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": 6.24,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": 1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.tallow-store"
+    },
+    {
+      "portId": "port.floor-return",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -0.24,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.floor-return"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.tallow-store",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 5.69,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.floor-return",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.31,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.left",
+      "role": "standing",
+      "position": {
+        "x": -0.9,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.right",
+      "role": "standing",
+      "position": {
+        "x": 0.9,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "landmark.roof-tie",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 2.52,
+        "h": 3.0
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty.rack-stock-left",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.9,
+          "y": 0.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.5,
+          "y": 5.2,
+          "h": 2.8
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.rack-stock-right",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": 1.5,
+          "y": 0.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.9,
+          "y": 5.2,
+          "h": 2.8
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "Metre dimensions and two opposing doorway positions are new art interpretation, not picture-derived measurements.",
+    "Only Cooling is measured; ColdStore is proposal-only. Two-location and whole-form reuse remain unproved.",
+    "Stock, racks, unread rack tags, lamps, workers, machines, heat/steam/fluids and source effects are unbuilt. Empty architectural reservations do not assert a stripped, looted or achieved-rest state.",
+    "Cooling original automatic conditional REST_TIME then hp=maxhp and ColdStore original automatic coldStoreLooted/14–20 coin code remain exact unexecuted source data.",
+    "No conveyor/gantry, press timing, catwalk height, water floor, climb/jump/heat ability or reciprocal source edge is invented.",
+    "Local h0 is not a realm, assembly or SDK elevation; all exterior counterparts and support remain unbuilt.",
+    "No C6 schema/runtime/native/provider, campaign/source-entry, renderer/Pages or performance adoption.",
+    "Only two rectangular end openings have geometric ports. Overhead ties and deferred rack bays are nonroute and supply no extra floor.",
+    "Racks, set-tallow stock, unread tags and practical lamps from the original image are empty reservations only; no source state is selected."
+  ]
+}
