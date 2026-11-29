@@ -101,6 +101,10 @@ the original query positions. Its [revision-3 path tables](docs/reviews/2026-11-
 add labelled keyboard scrollers. Headless checks and bounded hidden-browser
 observations at phone and desktop widths pass; original diagrams and source
 rows stay exact. Physical touch and wider report-layout coverage remain separate.
+The separate [fourteen-form pure catalogue model](docs/reviews/2026-11-29-u46-catalogue-model.md)
+now projects the fixed-v10 input with exact source contexts, body/lane paths and
+unbound cases. Its [first offline report project](docs/contracts/catalogue-review-report-v1.md)
+starts with an overview and one LostAndFound page.
 The [complete L6 frontage kit](docs/reviews/2026-11-29-a5-l6-complete.md) contains
 the Quiet Booth and independent Lost-and-Found profiles. Their shared fixed
 components retain the distinct source routes and automatic source behavior.
@@ -122,9 +126,11 @@ no story effect, floor placement or shortcut. The next
 can serve additional independent source locations before new shell production.
 Its [early six-location shortlist](docs/reviews/2026-11-29-a5-reuse-shortlist.md)
 keeps one conditional shell match, three configuration candidates and two
-unsupported cases distinct. The next
-[TallowStore pilot](docs/contracts/tallow-template-reuse-v1.md) will test two
-source bindings over the unchanged Cooling template, with contents still empty.
+unsupported cases distinct. The accepted
+[TallowStore binding pilot](docs/reviews/2026-11-29-a5-tallow-template.md) now
+provides seventeen independent empty source bindings over sixteen unchanged
+templates. Source behavior stays separate; stock/aisle fit remains unproved.
+Artist next [completes the five held comparisons](docs/contracts/reuse-comparisons-complete-v1.md).
 The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
 now has [complete fourteen-form pure evidence](docs/reviews/2026-11-29-c611-fourteen-catalogue.md).
 It retains all original source records, independent local floors, actual lane
@@ -146,7 +152,7 @@ joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed
 source condition and unbuilt boundary. Its
 [first native adapter example](docs/reviews/2026-11-29-c69-bundle-first.md)
-walks to a real hub–Lime seam, restores there and continues. The
+walks to a real hubâ€“Lime seam, restores there and continues. The
 [complete native matrix](docs/reviews/2026-11-29-c69-bundle-matrix.md) now checks
 all three mates in both directions under four proper turns, including full
 lanes, bent movement and complete seam restores. Geometry grants no story

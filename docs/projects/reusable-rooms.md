@@ -435,9 +435,11 @@ and [sixteen measured authoring forms](../reviews/2026-11-29-a5-l9-mineral-pair.
 separate accepted scopes. The [portable six-form report](../reviews/2026-11-29-u44-six-form-report.md)
 is headless-checked. Its [revision-3 correction](../reviews/2026-11-29-u45-r3-path-tables.md)
 resolves the narrow ordered-path columns, with source/SVG bytes retained and
-bounded private phone/desktop browser observations. UI's next project is the
-[pure fourteen-form catalogue model](../contracts/catalogue-review-model-v1.md),
-separate from the older six-form reports and the player UI.
+bounded private phone/desktop browser observations. The
+[pure fourteen-form catalogue model](../reviews/2026-11-29-u46-catalogue-model.md)
+is now accepted separately from the older reports and player UI. UI next builds
+the [offline overview and first LostAndFound page](../contracts/catalogue-review-report-v1.md)
+through this fixed-v10 model before report expansion.
 The [first pure L3 bundle](../reviews/2026-11-29-c68-l3-bundle.md) now retains
 four original forms, three actual joins, full finite support/headroom paths and
 all incident directed source links. It does not adopt campaign placement or
@@ -465,11 +467,14 @@ retains the low shelf and adds independent YellowHall with fixed basal/threshold
 component reuse, distinct local floors and three original source associations.
 The [early reuse shortlist](../reviews/2026-11-29-a5-reuse-shortlist.md) compares
 six additional independent source locations: one conditional shell candidate,
-three configurations and two protected no-fits. The next
-[TallowStore binding pilot](../contracts/tallow-template-reuse-v1.md) tests two
-distinct source locations over one unchanged Cooling template, before more
-geometry. The other five detailed comparisons stay held. Room-specific contents,
-newer runtime input adoption and publication remain separate.
+three configurations and two protected no-fits. The accepted
+[TallowStore binding pilot](../reviews/2026-11-29-a5-tallow-template.md) now
+retains seventeen distinct empty source bindings over sixteen unchanged
+templates. Cooling rest and Tallow CORE find mechanics remain separate data,
+with stock/aisle fit and exterior/source entry unproved. Artist next
+[completes the five held comparisons](../contracts/reuse-comparisons-complete-v1.md)
+as proposals; no new geometry or special items are assigned. Newer runtime
+input adoption and publication remain separate.
 
 ## Design choice
 
