@@ -1,0 +1,1141 @@
+{
+  "schemaVersion": 1,
+  "profile": "two-binding-native-first-commands-v1",
+  "contentId": "TheTallowStore",
+  "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+  "frame": {
+    "contentId": "TheTallowStore",
+    "quarterTurn": 0,
+    "translation": {
+      "x": 24,
+      "y": 24,
+      "h": 2
+    },
+    "queryLimits": {
+      "pathChecks": 4096,
+      "coverageWork": 5000000
+    }
+  },
+  "starts": {
+    "story": "story.centre",
+    "contact": "standing.right",
+    "port": "declared own-side approachAnchorId"
+  },
+  "commands": [
+    {
+      "label": "story-walk-0",
+      "before": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 0,
+        "position": {
+          "x": 24,
+          "y": 27,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 0,
+          "y": 1
+        },
+        "seconds": 0.25
+      },
+      "after": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 1,
+        "position": {
+          "x": 24,
+          "y": 27.6,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.6000000000000014,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 1,
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 27,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 27.6,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 24,
+          "y": 27.6,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 27,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 27.6,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "story-walk-1",
+      "before": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 1,
+        "position": {
+          "x": 24,
+          "y": 27.6,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 0,
+          "y": 1
+        },
+        "seconds": 0.25
+      },
+      "after": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 2,
+        "position": {
+          "x": 24,
+          "y": 28.200000000000003,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.6000000000000014,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 2,
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 27.6,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 28.200000000000003,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 24,
+          "y": 28.200000000000003,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 27.6,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 28.200000000000003,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "restored-continue",
+      "before": {
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "heightM": 1.75,
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "position": {
+          "h": 2,
+          "x": 24,
+          "y": 28.200000000000003
+        },
+        "radiusM": 0.25,
+        "revision": 2,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 0,
+          "y": 1
+        },
+        "seconds": 0.25
+      },
+      "after": {
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "heightM": 1.75,
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "position": {
+          "x": 24,
+          "y": 28.800000000000004,
+          "h": 2
+        },
+        "radiusM": 0.25,
+        "revision": 3,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.6000000000000014,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 3,
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 28.200000000000003,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 28.800000000000004,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 24,
+          "y": 28.800000000000004,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 28.200000000000003,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 28.800000000000004,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "story-walk-3",
+      "before": {
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "heightM": 1.75,
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "position": {
+          "x": 24,
+          "y": 28.800000000000004,
+          "h": 2
+        },
+        "radiusM": 0.25,
+        "revision": 3,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 0,
+          "y": 1
+        },
+        "seconds": 0.25
+      },
+      "after": {
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "heightM": 1.75,
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "position": {
+          "x": 24,
+          "y": 29.400000000000006,
+          "h": 2
+        },
+        "radiusM": 0.25,
+        "revision": 4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.6000000000000014,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 4,
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 28.800000000000004,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 29.400000000000006,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 24,
+          "y": 29.400000000000006,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 28.800000000000004,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 29.400000000000006,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "story-approach-final",
+      "before": {
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "heightM": 1.75,
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "position": {
+          "x": 24,
+          "y": 29.400000000000006,
+          "h": 2
+        },
+        "radiusM": 0.25,
+        "revision": 4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 0,
+          "y": 1
+        },
+        "seconds": 0.1208333333333315
+      },
+      "after": {
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "heightM": 1.75,
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "position": {
+          "x": 24,
+          "y": 29.69,
+          "h": 2
+        },
+        "radiusM": 0.25,
+        "revision": 5,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.2899999999999956,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 5,
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 29.400000000000006,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 29.69,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 24,
+          "y": 29.69,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 29.400000000000006,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 29.69,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "contact-prefix-0",
+      "before": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 0,
+        "position": {
+          "x": 24.9,
+          "y": 27,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 1,
+          "y": 1
+        },
+        "seconds": 0.25
+      },
+      "after": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 1,
+        "position": {
+          "x": 25.324264068711926,
+          "y": 27.424264068711928,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.5999999999999989,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 1,
+        "segments": [
+          {
+            "from": {
+              "x": 24.9,
+              "y": 27,
+              "h": 2
+            },
+            "to": {
+              "x": 25.324264068711926,
+              "y": 27.424264068711928,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 25.324264068711926,
+          "y": 27.424264068711928,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 24.9,
+              "y": 27,
+              "h": 2
+            },
+            "to": {
+              "x": 25.324264068711926,
+              "y": 27.424264068711928,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "contact-prefix-1",
+      "before": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 1,
+        "position": {
+          "x": 25.324264068711926,
+          "y": 27.424264068711928,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 1,
+          "y": 1
+        },
+        "seconds": 0.25
+      },
+      "after": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 2,
+        "position": {
+          "x": 25.748528137423854,
+          "y": 27.848528137423855,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.5999999999999989,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 2,
+        "segments": [
+          {
+            "from": {
+              "x": 25.324264068711926,
+              "y": 27.424264068711928,
+              "h": 2
+            },
+            "to": {
+              "x": 25.748528137423854,
+              "y": 27.848528137423855,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 25.748528137423854,
+          "y": 27.848528137423855,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 25.324264068711926,
+              "y": 27.424264068711928,
+              "h": 2
+            },
+            "to": {
+              "x": 25.748528137423854,
+              "y": 27.848528137423855,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "contact-prefix-2",
+      "before": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 2,
+        "position": {
+          "x": 25.748528137423854,
+          "y": 27.848528137423855,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 1,
+          "y": 1
+        },
+        "seconds": 0.25
+      },
+      "after": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 3,
+        "position": {
+          "x": 26.149999292893217,
+          "y": 28.266410190427866,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.5841768505010174,
+        "contacts": [
+          {
+            "id": "rbn.blocker.44d4155268ab79504b5818fde975f3bb159e59a0468ca189fa98616cf984b37c",
+            "time": 0.9462782549439538,
+            "normal": {
+              "x": -1,
+              "y": 0
+            },
+            "initialOverlap": false
+          }
+        ]
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 3,
+        "segments": [
+          {
+            "from": {
+              "x": 25.748528137423854,
+              "y": 27.848528137423855,
+              "h": 2
+            },
+            "to": {
+              "x": 26.149999292893217,
+              "y": 28.249999292893218,
+              "h": 2
+            }
+          },
+          {
+            "from": {
+              "x": 26.149999292893217,
+              "y": 28.249999292893218,
+              "h": 2
+            },
+            "to": {
+              "x": 26.149999292893217,
+              "y": 28.266410190427866,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 3,
+          "coverageWork": 2178
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 26.149999292893217,
+          "y": 28.266410190427866,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 25.748528137423854,
+              "y": 27.848528137423855,
+              "h": 2
+            },
+            "to": {
+              "x": 26.149999292893217,
+              "y": 28.249999292893218,
+              "h": 2
+            }
+          },
+          {
+            "from": {
+              "x": 26.149999292893217,
+              "y": 28.249999292893218,
+              "h": 2
+            },
+            "to": {
+              "x": 26.149999292893217,
+              "y": 28.266410190427866,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "contact-restored-continue",
+      "before": {
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "heightM": 1.75,
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "position": {
+          "h": 2,
+          "x": 26.149999292893217,
+          "y": 28.266410190427866
+        },
+        "radiusM": 0.25,
+        "revision": 3,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": -1,
+          "y": 0
+        },
+        "seconds": 0.1
+      },
+      "after": {
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "heightM": 1.75,
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "position": {
+          "x": 25.909999292893218,
+          "y": 28.266410190427866,
+          "h": 2
+        },
+        "radiusM": 0.25,
+        "revision": 4,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.23999999999999844,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 4,
+        "segments": [
+          {
+            "from": {
+              "x": 26.149999292893217,
+              "y": 28.266410190427866,
+              "h": 2
+            },
+            "to": {
+              "x": 25.909999292893218,
+              "y": 28.266410190427866,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 25.909999292893218,
+          "y": 28.266410190427866,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 26.149999292893217,
+              "y": 28.266410190427866,
+              "h": 2
+            },
+            "to": {
+              "x": 25.909999292893218,
+              "y": 28.266410190427866,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "normal-committed-control",
+      "before": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 0,
+        "position": {
+          "x": 24,
+          "y": 27,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 1,
+          "y": 0
+        },
+        "seconds": 0.25
+      },
+      "after": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 1,
+        "position": {
+          "x": 24.6,
+          "y": 27,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.6000000000000014,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 1,
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 27,
+              "h": 2
+            },
+            "to": {
+              "x": 24.6,
+              "y": 27,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 24.6,
+          "y": 27,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 27,
+              "h": 2
+            },
+            "to": {
+              "x": 24.6,
+              "y": 27,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "port-safe-port.tallow-store",
+      "before": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 0,
+        "position": {
+          "x": 24,
+          "y": 29.69,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 0,
+          "y": 1
+        },
+        "seconds": 0.1250000000000003
+      },
+      "after": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 1,
+        "position": {
+          "x": 24,
+          "y": 29.990000000000002,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.3000000000000007,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 1,
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 29.69,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 29.990000000000002,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 24,
+          "y": 29.990000000000002,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 29.69,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 29.990000000000002,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    },
+    {
+      "label": "port-safe-port.floor-return",
+      "before": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 0,
+        "position": {
+          "x": 24,
+          "y": 24.31,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "command": {
+        "direction": {
+          "x": 0,
+          "y": -1
+        },
+        "seconds": 0.12499999999999882
+      },
+      "after": {
+        "id": "rbn.actor.1e4416b4129cb227ff906aa592742dd4ae26542ae4f72c94d6300b78c2e33697",
+        "revision": 1,
+        "position": {
+          "x": 24,
+          "y": 24.01,
+          "h": 2
+        },
+        "floorId": "rbn.floor.c6b232b6c3a02763c2ae855979ff7a84247c62914370faf3cd076e37a0cec784",
+        "radiusM": 0.25,
+        "heightM": 1.75,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "movement": {
+        "profile": "disc-slide-v1",
+        "distanceM": 0.29999999999999716,
+        "contacts": []
+      },
+      "motion": {
+        "contextId": "room-binding-native-context:950cf9e451520d01fd66e44588131c2fc38fb2f1aa04349d00be5c716a574740",
+        "bindingId": "room-binding-native:ea731d812a23e7091a0f2dd882ba7063c961066ac8689465f24a9d1f3f4db4d8",
+        "worldId": "rbn.world.f2c6777dc69cf5cba17c07e36d2e881e1b3f9450795c20cb923ae0a655ed763e",
+        "actorRevision": 1,
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 24.31,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 24.01,
+              "h": 2
+            }
+          }
+        ],
+        "guardWork": {
+          "pathChecks": 2,
+          "coverageWork": 1452
+        }
+      },
+      "solverDiagnostic": {
+        "candidatePosition": {
+          "x": 24,
+          "y": 24.01,
+          "h": 2
+        },
+        "segments": [
+          {
+            "from": {
+              "x": 24,
+              "y": 24.31,
+              "h": 2
+            },
+            "to": {
+              "x": 24,
+              "y": 24.01,
+              "h": 2
+            }
+          }
+        ],
+        "committedPose": true,
+        "scope": "raw-public-solver-candidate"
+      }
+    }
+  ],
+  "sourceEvents": []
+}
