@@ -1,0 +1,426 @@
+{
+  "schemaVersion": 1,
+  "profile": "l3-bundle-recipe-example-v1",
+  "scope": "concrete-recipe-interface-only",
+  "recipeId": "room-bundle-recipe:c9ac25544070e0cdf8c38b8600836861d116f980ac787c29ac557cd494935023",
+  "selectionId": "room-bundle-selection:99485a022fe3ff4949be9859c5f787204850b1bbb7edea6d3ef6cb54863f68fa",
+  "inputId": "room-set-input:53209678e0e814f7c6b4344fad56e231a7c7fee47cd93e9b05e881e011013b15",
+  "instances": [
+    {
+      "instanceId": "choked-arch-approach-v1",
+      "contentId": "TheChokedArch",
+      "archetypeId": "old-drain.choked-approach",
+      "quarterTurn": 0,
+      "translation": {
+        "x": 16,
+        "y": 16,
+        "h": 2
+      },
+      "floorMap": [
+        {
+          "localFloorId": "floor.choked-approach",
+          "localSurfaceH": 0,
+          "bundleFloorId": "bundle.l3-dry-floor",
+          "bundleSurfaceH": 2
+        }
+      ],
+      "geometryRef": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+        "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+      }
+    },
+    {
+      "instanceId": "counterweight-side-room-v1",
+      "contentId": "TheCounterweight",
+      "archetypeId": "old-drain.counterweight-side",
+      "quarterTurn": 0,
+      "translation": {
+        "x": 11.75,
+        "y": 16,
+        "h": 2
+      },
+      "floorMap": [
+        {
+          "localFloorId": "floor.counterweight-side",
+          "localSurfaceH": 0,
+          "bundleFloorId": "bundle.l3-dry-floor",
+          "bundleSurfaceH": 2
+        }
+      ],
+      "geometryRef": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+        "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+      }
+    },
+    {
+      "instanceId": "dead-letter-drain-v1",
+      "contentId": "TheDeadLetterDrain",
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "quarterTurn": 0,
+      "translation": {
+        "x": 26.5,
+        "y": 16,
+        "h": 2
+      },
+      "floorMap": [
+        {
+          "localFloorId": "floor.dead-letter-margin",
+          "localSurfaceH": 0,
+          "bundleFloorId": "bundle.l3-dry-floor",
+          "bundleSurfaceH": 2
+        }
+      ],
+      "geometryRef": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+        "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+      }
+    },
+    {
+      "instanceId": "dry-masonry-vaulted-bay-v1",
+      "contentId": "TheLimeVault",
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "quarterTurn": 3,
+      "translation": {
+        "x": 22.5,
+        "y": 16,
+        "h": 2
+      },
+      "floorMap": [
+        {
+          "localFloorId": "floor.dry-bay",
+          "localSurfaceH": 0,
+          "bundleFloorId": "bundle.l3-dry-floor",
+          "bundleSurfaceH": 2
+        }
+      ],
+      "geometryRef": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+        "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+      }
+    }
+  ],
+  "floors": [
+    {
+      "bundleFloorId": "bundle.l3-dry-floor",
+      "surfaceH": 2,
+      "sourceEvidenceFloorId": "evidence.l3-flat-h0"
+    }
+  ],
+  "mates": [
+    {
+      "mateId": "hub-counterweight",
+      "a": {
+        "instanceId": "choked-arch-approach-v1",
+        "portId": "port.counterweight",
+        "position": {
+          "x": 13.5,
+          "y": 16,
+          "h": 2
+        },
+        "normal": {
+          "x": -1,
+          "y": 0
+        },
+        "approachAnchorId": "approach.counterweight",
+        "approachPosition": {
+          "x": 14.05,
+          "y": 16,
+          "h": 2
+        },
+        "localFloorId": "floor.choked-approach",
+        "bundleFloorId": "bundle.l3-dry-floor",
+        "widthM": 1,
+        "heightM": 2.4
+      },
+      "b": {
+        "instanceId": "counterweight-side-room-v1",
+        "portId": "port.return",
+        "position": {
+          "x": 13.5,
+          "y": 16,
+          "h": 2
+        },
+        "normal": {
+          "x": 1,
+          "y": 0
+        },
+        "approachAnchorId": "approach.return",
+        "approachPosition": {
+          "x": 12.95,
+          "y": 16,
+          "h": 2
+        },
+        "localFloorId": "floor.counterweight-side",
+        "bundleFloorId": "bundle.l3-dry-floor",
+        "widthM": 1,
+        "heightM": 2.4
+      },
+      "planeRelationshipChecked": true,
+      "seamSupportProved": false,
+      "pathProved": false
+    },
+    {
+      "mateId": "hub-lime-return",
+      "a": {
+        "instanceId": "choked-arch-approach-v1",
+        "portId": "port.lime-return",
+        "position": {
+          "x": 18.5,
+          "y": 16,
+          "h": 2
+        },
+        "normal": {
+          "x": 1,
+          "y": 0
+        },
+        "approachAnchorId": "approach.lime-return",
+        "approachPosition": {
+          "x": 17.95,
+          "y": 16,
+          "h": 2
+        },
+        "localFloorId": "floor.choked-approach",
+        "bundleFloorId": "bundle.l3-dry-floor",
+        "widthM": 1,
+        "heightM": 2.4
+      },
+      "b": {
+        "instanceId": "dry-masonry-vaulted-bay-v1",
+        "portId": "port.return",
+        "position": {
+          "x": 18.5,
+          "y": 16,
+          "h": 2
+        },
+        "normal": {
+          "x": -1,
+          "y": 0
+        },
+        "approachAnchorId": "approach.return",
+        "approachPosition": {
+          "x": 19.05,
+          "y": 16,
+          "h": 2
+        },
+        "localFloorId": "floor.dry-bay",
+        "bundleFloorId": "bundle.l3-dry-floor",
+        "widthM": 1,
+        "heightM": 2.4
+      },
+      "planeRelationshipChecked": true,
+      "seamSupportProved": false,
+      "pathProved": false
+    },
+    {
+      "mateId": "lime-far-drain",
+      "a": {
+        "instanceId": "dry-masonry-vaulted-bay-v1",
+        "portId": "port.far",
+        "position": {
+          "x": 26.5,
+          "y": 16,
+          "h": 2
+        },
+        "normal": {
+          "x": 1,
+          "y": 0
+        },
+        "approachAnchorId": "approach.far",
+        "approachPosition": {
+          "x": 25.95,
+          "y": 16,
+          "h": 2
+        },
+        "localFloorId": "floor.dry-bay",
+        "bundleFloorId": "bundle.l3-dry-floor",
+        "widthM": 1,
+        "heightM": 2.4
+      },
+      "b": {
+        "instanceId": "dead-letter-drain-v1",
+        "portId": "port.lime-far",
+        "position": {
+          "x": 26.5,
+          "y": 16,
+          "h": 2
+        },
+        "normal": {
+          "x": -1,
+          "y": 0
+        },
+        "approachAnchorId": "approach.lime-far",
+        "approachPosition": {
+          "x": 27.05,
+          "y": 16,
+          "h": 2
+        },
+        "localFloorId": "floor.dead-letter-margin",
+        "bundleFloorId": "bundle.l3-dry-floor",
+        "widthM": 1,
+        "heightM": 2.4
+      },
+      "planeRelationshipChecked": true,
+      "seamSupportProved": false,
+      "pathProved": false
+    }
+  ],
+  "sourceAssociations": [
+    {
+      "sourceExitId": "TheGreatSink:exit:0",
+      "conditions": [],
+      "mateId": null,
+      "geometryStatus": "unbuilt",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheCorkscrew:exit:1",
+      "conditions": [],
+      "mateId": null,
+      "geometryStatus": "unsupported",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheChokedArch:exit:0",
+      "conditions": [
+        "$archCleared"
+      ],
+      "mateId": null,
+      "geometryStatus": "unsupported",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheChokedArch:exit:1",
+      "conditions": [
+        "not ($archCleared)"
+      ],
+      "mateId": "hub-counterweight",
+      "geometryStatus": "not-inspected",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheChokedArch:exit:2",
+      "conditions": [
+        "not ($archCleared)"
+      ],
+      "mateId": null,
+      "geometryStatus": "unsupported",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheChokedArch:exit:3",
+      "conditions": [],
+      "mateId": "hub-lime-return",
+      "geometryStatus": "not-inspected",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheChokedArch:exit:4",
+      "conditions": [],
+      "mateId": null,
+      "geometryStatus": "unbuilt",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheCounterweight:exit:0",
+      "conditions": [],
+      "mateId": "hub-counterweight",
+      "geometryStatus": "not-inspected",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheDeadLetterDrain:exit:0",
+      "conditions": [],
+      "mateId": null,
+      "geometryStatus": "unbuilt",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheDeadLetterDrain:exit:1",
+      "conditions": [],
+      "mateId": "lime-far-drain",
+      "geometryStatus": "not-inspected",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheLimeVault:exit:0",
+      "conditions": [],
+      "mateId": "lime-far-drain",
+      "geometryStatus": "not-inspected",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheLimeVault:exit:1",
+      "conditions": [],
+      "mateId": "hub-lime-return",
+      "geometryStatus": "not-inspected",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheCrawl:exit:0",
+      "conditions": [
+        "$crawlCleared"
+      ],
+      "mateId": null,
+      "geometryStatus": "unbuilt",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheCrawlCleared:exit:0",
+      "conditions": [],
+      "mateId": null,
+      "geometryStatus": "unbuilt",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    },
+    {
+      "sourceExitId": "TheCisternOverflow:exit:1",
+      "conditions": [],
+      "mateId": null,
+      "geometryStatus": "unbuilt",
+      "permissionStatus": "not-evaluated",
+      "sourceEntryBound": false
+    }
+  ],
+  "coverage": {
+    "globalEffects": 950,
+    "globalExits": 688,
+    "passages": 245,
+    "artReferences": 187,
+    "scopedPassages": 9,
+    "scopedEffects": 9
+  },
+  "saved": {
+    "bytes": 1153234,
+    "sha256": "eb22240e5e08ab09b0cf21b4b6b54b0916637d7d40da922cae60657f56b7f5cd"
+  },
+  "guarantees": {
+    "originalEvidencePinned": true,
+    "sourceLedgerPreserved": true,
+    "matePlanesChecked": true,
+    "geometryProved": false,
+    "sourcePermissionEvaluated": false,
+    "sourceEntryBound": false,
+    "nativeProviderProved": false,
+    "renderedGeometryProved": false,
+    "campaignPlacementProved": false,
+    "storyExecuted": false
+  },
+  "limitations": [
+    "Recipe/plane relationships only. Continuous assembled support/clearance/join/path proof is a separate forthcoming bundle artifact.",
+    "Source permission and effects remain unevaluated, including both low-choke branches and external arrivals.",
+    "No SDK, renderer, native floor, campaign placement or source-entry authority."
+  ]
+}
