@@ -86,18 +86,25 @@ The [Sump native pilot](docs/reviews/2026-11-29-c66-sump-native.md) now checks
 one additional form through the installed SDK, including its raised local floor,
 full doorway lane and exact restore. It is an optional local query provider;
 campaign placement and source-entry behavior remain separate.
-The [native-set interface](docs/reviews/2026-11-29-c67-set-interface.md) identifies
-all six fixed query forms and proves the first Counterweight example through a
-separate opt-in entry. The remaining five forms await its complete evidence;
-older native profiles and their saved definitions remain fixed.
+The [native-set interface](docs/reviews/2026-11-29-c67-set-interface.md) now has
+[complete installed evidence for six independent forms](docs/reviews/2026-11-29-c67-six-native-forms.md).
+Older native profiles and their saved definitions remain fixed. These are local
+query worlds, with no campaign placement or source-entry authority.
 The [six-form comparison model](docs/reviews/2026-11-29-u44-six-form-model.md)
 projects the fixed source/query packet through a separate pure entry. It keeps
-finite supports, ordered paths and unbound cases visible; the compact offline
-report follows without changing player UI or the public preview.
-The [first L6 frontage](docs/reviews/2026-11-29-a5-l6-first.md) adds the Quiet
-Booth's measured empty awning and step. Lost-and-Found is the next separate
-profile; the original routes and automatic rest remain source data while
-room contents and special items stay deferred.
+finite supports, ordered paths and unbound cases visible. Its
+[portable report](docs/reviews/2026-11-29-u44-six-form-report.md) is accepted
+headlessly; browser-layout review is separate from the player UI and preview.
+The [complete L6 frontage kit](docs/reviews/2026-11-29-a5-l6-complete.md) contains
+the Quiet Booth and independent Lost-and-Found profiles. Their shared fixed
+components retain the distinct source routes and automatic source behavior.
+Room contents and special items stay deferred.
+The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
+joins four original measured forms across three checked seams. It proves finite
+support and separate body/full-lane paths while preserving every directed
+source condition and unbuilt boundary. Its
+[installed native adapter](docs/contracts/room-bundle-native-v1.md) is the next
+bounded project; geometry alone grants no story permission.
 
 The accepted foundation already supplies constrained seeded overmaps for all
 nine levels, source/gate/provenance ledgers and spoiler-safe overmap/location UI.

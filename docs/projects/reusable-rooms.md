@@ -428,6 +428,24 @@ counts, limitations and helper cleanup. Architect returns reproducible defects
 to the owning builder. Useful optional improvements stay separate. Do not repeat
 unchanged installed/visual suites unless the adopted boundary changes.
 
+## Current assembled boundary
+
+The [six independent native forms](../reviews/2026-11-29-c67-six-native-forms.md)
+and [ten measured authoring forms](../reviews/2026-11-29-a5-l6-complete.md) have
+separate accepted scopes. The [portable six-form report](../reviews/2026-11-29-u44-six-form-report.md)
+is headless-checked, with its first hidden-browser layout audit assigned to UI.
+The [first pure L3 bundle](../reviews/2026-11-29-c68-l3-bundle.md) now retains
+four original forms, three actual joins, full finite support/headroom paths and
+all incident directed source links. It does not adopt campaign placement or
+execute conditions, effects, items or source entry.
+
+Coder's next [installed bundle adapter](../contracts/room-bundle-native-v1.md)
+starts from the fixed acceptance commit supplied with that assignment. Return
+one concrete native definition/example before completing the movement matrix.
+Artist's first organic Surgery checkpoint remains under separate review;
+Stillborn is proposal-only until the first-example decision. Room-specific
+contents, newer runtime input adoption and publication remain separate.
+
 ## Design choice
 
 Prefer a small form library with source-specific bindings and protected bundles.
