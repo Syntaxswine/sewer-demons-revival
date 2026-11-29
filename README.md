@@ -121,9 +121,12 @@ walks to a real hub–Lime seam, restores there and continues. The
 all three mates in both directions under four proper turns, including full
 lanes, bent movement and complete seam restores. Geometry grants no story
 permission. The [first seeded placement](docs/reviews/2026-11-29-c610-placement-first.md)
-now links this whole bundle to an actual validated nine-level C2 world. Six
-original directed routes retain geometric witnesses; generated connectors stay
-unbound. This is one pure candidate, with broader seed evidence still pending.
+links this whole bundle to an actual validated nine-level C2 world. The
+[complete pure placement matrix](docs/reviews/2026-11-29-c610-placement-matrix.md)
+now covers fourteen candidates, three world seeds, four proper turns and exact
+restores. Six original directed routes per candidate retain geometric witnesses;
+generated connectors stay unbound even when both endpoints have geometry.
+The protected bundle's internal arrangement stays fixed.
 
 The accepted foundation already supplies constrained seeded overmaps for all
 nine levels, source/gate/provenance ledgers and spoiler-safe overmap/location UI.
