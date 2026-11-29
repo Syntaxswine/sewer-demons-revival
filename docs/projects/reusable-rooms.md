@@ -24,8 +24,10 @@ The [early C6 authoring schema](../reviews/2026-11-28-c6-schema.md) is accepted
 for A5/U4 coordination. It supplies concrete types and a labelled local geometry
 example, not a production library or complete assembler. The actual A5 shell
 is now [accepted as measured input](../reviews/2026-11-28-a5-first-shell.md) at
-Artist `1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b`. Full C6.1 source/assembly
-validation and installed motion remain separate pending checkpoints.
+Artist `1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b`. The full C6.1
+[pure library and fixture assembler](../reviews/2026-11-28-c6-pure-library.md)
+is accepted at producer `c81251909c8fbc0bf844540110127494f14d52c6`.
+Its test rectangles do not adopt A5 geometry or prove installed movement.
 
 The next bounded A5 checkpoint continues from that fixed Artist commit in the
 same owned directories: a dry service-cell module set with separately measured
@@ -70,6 +72,17 @@ protected bundles and failed-generation/load preservation. Prove real geometric
 paths for the adopted subset; a connected abstract graph is insufficient.
 Room-specific items and their behavior are absent; reserved placement anchors
 remain empty. Existing source item requirements are retained as semantics.
+
+The next bounded C6 checkpoint adopts the exact accepted A5 design/query input
+and records its complete visual manifest as a separate reference identity.
+Do not substitute the C6 test bay for LimeVault or claim its query hash certifies
+the rendered mesh. Preserve all 40 A5 relations and original route semantics.
+Relations without measured multi-room placement witnesses stay unbound; report
+that outcome rather than weakening the constraint to obtain a connection.
+Exercise the actual empty shell's local standing/port paths headlessly, then
+return a fixed input/assembly/evidence packet before beginning the optional
+installed SDK adapter. Do not consume Artist's in-progress service-cell files;
+their fixed two-profile review is a later input.
 
 U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
 coverage, source identity, co-location and deterministic ordering headlessly.
