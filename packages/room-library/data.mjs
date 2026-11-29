@@ -1,6 +1,6 @@
 import {createHash} from 'node:crypto';
 
-export const ROOM_LIMITS=Object.freeze({bytes:8_000_000,nodes:250_000,depth:28,archetypes:128,geometryFiles:128,supports:2048,blockers:4096,ports:64,anchors:128,relations:2048,diagnostics:8192,attempts:32});
+export const ROOM_LIMITS=Object.freeze({bytes:8_000_000,nodes:250_000,depth:28,archetypes:128,geometryFiles:128,supports:2048,blockers:4096,ports:64,anchors:128,relations:2048,diagnostics:8192,attempts:32,pathChecks:8192,coverageWork:5_000_000});
 export const ROOM_BODY_PROFILE=Object.freeze({bodyProfileId:'human-standing-175-v1',heightM:1.75,radiusM:.25,speedMps:2.4,footprintM:Object.freeze({x:.5,y:.5})});
 export class RoomLibraryError extends TypeError {
   constructor(code,path,message=code){super(message);this.name='RoomLibraryError';this.code=code;this.path=path;this.diagnostics=Object.freeze([Object.freeze({code,path,message})]);}
@@ -15,10 +15,12 @@ export function data(input,{maxBytes=ROOM_LIMITS.bytes}={}) {
     need(Buffer.byteLength(input)<=maxBytes,'DATA_BUDGET','/');
     try{input=JSON.parse(input);}catch{throw new RoomLibraryError('INVALID_JSON','/','Expected a complete JSON artifact.');}
   }
-  let nodes=0;const active=new Set();
+  let nodes=0,rawBytes=0;const active=new Set();
+  const count=value=>{rawBytes+=Buffer.byteLength(value);need(rawBytes<=maxBytes,'DATA_BUDGET','/');};
   function visit(value,path,depth){
     need(++nodes<=ROOM_LIMITS.nodes&&depth<=ROOM_LIMITS.depth,'DATA_BUDGET',path);
-    if(value===null||typeof value==='boolean'||typeof value==='string')return value;
+    if(typeof value==='string'){count(value);return value;}
+    if(value===null||typeof value==='boolean')return value;
     if(typeof value==='number'){need(Number.isFinite(value),'INVALID_NUMBER',path);return value===0?0:value;}
     need(value&&typeof value==='object','PLAIN_DATA_REQUIRED',path);
     need(!active.has(value),'CYCLIC_DATA',path);active.add(value);
@@ -29,6 +31,7 @@ export function data(input,{maxBytes=ROOM_LIMITS.bytes}={}) {
     const output=array?[]:{};
     for(const key of keys){
       if(array&&key==='length')continue;
+      count(key);
       if(array)need(/^(?:0|[1-9][0-9]*)$/.test(key)&&Number(key)<value.length,'DENSE_ARRAY_REQUIRED',path);
       const property=Object.getOwnPropertyDescriptor(value,key);
       need(property.enumerable&&Object.hasOwn(property,'value'),'PLAIN_DATA_REQUIRED',path+'/'+key);
@@ -57,11 +60,11 @@ export function text(value,path,max=2048){need(typeof value==='string'&&value.le
 export function id(value,path){need(typeof value==='string'&&/^[A-Za-z0-9][A-Za-z0-9_.:-]{0,191}$/.test(value),'IDENTIFIER_REQUIRED',path);return value;}
 export function number(value,path,min=-4096,max=4096){need(Number.isFinite(value)&&value>=min&&value<=max,'INVALID_NUMBER',path);return value;}
 export function ids(value,path,{max=128,empty=true}={}){array(value,max,path);need(empty||value.length>0,'EMPTY_IDS',path);value.forEach((v,i)=>id(v,path+'/'+i));need(new Set(value).size===value.length,'DUPLICATE_ID',path);return value;}
-export function unique(records,key,path){const seen=new Set();records.forEach((r,i)=>{id(r[key],path+'/'+i+'/'+key);need(!seen.has(r[key]),'DUPLICATE_ID',path+'/'+i+'/'+key);seen.add(r[key]);});return new Map(records.map(r=>[r[key],r]));}
+export function unique(records,key,path){const seen=new Set();records.forEach((r,i)=>{need(r&&typeof r==='object'&&!Array.isArray(r),'OBJECT_REQUIRED',path+'/'+i);id(r[key],path+'/'+i+'/'+key);need(!seen.has(r[key]),'DUPLICATE_ID',path+'/'+i+'/'+key);seen.add(r[key]);});return new Map(records.map(r=>[r[key],r]));}
 export function point(p,path){fields(p,['x','y','h'],path);for(const axis of ['x','y','h'])number(p[axis],path+'/'+axis);return p;}
 export function box(b,path,{flat=false}={}){fields(b,['min','max'],path);point(b.min,path+'/min');point(b.max,path+'/max');need(b.min.x<b.max.x&&b.min.y<b.max.y&&(flat?b.min.h<=b.max.h:b.min.h<b.max.h),'INVALID_BOUNDS',path);return b;}
-export const inside=(p,b)=>['x','y','h'].every(a=>p[a]>=b.min[a]-1e-8&&p[a]<=b.max[a]+1e-8);
-export const overlap=(a,b)=>['x','y','h'].every(k=>a.min[k]<b.max[k]-1e-8&&a.max[k]>b.min[k]+1e-8);
+export const inside=(p,b)=>['x','y','h'].every(a=>p[a]>=b.min[a]&&p[a]<=b.max[a]);
+export const overlap=(a,b)=>['x','y','h'].every(k=>a.min[k]<b.max[k]&&a.max[k]>b.min[k]);
 export function relativePath(value,path){text(value,path,256);need(value.split('/').every(p=>p&&p!=='.'&&p!=='..'&&/^[A-Za-z0-9._-]+$/.test(p)&&!p.endsWith('.')),'RELATIVE_PATH_REQUIRED',path);return value;}
 export function fileRef(value,path){fields(value,['path','sha256'],path);relativePath(value.path,path+'/path');need(/^[a-f0-9]{64}$/.test(value.sha256),'HASH_REQUIRED',path+'/sha256');return value;}
 export const order=(a,b)=>a<b?-1:a>b?1:0;

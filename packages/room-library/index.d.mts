@@ -1,4 +1,5 @@
 /** C6 pure data boundary. Test-only geometry is never accepted A5 geometry. */
+import type {RunOvermap} from '../campaign/index.js';
 export type LevelId = 'L1'|'L2'|'L3'|'L4'|'L5'|'L6'|'L7'|'L8'|'L9';
 export type Json = null|boolean|number|string|readonly Json[]|{readonly [key:string]:Json};
 export interface Point {readonly x:number;readonly y:number;readonly h:number}
@@ -67,6 +68,7 @@ export interface SourceLedger {
   readonly sourceExits:readonly Readonly<Record<string,Json>>[];
   readonly sourceEffects:readonly Readonly<Record<string,Json>>[];
   readonly dynamicExits:readonly Readonly<Record<string,Json>>[];
+  readonly generationPolicyDigest:string;readonly protectedBundles:readonly (readonly string[])[];
 }
 export interface RoomLibrary {
   readonly schemaVersion:1;readonly profile:'validated-room-library-v1';readonly libraryId:string;
@@ -86,10 +88,14 @@ export interface PlaceBinding {
 }
 export interface RouteBinding {
   readonly routeId:string;readonly sourceExitId:string|null;readonly generatedProvenance:Readonly<Record<string,Json>>|null;
-  readonly fromPlaceId:string;readonly toPlaceId:string;readonly gateId:string|null;
+  readonly fromPlaceId:string;readonly toPlaceId:string;readonly kind:'physical'|'story';readonly gateId:string|null;
   readonly conditions:readonly string[];readonly precedingActionEffects:readonly string[];readonly direction:'directed';
   readonly status:'bound'|'co-located'|'story-only'|'unbound';
   readonly fromInstanceId:string|null;readonly toInstanceId:string|null;readonly fromPortId:string|null;readonly toPortId:string|null;
+  /** Transformed assembly query metres {x,y,h}, from/to story-anchor endpoints.
+   * Both endpoint instances share a chunk; no cross-chunk/height/story path is invented.
+   * Conservative square-body query witness only; never a source-entry trigger. */
+  readonly geometryPath:readonly Point[];readonly physicalFloorId:string|null;
   readonly diagnosticCodes:readonly string[];
 }
 export interface AssemblyChunk {
@@ -97,18 +103,38 @@ export interface AssemblyChunk {
   readonly floors:readonly {readonly floorId:string;readonly elevationM:number}[];
 }
 export interface RoomAssembly {
+  /** All transformed poses, paths and chunk bounds use x/y horizontal, h up, metres.
+   * physicalFloorId resolves a common AssemblyChunk.floor, never a narrative layer
+   * or shell-local floor. Source world.layout is never converted to these metres. */
   readonly schemaVersion:1;readonly profile:'room-assembly-v1';readonly assemblyId:string;readonly worldId:string;readonly seed:string;
   readonly libraryId:string;readonly assemblerVersion:string;readonly bodyProfileId:'human-standing-175-v1';
-  readonly scope:'test-only'|'authored-candidate';readonly limits:{readonly attemptLimit:number};
+  readonly scope:'test-only'|'authored-candidate';readonly limits:{readonly attemptLimit:number;readonly extentM:number;readonly pathCheckLimit:number};
   readonly instances:readonly Instance[];readonly placeBindings:readonly PlaceBinding[];readonly routeBindings:readonly RouteBinding[];
   readonly chunks:readonly AssemblyChunk[];readonly sourceLedger:SourceLedger;readonly diagnostics:readonly RoomDiagnostic[];
   readonly guarantees:{readonly sourceLedgerPreserved:true;readonly nativeProviderProved:false;readonly authoredGameplayProved:false};
 }
-export interface CampaignWorld {readonly worldId:string;readonly [key:string]:unknown}
+export type CampaignWorld=Readonly<RunOvermap>;
 export class RoomLibraryError extends TypeError {readonly code:string;readonly path:string;readonly diagnostics:readonly RoomDiagnostic[]}
 export const ROOM_BODY_PROFILE:BodyProfile;
 export const ROOM_LIMITS:Readonly<Record<string,number>>;
 export function canonicalRoomData(value:unknown):string;
 export function digestRoomData(value:unknown):string;
 export function validateRoomGeometry(value:unknown):RoomGeometry;
+export const roomSourceIndex:Readonly<{schemaVersion:1;profile:'room-source-index-v1';artSelectionCommit:string;artSelectionTree:string;selectionCommit:string;selectionGitBytesSHA256:string;coverage:FileRef;catalogueDigest:string;originalSourceCommit:string;artReferences:readonly SourceArtReference[];passageDispositions:readonly Readonly<Record<string,Json>>[]}>;
+export const sourceIndexId:string;
+export const sourceLedger:SourceLedger;
+export function resolvePhysicalLocations(bindings:readonly {readonly contentId:string;readonly physicalLocationId:string}[]):readonly AliasResolution[];
+export function createRoomLibrary(design:unknown,geometryFiles:Readonly<Record<string,string|Uint8Array>>):RoomLibrary;
+export function validateRoomLibrary(value:unknown):RoomLibrary;
 export type AssemblyResult = {readonly ok:true;readonly assembly:RoomAssembly}|{readonly ok:false;readonly code:string;readonly diagnostics:readonly RoomDiagnostic[]};
+export const ASSEMBLER_VERSION:string;
+export interface AssemblyInputs {readonly world:CampaignWorld;readonly library:RoomLibrary}
+export interface AssemblyOptions {readonly seed:string;readonly attemptLimit?:number;readonly extentM?:number}
+export function assembleCampaignRooms(options:AssemblyInputs&AssemblyOptions):RoomAssembly;
+/** Verify retained complete geometry and bindings against these exact inputs. */
+export function validateRoomAssembly(value:unknown,inputs:AssemblyInputs):RoomAssembly;
+export function encodeRoomAssembly(value:unknown,inputs:AssemblyInputs):string;
+export function decodeRoomAssembly(text:string,inputs:AssemblyInputs):RoomAssembly;
+export function createRoomAssemblyStore(options:AssemblyInputs&{readonly assembly?:RoomAssembly|null;readonly persist?:(completeSave:string)=>boolean}):Readonly<{
+  snapshot:()=>RoomAssembly|null;save:()=>string|null;generate:(options:AssemblyOptions)=>AssemblyResult;load:(text:string)=>AssemblyResult;
+}>;

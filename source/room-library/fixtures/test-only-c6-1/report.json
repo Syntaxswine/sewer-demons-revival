@@ -1,0 +1,391 @@
+{
+  "schemaVersion": 1,
+  "profile": "c6-pure-fixture-report-v1",
+  "scope": "test-only",
+  "label": "Schema/source/assembly fixture only; these rectangles are not accepted A5 forms, a visual reconstruction or a playable campaign.",
+  "worldId": "world:a720f6d35eca3d69dbd6d80fa4098592adaa83879042af986f764540ff8e9a05",
+  "libraryId": "room-library:c268292eb06af820a4d245142ff5a295298ccfc362f8543eb34325f4463839fd",
+  "assemblyId": "assembly:b9492b7497d194ccb465c0691d78180422cb74fcc8a818c8b9d32c75ee99dcfd",
+  "assemblerVersion": "room-assembly-0.1.0",
+  "source": {
+    "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+    "sourceIndexId": "room-source:ebfc931807bacd8b433e2ea3c167c4d37740c65c896d5ed9ba862a6c80040b5c",
+    "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+    "selectedRefs": 187,
+    "sourceDispositions": 245,
+    "sourceExits": 688,
+    "dynamicExits": 42
+  },
+  "geometry": {
+    "uniqueQueryFiles": 1,
+    "queryUTF8Bytes": 4372,
+    "instances": 2,
+    "chunks": 1,
+    "visualClosureAdopted": false,
+    "queryHashMeaning": "Only the strict query sidecar; rendered mesh/material closure needs separate selected hashes."
+  },
+  "pathMeaning": "Transformed assembly query metres {x,y,h}; first/last are the from/to story anchors. Bound paths stay in one declared chunk/common assembly floor, without executing source triggers.",
+  "work": "Query-sidecar candidate only; no rendered-geometry or gameplay claim. Checked 13 path segments and 2 placement candidates.",
+  "limits": {
+    "attemptLimit": 32,
+    "extentM": 256,
+    "pathCheckLimit": 8192
+  },
+  "perLevel": [
+    {
+      "levelId": "L1",
+      "sourcePlaces": 22,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 63
+      }
+    },
+    {
+      "levelId": "L2",
+      "sourcePlaces": 21,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 60
+      }
+    },
+    {
+      "levelId": "L3",
+      "sourcePlaces": 20,
+      "boundPlaces": 2,
+      "outgoing": {
+        "bound": 2,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 58
+      }
+    },
+    {
+      "levelId": "L4",
+      "sourcePlaces": 23,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 70
+      }
+    },
+    {
+      "levelId": "L5",
+      "sourcePlaces": 4,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 2,
+        "unbound": 9
+      }
+    },
+    {
+      "levelId": "L6",
+      "sourcePlaces": 27,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 74
+      }
+    },
+    {
+      "levelId": "L7",
+      "sourcePlaces": 25,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 74
+      }
+    },
+    {
+      "levelId": "L8",
+      "sourcePlaces": 23,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 68
+      }
+    },
+    {
+      "levelId": "L9",
+      "sourcePlaces": 22,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 64
+      }
+    }
+  ],
+  "variations": [
+    {
+      "seed": "variation-0",
+      "assemblyId": "assembly:c77af24259c59b4975517e5e8b7f81a76511f705abfdfa7c5ca001a6c2a2de8f",
+      "instances": [
+        {
+          "physicalLocationId": "TheDeadLetterDrain",
+          "position": {
+            "x": 35,
+            "y": 102,
+            "h": 1
+          },
+          "quarterTurn": 2
+        },
+        {
+          "physicalLocationId": "TheLimeVault",
+          "position": {
+            "x": 35,
+            "y": 108,
+            "h": 1
+          },
+          "quarterTurn": 2
+        }
+      ],
+      "boundRoutes": [
+        "route:TheDeadLetterDrain:exit:1",
+        "route:TheLimeVault:exit:0"
+      ]
+    },
+    {
+      "seed": "variation-1",
+      "assemblyId": "assembly:a0a64c78b818b4e63dcdd90454aec8f20fe1df9a81d8fd2590103315ee75ca0a",
+      "instances": [
+        {
+          "physicalLocationId": "TheDeadLetterDrain",
+          "position": {
+            "x": 111,
+            "y": 11,
+            "h": 1
+          },
+          "quarterTurn": 1
+        },
+        {
+          "physicalLocationId": "TheLimeVault",
+          "position": {
+            "x": 117,
+            "y": 11,
+            "h": 1
+          },
+          "quarterTurn": 1
+        }
+      ],
+      "boundRoutes": [
+        "route:TheDeadLetterDrain:exit:1",
+        "route:TheLimeVault:exit:0"
+      ]
+    },
+    {
+      "seed": "variation-2",
+      "assemblyId": "assembly:e2cda4c1295cc4df23255b91c351cc1308623ae6c1980a09c8c4bc827d830d03",
+      "instances": [
+        {
+          "physicalLocationId": "TheDeadLetterDrain",
+          "position": {
+            "x": 220,
+            "y": 60,
+            "h": 1
+          },
+          "quarterTurn": 2
+        },
+        {
+          "physicalLocationId": "TheLimeVault",
+          "position": {
+            "x": 220,
+            "y": 66,
+            "h": 1
+          },
+          "quarterTurn": 2
+        }
+      ],
+      "boundRoutes": [
+        "route:TheDeadLetterDrain:exit:1",
+        "route:TheLimeVault:exit:0"
+      ]
+    },
+    {
+      "seed": "variation-3",
+      "assemblyId": "assembly:f274e8ed76bf7bd9122cfad876e904a0f20e828d1922fcf70c45d171d0ab3730",
+      "instances": [
+        {
+          "physicalLocationId": "TheDeadLetterDrain",
+          "position": {
+            "x": 168,
+            "y": 112,
+            "h": 1
+          },
+          "quarterTurn": 1
+        },
+        {
+          "physicalLocationId": "TheLimeVault",
+          "position": {
+            "x": 174,
+            "y": 112,
+            "h": 1
+          },
+          "quarterTurn": 1
+        }
+      ],
+      "boundRoutes": [
+        "route:TheDeadLetterDrain:exit:1",
+        "route:TheLimeVault:exit:0"
+      ]
+    },
+    {
+      "seed": "variation-4",
+      "assemblyId": "assembly:723ab64585741b828236fd784c204a2e8489152c052fdc7b29d8e59a85b026a1",
+      "instances": [
+        {
+          "physicalLocationId": "TheDeadLetterDrain",
+          "position": {
+            "x": 167,
+            "y": 150,
+            "h": 1
+          },
+          "quarterTurn": 2
+        },
+        {
+          "physicalLocationId": "TheLimeVault",
+          "position": {
+            "x": 167,
+            "y": 156,
+            "h": 1
+          },
+          "quarterTurn": 2
+        }
+      ],
+      "boundRoutes": [
+        "route:TheDeadLetterDrain:exit:1",
+        "route:TheLimeVault:exit:0"
+      ]
+    },
+    {
+      "seed": "variation-5",
+      "assemblyId": "assembly:f6f1a670262ba29bf9c99d704623ffe3e1ea833cf1e3dee93d57b8e5cc41a442",
+      "instances": [
+        {
+          "physicalLocationId": "TheDeadLetterDrain",
+          "position": {
+            "x": 166,
+            "y": 235,
+            "h": 1
+          },
+          "quarterTurn": 0
+        },
+        {
+          "physicalLocationId": "TheLimeVault",
+          "position": {
+            "x": 166,
+            "y": 229,
+            "h": 1
+          },
+          "quarterTurn": 0
+        }
+      ],
+      "boundRoutes": [
+        "route:TheDeadLetterDrain:exit:1",
+        "route:TheLimeVault:exit:0"
+      ]
+    },
+    {
+      "seed": "variation-6",
+      "assemblyId": "assembly:841a876b3e96f3648788ba1ae9f21bc7ab2b193038d233af9771d59c33fe1613",
+      "instances": [
+        {
+          "physicalLocationId": "TheDeadLetterDrain",
+          "position": {
+            "x": 82,
+            "y": 110,
+            "h": 1
+          },
+          "quarterTurn": 2
+        },
+        {
+          "physicalLocationId": "TheLimeVault",
+          "position": {
+            "x": 82,
+            "y": 116,
+            "h": 1
+          },
+          "quarterTurn": 2
+        }
+      ],
+      "boundRoutes": [
+        "route:TheDeadLetterDrain:exit:1",
+        "route:TheLimeVault:exit:0"
+      ]
+    },
+    {
+      "seed": "variation-7",
+      "assemblyId": "assembly:bca0523a94e6a87cd294580d2dbc8ee3b6e4c291f3ded78c467a9412fae4178d",
+      "instances": [
+        {
+          "physicalLocationId": "TheDeadLetterDrain",
+          "position": {
+            "x": 84,
+            "y": 208,
+            "h": 1
+          },
+          "quarterTurn": 1
+        },
+        {
+          "physicalLocationId": "TheLimeVault",
+          "position": {
+            "x": 90,
+            "y": 208,
+            "h": 1
+          },
+          "quarterTurn": 1
+        }
+      ],
+      "boundRoutes": [
+        "route:TheDeadLetterDrain:exit:1",
+        "route:TheLimeVault:exit:0"
+      ]
+    }
+  ],
+  "guarantees": {
+    "sourceLedgerPreserved": true,
+    "nativeProviderProved": false,
+    "authoredGameplayProved": false
+  },
+  "limitations": [
+    "No A5 geometry or complete visual closure is adopted.",
+    "No installed SDK/world/mover conformance proof yet.",
+    "Internal paths are conservative square swept AABBs through declared standing anchors; unsupported paths can remain unbound.",
+    "Only reversible same-level unconditional base-passage walking seams are eligible. Gated/effectful, story, dynamic and generated connectors remain unbound.",
+    "Minimum source protected bundles and non-co-location spatial relations require separate measured evidence and remain unbound.",
+    "No source entry/action/clock/RNG, encounter, combat/resource, item or complete campaign gameplay is executed."
+  ],
+  "files": [
+    {
+      "path": "world.json",
+      "bytes": 105514,
+      "sha256": "95c166fe795b2b9a8a75664139ad55b93a05e902be1c9df82008026f22ab6e8f"
+    },
+    {
+      "path": "library.json",
+      "bytes": 1148874,
+      "sha256": "eab5d700200d9c0205315e0c73a9d4f0c389be0e43b6844cc9e2fbe0338f98e7"
+    },
+    {
+      "path": "assembly.json",
+      "bytes": 1525838,
+      "sha256": "bdf01ea016a1b3501b5a41c43712a1fe3295da00b3c15728d8b0b609c3a988c0"
+    }
+  ]
+}
