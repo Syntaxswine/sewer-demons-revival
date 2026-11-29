@@ -1,0 +1,264 @@
+{
+  "profile": "artist-l6-frontage-authoring-v1",
+  "measurements": {
+    "profileId": "quiet-booth-frontage-v1",
+    "archetypeId": "frontage.closed-quiet-awning",
+    "contentId": "TheQuietBooth",
+    "levelId": "L6",
+    "localFloorId": "floor.quiet-booth-step",
+    "floorH": 0.0,
+    "widthM": 3.6,
+    "depthM": 1.4,
+    "stepThicknessM": 0.18,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "standingCentre": {
+      "x": 0,
+      "y": -0.65,
+      "h": 0
+    },
+    "sourceExitId": "TheQuietBooth:exit:0",
+    "enclosure": "Closed board/shutter face behind an open shaded frontage; no interior/back walk port",
+    "externalDatum": "Top of the authored step is LOCALh0 only. No exterior ground, height, standing support or step-down capability is supplied."
+  },
+  "queryGeometry": {
+    "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+    "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+  },
+  "archetype": {
+    "archetypeId": "frontage.closed-quiet-awning",
+    "revision": 1,
+    "levelIds": [
+      "L6"
+    ],
+    "referenceContentIds": [
+      "TheQuietBooth"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/quiet-booth-frontage-v1/geometry.json",
+      "sha256": "c4541537c94e76cc143596c6149e85c9ad84a55e7aec9256feea27292f2643ea"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.midway",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": -1.4,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.step.centre",
+        "approachAnchorId": "approach.midway"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0,
+          "y": -0.65,
+          "h": 0
+        },
+        "supportId": "support.step.centre"
+      },
+      {
+        "anchorId": "standing.centre",
+        "role": "standing",
+        "position": {
+          "x": 0,
+          "y": -0.65,
+          "h": 0
+        },
+        "supportId": "support.step.centre"
+      },
+      {
+        "anchorId": "approach.midway",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": -0.85,
+          "h": 0.0
+        },
+        "supportId": "support.step.centre"
+      },
+      {
+        "anchorId": "landmark.closed-shutters",
+        "role": "landmark",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 1.5
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "landmark.unlit-lamp",
+        "role": "landmark",
+        "position": {
+          "x": 0.9,
+          "y": -0.08,
+          "h": 2.2
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "landmark.old-price-list",
+        "role": "landmark",
+        "position": {
+          "x": 1.25,
+          "y": -0.015,
+          "h": 1.5
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "item-reserved.deferred-detail",
+        "role": "item-reserved",
+        "position": {
+          "x": -1.25,
+          "y": -0.375,
+          "h": 0.0
+        },
+        "supportId": "support.step.left"
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "empty.deferred-detail",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": -1.5,
+            "y": -0.6,
+            "h": 0.0
+          },
+          "max": {
+            "x": -1.0,
+            "y": -0.15,
+            "h": 2.1
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "All dimensions are new authored proposals, not recovered illustration measurements.",
+      "Quiet automatic conditional REST_TIME then hp=maxhp remain original source data, unexecuted; not an optionalized rest.",
+      "LostAndFound keeper/loot conditions/fire-tree story and Till/Wheel exits retained; no stock/cast/rope/clue/action supplied.",
+      "No outside support, world/campaign floor map, source trigger, native provider or game effects.",
+      "Open front and sides over a finite LOCAL step; closed shutter face does not imply a modeled interior cell.",
+      "Only the inward pad is a standing landing; the unmatched outer plane and side edges cannot authorize crossing."
+    ]
+  },
+  "originalSelectedArt": {
+    "contentId": "TheQuietBooth",
+    "levelId": "L6",
+    "passageIds": [
+      "TheQuietBooth"
+    ],
+    "physicalLocationId": "TheQuietBooth",
+    "disposition": {
+      "kind": "midway-edge-refuge",
+      "physicalLocationId": "TheQuietBooth",
+      "reason": "Closed booth seen from the outside awning/doorway shadow and step at Midway edge. Shutters stay down and no extra interior or back exit is invented; source rest remains at this same site."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L6/TheQuietBooth-v1.png",
+      "sha256": "fcfdcfe445fbf32bc5de8665c21e6d8c23e20e4f5e1294edc0e7dfdbceef2314"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L6/TheQuietBooth/v1.record.json",
+      "sha256": "8576a9691b1742c5f25b2272da20fa2e5cbbc92e3d218bdeaee6c347dec10d97"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer6-shambles.twee",
+      "span": {
+        "startLine": 1125,
+        "endLine": 1149
+      },
+      "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+      "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+      "passageSha256": "8209cac06cd317e4228bf2ef890083053de77cd3d239c0bc37ab90b9d44eb08c",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheQuietBooth.twee"
+    }
+  },
+  "localFloorId": "floor.quiet-booth-step",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheQuietBooth:exit:0",
+        "passageId": "TheQuietBooth",
+        "targetPassageId": "TheMidway",
+        "expression": null,
+        "fromContentId": "TheQuietBooth",
+        "toContentId": "TheMidway",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back out into the midway\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer6-shambles.twee",
+          "line": 1146
+        }
+      },
+      "portId": "port.midway",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "sourceEntryMechanics": {
+    "exactOriginalFragment": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>",
+    "automaticBehaviourRetained": true,
+    "optionalized": false,
+    "implemented": false
+  },
+  "physicalAperture": {
+    "frontOpeningBetweenPostsM": 3.28,
+    "guaranteedLaneWidthM": 1.0,
+    "guaranteedLaneHeightM": 2.4,
+    "outerMatingPlane": {
+      "x": 0.0,
+      "y": -1.4,
+      "h": 0.0
+    },
+    "inwardApproachAnchorId": "approach.midway",
+    "inwardSetbackM": 0.55,
+    "ownedCollar": "Actual last1.4m finite step, ending at the front plane; no projecting exterior platform"
+  },
+  "boundaries": {
+    "frontAndSides": "Open, but all outside support and source counterparts are unbuilt",
+    "back": "Actual closed board/shutter face; no interior/back port",
+    "localStepDatum": "h0 is the step top; outside elevation and step-down capability are null/unproved"
+  },
+  "limits": [
+    "All dimensions are new authored proposals, not recovered illustration measurements.",
+    "Quiet automatic conditional REST_TIME then hp=maxhp remain original source data, unexecuted; not an optionalized rest.",
+    "LostAndFound keeper/loot conditions/fire-tree story and Till/Wheel exits retained; no stock/cast/rope/clue/action supplied.",
+    "No outside support, world/campaign floor map, source trigger, native provider or game effects.",
+    "Open front and sides over a finite LOCAL step; closed shutter face does not imply a modeled interior cell.",
+    "Only the inward pad is a standing landing; the unmatched outer plane and side edges cannot authorize crossing."
+  ]
+}

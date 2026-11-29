@@ -1,0 +1,257 @@
+{
+  "profile": "artist-l6-frontage-source-proposal-v1",
+  "assignmentCommit": "50ac37d5ecbb6245c0b94f1732a0782cbb6ad125",
+  "chosenIndependentIds": [
+    "TheQuietBooth",
+    "TheLostAndFound"
+  ],
+  "sourceRecords": [
+    {
+      "contentId": "TheQuietBooth",
+      "selectedArt": {
+        "contentId": "TheQuietBooth",
+        "levelId": "L6",
+        "passageIds": [
+          "TheQuietBooth"
+        ],
+        "physicalLocationId": "TheQuietBooth",
+        "disposition": {
+          "kind": "midway-edge-refuge",
+          "physicalLocationId": "TheQuietBooth",
+          "reason": "Closed booth seen from the outside awning/doorway shadow and step at Midway edge. Shutters stay down and no extra interior or back exit is invented; source rest remains at this same site."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L6/TheQuietBooth-v1.png",
+          "sha256": "fcfdcfe445fbf32bc5de8665c21e6d8c23e20e4f5e1294edc0e7dfdbceef2314"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L6/TheQuietBooth/v1.record.json",
+          "sha256": "8576a9691b1742c5f25b2272da20fa2e5cbbc92e3d218bdeaee6c347dec10d97"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer6-shambles.twee",
+          "span": {
+            "startLine": 1125,
+            "endLine": 1149
+          },
+          "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+          "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+          "passageSha256": "8209cac06cd317e4228bf2ef890083053de77cd3d239c0bc37ab90b9d44eb08c",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheQuietBooth.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer6-shambles.twee",
+        "sha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheQuietBooth:exit:0",
+          "passageId": "TheQuietBooth",
+          "targetPassageId": "TheMidway",
+          "expression": null,
+          "fromContentId": "TheQuietBooth",
+          "toContentId": "TheMidway",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back out into the midway\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1146
+          }
+        }
+      ]
+    },
+    {
+      "contentId": "TheLostAndFound",
+      "selectedArt": {
+        "contentId": "TheLostAndFound",
+        "levelId": "L6",
+        "passageIds": [
+          "TheLostAndFound"
+        ],
+        "physicalLocationId": "TheLostAndFound",
+        "disposition": {
+          "kind": "carnival-booth",
+          "physicalLocationId": "TheLostAndFound",
+          "reason": "A low lost-property booth after the wheel and before the till. One keeper and one jar, illustrated before coin collection or the optional escape anecdote; no separate anecdote location is invented here."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L6/TheLostAndFound-v1.png",
+          "sha256": "09e15c2d5862cc9bc9413320f510ef4d120842cb6974111d8aa3e8b489c41cd0"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L6/TheLostAndFound/v1.record.json",
+          "sha256": "94cf6600bb95922c317ad2b480c401742a5cca1481e17afe66a9cab5a211f571"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer6-shambles.twee",
+          "span": {
+            "startLine": 1055,
+            "endLine": 1093
+          },
+          "fileSha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1",
+          "gitBlob": "f9c43e9a58e295adaeb999fd29fee164f77c4c6a",
+          "passageSha256": "a3fb42ca9db84aba8eab7dbcd261534de7036069f9bd82ca6b8ed748be25e9f5",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L6-TheLostAndFound.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer6-shambles.twee",
+        "sha256": "1399ebd6092903b808cb91dc9b9a3adb7c5180a7d21a440b5647237c04f97cc1"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheLostAndFound:exit:0",
+          "passageId": "TheLostAndFound",
+          "targetPassageId": "TheTill",
+          "expression": null,
+          "fromContentId": "TheLostAndFound",
+          "toContentId": "TheTill",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"On, to a vendor's till\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1091
+          }
+        },
+        {
+          "exitId": "TheLostAndFound:exit:1",
+          "passageId": "TheLostAndFound",
+          "targetPassageId": "TheWheel",
+          "expression": null,
+          "fromContentId": "TheLostAndFound",
+          "toContentId": "TheWheel",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the wheel\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer6-shambles.twee",
+            "line": 1092
+          }
+        }
+      ]
+    }
+  ],
+  "firstMeasuredProfileIds": [
+    "quiet-booth-frontage-v1"
+  ],
+  "futureProposal": {
+    "contentId": "TheLostAndFound",
+    "status": "source/art proposal only, no native profile",
+    "proposedFrontageWidthM": 2.7,
+    "proposedCustomerPadDepthM": 1.4,
+    "proposedSharedModules": [
+      "frontage.step-tile",
+      "frontage.post",
+      "frontage.awning-bay"
+    ],
+    "uniqueWork": "Open counter/front, deeper goods reservation and source-specific roof end/side treatment. Counter is not a player doorway. Exact Till/Wheel routes remain outside/unbuilt.",
+    "geometryMeasured": false,
+    "independentLocationReuseProved": false
+  },
+  "sourceConstraints": [
+    "Quiet has closed shutters/boards, unlit lamp, open awning-shadow/step and exactly one Midway return.",
+    "Quiet original entry automatically conditionally passes REST_TIME then sets hp=maxhp; retained, not implemented or changed to an optional rest.",
+    "LostAndFound has its own roof/counter, conditional keeper/loot text and fire-tree escape story; exact Till/Wheel routes stay distinct.",
+    "They are not adjacent by this proposal: original Till lies between their source-ordered views. No shortcut or new canonical junction is created."
+  ],
+  "acceptedArtInterpretation": [
+    "Faded timber/oxblood canvas and an exterior step at the closed Quiet frontage; no lit interior.",
+    "Open LostAndFound service counter beneath a roof, with public aisle at its edge; this first kit omits all stock/keeper/props."
+  ],
+  "proposedMeasurement": {
+    "Quiet": {
+      "profileId": "quiet-booth-frontage-v1",
+      "archetypeId": "frontage.closed-quiet-awning",
+      "contentId": "TheQuietBooth",
+      "levelId": "L6",
+      "localFloorId": "floor.quiet-booth-step",
+      "floorH": 0.0,
+      "widthM": 3.6,
+      "depthM": 1.4,
+      "stepThicknessM": 0.18,
+      "laneWidthM": 1.0,
+      "laneHeightM": 2.4,
+      "standingCentre": {
+        "x": 0,
+        "y": -0.65,
+        "h": 0
+      },
+      "sourceExitId": "TheQuietBooth:exit:0",
+      "enclosure": "Closed board/shutter face behind an open shaded frontage; no interior/back walk port",
+      "externalDatum": "Top of the authored step is LOCALh0 only. No exterior ground, height, standing support or step-down capability is supplied."
+    },
+    "LostAndFound": {
+      "contentId": "TheLostAndFound",
+      "status": "source/art proposal only, no native profile",
+      "proposedFrontageWidthM": 2.7,
+      "proposedCustomerPadDepthM": 1.4,
+      "proposedSharedModules": [
+        "frontage.step-tile",
+        "frontage.post",
+        "frontage.awning-bay"
+      ],
+      "uniqueWork": "Open counter/front, deeper goods reservation and source-specific roof end/side treatment. Counter is not a player doorway. Exact Till/Wheel routes remain outside/unbuilt.",
+      "geometryMeasured": false,
+      "independentLocationReuseProved": false
+    }
+  },
+  "protectedBoundaries": {
+    "Quiet": {
+      "closedFace": true,
+      "interiorOrBackPort": false,
+      "externalGroundOrStepDownProved": false,
+      "entryEffectsImplemented": false
+    },
+    "LostAndFound": {
+      "nativeGeometrySupplied": false,
+      "counterIsNotPlayerDoorway": true,
+      "stockKeeperRopeClueOrLootSupplied": false
+    }
+  },
+  "reuse": {
+    "plannedComponentIds": [
+      "frontage.step-tile",
+      "frontage.post",
+      "frontage.awning-bay"
+    ],
+    "measuredIndependentLocations": 1,
+    "twoLocationReuseProved": false,
+    "wholeFormReuseProved": false
+  },
+  "excludedCandidates": [
+    {
+      "contentId": "TheSmithStall",
+      "physicalLocationId": "HellMarket",
+      "reason": "Existing co-located detail view, not independent-room reuse"
+    },
+    {
+      "contentId": "TheTrinketStall",
+      "physicalLocationId": "HellMarket",
+      "reason": "Existing co-located detail view, not independent-room reuse"
+    },
+    {
+      "contentId": "TheFlyOnTheWall",
+      "physicalLocationId": "HellTavern",
+      "reason": "Existing co-located detail view, not independent-room reuse"
+    }
+  ],
+  "limits": [
+    "All dimensions are new authored proposals, not recovered illustration measurements.",
+    "Quiet automatic conditional REST_TIME then hp=maxhp remain original source data, unexecuted; not an optionalized rest.",
+    "LostAndFound keeper/loot conditions/fire-tree story and Till/Wheel exits retained; no stock/cast/rope/clue/action supplied.",
+    "No outside support, world/campaign floor map, source trigger, native provider or game effects."
+  ]
+}

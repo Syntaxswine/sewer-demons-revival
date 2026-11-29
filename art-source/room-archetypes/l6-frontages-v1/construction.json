@@ -1,0 +1,65 @@
+{
+  "assignmentCommit": "50ac37d5ecbb6245c0b94f1732a0782cbb6ad125",
+  "chosenIndependentIds": [
+    "TheQuietBooth",
+    "TheLostAndFound"
+  ],
+  "activeProfileIds": [
+    "quiet-booth-frontage-v1"
+  ],
+  "body": {
+    "bodyProfileId": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25
+  },
+  "curves": {
+    "sourceAcrossSegments": 36,
+    "productionAcrossSegments": 12,
+    "depthSegments": 4,
+    "verticalClothThicknessM": 0.006,
+    "hemDepthM": 0.006
+  },
+  "profiles": [
+    {
+      "profileId": "quiet-booth-frontage-v1",
+      "archetypeId": "frontage.closed-quiet-awning",
+      "contentId": "TheQuietBooth",
+      "levelId": "L6",
+      "localFloorId": "floor.quiet-booth-step",
+      "floorH": 0.0,
+      "widthM": 3.6,
+      "depthM": 1.4,
+      "stepThicknessM": 0.18,
+      "laneWidthM": 1.0,
+      "laneHeightM": 2.4,
+      "standingCentre": {
+        "x": 0,
+        "y": -0.65,
+        "h": 0
+      },
+      "sourceExitId": "TheQuietBooth:exit:0",
+      "enclosure": "Closed board/shutter face behind an open shaded frontage; no interior/back walk port",
+      "externalDatum": "Top of the authored step is LOCALh0 only. No exterior ground, height, standing support or step-down capability is supplied."
+    }
+  ],
+  "proposalOnly": {
+    "contentId": "TheLostAndFound",
+    "status": "source/art proposal only, no native profile",
+    "proposedFrontageWidthM": 2.7,
+    "proposedCustomerPadDepthM": 1.4,
+    "proposedSharedModules": [
+      "frontage.step-tile",
+      "frontage.post",
+      "frontage.awning-bay"
+    ],
+    "uniqueWork": "Open counter/front, deeper goods reservation and source-specific roof end/side treatment. Counter is not a player doorway. Exact Till/Wheel routes remain outside/unbuilt.",
+    "geometryMeasured": false,
+    "independentLocationReuseProved": false
+  },
+  "limits": [
+    "All dimensions are new authored proposals, not recovered illustration measurements.",
+    "Quiet automatic conditional REST_TIME then hp=maxhp remain original source data, unexecuted; not an optionalized rest.",
+    "LostAndFound keeper/loot conditions/fire-tree story and Till/Wheel exits retained; no stock/cast/rope/clue/action supplied.",
+    "No outside support, world/campaign floor map, source trigger, native provider or game effects."
+  ]
+}

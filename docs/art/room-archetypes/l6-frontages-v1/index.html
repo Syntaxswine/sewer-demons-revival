@@ -1,0 +1,65 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>L6 frontage first example</title><style>body{max-width:1450px;margin:auto;padding:28px;background:#ede6d1;color:#323b34;font:18px/1.6 Georgia}img{width:100%;height:auto;display:block;margin:20px 0}article{padding:22px;background:#f5eddd;margin:26px 0;border:1px solid #cbbda2}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 Georgia}.pair{display:grid;grid-template-columns:1fr 1fr;gap:22px}a{color:#655043}@media(max-width:800px){.pair{display:block}}@media print{body{background:white}}</style><h1>L6 frontage / first measured example</h1><p>QuietBooth and LostAndFound are independent source locations. Only the Quiet frontage is measured here; two-location/whole-form reuse is not yet proved. All298 earlier Artist paths remain fixed.</p><p>New authored dimensions:3.6m wide x1.4m deep finite step, LOCAL top h0. Fixed1.75m/.25m body and full1x2.4m lane are measured separately. Closed boards/shutters stand behind an open awning-shadow; there is no modeled interior, back route, outside ground or step-down.</p><p>Dense 8772 -> production 3012 triangles (34.34%). Actual curved cloth source retained; flat frame/step are not quota-subdivided. Original broad painterly vector skins; human material/tiling approval remains open.</p><p><a href="../../../../assets/room-archetypes/frontage-canopy-kit-v1/source-choice.json">Source choices/proposal</a> · <a href="../../../../assets/room-archetypes/quiet-booth-frontage-v1/authoring.json">Measured handoff</a> · <a href="../../../../assets/room-archetypes/quiet-booth-frontage-v1/visual-manifest.json">Separate complete visual identity</a> · <a href="headless-evidence.json">Mesh/support/body/lane checks</a> · <a href="../../../../assets/room-archetypes/frontage-canopy-kit-v1/public-query-check.json">Public individual query checks</a></p><a href="views/measured-and-proposed-plan.png"><img src="views/measured-and-proposed-plan.png" alt="Measured Quiet step and explicitly unmeasured LostAndFound proposal"></a><p><a href="views/measured-and-proposed-plan.svg">Editable plan SVG</a></p><a href="views/quiet-front.png"><img src="views/quiet-front.png" alt="Actual glTF quiet-front"></a><a href="views/quiet-supported.png"><img src="views/quiet-supported.png" alt="Actual glTF quiet-supported"></a><a href="views/quiet-roof.png"><img src="views/quiet-roof.png" alt="Actual glTF quiet-roof"></a><div class="pair"><article><h2>TheQuietBooth</h2><p>L6 · original selected illustrationv1 · ONE measured profile / Artist candidate, independent review pending</p><a href="../../../../assets/illustrations/rooms/L6/TheQuietBooth-v1.png"><img src="../../../../assets/illustrations/rooms/L6/TheQuietBooth-v1.png" alt="Unchanged original selected illustration"></a><details open><summary>Full original source, including exact mechanics</summary><pre>:: TheQuietBooth [carnival]
+At the midway&#x27;s edge there is a booth that has closed — shutters down, lamp dark, the
+barker gone wherever barkers go, a pocket of stillness in the carnival&#x27;s roar. You
+duck into its awning-shadow and the noise drops to a muffled surf, and for the first
+time since the teeth you are not being sold to, not being shown a wonder, not being
+invited to step inside or spin again or join the show. Just a person in a doorway,
+out of the lights, while the fair goes on without them.
+
+In the shade you can finally see the carnival sidelong instead of head-on, and from here
+the lit row looks smaller, tireder, the bunting frayed, the colours cheaper — a thing run
+by exhausted hands for exhausted reasons, the way every fair looks from behind. The booth
+at your back is just boards and dust and an old chalked price-list nobody will read tonight.
+Nothing here wants anything from you. It is so quiet you can hear your own breath.
+
+You sit on the booth&#x27;s step and breathe, and the carnival&#x27;s pull eases its hand off
+you, finger by finger, and you remember that the fun was never free and never yours and
+never the point. The rest steadies you. It is the most valuable thing in the Shambles
+precisely because it is the one thing nobody here is trying to sell.
+&lt;&lt;if $hp lt $maxhp&gt;&gt;&lt;&lt;run setup.passTime(setup.REST_TIME)&gt;&gt;&lt;&lt;/if&gt;&gt;&lt;&lt;set $hp to $maxhp&gt;&gt;
+
+&lt;&lt;link &quot;Back out into the midway&quot;&gt;&gt;&lt;&lt;goto &quot;TheMidway&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- SNARES (bad ends) ---------- */
+
+</pre></details><p><a href="../../../../art-source/room-illustrations/L6/TheQuietBooth/v1.record.json">Exact original prompt/QA</a> · <a href="../../../../art-source/room-illustrations/source-passages/L6-TheQuietBooth.twee">Exact source snapshot</a></p></article><article><h2>TheLostAndFound</h2><p>L6 · original selected illustrationv1 · SOURCE/ART PROPOSAL ONLY / no measured native profile</p><a href="../../../../assets/illustrations/rooms/L6/TheLostAndFound-v1.png"><img src="../../../../assets/illustrations/rooms/L6/TheLostAndFound-v1.png" alt="Unchanged original selected illustration"></a><details open><summary>Full original source, including exact mechanics</summary><pre>:: TheLostAndFound [carnival]
+A lost-and-found booth, piled to its roof with everything the carnival&#x27;s visitors put
+down and didn&#x27;t pick back up — coats and bags and shoes and spectacles and, in a jar
+on the counter, the small valuables, the rings and watches and coin, kept honestly for
+owners who, the booth&#x27;s keeper says with a sympathetic tilt, do so rarely come back to
+claim them. You may help yourself, it says. Finders keepers. It&#x27;s not as if, it does
+not say, the losers are using them.
+
+&lt;&lt;if $lostFoundLooted&gt;&gt;
+You&#x27;ve taken the loose coin from the jar. The coats and the shoes you leave, and try
+not to size them, and do, a little, despite yourself.
+&lt;&lt;else&gt;&gt;
+In the jar on the counter sits the small unclaimed change, the rings and watches and
+coin of owners who do so rarely come back — yours for the taking, the keeper says,
+finders keepers, whenever the thought of it brings you back to the booth.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $keeperTalked&gt;&gt;
+The keeper minds the booth with a patient, sympathetic air, and because it has inventoried everyone
+who ever passed through the Shambles and set something down, it has — it will tell you, if you ask —
+the one story it owns of a thing that came back to claim, and walked back out.
+&lt;&lt;linkreplace &quot;Ask the keeper if anyone ever comes back to claim&quot;&gt;&gt;&lt;&lt;nobr&gt;&gt;&lt;&lt;set $keeperTalked to true&gt;&gt;
+//Once,// it says, pleased to be asked. //Only the once. Came in carrying //fire// — a branch off the
+one tree that burns away down at the bottom of everything and is never the less for it, the tree the
+diggers won&#x27;t go near. He&#x27;d broken a piece off and brought it //up,// and it burned in his fist the
+whole way and never went out and never burned him.// The keeper tilts its head. //And up top, where the
+fat sits across the pipes and seals the way out — he set the fire to it, and the fat //went,// and so
+did he. Out and gone. The only one.// A sympathetic little sigh. //Left his coil of rope, mind. They
+always leave something.//
+&lt;&lt;/nobr&gt;&gt;&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;else&gt;&gt;
+The keeper has told you the one good story it has, and goes back to sorting the coats nobody will
+claim — sizing them, gently, against the day you might.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;On, to a vendor&#x27;s till&quot;&gt;&gt;&lt;&lt;goto &quot;TheTill&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back to the wheel&quot;&gt;&gt;&lt;&lt;goto &quot;TheWheel&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre></details><p><a href="../../../../art-source/room-illustrations/L6/TheLostAndFound/v1.record.json">Exact original prompt/QA</a> · <a href="../../../../art-source/room-illustrations/source-passages/L6-TheLostAndFound.twee">Exact source snapshot</a></p></article></div><p>Quiet original automatic conditional REST_TIME followed by hp=maxhp stays exact source data; it is neither implemented nor recast as optional. LostAndFound conditional keeper/loot text and fire-tree story remain source data without stock, NPC, rope, clue or action adoption. Source Midway/Till/Wheel counterparts stay unbuilt.</p><p>Actual exported glTF offline views, not ImageGen or a game renderer. No source entry, native SDK/campaign connection, runtime lighting or playable claim. Static offline review, no server/account/build/CDN; browser layout unclaimed. Full repository is needed to reproduce native outputs.</p></html>
