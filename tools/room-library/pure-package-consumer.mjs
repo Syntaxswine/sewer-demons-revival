@@ -25,7 +25,8 @@ if(reviewed){
   reviewedInput={inputId:input.inputId,artistCommit:input.selection.artistCommit,originalFiles:input.originalFiles.map(f=>({path:f.source.path,sha256:f.source.sha256})),localEvidenceId:local.evidenceId,checkedLocalPaths:12,campaignInstances:0,boundSourceRoutes:0,visualFilesAdopted:false};
 }
 const report={schemaVersion:1,profile:'c6-pure-public-package-proof-v1',scope:reviewed?'reviewed-authoring-query-only':'test-only',coreInstalled:false,
-  imports:['sewer-demons-revival/room-library','sewer-demons-revival/campaign'],sourceIndexId,
+  imports:['sewer-demons-revival/room-library','sewer-demons-revival/campaign','sewer-demons-revival/room-library/set'],sourceIndexId,
+  nativeSetIdentity:{setId:getRoomNativeSetIdentity().setId,forms:6,enabledExamples:1,completeSetNativeEvidence:false},
   worldId:world.worldId,libraryId:library.libraryId,assemblyId:assembly.assemblyId,exactRestore:true,
   nativeProviderProved:false,renderedGeometryProved:false,authoredGameplayProved:false,...(reviewed?{reviewedInput}:{})};
 writeFileSync(new URL('proof.json',import.meta.url),JSON.stringify(report,null,2)+'\n');console.log(JSON.stringify(report));
