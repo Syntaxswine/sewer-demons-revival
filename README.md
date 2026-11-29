@@ -57,6 +57,9 @@ are also checked; installed movement and protected campaign placement follow.
 The [development assembly reports](docs/reviews/2026-11-28-u4-room-review.md)
 show source accounting, unbound cases and seed comparisons independently of the
 player overmap.
+The [protected L3 layout proposal](docs/reviews/2026-11-28-a5-l3-proposal.md)
+is the next measured-authoring target, preserving the choke, side-room system,
+vault near/far doors and terminal drain.
 
 The accepted foundation already supplies constrained seeded overmaps for all
 nine levels, source/gate/provenance ledgers and spoiler-safe overmap/location UI.

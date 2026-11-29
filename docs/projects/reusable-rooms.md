@@ -39,19 +39,34 @@ their distinct roofs, source exits and dry boundaries. The v2 input selection
 is separate from the original first-shell selector used by current C6.2.
 Hatch traversal and outside/flooded approaches remain physically unbound.
 
-The next bounded Artist project is a source-linked feasibility proposal for the
-L3 ChokedArch/Counterweight/LimeVault/DeadLetterDrain local bundle, in the same
-four owned roots. Use the accepted LimeVault unchanged. Return an explicit
-proposed assembly diagram and a small JSON/text handoff for each source view,
-standing/port region, protected relation and unsupported boundary, with source
-and selected-picture hashes. New measurements are proposals, not recovered
-picture scale. Keep the low dead-air choke and its archCleared/forced routes,
-counterweight state, LimeVault's near/far distinction, terminal stagnant drain
-and separate overflow link intact. Do not grant the choke standing clearance,
-cut a terminal wall, manufacture a water floor or execute any state/loot/rest.
-This first proposal supplies a concrete target for a later measured-bundle
-contract; it does not extend current library types or authorize more production
-meshes. Architect reviews the fixed proposal before native expansion. Empty
+The [L3 local-bundle proposal](../reviews/2026-11-28-a5-l3-proposal.md) is accepted
+as a target for measurement at Artist `93a69528696466db0664abc8201ddafb02f2e057`.
+It preserves ChokedArch/Counterweight/LimeVault/DeadLetterDrain and all fifteen
+incident source exits, without accepting new standing support or a C6 bundle API.
+
+The next bounded Artist checkpoint uses the same four owned roots to add three
+empty measured profiles: the ordinary ChokedArch approach/low boundary, tall
+Counterweight side-room, and finite DeadLetterDrain approach/terminal enclosure.
+Start from the proposal footprints, preserving the existing LimeVault unchanged.
+Use current C6 geometry/archetype records for individual forms and a separate
+clearly labelled authoring-arrangement handoff; no private/new C6 bundle type is
+assumed. A new combined design may be v3 while v1/v2 and the proposal stay fixed.
+
+Match the original Lime return/far collars without scale, mirror or automatic
+trimming. Measure finite support, full ordinary body and declared 1 by 2.4 m
+lanes, opposing seam normals and common evidence-floor mappings. Keep local floor
+IDs separate from assembly/native IDs. Return editable native source, simplified
+exports, complete query/visual identities, actual export views and headless
+source/support/clearance/refusal evidence before another family expands.
+
+The low choke remains below standing height in both source states. Keep its
+unsupported source alternatives as landmarks/unresolved associations, not false
+standing ports or a newly locked source route. Reserve machine/state clearance
+without building a mechanism or effects. The return-side overflow hypothesis is
+approved for authoring, but its actual firm margin must be measured; otherwise
+leave that crossing unbound. Do not cut the terminal wall, floor the stagnant
+water, place Crawl's unknown inlet, invent a canonical junction room or execute
+rest/loot/corruption. GreatSink/Corkscrew/Cistern neighbors stay unbuilt. Empty
 positional reservations only; unique items/cast/machines remain deferred.
 
 A5.1 and C6.1 proceed in parallel; Coder publishes concrete types early, Artist
