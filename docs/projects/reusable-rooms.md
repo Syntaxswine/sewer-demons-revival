@@ -433,8 +433,11 @@ unchanged installed/visual suites unless the adopted boundary changes.
 The [six independent native forms](../reviews/2026-11-29-c67-six-native-forms.md)
 and [fifteen measured authoring forms](../reviews/2026-11-29-a5-l9-first.md) have
 separate accepted scopes. The [portable six-form report](../reviews/2026-11-29-u44-six-form-report.md)
-is headless-checked. A private hidden-browser audit of its readable revision
-found narrow phone table columns; UI owns the bounded presentation correction.
+is headless-checked. Its [revision-3 correction](../reviews/2026-11-29-u45-r3-path-tables.md)
+resolves the narrow ordered-path columns, with source/SVG bytes retained and
+bounded private phone/desktop browser observations. UI's next project is the
+[pure fourteen-form catalogue model](../contracts/catalogue-review-model-v1.md),
+separate from the older six-form reports and the player UI.
 The [first pure L3 bundle](../reviews/2026-11-29-c68-l3-bundle.md) now retains
 four original forms, three actual joins, full finite support/headroom paths and
 all incident directed source links. It does not adopt campaign placement or

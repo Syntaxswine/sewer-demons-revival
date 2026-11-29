@@ -97,8 +97,10 @@ finite supports, ordered paths and unbound cases visible. Its
 headlessly; browser-layout review is separate from the player UI and preview.
 The opt-in [readable report v2](docs/reviews/2026-11-29-u45-readable-report.md)
 keeps diagram text at a fixed CSS size, routes separate callout keys and retains
-the original query positions. Its corrected fourteen-file packet passes the
-headless checks; actual browser readability and scrolling remain a later gate.
+the original query positions. Its [revision-3 path tables](docs/reviews/2026-11-29-u45-r3-path-tables.md)
+add labelled keyboard scrollers. Headless checks and bounded hidden-browser
+observations at phone and desktop widths pass; original diagrams and source
+rows stay exact. Physical touch and wider report-layout coverage remain separate.
 The [complete L6 frontage kit](docs/reviews/2026-11-29-a5-l6-complete.md) contains
 the Quiet Booth and independent Lost-and-Found profiles. Their shared fixed
 components retain the distinct source routes and automatic source behavior.
