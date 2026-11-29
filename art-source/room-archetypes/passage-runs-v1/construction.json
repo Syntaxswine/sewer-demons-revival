@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-passage-service-run-construction-v1",
+  "assignmentCommit": "7c749afc17de18bac1459e4d04221162b6a4bc73",
+  "measurementAuthority": "New authored native metres against original prose and accepted art; no dimensions recovered from pixels",
+  "frame": "right-handed x,y horizontal / h up metres; local floor h0; narrative level is not elevation",
+  "body": {"bodyProfileId": "human-standing-175-v1", "heightM": 1.75, "radiusM": 0.25},
+  "core": {"bayLengthM": 2.0, "outsideWidthM": 2.8, "insideWidthM": 2.4, "wallThicknessM": 0.2, "lowerWallHeightM": 1.8, "copingHeightM": 0.2, "floorThicknessM": 0.15},
+  "curves": {"sourceSegments": 84, "productionSegments": 24},
+  "activeProfileIds": ["lost-conduit-service-run-v1"],
+  "profiles": [
+    {
+      "profileId": "lost-conduit-service-run-v1", "archetypeId": "service-run.abandoned-barrel", "contentId": "TheLostConduit", "levelId": "L2",
+      "localFloorId": "floor.lost-conduit-run", "bays": 3, "roof": "sealed-barrel",
+      "roofSpringM": 2.0, "innerCrownM": 2.8, "outerCrownM": 3.0,
+      "laneWidthM": 1.0, "laneHeightM": 2.4,
+      "doors": [
+        {"id": "rat-return", "axis": "y", "coordinate": -3.0, "outwardSign": -1, "centre": 0.0, "physicalWidthM": 1.6, "springM": 2.45, "riseM": 0.3, "sourceExitId": "TheLostConduit:exit:0", "target": "TheRatRun"},
+        {"id": "grit-onward", "axis": "y", "coordinate": 3.0, "outwardSign": 1, "centre": 0.0, "physicalWidthM": 1.6, "springM": 2.45, "riseM": 0.3, "sourceExitId": "TheLostConduit:exit:1", "target": "GritChamber"}
+      ],
+      "standingCentre": {"x": 0.0, "y": 0.0, "h": 0.0},
+      "emptyReservation": {"min": {"x": 0.65, "y": 0.1, "h": 0.0}, "max": {"x": 1.15, "y": 1.9, "h": 1.4}},
+      "notes": ["Prose explicitly permits standing in a dry-ish abandoned conduit; firm silt-coated structure is newly authored, not a water plane.", "Both outside neighbors remain unbuilt. Optimist's claimed fatberg shortcut is not an exit or physical opening.", "Cast, bones, kit, coil, coins, pipes and actions are deferred; empty positional reservations only."]
+    }
+  ],
+  "pendingL1Choice": {"contentId": "TheGalleryOfGrates", "coLocatedContentId": "TheAreaGrate", "status": "Architect-approved-for-measured-authoring; native profile follows early L2 checkpoint", "proposedNormalBeamUndersideM": 2.05, "proposedLowEndpointGrateUndersideM": 1.9, "proposedGuaranteedLaneHeightM": 1.9, "roof": "repeated-horizontal-grates; no vertical end gate", "lowOverheadGrateIsNotAnExit": true},
+  "reusePolicy": "Shared exact fixed-size floor/lower-wall/coping components through proper rigid nodes, with separately authored roofs/end apertures. Whole-form interchangeability is not claimed.",
+  "materialsPolicy": "Original editable painterly neutral-ground strokes. No private photos/crops, A3 pixel sampling, ImageGen or worker WIP inputs."
+}

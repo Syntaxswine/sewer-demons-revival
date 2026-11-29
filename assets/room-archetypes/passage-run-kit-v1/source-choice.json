@@ -1,0 +1,297 @@
+{
+  "profile": "artist-passage-source-choice-v1",
+  "assignmentCommit": "7c749afc17de18bac1459e4d04221162b6a4bc73",
+  "originalSourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+  "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+  "chosenIndependentIds": [
+    "TheGalleryOfGrates",
+    "TheLostConduit"
+  ],
+  "activeProfileIds": [
+    "lost-conduit-service-run-v1"
+  ],
+  "pendingL1": {
+    "contentId": "TheGalleryOfGrates",
+    "coLocatedContentId": "TheAreaGrate",
+    "status": "Architect-approved-for-measured-authoring; native profile follows early L2 checkpoint",
+    "proposedNormalBeamUndersideM": 2.05,
+    "proposedLowEndpointGrateUndersideM": 1.9,
+    "proposedGuaranteedLaneHeightM": 1.9,
+    "roof": "repeated-horizontal-grates; no vertical end gate",
+    "lowOverheadGrateIsNotAnExit": true
+  },
+  "sourceRecords": [
+    {
+      "contentId": "TheLostConduit",
+      "selectedArt": {
+        "contentId": "TheLostConduit",
+        "levelId": "L2",
+        "passageIds": [
+          "TheLostConduit"
+        ],
+        "physicalLocationId": "TheLostConduit",
+        "disposition": {
+          "kind": "room",
+          "physicalLocationId": "TheLostConduit",
+          "reason": "Artist read source and declared the scene kind in the selected image record."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L2/TheLostConduit-v1.png",
+          "sha256": "9566455fdbf2aaa36e7688cf5a8e5c71b47719c2a0cfb93816350043bbe39b0d"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L2/TheLostConduit/v1.record.json",
+          "sha256": "cb3e76df29b93da6332349b062179830e5e9aeffdc745951c6b9017b8d3d387d"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer2-trunk-mains.twee",
+          "span": {
+            "startLine": 152,
+            "endLine": 191
+          },
+          "fileSha256": "ed472643c70d91d95b0c3166a7258698f91b5274505dcbd714f749bd443bd57d",
+          "gitBlob": "bd5b7c283365e9db4b646a8d55f076b61aa390c3",
+          "passageSha256": "eda8c156e6e5183491f9f8e8724c4d13500873c301a106c41780e9d73a8a8470",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L2-TheLostConduit.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer2-trunk-mains.twee",
+        "sha256": "ed472643c70d91d95b0c3166a7258698f91b5274505dcbd714f749bd443bd57d"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheLostConduit:exit:0",
+          "passageId": "TheLostConduit",
+          "targetPassageId": "TheRatRun",
+          "expression": null,
+          "fromContentId": "TheLostConduit",
+          "toContentId": "TheRatRun",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the rat-run\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 189
+          }
+        },
+        {
+          "exitId": "TheLostConduit:exit:1",
+          "passageId": "TheLostConduit",
+          "targetPassageId": "GritChamber",
+          "expression": null,
+          "fromContentId": "TheLostConduit",
+          "toContentId": "GritChamber",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Toward the grit chamber\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 190
+          }
+        }
+      ],
+      "classification": "independent source location"
+    },
+    {
+      "contentId": "TheGalleryOfGrates",
+      "selectedArt": {
+        "contentId": "TheGalleryOfGrates",
+        "levelId": "L1",
+        "passageIds": [
+          "TheGalleryOfGrates"
+        ],
+        "physicalLocationId": "TheGalleryOfGrates",
+        "disposition": {
+          "kind": "room",
+          "physicalLocationId": "TheGalleryOfGrates",
+          "reason": "Long gallery under roof grates; AreaGrate is its low endpoint scene, not a separate room. No invented vertical end gate."
+        },
+        "version": 2,
+        "image": {
+          "path": "assets/illustrations/rooms/L1/TheGalleryOfGrates-v2.png",
+          "sha256": "bb59d9ad243385f7fa1e9d3dc448976dd45abefee5fdd89a783379df5d3d7f39"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L1/TheGalleryOfGrates/v2.record.json",
+          "sha256": "3c858c67baa13fc27b52266dd9ee5340651c7d6feca2369595a27e591f252146"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer1-storm-drains.twee",
+          "span": {
+            "startLine": 772,
+            "endLine": 811
+          },
+          "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
+          "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
+          "passageSha256": "876607448c911081d0cd7b6e5754b4a658fb587c61d75d0495424ecbcda7f1be",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheGalleryOfGrates.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer1-storm-drains.twee",
+        "sha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheGalleryOfGrates:exit:0",
+          "passageId": "TheGalleryOfGrates",
+          "targetPassageId": "TheAreaGrate",
+          "expression": null,
+          "fromContentId": "TheGalleryOfGrates",
+          "toContentId": "TheAreaGrate",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Toward a low pavement-grate, and a voice\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 808
+          }
+        },
+        {
+          "exitId": "TheGalleryOfGrates:exit:1",
+          "passageId": "TheGalleryOfGrates",
+          "targetPassageId": "TheStreetStair",
+          "expression": null,
+          "fromContentId": "TheGalleryOfGrates",
+          "toContentId": "TheStreetStair",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Toward a stair, going up to a hatch\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 809
+          }
+        },
+        {
+          "exitId": "TheGalleryOfGrates:exit:2",
+          "passageId": "TheGalleryOfGrates",
+          "targetPassageId": "TheCatchbasin",
+          "expression": null,
+          "fromContentId": "TheGalleryOfGrates",
+          "toContentId": "TheCatchbasin",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the catch-basin\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 810
+          }
+        }
+      ],
+      "classification": "independent source location"
+    },
+    {
+      "contentId": "TheAreaGrate",
+      "selectedArt": {
+        "contentId": "TheAreaGrate",
+        "levelId": "L1",
+        "passageIds": [
+          "TheAreaGrate"
+        ],
+        "physicalLocationId": "TheGalleryOfGrates",
+        "disposition": {
+          "kind": "co-located-grate-vignette",
+          "physicalLocationId": "TheGalleryOfGrates",
+          "reason": "The gallery's end where the roof lowers to reachable pavement iron; distinct source scene within that gallery, not another chamber."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L1/TheAreaGrate-v1.png",
+          "sha256": "1ba9faf86afa95563afde4598fd4fa9748a2a30cab222896902942f2e1b3edbd"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L1/TheAreaGrate/v1.record.json",
+          "sha256": "6cf31066f36ed04d740be01467d049d8b77dc5814c6901c72a4e8156d02be5c6"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer1-storm-drains.twee",
+          "span": {
+            "startLine": 292,
+            "endLine": 324
+          },
+          "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
+          "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
+          "passageSha256": "d3fe244e34bbd453a9ee6bb941077e5cc24348bb609a2d3a965b892ddc0a345b",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheAreaGrate.twee"
+        }
+      },
+      "fullOriginalFile": {
+        "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer1-storm-drains.twee",
+        "sha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec"
+      },
+      "outgoingExits": [
+        {
+          "exitId": "TheAreaGrate:exit:0",
+          "passageId": "TheAreaGrate",
+          "targetPassageId": "EndingHelper",
+          "expression": null,
+          "fromContentId": "TheAreaGrate",
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [],
+          "actionLabel": "\"Reach up. Take the helping hand.\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 319
+          }
+        },
+        {
+          "exitId": "TheAreaGrate:exit:1",
+          "passageId": "TheAreaGrate",
+          "targetPassageId": "TheGalleryOfGrates",
+          "expression": null,
+          "fromContentId": "TheAreaGrate",
+          "toContentId": "TheGalleryOfGrates",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Don't. Get back from the grate, into the dark.\"",
+          "precedingActionEffects": [
+            "4"
+          ],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 322
+          }
+        }
+      ],
+      "classification": "co-located Gallery endpoint; not another reuse location"
+    }
+  ],
+  "rejectedStandingCandidates": [
+    {
+      "contentId": "TheCulvertRun",
+      "reason": "Original explicitly requires stooping; no standing clearance forced."
+    },
+    {
+      "contentId": "TheBlackValve",
+      "reason": "Initial chest-deep hostile fluid; no water floor or standing dry bypass."
+    },
+    {
+      "contentId": "TheRatRun",
+      "reason": "Low crawl; no standing profile substituted."
+    },
+    {
+      "contentId": "TheRisers",
+      "reason": "Ladders/vertical galleries; no flat service-run replacing ascent."
+    }
+  ],
+  "distinction": "Two independent source locations intended; AreaGrate is a co-located endpoint, not a second room/reuse instance. All source gates, actions, endings and physical aliases remain unchanged."
+}

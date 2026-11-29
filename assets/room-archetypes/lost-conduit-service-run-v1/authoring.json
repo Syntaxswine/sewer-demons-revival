@@ -1,0 +1,337 @@
+{
+  "profile": "artist-passage-profile-authoring-v1",
+  "measurements": {
+    "profileId": "lost-conduit-service-run-v1",
+    "archetypeId": "service-run.abandoned-barrel",
+    "contentId": "TheLostConduit",
+    "levelId": "L2",
+    "localFloorId": "floor.lost-conduit-run",
+    "bays": 3,
+    "roof": "sealed-barrel",
+    "roofSpringM": 2.0,
+    "innerCrownM": 2.8,
+    "outerCrownM": 3.0,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "doors": [
+      {
+        "id": "rat-return",
+        "axis": "y",
+        "coordinate": -3.0,
+        "outwardSign": -1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "sourceExitId": "TheLostConduit:exit:0",
+        "target": "TheRatRun"
+      },
+      {
+        "id": "grit-onward",
+        "axis": "y",
+        "coordinate": 3.0,
+        "outwardSign": 1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "sourceExitId": "TheLostConduit:exit:1",
+        "target": "GritChamber"
+      }
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 0.0,
+      "h": 0.0
+    },
+    "emptyReservation": {
+      "min": {
+        "x": 0.65,
+        "y": 0.1,
+        "h": 0.0
+      },
+      "max": {
+        "x": 1.15,
+        "y": 1.9,
+        "h": 1.4
+      }
+    },
+    "notes": [
+      "Prose explicitly permits standing in a dry-ish abandoned conduit; firm silt-coated structure is newly authored, not a water plane.",
+      "Both outside neighbors remain unbuilt. Optimist's claimed fatberg shortcut is not an exit or physical opening.",
+      "Cast, bones, kit, coil, coins, pipes and actions are deferred; empty positional reservations only."
+    ]
+  },
+  "queryGeometry": {
+    "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
+    "sha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946"
+  },
+  "archetype": {
+    "archetypeId": "service-run.abandoned-barrel",
+    "revision": 1,
+    "levelIds": [
+      "L2"
+    ],
+    "referenceContentIds": [
+      "TheLostConduit"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
+      "sha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.rat-return",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": -3.0,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.floor.0",
+        "approachAnchorId": "approach.rat-return"
+      },
+      {
+        "portId": "port.grit-onward",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": 3.0,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.floor.2",
+        "approachAnchorId": "approach.grit-onward"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor.1"
+      },
+      {
+        "anchorId": "standing.centre",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor.1"
+      },
+      {
+        "anchorId": "approach.rat-return",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": -2.45,
+          "h": 0.0
+        },
+        "supportId": "support.floor.0"
+      },
+      {
+        "anchorId": "approach.grit-onward",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 2.45,
+          "h": 0.0
+        },
+        "supportId": "support.floor.2"
+      },
+      {
+        "anchorId": "item-reserved.source-contents",
+        "role": "item-reserved",
+        "position": {
+          "x": 0.9,
+          "y": 1.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor.1"
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "empty.source-contents",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": 0.65,
+            "y": 0.1,
+            "h": 0.0
+          },
+          "max": {
+            "x": 1.15,
+            "y": 1.9,
+            "h": 1.4
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "New native authored measurements, not recovered image scale or provider/campaign permission.",
+      "Finite floor and own-side collars only; no support in unbuilt neighbors or liquid paint.",
+      "Shared fixed-size construction differs from whole-form interchangeability; roof/end closures and source bindings remain profile-specific.",
+      "No items, actors, machines, actual shortcut, loot/rest/corruption/story action or special-body capability is implemented.",
+      "Query geometry hash and complete visual closure are separate identities. Assembly/native floor mappings remain null."
+    ]
+  },
+  "originalSelectedArt": {
+    "contentId": "TheLostConduit",
+    "levelId": "L2",
+    "passageIds": [
+      "TheLostConduit"
+    ],
+    "physicalLocationId": "TheLostConduit",
+    "disposition": {
+      "kind": "room",
+      "physicalLocationId": "TheLostConduit",
+      "reason": "Artist read source and declared the scene kind in the selected image record."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L2/TheLostConduit-v1.png",
+      "sha256": "9566455fdbf2aaa36e7688cf5a8e5c71b47719c2a0cfb93816350043bbe39b0d"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L2/TheLostConduit/v1.record.json",
+      "sha256": "cb3e76df29b93da6332349b062179830e5e9aeffdc745951c6b9017b8d3d387d"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer2-trunk-mains.twee",
+      "span": {
+        "startLine": 152,
+        "endLine": 191
+      },
+      "fileSha256": "ed472643c70d91d95b0c3166a7258698f91b5274505dcbd714f749bd443bd57d",
+      "gitBlob": "bd5b7c283365e9db4b646a8d55f076b61aa390c3",
+      "passageSha256": "eda8c156e6e5183491f9f8e8724c4d13500873c301a106c41780e9d73a8a8470",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L2-TheLostConduit.twee"
+    }
+  },
+  "localFloorId": "floor.lost-conduit-run",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "physicalApertures": [
+    {
+      "portId": "port.rat-return",
+      "physicalWidthM": 1.6,
+      "physicalSpringM": 2.45,
+      "physicalCrownM": 2.75,
+      "matingPlane": {
+        "x": 0.0,
+        "y": -3.0,
+        "h": 0.0
+      },
+      "inwardSetbackM": 0.55,
+      "ownedCollar": "Last1.2m of the named finite floor bay, inside the shell, not an exterior apron",
+      "allowedMateLane": {
+        "widthM": 1.0,
+        "heightM": 2.4
+      },
+      "outsideSupportSupplied": false
+    },
+    {
+      "portId": "port.grit-onward",
+      "physicalWidthM": 1.6,
+      "physicalSpringM": 2.45,
+      "physicalCrownM": 2.75,
+      "matingPlane": {
+        "x": 0.0,
+        "y": 3.0,
+        "h": 0.0
+      },
+      "inwardSetbackM": 0.55,
+      "ownedCollar": "Last1.2m of the named finite floor bay, inside the shell, not an exterior apron",
+      "allowedMateLane": {
+        "widthM": 1.0,
+        "heightM": 2.4
+      },
+      "outsideSupportSupplied": false
+    }
+  ],
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheLostConduit:exit:0",
+        "passageId": "TheLostConduit",
+        "targetPassageId": "TheRatRun",
+        "expression": null,
+        "fromContentId": "TheLostConduit",
+        "toContentId": "TheRatRun",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the rat-run\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer2-trunk-mains.twee",
+          "line": 189
+        }
+      },
+      "portId": "port.rat-return",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheLostConduit:exit:1",
+        "passageId": "TheLostConduit",
+        "targetPassageId": "GritChamber",
+        "expression": null,
+        "fromContentId": "TheLostConduit",
+        "toContentId": "GritChamber",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Toward the grit chamber\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer2-trunk-mains.twee",
+          "line": 190
+        }
+      },
+      "portId": "port.grit-onward",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "limits": [
+    "New native authored measurements, not recovered image scale or provider/campaign permission.",
+    "Finite floor and own-side collars only; no support in unbuilt neighbors or liquid paint.",
+    "Shared fixed-size construction differs from whole-form interchangeability; roof/end closures and source bindings remain profile-specific.",
+    "No items, actors, machines, actual shortcut, loot/rest/corruption/story action or special-body capability is implemented.",
+    "Query geometry hash and complete visual closure are separate identities. Assembly/native floor mappings remain null."
+  ]
+}

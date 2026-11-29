@@ -1,0 +1,385 @@
+{
+  "profile": {
+    "profileId": "lost-conduit-service-run-v1",
+    "archetypeId": "service-run.abandoned-barrel",
+    "contentId": "TheLostConduit",
+    "levelId": "L2",
+    "localFloorId": "floor.lost-conduit-run",
+    "bays": 3,
+    "roof": "sealed-barrel",
+    "roofSpringM": 2.0,
+    "innerCrownM": 2.8,
+    "outerCrownM": 3.0,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "doors": [
+      {
+        "id": "rat-return",
+        "axis": "y",
+        "coordinate": -3.0,
+        "outwardSign": -1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "sourceExitId": "TheLostConduit:exit:0",
+        "target": "TheRatRun"
+      },
+      {
+        "id": "grit-onward",
+        "axis": "y",
+        "coordinate": 3.0,
+        "outwardSign": 1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "sourceExitId": "TheLostConduit:exit:1",
+        "target": "GritChamber"
+      }
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 0.0,
+      "h": 0.0
+    },
+    "emptyReservation": {
+      "min": {
+        "x": 0.65,
+        "y": 0.1,
+        "h": 0.0
+      },
+      "max": {
+        "x": 1.15,
+        "y": 1.9,
+        "h": 1.4
+      }
+    },
+    "notes": [
+      "Prose explicitly permits standing in a dry-ish abandoned conduit; firm silt-coated structure is newly authored, not a water plane.",
+      "Both outside neighbors remain unbuilt. Optimist's claimed fatberg shortcut is not an exit or physical opening.",
+      "Cast, bones, kit, coil, coins, pipes and actions are deferred; empty positional reservations only."
+    ]
+  },
+  "sharedInstances": [
+    {
+      "instanceId": "base.floor.0",
+      "moduleId": "run.floor-strip",
+      "position": {
+        "x": 0.0,
+        "y": -2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.left.0.run.wall-lower",
+      "moduleId": "run.wall-lower",
+      "position": {
+        "x": -1.3,
+        "y": -2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.left.0.run.wall-coping",
+      "moduleId": "run.wall-coping",
+      "position": {
+        "x": -1.3,
+        "y": -2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.right.0.run.wall-lower",
+      "moduleId": "run.wall-lower",
+      "position": {
+        "x": 1.3,
+        "y": -2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.right.0.run.wall-coping",
+      "moduleId": "run.wall-coping",
+      "position": {
+        "x": 1.3,
+        "y": -2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.floor.1",
+      "moduleId": "run.floor-strip",
+      "position": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.left.1.run.wall-lower",
+      "moduleId": "run.wall-lower",
+      "position": {
+        "x": -1.3,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.left.1.run.wall-coping",
+      "moduleId": "run.wall-coping",
+      "position": {
+        "x": -1.3,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.right.1.run.wall-lower",
+      "moduleId": "run.wall-lower",
+      "position": {
+        "x": 1.3,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.right.1.run.wall-coping",
+      "moduleId": "run.wall-coping",
+      "position": {
+        "x": 1.3,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.floor.2",
+      "moduleId": "run.floor-strip",
+      "position": {
+        "x": 0.0,
+        "y": 2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.left.2.run.wall-lower",
+      "moduleId": "run.wall-lower",
+      "position": {
+        "x": -1.3,
+        "y": 2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.left.2.run.wall-coping",
+      "moduleId": "run.wall-coping",
+      "position": {
+        "x": -1.3,
+        "y": 2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.right.2.run.wall-lower",
+      "moduleId": "run.wall-lower",
+      "position": {
+        "x": 1.3,
+        "y": 2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "instanceId": "base.wall.right.2.run.wall-coping",
+      "moduleId": "run.wall-coping",
+      "position": {
+        "x": 1.3,
+        "y": 2.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    }
+  ],
+  "floorGroups": [
+    {
+      "id": "support.floor.0",
+      "rect": [
+        -1.4,
+        -3.0,
+        1.4,
+        -1.0
+      ],
+      "sourceMeshIds": [
+        "base.floor.0.run.floor-strip"
+      ]
+    },
+    {
+      "id": "support.floor.1",
+      "rect": [
+        -1.4,
+        -1.0,
+        1.4,
+        1.0
+      ],
+      "sourceMeshIds": [
+        "base.floor.1.run.floor-strip"
+      ]
+    },
+    {
+      "id": "support.floor.2",
+      "rect": [
+        -1.4,
+        1.0,
+        1.4,
+        3.0
+      ],
+      "sourceMeshIds": [
+        "base.floor.2.run.floor-strip"
+      ]
+    }
+  ],
+  "uniqueMeshIds": [
+    "roof.bay-0.strip-000",
+    "roof.bay-0.strip-001",
+    "roof.bay-0.strip-002",
+    "roof.bay-0.strip-003",
+    "roof.bay-0.strip-004",
+    "roof.bay-0.strip-005",
+    "roof.bay-0.strip-006",
+    "roof.bay-0.strip-007",
+    "roof.bay-0.strip-008",
+    "roof.bay-0.strip-009",
+    "roof.bay-0.strip-010",
+    "roof.bay-0.strip-011",
+    "roof.bay-0.strip-012",
+    "roof.bay-0.strip-013",
+    "roof.bay-0.strip-014",
+    "roof.bay-0.strip-015",
+    "roof.bay-0.strip-016",
+    "roof.bay-0.strip-017",
+    "roof.bay-0.strip-018",
+    "roof.bay-0.strip-019",
+    "roof.bay-0.strip-020",
+    "roof.bay-0.strip-021",
+    "roof.bay-0.strip-022",
+    "roof.bay-0.strip-023",
+    "roof.bay-1.strip-000",
+    "roof.bay-1.strip-001",
+    "roof.bay-1.strip-002",
+    "roof.bay-1.strip-003",
+    "roof.bay-1.strip-004",
+    "roof.bay-1.strip-005",
+    "roof.bay-1.strip-006",
+    "roof.bay-1.strip-007",
+    "roof.bay-1.strip-008",
+    "roof.bay-1.strip-009",
+    "roof.bay-1.strip-010",
+    "roof.bay-1.strip-011",
+    "roof.bay-1.strip-012",
+    "roof.bay-1.strip-013",
+    "roof.bay-1.strip-014",
+    "roof.bay-1.strip-015",
+    "roof.bay-1.strip-016",
+    "roof.bay-1.strip-017",
+    "roof.bay-1.strip-018",
+    "roof.bay-1.strip-019",
+    "roof.bay-1.strip-020",
+    "roof.bay-1.strip-021",
+    "roof.bay-1.strip-022",
+    "roof.bay-1.strip-023",
+    "roof.bay-2.strip-000",
+    "roof.bay-2.strip-001",
+    "roof.bay-2.strip-002",
+    "roof.bay-2.strip-003",
+    "roof.bay-2.strip-004",
+    "roof.bay-2.strip-005",
+    "roof.bay-2.strip-006",
+    "roof.bay-2.strip-007",
+    "roof.bay-2.strip-008",
+    "roof.bay-2.strip-009",
+    "roof.bay-2.strip-010",
+    "roof.bay-2.strip-011",
+    "roof.bay-2.strip-012",
+    "roof.bay-2.strip-013",
+    "roof.bay-2.strip-014",
+    "roof.bay-2.strip-015",
+    "roof.bay-2.strip-016",
+    "roof.bay-2.strip-017",
+    "roof.bay-2.strip-018",
+    "roof.bay-2.strip-019",
+    "roof.bay-2.strip-020",
+    "roof.bay-2.strip-021",
+    "roof.bay-2.strip-022",
+    "roof.bay-2.strip-023",
+    "cap.rat-return.strip-000",
+    "cap.rat-return.strip-001",
+    "cap.rat-return.strip-002",
+    "cap.rat-return.strip-003",
+    "cap.rat-return.strip-004",
+    "cap.rat-return.strip-005",
+    "cap.rat-return.strip-006",
+    "cap.rat-return.strip-007",
+    "cap.rat-return.strip-008",
+    "cap.rat-return.strip-009",
+    "cap.rat-return.strip-010",
+    "cap.rat-return.strip-011",
+    "cap.rat-return.strip-012",
+    "cap.rat-return.strip-013",
+    "cap.rat-return.strip-014",
+    "cap.rat-return.strip-015",
+    "cap.rat-return.strip-016",
+    "cap.rat-return.strip-017",
+    "cap.rat-return.strip-018",
+    "cap.rat-return.strip-019",
+    "cap.rat-return.strip-020",
+    "cap.rat-return.strip-021",
+    "cap.rat-return.strip-022",
+    "cap.rat-return.strip-023",
+    "cap.rat-return.strip-024",
+    "cap.rat-return.strip-025",
+    "cap.rat-return.strip-026",
+    "cap.rat-return.strip-027",
+    "cap.grit-onward.strip-000",
+    "cap.grit-onward.strip-001",
+    "cap.grit-onward.strip-002",
+    "cap.grit-onward.strip-003",
+    "cap.grit-onward.strip-004",
+    "cap.grit-onward.strip-005",
+    "cap.grit-onward.strip-006",
+    "cap.grit-onward.strip-007",
+    "cap.grit-onward.strip-008",
+    "cap.grit-onward.strip-009",
+    "cap.grit-onward.strip-010",
+    "cap.grit-onward.strip-011",
+    "cap.grit-onward.strip-012",
+    "cap.grit-onward.strip-013",
+    "cap.grit-onward.strip-014",
+    "cap.grit-onward.strip-015",
+    "cap.grit-onward.strip-016",
+    "cap.grit-onward.strip-017",
+    "cap.grit-onward.strip-018",
+    "cap.grit-onward.strip-019",
+    "cap.grit-onward.strip-020",
+    "cap.grit-onward.strip-021",
+    "cap.grit-onward.strip-022",
+    "cap.grit-onward.strip-023",
+    "cap.grit-onward.strip-024",
+    "cap.grit-onward.strip-025",
+    "cap.grit-onward.strip-026",
+    "cap.grit-onward.strip-027"
+  ],
+  "sharedBufferSha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad"
+}

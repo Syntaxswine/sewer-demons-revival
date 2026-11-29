@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-fixed-passage-core-v1",
+  "dimensions": {
+    "bayLengthM": 2.0,
+    "outsideWidthM": 2.8,
+    "insideWidthM": 2.4,
+    "wallThicknessM": 0.2,
+    "lowerWallHeightM": 1.8,
+    "copingHeightM": 0.2,
+    "floorThicknessM": 0.15
+  },
+  "modules": [
+    {
+      "moduleId": "run.floor-strip",
+      "sourceMeshIds": [
+        "run.floor-strip"
+      ],
+      "triangles": 12,
+      "primitiveRecords": [
+        {
+          "partId": "run.floor-strip",
+          "primitive": {
+            "attributes": {
+              "POSITION": 0,
+              "NORMAL": 1,
+              "TEXCOORD_0": 2
+            },
+            "indices": 3
+          },
+          "geometrySha256": "c033680237dfb581e7de37befb568c69c638b8974e3f22769a23d6e21bf51966",
+          "role": "floor",
+          "byteRange": [
+            0,
+            912
+          ]
+        }
+      ]
+    },
+    {
+      "moduleId": "run.wall-lower",
+      "sourceMeshIds": [
+        "run.wall-lower"
+      ],
+      "triangles": 12,
+      "primitiveRecords": [
+        {
+          "partId": "run.wall-lower",
+          "primitive": {
+            "attributes": {
+              "POSITION": 4,
+              "NORMAL": 5,
+              "TEXCOORD_0": 6
+            },
+            "indices": 7
+          },
+          "geometrySha256": "8d490390b7884942c99401352bc9ca7fef5df2e0768edb2a61387108a02756cb",
+          "role": "wall",
+          "byteRange": [
+            912,
+            1824
+          ]
+        }
+      ]
+    },
+    {
+      "moduleId": "run.wall-coping",
+      "sourceMeshIds": [
+        "run.wall-coping"
+      ],
+      "triangles": 12,
+      "primitiveRecords": [
+        {
+          "partId": "run.wall-coping",
+          "primitive": {
+            "attributes": {
+              "POSITION": 8,
+              "NORMAL": 9,
+              "TEXCOORD_0": 10
+            },
+            "indices": 11
+          },
+          "geometrySha256": "40c6fe6c4e1d16028f0f53db886563329071c13788c83aabd7c61fbcce6e1905",
+          "role": "wall",
+          "byteRange": [
+            1824,
+            2736
+          ]
+        }
+      ]
+    }
+  ],
+  "sharedBufferSha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad",
+  "placement": "Proper rigid translation/quarter turn only; no scale/mirror or runtime cutting",
+  "wholeFormInterchangeability": false
+}

@@ -1,0 +1,51 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Passage/service-run measured pilot</title><style>body{max-width:1500px;margin:auto;padding:28px;background:#eee9dc;color:#293a35;font:18px/1.6 Georgia}.pair{display:grid;grid-template-columns:1fr 1fr;gap:24px}img{width:100%;height:auto;display:block;margin:20px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:15px/1.6 Georgia}a{color:#355f66}article{padding:22px;margin:25px 0;background:#f7f1e5;border:1px solid #c6bca7}@media(max-width:800px){.pair{display:block}}@media print{body{background:white}}</style><h1>Passage / service-run base kit</h1><p>Early measured authoring checkpoint. All six earlier forms and218 accepted paths stay fixed. Original source and selected pictures are references; dimensions are newly authored, not recovered from pixels. No source effect, native provider, outside support or campaign route is supplied.</p><p>L1 GalleryOfGrates is approved for NEW low-walking measurements:2.05m normal underside /1.90m lower endpoint,1m×1.90m lane. Its native profile follows this early LostConduit checkpoint. AreaGrate is co-located, never a second reuse location or an upward exit. CulvertRun is excluded because it explicitly requires stooping.</p><p><a href="../../../../assets/room-archetypes/passage-run-kit-v1/source-choice.json">Chosen source IDs, exact exits and rejected candidates</a> · <a href="../../../../assets/room-archetypes/passage-run-kit-v1/modules.json">Fixed-size core</a> · <a href="../../../../assets/room-archetypes/catalogue-v4.json">Additive combined catalogue</a> · <a href="headless-evidence.json">Actual source/mesh/body/lane evidence</a></p><article><h2>TheLostConduit</h2><p>L2 · measured profile v1 · Artist candidate / independent acceptance pending</p><p>Dense 5300 → production 1700 triangles; bounds retained. Guaranteed lane 1.0 × 2.4m; ordinary body1.75m separately checked.</p><div class="pair"><div><a href="../../../../assets/illustrations/rooms/L2/TheLostConduit-v1.png"><img src="../../../../assets/illustrations/rooms/L2/TheLostConduit-v1.png" alt="Unchanged source illustration"></a><pre>A conduit the flow abandoned â€” silted and dry-ish, the current long since rerouted
+somewhere upstream so that this run is left as a dead backwater, a pocket where things
+wash in on the rare high water and never wash back out. The air is still and dusty and
+oddly peaceful, the loudest thing in it the small grit-fall of silt settling that your
+footsteps disturb.
+
+The longer you stand the more the silt gives up its catch: shapes humped under the grey
+that the dim light slowly sorts into objects, the slow tide-line of everything the mains
+ever lost reaching this far and stopping. Half-buried in it â€” a maintenance kit, a coil
+of something, and the patient bones of a previous optimist, arranged just so where they
+came to rest. Worth a look, if your nerve holds.</pre></div><div><a href="views/lost-interior.png"><img src="views/lost-interior.png" alt="TheLostConduit actual interior"></a><a href="views/lost-cutaway.png"><img src="views/lost-cutaway.png" alt="TheLostConduit actual cutaway"></a></div></div><p><a href="../../../../assets/room-archetypes/lost-conduit-service-run-v1/authoring.json">Measured handoff</a> · <a href="../../../../assets/room-archetypes/lost-conduit-service-run-v1/visual-manifest.json">Full visual identity</a> · <a href="../../../../art-source/room-illustrations/source-passages/L2-TheLostConduit.twee">Exact full source passage</a> · <a href="../../../../art-source/room-illustrations/L2/TheLostConduit/v1.record.json">Original image/prompt/QA record</a></p><details><summary>Original full source, including actions</summary><pre>:: TheLostConduit [upper]
+A conduit the flow abandoned â€” silted and dry-ish, the current long since rerouted
+somewhere upstream so that this run is left as a dead backwater, a pocket where things
+wash in on the rare high water and never wash back out. The air is still and dusty and
+oddly peaceful, the loudest thing in it the small grit-fall of silt settling that your
+footsteps disturb.
+
+The longer you stand the more the silt gives up its catch: shapes humped under the grey
+that the dim light slowly sorts into objects, the slow tide-line of everything the mains
+ever lost reaching this far and stopping. Half-buried in it â€” a maintenance kit, a coil
+of something, and the patient bones of a previous optimist, arranged just so where they
+came to rest. Worth a look, if your nerve holds.
+
+&lt;&lt;if $conduitLooted&gt;&gt;
+You&#x27;ve stripped it of anything that spends. The bones you leave where they lie.
+&lt;&lt;else&gt;&gt;
+Half-buried in the grey silt is coin, among a maintenance kit and a coil of something
+and the patient bones of a previous optimist â€” worth a search, if your nerve holds the
+trip back for it.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if not $optimistTalked&gt;&gt;
+One set of the bones is fresher than the rest â€” propped against the conduit wall as if it sat down to
+wait â€” and it is, you realize, still talking, cheerful, as your light finds it.
+&lt;&lt;linkreplace &quot;Hear out the cheerful one&quot;&gt;&gt;&lt;&lt;nobr&gt;&gt;&lt;&lt;set $optimistTalked to true&gt;&gt;
+//Don&#x27;t mind the bones,// it says, grinning, silt in the grin. //Previous fella. No head for the work,
+not like us. Me, I&#x27;m just topping off â€” found a dry run that cuts the whole berg out, straight up, no
+grease, no toll. Show you, even, soon as I&#x27;ve grabbed that last coil. Been meaning to. It&#x27;s right
+there.// It does not move toward it. It has not, you suspect, moved toward anything in a very long
+time. //In and out, that&#x27;s me. Always just leaving.//
+&lt;&lt;/nobr&gt;&gt;&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;else&gt;&gt;
+It&#x27;s still going to grab that last coil any minute, the same grin, the same silt in it. The shortcut&#x27;s
+still right there. It still doesn&#x27;t move.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Back to the rat-run&quot;&gt;&gt;&lt;&lt;goto &quot;TheRatRun&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Toward the grit chamber&quot;&gt;&gt;&lt;&lt;goto &quot;GritChamber&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre></details></article><p>The optimistic claim of a dry shortcut does not create a third LostConduit exit. Kit/coil/bones/coins/inhabitants/actions remain deferred. Only empty placement reservations are supplied. Outer port planes are not isolated full-body landings.</p><p>Offline static review: no build/account/server/CDN. Full-resolution images are clickable; browser layout unclaimed.</p></html>
