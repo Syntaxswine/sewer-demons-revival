@@ -99,6 +99,10 @@ The [complete L6 frontage kit](docs/reviews/2026-11-29-a5-l6-complete.md) contai
 the Quiet Booth and independent Lost-and-Found profiles. Their shared fixed
 components retain the distinct source routes and automatic source behavior.
 Room contents and special items stay deferred.
+The [first organic Surgery shell](docs/reviews/2026-11-29-a5-l7-first.md)
+brings the measured authoring catalogue to eleven forms. Its pale ribs, curved
+lining and finite floor remain empty; Stillborn is the next independent organic
+profile. Both retain their original source behavior as unexecuted data.
 The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
 joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed

@@ -431,7 +431,7 @@ unchanged installed/visual suites unless the adopted boundary changes.
 ## Current assembled boundary
 
 The [six independent native forms](../reviews/2026-11-29-c67-six-native-forms.md)
-and [ten measured authoring forms](../reviews/2026-11-29-a5-l6-complete.md) have
+and [eleven measured authoring forms](../reviews/2026-11-29-a5-l7-first.md) have
 separate accepted scopes. The [portable six-form report](../reviews/2026-11-29-u44-six-form-report.md)
 is headless-checked, with its first hidden-browser layout audit assigned to UI.
 The [first pure L3 bundle](../reviews/2026-11-29-c68-l3-bundle.md) now retains
@@ -442,8 +442,11 @@ execute conditions, effects, items or source entry.
 Coder's next [installed bundle adapter](../contracts/room-bundle-native-v1.md)
 starts from the fixed acceptance commit supplied with that assignment. Return
 one concrete native definition/example before completing the movement matrix.
-Artist's first organic Surgery checkpoint remains under separate review;
-Stillborn is proposal-only until the first-example decision. Room-specific
+Artist's [first organic Surgery checkpoint](../reviews/2026-11-29-a5-l7-first.md)
+is accepted as measured empty authoring. The next
+[bounded Artist project](../contracts/organic-room-pair-v1.md) adds
+Stillborn and demonstrates component reuse across the two independent locations.
+Room-specific
 contents, newer runtime input adoption and publication remain separate.
 
 ## Design choice
