@@ -4,26 +4,206 @@
   "assignmentCommit": "7c749afc17de18bac1459e4d04221162b6a4bc73",
   "measurementAuthority": "New authored native metres against original prose and accepted art; no dimensions recovered from pixels",
   "frame": "right-handed x,y horizontal / h up metres; local floor h0; narrative level is not elevation",
-  "body": {"bodyProfileId": "human-standing-175-v1", "heightM": 1.75, "radiusM": 0.25},
-  "core": {"bayLengthM": 2.0, "outsideWidthM": 2.8, "insideWidthM": 2.4, "wallThicknessM": 0.2, "lowerWallHeightM": 1.8, "copingHeightM": 0.2, "floorThicknessM": 0.15},
-  "curves": {"sourceSegments": 84, "productionSegments": 24},
-  "activeProfileIds": ["lost-conduit-service-run-v1"],
+  "body": {
+    "bodyProfileId": "human-standing-175-v1",
+    "heightM": 1.75,
+    "radiusM": 0.25
+  },
+  "core": {
+    "bayLengthM": 2.0,
+    "outsideWidthM": 2.8,
+    "insideWidthM": 2.4,
+    "wallThicknessM": 0.2,
+    "lowerWallHeightM": 1.8,
+    "copingHeightM": 0.2,
+    "floorThicknessM": 0.15
+  },
+  "curves": {
+    "sourceSegments": 84,
+    "productionSegments": 24
+  },
+  "activeProfileIds": [
+    "lost-conduit-service-run-v1",
+    "gallery-grates-service-run-v1"
+  ],
   "profiles": [
     {
-      "profileId": "lost-conduit-service-run-v1", "archetypeId": "service-run.abandoned-barrel", "contentId": "TheLostConduit", "levelId": "L2",
-      "localFloorId": "floor.lost-conduit-run", "bays": 3, "roof": "sealed-barrel",
-      "roofSpringM": 2.0, "innerCrownM": 2.8, "outerCrownM": 3.0,
-      "laneWidthM": 1.0, "laneHeightM": 2.4,
+      "profileId": "lost-conduit-service-run-v1",
+      "archetypeId": "service-run.abandoned-barrel",
+      "contentId": "TheLostConduit",
+      "levelId": "L2",
+      "localFloorId": "floor.lost-conduit-run",
+      "bays": 3,
+      "roof": "sealed-barrel",
+      "roofSpringM": 2.0,
+      "innerCrownM": 2.8,
+      "outerCrownM": 3.0,
+      "laneWidthM": 1.0,
+      "laneHeightM": 2.4,
       "doors": [
-        {"id": "rat-return", "axis": "y", "coordinate": -3.0, "outwardSign": -1, "centre": 0.0, "physicalWidthM": 1.6, "springM": 2.45, "riseM": 0.3, "sourceExitId": "TheLostConduit:exit:0", "target": "TheRatRun"},
-        {"id": "grit-onward", "axis": "y", "coordinate": 3.0, "outwardSign": 1, "centre": 0.0, "physicalWidthM": 1.6, "springM": 2.45, "riseM": 0.3, "sourceExitId": "TheLostConduit:exit:1", "target": "GritChamber"}
+        {
+          "id": "rat-return",
+          "axis": "y",
+          "coordinate": -3.0,
+          "outwardSign": -1,
+          "centre": 0.0,
+          "physicalWidthM": 1.6,
+          "springM": 2.45,
+          "riseM": 0.3,
+          "sourceExitId": "TheLostConduit:exit:0",
+          "target": "TheRatRun"
+        },
+        {
+          "id": "grit-onward",
+          "axis": "y",
+          "coordinate": 3.0,
+          "outwardSign": 1,
+          "centre": 0.0,
+          "physicalWidthM": 1.6,
+          "springM": 2.45,
+          "riseM": 0.3,
+          "sourceExitId": "TheLostConduit:exit:1",
+          "target": "GritChamber"
+        }
       ],
-      "standingCentre": {"x": 0.0, "y": 0.0, "h": 0.0},
-      "emptyReservation": {"min": {"x": 0.65, "y": 0.1, "h": 0.0}, "max": {"x": 1.15, "y": 1.9, "h": 1.4}},
-      "notes": ["Prose explicitly permits standing in a dry-ish abandoned conduit; firm silt-coated structure is newly authored, not a water plane.", "Both outside neighbors remain unbuilt. Optimist's claimed fatberg shortcut is not an exit or physical opening.", "Cast, bones, kit, coil, coins, pipes and actions are deferred; empty positional reservations only."]
+      "standingCentre": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "emptyReservation": {
+        "min": {
+          "x": 0.65,
+          "y": 0.1,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.15,
+          "y": 1.9,
+          "h": 1.4
+        }
+      },
+      "notes": [
+        "Prose explicitly permits standing in a dry-ish abandoned conduit; firm silt-coated structure is newly authored, not a water plane.",
+        "Both outside neighbors remain unbuilt. Optimist's claimed fatberg shortcut is not an exit or physical opening.",
+        "Cast, bones, kit, coil, coins, pipes and actions are deferred; empty positional reservations only."
+      ]
+    },
+    {
+      "profileId": "gallery-grates-service-run-v1",
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "contentId": "TheGalleryOfGrates",
+      "levelId": "L1",
+      "localFloorId": "floor.grate-gallery-run",
+      "bays": 6,
+      "roof": "horizontal-grates",
+      "normalBeamUndersideM": 2.05,
+      "normalGrateUndersideM": 2.12,
+      "lowEndpointUndersideM": 1.9,
+      "laneWidthM": 1.0,
+      "laneHeightM": 1.9,
+      "doors": [
+        {
+          "id": "catch-return",
+          "axis": "y",
+          "coordinate": -6.0,
+          "outwardSign": -1,
+          "centre": 0.0,
+          "physicalWidthM": 2.4,
+          "springM": 2.05,
+          "riseM": 0.0,
+          "sourceExitId": "TheGalleryOfGrates:exit:2",
+          "target": "TheCatchbasin"
+        },
+        {
+          "id": "street-stair",
+          "axis": "x",
+          "coordinate": 1.4,
+          "outwardSign": 1,
+          "centre": 0.0,
+          "physicalWidthM": 1.6,
+          "springM": 1.95,
+          "riseM": 0.0,
+          "sourceExitId": "TheGalleryOfGrates:exit:1",
+          "target": "TheStreetStair"
+        }
+      ],
+      "standingCentre": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "emptyReservation": {
+        "min": {
+          "x": -1.15,
+          "y": -3.5,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.65,
+          "y": -2.5,
+          "h": 1.4
+        }
+      },
+      "coLocatedEndpoint": {
+        "contentId": "TheAreaGrate",
+        "storyAnchor": {
+          "x": 0.0,
+          "y": 5.4,
+          "h": 0.0
+        },
+        "overheadLandmark": {
+          "x": 0.0,
+          "y": 5.8,
+          "h": 1.94
+        },
+        "travelPortId": null
+      },
+      "continuationBoundary": {
+        "axis": "y",
+        "coordinate": 6.0,
+        "supportBeyond": false,
+        "sourceExitId": null,
+        "typedWalkPortId": null,
+        "closure": "open finite-section boundary, not a vertical gate/end wall or new canonical room"
+      },
+      "notes": [
+        "Gallery walking/low overhead and AreaGrate co-location come from original prose;2.05/1.90m are approved NEW authored measurements.",
+        "No street cast, dog/pram, surface floor, reachable-grip/helper action or upward exit is supplied.",
+        "Wet sheen is original painted material over solid authored floor, not a liquid support or deep flood. Full external StreetStair/Catchbasin geometry remains unbuilt."
+      ]
     }
   ],
-  "pendingL1Choice": {"contentId": "TheGalleryOfGrates", "coLocatedContentId": "TheAreaGrate", "status": "Architect-approved-for-measured-authoring; native profile follows early L2 checkpoint", "proposedNormalBeamUndersideM": 2.05, "proposedLowEndpointGrateUndersideM": 1.9, "proposedGuaranteedLaneHeightM": 1.9, "roof": "repeated-horizontal-grates; no vertical end gate", "lowOverheadGrateIsNotAnExit": true},
+  "pendingL1Choice": {
+    "contentId": "TheGalleryOfGrates",
+    "coLocatedContentId": "TheAreaGrate",
+    "status": "approved and measured in final two-profile packet; early9efdca3 contained only LostConduit",
+    "proposedNormalBeamUndersideM": 2.05,
+    "proposedLowEndpointGrateUndersideM": 1.9,
+    "proposedGuaranteedLaneHeightM": 1.9,
+    "roof": "repeated-horizontal-grates; no vertical end gate",
+    "lowOverheadGrateIsNotAnExit": true
+  },
   "reusePolicy": "Shared exact fixed-size floor/lower-wall/coping components through proper rigid nodes, with separately authored roofs/end apertures. Whole-form interchangeability is not claimed.",
-  "materialsPolicy": "Original editable painterly neutral-ground strokes. No private photos/crops, A3 pixel sampling, ImageGen or worker WIP inputs."
+  "materialsPolicy": "Original editable painterly neutral-ground strokes. No private photos/crops, A3 pixel sampling, ImageGen or worker WIP inputs.",
+  "deliveryStage": "two-profile authoring pilot; early9efdca3 remains a fixed one-profile checkpoint, not prior two-location proof",
+  "earlyCheckpoint": {
+    "sourceCommit": "9efdca30798cd57474a9705cbc5af91451622136",
+    "scope": "Only one measured LostConduit profile; no two-location component-reuse proof at that checkpoint",
+    "geometrySha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946",
+    "retainedNativeInputs": [
+      {
+        "path": "assets/room-archetypes/lost-conduit-service-run-v1/production-mesh.json",
+        "sha256": "c0b11f3a2828b8351b479a18439b20c00b2265920180f42e0cd78b7860ead9c3"
+      },
+      {
+        "path": "assets/room-archetypes/lost-conduit-service-run-v1/production-extra.bin",
+        "sha256": "66640a8d7626403b38231d901fd2266d55cdaff35ece1e39c874337806823a1d"
+      },
+      {
+        "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+        "sha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad"
+      }
+    ]
+  }
 }

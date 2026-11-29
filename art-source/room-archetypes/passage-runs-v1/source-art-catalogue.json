@@ -1012,10 +1012,14 @@
       },
       "proposedMeasurement": {
         "authority": "A5-new-authored-proposal",
-        "status": "requires-special",
-        "archetypeId": null,
-        "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
-        "dimensionsRecoveredFromImage": false
+        "status": "archetype",
+        "archetypeId": "service-run.daylight-grate-gallery",
+        "reason": "Measured finite service-run, shared fixed-size core and profile-specific closure; no outside support or source actions.",
+        "dimensionsRecoveredFromImage": false,
+        "profileRef": {
+          "path": "assets/room-archetypes/gallery-grates-service-run-v1/authoring.json",
+          "sha256": "ae5ff0496451cb90fb462261e1dfd3f6d54fcadc22b567edb806aeac86ab20e7"
+        }
       }
     },
     {
@@ -23074,11 +23078,6 @@
     },
     {
       "code": "FORM_NOT_MEASURED",
-      "contentId": "TheGalleryOfGrates",
-      "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability."
-    },
-    {
-      "code": "FORM_NOT_MEASURED",
       "contentId": "TheGulley",
       "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability."
     },
@@ -23939,7 +23938,7 @@
     "formFamilies": 7,
     "realmProfiles": 9,
     "directAliases": 15,
-    "proposedMeasuredForms": 7,
+    "proposedMeasuredForms": 8,
     "sourceClasses": {
       "place": 187,
       "state-variant": 18,
@@ -23949,14 +23948,14 @@
     },
     "bindingStatuses": {
       "co-located": 15,
-      "requires-special": 162,
-      "archetype": 7,
+      "requires-special": 161,
+      "archetype": 8,
       "protected-native": 3
     }
   },
   "limits": [
     "Classification of 187 illustrated entries is not 187 physical rooms or complete native maps.",
-    "Six empty profiles are measured; L3 authoring arrangement is separate from C6 campaign/native adoption.",
+    "Eight individual empty profiles are measured; two passage profiles share fixed components with incompatible lane heights. Campaign/native and whole-form interchangeability remain unproved.",
     "Seven form families and nine realm profiles are different axes; not a box reskinned nine times.",
     "No items, actors, machinery, gates/effects, image reinterpretation, runtime or renderer changes.",
     "Authoring support/clearance checks are separate from Coder installed public SDK validation."
@@ -24098,12 +24097,13 @@
   },
   "passageRunScope": {
     "activeProfileIds": [
-      "lost-conduit-service-run-v1"
+      "lost-conduit-service-run-v1",
+      "gallery-grates-service-run-v1"
     ],
     "pendingL1": {
       "contentId": "TheGalleryOfGrates",
       "coLocatedContentId": "TheAreaGrate",
-      "status": "Architect-approved-for-measured-authoring; native profile follows early L2 checkpoint",
+      "status": "approved and measured in final two-profile packet; early9efdca3 contained only LostConduit",
       "proposedNormalBeamUndersideM": 2.05,
       "proposedLowEndpointGrateUndersideM": 1.9,
       "proposedGuaranteedLaneHeightM": 1.9,

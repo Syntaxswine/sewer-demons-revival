@@ -1,0 +1,510 @@
+{
+  "profile": "artist-passage-profile-authoring-v1",
+  "measurements": {
+    "profileId": "gallery-grates-service-run-v1",
+    "archetypeId": "service-run.daylight-grate-gallery",
+    "contentId": "TheGalleryOfGrates",
+    "levelId": "L1",
+    "localFloorId": "floor.grate-gallery-run",
+    "bays": 6,
+    "roof": "horizontal-grates",
+    "normalBeamUndersideM": 2.05,
+    "normalGrateUndersideM": 2.12,
+    "lowEndpointUndersideM": 1.9,
+    "laneWidthM": 1.0,
+    "laneHeightM": 1.9,
+    "doors": [
+      {
+        "id": "catch-return",
+        "axis": "y",
+        "coordinate": -6.0,
+        "outwardSign": -1,
+        "centre": 0.0,
+        "physicalWidthM": 2.4,
+        "springM": 2.05,
+        "riseM": 0.0,
+        "sourceExitId": "TheGalleryOfGrates:exit:2",
+        "target": "TheCatchbasin"
+      },
+      {
+        "id": "street-stair",
+        "axis": "x",
+        "coordinate": 1.4,
+        "outwardSign": 1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 1.95,
+        "riseM": 0.0,
+        "sourceExitId": "TheGalleryOfGrates:exit:1",
+        "target": "TheStreetStair"
+      }
+    ],
+    "standingCentre": {
+      "x": 0.0,
+      "y": 0.0,
+      "h": 0.0
+    },
+    "emptyReservation": {
+      "min": {
+        "x": -1.15,
+        "y": -3.5,
+        "h": 0.0
+      },
+      "max": {
+        "x": -0.65,
+        "y": -2.5,
+        "h": 1.4
+      }
+    },
+    "coLocatedEndpoint": {
+      "contentId": "TheAreaGrate",
+      "storyAnchor": {
+        "x": 0.0,
+        "y": 5.4,
+        "h": 0.0
+      },
+      "overheadLandmark": {
+        "x": 0.0,
+        "y": 5.8,
+        "h": 1.94
+      },
+      "travelPortId": null
+    },
+    "continuationBoundary": {
+      "axis": "y",
+      "coordinate": 6.0,
+      "supportBeyond": false,
+      "sourceExitId": null,
+      "typedWalkPortId": null,
+      "closure": "open finite-section boundary, not a vertical gate/end wall or new canonical room"
+    },
+    "notes": [
+      "Gallery walking/low overhead and AreaGrate co-location come from original prose;2.05/1.90m are approved NEW authored measurements.",
+      "No street cast, dog/pram, surface floor, reachable-grip/helper action or upward exit is supplied.",
+      "Wet sheen is original painted material over solid authored floor, not a liquid support or deep flood. Full external StreetStair/Catchbasin geometry remains unbuilt."
+    ]
+  },
+  "queryGeometry": {
+    "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+    "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+  },
+  "archetype": {
+    "archetypeId": "service-run.daylight-grate-gallery",
+    "revision": 1,
+    "levelIds": [
+      "L1"
+    ],
+    "referenceContentIds": [
+      "TheGalleryOfGrates"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+      "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.catch-return",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": -6.0,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 1.9,
+        "supportId": "support.floor.0",
+        "approachAnchorId": "approach.catch-return"
+      },
+      {
+        "portId": "port.street-stair",
+        "kind": "walk",
+        "position": {
+          "x": 1.4,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 1,
+          "y": 0
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 1.9,
+        "supportId": "support.floor.middle-pair",
+        "approachAnchorId": "approach.street-stair"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor.middle-pair"
+      },
+      {
+        "anchorId": "standing.centre",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor.middle-pair"
+      },
+      {
+        "anchorId": "approach.catch-return",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": -5.45,
+          "h": 0.0
+        },
+        "supportId": "support.floor.0"
+      },
+      {
+        "anchorId": "approach.street-stair",
+        "role": "standing",
+        "position": {
+          "x": 0.85,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor.middle-pair"
+      },
+      {
+        "anchorId": "item-reserved.source-contents",
+        "role": "item-reserved",
+        "position": {
+          "x": -0.9,
+          "y": -3.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor.1"
+      },
+      {
+        "anchorId": "story.area-grate",
+        "role": "story",
+        "position": {
+          "x": 0.0,
+          "y": 5.4,
+          "h": 0.0
+        },
+        "supportId": "support.floor.5"
+      },
+      {
+        "anchorId": "landmark.overhead-grate",
+        "role": "landmark",
+        "position": {
+          "x": 0.0,
+          "y": 5.8,
+          "h": 1.94
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "landmark.unbuilt-continuation",
+        "role": "landmark",
+        "position": {
+          "x": 0.0,
+          "y": 6.0,
+          "h": 0.0
+        },
+        "supportId": null
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "empty.source-contents",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": -1.15,
+            "y": -3.5,
+            "h": 0.0
+          },
+          "max": {
+            "x": -0.65,
+            "y": -2.5,
+            "h": 1.4
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "New native authored measurements, not recovered image scale or provider/campaign permission.",
+      "Finite floor and own-side collars only; no support in unbuilt neighbors or liquid paint.",
+      "Shared fixed-size construction differs from whole-form interchangeability; roof/end closures and source bindings remain profile-specific.",
+      "No items, actors, machines, actual shortcut, loot/rest/corruption/story action or special-body capability is implemented.",
+      "Query geometry hash and complete visual closure are separate identities. Assembly/native floor mappings remain null."
+    ]
+  },
+  "originalSelectedArt": {
+    "contentId": "TheGalleryOfGrates",
+    "levelId": "L1",
+    "passageIds": [
+      "TheGalleryOfGrates"
+    ],
+    "physicalLocationId": "TheGalleryOfGrates",
+    "disposition": {
+      "kind": "room",
+      "physicalLocationId": "TheGalleryOfGrates",
+      "reason": "Long gallery under roof grates; AreaGrate is its low endpoint scene, not a separate room. No invented vertical end gate."
+    },
+    "version": 2,
+    "image": {
+      "path": "assets/illustrations/rooms/L1/TheGalleryOfGrates-v2.png",
+      "sha256": "bb59d9ad243385f7fa1e9d3dc448976dd45abefee5fdd89a783379df5d3d7f39"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L1/TheGalleryOfGrates/v2.record.json",
+      "sha256": "3c858c67baa13fc27b52266dd9ee5340651c7d6feca2369595a27e591f252146"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer1-storm-drains.twee",
+      "span": {
+        "startLine": 772,
+        "endLine": 811
+      },
+      "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
+      "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
+      "passageSha256": "876607448c911081d0cd7b6e5754b4a658fb587c61d75d0495424ecbcda7f1be",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheGalleryOfGrates.twee"
+    }
+  },
+  "localFloorId": "floor.grate-gallery-run",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "physicalApertures": [
+    {
+      "portId": "port.catch-return",
+      "physicalWidthM": 2.4,
+      "physicalSpringM": 2.05,
+      "physicalCrownM": 2.05,
+      "matingPlane": {
+        "x": 0.0,
+        "y": -6.0,
+        "h": 0.0
+      },
+      "inwardSetbackM": 0.55,
+      "ownedCollar": "Last1.2m of the named finite floor bay, inside the shell, not an exterior apron",
+      "allowedMateLane": {
+        "widthM": 1.0,
+        "heightM": 1.9
+      },
+      "outsideSupportSupplied": false
+    },
+    {
+      "portId": "port.street-stair",
+      "physicalWidthM": 1.6,
+      "physicalSpringM": 1.95,
+      "physicalCrownM": 1.95,
+      "matingPlane": {
+        "x": 1.4,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "inwardSetbackM": 0.55,
+      "ownedCollar": "Last1.2m of the named finite floor bay, inside the shell, not an exterior apron",
+      "allowedMateLane": {
+        "widthM": 1.0,
+        "heightM": 1.9
+      },
+      "outsideSupportSupplied": false
+    }
+  ],
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheGalleryOfGrates:exit:0",
+        "passageId": "TheGalleryOfGrates",
+        "targetPassageId": "TheAreaGrate",
+        "expression": null,
+        "fromContentId": "TheGalleryOfGrates",
+        "toContentId": "TheAreaGrate",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Toward a low pavement-grate, and a voice\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer1-storm-drains.twee",
+          "line": 808
+        }
+      },
+      "portId": null,
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheGalleryOfGrates:exit:1",
+        "passageId": "TheGalleryOfGrates",
+        "targetPassageId": "TheStreetStair",
+        "expression": null,
+        "fromContentId": "TheGalleryOfGrates",
+        "toContentId": "TheStreetStair",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Toward a stair, going up to a hatch\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer1-storm-drains.twee",
+          "line": 809
+        }
+      },
+      "portId": "port.street-stair",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheGalleryOfGrates:exit:2",
+        "passageId": "TheGalleryOfGrates",
+        "targetPassageId": "TheCatchbasin",
+        "expression": null,
+        "fromContentId": "TheGalleryOfGrates",
+        "toContentId": "TheCatchbasin",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the catch-basin\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer1-storm-drains.twee",
+          "line": 810
+        }
+      },
+      "portId": "port.catch-return",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "limits": [
+    "New native authored measurements, not recovered image scale or provider/campaign permission.",
+    "Finite floor and own-side collars only; no support in unbuilt neighbors or liquid paint.",
+    "Shared fixed-size construction differs from whole-form interchangeability; roof/end closures and source bindings remain profile-specific.",
+    "No items, actors, machines, actual shortcut, loot/rest/corruption/story action or special-body capability is implemented.",
+    "Query geometry hash and complete visual closure are separate identities. Assembly/native floor mappings remain null."
+  ],
+  "protectedEndpoint": {
+    "source": {
+      "contentId": "TheAreaGrate",
+      "levelId": "L1",
+      "passageIds": [
+        "TheAreaGrate"
+      ],
+      "physicalLocationId": "TheGalleryOfGrates",
+      "disposition": {
+        "kind": "co-located-grate-vignette",
+        "physicalLocationId": "TheGalleryOfGrates",
+        "reason": "The gallery's end where the roof lowers to reachable pavement iron; distinct source scene within that gallery, not another chamber."
+      },
+      "version": 1,
+      "image": {
+        "path": "assets/illustrations/rooms/L1/TheAreaGrate-v1.png",
+        "sha256": "1ba9faf86afa95563afde4598fd4fa9748a2a30cab222896902942f2e1b3edbd"
+      },
+      "record": {
+        "path": "art-source/room-illustrations/L1/TheAreaGrate/v1.record.json",
+        "sha256": "6cf31066f36ed04d740be01467d049d8b77dc5814c6901c72a4e8156d02be5c6"
+      },
+      "source": {
+        "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+        "path": "src/layer1-storm-drains.twee",
+        "span": {
+          "startLine": 292,
+          "endLine": 324
+        },
+        "fileSha256": "e7cf56615a5a70aa400f563413529d5dc547c14325cc3613a9c79bbbc5dac7ec",
+        "gitBlob": "355cde084e182266cb6e53293e09a2527f4e9131",
+        "passageSha256": "d3fe244e34bbd453a9ee6bb941077e5cc24348bb609a2d3a965b892ddc0a345b",
+        "snapshotPath": "art-source/room-illustrations/source-passages/L1-TheAreaGrate.twee"
+      }
+    },
+    "native": {
+      "contentId": "TheAreaGrate",
+      "storyAnchor": {
+        "x": 0.0,
+        "y": 5.4,
+        "h": 0.0
+      },
+      "overheadLandmark": {
+        "x": 0.0,
+        "y": 5.8,
+        "h": 1.94
+      },
+      "travelPortId": null
+    },
+    "continuation": {
+      "axis": "y",
+      "coordinate": 6.0,
+      "supportBeyond": false,
+      "sourceExitId": null,
+      "typedWalkPortId": null,
+      "closure": "open finite-section boundary, not a vertical gate/end wall or new canonical room"
+    },
+    "originalExits": [
+      {
+        "exitId": "TheAreaGrate:exit:0",
+        "passageId": "TheAreaGrate",
+        "targetPassageId": "EndingHelper",
+        "expression": null,
+        "fromContentId": "TheAreaGrate",
+        "toContentId": null,
+        "kind": "physical",
+        "classification": "story-system",
+        "conditions": [],
+        "actionLabel": "\"Reach up. Take the helping hand.\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer1-storm-drains.twee",
+          "line": 319
+        }
+      },
+      {
+        "exitId": "TheAreaGrate:exit:1",
+        "passageId": "TheAreaGrate",
+        "targetPassageId": "TheGalleryOfGrates",
+        "expression": null,
+        "fromContentId": "TheAreaGrate",
+        "toContentId": "TheGalleryOfGrates",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Don't. Get back from the grate, into the dark.\"",
+        "precedingActionEffects": [
+          "4"
+        ],
+        "source": {
+          "path": "src/layer1-storm-drains.twee",
+          "line": 322
+        }
+      }
+    ],
+    "sourceEffectsImplemented": false,
+    "reachOrUpwardTravelProved": false
+  }
+}

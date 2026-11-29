@@ -67,7 +67,9 @@
         80,
         84
       ],
-      "method": "Dense retained barrel/arch source, production retained3/4 intervals; flat fixed-size core unchanged. Dimensions/silhouette kept, no quota subdivisions.",
+      "method": "Dense retained barrel/arch source:84->24 retained3/4 intervals.",
+      "dimensionsAndSilhouetteRetained": true,
+      "noQuotaSubdivisions": true,
       "localPortRoutes": [
         {
           "portId": "port.rat-return",
@@ -106,6 +108,106 @@
       "supports": 3,
       "blockers": 140,
       "sourceElements": 143
+    },
+    {
+      "profileId": "gallery-grates-service-run-v1",
+      "source": {
+        "triangles": 22016,
+        "meshes": 128,
+        "bounds": {
+          "min": {
+            "x": -1.4,
+            "y": -6.0,
+            "h": -0.15
+          },
+          "max": {
+            "x": 1.4,
+            "y": 6.0,
+            "h": 2.2
+          }
+        }
+      },
+      "production": {
+        "triangles": 6656,
+        "meshes": 128,
+        "bounds": {
+          "min": {
+            "x": -1.4,
+            "y": -6.0,
+            "h": -0.15
+          },
+          "max": {
+            "x": 1.4,
+            "y": 6.0,
+            "h": 2.2
+          }
+        }
+      },
+      "productionFraction": 0.3023255813953488,
+      "retentionSourceIndices": [
+        0,
+        4,
+        8,
+        12,
+        16
+      ],
+      "method": "Real rounded structural grate-bar corners:16->4 retained samples per quarter. Flat core and beams unchanged.",
+      "dimensionsAndSilhouetteRetained": true,
+      "noQuotaSubdivisions": true,
+      "localPortRoutes": [
+        {
+          "portId": "port.catch-return",
+          "fromAnchor": [
+            0.0,
+            -5.45,
+            0.0
+          ],
+          "toCentre": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bothDirections": true,
+          "laneWidthM": 1.0,
+          "laneHeightM": 1.9
+        },
+        {
+          "portId": "port.street-stair",
+          "fromAnchor": [
+            0.85,
+            0.0,
+            0.0
+          ],
+          "toCentre": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bothDirections": true,
+          "laneWidthM": 1.0,
+          "laneHeightM": 1.9
+        },
+        {
+          "storyAnchorId": "story.area-grate",
+          "fromAnchor": [
+            0.0,
+            5.4,
+            0.0
+          ],
+          "toCentre": [
+            0.0,
+            0.0,
+            0.0
+          ],
+          "bothDirections": true,
+          "laneWidthM": 1.0,
+          "laneHeightM": 1.9
+        }
+      ],
+      "properWholeProfileTransforms": 4,
+      "supports": 5,
+      "blockers": 122,
+      "sourceElements": 128
     }
   ],
   "negativeCases": [
@@ -115,6 +217,26 @@
     },
     {
       "case": "lost-conduit-service-run-v1:missing-neighbor-floor",
+      "result": "refused"
+    },
+    {
+      "case": "low-Gallery-refuses2.4m-envelope",
+      "result": "refused"
+    },
+    {
+      "case": "overhead-grate-blocks-upward-body",
+      "result": "refused"
+    },
+    {
+      "case": "unbuilt-Gallery-continuation",
+      "result": "refused"
+    },
+    {
+      "case": "gallery-grates-service-run-v1:declared-height-blocker",
+      "result": "refused"
+    },
+    {
+      "case": "gallery-grates-service-run-v1:missing-neighbor-floor",
       "result": "refused"
     },
     {
@@ -128,8 +250,61 @@
     {
       "case": "real-catalogue-content-change",
       "result": "refused"
+    },
+    {
+      "case": "different-lane-heights-do-not-mate",
+      "result": "refused"
     }
   ],
+  "componentReuse": {
+    "fixedSizeModuleTypes": 3,
+    "verifiedAccessorSignatures": 12,
+    "sharedBufferBytes": 2736,
+    "sharedBufferSha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad",
+    "profiles": [
+      {
+        "profileId": "lost-conduit-service-run-v1",
+        "moduleInstances": {
+          "run.floor-strip": 3,
+          "run.wall-lower": 6,
+          "run.wall-coping": 6
+        }
+      },
+      {
+        "profileId": "gallery-grates-service-run-v1",
+        "moduleInstances": {
+          "run.floor-strip": 6,
+          "run.wall-lower": 10,
+          "run.wall-coping": 10
+        }
+      }
+    ],
+    "totalRigidCoreInstances": 41,
+    "sharedCoreStoredTriangles": 36,
+    "expandedCoreTriangles": 492,
+    "rawGeometryBytesWithoutSharing": 37392,
+    "scope": "Actual shared primitive bytes/POSITION/NORMAL/UV/indices; figures exclude scene/JSON/texture overhead and expanded editable sources. No performance claim.",
+    "wholeFormReuseProved": false
+  },
+  "earlyCheckpointComparison": {
+    "sourceCommit": "9efdca30798cd57474a9705cbc5af91451622136",
+    "scope": "Only one measured LostConduit profile; no two-location component-reuse proof at that checkpoint",
+    "geometrySha256": "ea8bbbf44473ed5f4296ca3071818bd908db6057eef18b72745b57cb729f7946",
+    "retainedNativeInputs": [
+      {
+        "path": "assets/room-archetypes/lost-conduit-service-run-v1/production-mesh.json",
+        "sha256": "c0b11f3a2828b8351b479a18439b20c00b2265920180f42e0cd78b7860ead9c3"
+      },
+      {
+        "path": "assets/room-archetypes/lost-conduit-service-run-v1/production-extra.bin",
+        "sha256": "66640a8d7626403b38231d901fd2266d55cdaff35ece1e39c874337806823a1d"
+      },
+      {
+        "path": "assets/room-archetypes/passage-run-kit-v1/production.bin",
+        "sha256": "8c0c688d4a0cd87f5789f65ef6cb54caebc9e87ca3990f133851891fae4cbcad"
+      }
+    ]
+  },
   "sourceCatalogueLfCrlfEquivalent": true,
   "wholeFormReuseProved": false,
   "nativeProviderProved": false,
