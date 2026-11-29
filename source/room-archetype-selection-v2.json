@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "profile": "reviewed-room-archetype-input-v1",
+  "artistCommit": "37355eef23f5632222614d8e7a703e3419e93e69",
+  "artistTree": "0954f4e2de0e9d050e9bcf83073fbef51b94a3f5",
+  "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
+  "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+  "previousSelection": {
+    "path": "source/room-archetype-selection.json",
+    "sha256": "548e8c7a5064cdaf232b611ace53c760a8e84da7d7ffa82ca7f009120e924461"
+  },
+  "design": {
+    "path": "assets/room-archetypes/catalogue-v2.json",
+    "sha256": "9dae750922a277e82533e05bc2abcdb97321d968c1380375b3e341e9f3763dd9"
+  },
+  "sourceArtLedger": {
+    "path": "art-source/room-archetypes/service-cells-v1/source-art-catalogue.json",
+    "sha256": "951e58f72de682657d342c1d7746975be3b648a378b230ac7a62c0d7718b7342"
+  },
+  "counts": {
+    "canonicalEntries": 187,
+    "passageDispositions": 245,
+    "realmProfiles": 9,
+    "formFamilies": 7,
+    "directAliases": 15,
+    "protectedRelations": 42,
+    "measuredForms": 3,
+    "newServiceProfiles": 2
+  },
+  "archetypes": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheLimeVault"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+        "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+        "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/authoring-check.json",
+        "sha256": "77bda7e06348db71675e4b0cce16298deada895ed431a2c6ddde6e69acccd68c"
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheGaugeHouse"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/geometry.json",
+        "sha256": "b9feeb941d2998067bc86c7378d2a90d309873620f64528109c64faa86a4c955"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/visual-manifest.json",
+        "sha256": "1ab795318dbf0b1c761d5a15aa4b29d96d7a2e7bde04a787d1b63e12e60a5d81"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/gauge-house-service-cell-v1/authoring-check.json",
+        "sha256": "71eb1563c73ba476a51f6af2442906d9b7a977a926139242084ae950af6dd2c2"
+      }
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "revision": 1,
+      "referenceContentIds": [
+        "TheSumpVault"
+      ],
+      "queryGeometry": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/geometry.json",
+        "sha256": "ec81b4e76cc8e4f727694397b1d67b3777cfe13531bf2f3d04cbd6992dbd2327"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/visual-manifest.json",
+        "sha256": "afc55acb7d2b4659e1dc924fcf014117c7cf2ed98d3d6f5f3c78cac964e81d63"
+      },
+      "authoringCheck": {
+        "path": "assets/room-archetypes/sump-vault-service-cell-v1/authoring-check.json",
+        "sha256": "e620ec9d357062be2695838129e1a67c2d21daacf1236f6d027aed1e6ade1d84"
+      }
+    }
+  ],
+  "sharedConstruction": {
+    "moduleTypes": 7,
+    "primitiveRanges": 32,
+    "geometryBuffer": {
+      "path": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+      "sha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d"
+    },
+    "reuseEvidence": {
+      "path": "assets/room-archetypes/service-cell-modules-v1/reuse.json",
+      "sha256": "5ce52bd7abcba072ed7741031788ff69df36150ff69bb732b655427a8543dcd6"
+    },
+    "authoringCheck": {
+      "path": "assets/room-archetypes/service-cell-modules-v1/authoring-check.json",
+      "sha256": "2ec6c4f7122e453ad16ce476f32e5d6560ed6a8168d3a91e8a4108b6ec60c4de"
+    },
+    "publicSchemaCheck": {
+      "path": "assets/room-archetypes/service-cell-modules-v1/c6-schema-check.json",
+      "sha256": "e905672ccc3a0ea834762ba8f4d204ad583add4b3e26347ec80200720a672a74"
+    }
+  },
+  "acceptance": "Measured service-cell authoring input with genuine shared construction; the prior first-shell C6 adoption remains a separate fixed task.",
+  "guarantees": {
+    "sharedConstructionProved": true,
+    "nativeProviderProved": false,
+    "authoredGameplayProved": false,
+    "connectedCampaignProved": false
+  },
+  "limits": [
+    "Query sidecar identity and complete reachable visual resources are separate.",
+    "Shared modules do not make GaugeHouse and SumpVault the same complete room or create a cross-level story route.",
+    "Hatch traversal, outside approaches and flooded support remain explicitly unbuilt; original source exits/gates/effects are retained.",
+    "Authoring dimensions and simplification ratios do not establish phone performance.",
+    "The original v1 selection remains unchanged for the frozen first-shell adoption."
+  ]
+}
