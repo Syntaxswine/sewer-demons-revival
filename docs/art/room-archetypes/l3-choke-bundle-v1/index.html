@@ -1,0 +1,137 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>L3 / protected bundle feasibility proposal</title><style>
+*{box-sizing:border-box}body{margin:0;background:#eee9dc;color:#293a35;font:17px/1.6 Georgia,serif}main{max-width:1460px;margin:auto;padding:30px 24px}h1{font-size:38px;line-height:1.2}h2{font-size:27px}a{color:#355f66}img{display:block;width:100%;height:auto}.status{padding:7px 12px;background:#f2e1bd;border:1px solid #a0804d;font:15px system-ui,sans-serif;display:inline-block}nav{display:flex;gap:22px;flex-wrap:wrap}figure{margin:26px 0;background:white;padding:12px;border:1px solid #c6bca7}figcaption{font:15px/1.5 system-ui,sans-serif;margin-top:10px}.cards{display:grid;grid-template-columns:1fr 1fr;gap:25px}article{background:#f7f1e5;border:1px solid #c6bca7;padding:20px}pre{white-space:pre-wrap;overflow-wrap:anywhere;font:14px/1.5 monospace}table{border-collapse:collapse;width:100%;font:14px/1.5 system-ui,sans-serif}th,td{vertical-align:top;text-align:left;padding:9px;border-bottom:1px solid #c6bca7;overflow-wrap:anywhere}summary{cursor:pointer;font-weight:bold}.table{overflow:auto}details{margin-top:20px}@media(max-width:820px){.cards{display:block}article{margin-bottom:22px}}@media print{body{background:white}main{padding:0}nav{display:none}article,figure{break-inside:avoid}.cards{display:block}a{color:inherit}}
+</style><main><span class="status">FEASIBILITY PROPOSAL / NO NEW PRODUCTION ROOMS</span><h1>A low choke, two side approaches and a drain where the water stops</h1><p>Four source views remain distinct. The measured LimeVault stays byte-identical; surrounding dimensions, pads and junction placement are proposals for the next contract. Source conditions and effects are preserved without being executed.</p><nav><a href="#plan">Assembly proposal</a><a href="#routes">All15 incident exits</a><a href="#references">Four source pictures</a><a href="README.md">Human handoff</a></nav>
+<figure id="plan"><a href="assembly-plan.png"><img src="assembly-plan.png" alt="Explicit proposed native-metre bundle with measured LimeVault, low choke, side-room reservation and return-side overflow junction"></a><figcaption><a href="assembly-plan.svg">Editable vector plan</a>. Green is unchanged measured local Lime support; all surrounding regions/pads are unbuilt targets. The separate overflow turn is a new interpretation. No floor spans the stagnant water or terminal face.</figcaption></figure>
+<p><a href="../../../../assets/room-archetypes/proposals/l3-choke-bundle-v1.json">Machine-readable source/placement/route handoff</a> · <a href="../../../../art-source/room-archetypes/l3-choke-bundle-v1/design.json">Editable proposal measurements</a> · <a href="../../../../art-source/room-archetypes/l3-choke-bundle-v1/frozen-inputs.json">Frozen accepted input hashes</a></p><p>The same low choke carries both the cleared and forced source alternatives. The latter retains head/filth12 corruption. Clearing vents dead air and raises water in the source; it does not supply a standing body route here. Counterweight machinery, loot, rest and source actions remain deferred.</p>
+<section id="routes"><h2>All incident source exits, preserved exactly</h2><p>Ten exits originate in the four primary views; five arrive from existing outside views, including both Crawl passage states. Every physical binding remains unbound. A diagram association is not a story trigger, supported crossing or evaluated gate.</p><div class="table"><table><tr><th>Exit ID</th><th>Source → target</th><th>Conditions</th><th>Preceding action effects</th><th>Proposal association</th></tr><tr><td>TheGreatSink:exit:0</td><td>TheGreatSink → TheChokedArch</td><td>unconditional</td><td>none on exit</td><td>hub.great-sink</td></tr><tr><td>TheCorkscrew:exit:1</td><td>TheCorkscrew → TheChokedArch</td><td>unconditional</td><td>none on exit</td><td>choke.low-squeeze</td></tr><tr><td>TheChokedArch:exit:0</td><td>TheChokedArch → TheCorkscrew</td><td>$archCleared</td><td>none on exit</td><td>choke.low-squeeze ; choke.air-water-state</td></tr><tr><td>TheChokedArch:exit:1</td><td>TheChokedArch → TheCounterweight</td><td>not ($archCleared)</td><td>none on exit</td><td>hub.counterweight ; counterweight.return</td></tr><tr><td>TheChokedArch:exit:2</td><td>TheChokedArch → TheCorkscrew</td><td>not ($archCleared)</td><td>&quot;head&quot; &quot;filth&quot; 12</td><td>choke.low-squeeze ; choke.air-water-state</td></tr><tr><td>TheChokedArch:exit:3</td><td>TheChokedArch → TheLimeVault</td><td>unconditional</td><td>none on exit</td><td>hub.lime-return ; accepted-lime.port.return</td></tr><tr><td>TheChokedArch:exit:4</td><td>TheChokedArch → TheGreatSink</td><td>unconditional</td><td>none on exit</td><td>hub.great-sink</td></tr><tr><td>TheCounterweight:exit:0</td><td>TheCounterweight → TheChokedArch</td><td>unconditional</td><td>none on exit</td><td>counterweight.return ; hub.counterweight</td></tr><tr><td>TheDeadLetterDrain:exit:0</td><td>TheDeadLetterDrain → TheCisternOverflow</td><td>unconditional</td><td>none on exit</td><td>drain.cistern-turn</td></tr><tr><td>TheDeadLetterDrain:exit:1</td><td>TheDeadLetterDrain → TheLimeVault</td><td>unconditional</td><td>none on exit</td><td>drain.lime-far ; accepted-lime.port.far</td></tr><tr><td>TheLimeVault:exit:0</td><td>TheLimeVault → TheDeadLetterDrain</td><td>unconditional</td><td>none on exit</td><td>accepted-lime.port.far ; drain.lime-far</td></tr><tr><td>TheLimeVault:exit:1</td><td>TheLimeVault → TheChokedArch</td><td>unconditional</td><td>none on exit</td><td>accepted-lime.port.return ; hub.lime-return</td></tr><tr><td>TheCrawl:exit:0</td><td>TheCrawl → TheDeadLetterDrain</td><td>$crawlCleared</td><td>none on exit</td><td>unplaced inbound</td></tr><tr><td>TheCrawlCleared:exit:0</td><td>TheCrawl → TheDeadLetterDrain</td><td>unconditional</td><td>none on exit</td><td>unplaced inbound</td></tr><tr><td>TheCisternOverflow:exit:1</td><td>TheCisternOverflow → TheDeadLetterDrain</td><td>unconditional</td><td>none on exit</td><td>drain.cistern-turn</td></tr></table></div></section><section id="references"><h2>Original selected pictures and full source</h2><p>Exact camera positions, incidental props and dimensions in the pictures are not measurement authority. No original image or prompt changes in this proposal.</p><div class="cards"><article id="TheChokedArch"><h2>TheChokedArch</h2><p>L3 · source illustration v1 · A3 ready for user feedback; native proposal pending Architect review.</p><a href="../../../../assets/illustrations/rooms/L3/TheChokedArch-v1.png"><img loading="lazy" src="../../../../assets/illustrations/rooms/L3/TheChokedArch-v1.png" alt="Unchanged selected TheChokedArch illustration"></a><p>The way up runs under a great arch that has half come down — a fall of ancient brick choking the passage to a low squeeze, and worse, a pocket of something heavy and invisible has settled into the low place the way cold settles into a cellar. Your lamp gutters and shrinks as you near it. The air there is dead; one breath of it at the bottom of the squeeze and your head goes light and the dark crowds in at the edges of your sight.</p><p><a href="../../../../art-source/room-illustrations/L3/TheChokedArch/v1.record.json">Exact original image/request/QA record</a> · <a href="../../../../art-source/room-illustrations/source-passages/L3-TheChokedArch.twee">Exact full original passage snapshot</a></p><details><summary>Full preserved source, including state/action code</summary><pre>:: TheChokedArch [upper]
+The way up runs under a great arch that has half come down — a fall of ancient
+brick choking the passage to a low squeeze, and worse, a pocket of something heavy
+and invisible has settled into the low place the way cold settles into a cellar.
+Your lamp gutters and shrinks as you near it. The air there is dead; one breath of
+it at the bottom of the squeeze and your head goes light and the dark crowds in at
+the edges of your sight.
+
+&lt;&lt;if $archCleared&gt;&gt;
+But the choke is breathing now — you worked the old counterweight upstream, and
+the sluice it governs has lifted the standing level just enough to flush the dead
+air out of the low place and float you over the worst of the fall. The squeeze is
+passable, and almost clean.
+
+&lt;&lt;link &quot;Through, and up the corkscrew stair&quot;&gt;&gt;&lt;&lt;goto &quot;TheCorkscrew&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+There&#x27;s a counterweight-house off to the side — the old mechanism that once
+governed the sluices through here. Work it right and you might vent the choke and
+raise the water to carry you over. Or you can simply go down into the dead air and
+force the squeeze, and breathe what&#x27;s pooled there, and pay for it.
+
+&lt;&lt;link &quot;To the counterweight-house, to work the old mechanism&quot;&gt;&gt;&lt;&lt;goto &quot;TheCounterweight&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;set _tlbl to &quot;Force the squeeze through the dead air (&quot; + setup.tollTag(&quot;head&quot;, &quot;filth&quot;, 12) + &quot;)&quot;&gt;&gt;&lt;&lt;link _tlbl&gt;&gt;
+  &lt;&lt;corrupt &quot;head&quot; &quot;filth&quot; 12&gt;&gt;
+  &lt;&lt;goto &quot;TheCorkscrew&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;link &quot;A dry vault, off the side&quot;&gt;&gt;&lt;&lt;goto &quot;TheLimeVault&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back to the great sink&quot;&gt;&gt;&lt;&lt;goto &quot;TheGreatSink&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- CACHES / PUZZLE ---------- */
+
+</pre></details></article><article id="TheCounterweight"><h2>TheCounterweight</h2><p>L3 · source illustration v1 · A3 ready for user feedback; native proposal pending Architect review.</p><a href="../../../../assets/illustrations/rooms/L3/TheCounterweight-v1.png"><img loading="lazy" src="../../../../assets/illustrations/rooms/L3/TheCounterweight-v1.png" alt="Unchanged selected TheCounterweight illustration"></a><p>The counterweight-house is a tall slot of a room full of seized iron: a great stone block hung on a chain gone to orange lace, ringed by a sequence of pawls and ratchets and a sluice-gate cranked shut a century ago and never opened since. Nothing here wants to move.</p><p>Up close the iron is more wreck than machine — the chain has wept itself into a single rusted column, the ratchet-teeth furred orange, the whole works fused by a hundred years of nobody. But the logic of it is still legible, if you read the wear: drop the pawls in order, let the block fall by stages, and the gate it governs will lift and let the standing water through. Some engineer&#x27;s hand cut the sequence into the frame in a tidy stencilled script, sure once that whoever came after would want the drains to keep working.</p><p>You are, you suppose, whoever came after. The silence in the slot is the particular silence of a thing that has waited a long time to be of use again, and is in no hurry, because it has already outlasted everyone who knew its name.</p><p><a href="../../../../art-source/room-illustrations/L3/TheCounterweight/v1.record.json">Exact original image/request/QA record</a> · <a href="../../../../art-source/room-illustrations/source-passages/L3-TheCounterweight.twee">Exact full original passage snapshot</a></p><details><summary>Full preserved source, including state/action code</summary><pre>:: TheCounterweight [upper]
+The counterweight-house is a tall slot of a room full of seized iron: a great
+stone block hung on a chain gone to orange lace, ringed by a sequence of pawls and
+ratchets and a sluice-gate cranked shut a century ago and never opened since.
+Nothing here wants to move.
+
+Up close the iron is more wreck than machine — the chain has wept itself into a
+single rusted column, the ratchet-teeth furred orange, the whole works fused by a
+hundred years of nobody. But the logic of it is still legible, if you read the
+wear: drop the pawls in order, let the block fall by stages, and the gate it
+governs will lift and let the standing water through. Some engineer&#x27;s hand cut the
+sequence into the frame in a tidy stencilled script, sure once that whoever came
+after would want the drains to keep working.
+
+You are, you suppose, whoever came after. The silence in the slot is the particular
+silence of a thing that has waited a long time to be of use again, and is in no
+hurry, because it has already outlasted everyone who knew its name.
+
+&lt;&lt;if $archCleared&gt;&gt;
+The block hangs slack at the bottom of its travel, its work done. Downstream you
+can still hear the choke breathing where you set it free.
+&lt;&lt;else&gt;&gt;
+&lt;&lt;linkreplace &quot;Throw the pawls in order; let the counterweight fall&quot;&gt;&gt;
+&lt;&lt;set $archCleared to true&gt;&gt;&lt;&lt;set _f to random(2, 4)&gt;&gt;&lt;&lt;set _got to setup.gainCoins(_f)&gt;&gt;
+The block goes down in three slow shrieking stages, and on the third the old
+sluice lifts with a groan you feel in your teeth, and far off under the arch the
+dead air sighs out and the water comes up to take its place. The silt-pan under
+the mechanism gives up &lt;&lt;if _got gt 0&gt;&gt;&lt;&lt;= _got&gt;&gt; green coins as it tips, the toll of whoever last
+stood here. You take them. Down here, coin spends.&lt;&lt;else&gt;&gt;a scatter of green coins as it tips, the toll of whoever last
+stood here — but they curdle to rubbish in your grip, worthless to a hand as cursed as yours.&lt;&lt;/if&gt;&gt;
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Back to the choked arch&quot;&gt;&gt;&lt;&lt;goto &quot;TheChokedArch&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre></details></article><article id="TheLimeVault"><h2>TheLimeVault</h2><p>L3 · source illustration v1 · A3 ready for user feedback; native proposal pending Architect review.</p><a href="../../../../assets/illustrations/rooms/L3/TheLimeVault-v1.png"><img loading="lazy" src="../../../../assets/illustrations/rooms/L3/TheLimeVault-v1.png" alt="Unchanged selected TheLimeVault illustration"></a><p>Off the side of the choke there is a dry room, and dry is a miracle down here. It was a lime-store once — the old works kept quicklime to sweeten the worst of the flow — and a drift of the white powder still lines the floor and the long shelves, caustic and bitter and, crucially, *hateful to rot*. Nothing wet grows here. Nothing soft lives here. The air bites your throat and your eyes water, and it is the cleanest air you have breathed since the sack came down.</p><p>Deeper in, the shelves go back further than the doorway promised, ranked with burst sacks and the chalk-pale outlines where bags long crumbled left their shadow on the stone. Here and there in the white drift are the clean small bones of things that crawled in to die and were kept instead of taken — a rat curled tidy as a fossil, a bird gone to lace — held perfect by the same hatred of rot that makes the room safe. The lime does not save them. It only refuses to let them rot, which down here you are coming to understand is a different and lonelier thing.</p><p>You sit with your back to a shelf of bagged lime that has set hard as stone, and the dust stings the cuts on your hands honestly, like the world used to, and the shaking goes out of you by degrees. For a little while, in the one room down here the rot can&#x27;t enter, you are nobody&#x27;s and nothing&#x27;s.</p><p><a href="../../../../art-source/room-illustrations/L3/TheLimeVault/v1.record.json">Exact original image/request/QA record</a> · <a href="../../../../art-source/room-illustrations/source-passages/L3-TheLimeVault.twee">Exact full original passage snapshot</a></p><details><summary>Full preserved source, including state/action code</summary><pre>:: TheLimeVault [upper]
+Off the side of the choke there is a dry room, and dry is a miracle down here. It
+was a lime-store once — the old works kept quicklime to sweeten the worst of the
+flow — and a drift of the white powder still lines the floor and the long shelves,
+caustic and bitter and, crucially, *hateful to rot*. Nothing wet grows here.
+Nothing soft lives here. The air bites your throat and your eyes water, and it is
+the cleanest air you have breathed since the sack came down.
+
+Deeper in, the shelves go back further than the doorway promised, ranked with
+burst sacks and the chalk-pale outlines where bags long crumbled left their shadow
+on the stone. Here and there in the white drift are the clean small bones of things
+that crawled in to die and were kept instead of taken — a rat curled tidy as a
+fossil, a bird gone to lace — held perfect by the same hatred of rot that makes the
+room safe. The lime does not save them. It only refuses to let them rot, which down
+here you are coming to understand is a different and lonelier thing.
+
+You sit with your back to a shelf of bagged lime that has set hard as stone, and
+the dust stings the cuts on your hands honestly, like the world used to, and the
+shaking goes out of you by degrees. For a little while, in the one room down here
+the rot can&#x27;t enter, you are nobody&#x27;s and nothing&#x27;s.
+&lt;&lt;if $hp lt $maxhp&gt;&gt;&lt;&lt;run setup.passTime(setup.REST_TIME)&gt;&gt;&lt;&lt;/if&gt;&gt;&lt;&lt;set $hp to $maxhp&gt;&gt;
+
+&lt;&lt;link &quot;A silted dead-end drain, beyond the far door&quot;&gt;&gt;&lt;&lt;goto &quot;TheDeadLetterDrain&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back to the choked arch&quot;&gt;&gt;&lt;&lt;goto &quot;TheChokedArch&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- SNARES (bad ends) ---------- */
+
+</pre></details></article><article id="TheDeadLetterDrain"><h2>TheDeadLetterDrain</h2><p>L3 · source illustration v1 · A3 ready for user feedback; native proposal pending Architect review.</p><a href="../../../../assets/illustrations/rooms/L3/TheDeadLetterDrain-v1.png"><img loading="lazy" src="../../../../assets/illustrations/rooms/L3/TheDeadLetterDrain-v1.png" alt="Unchanged selected TheDeadLetterDrain illustration"></a><p>A drain where things wash in and never wash out: the silted dead-end where the old system gave up its current and let the water stand and drop whatever it carried. At the doorway it is only a heap, the grey undifferentiated sludge of every dead-end down here, and you almost turn back before the heap resolves.</p><p>Then it resolves, and you wish it hadn&#x27;t. The silt is a strata of the lost — a child&#x27;s shoe, a ring of keys, a sodden brick of envelopes fused into one grey loaf, all the addresses run to nothing, a hundred years of dead letters the city flushed and forgot it owed an answer to. You can read the layers like a riverbank: each flood that ever reached this far laid down its losses and moved on, and none of it ever left, because this is where leaving stops.</p><p>The water here does not move at all. It has the perfect flatness of water that has forgotten how, and standing over it you understand the drain is not a place things pass through on the way to somewhere — it is the somewhere, the address every lost thing was secretly directed to, and your own two footprints, pressed fresh in the silt behind you, are only the latest delivery the drain has signed for.</p><p><a href="../../../../art-source/room-illustrations/L3/TheDeadLetterDrain/v1.record.json">Exact original image/request/QA record</a> · <a href="../../../../art-source/room-illustrations/source-passages/L3-TheDeadLetterDrain.twee">Exact full original passage snapshot</a></p><details><summary>Full preserved source, including state/action code</summary><pre>:: TheDeadLetterDrain [upper]
+A drain where things wash in and never wash out: the silted dead-end where the old
+system gave up its current and let the water stand and drop whatever it carried.
+At the doorway it is only a heap, the grey undifferentiated sludge of every dead-end
+down here, and you almost turn back before the heap resolves.
+
+Then it resolves, and you wish it hadn&#x27;t. The silt is a strata of the lost — a
+child&#x27;s shoe, a ring of keys, a sodden brick of envelopes fused into one grey loaf,
+all the addresses run to nothing, a hundred years of dead letters the city flushed
+and forgot it owed an answer to. You can read the layers like a riverbank: each
+flood that ever reached this far laid down its losses and moved on, and none of it
+ever left, because this is where leaving stops.
+
+The water here does not move at all. It has the perfect flatness of water that has
+forgotten how, and standing over it you understand the drain is not a place things
+pass through on the way to somewhere — it is the somewhere, the address every lost
+thing was secretly directed to, and your own two footprints, pressed fresh in the
+silt behind you, are only the latest delivery the drain has signed for.
+
+&lt;&lt;if $deadLetterLooted&gt;&gt;
+You&#x27;ve turned it over already. Only the keys and the dead letters remain, and
+those you leave; they were never going anywhere, and now neither were you.
+&lt;&lt;else&gt;&gt;
+Coin is salted through the strata of the lost, under the child&#x27;s shoe and the ring of
+keys and the sodden brick of dead letters fused into one grey loaf — there for whoever
+digs it, when the thought of it walks them back this way.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;An overflow tank, through the silt&quot;&gt;&gt;&lt;&lt;goto &quot;TheCisternOverflow&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back toward the lime vault&quot;&gt;&gt;&lt;&lt;goto &quot;TheLimeVault&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- REST ---------- */
+
+</pre></details></article></div></section><p>Source: original Twine0f3451f / selected A3 art99a4533. Future mud/slime skins use broad split-complementary neutral patches as the human requested; the hue group can vary. LimeVault stays dry. No skin or native file is changed here.</p><p>Offline review: no build/account/CDN/server. Browser layout remains unclaimed. Source, scope and negative checks are in <a href="checks.json">checks.json</a>; the portable pack supplies its fixed commit/resource receipt separately.</p></main></html>
