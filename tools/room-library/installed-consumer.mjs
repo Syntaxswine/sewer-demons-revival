@@ -26,10 +26,15 @@ const {compileReviewedRoomNative}=await import('sewer-demons-revival/room-librar
 writeFileSync('native-definition.json',JSON.stringify(compileReviewedRoomNative({translation:{x:16,y:16,h:2}}),null,2)+'\n');
 const {runNativeContactEvidence}=await import('./native-contacts.mjs');
 const contactEvidence=runNativeContactEvidence();writeFileSync('native-contact-evidence.json',JSON.stringify(contactEvidence,null,2)+'\n');
+const {runJoiningScenario}=await import('./joining-scenario.mjs');
+const joined=runJoiningScenario();
+const {canonicalRoomData}=await import('sewer-demons-revival/room-library');canonicalRoomData(joined.checkpoints);
+writeFileSync('joining-checkpoints.json',JSON.stringify(joined.checkpoints,null,2)+'\n');
+writeFileSync('joining-report.json',JSON.stringify(joined.report,null,2)+'\n');
 await assert.rejects(import('@nautilus-engine/core/packages/interactions/index.js'),{code:'ERR_PACKAGE_PATH_NOT_EXPORTED'});
 assert.ok(imports.every(r=>!/(?:three|renderer|player-setup|default-world)/i.test(r.file)));
 const engineImports=[...new Set(imports.filter(r=>r.from?.startsWith('node_modules/sewer-demons-revival/')&&r.specifier.startsWith('@nautilus-engine/')).map(r=>r.specifier))].sort();
 assert.deepEqual(engineImports,['@nautilus-engine/core/capabilities','@nautilus-engine/core/interactions','@nautilus-engine/core/traversal','@nautilus-engine/core/world']);
 const report={schemaVersion:1,profile:'installed-room-native-proof-v1',coreFiles:provenance.files.length,coreMetadata:manifest.coreMetadata,gameFiles:manifest.gameFiles.length,allPayloadHashesVerified:true,privateEngineImportRefused:true,allResolvedFilesInsideConsumer:true,engineImports,imports,actualSdk:evidence.actualSdk,
-  contacts:contactEvidence.totals,limitations:[...evidence.limitations,...contactEvidence.limitations]};writeFileSync('installed-report.json',JSON.stringify(report,null,2)+'\n');
-console.log(JSON.stringify({coreFiles:report.coreFiles,gameFiles:report.gameFiles,resolutions:imports.length,...report.actualSdk,contacts:report.contacts}));
+  contacts:contactEvidence.totals,joining:joined.report.totals,limitations:[...evidence.limitations,...contactEvidence.limitations,...joined.report.limitations]};writeFileSync('installed-report.json',JSON.stringify(report,null,2)+'\n');
+console.log(JSON.stringify({coreFiles:report.coreFiles,gameFiles:report.gameFiles,resolutions:imports.length,...report.actualSdk,contacts:report.contacts,joining:report.joining}));

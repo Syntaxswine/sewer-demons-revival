@@ -1,0 +1,5311 @@
+{
+  "schemaVersion": 1,
+  "profile": "test-only-two-vault-joining-evidence-v1",
+  "scope": "installed-geometry-fixture-only",
+  "cases": [
+    {
+      "quarterTurn": 0,
+      "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+      "worldId": "rj.world.1cf3501984d7bed69dd06a1006584159b4e8c298fd84fb582878b6e9a18c6afb",
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4,
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "movement": {
+        "id": "room-native-disc-slide-square-v1",
+        "sdkProfile": "disc-slide-v1",
+        "support": "exact-square-union-v1",
+        "contacts": "public-disc-segments-v1",
+        "unmatedPorts": "whole-step-refusal-v1",
+        "maxInputSeconds": 0.25
+      },
+      "sourceBindings": [
+        {
+          "instanceKey": "a",
+          "definitionBindingId": "room-native:91a148f53bcadfb22951ba03114e03534841284121adc73c3d62bdf5f99cb75f",
+          "geometryRef": {
+            "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+            "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+          },
+          "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b"
+        },
+        {
+          "instanceKey": "b",
+          "definitionBindingId": "room-native:97f705d1ad743497132738f773be06f4feade9e747d733cd67e92e2656f5f937",
+          "geometryRef": {
+            "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+            "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+          },
+          "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b"
+        }
+      ],
+      "floorMapping": [
+        {
+          "instanceKey": "a",
+          "instanceId": "rj.instance.e8a16f345821e62095cf39947031b1f5bae046fa1d97eb2765efcb3e695459c7",
+          "localFloorId": "floor.dry-bay",
+          "originalNativeFloorId": "rn.floor.2b13727d0b0ba377c2be8736dc99e28b9381918f45bc3ba5e93f4567a29b3b1b",
+          "physicalFloorId": "rj.floor.e30faeb1e5e2a11bc100f5e17b7cd6d96b43ef6d76c03d5a9bf2c59619df4a9d",
+          "elevationM": 2
+        },
+        {
+          "instanceKey": "b",
+          "instanceId": "rj.instance.544a3a73aea518068e6d543007fd6806fd64ad6818616f7fbbd063c36e75634f",
+          "localFloorId": "floor.dry-bay",
+          "originalNativeFloorId": "rn.floor.8e400437bbc8feb840c58e1b55a13d50cd19b77282cdf28ca45c9e4d8880da71",
+          "physicalFloorId": "rj.floor.e30faeb1e5e2a11bc100f5e17b7cd6d96b43ef6d76c03d5a9bf2c59619df4a9d",
+          "elevationM": 2
+        }
+      ],
+      "worldBytes": 119938,
+      "surfaces": 366,
+      "reverseIdCount": 387,
+      "seam": {
+        "aPortId": "rj.port.7e920187f6322d3b2babf90067a87245eab56dbfc4ce9900ad8e3ce118b66347",
+        "bPortId": "rj.port.3ef3243c377fe6aad9796d81ecb73c262bb34321f1ec3a9293b6bb5da155b2da",
+        "plane": {
+          "x": 16,
+          "y": 20,
+          "h": 2
+        },
+        "normal": {
+          "x": 0,
+          "y": 1
+        },
+        "widthM": 1,
+        "heightM": 2.4,
+        "physicalFloorId": "rj.floor.e30faeb1e5e2a11bc100f5e17b7cd6d96b43ef6d76c03d5a9bf2c59619df4a9d",
+        "fromApproach": {
+          "x": 16,
+          "y": 19.45,
+          "h": 2
+        },
+        "toApproach": {
+          "x": 16,
+          "y": 20.55,
+          "h": 2
+        }
+      },
+      "fullDeclaredLane": {
+        "widthM": 1,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 15.5,
+            "y": 18.95,
+            "h": 2
+          },
+          "max": {
+            "x": 16.5,
+            "y": 21.05,
+            "h": 4.4
+          }
+        },
+        "exactSquareSupport": true,
+        "exactPositiveVolumeClearance": true,
+        "sdkBoxLandings": 3,
+        "sdkDirectedBoxSweeps": 2
+      },
+      "seamActor": {
+        "floorId": "rj.floor.e30faeb1e5e2a11bc100f5e17b7cd6d96b43ef6d76c03d5a9bf2c59619df4a9d",
+        "heightM": 1.75,
+        "id": "rj.actor.7f542a0bd9828419c29f1769854ff848df438212973150b96b208c5892da9768",
+        "position": {
+          "h": 2,
+          "x": 16,
+          "y": 20
+        },
+        "radiusM": 0.25,
+        "revision": 7,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "forward": [
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 16.6
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 1,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16.6
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 16.6
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 17.200000000000003
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 2,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16.6
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 17.200000000000003
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 17.200000000000003
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 17.800000000000004
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 3,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 17.200000000000003
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 17.800000000000004
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 17.800000000000004
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 18.400000000000006
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 4,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 17.800000000000004
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 18.400000000000006
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 18.400000000000006
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 19.000000000000007
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 5,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 18.400000000000006
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 19.000000000000007
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 19.000000000000007
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 19.45
+          },
+          "seconds": 0.18749999999999675,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 6,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 19.000000000000007
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 19.45
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 19.45
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 20
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 7,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 19.45
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 20
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 20.55
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 8,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20.55
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 20.55
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 21.150000000000002
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 9,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20.55
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 21.150000000000002
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 21.150000000000002
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 21.750000000000004
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 10,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 21.150000000000002
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 21.750000000000004
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 21.750000000000004
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 22.350000000000005
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 11,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 21.750000000000004
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 22.350000000000005
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 22.350000000000005
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 22.950000000000006
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 12,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 22.350000000000005
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 22.950000000000006
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 22.950000000000006
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 23.550000000000008
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 13,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 22.950000000000006
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 23.550000000000008
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 23.550000000000008
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 24
+          },
+          "seconds": 0.18749999999999675,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 14,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 23.550000000000008
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 24
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "back": [
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 24
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 23.4
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 15,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 24
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 23.4
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 23.4
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 22.799999999999997
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 16,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 23.4
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 22.799999999999997
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 22.799999999999997
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 22.199999999999996
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 17,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 22.799999999999997
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 22.199999999999996
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 22.199999999999996
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 21.599999999999994
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 18,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 22.199999999999996
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 21.599999999999994
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 21.599999999999994
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 20.999999999999993
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 19,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 21.599999999999994
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20.999999999999993
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 20.999999999999993
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 20.55
+          },
+          "seconds": 0.18749999999999675,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 20,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20.999999999999993
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20.55
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 20.55
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 20
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 21,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20.55
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 20
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 19.45
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 22,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 20
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 19.45
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 19.45
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 18.849999999999998
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 23,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 19.45
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 18.849999999999998
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 18.849999999999998
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 18.249999999999996
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 24,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 18.849999999999998
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 18.249999999999996
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 18.249999999999996
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 17.649999999999995
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 25,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 18.249999999999996
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 17.649999999999995
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 17.649999999999995
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 17.049999999999994
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 26,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 17.649999999999995
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 17.049999999999994
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 17.049999999999994
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 16.449999999999992
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 27,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 17.049999999999994
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16.449999999999992
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 16.449999999999992
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 16
+          },
+          "seconds": 0.18749999999999675,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 28,
+            "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16.449999999999992
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "slide": {
+        "from": {
+          "h": 2,
+          "x": 17.5,
+          "y": 16
+        },
+        "to": {
+          "h": 2,
+          "x": 17.7499992,
+          "y": 16.311699832
+        },
+        "motion": {
+          "actorRevision": 4,
+          "fixtureId": "fixture-vault-join:a5a4526e818b22bee5b234092abc6c5ec4a776558150e3e21000835956b58af0",
+          "segments": [
+            {
+              "from": {
+                "h": 2,
+                "x": 17.5,
+                "y": 16
+              },
+              "to": {
+                "h": 2,
+                "x": 17.7499992,
+                "y": 16.1874994
+              }
+            },
+            {
+              "from": {
+                "h": 2,
+                "x": 17.7499992,
+                "y": 16.1874994
+              },
+              "to": {
+                "h": 2,
+                "x": 17.7499992,
+                "y": 16.311699832
+              }
+            }
+          ]
+        },
+        "contacts": [
+          {
+            "id": "rj.surface.ffbd452ff9f3c31e857d3449e027bbe59f0e7c8bca23db91d1281925580d405b",
+            "initialOverlap": false,
+            "normal": {
+              "x": -1,
+              "y": 0
+            },
+            "time": 0.5208333333333329
+          }
+        ]
+      },
+      "unmatchedEnds": [
+        {
+          "instanceKey": "a",
+          "portId": "port.return",
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 12.55
+          },
+          "code": "ROOM_PORT_UNBOUND"
+        },
+        {
+          "instanceKey": "b",
+          "portId": "port.far",
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 27.45
+          },
+          "code": "ROOM_PORT_UNBOUND"
+        }
+      ]
+    },
+    {
+      "quarterTurn": 1,
+      "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+      "worldId": "rj.world.8ec2df2c2b2b4a717a5c1615b76a788452da55a36f5d7c6209e915130807ecdd",
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4,
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "movement": {
+        "id": "room-native-disc-slide-square-v1",
+        "sdkProfile": "disc-slide-v1",
+        "support": "exact-square-union-v1",
+        "contacts": "public-disc-segments-v1",
+        "unmatedPorts": "whole-step-refusal-v1",
+        "maxInputSeconds": 0.25
+      },
+      "sourceBindings": [
+        {
+          "instanceKey": "a",
+          "definitionBindingId": "room-native:bafdad515810ac37059a543467e1e6405861f9413ecf971b400a1721764e4566",
+          "geometryRef": {
+            "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+            "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+          },
+          "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b"
+        },
+        {
+          "instanceKey": "b",
+          "definitionBindingId": "room-native:4bc5966597f2f4b251ff4194a3ef8f8c90924bb94937c56be90a11a955d94278",
+          "geometryRef": {
+            "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+            "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+          },
+          "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b"
+        }
+      ],
+      "floorMapping": [
+        {
+          "instanceKey": "a",
+          "instanceId": "rj.instance.2b8961fbc7c4217b7f4b2540f3a60ff9a580b761b4cce5541ac54d4718aa1b7d",
+          "localFloorId": "floor.dry-bay",
+          "originalNativeFloorId": "rn.floor.9ec1fd7b2aaf7b72fe3ca8fd1fa7fe00a8d8d31b3360faabec0f562bf90503cc",
+          "physicalFloorId": "rj.floor.a95bf73d6e5fdbc362f1dba9f4ea442b38bde74bcb29b2a00eab47e4ca49d170",
+          "elevationM": 2
+        },
+        {
+          "instanceKey": "b",
+          "instanceId": "rj.instance.5a77ed5c248831e55720b8aecd6aad59b08481c55d383eb4ab95ae22a606087b",
+          "localFloorId": "floor.dry-bay",
+          "originalNativeFloorId": "rn.floor.15e2d372f10dd71b6e42e4bc8ff4f7e246fe9a3aaf421faf3d0b3423e2927831",
+          "physicalFloorId": "rj.floor.a95bf73d6e5fdbc362f1dba9f4ea442b38bde74bcb29b2a00eab47e4ca49d170",
+          "elevationM": 2
+        }
+      ],
+      "worldBytes": 119655,
+      "surfaces": 366,
+      "reverseIdCount": 387,
+      "seam": {
+        "aPortId": "rj.port.1a7778b69982c5f1a97fd51c450005902ee7c0f6b0f3ffbeef359bb91ba1134f",
+        "bPortId": "rj.port.79533093f4091cad23552148e4e63701b18049cf53f3f6f2ae4b30591165e22b",
+        "plane": {
+          "x": 12,
+          "y": 16,
+          "h": 2
+        },
+        "normal": {
+          "x": -1,
+          "y": 0
+        },
+        "widthM": 1,
+        "heightM": 2.4,
+        "physicalFloorId": "rj.floor.a95bf73d6e5fdbc362f1dba9f4ea442b38bde74bcb29b2a00eab47e4ca49d170",
+        "fromApproach": {
+          "x": 12.55,
+          "y": 16,
+          "h": 2
+        },
+        "toApproach": {
+          "x": 11.45,
+          "y": 16,
+          "h": 2
+        }
+      },
+      "fullDeclaredLane": {
+        "widthM": 1,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 10.95,
+            "y": 15.5,
+            "h": 2
+          },
+          "max": {
+            "x": 13.05,
+            "y": 16.5,
+            "h": 4.4
+          }
+        },
+        "exactSquareSupport": true,
+        "exactPositiveVolumeClearance": true,
+        "sdkBoxLandings": 3,
+        "sdkDirectedBoxSweeps": 2
+      },
+      "seamActor": {
+        "floorId": "rj.floor.a95bf73d6e5fdbc362f1dba9f4ea442b38bde74bcb29b2a00eab47e4ca49d170",
+        "heightM": 1.75,
+        "id": "rj.actor.f34a210bfa21a0c1701e2072a02b341c2814e553b8504d428b90b1ddfa8c44d7",
+        "position": {
+          "h": 2,
+          "x": 12,
+          "y": 16
+        },
+        "radiusM": 0.25,
+        "revision": 7,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "forward": [
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 15.4,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 1,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 15.4,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 15.4,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 14.8,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 2,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 15.4,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 14.8,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 14.8,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 14.200000000000001,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 3,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 14.8,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 14.200000000000001,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 14.200000000000001,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 13.600000000000001,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 4,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 14.200000000000001,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 13.600000000000001,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 13.600000000000001,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 13.000000000000002,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 5,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 13.600000000000001,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 13.000000000000002,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 13.000000000000002,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 12.55,
+            "y": 16
+          },
+          "seconds": 0.18750000000000044,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 6,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 13.000000000000002,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 12.55,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 12.55,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 12,
+            "y": 16
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 7,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 12.55,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 12,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 12,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 11.45,
+            "y": 16
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 8,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 12,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 11.45,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 11.45,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 10.85,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 9,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 11.45,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 10.85,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 10.85,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 10.25,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 10,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 10.85,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 10.25,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 10.25,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 9.65,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 11,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 10.25,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 9.65,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 9.65,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 9.05,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 12,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 9.65,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 9.05,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 9.05,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 8.450000000000001,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 13,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 9.05,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 8.450000000000001,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 8.450000000000001,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 8,
+            "y": 16
+          },
+          "seconds": 0.18750000000000044,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 14,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 8.450000000000001,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 8,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "back": [
+        {
+          "from": {
+            "h": 2,
+            "x": 8,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 8.6,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 15,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 8,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 8.6,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 8.6,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 9.2,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 16,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 8.6,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 9.2,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 9.2,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 9.799999999999999,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 17,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 9.2,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 9.799999999999999,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 9.799999999999999,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 10.399999999999999,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 18,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 9.799999999999999,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 10.399999999999999,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 10.399999999999999,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 10.999999999999998,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 19,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 10.399999999999999,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 10.999999999999998,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 10.999999999999998,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 11.45,
+            "y": 16
+          },
+          "seconds": 0.18750000000000044,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 20,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 10.999999999999998,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 11.45,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 11.45,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 12,
+            "y": 16
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 21,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 11.45,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 12,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 12,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 12.55,
+            "y": 16
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 22,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 12,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 12.55,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 12.55,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 13.15,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 23,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 12.55,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 13.15,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 13.15,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 13.75,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 24,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 13.15,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 13.75,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 13.75,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 14.35,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 25,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 13.75,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 14.35,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 14.35,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 14.95,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 26,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 14.35,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 14.95,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 14.95,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 15.549999999999999,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 27,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 14.95,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 15.549999999999999,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 15.549999999999999,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 16
+          },
+          "seconds": 0.18750000000000044,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 28,
+            "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 15.549999999999999,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "slide": {
+        "from": {
+          "h": 2,
+          "x": 16,
+          "y": 17.5
+        },
+        "to": {
+          "h": 2,
+          "x": 15.688300168000001,
+          "y": 17.7499992
+        },
+        "motion": {
+          "actorRevision": 4,
+          "fixtureId": "fixture-vault-join:60d1fd6ac914495b450b93465f4c3953699c00b54ede10bead4d0b7ee4cc19b6",
+          "segments": [
+            {
+              "from": {
+                "h": 2,
+                "x": 16,
+                "y": 17.5
+              },
+              "to": {
+                "h": 2,
+                "x": 15.8125006,
+                "y": 17.7499992
+              }
+            },
+            {
+              "from": {
+                "h": 2,
+                "x": 15.8125006,
+                "y": 17.7499992
+              },
+              "to": {
+                "h": 2,
+                "x": 15.688300168000001,
+                "y": 17.7499992
+              }
+            }
+          ]
+        },
+        "contacts": [
+          {
+            "id": "rj.surface.c6ba7521a5a6cd728afb399cc8722a8238b8a50bda47b292e198182f096eb0d2",
+            "initialOverlap": false,
+            "normal": {
+              "x": 0,
+              "y": -1
+            },
+            "time": 0.5208333333333329
+          }
+        ]
+      },
+      "unmatchedEnds": [
+        {
+          "instanceKey": "a",
+          "portId": "port.return",
+          "from": {
+            "h": 2,
+            "x": 19.45,
+            "y": 16
+          },
+          "code": "ROOM_PORT_UNBOUND"
+        },
+        {
+          "instanceKey": "b",
+          "portId": "port.far",
+          "from": {
+            "h": 2,
+            "x": 4.55,
+            "y": 16
+          },
+          "code": "ROOM_PORT_UNBOUND"
+        }
+      ]
+    },
+    {
+      "quarterTurn": 2,
+      "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+      "worldId": "rj.world.e0fb308932a67df8aeb2928983de97d7f489b38ad88e1f68e2127bd75d90f787",
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4,
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "movement": {
+        "id": "room-native-disc-slide-square-v1",
+        "sdkProfile": "disc-slide-v1",
+        "support": "exact-square-union-v1",
+        "contacts": "public-disc-segments-v1",
+        "unmatedPorts": "whole-step-refusal-v1",
+        "maxInputSeconds": 0.25
+      },
+      "sourceBindings": [
+        {
+          "instanceKey": "a",
+          "definitionBindingId": "room-native:0e512a5d5fe84ed800b427df728a629379612b5e7be6f24f70b128323f274692",
+          "geometryRef": {
+            "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+            "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+          },
+          "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b"
+        },
+        {
+          "instanceKey": "b",
+          "definitionBindingId": "room-native:8c3ff2a5928aef9e35428824f578141d19b59272bd50fb14a21e6cea5ba2ff28",
+          "geometryRef": {
+            "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+            "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+          },
+          "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b"
+        }
+      ],
+      "floorMapping": [
+        {
+          "instanceKey": "a",
+          "instanceId": "rj.instance.1dd68073c5df1f7cea31871d86d0f40750c9631eaaa58726e760ad38a9a196f3",
+          "localFloorId": "floor.dry-bay",
+          "originalNativeFloorId": "rn.floor.31e32c04166f523d268a55310fd0b7c41c395ddf559e7d4443459fb56b6dcbb1",
+          "physicalFloorId": "rj.floor.9a2b5ae58f2dc7a1176907f5c0c8e117ef4f44a84db8cc2f6c556149891a036e",
+          "elevationM": 2
+        },
+        {
+          "instanceKey": "b",
+          "instanceId": "rj.instance.958eb2a4fd9b83fb91a28ce94784a844a9efee240a425272bbe3c7dc4fb64a1b",
+          "localFloorId": "floor.dry-bay",
+          "originalNativeFloorId": "rn.floor.b5f48813294166fb08bc802d0e6a249e941dff295992bfe8f0a2271ddc66d683",
+          "physicalFloorId": "rj.floor.9a2b5ae58f2dc7a1176907f5c0c8e117ef4f44a84db8cc2f6c556149891a036e",
+          "elevationM": 2
+        }
+      ],
+      "worldBytes": 119655,
+      "surfaces": 366,
+      "reverseIdCount": 387,
+      "seam": {
+        "aPortId": "rj.port.2ce6ccb7c6b90cf52715ec36e53ab3ec6808dc810c2d123c350b4c6040af344c",
+        "bPortId": "rj.port.93467d3eab169064f12e42c6d4031d6e0a4f6c197e7f4f2e009b3678f34ef61a",
+        "plane": {
+          "x": 16,
+          "y": 12,
+          "h": 2
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "widthM": 1,
+        "heightM": 2.4,
+        "physicalFloorId": "rj.floor.9a2b5ae58f2dc7a1176907f5c0c8e117ef4f44a84db8cc2f6c556149891a036e",
+        "fromApproach": {
+          "x": 16,
+          "y": 12.55,
+          "h": 2
+        },
+        "toApproach": {
+          "x": 16,
+          "y": 11.45,
+          "h": 2
+        }
+      },
+      "fullDeclaredLane": {
+        "widthM": 1,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 15.5,
+            "y": 10.95,
+            "h": 2
+          },
+          "max": {
+            "x": 16.5,
+            "y": 13.05,
+            "h": 4.4
+          }
+        },
+        "exactSquareSupport": true,
+        "exactPositiveVolumeClearance": true,
+        "sdkBoxLandings": 3,
+        "sdkDirectedBoxSweeps": 2
+      },
+      "seamActor": {
+        "floorId": "rj.floor.9a2b5ae58f2dc7a1176907f5c0c8e117ef4f44a84db8cc2f6c556149891a036e",
+        "heightM": 1.75,
+        "id": "rj.actor.350cde83bad55543348804bf52a07eed1a87df9507272ddfa70cee410e83313a",
+        "position": {
+          "h": 2,
+          "x": 16,
+          "y": 12
+        },
+        "radiusM": 0.25,
+        "revision": 7,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "forward": [
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 15.4
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 1,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 15.4
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 15.4
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 14.8
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 2,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 15.4
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 14.8
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 14.8
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 14.200000000000001
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 3,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 14.8
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 14.200000000000001
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 14.200000000000001
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 13.600000000000001
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 4,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 14.200000000000001
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 13.600000000000001
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 13.600000000000001
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 13.000000000000002
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 5,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 13.600000000000001
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 13.000000000000002
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 13.000000000000002
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 12.55
+          },
+          "seconds": 0.18750000000000044,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 6,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 13.000000000000002
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 12.55
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 12.55
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 12
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 7,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 12.55
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 12
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 12
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 11.45
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 8,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 12
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 11.45
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 11.45
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 10.85
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 9,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 11.45
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 10.85
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 10.85
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 10.25
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 10,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 10.85
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 10.25
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 10.25
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 9.65
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 11,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 10.25
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 9.65
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 9.65
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 9.05
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 12,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 9.65
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 9.05
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 9.05
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 8.450000000000001
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 13,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 9.05
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 8.450000000000001
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 8.450000000000001
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 8
+          },
+          "seconds": 0.18750000000000044,
+          "direction": {
+            "x": 0,
+            "y": -1
+          },
+          "motion": {
+            "actorRevision": 14,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 8.450000000000001
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 8
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "back": [
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 8
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 8.6
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 15,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 8
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 8.6
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 8.6
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 9.2
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 16,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 8.6
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 9.2
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 9.2
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 9.799999999999999
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 17,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 9.2
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 9.799999999999999
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 9.799999999999999
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 10.399999999999999
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 18,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 9.799999999999999
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 10.399999999999999
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 10.399999999999999
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 10.999999999999998
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 19,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 10.399999999999999
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 10.999999999999998
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 10.999999999999998
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 11.45
+          },
+          "seconds": 0.18750000000000044,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 20,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 10.999999999999998
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 11.45
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 11.45
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 12
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 21,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 11.45
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 12
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 12
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 12.55
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 22,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 12
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 12.55
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 12.55
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 13.15
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 23,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 12.55
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 13.15
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 13.15
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 13.75
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 24,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 13.15
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 13.75
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 13.75
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 14.35
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 25,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 13.75
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 14.35
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 14.35
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 14.95
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 26,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 14.35
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 14.95
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 14.95
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 15.549999999999999
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 27,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 14.95
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 15.549999999999999
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 15.549999999999999
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 16
+          },
+          "seconds": 0.18750000000000044,
+          "direction": {
+            "x": 0,
+            "y": 1
+          },
+          "motion": {
+            "actorRevision": 28,
+            "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 15.549999999999999
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "slide": {
+        "from": {
+          "h": 2,
+          "x": 14.5,
+          "y": 16
+        },
+        "to": {
+          "h": 2,
+          "x": 14.2500008,
+          "y": 15.688300168000001
+        },
+        "motion": {
+          "actorRevision": 4,
+          "fixtureId": "fixture-vault-join:e11504d51a51d9b92dd67d1c6e7933ea11bbef25571dd00ffac189bb069e9e58",
+          "segments": [
+            {
+              "from": {
+                "h": 2,
+                "x": 14.5,
+                "y": 16
+              },
+              "to": {
+                "h": 2,
+                "x": 14.2500008,
+                "y": 15.8125006
+              }
+            },
+            {
+              "from": {
+                "h": 2,
+                "x": 14.2500008,
+                "y": 15.8125006
+              },
+              "to": {
+                "h": 2,
+                "x": 14.2500008,
+                "y": 15.688300168000001
+              }
+            }
+          ]
+        },
+        "contacts": [
+          {
+            "id": "rj.surface.40fae7bb4c1e81975c544a02705834f95d9ab4a68033cb3793de3b3add92fe26",
+            "initialOverlap": false,
+            "normal": {
+              "x": 1,
+              "y": 0
+            },
+            "time": 0.5208333333333329
+          }
+        ]
+      },
+      "unmatchedEnds": [
+        {
+          "instanceKey": "a",
+          "portId": "port.return",
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 19.45
+          },
+          "code": "ROOM_PORT_UNBOUND"
+        },
+        {
+          "instanceKey": "b",
+          "portId": "port.far",
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 4.55
+          },
+          "code": "ROOM_PORT_UNBOUND"
+        }
+      ]
+    },
+    {
+      "quarterTurn": 3,
+      "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+      "worldId": "rj.world.a7db88a978967af2f2ca9773138bf1dfb0c2bd9656d7f7c8857fb1ed71f2b285",
+      "body": {
+        "bodyProfileId": "human-standing-175-v1",
+        "heightM": 1.75,
+        "radiusM": 0.25,
+        "speedMps": 2.4,
+        "footprintM": {
+          "x": 0.5,
+          "y": 0.5
+        }
+      },
+      "movement": {
+        "id": "room-native-disc-slide-square-v1",
+        "sdkProfile": "disc-slide-v1",
+        "support": "exact-square-union-v1",
+        "contacts": "public-disc-segments-v1",
+        "unmatedPorts": "whole-step-refusal-v1",
+        "maxInputSeconds": 0.25
+      },
+      "sourceBindings": [
+        {
+          "instanceKey": "a",
+          "definitionBindingId": "room-native:2b06cf83649d8a76434ca7b1c1adf205ec3a07e95cd83c69c67fee3408f8838b",
+          "geometryRef": {
+            "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+            "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+          },
+          "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b"
+        },
+        {
+          "instanceKey": "b",
+          "definitionBindingId": "room-native:235fc047c84846cb686b9ffbdf9de2eedfd1e0a54266827f86b47fc1a5f9f486",
+          "geometryRef": {
+            "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+            "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+          },
+          "artistCommit": "1d9e9f8d8d4227a5c32fb0255e133c47fd417d3b"
+        }
+      ],
+      "floorMapping": [
+        {
+          "instanceKey": "a",
+          "instanceId": "rj.instance.8f1ea69ddd00a2b6255c677f839e474bc6583418c3c64cd1fd3be73413f7f518",
+          "localFloorId": "floor.dry-bay",
+          "originalNativeFloorId": "rn.floor.e5c0455b0fe9770f4a4a6ab3ffb5d967bd1ab55c861eb1af988d0594f277a383",
+          "physicalFloorId": "rj.floor.20f235e56b85e99c0413d6857614481b3f1e25aedd40b62f2b5675d28f3ac591",
+          "elevationM": 2
+        },
+        {
+          "instanceKey": "b",
+          "instanceId": "rj.instance.6a163b4f8738e79cb75c15a8dcbc89c8a251430d52f9b07568ae1cdcdc0ad063",
+          "localFloorId": "floor.dry-bay",
+          "originalNativeFloorId": "rn.floor.f98c4e483ed7304f6684ada8042fadba961c4ad175b7c662e9ebd7391a0aed32",
+          "physicalFloorId": "rj.floor.20f235e56b85e99c0413d6857614481b3f1e25aedd40b62f2b5675d28f3ac591",
+          "elevationM": 2
+        }
+      ],
+      "worldBytes": 119938,
+      "surfaces": 366,
+      "reverseIdCount": 387,
+      "seam": {
+        "aPortId": "rj.port.751d8039cc534af1d4e157ed284ec6dd6dd73889760f8dd1cd486fac6e257f2b",
+        "bPortId": "rj.port.cb10c7f6dc8ec51fe221317f90bb09409f14988488a7d85b4d1af71459105a0a",
+        "plane": {
+          "x": 20,
+          "y": 16,
+          "h": 2
+        },
+        "normal": {
+          "x": 1,
+          "y": 0
+        },
+        "widthM": 1,
+        "heightM": 2.4,
+        "physicalFloorId": "rj.floor.20f235e56b85e99c0413d6857614481b3f1e25aedd40b62f2b5675d28f3ac591",
+        "fromApproach": {
+          "x": 19.45,
+          "y": 16,
+          "h": 2
+        },
+        "toApproach": {
+          "x": 20.55,
+          "y": 16,
+          "h": 2
+        }
+      },
+      "fullDeclaredLane": {
+        "widthM": 1,
+        "heightM": 2.4,
+        "envelope": {
+          "min": {
+            "x": 18.95,
+            "y": 15.5,
+            "h": 2
+          },
+          "max": {
+            "x": 21.05,
+            "y": 16.5,
+            "h": 4.4
+          }
+        },
+        "exactSquareSupport": true,
+        "exactPositiveVolumeClearance": true,
+        "sdkBoxLandings": 3,
+        "sdkDirectedBoxSweeps": 2
+      },
+      "seamActor": {
+        "floorId": "rj.floor.20f235e56b85e99c0413d6857614481b3f1e25aedd40b62f2b5675d28f3ac591",
+        "heightM": 1.75,
+        "id": "rj.actor.69e33beeedd733d1d63dbe9e46e05481851f43fe94c683ef96d6efb0a0653cfd",
+        "position": {
+          "h": 2,
+          "x": 20,
+          "y": 16
+        },
+        "radiusM": 0.25,
+        "revision": 7,
+        "speedMps": 2.4,
+        "traversal": null
+      },
+      "forward": [
+        {
+          "from": {
+            "h": 2,
+            "x": 16,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 16.6,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 1,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16.6,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16.6,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 17.200000000000003,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 2,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16.6,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 17.200000000000003,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 17.200000000000003,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 17.800000000000004,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 3,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 17.200000000000003,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 17.800000000000004,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 17.800000000000004,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 18.400000000000006,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 4,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 17.800000000000004,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 18.400000000000006,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 18.400000000000006,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 19.000000000000007,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 5,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 18.400000000000006,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 19.000000000000007,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 19.000000000000007,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 19.45,
+            "y": 16
+          },
+          "seconds": 0.18749999999999675,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 6,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 19.000000000000007,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 19.45,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 19.45,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 20,
+            "y": 16
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 7,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 19.45,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 20,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 20,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 20.55,
+            "y": 16
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 8,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 20,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 20.55,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 20.55,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 21.150000000000002,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 9,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 20.55,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 21.150000000000002,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 21.150000000000002,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 21.750000000000004,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 10,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 21.150000000000002,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 21.750000000000004,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 21.750000000000004,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 22.350000000000005,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 11,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 21.750000000000004,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 22.350000000000005,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 22.350000000000005,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 22.950000000000006,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 12,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 22.350000000000005,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 22.950000000000006,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 22.950000000000006,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 23.550000000000008,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 13,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 22.950000000000006,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 23.550000000000008,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 23.550000000000008,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 24,
+            "y": 16
+          },
+          "seconds": 0.18749999999999675,
+          "direction": {
+            "x": 1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 14,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 23.550000000000008,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 24,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "back": [
+        {
+          "from": {
+            "h": 2,
+            "x": 24,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 23.4,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 15,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 24,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 23.4,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 23.4,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 22.799999999999997,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 16,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 23.4,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 22.799999999999997,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 22.799999999999997,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 22.199999999999996,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 17,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 22.799999999999997,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 22.199999999999996,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 22.199999999999996,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 21.599999999999994,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 18,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 22.199999999999996,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 21.599999999999994,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 21.599999999999994,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 20.999999999999993,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 19,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 21.599999999999994,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 20.999999999999993,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 20.999999999999993,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 20.55,
+            "y": 16
+          },
+          "seconds": 0.18749999999999675,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 20,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 20.999999999999993,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 20.55,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 20.55,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 20,
+            "y": 16
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 21,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 20.55,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 20,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 20,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 19.45,
+            "y": 16
+          },
+          "seconds": 0.22916666666666696,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 22,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 20,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 19.45,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 19.45,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 18.849999999999998,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 23,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 19.45,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 18.849999999999998,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 18.849999999999998,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 18.249999999999996,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 24,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 18.849999999999998,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 18.249999999999996,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 18.249999999999996,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 17.649999999999995,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 25,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 18.249999999999996,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 17.649999999999995,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 17.649999999999995,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 17.049999999999994,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 26,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 17.649999999999995,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 17.049999999999994,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 17.049999999999994,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 16.449999999999992,
+            "y": 16
+          },
+          "seconds": 0.25,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 27,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 17.049999999999994,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16.449999999999992,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        },
+        {
+          "from": {
+            "h": 2,
+            "x": 16.449999999999992,
+            "y": 16
+          },
+          "to": {
+            "h": 2,
+            "x": 16,
+            "y": 16
+          },
+          "seconds": 0.18749999999999675,
+          "direction": {
+            "x": -1,
+            "y": 0
+          },
+          "motion": {
+            "actorRevision": 28,
+            "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+            "segments": [
+              {
+                "from": {
+                  "h": 2,
+                  "x": 16.449999999999992,
+                  "y": 16
+                },
+                "to": {
+                  "h": 2,
+                  "x": 16,
+                  "y": 16
+                }
+              }
+            ]
+          }
+        }
+      ],
+      "slide": {
+        "from": {
+          "h": 2,
+          "x": 16,
+          "y": 14.5
+        },
+        "to": {
+          "h": 2,
+          "x": 16.311699832,
+          "y": 14.2500008
+        },
+        "motion": {
+          "actorRevision": 4,
+          "fixtureId": "fixture-vault-join:58e5636d35a24bc55f6f0eb5aa939d226f8d262014e134c044bd60807d4c0bc5",
+          "segments": [
+            {
+              "from": {
+                "h": 2,
+                "x": 16,
+                "y": 14.5
+              },
+              "to": {
+                "h": 2,
+                "x": 16.1874994,
+                "y": 14.2500008
+              }
+            },
+            {
+              "from": {
+                "h": 2,
+                "x": 16.1874994,
+                "y": 14.2500008
+              },
+              "to": {
+                "h": 2,
+                "x": 16.311699832,
+                "y": 14.2500008
+              }
+            }
+          ]
+        },
+        "contacts": [
+          {
+            "id": "rj.surface.2e361215b3118f39cdb540003e1b49550f0edc7e213297e5fd37dbfe25a8e0ad",
+            "initialOverlap": false,
+            "normal": {
+              "x": 0,
+              "y": 1
+            },
+            "time": 0.5208333333333329
+          }
+        ]
+      },
+      "unmatchedEnds": [
+        {
+          "instanceKey": "a",
+          "portId": "port.return",
+          "from": {
+            "h": 2,
+            "x": 12.55,
+            "y": 16
+          },
+          "code": "ROOM_PORT_UNBOUND"
+        },
+        {
+          "instanceKey": "b",
+          "portId": "port.far",
+          "from": {
+            "h": 2,
+            "x": 27.45,
+            "y": 16
+          },
+          "code": "ROOM_PORT_UNBOUND"
+        }
+      ]
+    }
+  ],
+  "negatives": [
+    {
+      "quarterTurn": 0,
+      "kind": "separated-unchanged-copies",
+      "requestedGapM": 0.01,
+      "observedGapM": 0.010000000000001563,
+      "rawSdk": {
+        "landing": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "The route needs a supporting floor beneath the full body footprint."
+        },
+        "sweep": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "Walk on a supported floor; use a declared stair route to change height."
+        }
+      },
+      "matingCode": "FIXTURE_MATING_PLANE",
+      "exactGuardCode": "FIXTURE_SEAM_SUPPORT",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_SUPPORT"
+    },
+    {
+      "quarterTurn": 0,
+      "kind": "separated-unchanged-copies",
+      "requestedGapM": 1e-9,
+      "observedGapM": 1.000000082740371e-9,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": true
+        }
+      },
+      "matingCode": "FIXTURE_MATING_PLANE",
+      "exactGuardCode": "FIXTURE_SEAM_SUPPORT",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_SUPPORT"
+    },
+    {
+      "quarterTurn": 0,
+      "kind": "same-facing-normal",
+      "code": "FIXTURE_MATING_NORMAL"
+    },
+    {
+      "quarterTurn": 0,
+      "kind": "lateral-plane-misalignment",
+      "code": "FIXTURE_MATING_PLANE"
+    },
+    {
+      "quarterTurn": 0,
+      "kind": "mismatched-declared-lane",
+      "declaration": {
+        "widthM": 0.5,
+        "heightM": 2.4
+      },
+      "code": "FIXTURE_MATING_WIDTH"
+    },
+    {
+      "quarterTurn": 0,
+      "kind": "mismatched-declared-lane",
+      "declaration": {
+        "widthM": 1,
+        "heightM": 2.39
+      },
+      "code": "FIXTURE_MATING_HEADROOM"
+    },
+    {
+      "quarterTurn": 0,
+      "kind": "fault-injected-wall",
+      "requestedHeadroomDeficitM": null,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": false,
+          "code": "BLOCKED",
+          "reason": "The way is blocked by negative.seam-wall."
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_BLOCKED",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_BLOCKED"
+    },
+    {
+      "quarterTurn": 0,
+      "kind": "fault-injected-headroom",
+      "requestedHeadroomDeficitM": 0.01,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": false,
+          "code": "BLOCKED",
+          "reason": "The way is blocked by negative.seam-headroom."
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_HEADROOM",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_HEADROOM"
+    },
+    {
+      "quarterTurn": 0,
+      "kind": "fault-injected-headroom",
+      "requestedHeadroomDeficitM": 1e-9,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": true
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_HEADROOM",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_HEADROOM"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "separated-unchanged-copies",
+      "requestedGapM": 0.01,
+      "observedGapM": 0.009999999999999787,
+      "rawSdk": {
+        "landing": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "The route needs a supporting floor beneath the full body footprint."
+        },
+        "sweep": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "Walk on a supported floor; use a declared stair route to change height."
+        }
+      },
+      "matingCode": "FIXTURE_MATING_PLANE",
+      "exactGuardCode": "FIXTURE_SEAM_SUPPORT",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_SUPPORT"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "separated-unchanged-copies",
+      "requestedGapM": 1e-9,
+      "observedGapM": 1.000000082740371e-9,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": true
+        }
+      },
+      "matingCode": "FIXTURE_MATING_PLANE",
+      "exactGuardCode": "FIXTURE_SEAM_SUPPORT",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_SUPPORT"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "same-facing-normal",
+      "code": "FIXTURE_MATING_NORMAL"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "lateral-plane-misalignment",
+      "code": "FIXTURE_MATING_PLANE"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "mismatched-declared-lane",
+      "declaration": {
+        "widthM": 0.5,
+        "heightM": 2.4
+      },
+      "code": "FIXTURE_MATING_WIDTH"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "mismatched-declared-lane",
+      "declaration": {
+        "widthM": 1,
+        "heightM": 2.39
+      },
+      "code": "FIXTURE_MATING_HEADROOM"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "fault-injected-wall",
+      "requestedHeadroomDeficitM": null,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": false,
+          "code": "BLOCKED",
+          "reason": "The way is blocked by negative.seam-wall."
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_BLOCKED",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_BLOCKED"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "fault-injected-headroom",
+      "requestedHeadroomDeficitM": 0.01,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": false,
+          "code": "BLOCKED",
+          "reason": "The way is blocked by negative.seam-headroom."
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_HEADROOM",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_HEADROOM"
+    },
+    {
+      "quarterTurn": 1,
+      "kind": "fault-injected-headroom",
+      "requestedHeadroomDeficitM": 1e-9,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": true
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_HEADROOM",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_HEADROOM"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "separated-unchanged-copies",
+      "requestedGapM": 0.01,
+      "observedGapM": 0.009999999999999787,
+      "rawSdk": {
+        "landing": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "The route needs a supporting floor beneath the full body footprint."
+        },
+        "sweep": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "Walk on a supported floor; use a declared stair route to change height."
+        }
+      },
+      "matingCode": "FIXTURE_MATING_PLANE",
+      "exactGuardCode": "FIXTURE_SEAM_SUPPORT",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_SUPPORT"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "separated-unchanged-copies",
+      "requestedGapM": 1e-9,
+      "observedGapM": 1.000000082740371e-9,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": true
+        }
+      },
+      "matingCode": "FIXTURE_MATING_PLANE",
+      "exactGuardCode": "FIXTURE_SEAM_SUPPORT",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_SUPPORT"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "same-facing-normal",
+      "code": "FIXTURE_MATING_NORMAL"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "lateral-plane-misalignment",
+      "code": "FIXTURE_MATING_PLANE"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "mismatched-declared-lane",
+      "declaration": {
+        "widthM": 0.5,
+        "heightM": 2.4
+      },
+      "code": "FIXTURE_MATING_WIDTH"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "mismatched-declared-lane",
+      "declaration": {
+        "widthM": 1,
+        "heightM": 2.39
+      },
+      "code": "FIXTURE_MATING_HEADROOM"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "fault-injected-wall",
+      "requestedHeadroomDeficitM": null,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": false,
+          "code": "BLOCKED",
+          "reason": "The way is blocked by negative.seam-wall."
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_BLOCKED",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_BLOCKED"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "fault-injected-headroom",
+      "requestedHeadroomDeficitM": 0.01,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": false,
+          "code": "BLOCKED",
+          "reason": "The way is blocked by negative.seam-headroom."
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_HEADROOM",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_HEADROOM"
+    },
+    {
+      "quarterTurn": 2,
+      "kind": "fault-injected-headroom",
+      "requestedHeadroomDeficitM": 1e-9,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": true
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_HEADROOM",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_HEADROOM"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "separated-unchanged-copies",
+      "requestedGapM": 0.01,
+      "observedGapM": 0.010000000000001563,
+      "rawSdk": {
+        "landing": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "The route needs a supporting floor beneath the full body footprint."
+        },
+        "sweep": {
+          "ok": false,
+          "code": "NO_SUPPORT",
+          "reason": "Walk on a supported floor; use a declared stair route to change height."
+        }
+      },
+      "matingCode": "FIXTURE_MATING_PLANE",
+      "exactGuardCode": "FIXTURE_SEAM_SUPPORT",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_SUPPORT"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "separated-unchanged-copies",
+      "requestedGapM": 1e-9,
+      "observedGapM": 1.000000082740371e-9,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": true
+        }
+      },
+      "matingCode": "FIXTURE_MATING_PLANE",
+      "exactGuardCode": "FIXTURE_SEAM_SUPPORT",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_SUPPORT"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "same-facing-normal",
+      "code": "FIXTURE_MATING_NORMAL"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "lateral-plane-misalignment",
+      "code": "FIXTURE_MATING_PLANE"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "mismatched-declared-lane",
+      "declaration": {
+        "widthM": 0.5,
+        "heightM": 2.4
+      },
+      "code": "FIXTURE_MATING_WIDTH"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "mismatched-declared-lane",
+      "declaration": {
+        "widthM": 1,
+        "heightM": 2.39
+      },
+      "code": "FIXTURE_MATING_HEADROOM"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "fault-injected-wall",
+      "requestedHeadroomDeficitM": null,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": false,
+          "code": "BLOCKED",
+          "reason": "The way is blocked by negative.seam-wall."
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_BLOCKED",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_BLOCKED"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "fault-injected-headroom",
+      "requestedHeadroomDeficitM": 0.01,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": false,
+          "code": "BLOCKED",
+          "reason": "The way is blocked by negative.seam-headroom."
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_HEADROOM",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_HEADROOM"
+    },
+    {
+      "quarterTurn": 3,
+      "kind": "fault-injected-headroom",
+      "requestedHeadroomDeficitM": 1e-9,
+      "rawSdk": {
+        "landing": {
+          "ok": true
+        },
+        "sweep": {
+          "ok": true
+        }
+      },
+      "exactGuardCode": "FIXTURE_SEAM_HEADROOM",
+      "selfResealedRestoreCode": "FIXTURE_SEAM_HEADROOM"
+    },
+    {
+      "kind": "resealed-original-definition",
+      "instanceIndex": 0,
+      "code": "ROOM_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-original-definition",
+      "instanceIndex": 1,
+      "code": "ROOM_NATIVE_IDENTITY"
+    },
+    {
+      "kind": "resealed-missing-original",
+      "code": "FIXTURE_ORIGINALS"
+    },
+    {
+      "kind": "resealed-floor-map",
+      "code": "FIXTURE_IDENTITY"
+    },
+    {
+      "kind": "resealed-reverse-source",
+      "code": "FIXTURE_IDENTITY"
+    },
+    {
+      "kind": "resealed-body",
+      "code": "FIXTURE_IDENTITY"
+    },
+    {
+      "kind": "resealed-movement",
+      "code": "FIXTURE_IDENTITY"
+    },
+    {
+      "kind": "resealed-guard-weakening",
+      "code": "FIXTURE_IDENTITY"
+    },
+    {
+      "kind": "resealed-source-authority",
+      "code": "FIXTURE_IDENTITY"
+    },
+    {
+      "kind": "resealed-unmatched-ends",
+      "code": "FIXTURE_IDENTITY"
+    },
+    {
+      "kind": "resealed-saved-mating-width",
+      "code": "FIXTURE_IDENTITY"
+    },
+    {
+      "kind": "resealed-world-away-from-seam",
+      "code": "FIXTURE_IDENTITY"
+    },
+    {
+      "kind": "resealed-world-encoding",
+      "code": "FIXTURE_WORLD_ENCODING"
+    },
+    {
+      "kind": "resealed-checkpoint-context",
+      "code": "FIXTURE_CHECKPOINT_CONTEXT"
+    },
+    {
+      "kind": "resealed-checkpoint-context-extra",
+      "code": "FIXTURE_FIELDS"
+    },
+    {
+      "kind": "resealed-checkpoint-body",
+      "code": "FIXTURE_BODY_CONTEXT"
+    },
+    {
+      "kind": "resealed-checkpoint-floor",
+      "code": "FIXTURE_BODY_CONTEXT"
+    },
+    {
+      "kind": "resealed-checkpoint-unsupported-pose",
+      "code": "FIXTURE_CHECKPOINT_POSE"
+    },
+    {
+      "kind": "oversize-fixture-object",
+      "code": "DATA_BUDGET"
+    },
+    {
+      "kind": "oversize-fixture-json",
+      "code": "DATA_BUDGET"
+    }
+  ],
+  "totals": {
+    "properTurns": 4,
+    "directedOrdinaryBodyRoutes": 8,
+    "retainedSeamRestores": 8,
+    "fullDeclaredLaneSweeps": 8,
+    "fullDeclaredLaneLandings": 12,
+    "bentSlides": 4,
+    "unmatchedEndRefusals": 8,
+    "nativeInputs": 136,
+    "actualSolverSegments": 132,
+    "negativeCases": 56
+  },
+  "guarantees": {
+    "geometryCopiesOnly": true,
+    "canonicalPlacesAdded": 0,
+    "campaignInstancesAdded": 0,
+    "sourceEntryBound": false,
+    "itemsCreated": false,
+    "storyExecuted": false,
+    "publicSingleVaultValidatorUnchanged": true
+  },
+  "limitations": [
+    "Test tools only; no public production bundle schema/runtime export.",
+    "Two unchanged selected query copies, not two canonical LimeVault places or invented neighbours.",
+    "Raw SDK reference tolerances may admit nanometre support/headroom defects; exact fixture guards refuse them.",
+    "Fault injections are negative untrusted worlds, never repaired/accepted fixture geometry.",
+    "No renderer, service-v2/measured-L3 import, campaign source trigger, gameplay or disk-durability proof."
+  ]
+}
