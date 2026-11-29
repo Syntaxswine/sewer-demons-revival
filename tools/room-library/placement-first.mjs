@@ -1,0 +1,36 @@
+// FIRST actual-world example only. This does not run the later seed matrix.
+import assert from 'node:assert/strict';
+import {createHash} from 'node:crypto';
+import {generateCampaign,createSourceWorld,validateWorld,worldIdentity,routeIdFor} from 'sewer-demons-revival/campaign';
+import {createL3RoomPlacement,validateL3RoomPlacement,encodeL3RoomPlacement,decodeL3RoomPlacement,createL3RoomPlacementStore,deriveL3RoomPlacementTransform,L3_ROOM_PLACEMENT_STAGE} from 'sewer-demons-revival/room-library/placements';
+import {digestRoomData,canonicalRoomData} from 'sewer-demons-revival/room-library';
+const hash=s=>createHash('sha256').update(s).digest('hex');
+function refused(fn,code){let error;try{fn();}catch(e){error=e;}assert.ok(error);if(code)assert.equal(error.code,code);return{code:error.code,path:error.path};}
+export function runL3PlacementFirst(){
+  const world=generateCampaign({seed:L3_ROOM_PLACEMENT_STAGE.worldSeed}),worldBefore=canonicalRoomData(world),placement=createL3RoomPlacement({world,placementSeed:L3_ROOM_PLACEMENT_STAGE.placementSeed}),context=placement.context.contextId,saved=encodeL3RoomPlacement(placement,context),store=createL3RoomPlacementStore({saved,contextId:context});
+  assert.equal(canonicalRoomData(world),worldBefore);assert.equal(encodeL3RoomPlacement(decodeL3RoomPlacement(saved,context),context),saved);assert.equal(store.save(),saved);assert.equal(store.load(saved).ok,true);assert.equal(store.save(),saved);
+  assert.equal(placement.instances.length,4);assert.equal(placement.bundle.candidate.geometry.supports.length,20);assert.equal(placement.bundle.candidate.geometry.blockers.length,661);assert.equal(placement.bundle.evidence.paths.length,12);assert.equal(placement.bundle.evidence.seams.length,12);
+  assert.deepEqual(placement.frame.bundleToPlacement,deriveL3RoomPlacementTransform(L3_ROOM_PLACEMENT_STAGE.placementSeed));assert.ok(placement.floorMappings.every(f=>f.localSurfaceH===0&&f.bundleReferenceSurfaceH===0&&f.placementSurfaceH===6&&f.querySurfaceH===6));
+  assert.equal(placement.worldRoutes.length,world.routes.length);assert.equal(placement.sourceExits.length,688);assert.equal(placement.passages.length,245);assert.equal(placement.aliases.length,187);assert.equal(placement.totals.directAliasDeclarations,15);assert.equal(placement.totals.physicalRoots,172);
+  const measured=placement.worldRoutes.filter(r=>r.geometry!==null);assert.equal(measured.length,6);assert.ok(measured.every(r=>r.geometry.witnesses.length===2&&r.permissionStatus==='not-evaluated'&&!r.sourceEntryBound));
+  const generated=placement.worldRoutes.filter(r=>r.generatedProvenance);assert.equal(generated.length,34);assert.ok(generated.every(r=>r.sourceExitId===null&&r.geometry===null&&r.geometryStatus==='unbound'));
+  const entry=placement.worldRoutes.find(r=>r.routeId===routeIdFor('TheChokedArch:exit:1')),back=placement.worldRoutes.find(r=>r.routeId===routeIdFor('TheCounterweight:exit:0'));assert.deepEqual(entry.conditions,['not ($archCleared)']);assert.notEqual(entry.gateId,null);assert.deepEqual(back.conditions,[]);assert.equal(back.gateId,null);
+  assert.deepEqual(placement.aliases.find(a=>a.contentId==='TheVentMouth').chain,['TheVentMouth','TheNineVents','TheVentField']);assert.equal(new Set(placement.instances.map(i=>i.physicalLocationId)).size,4);assert.ok(placement.bundle.candidate.instances.every(i=>i.reservedZones.every(z=>z.contents.length===0)));
+  const negative=[];
+  for(const [kind,edit]of [['gate',v=>v.worldRoutes.find(r=>r.gateId).gateId=null],['source-exit',v=>v.worldRoutes.find(r=>r.sourceExitId).sourceExitId='invented'],['generated-exit',v=>v.worldRoutes.find(r=>r.generatedProvenance).sourceExitId='invented'],['floor',v=>v.floorMappings[0].placementSurfaceH+=.1],['alias',v=>v.aliases.find(a=>a.chain.length>2).chain.pop()],['witness',v=>v.bundle.evidence.paths[0].points[0].x+=.01],['transform',v=>v.frame.bundleToPlacement.quarterTurn=0],['authority',v=>v.guarantees.sourceEntryBound=true]]){
+    const changed=JSON.parse(saved);edit(changed);const{placementId,...body}=changed;changed.placementId='room-placement:'+digestRoomData(body);negative.push({kind:'resealed-'+kind,...refused(()=>validateL3RoomPlacement(changed),'PLACEMENT_IDENTITY')});assert.equal(store.load(JSON.stringify(changed)).ok,false);assert.equal(store.save(),saved);
+  }
+  const custom=structuredClone(world);custom.routes.find(r=>r.routeId===entry.routeId).gateId=null;custom.worldId=worldIdentity(custom);validateWorld(custom);
+  negative.push({kind:'structurally-valid-resealed-source-gate-change',...refused(()=>createL3RoomPlacement({world:custom,placementSeed:'l3-placement-0'}),'PLACEMENT_CAMPAIGN_PROTECTED_SOURCE_ROUTES')});
+  negative.push({kind:'source-reference-world-not-procedural',...refused(()=>createL3RoomPlacement({world:createSourceWorld(),placementSeed:'l3-placement-0'}),'PLACEMENT_PROCEDURAL_WORLD_REQUIRED')});
+  negative.push({kind:'wrong-external-context',...refused(()=>decodeL3RoomPlacement(saved,'other'),'PLACEMENT_CONTEXT')});
+  assert.equal(store.generate({world,placementSeed:'l3-placement-0',queryLimits:{pathChecks:1}}).code,'BUNDLE_PATH_BUDGET');assert.equal(store.save(),saved);negative.push({kind:'bounded-query-refusal-retains-accepted',code:'BUNDLE_PATH_BUDGET'});
+  for(const [name,make]of [['constructor',()=>createL3RoomPlacementStore({saved:' '.repeat(8_000_001)})],['decoder',()=>decodeL3RoomPlacement(' '.repeat(8_000_001))]])negative.push({kind:'oversized-'+name,...refused(make,'DATA_BUDGET')});
+  assert.equal(store.load(' '.repeat(8_000_001)).code,'DATA_BUDGET');assert.equal(store.save(),saved);assert.equal(encodeL3RoomPlacement(placement),saved);assert.ok(Object.isFrozen(placement.world.levels[0].places[0].layout));
+  const report={schemaVersion:1,profile:'l3-room-placement-first-evidence-v1',scope:'one-complete-actual-c2-world-placement-only',placementId:placement.placementId,contextId:context,world:placement.context.world,bundle:placement.context.bundle,request:placement.request,transform:placement.frame.bundleToPlacement,totals:placement.totals,
+    saved:{bytes:Buffer.byteLength(saved),sha256:hash(saved)},measuredRoutes:measured.map(r=>({routeId:r.routeId,sourceExitId:r.sourceExitId,gateId:r.gateId,conditions:r.conditions,geometry:r.geometry,permissionStatus:r.permissionStatus})),negative,completeWorldAndBundleRestored:true,failedCandidatePreserved:true,
+    seedMatrixComplete:false,remainingSeedMatrix:'pending',sourcePermissionEvaluated:false,sourceEntryBound:false,storyExecuted:false,nativeProviderProved:false,renderedGeometryProved:false,campaignPlacementProved:false,
+    limitations:['One actual world/placement example only; no multi-seed or internal-layout/wiring variation claim.','Generated-world542 routes and global688 original exits are separate inventories.187 root-resolution records include15 direct alias declarations and172 distinct physical roots.','This is a pure geometric candidate. Source permission, effects, clock, rest, mechanisms, items and actors never execute.','Original low/wet/terminal/Crawl/exterior endpoints remain unsupported or unbuilt. SDK/renderer/player and campaign adoption are false.']};
+  // Canonical one-line evidence avoids checkout EOL changing a fixed artifact.
+  return{saved,report,savedReport:canonicalRoomData(report)};
+}
