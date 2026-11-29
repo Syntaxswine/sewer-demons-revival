@@ -1,0 +1,440 @@
+{
+  "profile": "artist-complete-industrial-authoring-v1",
+  "measurements": {
+    "profileId": "cold-grey-store-v1",
+    "archetypeId": "industrial.grey-cold-store",
+    "contentId": "TheColdStore",
+    "levelId": "L8",
+    "localFloorId": "floor.cold-store.local",
+    "floorH": 0.0,
+    "interiorWallSpanM": 4.8,
+    "interiorLengthM": 7.2,
+    "minimumColumnOpeningWidthM": 4.38,
+    "wallThicknessM": 0.18,
+    "floorThicknessM": 0.18,
+    "collarDepthM": 0.24,
+    "doorWidthM": 1.6,
+    "doorHeightM": 2.7,
+    "laneWidthM": 1.0,
+    "laneHeightM": 2.4,
+    "newFrameHalfSpanM": 2.31,
+    "newFrameSpringM": 3.1,
+    "newFrameRiseM": 1.0,
+    "newFrameCentresY": [
+      0.12,
+      1.32,
+      2.52,
+      3.72,
+      4.92,
+      6.12,
+      7.08
+    ],
+    "sourceExitIds": [
+      "TheColdStore:exit:0"
+    ],
+    "roofHighCoreTopM": 3.35
+  },
+  "queryGeometry": {
+    "path": "assets/room-archetypes/cold-grey-store-v1/geometry.json",
+    "sha256": "7775fa4357011e9a6ebbc6c171659b06d0ee0bdebd73b99b91b0cbfa4f7975ed"
+  },
+  "archetype": {
+    "archetypeId": "industrial.grey-cold-store",
+    "revision": 1,
+    "levelIds": [
+      "L8"
+    ],
+    "referenceContentIds": [
+      "TheColdStore"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/cold-grey-store-v1/geometry.json",
+      "sha256": "7775fa4357011e9a6ebbc6c171659b06d0ee0bdebd73b99b91b0cbfa4f7975ed"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.catwalk-return",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": -0.24,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.centre",
+        "approachAnchorId": "approach.catwalk-return"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.0,
+          "y": 3.6,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "approach.catwalk-return",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 0.31,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "standing.rear",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 6.55,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "standing.left",
+        "role": "standing",
+        "position": {
+          "x": -0.9,
+          "y": 3.6,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "standing.right",
+        "role": "standing",
+        "position": {
+          "x": 0.9,
+          "y": 3.6,
+          "h": 0.0
+        },
+        "supportId": "support.centre"
+      },
+      {
+        "anchorId": "landmark.closed-rear",
+        "role": "landmark",
+        "position": {
+          "x": 0.0,
+          "y": 7.2,
+          "h": 1.5
+        },
+        "supportId": null
+      },
+      {
+        "anchorId": "landmark.untied-arch",
+        "role": "landmark",
+        "position": {
+          "x": 0.0,
+          "y": 3.72,
+          "h": 4.1
+        },
+        "supportId": null
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "empty.roof-high-stock-core-left",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": -1.85,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "max": {
+            "x": -1.45,
+            "y": 6.6,
+            "h": 3.35
+          }
+        },
+        "contents": []
+      },
+      {
+        "zoneId": "empty.roof-high-stock-core-right",
+        "role": "item-reserved",
+        "bounds": {
+          "min": {
+            "x": 1.45,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "max": {
+            "x": 1.85,
+            "y": 6.6,
+            "h": 3.35
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "New local metres/one front orientation are authored interpretation, not recovered picture measurements.",
+      "The sole ForemansWalk return and every incoming Fork high/low/fight/payment/steam context remain exact/unbound. No direct Cooling connection, reciprocal edge or unbuilt world/catwalk support is supplied.",
+      "Original automatic coldStoreLooted flag and gainCoins(random(14,20)) remain unexecuted source data, not optional pickup. Empty architecture is not the later stripped state.",
+      "Roof-high stock, stamped blocks, oddments, lamps, workers, process/thermal/steam effects and all item/cast/stock contents remain empty reservations/unbuilt. Roof-following clearance witnesses do not certify a future item fit.",
+      "The fixed Cooling bent is not reused: its2.88m tie intersects intended high reservation cores. New untied frames are separately authored, with no modification/scaling/trimming of accepted old members.",
+      "Local h0 is not a mapped realm/assembly/SDK floor. No C6 schema/native/provider/campaign/source-entry/runtime/renderer/Pages or performance adoption."
+    ]
+  },
+  "originalSelectedArt": {
+    "contentId": "TheColdStore",
+    "levelId": "L8",
+    "passageIds": [
+      "TheColdStore"
+    ],
+    "physicalLocationId": "TheColdStore",
+    "disposition": {
+      "kind": "roof-high-grey-tallow-store",
+      "physicalLocationId": "TheColdStore",
+      "reason": "First-entry description of roof-high true-cornered stamped grey set-tallow blocks and ungleaned oddments: buckle, button and green-edge coin. Original automatic coldStoreLooted/coin grant immediately follows that description and remains intact, not optionalized. Later stripped stock is the same place. Stamp motifs, stock count, racks and aisle geometry are illustration choices."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L8/TheColdStore-v1.png",
+      "sha256": "74a3c6a04246b10155a04a3c45a257ec155a1188088b22dabeced613c0e7a0b9"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L8/TheColdStore/v1.record.json",
+      "sha256": "7ed64fa9d7420accd94e98851f78dadfd9b9b1f7ac3a21b663d17ea352d737c4"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer8-rendering-works.twee",
+      "span": {
+        "startLine": 837,
+        "endLine": 864
+      },
+      "fileSha256": "0f5cee509ff6c26c9e55509bf7579bc65c450084f7830e04fc86f62dbdf6e9df",
+      "gitBlob": "5764039f850a794fbb8826f3810fd6306e6c440b",
+      "passageSha256": "693c80948c64a194a39c281e390ee58647033d17cd563bfb232010a5abe9ed7a",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L8-TheColdStore.twee"
+    }
+  },
+  "localFloorId": "floor.cold-store.local",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheColdStore:exit:0",
+        "passageId": "TheColdStore",
+        "targetPassageId": "TheForemansWalk",
+        "expression": null,
+        "fromContentId": "TheColdStore",
+        "toContentId": "TheForemansWalk",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back along the catwalk\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer8-rendering-works.twee",
+          "line": 861
+        }
+      },
+      "portId": "port.catwalk-return",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "incomingSourceExits": [
+    {
+      "exitId": "TheConveyorFork:exit:0",
+      "passageId": "TheConveyorFork",
+      "targetPassageId": "TheColdStore",
+      "expression": null,
+      "fromContentId": "TheConveyorFork",
+      "toContentId": "TheColdStore",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [
+        "$coldStoreLooted"
+      ],
+      "actionLabel": "\"Across to the cold-store\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer8-rendering-works.twee",
+        "line": 791
+      }
+    },
+    {
+      "exitId": "TheConveyorFork:exit:2",
+      "passageId": "TheConveyorFork",
+      "targetPassageId": "TheColdStore",
+      "expression": null,
+      "fromContentId": "TheConveyorFork",
+      "toContentId": "TheColdStore",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [
+        "not ($coldStoreLooted)",
+        "$coins gte 22"
+      ],
+      "actionLabel": "\"The guarded way — pay the gorger-foreman its 22 coins, cross the gantry\"",
+      "precedingActionEffects": [
+        "$coins to $coins - 22"
+      ],
+      "source": {
+        "path": "src/layer8-rendering-works.twee",
+        "line": 801
+      }
+    },
+    {
+      "exitId": "TheConveyorFork:exit:3",
+      "passageId": "TheConveyorFork",
+      "targetPassageId": "TheColdStore",
+      "expression": null,
+      "fromContentId": "TheConveyorFork",
+      "toContentId": "TheColdStore",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [
+        "not ($coldStoreLooted)",
+        "$ductVented"
+      ],
+      "actionLabel": "\"The discreet way — walk the belt (the steam's vented, it runs cool)\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer8-rendering-works.twee",
+        "line": 806
+      }
+    },
+    {
+      "exitId": "TheConveyorFork:exit:4",
+      "passageId": "TheConveyorFork",
+      "targetPassageId": "TheColdStore",
+      "expression": null,
+      "fromContentId": "TheConveyorFork",
+      "toContentId": "TheColdStore",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [
+        "not ($coldStoreLooted)",
+        "not ($ductVented)"
+      ],
+      "actionLabel": "_tlbl",
+      "precedingActionEffects": [
+        "\"torso\" \"filth\" 18"
+      ],
+      "source": {
+        "path": "src/layer8-rendering-works.twee",
+        "line": 811
+      }
+    }
+  ],
+  "incomingSourceBindingStatus": "Unbound: no incoming Fork or outside approach/height is measured; distinct source contexts are not extra local ports.",
+  "originalEffects": [
+    {
+      "effectId": "TheColdStore:effect:0",
+      "passageId": "TheColdStore",
+      "macro": "set",
+      "source": "$coldStoreLooted to true",
+      "conditions": [
+        "not $coldStoreLooted"
+      ],
+      "trigger": "entry",
+      "line": 854
+    },
+    {
+      "effectId": "TheColdStore:effect:1",
+      "passageId": "TheColdStore",
+      "macro": "set",
+      "source": "_g to setup.gainCoins(random(14, 20))",
+      "conditions": [
+        "not $coldStoreLooted"
+      ],
+      "trigger": "entry",
+      "line": 855
+    }
+  ],
+  "actualSourceWitnesses": [
+    {
+      "sourceExitId": "TheColdStore:exit:0",
+      "actualOriginalLine": 860,
+      "originalLineSha256": "3c3ad66dfce473f2f5544437f8ee6d101c4f223cea1b8ee03a634f7acf09be00",
+      "exactOriginalLine": "<<link \"Back along the catwalk\">><<goto \"TheForemansWalk\">><</link>>\n",
+      "inheritedCatalogueLine": 861,
+      "catalogueMinusActual": 1
+    }
+  ],
+  "actualEffectWitnesses": [
+    {
+      "sourceEffectId": "TheColdStore:effect:0",
+      "actualOriginalLine": 853,
+      "originalLineSha256": "ef0351173b7a257a4d9e12ccce76e5b0815208ba501ed1c1e7172ed58cae7eaf",
+      "exactOriginalLine": "<<set $coldStoreLooted to true>>\n",
+      "inheritedCatalogueLine": 854,
+      "catalogueMinusActual": 1
+    },
+    {
+      "sourceEffectId": "TheColdStore:effect:1",
+      "actualOriginalLine": 854,
+      "originalLineSha256": "60798b6b248321d52584e382a806ce998191ec347f131ded056f0904eba4ade5",
+      "exactOriginalLine": "<<set _g to setup.gainCoins(random(14, 20))>>\n",
+      "inheritedCatalogueLine": 855,
+      "catalogueMinusActual": 1
+    }
+  ],
+  "sourceMechanics": {
+    "automaticColdStoreLootedFlagRetained": true,
+    "automaticRandom14Through20CoinCodeRetained": true,
+    "optionalPickupSubstitution": false,
+    "implemented": false,
+    "emptyGeometryIsNotStrippedState": true
+  },
+  "physicalApertures": [
+    {
+      "portId": "port.catwalk-return",
+      "widthM": 1.6,
+      "heightM": 2.7,
+      "guaranteedLaneWidthM": 1.0,
+      "guaranteedLaneHeightM": 2.4,
+      "outerMatingPlane": {
+        "x": 0.0,
+        "y": -0.24,
+        "h": 0.0
+      },
+      "inwardApproachAnchorId": "approach.catwalk-return",
+      "inwardSetbackM": 0.55,
+      "collarDepthM": 0.24,
+      "externalSupportSupplied": false
+    }
+  ],
+  "roofHighReservations": {
+    "emptyCoreTopM": 3.35,
+    "originalRoofHighStockRequirementRetained": true,
+    "fullCoolingBentReused": false,
+    "upperRoofFollowingStockShapeUnbuilt": true,
+    "verticalRoofWitnessesAreNotItemFitProof": true
+  },
+  "limits": [
+    "New local metres/one front orientation are authored interpretation, not recovered picture measurements.",
+    "The sole ForemansWalk return and every incoming Fork high/low/fight/payment/steam context remain exact/unbound. No direct Cooling connection, reciprocal edge or unbuilt world/catwalk support is supplied.",
+    "Original automatic coldStoreLooted flag and gainCoins(random(14,20)) remain unexecuted source data, not optional pickup. Empty architecture is not the later stripped state.",
+    "Roof-high stock, stamped blocks, oddments, lamps, workers, process/thermal/steam effects and all item/cast/stock contents remain empty reservations/unbuilt. Roof-following clearance witnesses do not certify a future item fit.",
+    "The fixed Cooling bent is not reused: its2.88m tie intersects intended high reservation cores. New untied frames are separately authored, with no modification/scaling/trimming of accepted old members.",
+    "Local h0 is not a mapped realm/assembly/SDK floor. No C6 schema/native/provider/campaign/source-entry/runtime/renderer/Pages or performance adoption."
+  ]
+}

@@ -1,0 +1,159 @@
+{
+  "archetypeId": "industrial.grey-cold-store",
+  "revision": 1,
+  "levelIds": [
+    "L8"
+  ],
+  "referenceContentIds": [
+    "TheColdStore"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/cold-grey-store-v1/geometry.json",
+    "sha256": "7775fa4357011e9a6ebbc6c171659b06d0ee0bdebd73b99b91b0cbfa4f7975ed"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.catwalk-return",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -0.24,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.centre",
+      "approachAnchorId": "approach.catwalk-return"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 3.6,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "approach.catwalk-return",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.31,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.rear",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 6.55,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.left",
+      "role": "standing",
+      "position": {
+        "x": -0.9,
+        "y": 3.6,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "standing.right",
+      "role": "standing",
+      "position": {
+        "x": 0.9,
+        "y": 3.6,
+        "h": 0.0
+      },
+      "supportId": "support.centre"
+    },
+    {
+      "anchorId": "landmark.closed-rear",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 7.2,
+        "h": 1.5
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "landmark.untied-arch",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 3.72,
+        "h": 4.1
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty.roof-high-stock-core-left",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.85,
+          "y": 0.6,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.45,
+          "y": 6.6,
+          "h": 3.35
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.roof-high-stock-core-right",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": 1.45,
+          "y": 0.6,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.85,
+          "y": 6.6,
+          "h": 3.35
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New local metres/one front orientation are authored interpretation, not recovered picture measurements.",
+    "The sole ForemansWalk return and every incoming Fork high/low/fight/payment/steam context remain exact/unbound. No direct Cooling connection, reciprocal edge or unbuilt world/catwalk support is supplied.",
+    "Original automatic coldStoreLooted flag and gainCoins(random(14,20)) remain unexecuted source data, not optional pickup. Empty architecture is not the later stripped state.",
+    "Roof-high stock, stamped blocks, oddments, lamps, workers, process/thermal/steam effects and all item/cast/stock contents remain empty reservations/unbuilt. Roof-following clearance witnesses do not certify a future item fit.",
+    "The fixed Cooling bent is not reused: its2.88m tie intersects intended high reservation cores. New untied frames are separately authored, with no modification/scaling/trimming of accepted old members.",
+    "Local h0 is not a mapped realm/assembly/SDK floor. No C6 schema/native/provider/campaign/source-entry/runtime/renderer/Pages or performance adoption."
+  ]
+}
