@@ -103,13 +103,20 @@ The [complete organic pair](docs/reviews/2026-11-29-a5-l7-organic-pair.md)
 brings the measured authoring catalogue to twelve forms. Surgery and Stillborn
 share fixed components while retaining different enclosures and original source
 behavior as unexecuted data. Their floors remain independent and contents empty.
+The [first industrial profile](docs/reviews/2026-11-29-a5-l8-first.md) adds
+Cooling as the thirteenth measured form. Its dry floor, iron structure and two
+source-associated doors are checked locally; ColdStore remains a separate
+proposal pending the second profile.
 The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
 joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed
 source condition and unbuilt boundary. Its
 [first native adapter example](docs/reviews/2026-11-29-c69-bundle-first.md)
-walks to a real hub–Lime seam, restores there and continues. The broader native
-movement matrix is next; geometry alone grants no story permission.
+walks to a real hub–Lime seam, restores there and continues. The
+[complete native matrix](docs/reviews/2026-11-29-c69-bundle-matrix.md) now checks
+all three mates in both directions under four proper turns, including full
+lanes, bent movement and complete seam restores. Geometry grants no story
+permission. Seeded placement of this bundle is the next bounded pure project.
 
 The accepted foundation already supplies constrained seeded overmaps for all
 nine levels, source/gate/provenance ledgers and spoiler-safe overmap/location UI.
