@@ -1,0 +1,284 @@
+{
+  "schemaVersion": 1,
+  "profile": "u4-fixed-c6-fixture-review-v1",
+  "scope": "test-only",
+  "label": "Development review of the accepted C6.1 TEST-ONLY producer fixture. Two rectangular bays; no adopted A5 geometry, rendered mesh, SDK provider or authored gameplay.",
+  "producerCommit": "c81251909c8fbc0bf844540110127494f14d52c6",
+  "adoptedBaseline": "bdcf628a5d6ae8becfe19f4715a8c7baba001973",
+  "inputHashPolicy": "SHA256 of fixed UTF-8/LF Git blob text. Only Git Windows-checkout CRLF is normalized; JSON content and both original seeds are unchanged.",
+  "inputFiles": [
+    {
+      "path": "source/room-library/fixtures/test-only-c6-1/world.json",
+      "gitLFBytes": 105514,
+      "sha256": "95c166fe795b2b9a8a75664139ad55b93a05e902be1c9df82008026f22ab6e8f"
+    },
+    {
+      "path": "source/room-library/fixtures/test-only-c6-1/library.json",
+      "gitLFBytes": 1148874,
+      "sha256": "eab5d700200d9c0205315e0c73a9d4f0c389be0e43b6844cc9e2fbe0338f98e7"
+    },
+    {
+      "path": "source/room-library/fixtures/test-only-c6-1/assembly.json",
+      "gitLFBytes": 1525838,
+      "sha256": "bdf01ea016a1b3501b5a41c43712a1fe3295da00b3c15728d8b0b609c3a988c0"
+    },
+    {
+      "path": "source/room-library/fixtures/test-only-c6-1/report.json",
+      "gitLFBytes": 10207,
+      "sha256": "eb1674ec07ef77ddb86bef763336d3b692780f8e8622031e6d4547b607484cc1"
+    }
+  ],
+  "world": {
+    "worldId": "world:a720f6d35eca3d69dbd6d80fa4098592adaa83879042af986f764540ff8e9a05",
+    "seed": "c6-fixture-world"
+  },
+  "libraryId": "room-library:c268292eb06af820a4d245142ff5a295298ccfc362f8543eb34325f4463839fd",
+  "originalAssembly": {
+    "assemblyId": "assembly:b9492b7497d194ccb465c0691d78180422cb74fcc8a818c8b9d32c75ee99dcfd",
+    "seed": "c6-fixture-assembly",
+    "placements": [
+      {
+        "physicalLocationId": "TheDeadLetterDrain",
+        "position": {
+          "h": 1,
+          "x": 190,
+          "y": 212
+        },
+        "quarterTurn": 3,
+        "chunkId": "chunk:23339fe38ed5967f5a040c564d1e752822f0ba13e99d9e29b7e691a3a8d5f515",
+        "floorBindings": [
+          {
+            "assemblyFloorId": "floor:25973785d989add84bd84513c84ddc23b772db4700b55370ce4943a3e1a5bc9c",
+            "elevationM": 1,
+            "localFloorId": "floor.ground"
+          }
+        ]
+      },
+      {
+        "physicalLocationId": "TheLimeVault",
+        "position": {
+          "h": 1,
+          "x": 184,
+          "y": 212
+        },
+        "quarterTurn": 3,
+        "chunkId": "chunk:23339fe38ed5967f5a040c564d1e752822f0ba13e99d9e29b7e691a3a8d5f515",
+        "floorBindings": [
+          {
+            "assemblyFloorId": "floor:25973785d989add84bd84513c84ddc23b772db4700b55370ce4943a3e1a5bc9c",
+            "elevationM": 1,
+            "localFloorId": "floor.ground"
+          }
+        ]
+      }
+    ]
+  },
+  "comparisonAssembly": {
+    "assemblyId": "assembly:c77af24259c59b4975517e5e8b7f81a76511f705abfdfa7c5ca001a6c2a2de8f",
+    "seed": "variation-0",
+    "canonicalCompleteSHA256": "9b4ee523360212e1b5387081443390c14a726caf1287f71ca97981351f94470c",
+    "placements": [
+      {
+        "physicalLocationId": "TheDeadLetterDrain",
+        "position": {
+          "x": 35,
+          "y": 102,
+          "h": 1
+        },
+        "quarterTurn": 2,
+        "chunkId": "chunk:d92b7b5d70d28a2b6c2beee7f46ccdf56599da8735c3a7f779de9c6932c31fc8",
+        "floorBindings": [
+          {
+            "localFloorId": "floor.ground",
+            "assemblyFloorId": "floor:9209545638ce4661cd4637142a3791f95aa4dcf42f206eb6d440aef80b7f4072",
+            "elevationM": 1
+          }
+        ]
+      },
+      {
+        "physicalLocationId": "TheLimeVault",
+        "position": {
+          "x": 35,
+          "y": 108,
+          "h": 1
+        },
+        "quarterTurn": 2,
+        "chunkId": "chunk:d92b7b5d70d28a2b6c2beee7f46ccdf56599da8735c3a7f779de9c6932c31fc8",
+        "floorBindings": [
+          {
+            "localFloorId": "floor.ground",
+            "assemblyFloorId": "floor:9209545638ce4661cd4637142a3791f95aa4dcf42f206eb6d440aef80b7f4072",
+            "elevationM": 1
+          }
+        ]
+      }
+    ]
+  },
+  "sourceAccounting": {
+    "selectedReferences": 187,
+    "canonicalPlaces": 187,
+    "passageDispositions": 245,
+    "sourcePassages": 245,
+    "campaignPlacePassages": 205,
+    "sourceExits": 688,
+    "dynamicExits": 42,
+    "sourceEffects": 950,
+    "campaignRoutes": 544
+  },
+  "perLevel": [
+    {
+      "levelId": "L1",
+      "title": "The Storm Drains",
+      "canonicalPlaces": 22,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 63
+      }
+    },
+    {
+      "levelId": "L2",
+      "title": "The Trunk Mains",
+      "canonicalPlaces": 21,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 60
+      }
+    },
+    {
+      "levelId": "L3",
+      "title": "The Old Drains",
+      "canonicalPlaces": 20,
+      "boundPlaces": 2,
+      "outgoing": {
+        "bound": 2,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 58
+      }
+    },
+    {
+      "levelId": "L4",
+      "title": "The Drowned Galleries",
+      "canonicalPlaces": 23,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 70
+      }
+    },
+    {
+      "levelId": "L5",
+      "title": "The Hellmouth / Throat",
+      "canonicalPlaces": 4,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 2,
+        "unbound": 9
+      }
+    },
+    {
+      "levelId": "L6",
+      "title": "The Shambles",
+      "canonicalPlaces": 27,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 74
+      }
+    },
+    {
+      "levelId": "L7",
+      "title": "The Belly of the Beast",
+      "canonicalPlaces": 25,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 74
+      }
+    },
+    {
+      "levelId": "L8",
+      "title": "The Rendering Works",
+      "canonicalPlaces": 23,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 68
+      }
+    },
+    {
+      "levelId": "L9",
+      "title": "The Sulphur Deep",
+      "canonicalPlaces": 22,
+      "boundPlaces": 0,
+      "outgoing": {
+        "bound": 0,
+        "co-located": 0,
+        "story-only": 0,
+        "unbound": 64
+      }
+    }
+  ],
+  "queryEvidence": {
+    "uniqueQueryFiles": 1,
+    "queryUTF8Bytes": 4372,
+    "instances": 2,
+    "chunks": 1,
+    "visualClosureAdopted": false,
+    "queryHashMeaning": "Only the strict query sidecar; rendered mesh/material closure needs separate selected hashes.",
+    "boundDirectedPaths": 2,
+    "pathMeaning": "Transformed assembly query metres {x,y,h}; first/last are the from/to story anchors. Bound paths stay in one declared chunk/common assembly floor, without executing source triggers.",
+    "limits": {
+      "attemptLimit": 32,
+      "extentM": 256,
+      "pathCheckLimit": 8192
+    }
+  },
+  "diagnostics": {
+    "producer": 770,
+    "reviewTotal": 1495
+  },
+  "comparison": {
+    "changes": 10,
+    "sourceIdentityChanges": 0,
+    "placeChanges": 2,
+    "routeContextChanges": 8,
+    "note": "Two bound route paths and six still-unbound endpoint-context rows differ. Changed endpoint metadata is not an additional connection."
+  },
+  "limitations": [
+    "The actual fixed producer input is a labelled test fixture; its bay does not stand in for accepted LimeVault/A5 geometry.",
+    "World routes (544), full source exits (688), dynamic exits (42) and passage dispositions (245) are distinct ledgers, not geometric door counts.",
+    "geometryPath is an ordered conservative query witness in assembly metres. physicalFloorId and endpoint chunk/local-floor records are declared references, not SDK movement or a source-entry trigger.",
+    "Projection checks consumed shapes/references; the offline capture separately calls public C6 validators. Neither constitutes installed native validation, rendered-geometry proof or gameplay.",
+    "Complete development knowledge is separate from the spoiler-safe player overmap. No travel, gates, items, story effects or phone/Pages changes.",
+    "No images or active browser content. Static text output has not been visually or browser-layout reviewed."
+  ],
+  "outputs": [
+    {
+      "path": "overview.html",
+      "gitLFBytes": 2490903,
+      "sha256": "ce61c4946585c64b84d0981a5c587ae8affbb6f15408b5aff1c54964201bbf81"
+    },
+    {
+      "path": "seed-comparison.html",
+      "gitLFBytes": 4997866,
+      "sha256": "06dac8853242f8d05e1e254d26b572069344d2efb27d48edca04b65e826cd8ae"
+    }
+  ]
+}

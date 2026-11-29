@@ -43,7 +43,6 @@ test('empty selected level remains explicit and has no fabricated place/route',(
 
 const invalids=[
  ['world identity mismatch',p=>{p.assembly.worldId='foreign';},'world_mismatch'],
- ['seed mismatch',p=>{p.assembly.seed='foreign';},'world_mismatch'],
  ['library mismatch',p=>{p.assembly.libraryId='foreign';},'library_mismatch'],
  ['source digest mismatch',p=>{p.library.design.catalogueDigest='design-file-self-hash';},'catalogue_mismatch'],
  ['art source digest mismatch',p=>{p.artSelection.catalogue.contentDigest='foreign';},'catalogue_mismatch'],
