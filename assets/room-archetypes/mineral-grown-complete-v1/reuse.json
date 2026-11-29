@@ -1,0 +1,253 @@
+{
+  "profile": "artist-independent-mineral-component-pair-v1",
+  "originalSharedBuffer": {
+    "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+    "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3"
+  },
+  "originalModuleRecords": {
+    "path": "assets/room-archetypes/mineral-crust-kit-v1/modules.json",
+    "sha256": "d8054d6d1568e1d707d9cf0a3074c3948195a3c56d0fd46e6d24d7ed93b257ba"
+  },
+  "commonModuleIds": [
+    "mineral.basal-slab-4800",
+    "mineral.threshold-strip-2400"
+  ],
+  "commonPrimitiveRecords": [
+    {
+      "partId": "basal-slab-4800",
+      "primitive": {
+        "attributes": {
+          "POSITION": 0,
+          "NORMAL": 1,
+          "TEXCOORD_0": 2
+        },
+        "indices": 3
+      },
+      "geometrySha256": "61ca8086f799d575489591ff44fcbbba846ea962d8f0ca758be7b96fac16f592",
+      "role": "floor",
+      "byteRange": [
+        0,
+        912
+      ]
+    },
+    {
+      "partId": "threshold-strip-2400",
+      "primitive": {
+        "attributes": {
+          "POSITION": 4,
+          "NORMAL": 5,
+          "TEXCOORD_0": 6
+        },
+        "indices": 7
+      },
+      "geometrySha256": "a967af8132e1cafc7b1d45ce81548e524ba3f31e5257f61ecfe5376396163e5d",
+      "role": "floor",
+      "byteRange": [
+        912,
+        1824
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "profileId": "crust-cold-shelf-v1",
+      "contentId": "TheCrust",
+      "sharedInstances": [
+        {
+          "instanceId": "floor.core",
+          "moduleId": "mineral.basal-slab-4800",
+          "position": {
+            "x": 0.0,
+            "y": 2.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.near",
+          "moduleId": "mineral.threshold-strip-2400",
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.far",
+          "moduleId": "mineral.threshold-strip-2400",
+          "position": {
+            "x": 0.0,
+            "y": 4.8,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "rim.right-0",
+          "moduleId": "mineral.scalloped-rim-1200",
+          "position": {
+            "x": 2.4,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "rim.left-0",
+          "moduleId": "mineral.scalloped-rim-1200",
+          "position": {
+            "x": -2.4,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "rim.right-1",
+          "moduleId": "mineral.scalloped-rim-1200",
+          "position": {
+            "x": 2.4,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "rim.left-1",
+          "moduleId": "mineral.scalloped-rim-1200",
+          "position": {
+            "x": -2.4,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "rim.right-2",
+          "moduleId": "mineral.scalloped-rim-1200",
+          "position": {
+            "x": 2.4,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "rim.left-2",
+          "moduleId": "mineral.scalloped-rim-1200",
+          "position": {
+            "x": -2.4,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "rim.right-3",
+          "moduleId": "mineral.scalloped-rim-1200",
+          "position": {
+            "x": 2.4,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "rim.left-3",
+          "moduleId": "mineral.scalloped-rim-1200",
+          "position": {
+            "x": -2.4,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "crust-ridge.0",
+          "moduleId": "mineral.low-crust-ridge-1200",
+          "position": {
+            "x": 1.7,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "crust-ridge.1",
+          "moduleId": "mineral.low-crust-ridge-1200",
+          "position": {
+            "x": 1.7,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        }
+      ]
+    },
+    {
+      "profileId": "yellowhall-grown-vault-v1",
+      "contentId": "TheYellowHall",
+      "sharedInstances": [
+        {
+          "instanceId": "floor.core-0",
+          "moduleId": "mineral.basal-slab-4800",
+          "position": {
+            "x": 0.0,
+            "y": 2.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0,
+          "materialSlot": "main"
+        },
+        {
+          "instanceId": "floor.core-1",
+          "moduleId": "mineral.basal-slab-4800",
+          "position": {
+            "x": 0.0,
+            "y": 7.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0,
+          "materialSlot": "main"
+        },
+        {
+          "instanceId": "collar.castle-gate",
+          "moduleId": "mineral.threshold-strip-2400",
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0,
+          "materialSlot": "front"
+        },
+        {
+          "instanceId": "collar.court",
+          "moduleId": "mineral.threshold-strip-2400",
+          "position": {
+            "x": 0.0,
+            "y": 9.6,
+            "h": 0.0
+          },
+          "quarterTurn": 2,
+          "materialSlot": "back"
+        },
+        {
+          "instanceId": "collar.sulphur-hoard",
+          "moduleId": "mineral.threshold-strip-2400",
+          "position": {
+            "x": 2.4,
+            "y": 4.8,
+            "h": 0.0
+          },
+          "quarterTurn": 1,
+          "materialSlot": "hoard"
+        }
+      ],
+      "uniqueWorldMeshCount": 670
+    }
+  ],
+  "wholeFormReuseProved": false,
+  "scope": "Exact basal/threshold component bytes/accessors across two independent source locations. Hall-only material phases do not edit the first geometry, UVs or skins. New grown geometry is unique; construction-template repetition is not extra buffer reuse. No shared floor, shortcut, native/runtime/performance or whole-form adoption."
+}

@@ -1,0 +1,222 @@
+{
+  "archetypeId": "mineral.grown-yellow-hall",
+  "revision": 1,
+  "levelIds": [
+    "L9"
+  ],
+  "referenceContentIds": [
+    "TheYellowHall"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/yellowhall-grown-vault-v1/geometry.json",
+    "sha256": "3b08f49bb5845b0b4b8742cbfcb2237de005bcc40eea5d3dae8b7e8d1c8eca6f"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.castle-gate",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": -0.3,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": -1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.longitudinal",
+      "approachAnchorId": "approach.castle-gate"
+    },
+    {
+      "portId": "port.sulphur-hoard",
+      "kind": "walk",
+      "position": {
+        "x": 2.7,
+        "y": 4.8,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 1,
+        "y": 0
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.hoard-side",
+      "approachAnchorId": "approach.sulphur-hoard"
+    },
+    {
+      "portId": "port.court",
+      "kind": "walk",
+      "position": {
+        "x": 0.0,
+        "y": 9.9,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 0,
+        "y": 1
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.longitudinal",
+      "approachAnchorId": "approach.court"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.0,
+        "y": 4.8,
+        "h": 0.0
+      },
+      "supportId": "support.longitudinal"
+    },
+    {
+      "anchorId": "approach.castle-gate",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 0.25,
+        "h": 0.0
+      },
+      "supportId": "support.longitudinal"
+    },
+    {
+      "anchorId": "approach.sulphur-hoard",
+      "role": "standing",
+      "position": {
+        "x": 1.6,
+        "y": 4.8,
+        "h": 0.0
+      },
+      "supportId": "support.hoard-side"
+    },
+    {
+      "anchorId": "approach.court",
+      "role": "standing",
+      "position": {
+        "x": 0.0,
+        "y": 9.35,
+        "h": 0.0
+      },
+      "supportId": "support.longitudinal"
+    },
+    {
+      "anchorId": "standing.left",
+      "role": "standing",
+      "position": {
+        "x": -0.4,
+        "y": 4.8,
+        "h": 0.0
+      },
+      "supportId": "support.longitudinal"
+    },
+    {
+      "anchorId": "standing.right",
+      "role": "standing",
+      "position": {
+        "x": 0.4,
+        "y": 4.8,
+        "h": 0.0
+      },
+      "supportId": "support.longitudinal"
+    },
+    {
+      "anchorId": "landmark.grown-vault",
+      "role": "landmark",
+      "position": {
+        "x": 0.0,
+        "y": 4.8,
+        "h": 4.9
+      },
+      "supportId": null
+    },
+    {
+      "anchorId": "landmark.fused-column",
+      "role": "landmark",
+      "position": {
+        "x": 2.3,
+        "y": 2.6,
+        "h": 3.5
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "empty.furniture",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": 3.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": -1.25,
+          "y": 5.8,
+          "h": 1.1
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.chandelier-0",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -0.45,
+          "y": 2.0,
+          "h": 3.3
+        },
+        "max": {
+          "x": 0.45,
+          "y": 2.8,
+          "h": 4.3
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.chandelier-1",
+      "role": "item-reserved",
+      "bounds": {
+        "min": {
+          "x": -0.45,
+          "y": 6.8,
+          "h": 3.3
+        },
+        "max": {
+          "x": 0.45,
+          "y": 7.6,
+          "h": 4.3
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "All Hall dimensions, source-associated opening orientations and metre datums are new authored interpretation, not recovered image measurements.",
+    "Crust and YellowHall are independent source locations, not neighbors; no direct shortcut, common world floor or invented reciprocal source edge.",
+    "Three original Hall directions and all CastleGate/SulphurHoard/Court/CourtCleared incoming conditions/effects remain exact unexecuted data. No fire-gate permission or source entry is supplied.",
+    "The Hall has continuous same-substance grown floor/cove/columns/wall/vault. Furniture, chandeliers, fine ornament, cast, items, source chemistry/light/heat/motion are empty reservations/unbuilt.",
+    "Only named finite support regions and separate body/full1x2.4m lane envelopes are admitted; all outer counterpart support remains unbound.",
+    "Local h0 is not narrative L9 elevation, shared assembly/native floor or SDK datum. The immutable shelf retains its separate physical.65m top/query-air h3 domain.",
+    "Exact shared geometry bytes/accessors are distinct from the whole reachable old buffer and unique Hall bytes. No scaling/mirroring/trimming or edits to old geometry/skins. Material phase skins are new Hall-only paint.",
+    "No C6 input/schema/native/provider, runtime selector/source action, renderer/Pages/campaign expansion or performance/whole-form claim. Human skin/tiling and rendered conformance remain open."
+  ]
+}
