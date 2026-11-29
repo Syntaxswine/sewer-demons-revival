@@ -4,7 +4,7 @@ import {readFileSync,writeFileSync,mkdtempSync,mkdirSync,readdirSync,rmSync,link
 import {join,resolve,relative,isAbsolute,sep,dirname} from 'node:path';import {tmpdir} from 'node:os';import {fileURLToPath} from 'node:url';import {spawnSync} from 'node:child_process';import {createHash} from 'node:crypto';
 import {projectRoomSetComparison} from 'sewer-demons-revival/room-review/room-set';
 import {getReviewedRoomSetInput,createReviewedRoomSetPacket,getReviewedRoomSetExample,digestRoomData} from 'sewer-demons-revival/room-library';
-import {createRoomSetReport,renderRoomSetComparison,ROOM_SET_REPORT_SOURCE} from '../../packages/room-review/room-set-report.mjs';
+import {createRoomSetReport,renderRoomSetComparison,RoomSetReportError,ROOM_SET_REPORT_SOURCE} from '../../packages/room-review/room-set-report.mjs';
 import {loadFixedRoomSetPacket} from '../../tools/room-review/room-set-input.mjs';
 import {writeRoomSetReport,verifyPreservedRoomReview,REPORT_FOLDER,REPORT_PATHS} from '../../tools/room-review/room-set-report-files.mjs';
 const root=fileURLToPath(new URL('../../',import.meta.url)),fixed=loadFixedRoomSetPacket(),packet=fixed.packet;
@@ -202,4 +202,35 @@ test('bounded capture rejects a dangling output link without creating its target
 
 test('malformed consumed page containers refuse with the presentation error before partial render',()=>{
  for(const change of [v=>{v.counts=null;},v=>{v.sourceCoverage=null;},v=>{v.levels=null;},v=>{v.forms[0].contentBindings[0].portBindings=null;},v=>{v.forms[0].references[0].image=null;},v=>{v.forms[0].relations=null;},v=>{v.forms[0].unresolved[0].sourceExitIds=null;}]){const v=clone();change(v);assert.throws(()=>renderRoomSetComparison(v),{code:'invalid_report_view'});}
+});
+
+// Direct-renderer presentation probes; complete-packet authentication stays in
+// createRoomSetReport/the public model. All valid pack files remain unchanged.
+const budgetRefusal=fn=>assert.throws(fn,error=>error instanceof RoomSetReportError&&error.code==='invalid_report_view'&&error.message==='Presentation text budget exceeded.');
+
+test('direct renderer counts one oversized property name before copying/rendering it',()=>{
+ const v=clone();v.identity['x'.repeat(4000001)]='value';
+ budgetRefusal(()=>renderRoomSetComparison(v));
+ assert.equal(Object.isFrozen(v),false);assert.equal(Object.keys(v.identity).at(-1).length,4000001);
+});
+
+test('direct renderer accumulates property-name text across several individually bounded keys',()=>{
+ const v=clone();for(let i=0;i<3;i++)v.identity['key'+i+'x'.repeat(1400000)]=null;
+ assert.ok(Object.keys(v.identity).every(k=>k.length<4000000));
+ budgetRefusal(()=>renderRoomSetComparison(v));
+});
+
+test('property names and string values share one presentation text budget',()=>{
+ const v=clone();v.identity['x'.repeat(2000000)]='y'.repeat(2000000);
+ budgetRefusal(()=>renderRoomSetComparison(v));
+});
+
+test('oversized-key refusal neither evaluates its getter nor reads ignored resources',()=>{
+ const v=clone();let reads=0;Object.defineProperty(v.identity,'x'.repeat(4000001),{enumerable:true,get(){reads++;throw Error('key getter executed');}});
+ Object.defineProperty(v,'resources',{enumerable:true,get(){reads++;throw Error('ignored resources read');}});
+ budgetRefusal(()=>renderRoomSetComparison(v));assert.equal(reads,0);
+});
+
+test('every null form slot refuses with the coded presentation error before ID access',()=>{
+ for(let i=0;i<6;i++){const v=clone();v.forms[i]=null;assert.throws(()=>renderRoomSetComparison(v),error=>error instanceof RoomSetReportError&&error.code==='invalid_report_view');}
 });
