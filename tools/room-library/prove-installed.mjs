@@ -7,7 +7,7 @@ import {resolve,dirname,join,basename,sep} from 'node:path';
 import {fileURLToPath} from 'node:url';
 import {tmpdir} from 'node:os';
 import {createHash} from 'node:crypto';
-const args=process.argv.slice(2);assert.ok(args.length===2&&args[0]==='--core-archive','Supply --core-archive PATH for the byte-reviewed core.');
+const supplied=process.argv.slice(2),setExample=supplied.includes('--set-example'),args=supplied.filter(a=>a!=='--set-example');assert.ok(supplied.filter(a=>a==='--set-example').length<=1&&args.length===2&&args[0]==='--core-archive','Supply --core-archive PATH, optionally --set-example.');
 const root=realpathSync(resolve(dirname(fileURLToPath(import.meta.url)),'../..')),core=realpathSync(resolve(args[1]));
 const hash=b=>createHash('sha256').update(b).digest('hex');assert.equal(hash(readFileSync(core)),'4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20');
 const parent=join(root,'tmp');mkdirSync(parent,{recursive:true});assert.equal(lstatSync(parent).isSymbolicLink(),false);assert.equal(realpathSync(parent),parent);
@@ -31,7 +31,7 @@ try{
   const coreMetadata=['package.json','package-provenance.json'].map(path=>{const bytes=execFileSync('tar',['-xOf',coreTar,'package/'+path],{windowsHide:true,maxBuffer:4_000_000,timeout:30_000});return {path,bytes:bytes.length,sha256:hash(bytes)};});
   writeFileSync(join(consumer,'proof-input.json'),JSON.stringify({gameFiles,coreMetadata}));
   const replay=join(task,'replay');mkdirSync(replay);
-  const proofSources=['installed-consumer.mjs','native-scenario.mjs','native-contacts.mjs','joining-fixture.mjs','joining-scenario.mjs','form-native-scenario.mjs','prove-installed.mjs'].map(name=>{
+  const proofSources=['installed-consumer.mjs','native-scenario.mjs','native-contacts.mjs','joining-fixture.mjs','joining-scenario.mjs','form-native-scenario.mjs',...(setExample?['set-native-example.mjs']:[]),'prove-installed.mjs'].map(name=>{
     const source=join(root,'tools/room-library',name),bytes=readFileSync(source);copyFileSync(source,join(replay,name));
     if(name!=='prove-installed.mjs')copyFileSync(source,join(consumer,name));return {path:'replay/'+name,sha256:hash(bytes),bytes:bytes.length};
   });
@@ -42,11 +42,12 @@ try{
       verify:'Verify retained archive, proof-source and consumer-input hashes before use.',
       prepare:'Copy package.json, proof-input.json and all replay scripts except prove-installed.mjs into that fresh consumer.',
       install:['npm','install','--offline','--ignore-scripts','--package-lock=false','--no-audit','--no-fund','--legacy-peer-deps','<absolute retained core archive>','<absolute retained game archive>'],
-      launch:['node','installed-consumer.mjs'],endCondition:'Proof exits; preserve outputs, then remove the owned consumer/cache.',
-      sourceRerun:{workingDirectory:'Exact offered source checkout, not this replay folder.',launch:['node','tools/room-library/prove-installed.mjs','--core-archive','<absolute retained core archive>']}}
+      launch:['node','installed-consumer.mjs',...(setExample?['--set-example']:[])],endCondition:'Proof exits; preserve outputs, then remove the owned consumer/cache.',
+      sourceRerun:{workingDirectory:'Exact offered source checkout, not this replay folder.',launch:['node','tools/room-library/prove-installed.mjs','--core-archive','<absolute retained core archive>',...(setExample?['--set-example']:[])]}}
   },null,2)+'\n');
-  console.log(run(['installed-consumer.mjs'],consumer).trim());
+  console.log(run(['installed-consumer.mjs',...(setExample?['--set-example']:[])],consumer).trim());
   for(const name of ['native-evidence.json','native-definition.json','native-contact-evidence.json','joining-checkpoints.json','joining-report.json','form-native-checkpoints.json','form-native-pilot.json','installed-report.json'])copyFileSync(join(consumer,name),join(task,name));
+  if(setExample)for(const name of ['set-identity.json','set-example-checkpoints.json','set-example-report.json'])copyFileSync(join(consumer,name),join(task,name));
   for(const [produced,saved]of [['native-evidence.json','early-query.json'],['native-definition.json','early-definition.json'],['native-contact-evidence.json','contacts.json']]){
     const reference=join(root,'source/room-library/evidence/a5-native',saved);
     if(existsSync(reference))assert.equal(hash(readFileSync(join(task,produced))),hash(readFileSync(reference)),'Committed native checkpoint drift: '+saved);
@@ -58,6 +59,10 @@ try{
   for(const [produced,saved]of [['form-native-checkpoints.json','checkpoints.json'],['form-native-pilot.json','report.json']]){
     const reference=join(root,'source/room-library/evidence/a5-sump-native',saved);
     if(existsSync(reference))assert.equal(hash(readFileSync(join(task,produced))),hash(readFileSync(reference)),'Committed Sump pilot drift: '+saved);
+  }
+  if(setExample)for(const [produced,saved]of [['set-identity.json','set-identity.json'],['set-example-checkpoints.json','checkpoints.json'],['set-example-report.json','report.json']]){
+    const reference=join(root,'source/room-library/evidence/native-set-interface',saved);
+    if(existsSync(reference))assert.equal(hash(readFileSync(join(task,produced))),hash(readFileSync(reference)),'Committed first native-set example drift: '+saved);
   }
   const report=JSON.parse(readFileSync(join(task,'installed-report.json'),'utf8'));
   report.archives={core:{path:'archives/'+basename(coreTar),sha256:hash(readFileSync(coreTar)),bytes:readFileSync(coreTar).length},game:{path:'archives/'+basename(gameTar),sha256:hash(readFileSync(gameTar)),bytes:readFileSync(gameTar).length}};
