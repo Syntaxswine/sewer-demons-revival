@@ -4,6 +4,7 @@ import {getReviewedRoomSetInput,validateReviewedRoomSetInput,reviewedRoomSetSele
 import {inspectRoomPaths} from './local-paths.mjs';
 import {validateRoomGeometry,validateArchetypeGeometry,transformPoint,transformBox,rotatePoint} from './geometry.mjs';
 import {segmentClear} from './paths.mjs';
+import {isPromise} from 'node:util/types';
 import {data,fields,need,freeze,hashData,canonical,ROOM_LIMITS,ROOM_BODY_PROFILE,RoomLibraryError} from './data.mjs';
 const pin=reviewedRoomSetSelection;
 const defaultContext=freeze({selectionId:pin.selectionId,libraryId:pin.expected.libraryId});
@@ -82,7 +83,13 @@ export function createReviewedRoomSetStore(supplied={}){
   const refusal=error=>{const e=error instanceof RoomLibraryError?error:new RoomLibraryError('ROOM_SET_REFUSED','/');return freeze({ok:false,code:e.code,diagnostics:e.diagnostics});};
   function commit(make){
     if(busy)return refusal(new RoomLibraryError('REENTRANT_ROOM_SET','/'));busy=true;
-    try{const candidate=make(),saved=canonical(candidate);let result;try{result=persist(saved);}catch{need(false,'PERSISTENCE_FAILED','/persist');}
+    try{const candidate=make(),saved=canonical(candidate);let result;try{result=persist(saved);
+        // Observe actual Promises without awaiting/adopting their result. Both
+        // handlers discard the value, so a rejected write cannot escape later
+        // or turn its derived observation into another rejected Promise. Do not
+        // inspect/assimilate arbitrary thenables or overridden .then/.catch.
+        if(isPromise(result))void Promise.prototype.then.call(result,()=>{},()=>{});
+      }catch{need(false,'PERSISTENCE_FAILED','/persist');}
       need(result===true,'PERSISTENCE_REFUSED','/persist');accepted=candidate;return freeze({ok:true,packet:accepted});
     }catch(error){return refusal(error);}finally{busy=false;}
   }
