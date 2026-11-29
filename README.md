@@ -120,6 +120,11 @@ three distinct source directions. Their shared basal/threshold pieces transfer
 no story effect, floor placement or shortcut. The next
 [reuse shortlist](docs/contracts/room-reuse-shortlist-v1.md) tests how this kit
 can serve additional independent source locations before new shell production.
+Its [early six-location shortlist](docs/reviews/2026-11-29-a5-reuse-shortlist.md)
+keeps one conditional shell match, three configuration candidates and two
+unsupported cases distinct. The next
+[TallowStore pilot](docs/contracts/tallow-template-reuse-v1.md) will test two
+source bindings over the unchanged Cooling template, with contents still empty.
 The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
 now has [complete fourteen-form pure evidence](docs/reviews/2026-11-29-c611-fourteen-catalogue.md).
 It retains all original source records, independent local floors, actual lane

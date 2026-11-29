@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "profile": "reviewed-room-reuse-proposal-v1",
+  "status": "accepted-early-proposal-only",
+  "artistCommit": "b8ecdd273dc26335f9c1cd2dcac7048c45eedf60",
+  "artistTree": "cecd2ae926d3a4006b433b731d8291e78b82a677",
+  "assignmentCommit": "bfb7aed023f210805da274dbee076f500f4258dd",
+  "acceptedArtCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
+  "measuredKit": {
+    "path": "source/room-archetype-selection-v12.json",
+    "sha256": "63a7670d8a73e2159e3f6fd690f465050dbc4ddd87cfa0682fedf494e277c421"
+  },
+  "proposal": {
+    "path": "art-source/room-archetypes/reuse-shortlist-v1/shortlist.json",
+    "sha256": "da443398f3448fc8c554e5d47549d87f9353edc85c8f6cc429279491da472345"
+  },
+  "detailedTallowStore": {
+    "path": "art-source/room-archetypes/reuse-shortlist-v1/detailed-tallow-store.json",
+    "sha256": "1275eceef30eeee0a697692caaa719ddc32a04445b3c7e932e77df4032f92d96"
+  },
+  "sources": {
+    "path": "art-source/room-archetypes/reuse-shortlist-v1/source-contexts.json",
+    "sha256": "305b828f5a99e8a625fc0e80ad5f8dd58dd7625f85dd6be9f86640b4af2768c2"
+  },
+  "inputs": {
+    "path": "art-source/room-archetypes/reuse-shortlist-v1/input-ledger.json",
+    "sha256": "f151982fd990dab20b8ec20e7c3d5b211597d675a9fe68c635e13fc36ace649b"
+  },
+  "choices": {
+    "path": "art-source/room-archetypes/reuse-shortlist-v1/choices.json",
+    "sha256": "a8088db0bff3c57bbafa49c4aaecf85907a4fcd39e21ac62ccf9747aafb24835"
+  },
+  "frozenInputs": {
+    "path": "art-source/room-archetypes/reuse-shortlist-v1/frozen-inputs.json",
+    "sha256": "62a2c9fcc590c766ee02465ded31402f94a863ddd3e5e010ca3c72b0fe3515f0"
+  },
+  "costs": {
+    "path": "assets/room-archetypes/reuse-shortlist-v1/reference-costs.json",
+    "sha256": "3f2f60b9cde98e19792c80e3c9441435a734b2de6dfe73ea64943df4ddbb09f3"
+  },
+  "evidence": {
+    "path": "docs/art/room-archetypes/reuse-shortlist-v1/checks.json",
+    "sha256": "80863b03264a25359f34ce5cdb91d29fa0032d1bc68965446e7fdb39bc7f2683"
+  },
+  "diagram": {
+    "png": {
+      "path": "docs/art/room-archetypes/reuse-shortlist-v1/tallow-source-fit.png",
+      "sha256": "f875cf18c6f00827ee9bbb31f061e3a61fc4c1e50872f87f424063754760a66f"
+    },
+    "svg": {
+      "path": "docs/art/room-archetypes/reuse-shortlist-v1/tallow-source-fit.svg",
+      "sha256": "22ec6b774df0e236edb180f0698704de1f8113e1ab6284eeca1a6f8ebeb90f5f"
+    },
+    "provenance": {
+      "path": "docs/art/room-archetypes/reuse-shortlist-v1/diagram-provenance.json",
+      "sha256": "eea1a9d60affe918ef68e8504da2699a71078854f60ea390f9e1cf4987f56b83"
+    }
+  },
+  "exportTool": {
+    "path": "tools/art/room-archetypes/reuse_shortlist/bundle.py",
+    "sha256": "dc67cf38abc5ea8f12e6f5ce6b115e687ecc04bfb24d77e6a569421717d4067d"
+  },
+  "candidates": [
+    {
+      "contentId": "TheTallowStore",
+      "levelId": "L8",
+      "classification": "exact-shell-candidate",
+      "comparisonStage": "detailed-conditional",
+      "donorIds": [
+        "industrial.dry-cooling-store",
+        "industrial.grey-cold-store"
+      ]
+    },
+    {
+      "contentId": "ThePumpRoom",
+      "levelId": "L2",
+      "classification": "fixed-module-configuration-candidate",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "dry-masonry-vaulted-bay",
+        "dry-service-cell.gauge-flat",
+        "industrial.dry-cooling-store"
+      ]
+    },
+    {
+      "contentId": "TheFortuneTeller",
+      "levelId": "L6",
+      "classification": "fixed-module-configuration-candidate",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "frontage.closed-quiet-awning",
+        "frontage.open-lost-found-counter"
+      ]
+    },
+    {
+      "contentId": "TheSulphurHoard",
+      "levelId": "L9",
+      "classification": "fixed-module-configuration-candidate",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "mineral.grown-yellow-hall",
+        "mineral.cold-hard-shelf"
+      ]
+    },
+    {
+      "contentId": "TheCulvertRun",
+      "levelId": "L1",
+      "classification": "protected-unsupported-no-fit",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "service-run.daylight-grate-gallery",
+        "service-run.abandoned-barrel"
+      ]
+    },
+    {
+      "contentId": "TheWarmSilt",
+      "levelId": "L3",
+      "classification": "protected-unsupported-no-fit",
+      "comparisonStage": "shortlist-only",
+      "donorIds": [
+        "dry-masonry-vaulted-bay",
+        "organic.inert-unfinished-cell"
+      ]
+    }
+  ],
+  "counts": {
+    "independentAdditionalRoots": 6,
+    "detailedComparisons": 1,
+    "pendingDetailedComparisons": 5,
+    "conditionalShellCandidates": 1,
+    "configurationCandidates": 3,
+    "protectedNoFits": 2,
+    "existingForms": 16,
+    "existingArtistPaths": 734,
+    "candidateOutgoingRows": 13,
+    "fullSourceContexts": 21,
+    "gotoWitnesses": 56
+  },
+  "decisions": {
+    "TallowStore": "Conditional empty-architecture candidate against unchanged Cooling. Its opposite-end associations are an authored hypothesis; cask/aisle fit and the alternative shared-front layout remain unmeasured. No current source binding is adopted.",
+    "PumpRoom": "Configuration candidate preserves the far Backflow door and Confluence return, machinery-scale clearance still unmeasured.",
+    "FortuneTeller": "Configuration candidate needs heavy cloth/flap enclosure; dim/clue/corruption branches stay exact data.",
+    "SulphurHoard": "Configuration candidate preserves Court and YellowHall directions with unmeasured crystal/firm-margin requirements.",
+    "CulvertRun": "Explicit stooping prevents ordinary-standing Gallery reuse.",
+    "WarmSilt": "Yielding source ground cannot become fixed rigid standing/rest support.",
+    "sourceMechanics": "Original CORE encounter finds and goodfind action are separate from automatic entry; TallowStore7..12/fresh:true and Hoard8..13/no fresh, resets/eligibility/pick/take code remain unexecuted data. Cooling rest is not inherited.",
+    "costs": "Reference-file/accessor inventory only: proposal adds zero geometry payload; future unique bytes are unknown, with no memory/draw-call/CPU/FPS inference."
+  },
+  "guarantees": {
+    "all753SelectedArtistPathsFixed": true,
+    "prior734ArtistPathsExact": true,
+    "all16MeasuredFormsExact": true,
+    "sourceBytesAndAssociationsChecked": true,
+    "conditionalProposalReviewed": true,
+    "newGeometryProduced": false,
+    "newContentBindingAdopted": false,
+    "wholeShellReuseProved": false,
+    "contentsFitProved": false,
+    "sourceEffectsExecuted": false,
+    "nativeProviderProved": false,
+    "campaignPlacementProved": false,
+    "rendererOrPublicationChanged": false
+  },
+  "readerPolicy": {
+    "generatedControls": [
+      "source/catalogue.json",
+      "source/room-art-selection.json",
+      "source/room-archetype-selection-v12.json"
+    ],
+    "scope": "Local CRLF-to-LF read equivalence for these generated controls only, checked against exact LF Git hashes; all original Twine/other inputs and every exported blob remain byte-exact."
+  },
+  "next": "One binding-only TallowStore empty-shell prototype using the unchanged Cooling shape; remaining five detailed comparisons stay held under the separate assignment."
+}

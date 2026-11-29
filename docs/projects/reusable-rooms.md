@@ -460,10 +460,13 @@ customer pad under its actual 2.4 m lane. The Gallery profile/artifacts stay fix
 Artist's [complete mineral pair](../reviews/2026-11-29-a5-l9-mineral-pair.md)
 retains the low shelf and adds independent YellowHall with fixed basal/threshold
 component reuse, distinct local floors and three original source associations.
-The next [reuse shortlist](../contracts/room-reuse-shortlist-v1.md) compares six
-additional independent source locations against the existing kit, before more
-measured forms. Room-specific contents, newer runtime input adoption and
-publication remain separate.
+The [early reuse shortlist](../reviews/2026-11-29-a5-reuse-shortlist.md) compares
+six additional independent source locations: one conditional shell candidate,
+three configurations and two protected no-fits. The next
+[TallowStore binding pilot](../contracts/tallow-template-reuse-v1.md) tests two
+distinct source locations over one unchanged Cooling template, before more
+geometry. The other five detailed comparisons stay held. Room-specific contents,
+newer runtime input adoption and publication remain separate.
 
 ## Design choice
 
