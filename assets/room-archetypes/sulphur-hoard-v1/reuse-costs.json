@@ -1,0 +1,67 @@
+{
+  "profile": "artist-hoard-mineral-reuse-cost-v1",
+  "componentDonorSourceRoots": [
+    "TheCrust"
+  ],
+  "newlyMeasuredSourceRoots": [
+    "TheSulphurHoard"
+  ],
+  "wholeShellReuse": false,
+  "geometryOnlyReuse": true,
+  "newSkinConfiguration": true,
+  "fullOriginalReferencedBuffersBytes": 157344,
+  "selectedExtractedGeometryBytes": 1824,
+  "originalBackingBytesOutsideSelectedStreams": 155520,
+  "newExtractedContainerBytes": 1824,
+  "newUniqueGeometryBytes": 528768,
+  "oldBackingBytesNotReachableFromNewGltf": 157344,
+  "originReferencesOnly": [
+    {
+      "path": "assets/room-archetypes/mineral-crust-kit-v1/production.bin",
+      "sha256": "600ccc6b79ffb3fbd95cf43a4fa8b77051412b46f24cbc72d4bb76388d3671d3"
+    }
+  ],
+  "newRuntimeReferenceCost": {
+    "archetypeId": "mineral.grown-sulphur-hoard",
+    "referenceContentIds": [
+      "TheSulphurHoard"
+    ],
+    "queryGeometry": {
+      "path": "assets/room-archetypes/sulphur-hoard-v1/geometry.json",
+      "sha256": "c0350a36cd70c046a743f087a6d1123a3145a6fb40bd3e770f46f28f6b3ffc5e"
+    },
+    "visualManifest": {
+      "path": "assets/room-archetypes/sulphur-hoard-v1/visual-manifest.json",
+      "sha256": "0033a5b15e76a261b825a5217503b6e01aba721a7fc9db0221799bb8a05d727f"
+    },
+    "visualEntry": {
+      "path": "assets/room-archetypes/sulphur-hoard-v1/production.gltf",
+      "sha256": "c39118556d029951817cb4feb566227a052ede979d7a2a35c4b64c489f3f653c"
+    },
+    "declaredBuffers": [
+      {
+        "path": "assets/room-archetypes/sulphur-hoard-v1/reused-mineral.bin",
+        "sha256": "aaab2ed970452d46731a9aba90eb231a4dfb28d290456c75058f6bf1451d92fa",
+        "byteLength": 1824
+      },
+      {
+        "path": "assets/room-archetypes/sulphur-hoard-v1/unique-enclosure.bin",
+        "sha256": "a3594359fbc7cd069dee5b4f54299ad845d1cadb5f47ed067651edc6a655557e",
+        "byteLength": 528768
+      }
+    ],
+    "declaredGeometryBufferBytes": 530592,
+    "activeSceneAccessorStorageBytes": 530592,
+    "declaredBufferBytesOutsideActiveAccessors": 0,
+    "activeUniquePrimitiveRecords": 410,
+    "activeAccessorIds": 1640,
+    "primitiveNodeUses": 414,
+    "expandedTriangleCount": 4968,
+    "runtimeResourceBytes": 1425606,
+    "runtimeResourceCount": 5,
+    "imageBytes": 128807,
+    "authority": "Actual production file/accessor costs only, no allocated memory/draw-call/CPU/native-render inference."
+  },
+  "preferredOption": "Exact selected-stream extraction at fixed dimensions avoids unrelated donor payload. New grown spans/skins charged separately. File bytes, not measured performance.",
+  "performanceMeasured": false
+}

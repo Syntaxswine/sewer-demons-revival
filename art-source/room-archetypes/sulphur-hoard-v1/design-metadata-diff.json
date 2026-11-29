@@ -1,0 +1,283 @@
+{
+  "previousDesign": {
+    "path": "assets/room-archetypes/catalogue-v15.json",
+    "sha256": "37a39cce2f2ceb7c528cc0dbed12d33a9b84885fd688a4c4520a91a8568de68a"
+  },
+  "newDesign": {
+    "path": "assets/room-archetypes/catalogue-v16.json",
+    "sha256": "eb6031e2d9a62233cb2295eca7878bf46903be6b08fa7f98d78f20b1637502f0"
+  },
+  "changes": [
+    {
+      "path": "/archetypes/18",
+      "before": null,
+      "after": {
+        "archetypeId": "mineral.grown-sulphur-hoard",
+        "revision": 1,
+        "levelIds": [
+          "L9"
+        ],
+        "referenceContentIds": [
+          "TheSulphurHoard"
+        ],
+        "geometryRef": {
+          "path": "assets/room-archetypes/sulphur-hoard-v1/geometry.json",
+          "sha256": "c0350a36cd70c046a743f087a6d1123a3145a6fb40bd3e770f46f28f6b3ffc5e"
+        },
+        "allowedQuarterTurns": [
+          0,
+          1,
+          2,
+          3
+        ],
+        "materialRoles": [
+          "structure",
+          "surface"
+        ],
+        "ports": [
+          {
+            "portId": "port.yellowhall",
+            "kind": "walk",
+            "position": {
+              "x": 0.0,
+              "y": -0.30000001192092896,
+              "h": 0.0
+            },
+            "normal": {
+              "x": 0,
+              "y": -1
+            },
+            "clearWidthM": 1,
+            "clearHeightM": 2.4,
+            "supportId": "support.inward.yellowhall",
+            "approachAnchorId": "approach.yellowhall"
+          },
+          {
+            "portId": "port.court",
+            "kind": "walk",
+            "position": {
+              "x": 0.0,
+              "y": 9.900000011920929,
+              "h": 0.0
+            },
+            "normal": {
+              "x": 0,
+              "y": 1
+            },
+            "clearWidthM": 1,
+            "clearHeightM": 2.4,
+            "supportId": "support.inward.court",
+            "approachAnchorId": "approach.court"
+          }
+        ],
+        "anchors": [
+          {
+            "anchorId": "approach.yellowhall",
+            "role": "standing",
+            "position": {
+              "x": 0.0,
+              "y": 0.75,
+              "h": 0.0
+            },
+            "supportId": "support.inward.yellowhall"
+          },
+          {
+            "anchorId": "approach.court",
+            "role": "standing",
+            "position": {
+              "x": 0.0,
+              "y": 8.85,
+              "h": 0.0
+            },
+            "supportId": "support.inward.court"
+          },
+          {
+            "anchorId": "story.hoard-standing",
+            "role": "story",
+            "position": {
+              "x": 0.0,
+              "y": 4.8,
+              "h": 0.0
+            },
+            "supportId": "support.bare-substrate"
+          },
+          {
+            "anchorId": "standing.left",
+            "role": "standing",
+            "position": {
+              "x": -3.2,
+              "y": 4.8,
+              "h": 0.0
+            },
+            "supportId": "support.bare-substrate"
+          },
+          {
+            "anchorId": "standing.right",
+            "role": "standing",
+            "position": {
+              "x": 3.2,
+              "y": 4.8,
+              "h": 0.0
+            },
+            "supportId": "support.bare-substrate"
+          }
+        ],
+        "reservedZones": [
+          {
+            "zoneId": "empty.intergrowth.left-near",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -3.9,
+                "y": 1.4,
+                "h": 0.0
+              },
+              "max": {
+                "x": -1.4,
+                "y": 3.6,
+                "h": 4.4
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.intergrowth.right-far",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": 1.4,
+                "y": 5.9,
+                "h": 0.0
+              },
+              "max": {
+                "x": 3.9,
+                "y": 8.2,
+                "h": 4.6
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.high-intergrowth",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -1.2,
+                "y": 3.4,
+                "h": 4.1
+              },
+              "max": {
+                "x": 1.2,
+                "y": 6.2,
+                "h": 6.0
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.fallen-shard-field",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -3.8,
+                "y": 0.9,
+                "h": 0.0
+              },
+              "max": {
+                "x": 3.8,
+                "y": 8.7,
+                "h": 0.22
+              }
+            },
+            "contents": []
+          },
+          {
+            "zoneId": "empty.coin-narrative",
+            "role": "clearance-reserved",
+            "bounds": {
+              "min": {
+                "x": -0.5,
+                "y": 4.3,
+                "h": 0.23
+              },
+              "max": {
+                "x": 0.5,
+                "y": 5.3,
+                "h": 0.35
+              }
+            },
+            "contents": []
+          }
+        ],
+        "limits": [
+          "New9.6x9.6m bare substrate/6.8m outer crown, cove and sagging wide vault are authored interpretation, not recovered scale/stock fit.",
+          "Empty-before-growth-and-shards construction, not a looted-state substitution or a complete as-described hoard.",
+          "Original crystals grow into/over each other, nothing placed. All crystal stock, fallen shards, coin and vent-glow/response remain empty reserves/unbuilt.",
+          "Bare substrate paths certify no footing after intergrowth/shards exist; do not shrink source door-sized crystals to fit.",
+          "Court/YellowHall remain distinct source direction IDs; two opposite apertures are an authored hypothesis, not source door count or a shared source/world floor.",
+          "All original incoming/returns/Court state/ending identities and CORE8..13/ABSENTfresh/eligibility/reset/goodfind action remain unexecuted data; no Tallow transfer/automatic-entry loot.",
+          "Outer collar planes/support edges keep exact decoded coordinates; nominal.3m dimensions do not round support outward.",
+          "Only actual finite floor/support and own-side lanes. All counterpart/exterior floors, source trigger planes and source entry remain unbound.",
+          "Exact old mineral floor/threshold streams reused; enclosure/transitions/skins are new configuration, not whole-shell or performance evidence."
+        ]
+      }
+    },
+    {
+      "path": "/contentBindings/178/archetypeId",
+      "before": null,
+      "after": "mineral.grown-sulphur-hoard"
+    },
+    {
+      "path": "/contentBindings/178/portBindings/0",
+      "before": null,
+      "after": {
+        "sourceExitId": "TheSulphurHoard:exit:0",
+        "portId": "port.court"
+      }
+    },
+    {
+      "path": "/contentBindings/178/portBindings/1",
+      "before": null,
+      "after": {
+        "sourceExitId": "TheSulphurHoard:exit:1",
+        "portId": "port.yellowhall"
+      }
+    },
+    {
+      "path": "/contentBindings/178/reason",
+      "before": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+      "after": "Measured bare substrate and grown enclosure before growth/contents; source/exteriors and footing after stock remain unbound."
+    },
+    {
+      "path": "/contentBindings/178/status",
+      "before": "requires-special",
+      "after": "archetype"
+    },
+    {
+      "path": "/contentBindings/178/storyAnchorId",
+      "before": null,
+      "after": "story.hoard-standing"
+    },
+    {
+      "path": "/evidence/label",
+      "before": "One empty withdrawn-flap FortuneTeller enclosure;18 templates/19 source-root bindings; no closed-flap/source/native authority",
+      "after": "One empty SulphurHoard grown configuration;19 templates/20 roots, before contents only"
+    },
+    {
+      "path": "/libraryVersion",
+      "before": "artist-v15-fortune-enclosure",
+      "after": "artist-v16-empty-sulphur-hoard"
+    },
+    {
+      "path": "/unresolved/146/code",
+      "before": "FORM_NOT_MEASURED",
+      "after": "HOARD_CONTENTS_AND_EXTERIORS_UNBOUND"
+    },
+    {
+      "path": "/unresolved/146/reason",
+      "before": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
+      "after": "Bare configuration measured; intergrowth/shards/coin/vent response, after-stock footing and source/exterior/native execution remain unsupported."
+    }
+  ],
+  "scope": "One appended form, Hoard binding/pending note and top-level authoring evidence only;18 old forms/186 other bindings exact."
+}

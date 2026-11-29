@@ -1,0 +1,271 @@
+{
+  "art": {
+    "contentId": "TheSulphurHoard",
+    "levelId": "L9",
+    "passageIds": [
+      "TheSulphurHoard"
+    ],
+    "physicalLocationId": "TheSulphurHoard",
+    "disposition": {
+      "kind": "grown-crystal-hoard-chamber",
+      "physicalLocationId": "TheSulphurHoard",
+      "reason": "Initial unlooted chamber of clear golden faceted accretions from tooth to door scale, fallen shards and dull trade coin. No guard, container shop display, collecting hand or performed loot. Court/YellowHall connections remain source; exact facets/habit, stock count and physical layout are illustrative."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L9/TheSulphurHoard-v1.png",
+      "sha256": "a4a12fb247dfe22f8b18ff9ed0a8b41ccf0ef10b8c5e18e33eda245d50259865"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L9/TheSulphurHoard/v1.record.json",
+      "sha256": "9085c4844d8527d027d7920df689809bab2159c6b069cf706397cfbf9ec51cf6"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer9-sulphur-deep.twee",
+      "span": {
+        "startLine": 235,
+        "endLine": 264
+      },
+      "fileSha256": "59e8e8b09e6a90d419d485cb7357314ab9f1c4180a676bcdbc56eb69c9a1539c",
+      "gitBlob": "94afe2a8c0e1ff960b4dc04896e148ab50ff8246",
+      "passageSha256": "f961ebc73b985359ce1913d5119bc555d3bf5c53d417f1a1f6a46589ffadc851",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L9-TheSulphurHoard.twee"
+    }
+  },
+  "aliasChain": [
+    "TheSulphurHoard"
+  ],
+  "resolvedPhysicalRoot": "TheSulphurHoard",
+  "fullOriginalText": ":: TheSulphurHoard [hell]\nThe castle keeps a hoard, the way the deep things all keep hoards, and the lord's is\nsulphur made jewel: native crystals grown clear and golden in the vents' slow heat, the one\nbeautiful thing the poison makes, racked and heaped and glittering.\n\nCloser, the scale of it opens out — not a chest of treasure but a chamber of it, crystals the\nsize of teeth and crystals the size of doors, faceted and lamp-yellow and lit from inside by\nnothing, throwing back the vent-glow in ten thousand small fires. They have grown into and over\neach other the way the whole castle grew, slow and patient and never once disturbed, and the\nfloor crunches with the shards of the ones that grew too heavy and fell. Nothing here was placed.\nIt accreted, the way wealth accretes, by simply never spending.\n\nAnd salted through it, because down here everything is salted through with it, the cold coin of\nthe farm's long trade — dull metal among the golden glitter, the only thing in the room a hand\nfrom the world above would know how to use, and the only thing in the room nobody down here ever\nwants.\n\n<<if $sulphurHoardLooted>>\nYou've been back for the coin and left the crystal. It is beautiful, and it is sulphur, and you\nhave learned to leave the beautiful things of hell exactly where they lie.\n<<else>>\nThe cold coin of the farm's long trade is salted through the hoard, bright among the canary-\nyellow jewels of crusted sulphur — nobody guarding what nobody down here can spend, for whoever's\nmoved to come back and take it.\n<</if>>\n\n<<link \"Toward the court of the pigs\">><<goto \"TheCourt\">><</link>>\n<<link \"Back to the yellow hall\">><<goto \"TheYellowHall\">><</link>>\n\n\n",
+  "canonicalPlace": {
+    "contentId": "TheSulphurHoard",
+    "levelId": "L9",
+    "passageIds": [
+      "TheSulphurHoard"
+    ],
+    "tags": [
+      "hell"
+    ],
+    "source": {
+      "path": "src/layer9-sulphur-deep.twee",
+      "line": 235
+    },
+    "requiredPorts": [
+      "TheSulphurHoard:exit:0",
+      "TheSulphurHoard:exit:1"
+    ]
+  },
+  "canonicalPassages": [
+    {
+      "passageId": "TheSulphurHoard",
+      "classification": "place",
+      "contentId": "TheSulphurHoard",
+      "levelId": "L9",
+      "source": {
+        "path": "src/layer9-sulphur-deep.twee",
+        "line": 235,
+        "bodyDigest": "ed2f0a6b23e07ffeb814c0ea9fadce6ab5b3b580aa1710806956dcdac8d5bf50"
+      },
+      "dynamicCombatReturns": [],
+      "macros": [
+        "/if",
+        "/link",
+        "else",
+        "goto",
+        "if",
+        "link"
+      ]
+    }
+  ],
+  "outgoing": [
+    {
+      "exitId": "TheSulphurHoard:exit:0",
+      "passageId": "TheSulphurHoard",
+      "targetPassageId": "TheCourt",
+      "expression": null,
+      "fromContentId": "TheSulphurHoard",
+      "toContentId": "TheCourt",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Toward the court of the pigs\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer9-sulphur-deep.twee",
+        "line": 262
+      }
+    },
+    {
+      "exitId": "TheSulphurHoard:exit:1",
+      "passageId": "TheSulphurHoard",
+      "targetPassageId": "TheYellowHall",
+      "expression": null,
+      "fromContentId": "TheSulphurHoard",
+      "toContentId": "TheYellowHall",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Back to the yellow hall\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer9-sulphur-deep.twee",
+        "line": 263
+      }
+    }
+  ],
+  "incoming": [
+    {
+      "exitId": "TheTribute:exit:1",
+      "passageId": "TheTribute",
+      "targetPassageId": "TheSulphurHoard",
+      "expression": null,
+      "fromContentId": "TheTribute",
+      "toContentId": "TheSulphurHoard",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Back to the sulphur-hoard\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer9-sulphur-deep.twee",
+        "line": 323
+      }
+    },
+    {
+      "exitId": "TheYellowHall:exit:1",
+      "passageId": "TheYellowHall",
+      "targetPassageId": "TheSulphurHoard",
+      "expression": null,
+      "fromContentId": "TheYellowHall",
+      "toContentId": "TheSulphurHoard",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"A glittering hoard, off the hall\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer9-sulphur-deep.twee",
+        "line": 457
+      }
+    }
+  ],
+  "effects": [],
+  "relevantProtectedRelations": [],
+  "sourceDoorwayCount": null,
+  "assemblyFloorId": null,
+  "nativeFloorId": null,
+  "sourceEntryBound": false,
+  "contentsFitProved": false,
+  "footingAfterGrowthProved": false,
+  "effectsExecuted": false,
+  "automaticEntryLootImplemented": false,
+  "lootedStateSubstitution": false,
+  "constructionState": "empty-before-growth-and-shards; not looted or complete hoard",
+  "coreFindEvidence": {
+    "originalFile": {
+      "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/sewer-demons.twee",
+      "sha256": "dd66b6ce32aa4700ccacdcaa1d218cd84f7cf3e59758eee41399d2c3f1af713f"
+    },
+    "trigger": "encounter goodfind action, not room entry or a new doorway",
+    "records": [
+      {
+        "contentId": "TheTallowStore",
+        "flag": "tallowStoreLooted",
+        "type": "coins",
+        "min": 7,
+        "max": 12,
+        "freshFieldPresent": true,
+        "fresh": true,
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2693,
+          "endLine": 2695,
+          "sha256": "1d1ca01aef5e4041c648daf752b5428af5463fb2c154778507bd6a72cc8157a9",
+          "text": "    { layer: 8, room: \"TheTallowStore\", flag: \"tallowStoreLooted\", fresh: true, type: \"coins\", min: 7, max: 12,\n      blurb: \"A reek of rendered fat reminds you: back in the tallow-store, between the great casks, there was loose coin gleaming in the grease. Nobody's counting it. Nobody down here counts anything but bodies.\",\n      take: \"You slip back among the casks and glean the coin out of the grease, wiping it on your rags until it almost looks like money again.\" },\n"
+        }
+      },
+      {
+        "contentId": "TheSulphurHoard",
+        "flag": "sulphurHoardLooted",
+        "type": "coins",
+        "min": 8,
+        "max": 13,
+        "freshFieldPresent": false,
+        "fresh": null,
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2703,
+          "endLine": 2705,
+          "sha256": "c9359a631e30ccdb93d934c99531471a2a0b1303680ba486da399b443222d50c",
+          "text": "    { layer: 9, room: \"TheSulphurHoard\", flag: \"sulphurHoardLooted\", type: \"coins\", min: 8, max: 13,\n      blurb: \"It rises in you with the brimstone stink: the sulphur-hoard back along the shore, coin lying bright among the canary-yellow jewels of crusted sulphur, nobody guarding what nobody down here can spend.\",\n      take: \"You go back and take the coin from among the sulphur-jewels, and it is warm, and it stays warm in your fist longer than coin should.\" },\n"
+        }
+      }
+    ],
+    "eligibilityAndTakeFunctions": [
+      {
+        "name": "eligibleFinds",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2727,
+          "endLine": 2735,
+          "sha256": "2497d57e353136417dbef7bb3d5397a0653d9e7d073a03034f8dacc424ac6295",
+          "text": "setup.eligibleFinds = function () {\n    var V = State.variables, L = setup.depthOf[V.encounterReturn || State.passage] || 0;\n    var inured = setup.inuredEnough();\n    return setup.FINDS.filter(function (f) {\n        if (f.layer !== L || V[f.flag]) { return false; }\n        if (f.fresh && !inured) { return false; }   /* a `fresh`-gated find is a too-gross-to-reach-into coin: a FRESH body (corruption <= SCENT_RECOIL_AT) won't put a hand in it. It stops being offered while fresh and surfaces once you've inured — delaying easy coin at low levels. (The goodfind encounter weight scales with this count, so a fresh player also gets fewer find-offers overall.) */\n        return true;\n    });\n};\n"
+        }
+      },
+      {
+        "name": "pickFind",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2736,
+          "endLine": 2739,
+          "sha256": "052b0c535fa45dd0cec81768cbb0ac783abb437bf738d5f4e1682f597c98915f",
+          "text": "setup.pickFind = function () {\n    var pool = setup.eligibleFinds();\n    return pool.length ? pool[Math.floor(Math.random() * pool.length)] : null;\n};\n"
+        }
+      },
+      {
+        "name": "takeFind",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 2741,
+          "endLine": 2751,
+          "sha256": "b96584fd3923e880ba754c23de247ed3495a38f7055349c2ca6658647e52b438",
+          "text": "setup.takeFind = function (f) {\n    var V = State.variables;\n    if (!f || V[f.flag]) { return null; }\n    V[f.flag] = true;\n    var out = { type: f.type, room: f.room };\n    if (f.type === \"coins\") { var c = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.gainCoins ? setup.gainCoins(c) : (V.coins += c); out.coins = c; }\n    else if (f.type === \"item\") { setup.acquire(f.item); out.item = f.item; out.itemName = (setup.items[f.item] || {}).name || f.item; }\n    else if (f.type === \"cleanse\") { var s = f.min + Math.floor(Math.random() * (f.max - f.min + 1)); setup.soothe(s); out.soothe = s; }\n    if (f.cost) { var seg = setup.SEGMENTS.random(), cls = f.costClass || setup.findCostClass[f.layer] || \"filth\"; setup.corrupt(seg, cls, f.cost); out.cost = f.cost; out.costSeg = seg; out.costClass = cls; }\n    return out;\n};\n"
+        }
+      }
+    ],
+    "goodfindActionBranch": {
+      "path": "src/sewer-demons.twee",
+      "startLine": 5531,
+      "endLine": 5548,
+      "sha256": "53992bc8aaf1ae83c8cb198878f16b407c4d5faaefee233f1d2fb21e1437b0a2",
+      "text": "<<elseif _enc is \"goodfind\">>\n/* POSITIVE: a coin/item/cleanse waiting in a REAL room on this floor (owner 2026-06-17). The\n   blurb names that room; taking it grants the reward where you stand (you slip off and back). */\n<<set _find to setup.pickFind()>>\n<<if _find>>\n<<= _find.blurb>>\n\n<<linkreplace \"Slip off and fetch it\">><<nobr>>\n<<set _r to setup.takeFind(_find)>>\n<<= _find.take>>\n<<if _r.coins>> //(+<<= _r.coins>> coins)//<</if>><<if _r.item>> //(you pocket the <<= _r.itemName>>)//<</if>><<if _r.soothe>> //(a little of the filth lifts — you breathe cleaner)//<</if>><<if _r.cost>> //(it costs you a little: +<<= _r.cost>> corruption)//<</if>>\n<</nobr>><</linkreplace>>\n\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<<else>>\n<<link \"Carry on\">><<goto $encounterReturn>><</link>>\n<</if>>\n\n"
+    },
+    "flagInitializers": [
+      {
+        "flag": "tallowStoreLooted",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 354,
+          "endLine": 354,
+          "sha256": "4b7d266840c19800aedd878baccb5b791503d84799b9cd2edee8f7d0f921ec48",
+          "text": "<<set $tallowStoreLooted to false>>\n"
+        }
+      },
+      {
+        "flag": "sulphurHoardLooted",
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "startLine": 361,
+          "endLine": 361,
+          "sha256": "aa7574cb71573a568583f3ddec8c7dcd92de8fc201ac9bd93f9bed27d66f7ace",
+          "text": "<<set $sulphurHoardLooted to false>>\n"
+        }
+      }
+    ],
+    "implemented": false,
+    "spatialBindingSupplied": false,
+    "note": "Indexed room-passage effects are not all original game effects. These exact original find records/handlers remain data; no physical stock, pickup, automatic grant or route is produced."
+  },
+  "sourceStatePolicy": "Original both looted/unlooted text and CORE encounter action remain data. Empty geometry is before growth, not a new stripped/looted state."
+}
