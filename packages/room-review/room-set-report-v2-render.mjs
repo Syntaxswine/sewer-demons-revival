@@ -7,8 +7,9 @@ const e=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','
 const n=x=>{need(Number.isFinite(x),'Finite diagram coordinates required.');return String(x===0?0:x);};
 const decimal=x=>Number(x.toFixed(4)).toString();
 export const ROOM_SET_REPORT_V2_PRESENTATION=freeze({
- profile:'fixed-css-scale-callout-rail-v2-r2',revision:2,leaderRouting:CALLOUT_ROUTING,canvas:{width:1000,height:580},cssScale:1,
+ profile:'fixed-css-scale-callout-rail-v2-r2',revision:3,diagramRevision:2,leaderRouting:CALLOUT_ROUTING,canvas:{width:1000,height:580},cssScale:1,
  plottedFontPx:14,ordinaryTextMinimumPx:14,maximumCallouts:16,
+ orderedPathTable:{minimumCssWidth:920,keyboardFocusable:true,recordAndStatusWrap:false,pointObjectWrap:false},
  calloutRail:{x:620,width:72,firstY:92,rowStep:27,height:22},
  layoutBoundsScope:'SVG/CSS presentation bounds only; no world-query tolerance or geometry certification',
 });
@@ -70,7 +71,19 @@ ${t(24,543,'Only finite support panels are filled. Blank gaps, water and exterio
   boundsScope:ROOM_SET_REPORT_V2_PRESENTATION.layoutBoundsScope}};
 }
 const css=`code,figcaption,.small{font-size:14px}.query-plan-scroll{max-width:100%;overflow-x:auto;overflow-y:hidden;border:1px solid #968367;overscroll-behavior-x:contain}.query-plan-scroll>svg{display:block;width:1000px;min-width:1000px;max-width:none;height:580px}.query-plan-scroll:focus-visible{outline:3px solid #335d72;outline-offset:4px}.diagram-hint{font-size:14px}.diagram-key{display:grid;gap:8px;list-style:none;padding:0;font-size:14px}.diagram-key li{min-width:0;padding:10px;border:1px solid #ad9a7a;overflow-wrap:anywhere}.diagram-key code{font-size:14px}.diagram-key-section h3{margin-bottom:8px}@media(min-width:850px){.diagram-key{grid-template-columns:repeat(2,minmax(0,1fr))}}`;
+const tableCss=`.ordered-path-scroll{max-width:100%;overscroll-behavior-x:contain}.ordered-path-scroll table.local-paths{min-width:${ROOM_SET_REPORT_V2_PRESENTATION.orderedPathTable.minimumCssWidth}px}.ordered-path-scroll th:first-child,.ordered-path-scroll td:first-child,.ordered-path-scroll th:last-child,.ordered-path-scroll td:last-child{white-space:nowrap;overflow-wrap:normal}.ordered-path-scroll td:nth-child(3) code{white-space:nowrap;overflow-wrap:normal}.ordered-path-scroll:focus-visible{outline:3px solid #335d72;outline-offset:4px}`;
 function replaceOnce(html,needle,value){need(html.split(needle).length===2,'Expected frozen v1 report structure.');return html.replace(needle,()=>value);}
+function readablePathTables(html,forms){
+ let count=0;
+ // Change only the known v1 table container. Its semantic table/cells and every
+ // source point string are retained as-is, after the shared presentation guard.
+ const result=html.replace(/<details><summary>All ([0-9]+) ordered local path records<\/summary>(<p>[\s\S]*?<\/p>)<div class="table-wrap">(<table class="local-paths">[\s\S]*?<\/table>)<\/div><\/details>/g,(_all,records,intro,table)=>{
+  const f=forms[count],id=`ordered-paths-${++count}-hint`;
+  need(f&&Number(records)===f.local.paths.length,'Expected retained ordered-path table.');
+  return `<details><summary>All ${records} ordered local path records</summary>${intro}<p id="${id}" class="small">Wide table: focus this region and use Left/Right, or scroll horizontally. Record/status words and each ordered point stay whole; producer row and point order are unchanged.</p><div class="table-wrap ordered-path-scroll" tabindex="0" role="region" aria-label="${e(f.archetypeId)} ordered local path records" aria-describedby="${id}">${table}</div></details>`;
+ });
+ need(count===forms.length,'Expected all six ordered-path tables.');return result;
+}
 /** Same guarded presentation boundary as v1; authentication stays in the factory/model. */
 export function renderRoomSetComparisonV2(input){
  let v;try{v=copyRoomSetReportPresentation(input);}catch(error){if(error instanceof RoomSetReportError)throw error;if(error instanceof TypeError)throw new RoomSetReportError('Malformed comparison presentation.');throw error;}
@@ -78,8 +91,9 @@ export function renderRoomSetComparisonV2(input){
  const original=renderRoomSetComparison(v);
  const diagrams=v.forms.map((f,i)=>diagram(f,v.bodyProfile,i));let html=original.html;
  for(let i=0;i<6;i++)html=replaceOnce(html,original.plans[i].svg,diagrams[i].wrapped);
- html=replaceOnce(html,'<h1>Six measured forms</h1>','<h1>Six measured forms · readable v2, revision 2</h1><p class="warning">Opt-in presentation v2, revision 2. Separate leader paths connect each point key; the earlier v1/v2 reports are preserved. Browser layout still awaits a separate review.</p>');
- html=replaceOnce(html,'</head>',`<style>${css}</style></head>`);
- html=replaceOnce(html,'<title>Six measured forms · offline query comparison</title>','<title>Six measured forms · readable query comparison v2 revision 2</title>');
+ html=readablePathTables(html,v.forms);
+ html=replaceOnce(html,'<h1>Six measured forms</h1>','<h1>Six measured forms · readable v2, revision 3</h1><p class="warning">Opt-in presentation v2, revision 3. Ordered-path tables have labelled keyboard scrolling; diagrams retain their exact revision-2 bytes. Earlier reports are preserved. Browser checks remain separately recorded acceptance evidence.</p>');
+ html=replaceOnce(html,'</head>',`<style>${css}${tableCss}</style></head>`);
+ html=replaceOnce(html,'<title>Six measured forms · offline query comparison</title>','<title>Six measured forms · readable query comparison v2 revision 3</title>');
  return freeze({html,plans:diagrams.map(({path,svg})=>({path,svg})),layouts:diagrams.map(d=>d.layout)});
 }

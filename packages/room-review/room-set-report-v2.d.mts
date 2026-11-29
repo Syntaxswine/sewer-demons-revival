@@ -1,4 +1,4 @@
-/** Opt-in headless presentation v2; no root package export or browser/native claim. */
+/** Existing public presentation v2; revision3 adds table metadata, no native claim. */
 import type {RoomSetComparison,RoomSetComparisonResult} from './room-set.mjs';
 import type {RoomSetContext} from 'sewer-demons-revival/room-library';
 import type {RoomSetReportFile} from './room-set-report.mjs';
@@ -19,9 +19,10 @@ export interface RoomSetDiagramLayout {
  readonly callouts:readonly DiagramCallout[];readonly boundsScope:string;
 }
 export const ROOM_SET_REPORT_V2_PRESENTATION:Readonly<{
- profile:'fixed-css-scale-callout-rail-v2-r2';revision:2;
+ profile:'fixed-css-scale-callout-rail-v2-r2';revision:3;diagramRevision:2;
  leaderRouting:Readonly<{profile:'svg-grid-separated-leaders-v1';gridStepPx:8;markerClearancePx:6;leaderClearancePx:3;minX:24;maxX:600;minY:80;maxY:520;maxExpandedNodesPerCallout:65536;numericEpsilon:1e-8}>;canvas:{readonly width:1000;readonly height:580};cssScale:1;
  plottedFontPx:14;ordinaryTextMinimumPx:14;maximumCallouts:16;
+ orderedPathTable:Readonly<{minimumCssWidth:920;keyboardFocusable:true;recordAndStatusWrap:false;pointObjectWrap:false}>;
  calloutRail:{readonly x:620;readonly width:72;readonly firstY:92;readonly rowStep:27;readonly height:22};layoutBoundsScope:string;
 }>;
 export interface RoomSetReportV2Pack {

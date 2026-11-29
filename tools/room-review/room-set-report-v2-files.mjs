@@ -4,7 +4,7 @@ import {readFileSync,writeFileSync,mkdirSync,lstatSync,readdirSync} from 'node:f
 import {resolve,join,relative,sep,isAbsolute} from 'node:path';
 import {createHash} from 'node:crypto';
 import {REPORT_PATHS,verifyPreservedRoomReview} from './room-set-report-files.mjs';
-export const REPORT_V2_FOLDER='docs/ui/room-review/six-form-comparison-v2-r2';
+export const REPORT_V2_FOLDER='docs/ui/room-review/six-form-comparison-v2-r3';
 export const REPORT_V2_PATHS=Object.freeze([...REPORT_PATHS,'layout.json'].sort());
 const sha=x=>createHash('sha256').update(x).digest('hex');
 const exists=path=>{try{return lstatSync(path);}catch(error){if(error.code==='ENOENT')return null;throw error;}};
@@ -40,7 +40,7 @@ export function writeRoomSetReportV2(pack,{root,check=false}){
  return {folder:REPORT_V2_FOLDER,files:pack.files.map(({text,...f})=>f)};
 }
 
-/** Historical a30 output remains a separate immutable resource closure. */
+/** Historical a30 and accepted r2 stay separate immutable resource closures. */
 export function verifyArchivedRoomSetReportV2(root){
  const folder=join(resolve(root),'docs/ui/room-review/six-form-comparison-v2');
  const bytes=readFileSync(join(folder,'provenance.json'));
@@ -48,5 +48,10 @@ export function verifyArchivedRoomSetReportV2(root){
  const c=JSON.parse(bytes).portableClosure;assert.equal(c.fileCount,14);
  assert.deepEqual([...c.outputs.map(f=>f.path),c.self].sort(),REPORT_V2_PATHS);
  for(const f of c.outputs){const b=readFileSync(join(folder,f.path));assert.equal(b.length,f.bytes);assert.equal(sha(b),f.sha256,f.path);}
- return Object.freeze({files:14,provenanceSHA256:sha(bytes)});
+ const r2Folder=join(resolve(root),'docs/ui/room-review/six-form-comparison-v2-r2'),r2Bytes=readFileSync(join(r2Folder,'provenance.json'));
+ assert.equal(sha(r2Bytes),'e593da36c6406feb4da84e9ee5168b488a26991381463516beda0644a21dd3e7','Accepted r2 provenance drift.');
+ const r2=JSON.parse(r2Bytes).portableClosure;assert.equal(r2.fileCount,14);
+ assert.deepEqual([...r2.outputs.map(f=>f.path),r2.self].sort(),REPORT_V2_PATHS);
+ for(const f of r2.outputs){const b=readFileSync(join(r2Folder,f.path));assert.equal(b.length,f.bytes);assert.equal(sha(b),f.sha256,f.path);}
+ return Object.freeze({files:14,provenanceSHA256:sha(bytes),revision2:Object.freeze({files:14,provenanceSHA256:sha(r2Bytes)})});
 }
