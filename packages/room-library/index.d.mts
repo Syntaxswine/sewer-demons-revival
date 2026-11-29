@@ -174,3 +174,21 @@ export function createReviewedRoomInput(files:Readonly<Record<string,string|Uint
 export function getReviewedRoomInput():ReviewedRoomInput;
 export function validateReviewedRoomInput(value:unknown):ReviewedRoomInput;
 export function inspectRoomPaths(library:RoomLibrary,archetypeId:string):RoomLocalPathEvidence;
+/** Opt-in C6.5 selection; the legacy single-vault selection is unchanged. */
+export interface ReviewedRoomSetSelection {
+  readonly schemaVersion:1;readonly profile:'room-reviewed-set-selection-v1';readonly selectionId:string;
+  readonly authority:FileRef&{readonly commit:string};readonly artistCommit:string;readonly artistTree:string;
+  readonly catalogueDigest:string;readonly sourceIndexId:string;readonly files:readonly ReviewedSourceFile[];
+  readonly expected:{readonly designDigest:string;readonly libraryId:string;readonly counts:Readonly<Record<string,number>>};
+  readonly normalizations:ReviewedRoomSelection['normalizations'];
+  readonly example:{readonly archetypeId:string;readonly snapshotPath:string;readonly sha256:string};readonly scope:string;
+}
+export interface ReviewedRoomSetExample {
+  readonly schemaVersion:1;readonly profile:'room-set-interface-example-v1';readonly scope:'actual-form-interface-only';
+  readonly exampleId:string;readonly selectionId:string;readonly sourceDesign:FileRef&{readonly commit:string};
+  readonly archetype:Archetype;readonly contentBinding:ContentBinding;readonly unresolved:readonly UnresolvedDesign[];
+  readonly geometryFile:{readonly path:string;readonly sha256:string;readonly utf8:string;readonly geometry:RoomGeometry};
+  readonly guarantees:{readonly completeSetValidated:false;readonly campaignPlacementProved:false;readonly sourceEntryBound:false;readonly nativeProviderProved:false;readonly renderedGeometryProved:false};
+}
+export const reviewedRoomSetSelection:ReviewedRoomSetSelection;
+export function getReviewedRoomSetExample():ReviewedRoomSetExample;

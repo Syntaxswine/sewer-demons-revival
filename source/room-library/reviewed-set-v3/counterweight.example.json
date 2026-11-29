@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "profile": "room-set-interface-example-v1",
+  "scope": "actual-form-interface-only",
+  "sourceDesign": {
+    "commit": "039e34279b46198ccece42509cb9c270e1414afe",
+    "path": "assets/room-archetypes/catalogue-v3.json",
+    "sha256": "b2abe617ced67a2a2045a114048c32d45a0c3a48814561343f3b3545f91bc3c7"
+  },
+  "archetype": {
+    "archetypeId": "old-drain.counterweight-side",
+    "revision": 1,
+    "levelIds": [
+      "L3"
+    ],
+    "referenceContentIds": [
+      "TheCounterweight"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+      "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.return",
+        "kind": "walk",
+        "position": {
+          "x": 1.75,
+          "y": 0,
+          "h": 0
+        },
+        "normal": {
+          "x": 1,
+          "y": 0
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.4,
+        "supportId": "support.collar.return",
+        "approachAnchorId": "approach.return"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.8,
+          "y": 0,
+          "h": 0
+        },
+        "supportId": "support.collar.return"
+      },
+      {
+        "anchorId": "standing.centre",
+        "role": "standing",
+        "position": {
+          "x": 0.8,
+          "y": 0,
+          "h": 0
+        },
+        "supportId": "support.collar.return"
+      },
+      {
+        "anchorId": "approach.return",
+        "role": "standing",
+        "position": {
+          "x": 1.2,
+          "y": 0,
+          "h": 0
+        },
+        "supportId": "support.collar.return"
+      },
+      {
+        "anchorId": "landmark.machine-reservation",
+        "role": "landmark",
+        "position": {
+          "x": -0.75,
+          "y": 0,
+          "h": 2
+        },
+        "supportId": null
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "counterweight.machine-state",
+        "role": "clearance-reserved",
+        "bounds": {
+          "min": {
+            "x": -1.55,
+            "y": -0.8,
+            "h": 0
+          },
+          "max": {
+            "x": 0.05,
+            "y": 0.8,
+            "h": 4.8
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "New measured artist construction against accepted proposal, not image-recovered dimensions.",
+      "Local floor IDs are local only. Assembly/native mappings remain null; the separate arrangement uses an explicitly named authoring evidence floor.",
+      "Guaranteed lane1m x2.4m is separate from the real opening/crown, actor1.75m and isolated outer seam.",
+      "Empty reservations only; no actor, unique item, machinery, source action, loot, rest, corruption or water/air effects execute.",
+      "Actual query, mesh, UV and visual closure are separately checked. No installed SDK, campaign placement, story trigger or playability claim."
+    ]
+  },
+  "contentBinding": {
+    "contentId": "TheCounterweight",
+    "passageIds": [
+      "TheCounterweight"
+    ],
+    "physicalLocationId": "TheCounterweight",
+    "archetypeId": "old-drain.counterweight-side",
+    "status": "archetype",
+    "reason": "Measured ordinary empty region with protected low/terminal/machine/source boundaries explicitly unbound; authoring arrangement separate.",
+    "storyAnchorId": "story.centre",
+    "portBindings": [
+      {
+        "sourceExitId": "TheCounterweight:exit:0",
+        "portId": "port.return"
+      }
+    ]
+  },
+  "unresolved": [
+    {
+      "unresolvedId": "l3-measured.source-state",
+      "contentIds": [
+        "TheCounterweight",
+        "TheChokedArch"
+      ],
+      "sourceExitIds": [],
+      "code": "SOURCE_STATE_NOT_IMPLEMENTED",
+      "reason": "Empty machine/state clearance does not execute archCleared, corruption, water/air, source gates, rest, loot or rewards."
+    },
+    {
+      "unresolvedId": "l3-measured.campaign",
+      "contentIds": [
+        "TheChokedArch",
+        "TheCounterweight",
+        "TheLimeVault",
+        "TheDeadLetterDrain"
+      ],
+      "sourceExitIds": [],
+      "code": "AUTHORING_FIXTURE_ONLY",
+      "reason": "Separate arrangement has explicit evidence floor and three measured collar mates; no C6 bundle/campaign/native mapping or source-entry trigger."
+    }
+  ],
+  "guarantees": {
+    "completeSetValidated": false,
+    "campaignPlacementProved": false,
+    "sourceEntryBound": false,
+    "nativeProviderProved": false,
+    "renderedGeometryProved": false
+  }
+}
