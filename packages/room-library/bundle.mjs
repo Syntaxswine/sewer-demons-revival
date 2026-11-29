@@ -78,6 +78,10 @@ export function createL3RoomBundleStore(supplied={}){
     if(busy)return refusal(new RoomLibraryError('REENTRANT_BUNDLE','/'));busy=true;
     try{
       const candidate=make();need(candidate.context.contextId===contextId,'BUNDLE_CONTEXT','/context');const saved=canonical(candidate);let result;
+      // Observe ordinary actual Promises without adopting asynchronous writes.
+      // Intrinsic then still reads constructor/@@species. If that observation
+      // throws, the candidate is refused but the host owns any unobserved
+      // rejection. This trusted callback is not an arbitrary async sandbox.
       try{result=persist(saved);if(isPromise(result))void Promise.prototype.then.call(result,()=>{},()=>{});}catch{need(false,'PERSISTENCE_FAILED','/persist');}
       need(result===true,'PERSISTENCE_REFUSED','/persist');accepted=candidate;return freeze({ok:true,bundle:accepted});
     }catch(error){return refusal(error);}finally{busy=false;}

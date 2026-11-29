@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import {execFileSync} from 'node:child_process';
+import {execFileSync,spawnSync} from 'node:child_process';
 import {createL3RoomBundle,getL3RoomBundleContext,validateL3RoomBundle,encodeL3RoomBundle,decodeL3RoomBundle,createL3RoomBundleStore,inspectRoomBundleGeometry,queryRoomBundleSegment,ROOM_BUNDLE_QUERY_PROFILES,encodeL3BundleRecipe} from 'sewer-demons-revival/room-library/bundles';
 import {digestRoomData} from 'sewer-demons-revival/room-library';
 import {addBundleTestBlocker as extraBlocker} from '../../tools/room-library/bundle-test-fixtures.mjs';
@@ -113,6 +113,16 @@ test('store shares bounded constructor/load and preserves exact accepted bytes a
 test('rejected asynchronous persistence is refused and observed in an isolated strict child without replacing accepted bytes',()=>{
   const source=`import assert from 'node:assert/strict';import{readFileSync}from'node:fs';import{createL3RoomBundleStore}from'sewer-demons-revival/room-library/bundles';const saved=readFileSync(0,'utf8');for(const persist of [async()=>true,async()=>{throw Error('test-only write failure')}]){const store=createL3RoomBundleStore({saved,persist});assert.equal(store.load(saved).code,'PERSISTENCE_REFUSED');assert.equal(store.save(),saved);}await new Promise(r=>setTimeout(r,0));console.log(JSON.stringify({continued:true,acceptedSaveUnchanged:true}));`;
   const out=execFileSync(process.execPath,['--unhandled-rejections=strict','--input-type=module','-e',source],{input:saved,encoding:'utf8',windowsHide:true,timeout:30000,maxBuffer:100000});assert.deepEqual(JSON.parse(out),{continued:true,acceptedSaveUnchanged:true});
+});
+
+test('documented trusted-host limit: a throwing Promise constructor prevents observation after unchanged-save refusal',()=>{
+  const source=`import assert from 'node:assert/strict';import{readFileSync}from'node:fs';import{createL3RoomBundleStore}from'sewer-demons-revival/room-library/bundles';const saved=readFileSync(0,'utf8');const store=createL3RoomBundleStore({saved,persist:()=>{const promise=Promise.reject(Error('test-only-exotic-host-rejection'));Object.defineProperty(promise,'constructor',{get(){throw Error('test-only-throwing-constructor');}});return promise;}});const result=store.load(saved);assert.equal(result.code,'PERSISTENCE_FAILED');assert.equal(store.save(),saved);console.log(JSON.stringify({point:'after-refusal',code:result.code,acceptedSaveUnchanged:true}));await new Promise(r=>setTimeout(r,0));console.log('UNEXPECTED_CONTINUATION');`;
+  // A bounded disposable child records an unsupported host case. No global
+  // handler or Promise mutation is introduced to hide the original rejection.
+  const child=spawnSync(process.execPath,['--unhandled-rejections=strict','--input-type=module','-e',source],{input:saved,encoding:'utf8',windowsHide:true,timeout:30000,maxBuffer:100000});
+  assert.ifError(child.error);assert.equal(child.status,1);assert.equal(child.signal,null);
+  assert.deepEqual(JSON.parse(child.stdout.trim()),{point:'after-refusal',code:'PERSISTENCE_FAILED',acceptedSaveUnchanged:true});
+  assert.match(child.stderr,/test-only-exotic-host-rejection/);assert.doesNotMatch(child.stdout,/UNEXPECTED_CONTINUATION/);
 });
 
 test('early fixed recipe remains exactly reproducible inside the complete artifact',()=>{
