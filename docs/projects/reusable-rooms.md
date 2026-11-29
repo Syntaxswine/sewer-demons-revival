@@ -262,6 +262,35 @@ and run the required existing installed suite with the unchanged byte-pinned
 core. No Artist arrangement, production join/bundle, campaign instance, source
 trigger, special item, renderer or deployment is assigned.
 
+The [C6.6 Sump pilot](../reviews/2026-11-29-c66-sump-native.md) is accepted
+at `55cd8a8a0627cbc827bdf4acef3c914ce7288bf3`. Its separately identified
+optional SDK entry proves the raised floor, declared 2.0 m lane, local movement
+and complete restore. The other five forms still refuse at that pilot entry;
+no new source/campaign authority follows.
+
+Coder's next bounded continuation starts at exact 55cd8a8 in a fresh worktree,
+within the same four Coder roots and additive package wiring. Publish a new
+explicit opt-in complete-set per-form interface/profile, first with concrete
+types/identity and a small actual non-Sump example. After that fixed interface
+is reviewed, complete installed local-query evidence for all six v3 forms.
+Preserve the Sump pilot's APIs, profile, definitions and goldens byte for byte,
+as well as the original single-vault and joining contracts. Do not silently
+make a previously unsupported form available through a different old context.
+
+Retain each source/query/set/form/engine identity, local-to-native floor map,
+proper rigid transform, full reverse IDs and encoded-world limits. Compare
+ordinary body and every actual declared lane independently across proper turns.
+Cover the Gauge hatch, low choke, Drain's finite dry margin/water/unknown inlet,
+external ports and source-specific near/far identities without inventing support
+or executing gates. Keep each complete definition/decoder bounded by the existing
+8 MB policy; use separate retained per-form evidence where a combined report
+would exceed a runtime-artifact boundary. Prove exact restore, wrong-context and
+resealed-tamper refusal, actual contact/sliding and full-foot support through the
+same reviewed public SDK. Extend the offline proof while reproducing all earlier
+goldens and the required legacy installed suite. The newer Artist v4 authoring
+selection, L6 work, production bundles, campaign instances, source entry,
+unique items, renderer and Pages remain outside this assignment.
+
 U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
 coverage, source identity, co-location and deterministic ordering headlessly.
 Its later offline report should let the user inspect a form, its reference art,
