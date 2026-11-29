@@ -3,14 +3,14 @@
   "scope": "detached test-only individual public data/query proof",
   "rawDesign": {
     "path": "assets/room-archetypes/catalogue-v4.json",
-    "sha256": "7e926b18a7b11f10e86415b0642aa9a77e09af0398e2e83b8a80010731c0f832",
-    "designDigest": "dfc23b6eddba1dc748aa4139e21f39df15a0766a81b8c46a2fdcb4dfdb0955d5"
+    "sha256": "dab8ea965bda7b77463c334d23e3eb79ba02894c1004c8d90d673395cf326d12",
+    "designDigest": "9fa0ef1ba46bcd1babf7257cdd206925af6ecd598f8fb82f5de36ac2b8f5230f"
   },
   "normalization": {
     "path": "/evidence",
     "from": {
       "kind": "authored-candidate",
-      "label": "Early measured LostConduit service-run; L1 source/body fit pending, prior6 forms frozen",
+      "label": "Two independent empty service-run profiles; exact shared core, incompatible lane heights and source-specific roofs. Prior6 forms frozen",
       "authoringCommit": null
     },
     "to": {
@@ -19,7 +19,7 @@
       "authoringCommit": null
     }
   },
-  "testOnlyLibraryId": "room-library:71e67b3021ba0dd976ddfc56966d2a59600fc289911b1dc7ee96cad237885e40",
+  "testOnlyLibraryId": "room-library:4f3482a18c70441a2af7a99266abf1e068f961fe97bab06b810edd2b989bad83",
   "canonicalEntries": 187,
   "passageDispositions": 245,
   "localPathEvidence": [
@@ -28,7 +28,7 @@
       "profile": "room-local-path-evidence-v1",
       "scope": "conservative-query-only",
       "frame": "archetype-local-x-y-horizontal-h-up-metres",
-      "libraryId": "room-library:71e67b3021ba0dd976ddfc56966d2a59600fc289911b1dc7ee96cad237885e40",
+      "libraryId": "room-library:4f3482a18c70441a2af7a99266abf1e068f961fe97bab06b810edd2b989bad83",
       "archetypeId": "service-run.abandoned-barrel",
       "geometryRef": {
         "path": "assets/room-archetypes/lost-conduit-service-run-v1/geometry.json",
@@ -382,7 +382,553 @@
         "nativeProviderProved": false,
         "renderedGeometryProved": false
       },
-      "evidenceId": "room-local-paths:2df6f20177825efa5adc1db691f1d890fa6a11934ca10cfa6c36b8f00a45daa5"
+      "evidenceId": "room-local-paths:9fe23d9ecd530529ea29978a44b761a5213f37bf436cd5955049f4b4819ad91c"
+    },
+    {
+      "schemaVersion": 1,
+      "profile": "room-local-path-evidence-v1",
+      "scope": "conservative-query-only",
+      "frame": "archetype-local-x-y-horizontal-h-up-metres",
+      "libraryId": "room-library:4f3482a18c70441a2af7a99266abf1e068f961fe97bab06b810edd2b989bad83",
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "geometryRef": {
+        "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+        "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+      },
+      "bodyProfileId": "human-standing-175-v1",
+      "anchors": [
+        {
+          "anchorId": "story.centre",
+          "role": "story",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.floor.middle-pair",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "standing.centre",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.floor.middle-pair",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.catch-return",
+          "role": "standing",
+          "position": {
+            "x": 0,
+            "y": -5.45,
+            "h": 0
+          },
+          "supportId": "support.floor.0",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "approach.street-stair",
+          "role": "standing",
+          "position": {
+            "x": 0.85,
+            "y": 0,
+            "h": 0
+          },
+          "supportId": "support.floor.middle-pair",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "item-reserved.source-contents",
+          "role": "item-reserved",
+          "position": {
+            "x": -0.9,
+            "y": -3,
+            "h": 0
+          },
+          "supportId": "support.floor.1",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "story.area-grate",
+          "role": "story",
+          "position": {
+            "x": 0,
+            "y": 5.4,
+            "h": 0
+          },
+          "supportId": "support.floor.5",
+          "bodyReady": true
+        },
+        {
+          "anchorId": "landmark.overhead-grate",
+          "role": "landmark",
+          "position": {
+            "x": 0,
+            "y": 5.8,
+            "h": 1.94
+          },
+          "supportId": null,
+          "bodyReady": false
+        },
+        {
+          "anchorId": "landmark.unbuilt-continuation",
+          "role": "landmark",
+          "position": {
+            "x": 0,
+            "y": 6,
+            "h": 0
+          },
+          "supportId": null,
+          "bodyReady": false
+        }
+      ],
+      "paths": [
+        {
+          "fromAnchorId": "approach.catch-return",
+          "toAnchorId": "approach.street-stair",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": -5.45,
+              "h": 0
+            },
+            {
+              "x": 0.85,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.catch-return",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": -5.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.catch-return",
+          "toAnchorId": "story.area-grate",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": -5.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 5.4,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.catch-return",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": -5.45,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.street-stair",
+          "toAnchorId": "approach.catch-return",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0.85,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -5.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.street-stair",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0.85,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.street-stair",
+          "toAnchorId": "story.area-grate",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0.85,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 5.4,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "approach.street-stair",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0.85,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.catch-return",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -5.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "approach.street-stair",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0.85,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "story.area-grate",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 5.4,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "standing.centre",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.area-grate",
+          "toAnchorId": "approach.catch-return",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 5.4,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -5.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.area-grate",
+          "toAnchorId": "approach.street-stair",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 5.4,
+              "h": 0
+            },
+            {
+              "x": 0.85,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.area-grate",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 5.4,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.area-grate",
+          "toAnchorId": "story.centre",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 5.4,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.catch-return",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": -5.45,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "approach.street-stair",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0.85,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "standing.centre",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        },
+        {
+          "fromAnchorId": "story.centre",
+          "toAnchorId": "story.area-grate",
+          "status": "checked",
+          "localFloorId": "floor.grate-gallery-run",
+          "points": [
+            {
+              "x": 0,
+              "y": 0,
+              "h": 0
+            },
+            {
+              "x": 0,
+              "y": 5.4,
+              "h": 0
+            }
+          ],
+          "diagnosticCodes": []
+        }
+      ],
+      "ports": [
+        {
+          "portId": "port.catch-return",
+          "kind": "walk",
+          "position": {
+            "x": 0,
+            "y": -6,
+            "h": 0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 1.9,
+          "supportId": "support.floor.0",
+          "approachAnchorId": "approach.catch-return",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheGalleryOfGrates:exit:2"
+          ]
+        },
+        {
+          "portId": "port.street-stair",
+          "kind": "walk",
+          "position": {
+            "x": 1.4,
+            "y": 0,
+            "h": 0
+          },
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "clearWidthM": 1,
+          "clearHeightM": 1.9,
+          "supportId": "support.floor.middle-pair",
+          "approachAnchorId": "approach.street-stair",
+          "ownSideLaneReady": true,
+          "isolatedPlaneBodyReady": false,
+          "sourceEntryBound": false,
+          "sourceExitIds": [
+            "TheGalleryOfGrates:exit:1"
+          ]
+        }
+      ],
+      "diagnostics": [],
+      "work": {
+        "pathChecks": 56,
+        "pathCheckLimit": 8192
+      },
+      "guarantees": {
+        "localQueryPathsOnly": true,
+        "campaignPlacementProved": false,
+        "sourceEntryBound": false,
+        "nativeProviderProved": false,
+        "renderedGeometryProved": false
+      },
+      "evidenceId": "room-local-paths:cfa47de2eefbfe6ff6419a3aa0305976b413b61ab1bade401ff1b128867917bf"
     }
   ],
   "negativeCases": [
@@ -402,8 +948,23 @@
       "code": "INVALID_BOUNDS"
     },
     {
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "case": "missing-source",
+      "code": "MISSING_SOURCE_ELEMENT"
+    },
+    {
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "case": "false-height",
+      "code": "SUPPORT_HEIGHT"
+    },
+    {
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "case": "flat-blocker",
+      "code": "INVALID_BOUNDS"
+    },
+    {
       "case": "invented-shortcut-port",
-      "code": "DUPLICATE_ID"
+      "code": "PORT_REFERENCE"
     },
     {
       "case": "populated-reservation",

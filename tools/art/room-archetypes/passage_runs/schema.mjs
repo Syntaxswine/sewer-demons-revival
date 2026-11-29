@@ -15,7 +15,7 @@ for(const a of input.archetypes.filter(a=>a.archetypeId.startsWith('service-run.
     const bad=structuredClone(g);change(bad);let err;try{validateRoomGeometry(bad);}catch(e){err=e;}need(err,'Schema accepted '+name);negative.push({archetypeId:a.archetypeId,case:name,code:err.code});
   }
 }
-for(const [name,change] of [['invented-shortcut-port',d=>d.contentBindings.find(b=>b.contentId==='TheLostConduit').portBindings.push({sourceExitId:'TheLostConduit:exit:0',portId:'port.shortcut'})],['populated-reservation',d=>d.archetypes.find(a=>a.archetypeId==='service-run.abandoned-barrel').reservedZones[0].contents.push('kit')]]){
+for(const [name,change] of [['invented-shortcut-port',d=>d.contentBindings.find(b=>b.contentId==='TheLostConduit').portBindings[0].portId='port.shortcut'],['populated-reservation',d=>d.archetypes.find(a=>a.archetypeId==='service-run.abandoned-barrel').reservedZones[0].contents.push('kit')]]){
  const bad=structuredClone(input);change(bad);let err;try{createRoomLibrary(bad,files);}catch(e){err=e;}need(err,'Library accepted '+name);negative.push({case:name,code:err.code});
 }
 const record={result:'pass',scope:'detached test-only individual public data/query proof',rawDesign:{path,sha256:hash(path),designDigest:digestRoomData(raw)},normalization:{path:'/evidence',from:raw.evidence,to:input.evidence},testOnlyLibraryId:lib.libraryId,canonicalEntries:lib.sourceLedger.artReferences.length,passageDispositions:lib.sourceLedger.passageDispositions.length,localPathEvidence:local,negativeCases:negative,nativeProviderProved:false,campaignBindingProved:false};

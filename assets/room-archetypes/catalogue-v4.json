@@ -1,12 +1,12 @@
 {
   "schemaVersion": 1,
   "profile": "room-archetypes-v1",
-  "libraryVersion": "a5-passage-service-run-early1",
+  "libraryVersion": "a5-passage-service-run-two-profile1",
   "catalogueDigest": "b34435d16eba2b86e72f1a1f1254374429d81f23c6a6ef4d9e94222b03cecf42",
   "artSelectionCommit": "99a453321b27103f3a2c590e74ccb62502a57869",
   "evidence": {
     "kind": "authored-candidate",
-    "label": "Early measured LostConduit service-run; L1 source/body fit pending, prior6 forms frozen",
+    "label": "Two independent empty service-run profiles; exact shared core, incompatible lane heights and source-specific roofs. Prior6 forms frozen",
     "authoringCommit": null
   },
   "materialProfiles": [
@@ -1086,6 +1086,174 @@
         "No items, actors, machines, actual shortcut, loot/rest/corruption/story action or special-body capability is implemented.",
         "Query geometry hash and complete visual closure are separate identities. Assembly/native floor mappings remain null."
       ]
+    },
+    {
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "revision": 1,
+      "levelIds": [
+        "L1"
+      ],
+      "referenceContentIds": [
+        "TheGalleryOfGrates"
+      ],
+      "geometryRef": {
+        "path": "assets/room-archetypes/gallery-grates-service-run-v1/geometry.json",
+        "sha256": "f246ff5786eb5923ca2efe852d18580e61449a7f4369b2807035975db25b4829"
+      },
+      "allowedQuarterTurns": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "materialRoles": [
+        "structure",
+        "surface"
+      ],
+      "ports": [
+        {
+          "portId": "port.catch-return",
+          "kind": "walk",
+          "position": {
+            "x": 0.0,
+            "y": -6.0,
+            "h": 0.0
+          },
+          "normal": {
+            "x": 0,
+            "y": -1
+          },
+          "clearWidthM": 1.0,
+          "clearHeightM": 1.9,
+          "supportId": "support.floor.0",
+          "approachAnchorId": "approach.catch-return"
+        },
+        {
+          "portId": "port.street-stair",
+          "kind": "walk",
+          "position": {
+            "x": 1.4,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "normal": {
+            "x": 1,
+            "y": 0
+          },
+          "clearWidthM": 1.0,
+          "clearHeightM": 1.9,
+          "supportId": "support.floor.middle-pair",
+          "approachAnchorId": "approach.street-stair"
+        }
+      ],
+      "anchors": [
+        {
+          "anchorId": "story.centre",
+          "role": "story",
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "supportId": "support.floor.middle-pair"
+        },
+        {
+          "anchorId": "standing.centre",
+          "role": "standing",
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "supportId": "support.floor.middle-pair"
+        },
+        {
+          "anchorId": "approach.catch-return",
+          "role": "standing",
+          "position": {
+            "x": 0.0,
+            "y": -5.45,
+            "h": 0.0
+          },
+          "supportId": "support.floor.0"
+        },
+        {
+          "anchorId": "approach.street-stair",
+          "role": "standing",
+          "position": {
+            "x": 0.85,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "supportId": "support.floor.middle-pair"
+        },
+        {
+          "anchorId": "item-reserved.source-contents",
+          "role": "item-reserved",
+          "position": {
+            "x": -0.9,
+            "y": -3.0,
+            "h": 0.0
+          },
+          "supportId": "support.floor.1"
+        },
+        {
+          "anchorId": "story.area-grate",
+          "role": "story",
+          "position": {
+            "x": 0.0,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "supportId": "support.floor.5"
+        },
+        {
+          "anchorId": "landmark.overhead-grate",
+          "role": "landmark",
+          "position": {
+            "x": 0.0,
+            "y": 5.8,
+            "h": 1.94
+          },
+          "supportId": null
+        },
+        {
+          "anchorId": "landmark.unbuilt-continuation",
+          "role": "landmark",
+          "position": {
+            "x": 0.0,
+            "y": 6.0,
+            "h": 0.0
+          },
+          "supportId": null
+        }
+      ],
+      "reservedZones": [
+        {
+          "zoneId": "empty.source-contents",
+          "role": "item-reserved",
+          "bounds": {
+            "min": {
+              "x": -1.15,
+              "y": -3.5,
+              "h": 0.0
+            },
+            "max": {
+              "x": -0.65,
+              "y": -2.5,
+              "h": 1.4
+            }
+          },
+          "contents": []
+        }
+      ],
+      "limits": [
+        "New native authored measurements, not recovered image scale or provider/campaign permission.",
+        "Finite floor and own-side collars only; no support in unbuilt neighbors or liquid paint.",
+        "Shared fixed-size construction differs from whole-form interchangeability; roof/end closures and source bindings remain profile-specific.",
+        "No items, actors, machines, actual shortcut, loot/rest/corruption/story action or special-body capability is implemented.",
+        "Query geometry hash and complete visual closure are separate identities. Assembly/native floor mappings remain null."
+      ]
     }
   ],
   "contentBindings": [
@@ -1133,8 +1301,8 @@
       "physicalLocationId": "TheGalleryOfGrates",
       "archetypeId": null,
       "status": "co-located",
-      "reason": "The gallery's end where the roof lowers to reachable pavement iron; distinct source scene within that gallery, not another chamber. Exact native shared volume/approach remains unbound unless already protected by A2.",
-      "storyAnchorId": null,
+      "reason": "Same Gallery low endpoint: supported near-end story approach only; overhead landmark/helper/reach/effects remain unbound, not a second room.",
+      "storyAnchorId": "story.area-grate",
       "portBindings": []
     },
     {
@@ -1191,11 +1359,20 @@
         "TheGalleryOfGrates"
       ],
       "physicalLocationId": "TheGalleryOfGrates",
-      "archetypeId": null,
-      "status": "requires-special",
-      "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability.",
-      "storyAnchorId": null,
-      "portBindings": []
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "status": "archetype",
+      "reason": "Measured empty service-run profile; outside source endpoints remain unbuilt and cast/items/effects deferred.",
+      "storyAnchorId": "story.centre",
+      "portBindings": [
+        {
+          "sourceExitId": "TheGalleryOfGrates:exit:2",
+          "portId": "port.catch-return"
+        },
+        {
+          "sourceExitId": "TheGalleryOfGrates:exit:1",
+          "portId": "port.street-stair"
+        }
+      ]
     },
     {
       "contentId": "TheGaugeHouse",
@@ -4078,19 +4255,6 @@
       "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability."
     },
     {
-      "unresolvedId": "pending.005.TheGalleryOfGrates",
-      "contentIds": [
-        "TheGalleryOfGrates"
-      ],
-      "sourceExitIds": [
-        "TheGalleryOfGrates:exit:0",
-        "TheGalleryOfGrates:exit:1",
-        "TheGalleryOfGrates:exit:2"
-      ],
-      "code": "FORM_NOT_MEASURED",
-      "reason": "Measured form/profile/support is not supplied in this early one-shell checkpoint. Family is a design classification, not a native capability."
-    },
-    {
       "unresolvedId": "pending.007.TheGulley",
       "contentIds": [
         "TheGulley"
@@ -6795,6 +6959,32 @@
       ],
       "code": "UNBUILT_RUN_NEIGHBORS",
       "reason": "Finite authored core/own-side lanes only; neighboring source geometry/body ability and story binding remain unbuilt. No source lock or shortcut invented."
+    },
+    {
+      "unresolvedId": "passage.TheGalleryOfGrates.external",
+      "contentIds": [
+        "TheGalleryOfGrates"
+      ],
+      "sourceExitIds": [
+        "TheGalleryOfGrates:exit:2",
+        "TheGalleryOfGrates:exit:1"
+      ],
+      "code": "UNBUILT_RUN_NEIGHBORS",
+      "reason": "Finite authored core/own-side lanes only; neighboring source geometry/body ability and story binding remain unbuilt. No source lock or shortcut invented."
+    },
+    {
+      "unresolvedId": "passage.gallery.overhead-scene",
+      "contentIds": [
+        "TheGalleryOfGrates",
+        "TheAreaGrate"
+      ],
+      "sourceExitIds": [
+        "TheGalleryOfGrates:exit:0",
+        "TheAreaGrate:exit:0",
+        "TheAreaGrate:exit:1"
+      ],
+      "code": "COLOCATED_OVERHEAD_ACTIONS_UNBOUND",
+      "reason": "Near-end supported story approach belongs to this same gallery. Overhead helper/retreat/ending effects remain original source data, not a physical upward port or executed action."
     }
   ]
 }
