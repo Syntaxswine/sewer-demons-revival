@@ -1,0 +1,1044 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-l3-authoring-arrangement-v1",
+  "status": "measured-authoring-candidate-for-review",
+  "frame": "proper rigid native x,y horizontal / h up metres",
+  "narrativeLevelId": "L3",
+  "sourceProposal": {
+    "path": "assets/room-archetypes/proposals/l3-choke-bundle-v1.json",
+    "sha256": "1b7cb49a042153033fc2aa9f2f19280f1c89d605d29959ec2564735131dd4627"
+  },
+  "measurementAuthority": "New native authored measurements against approved proposal; not recovered image scale or SDK proof",
+  "evidenceFloors": [
+    {
+      "evidenceFloorId": "evidence.l3-flat-h0",
+      "surfaceH": 0.0,
+      "meaning": "Common authoring comparison/support-test floor; not a C6 assembly/native floor"
+    }
+  ],
+  "instances": [
+    {
+      "instanceId": "choked-arch-approach-v1",
+      "contentId": "TheChokedArch",
+      "archetypeId": "old-drain.choked-approach",
+      "queryGeometry": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/geometry.json",
+        "sha256": "1d46d7b6c752392ebe4eda7642df952b51107756ff6ee593393a9c26cda01dc2"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/choked-arch-approach-v1/visual-manifest.json",
+        "sha256": "bf1a697590221d180e0b540055479889b8bebbfb39ae6e44eb8fda12b7f32349"
+      },
+      "localFloorId": "floor.choked-approach",
+      "evidenceFloorId": "evidence.l3-flat-h0",
+      "assemblyFloorId": null,
+      "nativeProviderFloorId": null,
+      "quarterTurns": 0,
+      "translation": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      }
+    },
+    {
+      "instanceId": "counterweight-side-room-v1",
+      "contentId": "TheCounterweight",
+      "archetypeId": "old-drain.counterweight-side",
+      "queryGeometry": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+        "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/counterweight-side-room-v1/visual-manifest.json",
+        "sha256": "9850f324a2131e0380d4de7e93e324b54de2b8ede8ee3b25d59c2b3b53256fd9"
+      },
+      "localFloorId": "floor.counterweight-side",
+      "evidenceFloorId": "evidence.l3-flat-h0",
+      "assemblyFloorId": null,
+      "nativeProviderFloorId": null,
+      "quarterTurns": 0,
+      "translation": {
+        "x": -4.25,
+        "y": 0.0,
+        "h": 0.0
+      }
+    },
+    {
+      "instanceId": "dead-letter-drain-v1",
+      "contentId": "TheDeadLetterDrain",
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "queryGeometry": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+        "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/dead-letter-drain-v1/visual-manifest.json",
+        "sha256": "a01bc206e6e1b150375b51f6f9a9f22f89d130cb762c01703e1439f656ffdf0e"
+      },
+      "localFloorId": "floor.dead-letter-margin",
+      "evidenceFloorId": "evidence.l3-flat-h0",
+      "assemblyFloorId": null,
+      "nativeProviderFloorId": null,
+      "quarterTurns": 0,
+      "translation": {
+        "x": 10.5,
+        "y": 0.0,
+        "h": 0.0
+      }
+    },
+    {
+      "instanceId": "dry-masonry-vaulted-bay-v1",
+      "contentId": "TheLimeVault",
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "queryGeometry": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/geometry.json",
+        "sha256": "221bc127b09396dff75d33bfee25fd155be6cb7206080cb653977b670f086215"
+      },
+      "visualManifest": {
+        "path": "assets/room-archetypes/dry-masonry-vaulted-bay-v1/visual-manifest.json",
+        "sha256": "29843c2c4b048f8ca29439fdf00265b5a8926aa2ac2fbb0db2011d88a3eba794"
+      },
+      "evidenceFloorId": "evidence.l3-flat-h0",
+      "profileId": "dry-masonry-vaulted-bay-v1",
+      "localFloorId": "floor.dry-bay",
+      "quarterTurns": 3,
+      "translation": {
+        "x": 6.5,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "assemblyFloorId": null,
+      "nativeProviderFloorId": null
+    }
+  ],
+  "mates": [
+    {
+      "mateId": "hub-counterweight",
+      "a": {
+        "instanceId": "choked-arch-approach-v1",
+        "portId": "port.counterweight"
+      },
+      "b": {
+        "instanceId": "counterweight-side-room-v1",
+        "portId": "port.return"
+      }
+    },
+    {
+      "mateId": "hub-lime-return",
+      "a": {
+        "instanceId": "choked-arch-approach-v1",
+        "portId": "port.lime-return"
+      },
+      "b": {
+        "instanceId": "dry-masonry-vaulted-bay-v1",
+        "portId": "port.return"
+      }
+    },
+    {
+      "mateId": "lime-far-drain",
+      "a": {
+        "instanceId": "dry-masonry-vaulted-bay-v1",
+        "portId": "port.far"
+      },
+      "b": {
+        "instanceId": "dead-letter-drain-v1",
+        "portId": "port.lime-far"
+      }
+    }
+  ],
+  "sourceReferences": [
+    {
+      "passage": {
+        "passageId": "TheChokedArch",
+        "classification": "place",
+        "contentId": "TheChokedArch",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 101,
+          "bodyDigest": "b1d279605886a5c63fcad86a5b30ad544ecf11db4cc0a939c2fd3573adc1f5da"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "corrupt",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "set"
+        ]
+      },
+      "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "originalPath": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+      "originalFileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "startLine": 101,
+      "endLine": 133,
+      "exactPassageSliceSha256": "248946ba216244db634d45566660cbcf54d06327cf70e29cf5ce0785e8062b34",
+      "selectedArt": {
+        "contentId": "TheChokedArch",
+        "levelId": "L3",
+        "passageIds": [
+          "TheChokedArch"
+        ],
+        "physicalLocationId": "TheChokedArch",
+        "disposition": {
+          "kind": "room",
+          "physicalLocationId": "TheChokedArch",
+          "reason": "Artist read source and declared the scene kind in the selected image record."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L3/TheChokedArch-v1.png",
+          "sha256": "5b506dd7b8e6855389e27c310040406a57792e9a87def9fb201e380c281f010e"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L3/TheChokedArch/v1.record.json",
+          "sha256": "3e9b6d512168f62662f2540fac43c3868e013c2bbdcbe994297094b34cba9b5e"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer3-old-drains.twee",
+          "span": {
+            "startLine": 101,
+            "endLine": 133
+          },
+          "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+          "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
+          "passageSha256": "248946ba216244db634d45566660cbcf54d06327cf70e29cf5ce0785e8062b34",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheChokedArch.twee"
+        }
+      }
+    },
+    {
+      "passage": {
+        "passageId": "TheCounterweight",
+        "classification": "place",
+        "contentId": "TheCounterweight",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 134,
+          "bodyDigest": "5197fe882970ae7c05ac27ed0cfde02c661dcababef537a2a5ee43f0d176c335"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/linkreplace",
+          "=",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "linkreplace",
+          "set"
+        ]
+      },
+      "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "originalPath": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+      "originalFileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "startLine": 134,
+      "endLine": 169,
+      "exactPassageSliceSha256": "c64d45602a379e728689b948cf9f27245571dc83c87de601b8124494104b09e0",
+      "selectedArt": {
+        "contentId": "TheCounterweight",
+        "levelId": "L3",
+        "passageIds": [
+          "TheCounterweight"
+        ],
+        "physicalLocationId": "TheCounterweight",
+        "disposition": {
+          "kind": "room",
+          "physicalLocationId": "TheCounterweight",
+          "reason": "Artist read source and declared the scene kind in the selected image record."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L3/TheCounterweight-v1.png",
+          "sha256": "9487a6edc0bd17276a42f6008f49fa9b57ff1b1a984085accfe1242a91d10e06"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L3/TheCounterweight/v1.record.json",
+          "sha256": "3003bff979a644ca39239bebf64910a0112d32a05f83163a831b63756a8718b2"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer3-old-drains.twee",
+          "span": {
+            "startLine": 134,
+            "endLine": 169
+          },
+          "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+          "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
+          "passageSha256": "c64d45602a379e728689b948cf9f27245571dc83c87de601b8124494104b09e0",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheCounterweight.twee"
+        }
+      }
+    },
+    {
+      "passage": {
+        "passageId": "TheLimeVault",
+        "classification": "place",
+        "contentId": "TheLimeVault",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 239,
+          "bodyDigest": "fea53acc164f25a065334f9e5f0b8522b99670a34c5b40dde2c30388716fd2a2"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "goto",
+          "if",
+          "link",
+          "run",
+          "set"
+        ]
+      },
+      "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "originalPath": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+      "originalFileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "startLine": 239,
+      "endLine": 266,
+      "exactPassageSliceSha256": "ac7c6e72051d4060f71c0f2bdaec2de0a3987abf0a25039d7b1a2cb96e9fb1d5",
+      "selectedArt": {
+        "contentId": "TheLimeVault",
+        "levelId": "L3",
+        "passageIds": [
+          "TheLimeVault"
+        ],
+        "physicalLocationId": "TheLimeVault",
+        "disposition": {
+          "kind": "room",
+          "physicalLocationId": "TheLimeVault",
+          "reason": "Artist read source and declared the scene kind in the selected image record."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L3/TheLimeVault-v1.png",
+          "sha256": "aa729398801ca52325215cd166ee030886f9197bb0c1778930943d738463be0a"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L3/TheLimeVault/v1.record.json",
+          "sha256": "5c814c10fa477cff7f38400ffddf61719879648686d7e6e0bf40d7a125757c97"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer3-old-drains.twee",
+          "span": {
+            "startLine": 239,
+            "endLine": 266
+          },
+          "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+          "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
+          "passageSha256": "ac7c6e72051d4060f71c0f2bdaec2de0a3987abf0a25039d7b1a2cb96e9fb1d5",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheLimeVault.twee"
+        }
+      }
+    },
+    {
+      "passage": {
+        "passageId": "TheDeadLetterDrain",
+        "classification": "place",
+        "contentId": "TheDeadLetterDrain",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 205,
+          "bodyDigest": "838ec28ee3d9f87667d6c2b3c1484cf1972e45e3874aa3f7903d4d821d7cd4a5"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "else",
+          "goto",
+          "if",
+          "link"
+        ]
+      },
+      "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "originalPath": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+      "originalFileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "startLine": 205,
+      "endLine": 238,
+      "exactPassageSliceSha256": "6a61d415702d161e9b491f0c061e6fdde0786a9250668c6e08f3c2b04d49ca80",
+      "selectedArt": {
+        "contentId": "TheDeadLetterDrain",
+        "levelId": "L3",
+        "passageIds": [
+          "TheDeadLetterDrain"
+        ],
+        "physicalLocationId": "TheDeadLetterDrain",
+        "disposition": {
+          "kind": "room",
+          "physicalLocationId": "TheDeadLetterDrain",
+          "reason": "Artist read source and declared the scene kind in the selected image record."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L3/TheDeadLetterDrain-v1.png",
+          "sha256": "1034f4fd413a1ad56d9bedc6b7ced0969d945d8ea4efa00dac0738a2acac00dd"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L3/TheDeadLetterDrain/v1.record.json",
+          "sha256": "b6d3cea3af70e1bd1d0f1d61b991c336af096a44325928c61e495bf43c19c069"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer3-old-drains.twee",
+          "span": {
+            "startLine": 205,
+            "endLine": 238
+          },
+          "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+          "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
+          "passageSha256": "6a61d415702d161e9b491f0c061e6fdde0786a9250668c6e08f3c2b04d49ca80",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheDeadLetterDrain.twee"
+        }
+      }
+    },
+    {
+      "passage": {
+        "passageId": "TheGreatSink",
+        "classification": "place",
+        "contentId": "TheGreatSink",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 16,
+          "bodyDigest": "ae66b8436460114066f64f84a6f926fba098d8e6691167bd89f77710ce67b620"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/nobr",
+          "else",
+          "elseif",
+          "goto",
+          "if",
+          "link",
+          "nobr"
+        ]
+      },
+      "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "originalPath": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+      "originalFileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "startLine": 16,
+      "endLine": 54,
+      "exactPassageSliceSha256": "ff99048b3502fbac0bca7a77d179f49f72af69547f79b73d45f4343208a29351"
+    },
+    {
+      "passage": {
+        "passageId": "TheCorkscrew",
+        "classification": "place",
+        "contentId": "TheCorkscrew",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 55,
+          "bodyDigest": "6c291f6cc24bd637967334588f58ea56d0c3aac932f8da0309df606b161023c6"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/link",
+          "goto",
+          "link"
+        ]
+      },
+      "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "originalPath": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+      "originalFileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "startLine": 55,
+      "endLine": 75,
+      "exactPassageSliceSha256": "17da09413bc6d3423005e463fb759f15846ef62a4dc3feb073fdedd4c999bbea"
+    },
+    {
+      "passage": {
+        "passageId": "TheCrawl",
+        "classification": "place",
+        "contentId": "TheCrawl",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 324,
+          "bodyDigest": "a63dce4a2aa0aa9803ddcc34c60c955980ac9117e90afd859a89e36dd4ac11d9"
+        },
+        "dynamicCombatReturns": [
+          "TheCrawlCleared"
+        ],
+        "macros": [
+          "/if",
+          "/link",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "run",
+          "scentof"
+        ]
+      },
+      "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "originalPath": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+      "originalFileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "startLine": 324,
+      "endLine": 352,
+      "exactPassageSliceSha256": "8e73d65cc3f1c90e9ae710b648df292a28434c21237200b30bfbe4ebc811583e"
+    },
+    {
+      "passage": {
+        "passageId": "TheCrawlCleared",
+        "classification": "state-variant",
+        "contentId": "TheCrawl",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 353,
+          "bodyDigest": "160f0063a167f75920ffaa073b579696ad90b4d81fedef97e04b4cd53d6cd92d"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/link",
+          "goto",
+          "link",
+          "set"
+        ]
+      },
+      "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "originalPath": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+      "originalFileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "startLine": 353,
+      "endLine": 366,
+      "exactPassageSliceSha256": "675ea2d630b344eaf1b0c5b23a8b1092c594531ec764e118fd46e6f36dccd691"
+    },
+    {
+      "passage": {
+        "passageId": "TheCisternOverflow",
+        "classification": "place",
+        "contentId": "TheCisternOverflow",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 496,
+          "bodyDigest": "2cfbcf143745433b10ea6644b11ab50300d57b196c6fa6e32b931c09115ff81e"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/link",
+          "goto",
+          "link"
+        ]
+      },
+      "sourceCommit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "originalPath": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+      "originalFileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "startLine": 496,
+      "endLine": 519,
+      "exactPassageSliceSha256": "0c61e678a9d93659165fa21d18c86f4dbb097356eff652bc8d9fa5c3979c03a6"
+    }
+  ],
+  "sourceAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheGreatSink:exit:0",
+        "passageId": "TheGreatSink",
+        "targetPassageId": "TheChokedArch",
+        "expression": null,
+        "fromContentId": "TheGreatSink",
+        "toContentId": "TheChokedArch",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Toward the way back up — but an arch has come down across it\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 45
+        }
+      },
+      "proposalRegionIds": [
+        "hub.great-sink"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheCorkscrew:exit:1",
+        "passageId": "TheCorkscrew",
+        "targetPassageId": "TheChokedArch",
+        "expression": null,
+        "fromContentId": "TheCorkscrew",
+        "toContentId": "TheChokedArch",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back down to the choked arch\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 74
+        }
+      },
+      "proposalRegionIds": [
+        "choke.low-squeeze"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheChokedArch:exit:0",
+        "passageId": "TheChokedArch",
+        "targetPassageId": "TheCorkscrew",
+        "expression": null,
+        "fromContentId": "TheChokedArch",
+        "toContentId": "TheCorkscrew",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [
+          "$archCleared"
+        ],
+        "actionLabel": "\"Through, and up the corkscrew stair\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 116
+        }
+      },
+      "proposalRegionIds": [
+        "choke.low-squeeze",
+        "choke.air-water-state"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheChokedArch:exit:1",
+        "passageId": "TheChokedArch",
+        "targetPassageId": "TheCounterweight",
+        "expression": null,
+        "fromContentId": "TheChokedArch",
+        "toContentId": "TheCounterweight",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "actionLabel": "\"To the counterweight-house, to work the old mechanism\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 123
+        }
+      },
+      "proposalRegionIds": [
+        "hub.counterweight",
+        "counterweight.return"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheChokedArch:exit:2",
+        "passageId": "TheChokedArch",
+        "targetPassageId": "TheCorkscrew",
+        "expression": null,
+        "fromContentId": "TheChokedArch",
+        "toContentId": "TheCorkscrew",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [
+          "not ($archCleared)"
+        ],
+        "actionLabel": "_tlbl",
+        "precedingActionEffects": [
+          "\"head\" \"filth\" 12"
+        ],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 126
+        }
+      },
+      "proposalRegionIds": [
+        "choke.low-squeeze",
+        "choke.air-water-state"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheChokedArch:exit:3",
+        "passageId": "TheChokedArch",
+        "targetPassageId": "TheLimeVault",
+        "expression": null,
+        "fromContentId": "TheChokedArch",
+        "toContentId": "TheLimeVault",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"A dry vault, off the side\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 129
+        }
+      },
+      "proposalRegionIds": [
+        "hub.lime-return",
+        "accepted-lime.port.return"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheChokedArch:exit:4",
+        "passageId": "TheChokedArch",
+        "targetPassageId": "TheGreatSink",
+        "expression": null,
+        "fromContentId": "TheChokedArch",
+        "toContentId": "TheGreatSink",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the great sink\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 130
+        }
+      },
+      "proposalRegionIds": [
+        "hub.great-sink"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheCounterweight:exit:0",
+        "passageId": "TheCounterweight",
+        "targetPassageId": "TheChokedArch",
+        "expression": null,
+        "fromContentId": "TheCounterweight",
+        "toContentId": "TheChokedArch",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the choked arch\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 168
+        }
+      },
+      "proposalRegionIds": [
+        "counterweight.return",
+        "hub.counterweight"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheDeadLetterDrain:exit:0",
+        "passageId": "TheDeadLetterDrain",
+        "targetPassageId": "TheCisternOverflow",
+        "expression": null,
+        "fromContentId": "TheDeadLetterDrain",
+        "toContentId": "TheCisternOverflow",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"An overflow tank, through the silt\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 234
+        }
+      },
+      "proposalRegionIds": [
+        "drain.cistern-turn"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheDeadLetterDrain:exit:1",
+        "passageId": "TheDeadLetterDrain",
+        "targetPassageId": "TheLimeVault",
+        "expression": null,
+        "fromContentId": "TheDeadLetterDrain",
+        "toContentId": "TheLimeVault",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back toward the lime vault\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 235
+        }
+      },
+      "proposalRegionIds": [
+        "drain.lime-far",
+        "accepted-lime.port.far"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheLimeVault:exit:0",
+        "passageId": "TheLimeVault",
+        "targetPassageId": "TheDeadLetterDrain",
+        "expression": null,
+        "fromContentId": "TheLimeVault",
+        "toContentId": "TheDeadLetterDrain",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"A silted dead-end drain, beyond the far door\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 262
+        }
+      },
+      "proposalRegionIds": [
+        "accepted-lime.port.far",
+        "drain.lime-far"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheLimeVault:exit:1",
+        "passageId": "TheLimeVault",
+        "targetPassageId": "TheChokedArch",
+        "expression": null,
+        "fromContentId": "TheLimeVault",
+        "toContentId": "TheChokedArch",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the choked arch\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 263
+        }
+      },
+      "proposalRegionIds": [
+        "accepted-lime.port.return",
+        "hub.lime-return"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheCrawl:exit:0",
+        "passageId": "TheCrawl",
+        "targetPassageId": "TheDeadLetterDrain",
+        "expression": null,
+        "fromContentId": "TheCrawl",
+        "toContentId": "TheDeadLetterDrain",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [
+          "$crawlCleared"
+        ],
+        "actionLabel": "\"On, to the dead-letter drain\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 336
+        }
+      },
+      "proposalRegionIds": [],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheCrawlCleared:exit:0",
+        "passageId": "TheCrawlCleared",
+        "targetPassageId": "TheDeadLetterDrain",
+        "expression": null,
+        "fromContentId": "TheCrawl",
+        "toContentId": "TheDeadLetterDrain",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"On, to the dead-letter drain\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 362
+        }
+      },
+      "proposalRegionIds": [],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheCisternOverflow:exit:1",
+        "passageId": "TheCisternOverflow",
+        "targetPassageId": "TheDeadLetterDrain",
+        "expression": null,
+        "fromContentId": "TheCisternOverflow",
+        "toContentId": "TheDeadLetterDrain",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back to the dead-letter drain\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 518
+        }
+      },
+      "proposalRegionIds": [
+        "drain.cistern-turn"
+      ],
+      "physicalBindingStatus": "unbound",
+      "sourceEffectsImplemented": false
+    }
+  ],
+  "sourceStateEvidence": [
+    {
+      "passageId": "TheChokedArch",
+      "source": {
+        "path": "src/layer3-old-drains.twee",
+        "line": 109
+      },
+      "rawLine": "<<if $archCleared>>"
+    },
+    {
+      "passageId": "TheChokedArch",
+      "source": {
+        "path": "src/layer3-old-drains.twee",
+        "line": 124
+      },
+      "rawLine": "  <<corrupt \"head\" \"filth\" 12>>"
+    },
+    {
+      "passageId": "TheCounterweight",
+      "source": {
+        "path": "src/layer3-old-drains.twee",
+        "line": 152
+      },
+      "rawLine": "<<if $archCleared>>"
+    },
+    {
+      "passageId": "TheCounterweight",
+      "source": {
+        "path": "src/layer3-old-drains.twee",
+        "line": 157
+      },
+      "rawLine": "<<set $archCleared to true>><<set _f to random(2, 4)>><<set _got to setup.gainCoins(_f)>>"
+    },
+    {
+      "passageId": "TheDeadLetterDrain",
+      "source": {
+        "path": "src/layer3-old-drains.twee",
+        "line": 224
+      },
+      "rawLine": "<<if $deadLetterLooted>>"
+    },
+    {
+      "passageId": "TheLimeVault",
+      "source": {
+        "path": "src/layer3-old-drains.twee",
+        "line": 259
+      },
+      "rawLine": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>"
+    }
+  ],
+  "protectedRelations": [
+    {
+      "id": "sides-before-choke",
+      "authority": "source",
+      "text": "Counterweight side room and dry LimeVault approach remain accessible on the approach side of the low choke. The counterweight is upstream in the original system; no precise flow direction is measured."
+    },
+    {
+      "id": "counter-controls-choke",
+      "authority": "source",
+      "text": "The same archCleared state links the side-room action to vented dead air and raised standing water. No art or schema field evaluates it."
+    },
+    {
+      "id": "cleared-and-forced-distinct",
+      "authority": "source",
+      "text": "Arch exit0 requires archCleared. Exit2 is the not-cleared forced alternative and preserves head/filth12 corruption. Both target the same Corkscrew source place, with no standing route certification."
+    },
+    {
+      "id": "near-return-far-door",
+      "authority": "source plus unchanged measured LimeVault",
+      "text": "Lime return/exit1 reaches ChokedArch; far/exit0 reaches DeadLetterDrain. Exact existing port/anchor/mesh bytes stay fixed under one proper rigid placement."
+    },
+    {
+      "id": "drain-terminal",
+      "authority": "source and selected art",
+      "text": "Still water and deposited silt terminate at the blocked end. Overflow remains a distinct source link, not an end-wall opening or a flowing drain."
+    },
+    {
+      "id": "cistern-return-side-turn",
+      "authority": "new proposed interpretation",
+      "text": "Place the through-silt overflow turn near the Lime return approach, before the terminal wet volume. Exact junction/footing/clearance needs acceptance and later measured evidence; otherwise leave the route physically unbound."
+    },
+    {
+      "id": "crawl-inbound-only",
+      "authority": "original source routes",
+      "text": "Both TheCrawl and its TheCrawlCleared state variant enter DeadLetterDrain. Keep exact conditional/asymmetric source edges without inventing a reverse drain-to-Crawl exit or a native arrival point."
+    }
+  ],
+  "refinements": [
+    {
+      "feature": "hub roof",
+      "proposalMinimumM": 2.8,
+      "newSpringM": 2.8,
+      "newInnerCrownM": 3.2,
+      "newOuterCrownM": 3.4,
+      "authority": "Routine approved new measurement; exact footprint retained"
+    },
+    {
+      "feature": "Cistern return-side aperture",
+      "proposalLocalCentreX": 0.75,
+      "measuredLocalCentreX": 0.85,
+      "deltaM": 0.1,
+      "authority": "Routine approved refinement; real corner/jamb and finite support must pass"
+    }
+  ],
+  "unboundExternal": [
+    "TheGreatSink",
+    "TheCorkscrew",
+    "TheCisternOverflow",
+    "TheCrawl",
+    "TheCrawlCleared"
+  ],
+  "guarantees": {
+    "sourceEffectsImplemented": false,
+    "sourceTriggersBound": false,
+    "campaignPlacementProved": false,
+    "nativeProviderProved": false,
+    "authoredGameplayProved": false
+  },
+  "limits": [
+    "Not a RoomAssembly or new C6 bundle type. Individual public records and this art-owned authoring fixture have separate identities.",
+    "Three internal collar mates are evidence targets, not source permission or entry events. All original directed gates/conditions/effects remain unchanged.",
+    "Dry LimeVault bytes stay exact; no floor across stagnant water, terminal cut, unknown Crawl inlet, fabricated exterior floor or unique prop/cast."
+  ]
+}

@@ -1,0 +1,111 @@
+{
+  "archetypeId": "old-drain.counterweight-side",
+  "revision": 1,
+  "levelIds": [
+    "L3"
+  ],
+  "referenceContentIds": [
+    "TheCounterweight"
+  ],
+  "geometryRef": {
+    "path": "assets/room-archetypes/counterweight-side-room-v1/geometry.json",
+    "sha256": "cce5cb6936dd1e0d18d75e83fafcd489e4f75eb01de735578d70ef9b77f3479f"
+  },
+  "allowedQuarterTurns": [
+    0,
+    1,
+    2,
+    3
+  ],
+  "materialRoles": [
+    "structure",
+    "surface"
+  ],
+  "ports": [
+    {
+      "portId": "port.return",
+      "kind": "walk",
+      "position": {
+        "x": 1.75,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "normal": {
+        "x": 1,
+        "y": 0
+      },
+      "clearWidthM": 1.0,
+      "clearHeightM": 2.4,
+      "supportId": "support.collar.return",
+      "approachAnchorId": "approach.return"
+    }
+  ],
+  "anchors": [
+    {
+      "anchorId": "story.centre",
+      "role": "story",
+      "position": {
+        "x": 0.8,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.collar.return"
+    },
+    {
+      "anchorId": "standing.centre",
+      "role": "standing",
+      "position": {
+        "x": 0.8,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.collar.return"
+    },
+    {
+      "anchorId": "approach.return",
+      "role": "standing",
+      "position": {
+        "x": 1.2,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "supportId": "support.collar.return"
+    },
+    {
+      "anchorId": "landmark.machine-reservation",
+      "role": "landmark",
+      "position": {
+        "x": -0.75,
+        "y": 0.0,
+        "h": 2.0
+      },
+      "supportId": null
+    }
+  ],
+  "reservedZones": [
+    {
+      "zoneId": "counterweight.machine-state",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.55,
+          "y": -0.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.05,
+          "y": 0.8,
+          "h": 4.8
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "New measured artist construction against accepted proposal, not image-recovered dimensions.",
+    "Local floor IDs are local only. Assembly/native mappings remain null; the separate arrangement uses an explicitly named authoring evidence floor.",
+    "Guaranteed lane1m x2.4m is separate from the real opening/crown, actor1.75m and isolated outer seam.",
+    "Empty reservations only; no actor, unique item, machinery, source action, loot, rest, corruption or water/air effects execute.",
+    "Actual query, mesh, UV and visual closure are separately checked. No installed SDK, campaign placement, story trigger or playability claim."
+  ]
+}

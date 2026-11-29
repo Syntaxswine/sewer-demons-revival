@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-l3-measured-construction-v1",
+  "assignmentCommit": "51f50427a67c72a691b3b47a241883081147122e",
+  "proposalCommit": "93a69528696466db0664abc8201ddafb02f2e057",
+  "measurementAuthority": "New native authored measurements against approved proposal; not recovered image scale or SDK proof",
+  "frame": "native right-handed x,y horizontal, h up, metres; local floor h0. Narrative L3 is not a floor index.",
+  "body": {"bodyProfileId": "human-standing-175-v1", "heightM": 1.75, "radiusM": 0.25},
+  "lane": {"widthM": 1.0, "heightM": 2.4, "inwardSetbackM": 0.55},
+  "curves": {"sourceSegments": 84, "productionSegments": 24, "retention": "Production retains alternating three/four source intervals, plus extrema and exact opening splits; flat components stay unchanged"},
+  "sharedConstruction": {"catalogue": "assets/room-archetypes/service-cell-modules-v1/modules.json", "buffer": "assets/room-archetypes/service-cell-modules-v1/production.bin", "usedModuleIds": ["floor.tile", "wall.panel"], "excludedModuleIds": ["entry.portal"], "noScaleOrMirror": true},
+  "profiles": [
+    {
+      "profileId": "choked-arch-approach-v1", "archetypeId": "old-drain.choked-approach", "contentId": "TheChokedArch", "levelId": "L3",
+      "localFloorId": "floor.choked-approach", "floorRect": [-2.5, -2.5, 2.5, 2.0],
+      "roof": {"axis": "y", "range": [-2.5, 2.2], "innerHalfWidthM": 2.3, "outerHalfWidthM": 2.5, "springM": 2.8, "innerCrownM": 3.2, "outerCrownM": 3.4, "bays": 3},
+      "doors": [
+        {"id": "counterweight", "axis": "x", "coordinate": -2.5, "outwardSign": -1, "centre": 0.0, "physicalWidthM": 1.6, "springM": 2.45, "riseM": 0.3, "collar": [-2.5, -0.8, -1.3, 0.8]},
+        {"id": "lime-return", "axis": "x", "coordinate": 2.5, "outwardSign": 1, "centre": 0.0, "physicalWidthM": 1.6, "springM": 2.45, "riseM": 0.3, "collar": [1.3, -0.8, 2.5, 0.8]},
+        {"id": "great-sink", "axis": "y", "coordinate": -2.5, "outwardSign": -1, "centre": 0.0, "physicalWidthM": 1.6, "springM": 2.45, "riseM": 0.3, "collar": [-0.8, -2.5, 0.8, -1.3]}
+      ],
+      "standingCentre": {"x": 0.0, "y": 0.0, "h": 0.0},
+      "lowBoundary": {"axis": "y", "coordinate": 2.0, "depthM": 0.2, "physicalWidthM": 2.2, "springM": 0.75, "riseM": 0.45, "standingApproach": {"x": 0.0, "y": 1.45, "h": 0.0}, "typedPort": false, "bothSourceStatesRemainBelowStandingClearance": true},
+      "worldPlacement": {"quarterTurns": 0, "translation": {"x": 0.0, "y": 0.0, "h": 0.0}},
+      "materialStyle": "old-brick-and-mud", "notes": ["2.8m is the spring/minimum roof height; the newly measured barrel crown is above it.", "The structural low fall is geometry, not a standing source port. Air/water state behavior and Corkscrew endpoint remain unbuilt."]
+    },
+    {
+      "profileId": "counterweight-side-room-v1", "archetypeId": "old-drain.counterweight-side", "contentId": "TheCounterweight", "levelId": "L3",
+      "localFloorId": "floor.counterweight-side", "floorRect": [-1.75, -1.0, 1.75, 1.0],
+      "roof": {"axis": "x", "range": [-1.75, 1.75], "innerHalfWidthM": 0.8, "outerHalfWidthM": 1.0, "springM": 4.6, "innerCrownM": 5.0, "outerCrownM": 5.2, "bays": 3},
+      "doors": [{"id": "return", "axis": "x", "coordinate": 1.75, "outwardSign": 1, "centre": 0.0, "physicalWidthM": 1.6, "springM": 2.45, "riseM": 0.3, "collar": [0.55, -0.8, 1.75, 0.8]}],
+      "standingCentre": {"x": 0.8, "y": 0.0, "h": 0.0},
+      "machineReservation": {"min": {"x": -1.55, "y": -0.8, "h": 0.0}, "max": {"x": 0.05, "y": 0.8, "h": 4.8}},
+      "worldPlacement": {"quarterTurns": 0, "translation": {"x": -4.25, "y": 0.0, "h": 0.0}},
+      "materialStyle": "old-stone", "notes": ["The full source machine/state volume is reserved empty; no machine, rig, action or reward.", "The source entry gate and unconditional return stay separate semantics."]
+    },
+    {
+      "profileId": "dead-letter-drain-v1", "archetypeId": "old-drain.dead-letter-terminal", "contentId": "TheDeadLetterDrain", "levelId": "L3",
+      "localFloorId": "floor.dead-letter-margin", "floorRect": [0.0, -1.5, 1.5, 1.0],
+      "enclosureRect": [0.0, -1.5, 6.0, 1.5],
+      "roof": {"axis": "x", "range": [0.0, 6.0], "innerHalfWidthM": 1.3, "outerHalfWidthM": 1.5, "springM": 2.5, "innerCrownM": 2.8, "outerCrownM": 3.0, "bays": 3},
+      "doors": [
+        {"id": "lime-far", "axis": "x", "coordinate": 0.0, "outwardSign": -1, "centre": 0.0, "physicalWidthM": 1.6, "springM": 2.45, "riseM": 0.3, "collar": [0.0, -0.8, 1.2, 0.8]},
+        {"id": "cistern", "axis": "y", "coordinate": -1.5, "outwardSign": -1, "centre": 0.85, "physicalWidthM": 1.2, "springM": 2.45, "riseM": 0.0, "collar": [0.25, -1.5, 1.45, -0.3]}
+      ],
+      "sharedMarginSupport": true, "standingCentre": {"x": 0.9, "y": 0.5, "h": 0.0},
+      "terminalFace": {"axis": "x", "coordinate": 6.0, "outwardSign": 1, "throughPorts": []},
+      "wetReservation": {"min": {"x": 1.5, "y": -0.9, "h": -0.5}, "max": {"x": 5.75, "y": 0.9, "h": 0.15}},
+      "worldPlacement": {"quarterTurns": 0, "translation": {"x": 10.5, "y": 0.0, "h": 0.0}},
+      "materialStyle": "silted-old-stone", "notes": ["Only the finite return-side stone margin has support; wet volume has no floor or liquid mesh.", "Two local collars share one tiled finite support margin; no overlapping floor geometry or added junction room.", "Cistern centre moves+0.10m from the proposed point to preserve a real entrance-corner jamb. External Cistern rim and Crawl inlet remain unbuilt."]
+    }
+  ],
+  "acceptedLimePlacement": {"profileId": "dry-masonry-vaulted-bay-v1", "localFloorId": "floor.dry-bay", "quarterTurns": 3, "translation": {"x": 6.5, "y": 0.0, "h": 0.0}, "assemblyFloorId": null, "nativeProviderFloorId": null},
+  "arrangementScope": "Source-faithful authoring fixture with one common evidence floor; not a C6 bundle/campaign or provider binding",
+  "sourcePolicy": "Preserve all15 incident source exits/conditions/effects and9 passage contexts; no source event or story trigger executes.",
+  "materialsPolicy": "Original procedural grey underpainting and large asymmetrical varied colour strokes, with edge/shadow breaks. No private photographs, supplied crops, ImageGen or peer pixels."
+}

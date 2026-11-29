@@ -1,0 +1,443 @@
+{
+  "schemaVersion": 1,
+  "profile": "artist-l3-measured-authoring-v1",
+  "contentId": "TheDeadLetterDrain",
+  "levelId": "L3",
+  "measurements": {
+    "profileId": "dead-letter-drain-v1",
+    "archetypeId": "old-drain.dead-letter-terminal",
+    "contentId": "TheDeadLetterDrain",
+    "levelId": "L3",
+    "localFloorId": "floor.dead-letter-margin",
+    "floorRect": [
+      0.0,
+      -1.5,
+      1.5,
+      1.0
+    ],
+    "enclosureRect": [
+      0.0,
+      -1.5,
+      6.0,
+      1.5
+    ],
+    "roof": {
+      "axis": "x",
+      "range": [
+        0.0,
+        6.0
+      ],
+      "innerHalfWidthM": 1.3,
+      "outerHalfWidthM": 1.5,
+      "springM": 2.5,
+      "innerCrownM": 2.8,
+      "outerCrownM": 3.0,
+      "bays": 3
+    },
+    "doors": [
+      {
+        "id": "lime-far",
+        "axis": "x",
+        "coordinate": 0.0,
+        "outwardSign": -1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "collar": [
+          0.0,
+          -0.8,
+          1.2,
+          0.8
+        ]
+      },
+      {
+        "id": "cistern",
+        "axis": "y",
+        "coordinate": -1.5,
+        "outwardSign": -1,
+        "centre": 0.85,
+        "physicalWidthM": 1.2,
+        "springM": 2.45,
+        "riseM": 0.0,
+        "collar": [
+          0.25,
+          -1.5,
+          1.45,
+          -0.3
+        ]
+      }
+    ],
+    "sharedMarginSupport": true,
+    "standingCentre": {
+      "x": 0.9,
+      "y": 0.5,
+      "h": 0.0
+    },
+    "terminalFace": {
+      "axis": "x",
+      "coordinate": 6.0,
+      "outwardSign": 1,
+      "throughPorts": []
+    },
+    "wetReservation": {
+      "min": {
+        "x": 1.5,
+        "y": -0.9,
+        "h": -0.5
+      },
+      "max": {
+        "x": 5.75,
+        "y": 0.9,
+        "h": 0.15
+      }
+    },
+    "worldPlacement": {
+      "quarterTurns": 0,
+      "translation": {
+        "x": 10.5,
+        "y": 0.0,
+        "h": 0.0
+      }
+    },
+    "materialStyle": "silted-old-stone",
+    "notes": [
+      "Only the finite return-side stone margin has support; wet volume has no floor or liquid mesh.",
+      "Two local collars share one tiled finite support margin; no overlapping floor geometry or added junction room.",
+      "Cistern centre moves+0.10m from the proposed point to preserve a real entrance-corner jamb. External Cistern rim and Crawl inlet remain unbuilt."
+    ]
+  },
+  "measurementAuthority": "New native authored measurements against approved proposal; not recovered image scale or SDK proof",
+  "localFloorId": "floor.dead-letter-margin",
+  "assemblyFloorId": null,
+  "nativeProviderFloorId": null,
+  "queryGeometry": {
+    "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+    "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+  },
+  "archetype": {
+    "archetypeId": "old-drain.dead-letter-terminal",
+    "revision": 1,
+    "levelIds": [
+      "L3"
+    ],
+    "referenceContentIds": [
+      "TheDeadLetterDrain"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/dead-letter-drain-v1/geometry.json",
+      "sha256": "9d733dec308a8f9f50c7244a5b81ab0a4fcd8fb8abbf1ea4b4a584492f38316c"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.lime-far",
+        "kind": "walk",
+        "position": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "normal": {
+          "x": -1,
+          "y": 0
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.finite-margin",
+        "approachAnchorId": "approach.lime-far"
+      },
+      {
+        "portId": "port.cistern",
+        "kind": "walk",
+        "position": {
+          "x": 0.85,
+          "y": -1.5,
+          "h": 0.0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1.0,
+        "clearHeightM": 2.4,
+        "supportId": "support.finite-margin",
+        "approachAnchorId": "approach.cistern"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "story.centre",
+        "role": "story",
+        "position": {
+          "x": 0.9,
+          "y": 0.5,
+          "h": 0.0
+        },
+        "supportId": "support.finite-margin"
+      },
+      {
+        "anchorId": "standing.centre",
+        "role": "standing",
+        "position": {
+          "x": 0.9,
+          "y": 0.5,
+          "h": 0.0
+        },
+        "supportId": "support.finite-margin"
+      },
+      {
+        "anchorId": "approach.lime-far",
+        "role": "standing",
+        "position": {
+          "x": 0.55,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": "support.finite-margin"
+      },
+      {
+        "anchorId": "approach.cistern",
+        "role": "standing",
+        "position": {
+          "x": 0.85,
+          "y": -0.95,
+          "h": 0.0
+        },
+        "supportId": "support.finite-margin"
+      },
+      {
+        "anchorId": "landmark.water-margin",
+        "role": "landmark",
+        "position": {
+          "x": 1.5,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "supportId": null
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "drain.stagnant-volume",
+        "role": "clearance-reserved",
+        "bounds": {
+          "min": {
+            "x": 1.5,
+            "y": -0.9,
+            "h": -0.5
+          },
+          "max": {
+            "x": 5.75,
+            "y": 0.9,
+            "h": 0.15
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "New measured artist construction against accepted proposal, not image-recovered dimensions.",
+      "Local floor IDs are local only. Assembly/native mappings remain null; the separate arrangement uses an explicitly named authoring evidence floor.",
+      "Guaranteed lane1m x2.4m is separate from the real opening/crown, actor1.75m and isolated outer seam.",
+      "Empty reservations only; no actor, unique item, machinery, source action, loot, rest, corruption or water/air effects execute.",
+      "Actual query, mesh, UV and visual closure are separately checked. No installed SDK, campaign placement, story trigger or playability claim."
+    ]
+  },
+  "physicalApertures": [
+    {
+      "portId": "port.lime-far",
+      "axis": "x",
+      "outerMatingPlane": {
+        "x": 0.0,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "outward": {
+        "x": -1,
+        "y": 0
+      },
+      "physicalWidthM": 1.6,
+      "physicalSpringM": 2.45,
+      "physicalCrownM": 2.75,
+      "guaranteedRectangularLane": {
+        "widthM": 1.0,
+        "heightM": 2.4
+      },
+      "collarRect": [
+        0.0,
+        -0.8,
+        1.2,
+        0.8
+      ],
+      "approachAnchorId": "approach.lime-far",
+      "inwardSetbackM": 0.55,
+      "matePolicy": "Outer complete collar edges butt without positive-volume floor/blocker overlap; full support uses assembled union and explicit evidence-floor mapping. Unmated seam is not a landing or source trigger."
+    },
+    {
+      "portId": "port.cistern",
+      "axis": "y",
+      "outerMatingPlane": {
+        "x": 0.85,
+        "y": -1.5,
+        "h": 0.0
+      },
+      "outward": {
+        "x": 0,
+        "y": -1
+      },
+      "physicalWidthM": 1.2,
+      "physicalSpringM": 2.45,
+      "physicalCrownM": 2.45,
+      "guaranteedRectangularLane": {
+        "widthM": 1.0,
+        "heightM": 2.4
+      },
+      "collarRect": [
+        0.25,
+        -1.5,
+        1.45,
+        -0.3
+      ],
+      "approachAnchorId": "approach.cistern",
+      "inwardSetbackM": 0.55,
+      "matePolicy": "Outer complete collar edges butt without positive-volume floor/blocker overlap; full support uses assembled union and explicit evidence-floor mapping. Unmated seam is not a landing or source trigger."
+    }
+  ],
+  "sourceFeatures": [
+    {
+      "featureId": "terminal-face",
+      "kind": "closed-terminal-wall",
+      "axis": "x",
+      "coordinate": 6.0,
+      "outwardSign": 1,
+      "throughPorts": [],
+      "reason": "Terminal stagnant drain has no onward opening through its far face."
+    },
+    {
+      "featureId": "return-side-overflow",
+      "kind": "new-authored-return-side-hypothesis",
+      "portId": "port.cistern",
+      "sourceExitId": "TheDeadLetterDrain:exit:0",
+      "proposedCentreX": 0.75,
+      "measuredCentreX": 0.85,
+      "deltaM": 0.1,
+      "externalEndpointBound": false,
+      "reason": "Approved+0.10m corner refinement. Finite dry footing and real jamb are measured locally; no new junction room or external Cistern support."
+    },
+    {
+      "featureId": "unknown-crawl-inlet",
+      "kind": "unplaced-source-association",
+      "portId": null,
+      "sourceExitIds": [
+        "TheCrawl:exit:0",
+        "TheCrawlCleared:exit:0"
+      ],
+      "reason": "Original directed inlet is retained without inventing its native location, support, standing clearance or a reverse Drain->Crawl route."
+    }
+  ],
+  "originalSelectedArt": {
+    "contentId": "TheDeadLetterDrain",
+    "levelId": "L3",
+    "passageIds": [
+      "TheDeadLetterDrain"
+    ],
+    "physicalLocationId": "TheDeadLetterDrain",
+    "disposition": {
+      "kind": "room",
+      "physicalLocationId": "TheDeadLetterDrain",
+      "reason": "Artist read source and declared the scene kind in the selected image record."
+    },
+    "version": 1,
+    "image": {
+      "path": "assets/illustrations/rooms/L3/TheDeadLetterDrain-v1.png",
+      "sha256": "1034f4fd413a1ad56d9bedc6b7ced0969d945d8ea4efa00dac0738a2acac00dd"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L3/TheDeadLetterDrain/v1.record.json",
+      "sha256": "b6d3cea3af70e1bd1d0f1d61b991c336af096a44325928c61e495bf43c19c069"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer3-old-drains.twee",
+      "span": {
+        "startLine": 205,
+        "endLine": 238
+      },
+      "fileSha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+      "gitBlob": "74c816773f2e303d999736f42cf6e1cd4e435d71",
+      "passageSha256": "6a61d415702d161e9b491f0c061e6fdde0786a9250668c6e08f3c2b04d49ca80",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L3-TheDeadLetterDrain.twee"
+    }
+  },
+  "sourceExitAssociations": [
+    {
+      "sourceExit": {
+        "exitId": "TheDeadLetterDrain:exit:0",
+        "passageId": "TheDeadLetterDrain",
+        "targetPassageId": "TheCisternOverflow",
+        "expression": null,
+        "fromContentId": "TheDeadLetterDrain",
+        "toContentId": "TheCisternOverflow",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"An overflow tank, through the silt\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 234
+        }
+      },
+      "portId": "port.cistern",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false,
+      "authoringAssociation": "ordinary measured own-side collar"
+    },
+    {
+      "sourceExit": {
+        "exitId": "TheDeadLetterDrain:exit:1",
+        "passageId": "TheDeadLetterDrain",
+        "targetPassageId": "TheLimeVault",
+        "expression": null,
+        "fromContentId": "TheDeadLetterDrain",
+        "toContentId": "TheLimeVault",
+        "kind": "physical",
+        "classification": "local-route",
+        "conditions": [],
+        "actionLabel": "\"Back toward the lime vault\"",
+        "precedingActionEffects": [],
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 235
+        }
+      },
+      "portId": "port.lime-far",
+      "physicalBindingStatus": "unbound",
+      "sourceTriggerBound": false,
+      "sourceEffectsImplemented": false,
+      "authoringAssociation": "ordinary measured own-side collar"
+    }
+  ],
+  "constructionManifest": {
+    "path": "assets/room-archetypes/dead-letter-drain-v1/construction.json",
+    "sha256": "f65b212514d08a0fcf8418f1f49006e7ed210c804ef3314eae549b30c84f9dee"
+  },
+  "limits": [
+    "New measured artist construction against accepted proposal, not image-recovered dimensions.",
+    "Local floor IDs are local only. Assembly/native mappings remain null; the separate arrangement uses an explicitly named authoring evidence floor.",
+    "Guaranteed lane1m x2.4m is separate from the real opening/crown, actor1.75m and isolated outer seam.",
+    "Empty reservations only; no actor, unique item, machinery, source action, loot, rest, corruption or water/air effects execute.",
+    "Actual query, mesh, UV and visual closure are separately checked. No installed SDK, campaign placement, story trigger or playability claim."
+  ]
+}

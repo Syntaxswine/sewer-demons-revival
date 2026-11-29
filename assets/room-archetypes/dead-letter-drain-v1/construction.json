@@ -1,0 +1,395 @@
+{
+  "schemaVersion": 1,
+  "profile": {
+    "profileId": "dead-letter-drain-v1",
+    "archetypeId": "old-drain.dead-letter-terminal",
+    "contentId": "TheDeadLetterDrain",
+    "levelId": "L3",
+    "localFloorId": "floor.dead-letter-margin",
+    "floorRect": [
+      0.0,
+      -1.5,
+      1.5,
+      1.0
+    ],
+    "enclosureRect": [
+      0.0,
+      -1.5,
+      6.0,
+      1.5
+    ],
+    "roof": {
+      "axis": "x",
+      "range": [
+        0.0,
+        6.0
+      ],
+      "innerHalfWidthM": 1.3,
+      "outerHalfWidthM": 1.5,
+      "springM": 2.5,
+      "innerCrownM": 2.8,
+      "outerCrownM": 3.0,
+      "bays": 3
+    },
+    "doors": [
+      {
+        "id": "lime-far",
+        "axis": "x",
+        "coordinate": 0.0,
+        "outwardSign": -1,
+        "centre": 0.0,
+        "physicalWidthM": 1.6,
+        "springM": 2.45,
+        "riseM": 0.3,
+        "collar": [
+          0.0,
+          -0.8,
+          1.2,
+          0.8
+        ]
+      },
+      {
+        "id": "cistern",
+        "axis": "y",
+        "coordinate": -1.5,
+        "outwardSign": -1,
+        "centre": 0.85,
+        "physicalWidthM": 1.2,
+        "springM": 2.45,
+        "riseM": 0.0,
+        "collar": [
+          0.25,
+          -1.5,
+          1.45,
+          -0.3
+        ]
+      }
+    ],
+    "sharedMarginSupport": true,
+    "standingCentre": {
+      "x": 0.9,
+      "y": 0.5,
+      "h": 0.0
+    },
+    "terminalFace": {
+      "axis": "x",
+      "coordinate": 6.0,
+      "outwardSign": 1,
+      "throughPorts": []
+    },
+    "wetReservation": {
+      "min": {
+        "x": 1.5,
+        "y": -0.9,
+        "h": -0.5
+      },
+      "max": {
+        "x": 5.75,
+        "y": 0.9,
+        "h": 0.15
+      }
+    },
+    "worldPlacement": {
+      "quarterTurns": 0,
+      "translation": {
+        "x": 10.5,
+        "y": 0.0,
+        "h": 0.0
+      }
+    },
+    "materialStyle": "silted-old-stone",
+    "notes": [
+      "Only the finite return-side stone margin has support; wet volume has no floor or liquid mesh.",
+      "Two local collars share one tiled finite support margin; no overlapping floor geometry or added junction room.",
+      "Cistern centre moves+0.10m from the proposed point to preserve a real entrance-corner jamb. External Cistern rim and Crawl inlet remain unbuilt."
+    ]
+  },
+  "sharedInstances": [
+    {
+      "moduleId": "floor.tile",
+      "instanceId": "floor.finite-margin.0.0",
+      "position": {
+        "x": 0.5,
+        "y": -1.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "floor.tile",
+      "instanceId": "floor.finite-margin.1.0",
+      "position": {
+        "x": 0.5,
+        "y": 0.0,
+        "h": 0.0
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.north.0.0",
+      "position": {
+        "x": 0.7,
+        "y": 1.4,
+        "h": -0.5
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.north.0.1",
+      "position": {
+        "x": 1.7,
+        "y": 1.4,
+        "h": -0.5
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.north.0.2",
+      "position": {
+        "x": 2.7,
+        "y": 1.4,
+        "h": -0.5
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.north.0.3",
+      "position": {
+        "x": 3.7,
+        "y": 1.4,
+        "h": -0.5
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.north.0.4",
+      "position": {
+        "x": 4.7,
+        "y": 1.4,
+        "h": -0.5
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.south.right.0.0",
+      "position": {
+        "x": 1.95,
+        "y": -1.4,
+        "h": -0.5
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.south.right.0.1",
+      "position": {
+        "x": 2.95,
+        "y": -1.4,
+        "h": -0.5
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.south.right.0.2",
+      "position": {
+        "x": 3.95,
+        "y": -1.4,
+        "h": -0.5
+      },
+      "quarterTurn": 0
+    },
+    {
+      "moduleId": "wall.panel",
+      "instanceId": "wall.south.right.0.3",
+      "position": {
+        "x": 4.95,
+        "y": -1.4,
+        "h": -0.5
+      },
+      "quarterTurn": 0
+    }
+  ],
+  "floorGroups": [
+    {
+      "id": "support.finite-margin",
+      "rect": [
+        0.0,
+        -1.5,
+        1.5,
+        1.0
+      ],
+      "sourceMeshIds": [
+        "floor.finite-margin.0.0.floor.tile",
+        "floor.finite-margin.0.1",
+        "floor.finite-margin.1.0.floor.tile",
+        "floor.finite-margin.1.1",
+        "floor.finite-margin.2.0",
+        "floor.finite-margin.2.1"
+      ]
+    }
+  ],
+  "acceptedSharedConstruction": {
+    "catalogue": "assets/room-archetypes/service-cell-modules-v1/modules.json",
+    "buffer": "assets/room-archetypes/service-cell-modules-v1/production.bin",
+    "usedModuleIds": [
+      "floor.tile",
+      "wall.panel"
+    ],
+    "excludedModuleIds": [
+      "entry.portal"
+    ],
+    "noScaleOrMirror": true
+  },
+  "sharedBufferSha256": "7cebb5255fa5410554db2b231803755473c1fbe48fc89070625d9ad974c3983d",
+  "uniqueMeshIds": [
+    "floor.finite-margin.0.1",
+    "floor.finite-margin.1.1",
+    "floor.finite-margin.2.0",
+    "floor.finite-margin.2.1",
+    "wall.north.1.0",
+    "wall.north.1.1",
+    "wall.north.1.2",
+    "wall.north.1.3",
+    "wall.north.1.4",
+    "wall.north.0.5",
+    "wall.north.1.5",
+    "wall.south.left.0.0",
+    "wall.south.left.1.0",
+    "wall.south.right.1.0",
+    "wall.south.right.1.1",
+    "wall.south.right.1.2",
+    "wall.south.right.1.3",
+    "wall.south.right.0.4",
+    "wall.south.right.1.4",
+    "header.south.000",
+    "gable.lime-far.000",
+    "gable.lime-far.001",
+    "gable.lime-far.002",
+    "gable.lime-far.003",
+    "gable.lime-far.004",
+    "gable.lime-far.005",
+    "gable.lime-far.006",
+    "gable.lime-far.007",
+    "gable.lime-far.008",
+    "gable.lime-far.009",
+    "gable.lime-far.010",
+    "gable.lime-far.011",
+    "gable.lime-far.012",
+    "gable.lime-far.013",
+    "gable.lime-far.014",
+    "gable.lime-far.015",
+    "gable.lime-far.016",
+    "gable.lime-far.017",
+    "gable.lime-far.018",
+    "gable.lime-far.019",
+    "gable.lime-far.020",
+    "gable.lime-far.021",
+    "gable.lime-far.022",
+    "gable.lime-far.023",
+    "gable.lime-far.024",
+    "gable.lime-far.025",
+    "gable.terminal.000",
+    "gable.terminal.001",
+    "gable.terminal.002",
+    "gable.terminal.003",
+    "gable.terminal.004",
+    "gable.terminal.005",
+    "gable.terminal.006",
+    "gable.terminal.007",
+    "gable.terminal.008",
+    "gable.terminal.009",
+    "gable.terminal.010",
+    "gable.terminal.011",
+    "gable.terminal.012",
+    "gable.terminal.013",
+    "gable.terminal.014",
+    "gable.terminal.015",
+    "gable.terminal.016",
+    "gable.terminal.017",
+    "gable.terminal.018",
+    "gable.terminal.019",
+    "gable.terminal.020",
+    "gable.terminal.021",
+    "gable.terminal.022",
+    "gable.terminal.023",
+    "roof.bay-0.strip-000",
+    "roof.bay-0.strip-001",
+    "roof.bay-0.strip-002",
+    "roof.bay-0.strip-003",
+    "roof.bay-0.strip-004",
+    "roof.bay-0.strip-005",
+    "roof.bay-0.strip-006",
+    "roof.bay-0.strip-007",
+    "roof.bay-0.strip-008",
+    "roof.bay-0.strip-009",
+    "roof.bay-0.strip-010",
+    "roof.bay-0.strip-011",
+    "roof.bay-0.strip-012",
+    "roof.bay-0.strip-013",
+    "roof.bay-0.strip-014",
+    "roof.bay-0.strip-015",
+    "roof.bay-0.strip-016",
+    "roof.bay-0.strip-017",
+    "roof.bay-0.strip-018",
+    "roof.bay-0.strip-019",
+    "roof.bay-0.strip-020",
+    "roof.bay-0.strip-021",
+    "roof.bay-0.strip-022",
+    "roof.bay-0.strip-023",
+    "roof.bay-1.strip-000",
+    "roof.bay-1.strip-001",
+    "roof.bay-1.strip-002",
+    "roof.bay-1.strip-003",
+    "roof.bay-1.strip-004",
+    "roof.bay-1.strip-005",
+    "roof.bay-1.strip-006",
+    "roof.bay-1.strip-007",
+    "roof.bay-1.strip-008",
+    "roof.bay-1.strip-009",
+    "roof.bay-1.strip-010",
+    "roof.bay-1.strip-011",
+    "roof.bay-1.strip-012",
+    "roof.bay-1.strip-013",
+    "roof.bay-1.strip-014",
+    "roof.bay-1.strip-015",
+    "roof.bay-1.strip-016",
+    "roof.bay-1.strip-017",
+    "roof.bay-1.strip-018",
+    "roof.bay-1.strip-019",
+    "roof.bay-1.strip-020",
+    "roof.bay-1.strip-021",
+    "roof.bay-1.strip-022",
+    "roof.bay-1.strip-023",
+    "roof.bay-2.strip-000",
+    "roof.bay-2.strip-001",
+    "roof.bay-2.strip-002",
+    "roof.bay-2.strip-003",
+    "roof.bay-2.strip-004",
+    "roof.bay-2.strip-005",
+    "roof.bay-2.strip-006",
+    "roof.bay-2.strip-007",
+    "roof.bay-2.strip-008",
+    "roof.bay-2.strip-009",
+    "roof.bay-2.strip-010",
+    "roof.bay-2.strip-011",
+    "roof.bay-2.strip-012",
+    "roof.bay-2.strip-013",
+    "roof.bay-2.strip-014",
+    "roof.bay-2.strip-015",
+    "roof.bay-2.strip-016",
+    "roof.bay-2.strip-017",
+    "roof.bay-2.strip-018",
+    "roof.bay-2.strip-019",
+    "roof.bay-2.strip-020",
+    "roof.bay-2.strip-021",
+    "roof.bay-2.strip-022",
+    "roof.bay-2.strip-023"
+  ]
+}
