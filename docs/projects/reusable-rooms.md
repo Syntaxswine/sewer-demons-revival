@@ -431,24 +431,26 @@ unchanged installed/visual suites unless the adopted boundary changes.
 ## Current assembled boundary
 
 The [six independent native forms](../reviews/2026-11-29-c67-six-native-forms.md)
-and [twelve measured authoring forms](../reviews/2026-11-29-a5-l7-organic-pair.md) have
+and [fifteen measured authoring forms](../reviews/2026-11-29-a5-l9-first.md) have
 separate accepted scopes. The [portable six-form report](../reviews/2026-11-29-u44-six-form-report.md)
-is headless-checked, with its first hidden-browser layout audit assigned to UI.
+is headless-checked. A private hidden-browser audit of its readable revision
+found narrow phone table columns; UI owns the bounded presentation correction.
 The [first pure L3 bundle](../reviews/2026-11-29-c68-l3-bundle.md) now retains
 four original forms, three actual joins, full finite support/headroom paths and
 all incident directed source links. It does not adopt campaign placement or
 execute conditions, effects, items or source entry.
 
-Coder's [first installed bundle example](../reviews/2026-11-29-c69-bundle-first.md)
-is accepted at its one-seam boundary. The remaining
-[native movement matrix](../contracts/room-bundle-native-v1.md) follows from the
-fixed acceptance baseline, preserving the first artifacts and their exact scope.
-Artist's [complete organic pair](../reviews/2026-11-29-a5-l7-organic-pair.md)
-is accepted as measured empty authoring and two-source component reuse. The next
-[bounded Artist project](../contracts/industrial-room-pilot-v1.md) chooses two
-independent L8 standing sources and returns one measured first industrial profile.
-Room-specific
-contents, newer runtime input adoption and publication remain separate.
+Coder's [complete installed bundle matrix](../reviews/2026-11-29-c69-bundle-matrix.md)
+and [pure placement matrix](../reviews/2026-11-29-c610-placement-matrix.md) are
+accepted at their separate boundaries. The current
+[fourteen-form catalogue project](../contracts/measured-catalogue-v10-v1.md)
+has a fixed [low Gallery interface/example](../reviews/2026-11-29-c611-catalogue-interface.md);
+complete local input, evidence and restore validation remain in progress.
+Artist's [first mineral shelf](../reviews/2026-11-29-a5-l9-first.md) is accepted
+as empty measured authoring. The next [mineral component pair](../contracts/mineral-room-pair-v1.md)
+adds the independent YellowHall while preserving the shelf and all earlier
+profiles. Room-specific contents, newer runtime input adoption and publication
+remain separate.
 
 ## Design choice
 

@@ -111,6 +111,14 @@ The [complete industrial pair](docs/reviews/2026-11-29-a5-l8-complete.md) brings
 the authoring catalogue to fourteen measured forms. Cooling and ColdStore share
 fixed components; ColdStore's distinct untied frame preserves space for later
 roof-high contents. Their source routes and automatic behavior remain data.
+The [first mineral shelf](docs/reviews/2026-11-29-a5-l9-first.md) adds a fifteenth
+measured authoring form. Its low physical ridge and separate empty-air query
+envelope retain finite support without adding a ceiling or exterior floor.
+YellowHall remains a proposal for the next component pair.
+The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
+pins the fourteen-form v10 input and exposes one actual low Gallery example.
+Complete catalogue validation remains in progress; earlier runtime selections
+and the newer mineral authoring selection retain their separate identities.
 The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
 joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed
