@@ -87,8 +87,8 @@ node tools/room-library/prove-pure-package.mjs --six
 The integrated Architect tree passes source checks and all 559 regular cases,
 and repeats the native, legacy and SDK-absent package checks. Its native proof
 verifies all 121 game payloads with the same 350 actual native resolutions.
-No browser/server is used for acceptance; disposable
-test helpers exit and release their ports. These are six independent local native
+Query/package proofs are headless, with no browser or retained preview. Disposable
+regression HTTP helpers exit and release their ports. These are six independent local native
 forms, with zero adopted campaign instances, source-entry triggers or gameplay.
 Visual references remain metadata; no renderer, item, cast or Pages adoption follows.
 
