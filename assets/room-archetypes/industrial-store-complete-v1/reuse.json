@@ -1,0 +1,2302 @@
+{
+  "profile": "artist-two-source-industrial-component-reuse-v1",
+  "originalSharedBuffer": {
+    "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+    "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f"
+  },
+  "originalModuleRecords": {
+    "path": "assets/room-archetypes/industrial-store-kit-v1/modules.json",
+    "sha256": "28d2c5e7a6238cd4399479ec4ae8b9a17fc1f9fb513792f4a89d7dec720400c6"
+  },
+  "commonModuleIds": [
+    "industrial.floor-1200",
+    "industrial.floor-collar-column",
+    "industrial.wall-bay",
+    "industrial.roof-bay",
+    "industrial.rectangular-door-cap",
+    "industrial.door-frame",
+    "industrial.longitudinal-angle"
+  ],
+  "commonPrimitiveRecords": [
+    {
+      "partId": "floor-1200",
+      "primitive": {
+        "attributes": {
+          "POSITION": 0,
+          "NORMAL": 1,
+          "TEXCOORD_0": 2
+        },
+        "indices": 3
+      },
+      "geometrySha256": "e53524e27fea889587469a515d48bde5fae08c72a44eae42cb93ec3a5042fe5b",
+      "role": "floor",
+      "byteRange": [
+        0,
+        912
+      ]
+    },
+    {
+      "partId": "floor-collar-column",
+      "primitive": {
+        "attributes": {
+          "POSITION": 4,
+          "NORMAL": 5,
+          "TEXCOORD_0": 6
+        },
+        "indices": 7
+      },
+      "geometrySha256": "9bfbe390abb6eaa420ec8ca35851711402128067633c5d3376c0215e21e804b3",
+      "role": "floor",
+      "byteRange": [
+        912,
+        1824
+      ]
+    },
+    {
+      "partId": "wall-bay",
+      "primitive": {
+        "attributes": {
+          "POSITION": 8,
+          "NORMAL": 9,
+          "TEXCOORD_0": 10
+        },
+        "indices": 11
+      },
+      "geometrySha256": "60b63e04966571bd192d2e0ea593822accb238423cbd35b75d4e017a189589f4",
+      "role": "wall",
+      "byteRange": [
+        1824,
+        2736
+      ]
+    },
+    {
+      "partId": "roof.skin-000",
+      "primitive": {
+        "attributes": {
+          "POSITION": 344,
+          "NORMAL": 345,
+          "TEXCOORD_0": 346
+        },
+        "indices": 347
+      },
+      "geometrySha256": "bd9b65ab8f4adfc11665fbc8ddfd14c9786a2439688bb608f6d57eae771725d9",
+      "role": "wall",
+      "byteRange": [
+        105600,
+        106896
+      ]
+    },
+    {
+      "partId": "roof.skin-001",
+      "primitive": {
+        "attributes": {
+          "POSITION": 348,
+          "NORMAL": 349,
+          "TEXCOORD_0": 350
+        },
+        "indices": 351
+      },
+      "geometrySha256": "c217a1038e314822792654d599df8c9d90dc70d7979bf4f1cdc71d3d8237d43f",
+      "role": "wall",
+      "byteRange": [
+        106896,
+        108192
+      ]
+    },
+    {
+      "partId": "roof.skin-002",
+      "primitive": {
+        "attributes": {
+          "POSITION": 352,
+          "NORMAL": 353,
+          "TEXCOORD_0": 354
+        },
+        "indices": 355
+      },
+      "geometrySha256": "dad639407e16f5daf47e49b87067c425743f6bcf30ccbb7599b7fea18e5e6143",
+      "role": "wall",
+      "byteRange": [
+        108192,
+        109488
+      ]
+    },
+    {
+      "partId": "roof.skin-003",
+      "primitive": {
+        "attributes": {
+          "POSITION": 356,
+          "NORMAL": 357,
+          "TEXCOORD_0": 358
+        },
+        "indices": 359
+      },
+      "geometrySha256": "eef9d9e59f75939bdf2c564b351c5f224876186785ebedcf5303d96d11704865",
+      "role": "wall",
+      "byteRange": [
+        109488,
+        110784
+      ]
+    },
+    {
+      "partId": "roof.skin-004",
+      "primitive": {
+        "attributes": {
+          "POSITION": 360,
+          "NORMAL": 361,
+          "TEXCOORD_0": 362
+        },
+        "indices": 363
+      },
+      "geometrySha256": "a18bfe229209e71582d56e4d80e83c867972cb7d5277d2b2117b59151a6c928f",
+      "role": "wall",
+      "byteRange": [
+        110784,
+        112080
+      ]
+    },
+    {
+      "partId": "roof.skin-005",
+      "primitive": {
+        "attributes": {
+          "POSITION": 364,
+          "NORMAL": 365,
+          "TEXCOORD_0": 366
+        },
+        "indices": 367
+      },
+      "geometrySha256": "0aafa1c7de870382214fca38c4015f64434c6493c8b7e9618e556b5c5d82706f",
+      "role": "wall",
+      "byteRange": [
+        112080,
+        113376
+      ]
+    },
+    {
+      "partId": "roof.skin-006",
+      "primitive": {
+        "attributes": {
+          "POSITION": 368,
+          "NORMAL": 369,
+          "TEXCOORD_0": 370
+        },
+        "indices": 371
+      },
+      "geometrySha256": "f69ddafdd96af6f6dea50343fa6b878a7666e3a58ed9d06d20d538cea994c1e9",
+      "role": "wall",
+      "byteRange": [
+        113376,
+        114672
+      ]
+    },
+    {
+      "partId": "roof.skin-007",
+      "primitive": {
+        "attributes": {
+          "POSITION": 372,
+          "NORMAL": 373,
+          "TEXCOORD_0": 374
+        },
+        "indices": 375
+      },
+      "geometrySha256": "54b50f6d7e69c481cd7f35e3bf951d46003a2c2cf680658361f445092b6463f9",
+      "role": "wall",
+      "byteRange": [
+        114672,
+        115968
+      ]
+    },
+    {
+      "partId": "roof.skin-008",
+      "primitive": {
+        "attributes": {
+          "POSITION": 376,
+          "NORMAL": 377,
+          "TEXCOORD_0": 378
+        },
+        "indices": 379
+      },
+      "geometrySha256": "926b9dd12b314a6216f879e1a916b877b37b903f070e2922fc67d418e4cc9920",
+      "role": "wall",
+      "byteRange": [
+        115968,
+        117264
+      ]
+    },
+    {
+      "partId": "roof.skin-009",
+      "primitive": {
+        "attributes": {
+          "POSITION": 380,
+          "NORMAL": 381,
+          "TEXCOORD_0": 382
+        },
+        "indices": 383
+      },
+      "geometrySha256": "c53d05ec55a314de3d8dd19a0d2a0abd6e389ef5f35f642132391ba8321dba04",
+      "role": "wall",
+      "byteRange": [
+        117264,
+        118560
+      ]
+    },
+    {
+      "partId": "roof.skin-010",
+      "primitive": {
+        "attributes": {
+          "POSITION": 384,
+          "NORMAL": 385,
+          "TEXCOORD_0": 386
+        },
+        "indices": 387
+      },
+      "geometrySha256": "34c291486112bd2fe9b5351c68732ea3bb5106a5f04b0fcfc3a5f8ad535df7b4",
+      "role": "wall",
+      "byteRange": [
+        118560,
+        119856
+      ]
+    },
+    {
+      "partId": "roof.skin-011",
+      "primitive": {
+        "attributes": {
+          "POSITION": 388,
+          "NORMAL": 389,
+          "TEXCOORD_0": 390
+        },
+        "indices": 391
+      },
+      "geometrySha256": "eb9e4f884dc907efe28600b748fdf4d754db21a3b59206ddd9e0571cbff82b28",
+      "role": "wall",
+      "byteRange": [
+        119856,
+        121152
+      ]
+    },
+    {
+      "partId": "roof.skin-012",
+      "primitive": {
+        "attributes": {
+          "POSITION": 392,
+          "NORMAL": 393,
+          "TEXCOORD_0": 394
+        },
+        "indices": 395
+      },
+      "geometrySha256": "854094b3ec43828c00858b8c504e5d3061fb634fd572d942b714ed4a2537ac89",
+      "role": "wall",
+      "byteRange": [
+        121152,
+        122448
+      ]
+    },
+    {
+      "partId": "roof.skin-013",
+      "primitive": {
+        "attributes": {
+          "POSITION": 396,
+          "NORMAL": 397,
+          "TEXCOORD_0": 398
+        },
+        "indices": 399
+      },
+      "geometrySha256": "e0ea6eb5400e7b174fa89a3a71c0a1a204fe3d55ac0faa066c9531d54ad25d25",
+      "role": "wall",
+      "byteRange": [
+        122448,
+        123744
+      ]
+    },
+    {
+      "partId": "roof.skin-014",
+      "primitive": {
+        "attributes": {
+          "POSITION": 400,
+          "NORMAL": 401,
+          "TEXCOORD_0": 402
+        },
+        "indices": 403
+      },
+      "geometrySha256": "b94801c5144ceb97d80945bb0d5b710a7455d5e28a6f7908068736dfb0b01a60",
+      "role": "wall",
+      "byteRange": [
+        123744,
+        125040
+      ]
+    },
+    {
+      "partId": "roof.skin-015",
+      "primitive": {
+        "attributes": {
+          "POSITION": 404,
+          "NORMAL": 405,
+          "TEXCOORD_0": 406
+        },
+        "indices": 407
+      },
+      "geometrySha256": "1ae934736238f8c0caab40ea7b1f5089ee81603fe52dcb5b57e7a643f0259ca9",
+      "role": "wall",
+      "byteRange": [
+        125040,
+        126336
+      ]
+    },
+    {
+      "partId": "roof.skin-016",
+      "primitive": {
+        "attributes": {
+          "POSITION": 408,
+          "NORMAL": 409,
+          "TEXCOORD_0": 410
+        },
+        "indices": 411
+      },
+      "geometrySha256": "45b18c90bfce5a8922de9bbbeb8417e1698b077928e279323275ce23a35435d4",
+      "role": "wall",
+      "byteRange": [
+        126336,
+        127632
+      ]
+    },
+    {
+      "partId": "roof.skin-017",
+      "primitive": {
+        "attributes": {
+          "POSITION": 412,
+          "NORMAL": 413,
+          "TEXCOORD_0": 414
+        },
+        "indices": 415
+      },
+      "geometrySha256": "9ca09106c7f35e7c6ffd36b1c41e8193a7aba721617eb5acf3deeb080434dda7",
+      "role": "wall",
+      "byteRange": [
+        127632,
+        128928
+      ]
+    },
+    {
+      "partId": "roof.skin-018",
+      "primitive": {
+        "attributes": {
+          "POSITION": 416,
+          "NORMAL": 417,
+          "TEXCOORD_0": 418
+        },
+        "indices": 419
+      },
+      "geometrySha256": "1801dd19a889d395766577ab79f99b713fff5d7de55511acb931b6e476675bb8",
+      "role": "wall",
+      "byteRange": [
+        128928,
+        130224
+      ]
+    },
+    {
+      "partId": "roof.skin-019",
+      "primitive": {
+        "attributes": {
+          "POSITION": 420,
+          "NORMAL": 421,
+          "TEXCOORD_0": 422
+        },
+        "indices": 423
+      },
+      "geometrySha256": "42b59a592933f35546eff20a488a6d380bfe9a95eb480866a4eec317ce87763c",
+      "role": "wall",
+      "byteRange": [
+        130224,
+        131520
+      ]
+    },
+    {
+      "partId": "roof.skin-020",
+      "primitive": {
+        "attributes": {
+          "POSITION": 424,
+          "NORMAL": 425,
+          "TEXCOORD_0": 426
+        },
+        "indices": 427
+      },
+      "geometrySha256": "d192743056bff550079608931620613446995f9cc78344c187381cf57c5146b9",
+      "role": "wall",
+      "byteRange": [
+        131520,
+        132816
+      ]
+    },
+    {
+      "partId": "roof.skin-021",
+      "primitive": {
+        "attributes": {
+          "POSITION": 428,
+          "NORMAL": 429,
+          "TEXCOORD_0": 430
+        },
+        "indices": 431
+      },
+      "geometrySha256": "823d23a54207fcbadb74d2eda7d97055eb817ea46389139431ddedee3be624cf",
+      "role": "wall",
+      "byteRange": [
+        132816,
+        134112
+      ]
+    },
+    {
+      "partId": "roof.skin-022",
+      "primitive": {
+        "attributes": {
+          "POSITION": 432,
+          "NORMAL": 433,
+          "TEXCOORD_0": 434
+        },
+        "indices": 435
+      },
+      "geometrySha256": "9f2eed97a7bc6ad1ac57418e52acca48fc5d9a2410d7baf2d0b89f73f0cb0fc1",
+      "role": "wall",
+      "byteRange": [
+        134112,
+        135408
+      ]
+    },
+    {
+      "partId": "roof.skin-023",
+      "primitive": {
+        "attributes": {
+          "POSITION": 436,
+          "NORMAL": 437,
+          "TEXCOORD_0": 438
+        },
+        "indices": 439
+      },
+      "geometrySha256": "884df69d81ab9551bfd7b4265c22570c71354033270dc8f1ce32ba39e2beb755",
+      "role": "wall",
+      "byteRange": [
+        135408,
+        136704
+      ]
+    },
+    {
+      "partId": "cap.panel-0-000",
+      "primitive": {
+        "attributes": {
+          "POSITION": 440,
+          "NORMAL": 441,
+          "TEXCOORD_0": 442
+        },
+        "indices": 443
+      },
+      "geometrySha256": "2cca9b8688e59c889842f5951e97348c5537672af31596c20803a41ea941c00d",
+      "role": "wall",
+      "byteRange": [
+        136704,
+        138000
+      ]
+    },
+    {
+      "partId": "cap.panel-0-001",
+      "primitive": {
+        "attributes": {
+          "POSITION": 444,
+          "NORMAL": 445,
+          "TEXCOORD_0": 446
+        },
+        "indices": 447
+      },
+      "geometrySha256": "db90bc38cfea14c582e5618267860f38473b80d62c1e69a2d7f92613ec39d45d",
+      "role": "wall",
+      "byteRange": [
+        138000,
+        139296
+      ]
+    },
+    {
+      "partId": "cap.panel-0-002",
+      "primitive": {
+        "attributes": {
+          "POSITION": 448,
+          "NORMAL": 449,
+          "TEXCOORD_0": 450
+        },
+        "indices": 451
+      },
+      "geometrySha256": "313115892625d899a91064808dd8d1031b1237ef6dc93eea9a07c02166e99afb",
+      "role": "wall",
+      "byteRange": [
+        139296,
+        140592
+      ]
+    },
+    {
+      "partId": "cap.panel-0-003",
+      "primitive": {
+        "attributes": {
+          "POSITION": 452,
+          "NORMAL": 453,
+          "TEXCOORD_0": 454
+        },
+        "indices": 455
+      },
+      "geometrySha256": "cb77de2f3ca1a98721ca200e7a69b465cd54fb9f162e506994ce825367c21656",
+      "role": "wall",
+      "byteRange": [
+        140592,
+        141888
+      ]
+    },
+    {
+      "partId": "cap.panel-0-004",
+      "primitive": {
+        "attributes": {
+          "POSITION": 456,
+          "NORMAL": 457,
+          "TEXCOORD_0": 458
+        },
+        "indices": 459
+      },
+      "geometrySha256": "f690495799e4eb8c95e75661c218257d8700708f119164726adea78af6c638bf",
+      "role": "wall",
+      "byteRange": [
+        141888,
+        143184
+      ]
+    },
+    {
+      "partId": "cap.panel-0-005",
+      "primitive": {
+        "attributes": {
+          "POSITION": 460,
+          "NORMAL": 461,
+          "TEXCOORD_0": 462
+        },
+        "indices": 463
+      },
+      "geometrySha256": "083735415c7dc5cc063e4fc6d0541c2591399e01f03b94a33aa6385d89bcfbe6",
+      "role": "wall",
+      "byteRange": [
+        143184,
+        144480
+      ]
+    },
+    {
+      "partId": "cap.panel-0-006",
+      "primitive": {
+        "attributes": {
+          "POSITION": 464,
+          "NORMAL": 465,
+          "TEXCOORD_0": 466
+        },
+        "indices": 467
+      },
+      "geometrySha256": "f93052eadb07c08905e0f48ea9601139a9133d42bdcba3b3a2d7d05c626e473f",
+      "role": "wall",
+      "byteRange": [
+        144480,
+        145776
+      ]
+    },
+    {
+      "partId": "cap.panel-0-007",
+      "primitive": {
+        "attributes": {
+          "POSITION": 468,
+          "NORMAL": 469,
+          "TEXCOORD_0": 470
+        },
+        "indices": 471
+      },
+      "geometrySha256": "cc0472757d1817af0be83b2cea233dce96c334de1a5943665a4c9592d29c8b10",
+      "role": "wall",
+      "byteRange": [
+        145776,
+        147072
+      ]
+    },
+    {
+      "partId": "cap.panel-1-000",
+      "primitive": {
+        "attributes": {
+          "POSITION": 472,
+          "NORMAL": 473,
+          "TEXCOORD_0": 474
+        },
+        "indices": 475
+      },
+      "geometrySha256": "1c4e32e5b0f767d005a65d49df8425954a51ab55b5643edf4227dd489ced0d92",
+      "role": "wall",
+      "byteRange": [
+        147072,
+        148368
+      ]
+    },
+    {
+      "partId": "cap.panel-1-001",
+      "primitive": {
+        "attributes": {
+          "POSITION": 476,
+          "NORMAL": 477,
+          "TEXCOORD_0": 478
+        },
+        "indices": 479
+      },
+      "geometrySha256": "49ca7093f503cb5442a45f6e3fd3b40f7fc3eac4fce670e9b6d7b71f4e58f4db",
+      "role": "wall",
+      "byteRange": [
+        148368,
+        149664
+      ]
+    },
+    {
+      "partId": "cap.panel-1-002",
+      "primitive": {
+        "attributes": {
+          "POSITION": 480,
+          "NORMAL": 481,
+          "TEXCOORD_0": 482
+        },
+        "indices": 483
+      },
+      "geometrySha256": "c9a0f65eb7ec49e30a74043839fd439ba418157819352df778c3bd39f8272205",
+      "role": "wall",
+      "byteRange": [
+        149664,
+        150960
+      ]
+    },
+    {
+      "partId": "cap.panel-1-003",
+      "primitive": {
+        "attributes": {
+          "POSITION": 484,
+          "NORMAL": 485,
+          "TEXCOORD_0": 486
+        },
+        "indices": 487
+      },
+      "geometrySha256": "088fd874e666d969b49e7dd145158d0c16fb29acc532d99348256238ec34719f",
+      "role": "wall",
+      "byteRange": [
+        150960,
+        152256
+      ]
+    },
+    {
+      "partId": "cap.panel-1-004",
+      "primitive": {
+        "attributes": {
+          "POSITION": 488,
+          "NORMAL": 489,
+          "TEXCOORD_0": 490
+        },
+        "indices": 491
+      },
+      "geometrySha256": "d7b6f512e404bbaebc79d6c5ea0bb231c3e75f8aa81a8d1fb559c1d515501a2b",
+      "role": "wall",
+      "byteRange": [
+        152256,
+        153552
+      ]
+    },
+    {
+      "partId": "cap.panel-1-005",
+      "primitive": {
+        "attributes": {
+          "POSITION": 492,
+          "NORMAL": 493,
+          "TEXCOORD_0": 494
+        },
+        "indices": 495
+      },
+      "geometrySha256": "b44dd822b3f18e1c690adb20c6d112fd1e3bd4ba69018215ba84249c641712e7",
+      "role": "wall",
+      "byteRange": [
+        153552,
+        154848
+      ]
+    },
+    {
+      "partId": "cap.panel-1-006",
+      "primitive": {
+        "attributes": {
+          "POSITION": 496,
+          "NORMAL": 497,
+          "TEXCOORD_0": 498
+        },
+        "indices": 499
+      },
+      "geometrySha256": "86d443678075e50d2a2a8467a2e4a94ff65fc1b8b641fb0042da22a394509d1b",
+      "role": "wall",
+      "byteRange": [
+        154848,
+        156144
+      ]
+    },
+    {
+      "partId": "cap.panel-1-007",
+      "primitive": {
+        "attributes": {
+          "POSITION": 500,
+          "NORMAL": 501,
+          "TEXCOORD_0": 502
+        },
+        "indices": 503
+      },
+      "geometrySha256": "f9317dcfc9ddb7034c3e5f661056110abf773069e447f06f01f644f0b298f304",
+      "role": "wall",
+      "byteRange": [
+        156144,
+        157440
+      ]
+    },
+    {
+      "partId": "cap.panel-2-000",
+      "primitive": {
+        "attributes": {
+          "POSITION": 504,
+          "NORMAL": 505,
+          "TEXCOORD_0": 506
+        },
+        "indices": 507
+      },
+      "geometrySha256": "bfafa9b79c54397808cf8d2a62cf7227448794b26f4fb56bdbc0d4cf35437541",
+      "role": "wall",
+      "byteRange": [
+        157440,
+        158736
+      ]
+    },
+    {
+      "partId": "cap.panel-2-001",
+      "primitive": {
+        "attributes": {
+          "POSITION": 508,
+          "NORMAL": 509,
+          "TEXCOORD_0": 510
+        },
+        "indices": 511
+      },
+      "geometrySha256": "2d85f4e605ee90a52ea18d3e0cc9aeadafb328e82e618cc9faa15e93940a448e",
+      "role": "wall",
+      "byteRange": [
+        158736,
+        160032
+      ]
+    },
+    {
+      "partId": "cap.panel-2-002",
+      "primitive": {
+        "attributes": {
+          "POSITION": 512,
+          "NORMAL": 513,
+          "TEXCOORD_0": 514
+        },
+        "indices": 515
+      },
+      "geometrySha256": "27330bd12ec23697932dd5109a85d8145d45b4813683f409a3d04a315ff31aa6",
+      "role": "wall",
+      "byteRange": [
+        160032,
+        161328
+      ]
+    },
+    {
+      "partId": "cap.panel-2-003",
+      "primitive": {
+        "attributes": {
+          "POSITION": 516,
+          "NORMAL": 517,
+          "TEXCOORD_0": 518
+        },
+        "indices": 519
+      },
+      "geometrySha256": "864fc476f342fe7a7a393bc934df5eb9258549b75ea096a83e33fab1377d7721",
+      "role": "wall",
+      "byteRange": [
+        161328,
+        162624
+      ]
+    },
+    {
+      "partId": "cap.panel-2-004",
+      "primitive": {
+        "attributes": {
+          "POSITION": 520,
+          "NORMAL": 521,
+          "TEXCOORD_0": 522
+        },
+        "indices": 523
+      },
+      "geometrySha256": "c9f9c45bc9d8b3d6769053f5dd3cd2d4a1452469dfdc766cda8c74d61f5fa46e",
+      "role": "wall",
+      "byteRange": [
+        162624,
+        163920
+      ]
+    },
+    {
+      "partId": "cap.panel-2-005",
+      "primitive": {
+        "attributes": {
+          "POSITION": 524,
+          "NORMAL": 525,
+          "TEXCOORD_0": 526
+        },
+        "indices": 527
+      },
+      "geometrySha256": "771172b377144cbb0e2e54c8cd402b89c79df2a05ba628d69f969475e1532a05",
+      "role": "wall",
+      "byteRange": [
+        163920,
+        165216
+      ]
+    },
+    {
+      "partId": "cap.panel-2-006",
+      "primitive": {
+        "attributes": {
+          "POSITION": 528,
+          "NORMAL": 529,
+          "TEXCOORD_0": 530
+        },
+        "indices": 531
+      },
+      "geometrySha256": "6e882b9e1f98d3ad933b8d75d7b7bb614a15e41cf1f08842fa36c92856dc3a7c",
+      "role": "wall",
+      "byteRange": [
+        165216,
+        166512
+      ]
+    },
+    {
+      "partId": "cap.panel-2-007",
+      "primitive": {
+        "attributes": {
+          "POSITION": 532,
+          "NORMAL": 533,
+          "TEXCOORD_0": 534
+        },
+        "indices": 535
+      },
+      "geometrySha256": "27c5eae0adcabe0ac82415540e4d79cc478bcfad64f2e4d3088a2f1e80d2bd7c",
+      "role": "wall",
+      "byteRange": [
+        166512,
+        167808
+      ]
+    },
+    {
+      "partId": "door.jamb-left",
+      "primitive": {
+        "attributes": {
+          "POSITION": 536,
+          "NORMAL": 537,
+          "TEXCOORD_0": 538
+        },
+        "indices": 539
+      },
+      "geometrySha256": "e7d8ecfcf3f2fe12af47893a766c2b367228d450ce616f48c597e26d900f1f4f",
+      "role": "iron",
+      "byteRange": [
+        167808,
+        168720
+      ]
+    },
+    {
+      "partId": "door.jamb-right",
+      "primitive": {
+        "attributes": {
+          "POSITION": 540,
+          "NORMAL": 541,
+          "TEXCOORD_0": 542
+        },
+        "indices": 543
+      },
+      "geometrySha256": "4d12a355fe418275a1ff270f6fbe637ea74ba3a8471805661311c9b4bcfaeb5e",
+      "role": "iron",
+      "byteRange": [
+        168720,
+        169632
+      ]
+    },
+    {
+      "partId": "door.lintel",
+      "primitive": {
+        "attributes": {
+          "POSITION": 544,
+          "NORMAL": 545,
+          "TEXCOORD_0": 546
+        },
+        "indices": 547
+      },
+      "geometrySha256": "399e2a3b437a765e0addb57775bc6557e628834910f46e609ff64d359fe321be",
+      "role": "iron",
+      "byteRange": [
+        169632,
+        170544
+      ]
+    },
+    {
+      "partId": "angle.horizontal",
+      "primitive": {
+        "attributes": {
+          "POSITION": 548,
+          "NORMAL": 549,
+          "TEXCOORD_0": 550
+        },
+        "indices": 551
+      },
+      "geometrySha256": "8c7e4ef8b8d3a7995e727f020e689229ee2b0f1bfcb08e49bbd1d0138c6b31c0",
+      "role": "iron",
+      "byteRange": [
+        170544,
+        171456
+      ]
+    },
+    {
+      "partId": "angle.vertical",
+      "primitive": {
+        "attributes": {
+          "POSITION": 552,
+          "NORMAL": 553,
+          "TEXCOORD_0": 554
+        },
+        "indices": 555
+      },
+      "geometrySha256": "326cd8b54d6078151f4ac46d947930fc550ec8438600fdd1c9c4e057e1a2c96f",
+      "role": "iron",
+      "byteRange": [
+        171456,
+        172368
+      ]
+    }
+  ],
+  "profiles": [
+    {
+      "profileId": "cooling-iron-store-v1",
+      "contentId": "TheCooling",
+      "sharedInstances": [
+        {
+          "instanceId": "floor.0-0",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.0-1",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.0-2",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.0-3",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.0-4",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.front-0",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": -1.8,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.back-0",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": -1.8,
+            "y": 6.0,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "floor.1-0",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-1",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-2",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-3",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-4",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.front-1",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": -0.6,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.back-1",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": -0.6,
+            "y": 6.0,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "floor.2-0",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-1",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-2",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-3",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-4",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.front-2",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": 0.6,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.back-2",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": 0.6,
+            "y": 6.0,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "floor.3-0",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-1",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-2",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-3",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-4",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.front-3",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": 1.8,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.back-3",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": 1.8,
+            "y": 6.0,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof.0",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-0",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-0",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-0",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 0.6,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-0",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 0.6,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.1",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-1",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-1",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-1",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 1.8,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-1",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 1.8,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.2",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-2",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-2",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-2",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 3.0,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-2",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 3.0,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.3",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-3",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-3",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-3",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 4.2,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-3",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 4.2,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.4",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-4",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-4",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-4",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 5.4,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-4",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 5.4,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "bent.0",
+          "moduleId": "industrial.iron-bent",
+          "position": {
+            "x": 0.0,
+            "y": 0.12,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "bent.1",
+          "moduleId": "industrial.iron-bent",
+          "position": {
+            "x": 0.0,
+            "y": 1.32,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "bent.2",
+          "moduleId": "industrial.iron-bent",
+          "position": {
+            "x": 0.0,
+            "y": 2.52,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "bent.3",
+          "moduleId": "industrial.iron-bent",
+          "position": {
+            "x": 0.0,
+            "y": 3.72,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "bent.4",
+          "moduleId": "industrial.iron-bent",
+          "position": {
+            "x": 0.0,
+            "y": 4.92,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "bent.5",
+          "moduleId": "industrial.iron-bent",
+          "position": {
+            "x": 0.0,
+            "y": 5.88,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "cap.floor-return",
+          "moduleId": "industrial.rectangular-door-cap",
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "door.floor-return",
+          "moduleId": "industrial.door-frame",
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "cap.tallow-store",
+          "moduleId": "industrial.rectangular-door-cap",
+          "position": {
+            "x": 0.0,
+            "y": 6.0,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "door.tallow-store",
+          "moduleId": "industrial.door-frame",
+          "position": {
+            "x": 0.0,
+            "y": 6.0,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        }
+      ]
+    },
+    {
+      "profileId": "cold-grey-store-v1",
+      "contentId": "TheColdStore",
+      "sharedInstances": [
+        {
+          "instanceId": "floor.0-0",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.0-1",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.0-2",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.0-3",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.0-4",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.0-5",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -1.8,
+            "y": 6.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.front-0",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": -1.8,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-0",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-1",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-2",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-3",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-4",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.1-5",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": -0.6,
+            "y": 6.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.front-1",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": -0.6,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-0",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-1",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-2",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-3",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-4",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.2-5",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 0.6,
+            "y": 6.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.front-2",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": 0.6,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-0",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-1",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-2",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-3",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-4",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "floor.3-5",
+          "moduleId": "industrial.floor-1200",
+          "position": {
+            "x": 1.8,
+            "y": 6.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "collar.front-3",
+          "moduleId": "industrial.floor-collar-column",
+          "position": {
+            "x": 1.8,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.0",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-0",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-0",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 0.6,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-0",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 0.6,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-0",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 0.6,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.1",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-1",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-1",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 1.8,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-1",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 1.8,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-1",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 1.8,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.2",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-2",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-2",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 3.0,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-2",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 3.0,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-2",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 3.0,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.3",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-3",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-3",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 4.2,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-3",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 4.2,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-3",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 4.2,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.4",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-4",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-4",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 5.4,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-4",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 5.4,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-4",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 5.4,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof.5",
+          "moduleId": "industrial.roof-bay",
+          "position": {
+            "x": 0.0,
+            "y": 6.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.right-5",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": 2.4,
+            "y": 6.6,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "wall.left-5",
+          "moduleId": "industrial.wall-bay",
+          "position": {
+            "x": -2.4,
+            "y": 6.6,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        },
+        {
+          "instanceId": "roof-angle.left-5",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": -1.3,
+            "y": 6.6,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "roof-angle.right-5",
+          "moduleId": "industrial.longitudinal-angle",
+          "position": {
+            "x": 1.3,
+            "y": 6.6,
+            "h": 3.9
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "cap.catwalk-return",
+          "moduleId": "industrial.rectangular-door-cap",
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "door.catwalk-return",
+          "moduleId": "industrial.door-frame",
+          "position": {
+            "x": 0.0,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        }
+      ],
+      "uniqueInstances": [
+        {
+          "instanceId": "cold-frame.0",
+          "moduleId": "cold.untied-iron-frame",
+          "position": {
+            "x": 0.0,
+            "y": 0.12,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "cold-frame.1",
+          "moduleId": "cold.untied-iron-frame",
+          "position": {
+            "x": 0.0,
+            "y": 1.32,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "cold-frame.2",
+          "moduleId": "cold.untied-iron-frame",
+          "position": {
+            "x": 0.0,
+            "y": 2.52,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "cold-frame.3",
+          "moduleId": "cold.untied-iron-frame",
+          "position": {
+            "x": 0.0,
+            "y": 3.72,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "cold-frame.4",
+          "moduleId": "cold.untied-iron-frame",
+          "position": {
+            "x": 0.0,
+            "y": 4.92,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "cold-frame.5",
+          "moduleId": "cold.untied-iron-frame",
+          "position": {
+            "x": 0.0,
+            "y": 6.12,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "cold-frame.6",
+          "moduleId": "cold.untied-iron-frame",
+          "position": {
+            "x": 0.0,
+            "y": 7.08,
+            "h": 0.0
+          },
+          "quarterTurn": 0
+        },
+        {
+          "instanceId": "rear.solid",
+          "moduleId": "cold.closed-rear-cap",
+          "position": {
+            "x": 0.0,
+            "y": 7.2,
+            "h": 0.0
+          },
+          "quarterTurn": 2
+        }
+      ]
+    }
+  ],
+  "wholeFormReuseProved": false,
+  "scope": "Fixed component reuse across independent source locations, not adjacent rooms. Full Cooling bent is deliberately not reused. New frame is separately authored at3.1m spring/2.31m half span, with no cross tie. No shared floor, stock/item fit, runtime or performance adoption."
+}
