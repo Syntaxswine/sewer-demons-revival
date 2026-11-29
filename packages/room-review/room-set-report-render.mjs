@@ -12,15 +12,17 @@ const e=x=>String(x).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','
 const n=x=>{need(Number.isFinite(x),'SVG coordinates must be finite.');return String(x===0?0:x);};
 const label=x=>Number(x.toFixed(4)).toString();
 const freeze=x=>{if(x&&typeof x==='object'){Object.values(x).forEach(freeze);Object.freeze(x);}return x;};
-function copyJson(input){let nodes=0,chars=0;const active=new Set();function copy(x,depth){
+function copyJson(input){let nodes=0,chars=0;const active=new Set();
+ const chargeText=x=>{chars+=x.length;need(chars<=4000000,'Presentation text budget exceeded.');};
+ function copy(x,depth){
  need(++nodes<=150000&&depth<=28,'Presentation JSON budget exceeded.');
  if(x===null||typeof x==='boolean')return x;
- if(typeof x==='string'){chars+=x.length;need(chars<=4000000,'Presentation text budget exceeded.');return x;}
+ if(typeof x==='string'){chargeText(x);return x;}
  if(typeof x==='number'){need(Number.isFinite(x),'Nonfinite presentation value.');return x;}
  need((record(x)||Array.isArray(x))&&!active.has(x),'Acyclic plain presentation data required.');active.add(x);
  const keys=Reflect.ownKeys(x);need(keys.every(k=>typeof k==='string'),'Symbol presentation fields unsupported.');
  const a=Array.isArray(x);if(a)need(x.length<=20000&&keys.length===x.length+1,'Dense bounded presentation arrays required.');
- const out=a?[]:{};for(const k of keys){if(a&&k==='length')continue;if(a)need(/^(0|[1-9][0-9]*)$/.test(k)&&Number(k)<x.length,'Dense presentation array required.');Object.defineProperty(out,k,{value:copy(own(x,k),depth+1),enumerable:true,writable:true,configurable:true});}
+ const out=a?[]:{};for(const k of keys){if(a&&k==='length')continue;chargeText(k);if(a)need(/^(0|[1-9][0-9]*)$/.test(k)&&Number(k)<x.length,'Dense presentation array required.');Object.defineProperty(out,k,{value:copy(own(x,k),depth+1),enumerable:true,writable:true,configurable:true});}
  active.delete(x);return out;
 }return copy(input,0);}
 function presentation(input){
@@ -33,7 +35,7 @@ function presentation(input){
  need(counts(v.sourceCoverage,['artReferences','passageDispositions','contentBindings','directAliases','protectedRelations','sourceExits','sourceEffects','dynamicExits'])&&counts(v.sourceRouteCounts,['story-only','co-located','unbound']),'Retain source accounting.');
  need(counts(v.work,['pathChecks'])&&counts(v.limits,['pathCheckLimit'])&&strings(v.limitations),'Retain work limits and presentation limits.');
  need(Array.isArray(v.levels)&&v.levels.every(l=>record(l)&&text(l.levelId)&&text(l.label)&&text(l.profileId)&&strings(l.referenceContentIds)&&strings(l.formIds)),'Retain source level summaries.');
- need(Array.isArray(v.forms)&&v.forms.length===6&&new Set(v.forms.map(f=>f.archetypeId)).size===6,'Retain all six forms.');
+ need(Array.isArray(v.forms)&&v.forms.length===6&&v.forms.every(f=>record(f)&&text(f.archetypeId))&&new Set(v.forms.map(f=>f.archetypeId)).size===6,'Retain all six forms.');
  for(const f of v.forms){const l=f.local,g=l?.geometry;
   need(text(f.archetypeId)&&Array.isArray(f.contentBindings)&&Array.isArray(f.references)&&Array.isArray(f.unresolved)&&record(g)&&g.profile==='room-aabb-flat-v1'&&g.frame==='x-y-horizontal-h-up'&&g.units==='metres'&&box(g.bounds),'Expected finite local query form.');
   need(Array.isArray(g.floors)&&g.floors.length===1&&Number.isFinite(g.floors[0].surfaceH)&&text(g.floors[0].floorId),'Expected explicit local floor.');
