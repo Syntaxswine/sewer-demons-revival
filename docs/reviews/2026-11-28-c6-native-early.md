@@ -89,3 +89,8 @@ authored gameplay are not adopted here. C6.1/C6.2 artifacts, accepted Artist
 bytes, existing game/save profiles, engine pins and the public phone preview
 remain unchanged. Disposable consumers and regression helpers exit; no preview
 or service is retained.
+
+The separate [lane/contact follow-up](2026-11-28-c6-native-contacts.md) is now
+accepted at `7fada90e7264a024c97b3859d9cb421acb6fc63f`; this frozen early
+definition and its results remain unchanged. Joined geometry is still a later
+fixture/adoption boundary.

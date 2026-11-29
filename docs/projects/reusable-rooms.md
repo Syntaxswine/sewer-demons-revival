@@ -129,6 +129,29 @@ follow-up completes the declared 1 m by 2.4 m lane evidence, broader wall/ceilin
 and budget refusals, and any explicitly test-only common-floor self-mate fixture.
 It does not adopt the service-cell selection or the new L3 measured bundle.
 
+That bounded [lane/contact follow-up](../reviews/2026-11-28-c6-native-contacts.md)
+is accepted at `7fada90e7264a024c97b3859d9cb421acb6fc63f`, with no runtime,
+body or binding change. Coder's next project starts from that fixed commit:
+one installed, headless two-vault joining fixture. Own the current room-library
+proof tools/evidence/guide only; add no runtime export or production schema.
+Use two unchanged measured vault copies, proper rigid transforms, opposing
+compatible ports and one explicitly mapped common floor. Prove both-direction
+ordinary-body travel and full declared lane clearance through the joined seam,
+including a retained actor on the seam and exact encoded-world restoration.
+Keep ordinary disc sliding, square support and actual public solver segments;
+the larger box-lane clearance query remains a separate measurement.
+Bind the fixture to both original definitions and retain instance/source/native
+reverse IDs. Unmatched outer ends remain unsupported.
+
+Refuse mismatched planes/normals/lanes, gaps, seam blockers and inadequate
+headroom before admitting a connection; do not bridge, trim or repair geometry.
+Distinguish raw SDK tolerances from the exact host support/mating policy.
+Fixture variants are test inputs only. They are not source neighbours, campaign
+placements, new narrative rooms or entry triggers. Keep the existing single-vault
+definition/validator, all accepted source/artifacts and engine pins unchanged.
+Extend the offline installed-room proof and return one fixed packet before
+service-v2, L3 measured-input or production bundle adoption.
+
 U4 first proves immutable/quiet projection, invalid-artifact refusal, diagnostic
 coverage, source identity, co-location and deterministic ordering headlessly.
 Its later offline report should let the user inspect a form, its reference art,
