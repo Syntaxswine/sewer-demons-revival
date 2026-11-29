@@ -1,4 +1,4 @@
-"""Portable exact-Git measured L3 profiles, original references and unchanged accepted evidence."""
+"""Portable passage review: exact fixed-tree blobs, independent of checkout EOL."""
 from pathlib import Path
 from html import escape
 import argparse,hashlib,io,json,subprocess,sys,zipfile
@@ -14,6 +14,40 @@ for level,room,version in [('L1','TheGaugeHouse',1),('L4','TheSumpVault',2),('L3
     EXTRA += [f'assets/illustrations/rooms/{level}/{room}-v{version}.png',f'art-source/room-illustrations/{level}/{room}/v{version}.record.json',f'art-source/room-illustrations/source-passages/{level}-{room}.twee']
 
 def sha(data):return hashlib.sha256(data).hexdigest()
+
+def raw_git_resources(commit):
+    """Read selected tree IDs and raw blobs without any worktree conversion."""
+    tree=subprocess.run(['git','ls-tree','-r','-z','--full-tree',commit,'--',*PREFIXES,*EXTRA],cwd=ROOT,capture_output=True,check=True).stdout
+    entries={}
+    for row in tree.split(b'\0'):
+        if not row:continue
+        meta,path=row.split(b'\t',1);mode,kind,oid=meta.decode('ascii').split();path=path.decode('utf-8')
+        if kind!='blob' or mode not in ['100644','100755'] or path in entries:raise ValueError('Unsupported/duplicate fixed tree entry')
+        entries[path]=oid
+    ids=sorted(set(entries.values()))
+    if not ids:raise ValueError('No fixed Git resources')
+    batch=subprocess.run(['git','cat-file','--batch'],input=('\n'.join(ids)+'\n').encode('ascii'),cwd=ROOT,capture_output=True,check=True).stdout
+    blobs={};offset=0
+    for oid in ids:
+        end=batch.index(b'\n',offset);actual,kind,size=batch[offset:end].decode('ascii').split();size=int(size);offset=end+1
+        if actual!=oid or kind!='blob' or offset+size>=len(batch) or batch[offset+size:offset+size+1]!=b'\n':raise ValueError('Invalid raw Git blob response')
+        blobs[oid]=batch[offset:offset+size];offset+=size+1
+    if offset!=len(batch):raise ValueError('Trailing raw Git blob response')
+    return {path:dict(gitBlobId=oid,data=blobs[oid]) for path,oid in entries.items()}
+
+def archive_resources(packet,expected):
+    """Validate the entire archive against raw blobs before writing any files."""
+    resources={}
+    with zipfile.ZipFile(io.BytesIO(packet)) as archive:
+        for entry in archive.infolist():
+            if entry.is_dir():continue
+            name=entry.filename
+            if name not in expected or name in resources or (entry.external_attr>>16)&0o170000==0o120000:raise ValueError('Unexpected/duplicate archive resource')
+            data=archive.read(entry)
+            if data!=expected[name]['data']:raise ValueError('Archive differs from raw Git blob: '+name)
+            resources[name]=data
+    if set(resources)!=set(expected):raise ValueError('Archive missing fixed Git resources')
+    return resources
 def visual_ref(owner,ref,root):
     p=(owner.parent/ref).resolve()
     if not p.is_relative_to(root) or not p.is_file():raise ValueError('Missing/outside visual resource '+ref)
@@ -23,19 +57,19 @@ def main():
     commit=subprocess.run(['git','rev-parse','--verify',args.commit+'^{commit}'],cwd=ROOT,capture_output=True,text=True,check=True).stdout.strip()
     output=(ROOT/args.out).resolve();allowed=(ROOT/'output/art-review').resolve();zp=output.with_suffix('.zip')
     if not output.is_relative_to(allowed) or output==allowed or output.exists() or zp.exists():raise ValueError('Choose a new named output/art-review pack; preserve fixed outputs')
-    packet=subprocess.run(['git','archive','--format=zip',commit,*PREFIXES,*EXTRA],cwd=ROOT,capture_output=True,check=True).stdout
-    hashes={}
-    with zipfile.ZipFile(io.BytesIO(packet)) as archive:
-        for entry in archive.infolist():
-            if entry.is_dir():continue
-            target=(output/entry.filename).resolve()
-            if not target.is_relative_to(output) or (entry.external_attr>>16)&0o170000==0o120000:raise ValueError('Unsafe archive entry')
-            data=archive.read(entry.filename);target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(data);hashes[entry.filename]=sha(data)
+    expected=raw_git_resources(commit)
+    packet=subprocess.run(['git','-c','core.autocrlf=false','archive','--format=zip',commit,*PREFIXES,*EXTRA],cwd=ROOT,capture_output=True,check=True).stdout
+    resources=archive_resources(packet,expected);hashes={path:sha(ref['data']) for path,ref in expected.items()}
+    for name,data in resources.items():
+        target=(output/name).resolve()
+        if not target.is_relative_to(output):raise ValueError('Unsafe archive entry')
+        target.parent.mkdir(parents=True,exist_ok=True);target.write_bytes(data)
     entry='docs/art/room-archetypes/passage-runs-v1/index.html'
     html='<!doctype html><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta http-equiv="refresh" content="0;url='+entry+'"><title>Passage fixed measured art review</title><h1>Passage / Service-run pilot</h1><p>Fixed source '+escape(commit)+'</p><p><a href="'+entry+'">Open offline review</a></p>\n'
     (output/'index.html').write_text(html,encoding='utf-8',newline='\n')
     fixed=dict(schemaVersion=1,kind='fixed-Git passage/service-run authoring review',sourceCommit=commit,
-        gitResources=[dict(path=k,sha256=v) for k,v in sorted(hashes.items())],
+        archivePolicy=dict(coreAutocrlf=False,resourceIdentity='fixed-tree raw blob bytes; no EOL normalization'),
+        gitResources=[dict(path=k,gitBlobId=expected[k]['gitBlobId'],sha256=v) for k,v in sorted(hashes.items())],
         scope='Source-linked passage/service-run pilot and complete earlier218-path art evidence. Nine selected source pictures satisfy preserved historical and new galleries. Full repository archive required for reproduction.',
         limits=['Measured Artist geometry and local headless authoring witnesses only. No C6 bundle/schema extension, campaign/native/SDK/source-action adoption or complete game/rebuild distribution.','Unbuilt source neighbors, overhead grate, claimed shortcut, source triggers and native/campaign bindings remain unbound. Browser layout unclaimed.'])
     (output/'fixed-source.json').write_text(json.dumps(fixed,indent=2)+'\n',encoding='utf-8',newline='\n')
@@ -58,9 +92,10 @@ def main():
         for file in files:
             if archive.read(file.relative_to(output).as_posix())!=file.read_bytes():raise ValueError('ZIP byte mismatch')
     for path,digest in hashes.items():
-        if sha((output/path).read_bytes())!=digest:raise ValueError('Fixed Git byte drift')
+        if (output/path).read_bytes()!=expected[path]['data'] or sha((output/path).read_bytes())!=digest:raise ValueError('Fixed Git byte drift')
     receipt=dict(sourceCommit=commit,galleryIndex=str(output/'index.html'),zipPath=str(zp),zipSha256=sha(zp.read_bytes()),
         fixedGitResources=len(hashes),relativeHtmlLinksChecked=links,visualResourceLinksChecked=visual,
-        allFixedGitBytesVerified=True,zipCrcAndResourceBytesVerified=True,browserLayoutReviewed=False,retainedHelpers=[])
+        allFixedGitBytesVerified=True,rawGitBlobBytesAndIdsVerified=True,archiveCoreAutocrlf=False,
+        zipCrcAndResourceBytesVerified=True,browserLayoutReviewed=False,retainedHelpers=[])
     output.with_suffix('.receipt.json').write_text(json.dumps(receipt,indent=2)+'\n',encoding='utf-8',newline='\n');print(json.dumps(receipt))
 if __name__=='__main__':main()
