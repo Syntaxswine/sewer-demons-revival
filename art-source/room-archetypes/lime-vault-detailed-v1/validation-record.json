@@ -1,0 +1,47 @@
+{
+  "result": "pass",
+  "baseline": "189a6c08768abea28addc9c6006c88a93a8166dc",
+  "regularTests": {
+    "tests": 952,
+    "passed": 952,
+    "failed": 0,
+    "skipped": 0
+  },
+  "checks": [
+    {
+      "name": "own-scene-check",
+      "exitCode": 0,
+      "logSha256": "9c54fd1ee8f1b4bbbcdf7995367003588cd035e8d7239ec6dddd2d42fea83e6b",
+      "elapsedSeconds": 1.141
+    },
+    {
+      "name": "public-geometry",
+      "exitCode": 0,
+      "logSha256": "3589798b3c4546c97a013a7cb798371530f2470ccaf5941cc78202c524d84d5d",
+      "elapsedSeconds": 0.172
+    },
+    {
+      "name": "source-check",
+      "exitCode": 0,
+      "logSha256": "2eb68cc442ecc6a6afe340648182b66a97359e2871440f318e81f019974db10f",
+      "elapsedSeconds": 9.594
+    },
+    {
+      "name": "regular-tests",
+      "exitCode": 0,
+      "logSha256": "cfec78959e33c4692e113e60d0314fcf11c7b0b83b2427be6ae7b319b6485418",
+      "elapsedSeconds": 284.921
+    },
+    {
+      "name": "accepted-art",
+      "exitCode": 0,
+      "logSha256": "eb39147834569cf21686351db73ca41fb780994da0bebde29966ecf79bd1735d",
+      "elapsedSeconds": 0.657
+    }
+  ],
+  "notes": [
+    "Source/runtime/tests/packages/native selectors and all1043 previous Artist files stay unchanged.",
+    "The final scene-specific pipeline runs separately from the unchanged project suite.",
+    "Full log/restart process identities stay local; no machine-private paths are published."
+  ]
+}
