@@ -1,0 +1,45 @@
+{
+  "result": "pass",
+  "scope": "Separate populated-room geometry shape; new study overlay only; canonical empty geometry and all catalogues unchanged",
+  "publicApi": "validateRoomGeometry",
+  "overlay": {
+    "path": "assets/room-archetypes/lime-vault-visual-v2/populated-query-overlay.json",
+    "sha256": "e1e641cdebcc7cd78062c894ee4d83f8a08a97264afd831209992374ff798384"
+  },
+  "supports": 3,
+  "blockers": 1107,
+  "sourceElements": 1153,
+  "negativeCases": [
+    {
+      "case": "missing-mesh-source",
+      "result": "refused",
+      "code": "MISSING_SOURCE_ELEMENT",
+      "path": "/geometry/blockers/1106/sourceIds"
+    },
+    {
+      "case": "invented-support-height",
+      "result": "refused",
+      "code": "SUPPORT_HEIGHT",
+      "path": "/geometry/supports/0"
+    },
+    {
+      "case": "outside-query-bounds",
+      "result": "refused",
+      "code": "GEOMETRY_OUTSIDE_BOUNDS",
+      "path": "/geometry/blockers/1106"
+    },
+    {
+      "case": "zero-volume-content-blocker",
+      "result": "refused",
+      "code": "INVALID_BOUNDS",
+      "path": "/geometry/blockers/1106/bounds"
+    }
+  ],
+  "libraryCandidateCreated": false,
+  "nativeProviderProved": false,
+  "sourceEntryBound": false,
+  "limits": [
+    "Body/full-lane proof is separately actual-mesh-backed in clearance-report.json.",
+    "No new C6 schema or shared reservedZones contents. No runtime selector/package/engine change."
+  ]
+}
