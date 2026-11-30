@@ -35,3 +35,25 @@ test('historical first files and pending-root availability remain fixed',()=>{
  const first=new URL('../../source/room-library/evidence/bindings-native-first/',import.meta.url);assert.equal(index.first.files.length,10);for(const f of index.first.files){const b=readFileSync(new URL(f.path,first));assert.equal(b.length,f.bytes);assert.equal(sha(b),f.sha256);}assert.equal(ROOM_BINDING_NATIVE_AVAILABILITY.filter(v=>!v.enabled).length,15);assert.deepEqual(ROOM_BINDING_NATIVE_AVAILABILITY.filter(v=>v.enabled).map(v=>v.contentId),['TheCooling','TheTallowStore']);assert.equal(ROOM_BINDING_NATIVE_STAGE.allTransformsProved,false);assert.equal(ROOM_BINDING_NATIVE_STAGE.allPathsProved,false);
  const controls=json('controls.json');assert.ok(controls.cases.filter(c=>c.priorPreserved).length>=30);assert.equal(controls.cases.find(c=>c.kind==='opaque-and-genuine-errors').arbitraryReads,0);assert.deepEqual(controls.sourceEvents,[]);
 });
+
+test('named contact prefixes end at their final actor and exclude the restored continuation',()=>{
+ function check(report,contact){
+  const [begin,end]=contact.traceRange;
+  assert.ok(Number.isInteger(begin)&&Number.isInteger(end)&&begin>=0&&end>begin&&end<=report.traces.length);
+  const admitted=report.traces.slice(begin,end).filter(t=>t.result.ok);
+  assert.ok(admitted.length>0);
+  assert.deepEqual(contact.initial,report.traces[begin].actor);
+  assert.deepEqual(contact.final,admitted.at(-1).result.actor);
+ }
+ const reports=index.cases.map(c=>json(c.caseId+'/case.json')),violations=[];let checked=0;
+ for(const report of reports)for(const contact of report.contacts){checked++;try{check(report,contact);}catch(e){if(e.code!=='ERR_ASSERTION')throw e;violations.push({caseId:report.id,kind:contact.kind,traceRange:contact.traceRange,reportedRevision:contact.final.revision,lastRevision:report.traces[contact.traceRange[1]-1].result.actor?.revision});}}
+ assert.equal(checked,24);assert.deepEqual(violations,[]);
+ for(const report of reports){
+  const contact=report.contacts.find(c=>c.kind==='sidewall-slide'),restore=report.restores.find(r=>r.kind==='contact'),next=report.traces[contact.traceRange[1]];
+  assert.deepEqual(contact.final,restore.actor);
+  assert.deepEqual(next.actor,restore.actor);assert.deepEqual(next.result.actor,restore.continuedActor);
+  assert.notDeepEqual(restore.actor,restore.continuedActor);
+  const oldRangeControl={...contact,traceRange:[contact.traceRange[0],contact.traceRange[1]+1]};
+  assert.throws(()=>check(report,oldRangeControl),{code:'ERR_ASSERTION'});
+ }
+});
