@@ -1,0 +1,46 @@
+/** Strict installed proof, actual regenerated files, no source fallback or browser dependency. */
+import assert from 'node:assert/strict';
+import {readFileSync,writeFileSync,mkdirSync,existsSync,realpathSync,lstatSync,readdirSync} from 'node:fs';
+import {join,resolve,dirname,sep} from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {createHash} from 'node:crypto';
+import {registerHooks} from 'node:module';
+const root=realpathSync(process.cwd()),pkg=realpathSync(join(root,'node_modules/sewer-demons-revival')),input=JSON.parse(readFileSync('proof-input.json','utf8'));
+const sha=s=>createHash('sha256').update(s).digest('hex');assert.ok(pkg.startsWith(root+sep));
+const actualFiles=[];function walk(path,base=''){for(const name of readdirSync(path)){const full=join(path,name),local=base+name,s=lstatSync(full);assert.ok(!s.isSymbolicLink());assert.equal(realpathSync(full),full);if(s.isDirectory())walk(full,local+'/');else{assert.ok(s.isFile());actualFiles.push(local);}}}walk(pkg);assert.deepEqual(actualFiles.sort(),input.payload.map(r=>r.path).sort());
+for(const ref of input.payload){const path=resolve(pkg,ref.path);assert.ok(path.startsWith(pkg+sep));const bytes=readFileSync(path);assert.equal(bytes.length,ref.bytes);assert.equal(sha(bytes),ref.sha256,ref.path);}
+const helpers=new Set();for(const ref of input.helpers){const path=resolve(root,ref.path);assert.ok(path.startsWith(root+sep));assert.equal(realpathSync(path),path);assert.equal(sha(readFileSync(path)),ref.sha256);helpers.add(path);}
+for(const name of ['@nautilus-engine/core','@nautilus-engine/renderer','three']){assert.equal(existsSync(join(root,'node_modules',name)),false);assert.throws(()=>import.meta.resolve(name),{code:'ERR_MODULE_NOT_FOUND'});}
+for(const name of ['window','document','HTMLElement'])assert.equal(typeof globalThis[name],'undefined');
+const resolutions=new Set(),payloadPaths=new Set(input.payload.map(r=>r.path));
+const hooks=registerHooks({resolve(specifier,context,next){const result=next(specifier,context);if(result.url.startsWith('file:')){const path=fileURLToPath(result.url);assert.equal(realpathSync(path),path);if(!helpers.has(path)){assert.ok(path.startsWith(pkg+sep),'Source fallback: '+specifier);const local=path.slice(pkg.length+1).replaceAll('\\','/');assert.ok(payloadPaths.has(local));resolutions.add(local);}}else assert.ok(result.url.startsWith('node:'));return result;}});
+try{
+ const ui=await import('sewer-demons-revival/room-review/bindings/report'),common=await import('sewer-demons-revival/room-library'),p=await import('sewer-demons-revival/room-library/bindings/catalogue'),first=await import('sewer-demons-revival/room-library/bindings');
+ const {buildSharedBindingReport,sharedBindingReportReceipt}=await import('./capture-bindings-report.mjs'),bundle=buildSharedBindingReport();assert.deepEqual(sharedBindingReportReceipt(bundle),input.expectedReport);
+ const directory=join(root,'regenerated-report');mkdirSync(directory);const files=[];
+ for(const file of bundle.resources){const ref=input.expectedReport.resources.find(r=>r.path===file.path);assert.ok(ref);assert.equal(Buffer.byteLength(file.utf8),ref.bytes);assert.equal(sha(file.utf8),ref.sha256);const path=resolve(directory,file.path);assert.ok(path.startsWith(directory+sep));mkdirSync(dirname(path),{recursive:true});writeFileSync(path,file.utf8,{flag:'wx'});const bytes=readFileSync(path);assert.equal(bytes.length,ref.bytes);assert.equal(sha(bytes),ref.sha256);files.push(ref);}
+ const i=first.getRoomTemplateBindingInput(),d=p.getRoomBindingCatalogue(),supplied={...bundle,resources:bundle.resources.map(f=>({...f,utf8:readFileSync(join(directory,f.path),'utf8')}))};
+ const complete=ui.validateSharedBindingReportBundle(i,d,supplied);assert.equal(complete.ok,true,JSON.stringify(complete.error));assert.deepEqual(complete.report,bundle);assert.equal(complete.verification.suppliedResourceBytesChecked,true);assert.equal(complete.verification.localLinkClosureChecked,true);
+ const reference=ui.validateSharedBindingReportReference(i,d,bundle.reference);assert.equal(reference.ok,true);assert.equal(reference.verification.resourceBytesChecked,false);assert.equal(reference.verification.suppliedResourceBytesChecked,false);assert.equal(reference.verification.localLinkClosureChecked,false);
+ let reads=0;const child={};Object.defineProperty(child,'trap',{enumerable:true,get(){reads++;throw Error('prior child');}});const prior=kind=>({reportVersion:1,scope:'development-shared-binding-report-first',kind,child}),old=prior('bundle'),oldRef=prior('reference');
+ const missing={...bundle,resources:bundle.resources.slice(1)};assert.equal(ui.validateSharedBindingReportBundle(i,d,missing,{acceptedReport:old}).report,old);
+ const changed=structuredClone(bundle),svg=changed.resources.find(f=>f.path==='shared-template.svg');svg.utf8=svg.utf8.replace('<svg ','<svg onload="bad" ');svg.bytes=Buffer.byteLength(svg.utf8);svg.sha256=sha(svg.utf8);const refused=ui.validateSharedBindingReportBundle(i,d,changed,{acceptedReport:old});assert.equal(refused.ok,false);assert.equal(refused.report,old);
+ const q=structuredClone(bundle.reference);q.sourceContexts.cooling=q.sourceContexts.tallow;const {reportId,...body}=q;q.reportId='shared-binding-report:'+common.digestRoomData(body);assert.equal(ui.validateSharedBindingReportReference(i,d,q,{acceptedReport:oldRef}).report,oldRef);
+ assert.equal(ui.validateSharedBindingReportReference(i,d,bundle.reference,{context:{...d.context,contextId:'foreign'},acceptedReport:oldRef}).report,oldRef);
+ const mutable=structuredClone(bundle),before=common.canonicalRoomData(mutable);assert.equal(ui.validateSharedBindingReportBundle(i,d,mutable).ok,true);assert.equal(common.canonicalRoomData(mutable),before);assert.ok(!Object.isFrozen(mutable)&&!Object.isFrozen(mutable.resources));
+ let snapshots=0;const raw=new Proxy({}, {ownKeys(){assert.equal(++snapshots,1);return Reflect.ownKeys(bundle.reference);},getOwnPropertyDescriptor(_,k){const x=Object.getOwnPropertyDescriptor(bundle.reference,k);return x?{...x,configurable:true}:undefined;}});assert.equal(ui.validateSharedBindingReportReference(i,d,raw).ok,true);assert.equal(snapshots,1);
+ const date=Date.now,random=Math.random;try{Date.now=()=>{throw Error('clock');};Math.random=()=>{throw Error('RNG');};assert.equal(ui.validateSharedBindingReportBundle(i,d,bundle).ok,true);}finally{Date.now=date;Math.random=random;}
+ assert.equal(reads,0);assert.ok(!Object.isFrozen(old)&&!Object.isFrozen(oldRef)&&!Object.isFrozen(child));
+ const {runBindingCatalogueExample}=await import('./bindings-catalogue-example.mjs'),e=input.expectedCompleteExample,refs=[e.overview.view,...e.templates.map(t=>t.view),...e.sourceRoots.map(s=>s.view),e.descriptor];let current=0;
+ const models=runBindingCatalogueExample({onView(path,s){const r=refs.find(r=>r.path===path);assert.ok(r);assert.equal(Buffer.byteLength(s),r.bytes);assert.equal(sha(s),r.sha256);current++;}});assert.deepEqual(models,e);assert.equal(current,35);assert.equal(input.completeExampleSHA256,'2a8a80407aadcc8e4e39157aebb8bef4373436c1efc53294d90eb89bccebae90');
+ const {runBindingsModelExample}=await import('./bindings-model-example.mjs'),h=input.expectedFirstExample,oldRefs=[h.overview.view,h.template.view,...h.roots.map(r=>r.view)];let historical=0;
+ const oldModels=runBindingsModelExample({onView(path,s){const r=oldRefs.find(r=>r.path===path);assert.ok(r);assert.equal(Buffer.byteLength(s),r.bytes);assert.equal(sha(s),r.sha256);historical++;}});assert.deepEqual(oldModels,h);assert.equal(historical,4);assert.equal(input.firstExampleSHA256,'6bee751c9d1c98332af32fe8b93f2cfe2f862306b76b3085d88c9167a0f72536');
+ assert.ok([...resolutions].every(r=>!/(?:nautilus|renderer|phone-ui|hellmouth|node_modules\/three)/i.test(r)));
+ const entry=JSON.parse(readFileSync(join(pkg,'package.json'),'utf8')).exports['./room-review/bindings/report'];assert.equal(entry.types,'./packages/room-review/bindings-report.d.mts');assert.ok(existsSync(resolve(pkg,entry.types)));
+ writeFileSync('public-report.json',JSON.stringify({ok:true,scope:'FIRST offline shared report, static data only; no browser/native/player claim',payloadFiles:input.payload.length,allPayloadHashesVerified:true,actualResolutions:[...resolutions].sort(),
+  receiptSHA256:input.receiptSHA256,reportId:bundle.reportId,resources:files,coverage:bundle.reference.coverage,totalResourceBytes:bundle.totalResourceBytes,
+  completeModelsReproduced:current,completeExampleSHA256:input.completeExampleSHA256,historicalModelsReproduced:historical,firstExampleSHA256:input.firstExampleSHA256,
+  checks:{actualDiskResourceBytesAndHashes:true,suppliedBundleVerified:true,actualLocalClosureVerified:true,referenceOnlyDoesNotCheckAbsentBytes:true,missingResourceRefused:true,changedSVGRefused:true,resealedReferenceRefused:true,
+   contextRefused:true,priorPreserved:true,priorChildReads:reads,singleReferenceSnapshot:snapshots===1,callerMutable:true,repeatQuiet:true,SDKRendererThreeAbsent:true,DOMAbsent:true,sourceFallback:false,typeEntryPresent:true,typeCompilerClaim:false}},null,2)+'\n');
+ console.log(JSON.stringify({ok:true,payloadFiles:input.payload.length,resolutions:resolutions.size,resources:files.length,completeModels:current,historicalModels:historical}));
+}finally{hooks.deregister();}

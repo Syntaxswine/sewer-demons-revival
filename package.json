@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./room-review/bindings/report": {"types":"./packages/room-review/bindings-report.d.mts","import":"./packages/room-review/bindings-report.mjs"},
     "./room-review/bindings/catalogue": {"types":"./packages/room-review/bindings-catalogue.d.mts","import":"./packages/room-review/bindings-catalogue.mjs"},
     "./room-review/bindings": {"types":"./packages/room-review/bindings.d.mts","import":"./packages/room-review/bindings.mjs"},
     "./room-review/catalogue-report-complete": {"types":"./packages/room-review/catalogue-report-complete.d.mts","import":"./packages/room-review/catalogue-report-complete.mjs"},
@@ -43,6 +44,7 @@
   "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}, "@nautilus-engine/renderer":{"optional":true}},
   "engines": {"node": ">=22"},
   "scripts": {
+    "test:binding-report": "node tools/room-review/prove-bindings-report.mjs",
     "test:binding-catalogue-review": "node tools/room-review/prove-bindings-catalogue-review.mjs",
     "test:bindings-matrix": "node tools/room-library/prove-bindings-matrix.mjs",
     "test:binding-review": "node tools/room-review/prove-bindings-model.mjs",
