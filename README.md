@@ -156,8 +156,11 @@ enclosure preserves separate Court/YellowHall directions; crystal stock and
 after-growth footing remain unbuilt. The accepted
 [finite dry TombIsland](docs/reviews/2026-11-29-a5-tomb-islet.md) brings authoring
 to twenty templates/twenty-one empty source bindings, with zero travel ports.
-Water, causeway and crypt remain unbuilt. At the user's request, Artist next makes
-a [detailed LimeVault test with custom room assets](docs/contracts/lime-vault-detailed-room-test-v1.md).
+Water, causeway and crypt remain unbuilt. The requested
+[detailed LimeVault room study](docs/reviews/2026-11-29-a5-lime-detailed.md) now
+contains custom shelves, sacks, powder and static remains, with populated-clearance
+evidence and [actual scene views](docs/art/room-archetypes/lime-vault-detailed-v1/index.html).
+It is a separate furnished prototype; canonical empty-room records stay fixed.
 The [binding-only Curdworks pilot](docs/contracts/curdworks-template-first-v1.md)
 is held separately after the accepted
 [first standing reuse study](docs/reviews/2026-11-29-a5-standing-shortlist.md).
