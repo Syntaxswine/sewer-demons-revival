@@ -48,7 +48,7 @@ def plans():
  def rect(lo,hi,color,line=None,width=1):d.rectangle([xy([lo[0],hi[1]]),xy([hi[0],lo[1]])],fill=color,outline=line,width=width)
  d.text((42,28),'THE LIMEVAULT / REVISED POPULATED STUDY',font=font(28),fill=(46,51,49))
  d.text((42,76),'3.6 x 12 m / spring 2.85 m / crown 4.25 m — new authored measurements',font=font(20),fill=(75,79,72))
- poly=[[-1.8,-6],[1.8,-6],[1.8,6],[.675,6],[.675,6.25],[-.675,6.25],[-.675,6],[-1.8,6],[-1.8,-4.125],[-2.05,-4.125],[-2.05,-5.475],[-1.8,-5.475]]
+ evidence=read(OUT/'support-boundary-evidence.json');poly=evidence['decodedFloorOutline']
  d.polygon([xy(p) for p in poly],fill=(205,204,184),outline=(100,106,92),width=3)
  for o in q['objects']:
   lo=o['bounds']['min'];hi=o['bounds']['max']
@@ -61,13 +61,13 @@ def plans():
  for a,b in zip(route,route[1:]):
   rect([min(a[0],b[0])-.5,min(a[1],b[1])-.5],[max(a[0],b[0])+.5,max(a[1],b[1])+.5],None,(49,112,91),3)
   d.line([xy(a),xy(b)],fill=(49,112,91),width=4)
- for p in c['ports']:
-  a=p['approach'];rect([a[0]-.5,a[1]-.5],[a[0]+.5,a[1]+.5],None,(34,120,94),4)
-  d.line([xy(a),xy(p['position'])],fill=(34,120,94),width=4)
-  x,y=xy(p['position']);d.ellipse([x-5,y-5,x+5,y+5],fill=(34,120,94))
+ for p in evidence['measuredPlanes']:
+  a=p['inwardApproach'];rect([a[0]-.5,a[1]-.5],[a[0]+.5,a[1]+.5],None,(34,120,94),4)
+  d.line([xy(a),xy(p['decodedSupportedPlane'])],fill=(34,120,94),width=4)
+  x,y=xy(p['decodedSupportedPlane']);d.ellipse([x-5,y-5,x+5,y+5],fill=(34,120,94))
  p=c['standingPoints']['rest'];x,y=xy(p);d.ellipse([x-23,y-23,x+23,y+23],outline=(94,83,138),width=3)
  d.text((42,1248),'RETURN exit 1',font=font(21),fill=(43,100,80));d.text((42,1278),'ChokedArch',font=font(19),fill=(43,100,80))
- d.line([(218,1273),xy(c['ports'][0]['position'])],fill=(43,100,80),width=2)
+ d.line([(218,1273),xy(evidence['measuredPlanes'][0]['decodedSupportedPlane'])],fill=(43,100,80),width=2)
  d.text((745,215),'FAR exit 0',font=font(21),fill=(43,100,80));d.text((745,245),'DeadLetterDrain',font=font(19),fill=(43,100,80))
  d.text((790,1060),'Shelf-backed\nrest access\nordinary body',font=font(18),fill=(94,83,138))
  d.text((42,1460),'Green: full continuous 1 x 2.4 m lane, inward pads and owned corridors.',font=font(21),fill=(49,85,68))
@@ -88,10 +88,10 @@ def plans():
   a.line(points,fill=(105,99,86),width=4)
  a.text((35,903),'Local floor datum h0 in each independent study. Assembly/native mappings remain null.',font=font(21),fill=(64,78,67))
  p2=DOC/'views/old-new-dimensions.png';im2.save(p2,compress_level=6)
- dump(DOC/'plan-provenance.json',dict(scene=ref(OUT/'room.gltf'),query=ref(OUT/'populated-query-overlay.json'),clearance=ref(OUT/'clearance-report.json'),plans=[ref(p),ref(p2)],method='Actual decoded bounds below lane height, finite floor polygon and tested route; old/new equal-scale dimensions. No exterior topology or source execution.'))
+ dump(DOC/'plan-provenance.json',dict(scene=ref(OUT/'room.gltf'),query=ref(OUT/'populated-query-overlay.json'),clearance=ref(OUT/'clearance-report.json'),supportBoundaryEvidence=ref(OUT/'support-boundary-evidence.json'),plans=[ref(p),ref(p2)],method='Actual decoded bounds below lane height, decoded finite floor outline/supported planes and tested route; old/new dimensions remain nominal authoring measurements. Subpixel boundary corrections preserve plan pixels. No exterior topology or source execution.'))
 def manifest(cost):
  source=[p for p in SRC.rglob('*') if p.is_file()]+[p for p in (ROOT/'tools/art/room-archetypes/lime_visual_v2').glob('*') if p.is_file()]
- dump(OUT/'visual-manifest.json',dict(schemaVersion=1,profile='artist-room-study-visual-closure-v2',studyId=NAME,assignmentCommit=BASE,oldComparisonCommit=OLD,visualEntry=ref(OUT/'room.gltf'),reachableResources=cost['reachableFiles'],populatedOverlay=ref(OUT/'populated-query-overlay.json'),productionArchitecture=ref(OUT/'production-architecture.json'),productionAssets=ref(OUT/'production-assets.json'),productionEditableObj=ref(OUT/'production.obj'),meshAndMaterialSources=[ref(p) for p in sorted(source)],queryIdentityIsVisualIdentity=False,sourceEffectsImplemented=False,canonicalKitChanged=False,limits=['Separate measured visual study, no new catalogue/native/provider/source-entry authority.','All reachable buffers/base-colour/normal images bind the visual identity.','Normal maps shade only; actual finite floor supports and all substantial blockers are tested separately.']))
+ dump(OUT/'visual-manifest.json',dict(schemaVersion=1,profile='artist-room-study-visual-closure-v2',studyId=NAME,assignmentCommit=BASE,oldComparisonCommit=OLD,visualEntry=ref(OUT/'room.gltf'),reachableResources=cost['reachableFiles'],populatedOverlay=ref(OUT/'populated-query-overlay.json'),supportBoundaryEvidence=ref(OUT/'support-boundary-evidence.json'),productionArchitecture=ref(OUT/'production-architecture.json'),productionAssets=ref(OUT/'production-assets.json'),productionEditableObj=ref(OUT/'production.obj'),meshAndMaterialSources=[ref(p) for p in sorted(source)],queryIdentityIsVisualIdentity=False,sourceEffectsImplemented=False,canonicalKitChanged=False,limits=['Separate measured visual study, no new catalogue/native/provider/source-entry authority.','All reachable buffers/base-colour/normal images bind the visual identity.','Normal maps shade only; actual finite floor supports and all substantial blockers are tested separately.']))
 def page(cost):
  q=read(OUT/'clearance-report.json');base='../../../../';asset=base+'assets/room-archetypes/'+NAME+'/';source=base+'art-source/room-archetypes/'+NAME+'/';old=base+'docs/art/room-archetypes/lime-vault-detailed-v1/views/'
  def fig(file,caption):return '<figure><a href="views/'+file+'"><img loading="lazy" src="views/'+file+'" alt="'+escape(caption)+'"></a><figcaption>'+escape(caption)+'</figcaption></figure>'
@@ -108,7 +108,7 @@ def page(cost):
  html+='<section id="room">'+figures+'</section><section id="comparison"><h2>What changed, and what is held constant</h2><div class="pair"><figure><img src="'+old+'01-near-eye.png" alt="Untouched original c1 rendered view"><figcaption>Original c1 PNG under its original renderer/light. The old scene and named pack are untouched.</figcaption></figure><figure><img src="views/01-entry-eye.png" alt="New comparable entry framing"><figcaption>New entry framing, revised metres, assets, materials and light. This pair changes several variables.</figcaption></figure></div>'
  html+='<h2>The same camera and light</h2><div class="pair"><figure><img src="views/old-common-pose-light.png" alt="Old actual scene rerendered at common pose/light"><figcaption>Old exact c1 glTF, rerendered with the common Blender review rig.</figcaption></figure><figure><img src="views/new-common-pose-light.png" alt="New actual scene at identical common pose/light"><figcaption>New glTF, identical camera/FOV/resolution and common rig. Longer geometry changes the falloff and enclosure.</figcaption></figure></div>'
  html+='<h2>The same new room, with and without contents</h2><div class="pair"><figure><img src="views/empty-new-entry.png" alt="New architecture with contents removed"><figcaption>New actual architecture, contents removed. Same pose, skins and light as the dressed view.</figcaption></figure><figure><img src="views/01-entry-eye.png" alt="Complete new dressed room"><figcaption>Complete dressed room. This empty comparison does not reuse the old empty-room clearance certificate.</figcaption></figure></div>'+fig('new-entry-clay.png','The complete revised room in neutral clay, with the same new entry camera and rig.')+'</section>'
- html+='<section id="space"><h2>Space left to move</h2>'+fig('layout-clearance.png','Actual populated support and blockers, the bent full lane and two distinct inward approaches.')+fig('old-new-dimensions.png','Equal-scale dimensions: new interpretation, not a resized old canonical form.')+'<p>The actual finite floor provides support. All substantial bags, drifts, crust, rack and masonry enter the obstruction evidence. Only the small bones are cosmetic. Own-side corridors end at their outer planes; no exterior landing or source crossing is proved.</p></section>'
+ html+='<section id="space"><h2>Space left to move</h2>'+fig('layout-clearance.png','Actual populated support and blockers, the bent full lane and two distinct inward approaches.')+fig('old-new-dimensions.png','Equal-scale dimensions: new interpretation, not a resized old canonical form.')+'<p>The actual finite floor provides support. All substantial bags, drifts, crust, rack and masonry enter the obstruction evidence. Only the small bones are cosmetic. Own-side corridors end at actual decoded finite-support planes; nominal authoring targets are recorded separately. No exterior landing or source crossing is proved.</p></section>'
  html+='<section id="files"><h2>The original room and the measured files</h2><p>The far association remains DeadLetterDrain and the return remains ChokedArch. The original conditional REST_TIME and hp=maxhp code stays unexecuted. The side return, new room dimensions, shelf packing and review lighting are authored interpretation.</p><p><a href="'+base+'art-source/room-illustrations/source-passages/L3-TheLimeVault.twee">Complete original passage</a> · <a href="'+source+'source-evidence.json">Exact source and interpretation ledger</a></p><table>'
  rows=[('Complete scene','<a href="'+asset+'room.gltf">Actual room glTF</a> with all reachable buffers and base-colour/normal textures.'),
  ('Drawn geometry',f"{cost['totalInstancedTriangles']:,} triangles; {cost['uniqueArchitectureTriangles']:,} unique architecture and {cost['uniqueContentTriangles']:,} unique contents."),
@@ -119,7 +119,7 @@ def page(cost):
  ('Limits','Offline art renderer and declared review rig. Final human material/tiling, installed rendering/movement, source entry, campaign and after-any-new-contents clearance remain separate.')]
  for k,v in rows:html+='<tr><th>'+k+'</th><td>'+v+'</td></tr>'
  html+='</table><details><summary>Exact sources, costs and reproduction</summary><p class="small">'
- for label,url in [('Visual closure',asset+'visual-manifest.json'),('Resource / per-asset costs',asset+'resource-costs.json'),('Actual populated clearance',asset+'clearance-report.json'),('Separate query overlay',asset+'populated-query-overlay.json'),('Public shape evidence',asset+'public-geometry-check.json'),('Composition',source+'composition.json'),('Exact c1 bone-stream reuse',source+'reuse-provenance.json'),('Editable dense OBJ',source+'source.obj'),('Editable production OBJ',asset+'production.obj'),('Actual camera/light/import record','view-provenance.json'),('Reproduction and remaining differences','README.md')]:html+='<a href="'+url+'">'+label+'</a> · '
+ for label,url in [('Visual closure',asset+'visual-manifest.json'),('Resource / per-asset costs',asset+'resource-costs.json'),('Actual populated clearance',asset+'clearance-report.json'),('Separate query overlay',asset+'populated-query-overlay.json'),('Exact support / LV2-F1 regression',asset+'support-boundary-evidence.json'),('Public shape evidence',asset+'public-geometry-check.json'),('Composition',source+'composition.json'),('Exact c1 bone-stream reuse',source+'reuse-provenance.json'),('Editable dense OBJ',source+'source.obj'),('Editable production OBJ',asset+'production.obj'),('Actual camera/light/import record','view-provenance.json'),('Reproduction and remaining differences','README.md')]:html+='<a href="'+url+'">'+label+'</a> · '
  html+='</p></details></section></main></html>'
  (DOC/'index.html').write_text(html,encoding='utf-8',newline='\n')
  readme=f"""# LimeVault visual pass v2
@@ -140,7 +140,11 @@ The revision moves closer in depth, vertical mass, loaded cloth and accumulation
 
 ## Populated space and source boundary
 
-Ordinary body1.75m/r.25 and full1 x2.4m route are checked separately against actual decoded final geometry, including substantial powder/crust/sacks. Two fully inward pads and owned corridors reach outer planes without inventing an exterior landing. Actual finite floor is the only support. Only small bones are cosmetic; they supply no support.
+Ordinary body1.75m/r.25 and full1 x2.4m route are checked separately against actual decoded final geometry, including substantial powder/crust/sacks. Two fully inward pads and owned corridors reach the actual decoded supported planes, with no exterior landing. Nominal authoring targets are kept separate. Actual finite floor is the only support. Only small bones are cosmetic; they supply no support.
+
+LV2-F1 is an evidence-only child of fixed465cd9ae3c513bbf269cdb0c3f5a91305e865686. All mesh/UV/skin/lighting/composition/render PNG bytes remain fixed. [Support boundary and regression evidence](../../../../assets/room-archetypes/lime-vault-visual-v2/support-boundary-evidence.json) audits every nominal support rectangle against the unchanged decoded floor. The main and side nominal rectangles overclaimed positive strips; the nominal far rectangle was supported. The current overlay uses decoded boundaries throughout: main x +/-1.7999999523162842, return plane x=-2.049999952316284 (nominal -2.05), side lower y=-5.474999904632568 (nominal -5.475), far x +/-0.675000011920929 and far plane y=6.25. These are binary export measurements, not revised authored dimensions.
+
+Support is rectangle minus the union of closed actual triangles, with exact rational values of binary input coordinates. Every positive uncovered region refuses; overlaps cannot compensate for a hole. No area or coordinate tolerance bridges a gap. The historical nominal body/lane stripes are reproduced and refused, as is a positive interior 2^-40 m gap. Route, inward pads and all 58 load bases are rechecked; actual load/support heights admit no positive vertical gap. The older shared checker and all 1114 earlier Artist files remain fixed.
 
 TheLimeVault:exit:1 returns ChokedArch; exit:0 is the far DeadLetterDrain association. Both external counterparts/crossings remain unbound. The static open door leaf is this clearance-study presentation, not a closed-door traversal grant. Source automatic conditional REST_TIME then hp=maxhp remains exact unexecuted data. Local floor is distinct from null assembly/native mappings.
 
@@ -149,6 +153,7 @@ TheLimeVault:exit:1 returns ChokedArch; exit:0 is the far DeadLetterDrain associ
 Use Python3.12 / NumPy2.3.5 / Pillow13.0.0 per tools/art/requirements.txt and Node per package.json. Plans use Windows Arial. Actual views require the exact public Blender4.5.17 LTS tool pinned in render-dependency.json; supply --blender PATH or SEWER_ART_BLENDER. The tool is external and is not copied into Git or the room pack.
 
 ~~~text
+python -B tools/art/run.py tools/art/room-archetypes/lime_visual_v2/check_support.py
 python -B tools/art/run.py tools/art/room-archetypes/lime_visual_v2/build_all.py --blender PATH
 npm run check
 npm test

@@ -16,7 +16,11 @@ The revision moves closer in depth, vertical mass, loaded cloth and accumulation
 
 ## Populated space and source boundary
 
-Ordinary body1.75m/r.25 and full1 x2.4m route are checked separately against actual decoded final geometry, including substantial powder/crust/sacks. Two fully inward pads and owned corridors reach outer planes without inventing an exterior landing. Actual finite floor is the only support. Only small bones are cosmetic; they supply no support.
+Ordinary body1.75m/r.25 and full1 x2.4m route are checked separately against actual decoded final geometry, including substantial powder/crust/sacks. Two fully inward pads and owned corridors reach the actual decoded supported planes, with no exterior landing. Nominal authoring targets are kept separate. Actual finite floor is the only support. Only small bones are cosmetic; they supply no support.
+
+LV2-F1 is an evidence-only child of fixed465cd9ae3c513bbf269cdb0c3f5a91305e865686. All mesh/UV/skin/lighting/composition/render PNG bytes remain fixed. [Support boundary and regression evidence](../../../../assets/room-archetypes/lime-vault-visual-v2/support-boundary-evidence.json) audits every nominal support rectangle against the unchanged decoded floor. The main and side nominal rectangles overclaimed positive strips; the nominal far rectangle was supported. The current overlay uses decoded boundaries throughout: main x +/-1.7999999523162842, return plane x=-2.049999952316284 (nominal -2.05), side lower y=-5.474999904632568 (nominal -5.475), far x +/-0.675000011920929 and far plane y=6.25. These are binary export measurements, not revised authored dimensions.
+
+Support is rectangle minus the union of closed actual triangles, with exact rational values of binary input coordinates. Every positive uncovered region refuses; overlaps cannot compensate for a hole. No area or coordinate tolerance bridges a gap. The historical nominal body/lane stripes are reproduced and refused, as is a positive interior 2^-40 m gap. Route, inward pads and all 58 load bases are rechecked; actual load/support heights admit no positive vertical gap. The older shared checker and all 1114 earlier Artist files remain fixed.
 
 TheLimeVault:exit:1 returns ChokedArch; exit:0 is the far DeadLetterDrain association. Both external counterparts/crossings remain unbound. The static open door leaf is this clearance-study presentation, not a closed-door traversal grant. Source automatic conditional REST_TIME then hp=maxhp remains exact unexecuted data. Local floor is distinct from null assembly/native mappings.
 
@@ -25,6 +29,7 @@ TheLimeVault:exit:1 returns ChokedArch; exit:0 is the far DeadLetterDrain associ
 Use Python3.12 / NumPy2.3.5 / Pillow13.0.0 per tools/art/requirements.txt and Node per package.json. Plans use Windows Arial. Actual views require the exact public Blender4.5.17 LTS tool pinned in render-dependency.json; supply --blender PATH or SEWER_ART_BLENDER. The tool is external and is not copied into Git or the room pack.
 
 ~~~text
+python -B tools/art/run.py tools/art/room-archetypes/lime_visual_v2/check_support.py
 python -B tools/art/run.py tools/art/room-archetypes/lime_visual_v2/build_all.py --blender PATH
 npm run check
 npm test

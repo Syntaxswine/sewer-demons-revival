@@ -53,7 +53,7 @@ def verify(root,expected,commit):
   p=(root/r['path']).resolve()
   if not p.is_relative_to(root) or not p.is_file() or sha(p.read_bytes())!=r['sha256']:raise ValueError('Reference chain differs '+r['path'])
  m=json.loads((root/f'assets/room-archetypes/{NAME}/visual-manifest.json').read_text(encoding='utf-8'))
- refs=[m['visualEntry'],m['populatedOverlay'],m['productionArchitecture'],m['productionAssets'],m['productionEditableObj'],*m['reachableResources'],*m['meshAndMaterialSources']]
+ refs=[m['visualEntry'],m['populatedOverlay'],m['supportBoundaryEvidence'],m['productionArchitecture'],m['productionAssets'],m['productionEditableObj'],*m['reachableResources'],*m['meshAndMaterialSources']]
  for r in refs:checkref(r)
  vp=json.loads((root/f'docs/art/room-archetypes/{NAME}/view-provenance.json').read_text(encoding='utf-8'))
  for r in vp['views']:checkref(r);checkref(r['sourceScene'])

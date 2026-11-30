@@ -1,0 +1,287 @@
+{
+  "profile": "lime-v2-f1-fixed-nominal-claim-regression-v1",
+  "producer": "465cd9ae3c513bbf269cdb0c3f5a91305e865686",
+  "immutableInputs": [
+    {
+      "path": "assets/room-archetypes/lime-vault-visual-v2/room.gltf",
+      "sha256": "c4c35f3f8425e3b2b55a7f8c82d64f61223d40d563ed7131cacffa22b3be6f05",
+      "bytes": 1494733
+    },
+    {
+      "path": "assets/room-archetypes/lime-vault-visual-v2/room.bin",
+      "sha256": "8747aafc90af6275a7b9d9b0bd54da6dc5eb7c9f3e2537aeaa160fd33d29945e",
+      "bytes": 4339624
+    },
+    {
+      "path": "assets/room-archetypes/lime-vault-visual-v2/production-architecture.json",
+      "sha256": "0e09ef1d57e6800000f50a3b40f5e20e9c4e51e9a634ac22abaf140244e73811",
+      "bytes": 20229031
+    },
+    {
+      "path": "art-source/room-archetypes/lime-vault-visual-v2/composition.json",
+      "sha256": "de96222cdde02d8b1d28239e746c7ae99feae87cecd7a73e8d5db3444b470b9a",
+      "bytes": 113584
+    }
+  ],
+  "originalQuery": {
+    "path": "assets/room-archetypes/lime-vault-visual-v2/populated-query-overlay.json",
+    "sha256": "e1e641cdebcc7cd78062c894ee4d83f8a08a97264afd831209992374ff798384",
+    "bytes": 509719
+  },
+  "originalClearance": {
+    "path": "assets/room-archetypes/lime-vault-visual-v2/clearance-report.json",
+    "sha256": "ece6748f9c4530836e5dc1689701b8db3465efc647a78532b983848bc714b212",
+    "bytes": 503124
+  },
+  "sharedChecker": {
+    "path": "tools/art/room-archetypes/check_authoring.py",
+    "sha256": "6cfde1ae8e42f04cb604e171251302faf4e18beb0f8dab6706bdced0dbd895e7",
+    "bytes": 22690
+  },
+  "nominalSupports": [
+    {
+      "id": "support.main",
+      "floorId": "floor.lime-v2-local",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -1.8,
+          "y": -6,
+          "h": 0
+        },
+        "max": {
+          "x": 1.8,
+          "y": 6,
+          "h": 0
+        }
+      },
+      "sourceIds": [
+        "floor.finite-study"
+      ]
+    },
+    {
+      "id": "support.side-threshold",
+      "floorId": "floor.lime-v2-local",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -2.05,
+          "y": -5.475,
+          "h": 0
+        },
+        "max": {
+          "x": -1.8,
+          "y": -4.125,
+          "h": 0
+        }
+      },
+      "sourceIds": [
+        "floor.finite-study"
+      ]
+    },
+    {
+      "id": "support.far-threshold",
+      "floorId": "floor.lime-v2-local",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -0.675,
+          "y": 6,
+          "h": 0
+        },
+        "max": {
+          "x": 0.675,
+          "y": 6.25,
+          "h": 0
+        }
+      },
+      "sourceIds": [
+        "floor.finite-study"
+      ]
+    }
+  ],
+  "nominalPorts": [
+    {
+      "portId": "study.return",
+      "sourceExitId": "TheLimeVault:exit:1",
+      "targetContentId": "TheChokedArch",
+      "position": [
+        -2.05,
+        -4.8,
+        0
+      ],
+      "outwardNormal": [
+        -1,
+        0,
+        0
+      ],
+      "approach": [
+        -1.2,
+        -4.8,
+        0
+      ]
+    },
+    {
+      "portId": "study.far",
+      "sourceExitId": "TheLimeVault:exit:0",
+      "targetContentId": "TheDeadLetterDrain",
+      "position": [
+        0,
+        6.25,
+        0
+      ],
+      "outwardNormal": [
+        0,
+        1,
+        0
+      ],
+      "approach": [
+        0,
+        5.55,
+        0
+      ]
+    }
+  ],
+  "nominalOwnedCorridors": [
+    {
+      "case": "study.return",
+      "envelope": "ordinary-body",
+      "approach": [
+        -1.2,
+        -4.8,
+        0.0
+      ],
+      "nominalOuterPlane": [
+        -2.05,
+        -4.8,
+        0.0
+      ],
+      "ownedCorridorRectangle": [
+        -2.05,
+        -5.05,
+        -1.2,
+        -4.55
+      ]
+    },
+    {
+      "case": "study.far",
+      "envelope": "ordinary-body",
+      "approach": [
+        0.0,
+        5.55,
+        0.0
+      ],
+      "nominalOuterPlane": [
+        0.0,
+        6.25,
+        0.0
+      ],
+      "ownedCorridorRectangle": [
+        -0.25,
+        5.55,
+        0.25,
+        6.25
+      ]
+    },
+    {
+      "case": "study.return",
+      "envelope": "full-declared-lane",
+      "approach": [
+        -1.2,
+        -4.8,
+        0.0
+      ],
+      "nominalOuterPlane": [
+        -2.05,
+        -4.8,
+        0.0
+      ],
+      "ownedCorridorRectangle": [
+        -2.05,
+        -5.3,
+        -1.2,
+        -4.3
+      ]
+    },
+    {
+      "case": "study.far",
+      "envelope": "full-declared-lane",
+      "approach": [
+        0.0,
+        5.55,
+        0.0
+      ],
+      "nominalOuterPlane": [
+        0.0,
+        6.25,
+        0.0
+      ],
+      "ownedCorridorRectangle": [
+        -0.5,
+        5.55,
+        0.5,
+        6.25
+      ]
+    }
+  ],
+  "nominalFloorOutline": [
+    [
+      -1.8,
+      -6
+    ],
+    [
+      1.8,
+      -6
+    ],
+    [
+      1.8,
+      6
+    ],
+    [
+      0.675,
+      6
+    ],
+    [
+      0.675,
+      6.25
+    ],
+    [
+      -0.675,
+      6.25
+    ],
+    [
+      -0.675,
+      6
+    ],
+    [
+      -1.8,
+      6
+    ],
+    [
+      -1.8,
+      -4.125
+    ],
+    [
+      -2.05,
+      -4.125
+    ],
+    [
+      -2.05,
+      -5.475
+    ],
+    [
+      -1.8,
+      -5.475
+    ]
+  ],
+  "independentReproducer": {
+    "scriptSha256": "542300ea4db1d437dcefa42bc98b7f58ebb219e67bad1c25d74acd21457aa994",
+    "resultSha256": "4bc6fa6ae4e81de8bf486baddd13858c2b741ff0bba889444133642e9523b3a3",
+    "witness": [
+      -2.049999976158142,
+      -4.8,
+      0
+    ]
+  },
+  "policy": "Historical fixed nominal claims only; these do not authorize current support, crossing, source entry or an exterior landing."
+}

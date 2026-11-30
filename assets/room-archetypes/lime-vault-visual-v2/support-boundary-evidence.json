@@ -1,0 +1,348 @@
+{
+  "result": "pass",
+  "profile": "lime-v2-exact-finite-support-v1",
+  "correctedBaseline": "465cd9ae3c513bbf269cdb0c3f5a91305e865686",
+  "fixture": {
+    "path": "art-source/room-archetypes/lime-vault-visual-v2/support-claims-465.json",
+    "sha256": "a880734eefbfac4f10dccaae41ec07e6783cdb10c594b8079bfe32ac42a59622"
+  },
+  "immutableGeometry": [
+    {
+      "path": "assets/room-archetypes/lime-vault-visual-v2/room.gltf",
+      "sha256": "c4c35f3f8425e3b2b55a7f8c82d64f61223d40d563ed7131cacffa22b3be6f05",
+      "bytes": 1494733
+    },
+    {
+      "path": "assets/room-archetypes/lime-vault-visual-v2/room.bin",
+      "sha256": "8747aafc90af6275a7b9d9b0bd54da6dc5eb7c9f3e2537aeaa160fd33d29945e",
+      "bytes": 4339624
+    },
+    {
+      "path": "assets/room-archetypes/lime-vault-visual-v2/production-architecture.json",
+      "sha256": "0e09ef1d57e6800000f50a3b40f5e20e9c4e51e9a634ac22abaf140244e73811",
+      "bytes": 20229031
+    }
+  ],
+  "arithmetic": "Exact rational values of decoded/input binary floats; rectangle minus closed triangle union. No area/coordinate tolerance or sampled support admission.",
+  "supportBoundaries": [
+    {
+      "supportId": "support.main",
+      "nominalRectangle": [
+        -1.8,
+        -6,
+        1.8,
+        6
+      ],
+      "decodedRectangle": [
+        -1.7999999523162842,
+        -6.0,
+        1.7999999523162842,
+        6.0
+      ],
+      "nominalUncoveredArea": {
+        "numerator": "10200653208443945",
+        "denominator": "9444732965739290427392",
+        "squareMetres": 1.0800361688834136e-06,
+        "positive": true
+      },
+      "decodedUncoveredArea": {
+        "numerator": "0",
+        "denominator": "1",
+        "squareMetres": 0.0,
+        "positive": false
+      }
+    },
+    {
+      "supportId": "support.side-threshold",
+      "nominalRectangle": [
+        -2.05,
+        -5.475,
+        -1.8,
+        -4.125
+      ],
+      "decodedRectangle": [
+        -2.049999952316284,
+        -5.474999904632568,
+        -1.7999999523162842,
+        -4.125
+      ],
+      "nominalUncoveredArea": {
+        "numerator": "223651264266325409451213",
+        "denominator": "2535301200456458802993406410752",
+        "squareMetres": 8.821486939147859e-08,
+        "positive": true
+      },
+      "decodedUncoveredArea": {
+        "numerator": "0",
+        "denominator": "1",
+        "squareMetres": 0.0,
+        "positive": false
+      }
+    },
+    {
+      "supportId": "support.far-threshold",
+      "nominalRectangle": [
+        -0.675,
+        6,
+        0.675,
+        6.25
+      ],
+      "decodedRectangle": [
+        -0.675000011920929,
+        6.0,
+        0.675000011920929,
+        6.25
+      ],
+      "nominalUncoveredArea": {
+        "numerator": "0",
+        "denominator": "1",
+        "squareMetres": 0.0,
+        "positive": false
+      },
+      "decodedUncoveredArea": {
+        "numerator": "0",
+        "denominator": "1",
+        "squareMetres": 0.0,
+        "positive": false
+      }
+    }
+  ],
+  "measuredSupports": [
+    {
+      "id": "support.main",
+      "floorId": "floor.lime-v2-local",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -1.7999999523162842,
+          "y": -6.0,
+          "h": 0
+        },
+        "max": {
+          "x": 1.7999999523162842,
+          "y": 6.0,
+          "h": 0
+        }
+      },
+      "sourceIds": [
+        "floor.finite-study"
+      ]
+    },
+    {
+      "id": "support.side-threshold",
+      "floorId": "floor.lime-v2-local",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -2.049999952316284,
+          "y": -5.474999904632568,
+          "h": 0
+        },
+        "max": {
+          "x": -1.7999999523162842,
+          "y": -4.125,
+          "h": 0
+        }
+      },
+      "sourceIds": [
+        "floor.finite-study"
+      ]
+    },
+    {
+      "id": "support.far-threshold",
+      "floorId": "floor.lime-v2-local",
+      "surfaceH": 0,
+      "bounds": {
+        "min": {
+          "x": -0.675000011920929,
+          "y": 6.0,
+          "h": 0
+        },
+        "max": {
+          "x": 0.675000011920929,
+          "y": 6.25,
+          "h": 0
+        }
+      },
+      "sourceIds": [
+        "floor.finite-study"
+      ]
+    }
+  ],
+  "measuredPlanes": [
+    {
+      "portId": "study.return",
+      "sourceExitId": "TheLimeVault:exit:1",
+      "targetContentId": "TheChokedArch",
+      "nominalAuthoringPlane": [
+        -2.05,
+        -4.8,
+        0
+      ],
+      "decodedSupportedPlane": [
+        -2.049999952316284,
+        -4.8,
+        0
+      ],
+      "outwardNormal": [
+        -1,
+        0,
+        0
+      ],
+      "inwardApproach": [
+        -1.2,
+        -4.8,
+        0
+      ],
+      "externalSupport": null,
+      "crossingBound": false
+    },
+    {
+      "portId": "study.far",
+      "sourceExitId": "TheLimeVault:exit:0",
+      "targetContentId": "TheDeadLetterDrain",
+      "nominalAuthoringPlane": [
+        0,
+        6.25,
+        0
+      ],
+      "decodedSupportedPlane": [
+        0,
+        6.25,
+        0
+      ],
+      "outwardNormal": [
+        0,
+        1,
+        0
+      ],
+      "inwardApproach": [
+        0,
+        5.55,
+        0
+      ],
+      "externalSupport": null,
+      "crossingBound": false
+    }
+  ],
+  "decodedFloorOutline": [
+    [
+      -1.7999999523162842,
+      -6.0
+    ],
+    [
+      1.7999999523162842,
+      -6.0
+    ],
+    [
+      1.7999999523162842,
+      6.0
+    ],
+    [
+      0.675000011920929,
+      6.0
+    ],
+    [
+      0.675000011920929,
+      6.25
+    ],
+    [
+      -0.675000011920929,
+      6.25
+    ],
+    [
+      -0.675000011920929,
+      6.0
+    ],
+    [
+      -1.7999999523162842,
+      6.0
+    ],
+    [
+      -1.7999999523162842,
+      -4.125
+    ],
+    [
+      -2.049999952316284,
+      -4.125
+    ],
+    [
+      -2.049999952316284,
+      -5.474999904632568
+    ],
+    [
+      -1.7999999523162842,
+      -5.474999904632568
+    ]
+  ],
+  "regressionCases": [
+    {
+      "case": "fixed-465-return-ordinary-body",
+      "result": "refused",
+      "historicalAreaControlAccepted": true,
+      "rectangle": [
+        -2.05,
+        -5.05,
+        -1.2,
+        -4.55
+      ],
+      "uncoveredArea": {
+        "numerator": "53687091",
+        "denominator": "2251799813685248",
+        "squareMetres": 2.3841857821338408e-08,
+        "positive": true
+      }
+    },
+    {
+      "case": "fixed-465-return-full-declared-lane",
+      "result": "refused",
+      "historicalAreaControlAccepted": true,
+      "rectangle": [
+        -2.05,
+        -5.3,
+        -1.2,
+        -4.3
+      ],
+      "uncoveredArea": {
+        "numerator": "53687091",
+        "denominator": "1125899906842624",
+        "squareMetres": 4.7683715642676816e-08,
+        "positive": true
+      }
+    },
+    {
+      "case": "positive-interior-gap-2-to-minus-40",
+      "result": "refused",
+      "historicalAreaControlAccepted": true,
+      "uncoveredArea": {
+        "numerator": "1",
+        "denominator": "1099511627776",
+        "squareMetres": 9.094947017729282e-13,
+        "positive": true
+      }
+    },
+    {
+      "case": "overlap-cannot-compensate-for-hole",
+      "result": "refused",
+      "historicalAreaControlAccepted": true,
+      "uncoveredArea": {
+        "numerator": "1",
+        "denominator": "2",
+        "squareMetres": 0.5,
+        "positive": true
+      }
+    },
+    {
+      "case": "complete-shared-edge-overlap-and-reversed-winding",
+      "result": "supported"
+    }
+  ],
+  "localFloorId": "floor.lime-v2-local",
+  "assemblyFloorId": null,
+  "nativeFloorId": null,
+  "limits": [
+    "Composition dimensions/port positions remain unchanged nominal authoring targets.",
+    "Current query rectangles and owned corridors are bounded by actual decoded finite support.",
+    "No new geometry, exterior landing, crossing, source entry, SDK or native authority."
+  ]
+}

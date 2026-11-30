@@ -8,7 +8,9 @@ from geom import bounds
 from decode import decode
 from build import original_bone_streams
 sys.path.insert(0,str(ROOT/'tools/art/room-archetypes'))
-from check_authoring import full_support,clear_segment,matrix,clipped_area
+from check_authoring import clear_segment,matrix
+from support_exact import full_support
+from check_support import audit as audit_support
 PREFIXES=['art-source/room-archetypes','assets/room-archetypes','docs/art/room-archetypes','tools/art/room-archetypes']
 def need(ok,msg):
  if not ok:raise ValueError(msg)
@@ -44,14 +46,6 @@ def sources():
  need(exact in text and 'Nothing wet grows here.' in text and 'Nothing soft lives here.' in text,'Dry identity and original automatic rest')
  need('Back to the choked arch' in text and 'beyond the far door' in text,'Return versus far identity')
  return dict(originalCommit='0f3451fc69956d68219d75f6c40928527c88e0ae',originalFile=dict(path=orig.relative_to(ROOT).as_posix(),sha256=sha(orig),rawLines=[239,266]),selectedImage=dict(path=image.relative_to(ROOT).as_posix(),sha256=sha(image)),selectedRecord=dict(path=record.relative_to(ROOT).as_posix(),sha256=sha(record)),originalSourceCode=exact,sourceCodeExecuted=False,sourceExitAssociations=[dict(sourceExitId='TheLimeVault:exit:1',targetContentId='TheChokedArch',studyPort='study.return',externalSupport=None,crossingBound=False),dict(sourceExitId='TheLimeVault:exit:0',targetContentId='TheDeadLetterDrain',studyPort='study.far',externalSupport=None,crossingBound=False)],newInterpretation=['New3.6x12m/spring2.85/crown4.25m shell and side-return placement; not recovered picture measurements.','Exact c1 remains an independent old comparison; no canonical kit, catalogue or native selector changed.','All drifts, crust and substantial cloth/sack/masonry/rack geometry obstruct the conservative query.','Only small rat/bird bones are cosmetic; no support, actor, source effect or item grant.'])
-def flat_floor(meshes):
- floor=next(m for m in meshes if m['id']=='floor.finite-study');tri=[]
- for f in floor['triangles']:
-  t=floor['vertices'][f]
-  if np.max(np.abs(t[:,2]))<1e-9 and np.cross(t[1]-t[0],t[2]-t[0])[2]>1e-9:tri.append(t[:,:2])
- need(len(tri)==10,'One concave finite floor, ten top triangles used once')
- need(abs(sum(abs((t[1,0]-t[0,0])*(t[2,1]-t[0,1])-(t[1,1]-t[0,1])*(t[2,0]-t[0,0]))/2 for t in tri)-43.875)<1e-5,'Finite floor area')
- return tri
 def sweep(points,blocks,floors,radius,height):
  for aa,bb in zip(points,points[1:]):
   a=np.array(aa,float);b=np.array(bb,float)
@@ -101,7 +95,7 @@ def main():
   need(np.array_equal(actual['triangles'],source['triangles']),'Exact actual indices '+key);checks+=actual['triangles'].size
   need(np.isfinite(actual['vertices']).all() and np.isfinite(actual['normals']).all(),'Finite streams')
   need(np.max(np.abs(np.linalg.norm(actual['normals'],axis=1)-1))<1e-5,'Unit decoded normals')
- floors=flat_floor(meshes);blocks=[];objects=[]
+ support_evidence,floors=audit_support(meshes);blocks=[];objects=[]
  for m in meshes:
   kind=m['extra']['collisionTreatment'];bb=bounds(m['vertices'])
   objects.append(dict(instanceId=m['id'],assetId=m['extra']['assetId'],bounds=bb,collisionTreatment=kind))
@@ -111,22 +105,24 @@ def main():
  # Complete query includes every actual solid, no support from paint or bones.
  allv=np.concatenate([m['vertices'] for m in meshes])
  query=dict(schemaVersion=1,profile='room-aabb-flat-v1',units='metres',frame='x-y-horizontal-h-up',bounds=bounds(allv),floors=[dict(floorId='floor.lime-v2-local',surfaceH=0)],sourceElements=[dict(sourceId=m['id'],kind='mesh') for m in meshes],supports=[],blockers=blocks)
- for k,lo,hi in [('main',[-1.8,-6,0],[1.8,6,0]),('side-threshold',[-2.05,-5.475,0],[-1.8,-4.125,0]),('far-threshold',[-.675,6,0],[.675,6.25,0])]:
-  rect=[lo[0],lo[1],hi[0],hi[1]];need(full_support(rect,floors),'Actual floor support rectangle '+k)
-  query['supports'].append(dict(id='support.'+k,floorId='floor.lime-v2-local',surfaceH=0,bounds=dict(min=dict(zip(['x','y','h'],lo)),max=dict(zip(['x','y','h'],hi))),sourceIds=['floor.finite-study']))
+ for support in support_evidence['measuredSupports']:
+  lo=support['bounds']['min'];hi=support['bounds']['max']
+  rect=[lo['x'],lo['y'],hi['x'],hi['y']]
+  need(full_support(rect,floors),'Actual decoded floor support rectangle '+support['id'])
+  query['supports'].append(support)
  dump(OUT/'populated-query-overlay.json',query)
  paths=[]
  for label,r,h in [('ordinary-body',.25,1.75),('full-declared-lane',.5,2.4)]:
   route=c['route']['waypoints']
   for name,p in [('main-forward',route),('main-return',route[::-1])]:
    need(sweep(p,blocks,floors,r,h),'Obstructed '+label+'/'+name);paths.append(dict(case=name,envelope=label,widthM=r*2,heightM=h,points=p,result='clear-on-actual-finite-floor'))
-  for p in c['ports']:
-   a=np.array(p['approach']);b=np.array(p['position']);rect=[a[0]-r,a[1]-r,a[0]+r,a[1]+r]
+  for p in support_evidence['measuredPlanes']:
+   a=np.array(p['inwardApproach']);b=np.array(p['decodedSupportedPlane']);rect=[a[0]-r,a[1]-r,a[0]+r,a[1]+r]
    need(full_support(rect,floors) and clear_segment(a,b,blocks,r,h),'Own-side pad/headroom '+p['portId'])
    if p['outwardNormal'][0]:rect=[min(a[0],b[0]),a[1]-r,max(a[0],b[0]),a[1]+r]
    else:rect=[a[0]-r,min(a[1],b[1]),a[0]+r,max(a[1],b[1])]
-   need(full_support(rect,floors),'Owned corridor reaches outer seam')
-   paths.append(dict(case=p['portId'],envelope=label,widthM=r*2,heightM=h,approach=a.tolist(),outerPlane=b.tolist(),result='own-side-only; no outboard square or crossing'))
+   need(full_support(rect,floors),'Owned corridor reaches actual decoded supported plane')
+   paths.append(dict(case=p['portId'],envelope=label,widthM=r*2,heightM=h,approach=a.tolist(),nominalAuthoringPlane=p['nominalAuthoringPlane'],outerPlane=b.tolist(),ownedCorridorRectangle=rect,result='own-side-only to decoded supported plane; no outboard square or crossing'))
  rest=[[0,-2.9,0],c['standingPoints']['rest']]
  need(sweep(rest,blocks,floors,.25,1.75),'Rest access after contents')
  for k,p in c['standingPoints'].items():
@@ -134,17 +130,17 @@ def main():
  contacts=[]
  for i in c['instances']:
   if not i['assetId'].startswith(('bag.weighted.','bag.hardened.','bag.torn.','bag.tucked','bag.hero-open')):continue
-  vv=by[i['instanceId']]['vertices'];minh=vv[:,2].min();base=vv[np.abs(vv[:,2]-minh)<1e-6]
-  need(abs(minh-i['position'][2])<1e-6,'Load base height '+i['instanceId'])
-  if i['restsOn']=='floor.finite-study':supports=floors
+  vv=by[i['instanceId']]['vertices'];minh=vv[:,2].min();base=vv[vv[:,2]==minh]
+  if i['restsOn']=='floor.finite-study':supports=floors;support_h=0
   else:
-   sup=by[i['restsOn']];supports=[]
+   sup=by[i['restsOn']];supports=[];support_h=sup['vertices'][:,2].max()
    for f in sup['triangles']:
     t=sup['vertices'][f]
-    if np.max(np.abs(t[:,2]-minh))<1e-6 and np.cross(t[1]-t[0],t[2]-t[0])[2]>0:supports.append(t[:,:2])
+    if np.all(t[:,2]==support_h) and np.cross(t[1]-t[0],t[2]-t[0])[2]>0:supports.append(t[:,:2])
+  need(minh<=support_h,'No positive vertical load/support gap '+i['instanceId'])
   need(len(base)>2,'Flat loaded bottom '+i['instanceId']);rect=[*base[:,:2].min(0),*base[:,:2].max(0)]
   need(full_support(rect,supports),'Actual load base unsupported '+i['instanceId'])
-  contacts.append(dict(instanceId=i['instanceId'],restsOn=i['restsOn'],baseHeightM=float(minh),wholeBaseBoundsBacked=True))
+  contacts.append(dict(instanceId=i['instanceId'],restsOn=i['restsOn'],baseHeightM=float(minh),decodedSupportHeightM=float(support_h),wholeBaseBoundsBacked=True,positiveVerticalGap=False))
  transforms=[]
  for q in range(4):
   r=matrix(q);t=np.array([17,-11,3.0]);need(abs(np.linalg.det(r)-1)<1e-10,'Proper quarter turn')
@@ -179,7 +175,7 @@ def main():
  refused('missing-finite-floor-panels',lambda:need(sweep(c['route']['waypoints'],blocks,shortened,.25,1.75),'Missing floor'))
  wrong=copy.deepcopy(c);wrong['instances'][0]['collisionTreatment']='cosmetic'
  refused('substantial-shelf-cosmetic-bypass',lambda:validate_comp(wrong))
- report=dict(result='pass',scope='New populated offline room-study only, canonical files/SDK/source entry unchanged',decodedStreamScalarChecks=checks,sceneMeshCount=len(meshes),substantialMeshBackedBlockers=len(blocks),cosmeticExclusions=[o for o in objects if o['collisionTreatment']=='cosmetic'],supportPolicy='Actual single finite floor top triangles, clipped area once; no paint/bone/bank supplies support',localFloorId='floor.lime-v2-local',assemblyFloorId=None,nativeFloorId=None,paths=paths,restAccess=dict(points=rest,bodyHeightM=1.75,radiusM=.25,result='clear'),sackContacts=contacts,properTransformChecks=transforms,negativeCases=negatives,objects=objects,queryIdentity=dict(path=(OUT/'populated-query-overlay.json').relative_to(ROOT).as_posix(),sha256=sha(OUT/'populated-query-overlay.json')),sourceEntryBound=False,nativeProviderProved=False,visualFidelityCertified=False)
+ report=dict(result='pass',scope='New populated offline room-study only, canonical files/SDK/source entry unchanged',decodedStreamScalarChecks=checks,sceneMeshCount=len(meshes),substantialMeshBackedBlockers=len(blocks),cosmeticExclusions=[o for o in objects if o['collisionTreatment']=='cosmetic'],supportPolicy='Actual decoded finite floor top triangles; exact rational rectangle-minus-closed-triangle-union coverage, rejecting every positive uncovered region. No area/coordinate tolerance, paint, bone or bank supplies support.',supportBoundaryEvidence=dict(path=(OUT/'support-boundary-evidence.json').relative_to(ROOT).as_posix(),sha256=sha(OUT/'support-boundary-evidence.json')),localFloorId='floor.lime-v2-local',assemblyFloorId=None,nativeFloorId=None,paths=paths,restAccess=dict(points=rest,bodyHeightM=1.75,radiusM=.25,result='clear'),sackContacts=contacts,properTransformChecks=transforms,negativeCases=negatives,objects=objects,queryIdentity=dict(path=(OUT/'populated-query-overlay.json').relative_to(ROOT).as_posix(),sha256=sha(OUT/'populated-query-overlay.json')),sourceEntryBound=False,nativeProviderProved=False,visualFidelityCertified=False)
  dump(OUT/'clearance-report.json',report)
  print(json.dumps(dict(result='pass',decodedStreamScalarChecks=checks,meshes=len(meshes),blockers=len(blocks),sackContacts=len(contacts),bodyAndLanePaths=len(paths),transformedDirectedSweeps=len(transforms)*2,refusals=len(negatives))))
 if __name__=='__main__':main()

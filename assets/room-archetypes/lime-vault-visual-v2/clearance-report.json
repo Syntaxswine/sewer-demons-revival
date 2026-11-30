@@ -771,7 +771,11 @@
       "collisionTreatment": "cosmetic"
     }
   ],
-  "supportPolicy": "Actual single finite floor top triangles, clipped area once; no paint/bone/bank supplies support",
+  "supportPolicy": "Actual decoded finite floor top triangles; exact rational rectangle-minus-closed-triangle-union coverage, rejecting every positive uncovered region. No area/coordinate tolerance, paint, bone or bank supplies support.",
+  "supportBoundaryEvidence": {
+    "path": "assets/room-archetypes/lime-vault-visual-v2/support-boundary-evidence.json",
+    "sha256": "9151c0cf646d55f486d65dafffc2ccd25c56dd721441444a5674fea1eac39b3b"
+  },
   "localFloorId": "floor.lime-v2-local",
   "assemblyFloorId": null,
   "nativeFloorId": null,
@@ -854,12 +858,23 @@
         -4.8,
         0.0
       ],
-      "outerPlane": [
+      "nominalAuthoringPlane": [
         -2.05,
+        -4.8,
+        0
+      ],
+      "outerPlane": [
+        -2.049999952316284,
         -4.8,
         0.0
       ],
-      "result": "own-side-only; no outboard square or crossing"
+      "ownedCorridorRectangle": [
+        -2.049999952316284,
+        -5.05,
+        -1.2,
+        -4.55
+      ],
+      "result": "own-side-only to decoded supported plane; no outboard square or crossing"
     },
     {
       "case": "study.far",
@@ -871,12 +886,23 @@
         5.55,
         0.0
       ],
+      "nominalAuthoringPlane": [
+        0,
+        6.25,
+        0
+      ],
       "outerPlane": [
         0.0,
         6.25,
         0.0
       ],
-      "result": "own-side-only; no outboard square or crossing"
+      "ownedCorridorRectangle": [
+        -0.25,
+        5.55,
+        0.25,
+        6.25
+      ],
+      "result": "own-side-only to decoded supported plane; no outboard square or crossing"
     },
     {
       "case": "main-forward",
@@ -956,12 +982,23 @@
         -4.8,
         0.0
       ],
-      "outerPlane": [
+      "nominalAuthoringPlane": [
         -2.05,
+        -4.8,
+        0
+      ],
+      "outerPlane": [
+        -2.049999952316284,
         -4.8,
         0.0
       ],
-      "result": "own-side-only; no outboard square or crossing"
+      "ownedCorridorRectangle": [
+        -2.049999952316284,
+        -5.3,
+        -1.2,
+        -4.3
+      ],
+      "result": "own-side-only to decoded supported plane; no outboard square or crossing"
     },
     {
       "case": "study.far",
@@ -973,12 +1010,23 @@
         5.55,
         0.0
       ],
+      "nominalAuthoringPlane": [
+        0,
+        6.25,
+        0
+      ],
       "outerPlane": [
         0.0,
         6.25,
         0.0
       ],
-      "result": "own-side-only; no outboard square or crossing"
+      "ownedCorridorRectangle": [
+        -0.5,
+        5.55,
+        0.5,
+        6.25
+      ],
+      "result": "own-side-only to decoded supported plane; no outboard square or crossing"
     }
   ],
   "restAccess": {
@@ -1003,349 +1051,465 @@
       "instanceId": "left.bag.0.0.0",
       "restsOn": "left.board.0.0",
       "baseHeightM": 0.31,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.31000000089406965,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.0.1.0",
       "restsOn": "left.board.0.1",
       "baseHeightM": 1.1,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.1000000008940698,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.0.2.0",
       "restsOn": "left.board.0.2",
       "baseHeightM": 2.03,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.0300000008940695,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.0.3.0",
       "restsOn": "left.board.0.3",
       "baseHeightM": 2.82,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.8200000008940695,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.1.1.0",
       "restsOn": "left.board.1.1",
       "baseHeightM": 1.145,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.1450000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.1.1.1",
       "restsOn": "left.board.1.1",
       "baseHeightM": 1.145,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.1450000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.1.2.0",
       "restsOn": "left.board.1.2",
       "baseHeightM": 2.0749999999999997,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.0750000008940694,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.1.3.0",
       "restsOn": "left.board.1.3",
       "baseHeightM": 2.8649999999999998,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.8650000008940695,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.1.3.1",
       "restsOn": "left.board.1.3",
       "baseHeightM": 2.8649999999999998,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.8650000008940695,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.2.0.0",
       "restsOn": "left.board.2.0",
       "baseHeightM": 0.31,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.31000000089406965,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.2.0.1",
       "restsOn": "left.board.2.0",
       "baseHeightM": 0.31,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.31000000089406965,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.2.1.0",
       "restsOn": "left.board.2.1",
       "baseHeightM": 1.0750000000000002,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.0750000008940699,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.2.2.0",
       "restsOn": "left.board.2.2",
       "baseHeightM": 2.005,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.0050000008940696,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.2.2.1",
       "restsOn": "left.board.2.2",
       "baseHeightM": 2.005,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.0050000008940696,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.3.1.0",
       "restsOn": "left.board.3.1",
       "baseHeightM": 1.12,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.1200000008940698,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.3.1.1",
       "restsOn": "left.board.3.1",
       "baseHeightM": 1.12,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.1200000008940698,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.3.2.0",
       "restsOn": "left.board.3.2",
       "baseHeightM": 2.05,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.0500000008940695,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.3.3.0",
       "restsOn": "left.board.3.3",
       "baseHeightM": 2.84,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.8400000008940696,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.3.3.1",
       "restsOn": "left.board.3.3",
       "baseHeightM": 2.84,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.8400000008940696,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.4.0.0",
       "restsOn": "left.board.4.0",
       "baseHeightM": 0.31,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.31000000089406965,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.4.0.1",
       "restsOn": "left.board.4.0",
       "baseHeightM": 0.31,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.31000000089406965,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.4.2.0",
       "restsOn": "left.board.4.2",
       "baseHeightM": 2.03,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.0300000008940695,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.4.2.1",
       "restsOn": "left.board.4.2",
       "baseHeightM": 2.03,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.0300000008940695,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.5.1.0",
       "restsOn": "left.board.5.1",
       "baseHeightM": 1.0850000000000002,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.08500000089407,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.5.1.1",
       "restsOn": "left.board.5.1",
       "baseHeightM": 1.0850000000000002,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.08500000089407,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.5.2.0",
       "restsOn": "left.board.5.2",
       "baseHeightM": 2.0149999999999997,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.0150000008940694,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.5.3.0",
       "restsOn": "left.board.5.3",
       "baseHeightM": 2.8049999999999997,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.8050000008940694,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "left.bag.5.3.1",
       "restsOn": "left.board.5.3",
       "baseHeightM": 2.8049999999999997,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.8050000008940694,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.0.0.0",
       "restsOn": "right.board.0.0",
       "baseHeightM": 0.24,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.24000000089406964,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.0.0.1",
       "restsOn": "right.board.0.0",
       "baseHeightM": 0.24,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.24000000089406964,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.0.1.0",
       "restsOn": "right.board.0.1",
       "baseHeightM": 0.91,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.9100000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.0.2.0",
       "restsOn": "right.board.0.2",
       "baseHeightM": 1.78,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.7800000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.0.2.1",
       "restsOn": "right.board.0.2",
       "baseHeightM": 1.78,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.7800000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.1.0.0",
       "restsOn": "right.board.1.0",
       "baseHeightM": 0.24,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.24000000089406964,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.1.1.1",
       "restsOn": "right.board.1.1",
       "baseHeightM": 0.9550000000000001,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.9550000008940698,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.1.2.0",
       "restsOn": "right.board.1.2",
       "baseHeightM": 1.825,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.8250000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.1.3.1",
       "restsOn": "right.board.1.3",
       "baseHeightM": 2.475,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.47500000089407,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.2.0.0",
       "restsOn": "right.board.2.0",
       "baseHeightM": 0.24,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.24000000089406964,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.2.0.1",
       "restsOn": "right.board.2.0",
       "baseHeightM": 0.24,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.24000000089406964,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.2.1.0",
       "restsOn": "right.board.2.1",
       "baseHeightM": 0.885,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.8850000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.2.2.0",
       "restsOn": "right.board.2.2",
       "baseHeightM": 1.7550000000000001,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.7550000008940698,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.2.2.1",
       "restsOn": "right.board.2.2",
       "baseHeightM": 1.7550000000000001,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.7550000008940698,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.2.3.0",
       "restsOn": "right.board.2.3",
       "baseHeightM": 2.4050000000000002,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.40500000089407,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.3.0.0",
       "restsOn": "right.board.3.0",
       "baseHeightM": 0.24,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.24000000089406964,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.3.1.1",
       "restsOn": "right.board.3.1",
       "baseHeightM": 0.93,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.9300000008940698,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.3.2.0",
       "restsOn": "right.board.3.2",
       "baseHeightM": 1.8,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.8000000008940698,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.4.0.0",
       "restsOn": "right.board.4.0",
       "baseHeightM": 0.24,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.24000000089406964,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.4.0.1",
       "restsOn": "right.board.4.0",
       "baseHeightM": 0.24,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.24000000089406964,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.4.1.0",
       "restsOn": "right.board.4.1",
       "baseHeightM": 0.91,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.9100000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.4.2.0",
       "restsOn": "right.board.4.2",
       "baseHeightM": 1.78,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.7800000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.4.2.1",
       "restsOn": "right.board.4.2",
       "baseHeightM": 1.78,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.7800000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.4.3.0",
       "restsOn": "right.board.4.3",
       "baseHeightM": 2.43,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 2.43000000089407,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.5.0.0",
       "restsOn": "right.board.5.0",
       "baseHeightM": 0.24,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.24000000089406964,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.5.1.1",
       "restsOn": "right.board.5.1",
       "baseHeightM": 0.895,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.8950000008940697,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "right.bag.5.2.0",
       "restsOn": "right.board.5.2",
       "baseHeightM": 1.7650000000000001,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 1.7650000008940698,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "fallen.0",
       "restsOn": "floor.finite-study",
       "baseHeightM": 0.0,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.0,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "fallen.1",
       "restsOn": "floor.finite-study",
       "baseHeightM": 0.0,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.0,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     },
     {
       "instanceId": "fallen.3",
       "restsOn": "floor.finite-study",
       "baseHeightM": 0.0,
-      "wholeBaseBoundsBacked": true
+      "decodedSupportHeightM": 0.0,
+      "wholeBaseBoundsBacked": true,
+      "positiveVerticalGap": false
     }
   ],
   "properTransformChecks": [
@@ -21089,7 +21253,7 @@
   ],
   "queryIdentity": {
     "path": "assets/room-archetypes/lime-vault-visual-v2/populated-query-overlay.json",
-    "sha256": "e1e641cdebcc7cd78062c894ee4d83f8a08a97264afd831209992374ff798384"
+    "sha256": "1e92700174bb2fc24c62640cd10e5f082b534099fe229bb0fd6dd68ea9597145"
   },
   "sourceEntryBound": false,
   "nativeProviderProved": false,
