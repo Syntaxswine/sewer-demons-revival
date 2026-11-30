@@ -106,8 +106,10 @@ now projects the fixed-v10 input with exact source contexts, body/lane paths and
 unbound cases. Its [first offline report](docs/reviews/2026-11-29-u47-catalogue-report.md)
 now supplies the overview and one actual LostAndFound page, with exact ordered
 tables, two height slices and a portable resource ledger. Headless acceptance
-leaves browser readability separate. UI next builds the
-[complete fourteen-form report](docs/contracts/catalogue-review-report-complete-v1.md).
+leaves browser readability separate. The accepted
+[complete fourteen-form report](docs/reviews/2026-11-29-u48-catalogue-complete.md)
+now supplies all fourteen pages, 404 ordered records and 28 height-slice plans.
+UI next models [source-root views over shared templates](docs/contracts/shared-binding-review-model-v1.md).
 The [complete L6 frontage kit](docs/reviews/2026-11-29-a5-l6-complete.md) contains
 the Quiet Booth and independent Lost-and-Found profiles. Their shared fixed
 components retain the distinct source routes and automatic source behavior.
@@ -142,8 +144,12 @@ extracted paving/threshold data avoids unused donor buffers; machinery and
 outside support remain unbuilt. The accepted
 [heavy-cloth FortuneTeller enclosure](docs/reviews/2026-11-29-a5-fortune-teller.md)
 brings authoring to eighteen templates/nineteen empty bindings, preserving its
-withdrawn-flap construction state and two distinct source directions. Artist next
-measures one [SulphurHoard configuration](docs/contracts/sulphur-hoard-configuration-v1.md).
+withdrawn-flap construction state and two distinct source directions. The accepted
+[empty SulphurHoard configuration](docs/reviews/2026-11-29-a5-sulphur-hoard.md)
+brings authoring to nineteen templates/twenty empty source bindings. Its grown
+enclosure preserves separate Court/YellowHall directions; crystal stock and
+after-growth footing remain unbuilt. Artist next measures a
+[dry TombIsland prototype](docs/contracts/tomb-islet-first-v1.md).
 The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
 now has [complete fourteen-form pure evidence](docs/reviews/2026-11-29-c611-fourteen-catalogue.md).
 It retains all original source records, independent local floors, actual lane
