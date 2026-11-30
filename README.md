@@ -109,7 +109,9 @@ tables, two height slices and a portable resource ledger. Headless acceptance
 leaves browser readability separate. The accepted
 [complete fourteen-form report](docs/reviews/2026-11-29-u48-catalogue-complete.md)
 now supplies all fourteen pages, 404 ordered records and 28 height-slice plans.
-UI next models [source-root views over shared templates](docs/contracts/shared-binding-review-model-v1.md).
+The [first shared-template source-root model](docs/reviews/2026-11-29-u49-shared-binding-model.md)
+now distinguishes Cooling/Tallow contexts over one template. UI next completes
+the [pure source-root model catalogue](docs/contracts/shared-binding-review-complete-v1.md).
 The [complete L6 frontage kit](docs/reviews/2026-11-29-a5-l6-complete.md) contains
 the Quiet Booth and independent Lost-and-Found profiles. Their shared fixed
 components retain the distinct source routes and automatic source behavior.
@@ -148,8 +150,11 @@ withdrawn-flap construction state and two distinct source directions. The accept
 [empty SulphurHoard configuration](docs/reviews/2026-11-29-a5-sulphur-hoard.md)
 brings authoring to nineteen templates/twenty empty source bindings. Its grown
 enclosure preserves separate Court/YellowHall directions; crystal stock and
-after-growth footing remain unbuilt. Artist next measures a
-[dry TombIsland prototype](docs/contracts/tomb-islet-first-v1.md).
+after-growth footing remain unbuilt. The accepted
+[finite dry TombIsland](docs/reviews/2026-11-29-a5-tomb-islet.md) brings authoring
+to twenty templates/twenty-one empty source bindings, with zero travel ports.
+Water, causeway, crypt and contents remain unbuilt. Artist next prepares a
+[standing-shell reuse shortlist](docs/contracts/room-reuse-standing-shortlist-v1.md).
 The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
 now has [complete fourteen-form pure evidence](docs/reviews/2026-11-29-c611-fourteen-catalogue.md).
 It retains all original source records, independent local floors, actual lane
@@ -176,8 +181,10 @@ with exact bounded restores and no duplicate query text. Wider internal paths,
 native inputs and story execution retain their separate scope. The accepted
 [two-binding native pilot](docs/reviews/2026-11-29-c618-shared-native-first.md)
 checks independent Cooling/Tallow contexts over their shared template, including
-walked/contact restores and separate full-height own-side lanes. Coder next
-measures the [two-root motion matrix](docs/contracts/shared-binding-native-matrix-v1.md).
+walked/contact restores and separate full-height own-side lanes. The corrected
+[two-root motion matrix](docs/reviews/2026-11-29-c619-binding-matrix.md) now checks
+eight independent worlds and exact restored continuations. Coder next prepares
+the separate [Crust native-set pilot](docs/contracts/binding-native-set-first-v1.md).
 The [first complete L3 pure bundle](docs/reviews/2026-11-29-c68-l3-bundle.md)
 joins four original measured forms across three checked seams. It proves finite
 support and separate body/full-lane paths while preserving every directed
