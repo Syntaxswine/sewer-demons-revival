@@ -156,12 +156,14 @@ enclosure preserves separate Court/YellowHall directions; crystal stock and
 after-growth footing remain unbuilt. The accepted
 [finite dry TombIsland](docs/reviews/2026-11-29-a5-tomb-islet.md) brings authoring
 to twenty templates/twenty-one empty source bindings, with zero travel ports.
-Water, causeway, crypt and contents remain unbuilt. Artist next prepares a
-[binding-only Curdworks pilot](docs/contracts/curdworks-template-first-v1.md)
-after the accepted [first standing reuse study](docs/reviews/2026-11-29-a5-standing-shortlist.md).
-Its unchanged PumpRoom shell is a conditional empty candidate; the current
-L2-only design is not eligible for L1, and the spare far opening stays unmatched.
-DrumStore, Crawl and StillFont remain initial screens.
+Water, causeway and crypt remain unbuilt. At the user's request, Artist next makes
+a [detailed LimeVault test with custom room assets](docs/contracts/lime-vault-detailed-room-test-v1.md).
+The [binding-only Curdworks pilot](docs/contracts/curdworks-template-first-v1.md)
+is held separately after the accepted
+[first standing reuse study](docs/reviews/2026-11-29-a5-standing-shortlist.md).
+Its unchanged PumpRoom shell remains conditional: current L2-only metadata is
+not eligible for L1, and the spare far opening stays unmatched. DrumStore, Crawl
+and StillFont remain initial screens.
 The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
 now has [complete fourteen-form pure evidence](docs/reviews/2026-11-29-c611-fourteen-catalogue.md).
 It retains all original source records, independent local floors, actual lane
