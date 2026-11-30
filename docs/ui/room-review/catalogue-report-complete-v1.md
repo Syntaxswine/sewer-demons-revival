@@ -73,7 +73,7 @@ escaped data, never controls or item/source-effect execution.
 
 All 202 ordinary checked records and 196 full-lane checked records are present,
 plus all six unbound wider Drain records. Their raw floor/null, status, diagnostics
-and every ordered point remain exact. There are 402 records/832 supplied points,
+and every ordered point remain exact. There are 404 records/832 supplied points,
 including 36 actual three-point wider paths. Selected plan examples prefer a real
 bent witness when available; no endpoint chord replaces an elbow. Unbound gives
 no verified corridor and proves no impossibility.
@@ -112,6 +112,7 @@ and, only for the font outline check, Windows PowerShell/.NET and installed Verd
 
 ```text
 node --test tests/room-review/catalogue-complete.test.mjs
+python -B tests/room-review/catalogue-complete-count.py
 npm run check
 npm test
 node tools/room-review/capture-catalogue-complete.mjs --check
@@ -134,7 +135,7 @@ baseline and retain unchanged first API/type/helper/model/example Git blobs whil
 respecting existing source checkout EOL filters.
 
 The independent inspector passes 328,668 HTML/XML/resource/coordinate assertions,
-including all 402 records, all 832 points, 28 plans, 804 text extents and 171 resolving
+including all 404 records, all 832 points, 28 plans, 804 text extents and 171 resolving
 relative links. Installed System.Drawing/Verdana checks 12,778 outline-bound/pair
 assertions for 804 texts, with reference font hashes but no font bytes adopted.
 Those are not browser glyph/readability measurements or native-geometry proof.
