@@ -1,0 +1,315 @@
+{
+  "art": {
+    "contentId": "TheTombIsland",
+    "levelId": "L4",
+    "passageIds": [
+      "TheTombIsland"
+    ],
+    "physicalLocationId": "TheTombIsland",
+    "disposition": {
+      "kind": "room",
+      "physicalLocationId": "TheTombIsland",
+      "reason": "Artist read source and declared the scene kind in the selected image record."
+    },
+    "version": 2,
+    "image": {
+      "path": "assets/illustrations/rooms/L4/TheTombIsland-v2.png",
+      "sha256": "06111a05607da7d6f6924a7b65fe4a7250bdfb15749ca4c5efd4be374aadb464"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L4/TheTombIsland/v2.record.json",
+      "sha256": "593b9b7811c2935e6a4653ff9adbe9c85e8f23a5b8f7cf0d5b7bdca9e3ad48b4"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer4-drowned-galleries.twee",
+      "span": {
+        "startLine": 358,
+        "endLine": 396
+      },
+      "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
+      "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
+      "passageSha256": "59e0647185ef9febc2a46cbb4c760bd24a4e533a7d4b603b284c34c8df4e94b7",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheTombIsland.twee",
+      "descriptionSelection": {
+        "startLine": 374,
+        "endLine": 376,
+        "label": "initial fresh-dead company / before conversation or rest outcome",
+        "sha256": "3f64ff7bf68eba8063f018cfd809b778d610a448121ab58b353630462a65da86"
+      }
+    }
+  },
+  "aliasChain": [
+    "TheTombIsland"
+  ],
+  "resolvedPhysicalRoot": "TheTombIsland",
+  "fullOriginalText": ":: TheTombIsland [deep]\nAcross the black water there is, impossibly, dry land — a raised island of old\ntombstone and dressed slab, lifted just clear of the flood, where the dead were\nlaid before the water rose to take the rest. And these dead are only dead. That is\nthe whole comfort of the place, and after the drowned galleries it is an enormous\none: properly dead, decently dead, going nowhere, wanting nothing, the first honest\ncorpses you've met down here.\n\nYou sit among them with your back to a slab worn nameless, and the lamp's small\nwarmth and the simple finished deadness of your company let something in you\nunclench. The water laps the island's edge and does not climb it. For a little\nwhile, on the one dry stone in the drowned dark, you are only the living thing in a\nroom of the safely dead, and that is enough.\n<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>\n\n<<if not $tombDeadKnown>>\nOne of the dead is fresher than the rest — laid here before the water quite finished it, and still,\njust, able to talk; and when you sit it turns its head, unhurried, glad of the company, and asks\nnothing of you but to be heard.\n<<linkreplace \"Ask the fresh one what kind of place this is\">><<nobr>><<set $tombDeadKnown to true>>\n//A patient one,// it says. //That's all. People think the deep //kills.// It doesn't kill. Killing's\na thing you do when you're afraid the thing'll get away — and the deep has never once been afraid of\nthat.// The water laps the island and does not climb it. //It //keeps.// That's the whole of it. The\ndirt drains down to feed, and the demons get to //be,// and the rest of us get kept — in the niches,\nin the silt, on the dry stone — and being kept //is// the winning, friend. There's no second thing it\nwants. You're being kept right now. You just haven't noticed you stopped leaving.//\n<</nobr>><<corrupt \"head\" \"filth\" 6>><</linkreplace>>\n<<else>>\nThe fresh one notices what the galleries have started to make of you, and is kind about it, and says\nnothing more — there is nothing to say to a thing that is, like everyone here, only being kept.\n<</if>>\n\n<<link \"Toward a sunken chapel\">><<goto \"TheSunkenChapel\">><</link>>\n<<link \"A flooded vestry, off the slabs\">><<goto \"TheReliquary\">><</link>>\n<<link \"Back across the causeway to the reflecting hall\">><<goto \"TheReflectingHall\">><</link>>\n\n\n/* ---------- SNARES (bad ends) ---------- */\n\n",
+  "canonicalPlace": {
+    "contentId": "TheTombIsland",
+    "levelId": "L4",
+    "passageIds": [
+      "TheTombIsland"
+    ],
+    "tags": [
+      "deep"
+    ],
+    "source": {
+      "path": "src/layer4-drowned-galleries.twee",
+      "line": 358
+    },
+    "requiredPorts": [
+      "TheTombIsland:exit:0",
+      "TheTombIsland:exit:1",
+      "TheTombIsland:exit:2"
+    ]
+  },
+  "canonicalPassages": [
+    {
+      "passageId": "TheTombIsland",
+      "classification": "place",
+      "contentId": "TheTombIsland",
+      "levelId": "L4",
+      "source": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "line": 358,
+        "bodyDigest": "f40456c3a1ddfa12a8be42efeff3cd98fa3a357c19412511a070468733d0e68d"
+      },
+      "dynamicCombatReturns": [],
+      "macros": [
+        "/if",
+        "/link",
+        "/linkreplace",
+        "/nobr",
+        "corrupt",
+        "else",
+        "goto",
+        "if",
+        "link",
+        "linkreplace",
+        "nobr",
+        "run",
+        "set"
+      ]
+    }
+  ],
+  "outgoing": [
+    {
+      "exitId": "TheTombIsland:exit:0",
+      "passageId": "TheTombIsland",
+      "targetPassageId": "TheSunkenChapel",
+      "expression": null,
+      "fromContentId": "TheTombIsland",
+      "toContentId": "TheSunkenChapel",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Toward a sunken chapel\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "line": 391
+      }
+    },
+    {
+      "exitId": "TheTombIsland:exit:1",
+      "passageId": "TheTombIsland",
+      "targetPassageId": "TheReliquary",
+      "expression": null,
+      "fromContentId": "TheTombIsland",
+      "toContentId": "TheReliquary",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"A flooded vestry, off the slabs\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "line": 392
+      }
+    },
+    {
+      "exitId": "TheTombIsland:exit:2",
+      "passageId": "TheTombIsland",
+      "targetPassageId": "TheReflectingHall",
+      "expression": null,
+      "fromContentId": "TheTombIsland",
+      "toContentId": "TheReflectingHall",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Back across the causeway to the reflecting hall\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "line": 393
+      }
+    }
+  ],
+  "incoming": [
+    {
+      "exitId": "TheReflectingHall:exit:0",
+      "passageId": "TheReflectingHall",
+      "targetPassageId": "TheTombIsland",
+      "expression": null,
+      "fromContentId": "TheReflectingHall",
+      "toContentId": "TheTombIsland",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [
+        "$causewayFound"
+      ],
+      "actionLabel": "\"Across the causeway, into the deeper galleries\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "line": 227
+      }
+    },
+    {
+      "exitId": "TheReflectingHall:exit:2",
+      "passageId": "TheReflectingHall",
+      "targetPassageId": "TheTombIsland",
+      "expression": null,
+      "fromContentId": "TheReflectingHall",
+      "toContentId": "TheTombIsland",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [
+        "not ($causewayFound)"
+      ],
+      "actionLabel": "_tlbl",
+      "precedingActionEffects": [
+        "\"legL\" \"filth\" 18"
+      ],
+      "source": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "line": 237
+      }
+    },
+    {
+      "exitId": "TheReliquary:exit:1",
+      "passageId": "TheReliquary",
+      "targetPassageId": "TheTombIsland",
+      "expression": null,
+      "fromContentId": "TheReliquary",
+      "toContentId": "TheTombIsland",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Back to the tomb-island\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "line": 316
+      }
+    },
+    {
+      "exitId": "TheSunkenChapel:exit:0",
+      "passageId": "TheSunkenChapel",
+      "targetPassageId": "TheTombIsland",
+      "expression": null,
+      "fromContentId": "TheSunkenChapel",
+      "toContentId": "TheTombIsland",
+      "kind": "physical",
+      "classification": "local-route",
+      "conditions": [],
+      "actionLabel": "\"Toward an island of dry tombs\"",
+      "precedingActionEffects": [],
+      "source": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "line": 745
+      }
+    }
+  ],
+  "effects": [
+    {
+      "effectId": "TheTombIsland:effect:0",
+      "passageId": "TheTombIsland",
+      "macro": "run",
+      "source": "setup.passTime(setup.REST_TIME)",
+      "conditions": [
+        "$hp lt $maxhp"
+      ],
+      "trigger": "entry",
+      "line": 372
+    },
+    {
+      "effectId": "TheTombIsland:effect:1",
+      "passageId": "TheTombIsland",
+      "macro": "set",
+      "source": "$hp to $maxhp",
+      "conditions": [],
+      "trigger": "entry",
+      "line": 372
+    },
+    {
+      "effectId": "TheTombIsland:effect:2",
+      "passageId": "TheTombIsland",
+      "macro": "set",
+      "source": "$tombDeadKnown to true",
+      "conditions": [
+        "not $tombDeadKnown"
+      ],
+      "trigger": "action",
+      "line": 378
+    },
+    {
+      "effectId": "TheTombIsland:effect:3",
+      "passageId": "TheTombIsland",
+      "macro": "corrupt",
+      "source": "\"head\" \"filth\" 6",
+      "conditions": [
+        "not $tombDeadKnown"
+      ],
+      "trigger": "action",
+      "line": 385
+    }
+  ],
+  "relevantProtectedRelations": [
+    "l4.island"
+  ],
+  "sourceDoorwayCount": null,
+  "assemblyFloorId": null,
+  "nativeFloorId": null,
+  "canonicalTravelPorts": 0,
+  "portBindings": [],
+  "sourceEntryBound": false,
+  "waterSupportProved": false,
+  "causewayBuilt": false,
+  "afterContentsFitProved": false,
+  "unexecutedMechanics": {
+    "automaticRest": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>",
+    "conversationCondition": "not $tombDeadKnown",
+    "conversationFlag": "<<set $tombDeadKnown to true>>",
+    "conversationCost": "<<corrupt \"head\" \"filth\" 6>>",
+    "restOptionalized": false,
+    "effectsExecuted": false
+  },
+  "constructionState": "bare dry islet before corpses/graves/lamp/crypt and water",
+  "unresolvedAssociations": [
+    {
+      "sourceExitId": "TheTombIsland:exit:0",
+      "targetContentId": "TheSunkenChapel",
+      "landmarkAnchorId": "landmark.source.0",
+      "portId": null,
+      "physicalSeamId": null,
+      "crossingProved": false
+    },
+    {
+      "sourceExitId": "TheTombIsland:exit:1",
+      "targetContentId": "TheReliquary",
+      "landmarkAnchorId": "landmark.source.1",
+      "portId": null,
+      "physicalSeamId": null,
+      "crossingProved": false
+    },
+    {
+      "sourceExitId": "TheTombIsland:exit:2",
+      "targetContentId": "TheReflectingHall",
+      "landmarkAnchorId": "landmark.source.2",
+      "portId": null,
+      "physicalSeamId": null,
+      "crossingProved": false
+    }
+  ]
+}

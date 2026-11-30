@@ -1,0 +1,164 @@
+{
+  "profile": "artist-tomb-islet-authoring-v1",
+  "queryGeometry": {
+    "path": "assets/room-archetypes/tomb-islet-v1/geometry.json",
+    "sha256": "fbbe7d3988e35d3c293fd5d15da6c7115667084034c1fff0970d0b5d075a3e37"
+  },
+  "physicalMeshBounds": {
+    "min": {
+      "x": -3.719999997317791,
+      "y": -0.11999999731779115,
+      "h": -0.23999999463558197
+    },
+    "max": {
+      "x": 3.719999997317791,
+      "y": 6.119999997317791,
+      "h": 0.0
+    }
+  },
+  "queryAirEnvelope": {
+    "min": {
+      "x": -3.719999997317791,
+      "y": -0.11999999731779115,
+      "h": -0.23999999463558197
+    },
+    "max": {
+      "x": 3.719999997317791,
+      "y": 6.119999997317791,
+      "h": 3.0
+    }
+  },
+  "queryAirSuppliesGeometryOrSupport": false,
+  "localFloorId": "floor.tomb.local",
+  "assemblyFloorId": null,
+  "nativeFloorId": null,
+  "realmElevationM": null,
+  "illustrativeFloodReferenceH": -0.12,
+  "floodGeometryBuilt": false,
+  "sourceAssociations": [
+    {
+      "sourceExitId": "TheTombIsland:exit:0",
+      "targetContentId": "TheSunkenChapel",
+      "landmarkAnchorId": "landmark.source.0",
+      "portId": null,
+      "physicalSeamId": null,
+      "crossingProved": false
+    },
+    {
+      "sourceExitId": "TheTombIsland:exit:1",
+      "targetContentId": "TheReliquary",
+      "landmarkAnchorId": "landmark.source.1",
+      "portId": null,
+      "physicalSeamId": null,
+      "crossingProved": false
+    },
+    {
+      "sourceExitId": "TheTombIsland:exit:2",
+      "targetContentId": "TheReflectingHall",
+      "landmarkAnchorId": "landmark.source.2",
+      "portId": null,
+      "physicalSeamId": null,
+      "crossingProved": false
+    }
+  ],
+  "canonicalTravelPorts": 0,
+  "canonicalOwnSidePortLanes": 0,
+  "emptyReservations": [
+    {
+      "zoneId": "empty.dead-laid-near",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -0.9,
+          "y": 1.3,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.9,
+          "y": 2.3,
+          "h": 1.2
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.fresh-speaking-dead",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -2.1,
+          "y": 2.5,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.3,
+          "y": 3.5,
+          "h": 1.4
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.dead-laid-far",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": 0.3,
+          "y": 3.7,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.1,
+          "y": 4.7,
+          "h": 1.3
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.upstanding-graves",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": -1.7,
+          "y": 5.2,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.7,
+          "y": 5.8,
+          "h": 2.2
+        }
+      },
+      "contents": []
+    },
+    {
+      "zoneId": "empty.lamp",
+      "role": "clearance-reserved",
+      "bounds": {
+        "min": {
+          "x": 0.9,
+          "y": 0.8,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.3,
+          "y": 1.2,
+          "h": 0.8
+        }
+      },
+      "contents": []
+    }
+  ],
+  "limits": [
+    "One finite bare dressed-stone/tomb-slab islet before corpses/graves/lamp/crypt or surrounding water. Not a complete scene or after-contents fit.",
+    "New7.2x6m stepped dry-top footprint and worn-edge thickness/datum are interpretation; no source scale or doorway-count recovery.",
+    "Physical geometry is low with top h0. Query-air max h3 supplies no roof/ceiling/support/water behavior. Local h0/flood reference are not realm/assembly/native levels.",
+    "Canonical travel ports and source portBindings are ZERO. Three source exits remain explicit unbound associations to null-support landmarks, not source-entry or crossing grants.",
+    "Separate perimeter-plane/inward-pad/full-envelope diagnostics are authoring evidence only, not canonical own-side port lanes or geometry mating planes.",
+    "No water floor, underwater causeway, bridge, crypt/well/stair/exterior geometry, Reflection far bank or StillFont shortcut supplied.",
+    "Exact automatic conditional REST_TIME/HP and tombDeadKnown/head-filth6 conversation remain unexecuted data, with ReflectingHall causeway/legL-filth18 wade distinct.",
+    "TheReflection is an independent proposal-only dry-islet no-fit with existing near dry side retained and no far bank.",
+    "Fixed plain paving geometry reused; new laid-tomb/edge modules and stone skins charged separately. One-source repetition proves no second native source or performance benefit."
+  ]
+}

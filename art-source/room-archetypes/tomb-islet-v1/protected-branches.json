@@ -1,0 +1,119 @@
+{
+  "causeway": {
+    "exitId": "TheReflectingHall:exit:0",
+    "passageId": "TheReflectingHall",
+    "targetPassageId": "TheTombIsland",
+    "expression": null,
+    "fromContentId": "TheReflectingHall",
+    "toContentId": "TheTombIsland",
+    "kind": "physical",
+    "classification": "local-route",
+    "conditions": [
+      "$causewayFound"
+    ],
+    "actionLabel": "\"Across the causeway, into the deeper galleries\"",
+    "precedingActionEffects": [],
+    "source": {
+      "path": "src/layer4-drowned-galleries.twee",
+      "line": 227
+    }
+  },
+  "wade": {
+    "exitId": "TheReflectingHall:exit:2",
+    "passageId": "TheReflectingHall",
+    "targetPassageId": "TheTombIsland",
+    "expression": null,
+    "fromContentId": "TheReflectingHall",
+    "toContentId": "TheTombIsland",
+    "kind": "physical",
+    "classification": "local-route",
+    "conditions": [
+      "not ($causewayFound)"
+    ],
+    "actionLabel": "_tlbl",
+    "precedingActionEffects": [
+      "\"legL\" \"filth\" 18"
+    ],
+    "source": {
+      "path": "src/layer4-drowned-galleries.twee",
+      "line": 237
+    }
+  },
+  "chapelWell": {
+    "exitId": "TheSunkenChapel:exit:2",
+    "passageId": "TheSunkenChapel",
+    "targetPassageId": "TheDeepWell",
+    "expression": null,
+    "fromContentId": "TheSunkenChapel",
+    "toContentId": "TheDeepWell",
+    "kind": "physical",
+    "classification": "local-route",
+    "conditions": [],
+    "actionLabel": "\"A black well, sunk in the chapel floor\"",
+    "precedingActionEffects": [],
+    "source": {
+      "path": "src/layer4-drowned-galleries.twee",
+      "line": 747
+    }
+  },
+  "choirStair": {
+    "exitId": "TheDrownedChoir:exit:0",
+    "passageId": "TheDrownedChoir",
+    "targetPassageId": "TheSunkenStair",
+    "expression": null,
+    "fromContentId": "TheDrownedChoir",
+    "toContentId": "TheSunkenStair",
+    "kind": "physical",
+    "classification": "local-route",
+    "conditions": [
+      "$drownedChoirCleared"
+    ],
+    "actionLabel": "\"Past the choir, to the sunken stair\"",
+    "precedingActionEffects": [],
+    "source": {
+      "path": "src/layer4-drowned-galleries.twee",
+      "line": 477
+    }
+  },
+  "stairReturn": {
+    "exitId": "TheSunkenStair:exit:0",
+    "passageId": "TheSunkenStair",
+    "targetPassageId": "TheDrownedChoir",
+    "expression": null,
+    "fromContentId": "TheSunkenStair",
+    "toContentId": "TheDrownedChoir",
+    "kind": "physical",
+    "classification": "local-route",
+    "conditions": [],
+    "actionLabel": "\"Back up, away from the warm red dark\"",
+    "precedingActionEffects": [],
+    "source": {
+      "path": "src/layer4-drowned-galleries.twee",
+      "line": 531
+    }
+  },
+  "reflection": [
+    {
+      "passageId": "TheReflection",
+      "classification": "place",
+      "contentId": "TheReflection",
+      "levelId": "L4",
+      "source": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "line": 425,
+        "bodyDigest": "b1446452e8bee38433ecee608d83e63a6e0bbf8f40cd1570a3fa24f6b9088d5f"
+      },
+      "dynamicCombatReturns": [],
+      "macros": [
+        "/link",
+        "/linkreplace",
+        "corrupt",
+        "goto",
+        "link",
+        "linkreplace",
+        "soothe"
+      ]
+    }
+  ],
+  "allUnexecuted": true
+}
