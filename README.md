@@ -161,10 +161,11 @@ Water, causeway and crypt remain unbuilt. The requested
 contains custom shelves, sacks, powder and static remains, with populated-clearance
 evidence and [actual scene views](docs/art/room-archetypes/lime-vault-detailed-v1/index.html).
 It is a separate furnished prototype; canonical empty-room records stay fixed.
-The [visual fidelity pass](docs/contracts/lime-vault-visual-pass-v2.md) is now
-assigned to improve composition, weighted cloth, accumulated lime and lighting.
-Artist may revise the study assets and shell proportions to approach the picture;
-the first scene remains preserved for comparison.
+The [revised LimeVault visual study](docs/reviews/2026-11-30-a5-lime-visual-v2.md)
+adds a separately measured taller, longer shell, weighted/open cloth and solid
+lime banks, with controlled old/new comparisons and corrected exact support
+evidence. It moves closer to the reference, while cleaner masonry/packing and
+final human visual judgment remain open. The first scene stays preserved.
 The [binding-only Curdworks pilot](docs/contracts/curdworks-template-first-v1.md)
 is held separately after the accepted
 [first standing reuse study](docs/reviews/2026-11-29-a5-standing-shortlist.md).
