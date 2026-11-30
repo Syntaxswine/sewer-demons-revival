@@ -4,6 +4,7 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./room-review/bindings": {"types":"./packages/room-review/bindings.d.mts","import":"./packages/room-review/bindings.mjs"},
     "./room-review/catalogue-report-complete": {"types":"./packages/room-review/catalogue-report-complete.d.mts","import":"./packages/room-review/catalogue-report-complete.mjs"},
     "./room-library/bindings/nautilus": {"types":"./packages/room-library/bindings-nautilus.d.mts","import":"./packages/room-library/bindings-nautilus.mjs"},
     "./room-review/catalogue-report": {"types":"./packages/room-review/catalogue-report.d.mts","import":"./packages/room-review/catalogue-report.mjs"},
@@ -41,6 +42,7 @@
   "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}, "@nautilus-engine/renderer":{"optional":true}},
   "engines": {"node": ">=22"},
   "scripts": {
+    "test:binding-review": "node tools/room-review/prove-bindings-model.mjs",
     "test:bindings-native": "node tools/room-library/prove-bindings-native.mjs",
     "test:catalogue-forms-full": "node tools/room-library/prove-catalogue-forms-full.mjs",
     "test:catalogue-forms-native": "node tools/room-library/prove-catalogue-forms-native.mjs",
