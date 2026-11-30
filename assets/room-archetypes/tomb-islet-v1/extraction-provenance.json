@@ -1,0 +1,111 @@
+{
+  "policy": "Exact fixed plain paving streams, new container/new stone skins. No industrial material/rest/source identity transferred. New tomb slab/edge module repetition is within ONE source, not independent-room reuse.",
+  "newBuffer": {
+    "path": "assets/room-archetypes/tomb-islet-v1/reused-paving.bin",
+    "sha256": "e53524e27fea889587469a515d48bde5fae08c72a44eae42cb93ec3a5042fe5b"
+  },
+  "modules": [
+    {
+      "moduleId": "industrial.floor-1200",
+      "originalGltf": {
+        "path": "assets/room-archetypes/cooling-iron-store-v1/production.gltf",
+        "sha256": "9e872677b0d28913d2ca6a4ac6faff3aaaea5a0ea7cfd8a8f5b699cbc89f9600"
+      },
+      "originalPartId": "floor-1200",
+      "streams": [
+        {
+          "semantic": "POSITION",
+          "originAccessorId": 0,
+          "originBuffer": {
+            "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+            "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f"
+          },
+          "originByteRange": [
+            0,
+            288
+          ],
+          "componentType": 5126,
+          "type": "VEC3",
+          "count": 24,
+          "normalized": false,
+          "sha256": "7780063fdbf13709f0c35d234fefa636216110c24a73cd1753a9f7736db0e5d2",
+          "newAccessorId": 0,
+          "newByteRange": [
+            0,
+            288
+          ]
+        },
+        {
+          "semantic": "NORMAL",
+          "originAccessorId": 1,
+          "originBuffer": {
+            "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+            "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f"
+          },
+          "originByteRange": [
+            288,
+            576
+          ],
+          "componentType": 5126,
+          "type": "VEC3",
+          "count": 24,
+          "normalized": false,
+          "sha256": "bbeef4a79db6c8bbd26368557ed5c0d36fe5461c1fdc1f961cd22a1be3da059f",
+          "newAccessorId": 1,
+          "newByteRange": [
+            288,
+            576
+          ]
+        },
+        {
+          "semantic": "TEXCOORD_0",
+          "originAccessorId": 2,
+          "originBuffer": {
+            "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+            "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f"
+          },
+          "originByteRange": [
+            576,
+            768
+          ],
+          "componentType": 5126,
+          "type": "VEC2",
+          "count": 24,
+          "normalized": false,
+          "sha256": "b1bd3f499d519c0102eab03d4d37ac5ca32717c08592ce22e82e9cb2841684d9",
+          "newAccessorId": 2,
+          "newByteRange": [
+            576,
+            768
+          ]
+        },
+        {
+          "semantic": "indices",
+          "originAccessorId": 3,
+          "originBuffer": {
+            "path": "assets/room-archetypes/industrial-store-kit-v1/production.bin",
+            "sha256": "95a1a41e41dd09fad71bc8e4bc6f5c69829df8ad23fa7ebe2b813e15c1137b1f"
+          },
+          "originByteRange": [
+            768,
+            912
+          ],
+          "componentType": 5125,
+          "type": "SCALAR",
+          "count": 36,
+          "normalized": false,
+          "sha256": "15e4544087ac886e83ea2c6f84406b56b09370208d305b0ed3c2a2cae4bdf76b",
+          "newAccessorId": 3,
+          "newByteRange": [
+            768,
+            912
+          ]
+        }
+      ],
+      "selectedBytes": 912,
+      "geometryUnchanged": true,
+      "containerNew": true
+    }
+  ],
+  "wholeShellReuse": false
+}

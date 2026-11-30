@@ -1,0 +1,197 @@
+{
+  "measured": {
+    "contentId": "TheTombIsland",
+    "levelId": "L4",
+    "passageIds": [
+      "TheTombIsland"
+    ],
+    "physicalLocationId": "TheTombIsland",
+    "disposition": {
+      "kind": "room",
+      "physicalLocationId": "TheTombIsland",
+      "reason": "Artist read source and declared the scene kind in the selected image record."
+    },
+    "version": 2,
+    "image": {
+      "path": "assets/illustrations/rooms/L4/TheTombIsland-v2.png",
+      "sha256": "06111a05607da7d6f6924a7b65fe4a7250bdfb15749ca4c5efd4be374aadb464"
+    },
+    "record": {
+      "path": "art-source/room-illustrations/L4/TheTombIsland/v2.record.json",
+      "sha256": "593b9b7811c2935e6a4653ff9adbe9c85e8f23a5b8f7cf0d5b7bdca9e3ad48b4"
+    },
+    "source": {
+      "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+      "path": "src/layer4-drowned-galleries.twee",
+      "span": {
+        "startLine": 358,
+        "endLine": 396
+      },
+      "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
+      "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
+      "passageSha256": "59e0647185ef9febc2a46cbb4c760bd24a4e533a7d4b603b284c34c8df4e94b7",
+      "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheTombIsland.twee",
+      "descriptionSelection": {
+        "startLine": 374,
+        "endLine": 376,
+        "label": "initial fresh-dead company / before conversation or rest outcome",
+        "sha256": "3f64ff7bf68eba8063f018cfd809b778d610a448121ab58b353630462a65da86"
+      }
+    }
+  },
+  "proposalOnly": {
+    "contentId": "TheReflection",
+    "resolvedPhysicalRoot": "TheReflection",
+    "source": {
+      "art": {
+        "contentId": "TheReflection",
+        "levelId": "L4",
+        "passageIds": [
+          "TheReflection"
+        ],
+        "physicalLocationId": "TheReflection",
+        "disposition": {
+          "kind": "terminal-pool-encounter",
+          "physicalLocationId": "TheReflection",
+          "reason": "Artist read source and declared the scene kind in the selected image record."
+        },
+        "version": 1,
+        "image": {
+          "path": "assets/illustrations/rooms/L4/TheReflection-v1.png",
+          "sha256": "7bc825ee76520b3ae4e138669a46260c60e543819483e5ebb149358005b89a62"
+        },
+        "record": {
+          "path": "art-source/room-illustrations/L4/TheReflection/v1.record.json",
+          "sha256": "9521f2b630d58a4b7ed43f54fd969b5673251818693b8ce1b27b265fe6eb4da5"
+        },
+        "source": {
+          "commit": "0f3451fc69956d68219d75f6c40928527c88e0ae",
+          "path": "src/layer4-drowned-galleries.twee",
+          "span": {
+            "startLine": 425,
+            "endLine": 462
+          },
+          "fileSha256": "8c79043c8570d57cddaa70e8bea35d822cacb863d52789ce6375d1575e44085d",
+          "gitBlob": "63b974facf2221da4176fd5cee48239c3382776c",
+          "passageSha256": "ed3acba14359526765f4391fddf7a86ab8e0acb35c21eef75a38cb038653e07c",
+          "snapshotPath": "art-source/room-illustrations/source-passages/L4-TheReflection.twee"
+        }
+      },
+      "aliasChain": [
+        "TheReflection"
+      ],
+      "resolvedPhysicalRoot": "TheReflection",
+      "fullOriginalText": ":: TheReflection [deep]\nAt the colonnade's end the water widens into a still pool, black and broad and\nperfectly without ripple, the kind of stillness you have learned down here to read\nas a held breath. The last pillars give out into it. There is no far wall you can\nfind — only the pool, and the dark standing on the pool, and the cold coming off it\nin a slow sheet that touches your face like the open door of a cellar.\n\nThen the dark across the pool resolves, and on the far side of it, where there is no\nbank for anyone to stand on, *you* are standing — your reflection, but freed of any\nsurface to be cast on, the half-beat-late you out for a walk of its own. It looks\nbetter than you feel. It is not tired. It is not afraid. It is not filthy. It\nregards you across the black water with an expression of enormous, patient sympathy,\nand it lifts one clean hand and beckons, and when it speaks the voice is yours from\nbefore all this.\n\n//You've carried it far enough,// it says, kindly. //Let me take a turn at being the\none who's frightened. You can be the one in the water for a while. The water is\nrestful. Look how rested I am.//\n\n<<linkreplace \"Reach across to it — let it take a turn\">>\n<<corrupt \"head\" \"filth\" 32>>\nYou reach, and it reaches, and your fingers meet at the surface where the cold of\nthe water is — and something passes the wrong way across that touch. You keep your\nbody. You keep your place on the dry side. But the tiredness it offered to take, it\ntook the *opposite* of — it gave you more, pressed a drowned and patient weariness\ninto you through the fingertips, and stepped back onto its non-existent shore\nlooking lighter, wearing a little of your warmth now, smiling with what used to be\nthe muscles of your face.\n<</linkreplace>>\n\n<<link \"Refuse it. Turn your back on the pool.\">>\n  <<soothe 8>>\n  <<goto \"TheColonnade\">>\n<</link>>\n\n\n/* ---------- COMBAT ---------- */\n\n",
+      "canonicalPlace": {
+        "contentId": "TheReflection",
+        "levelId": "L4",
+        "passageIds": [
+          "TheReflection"
+        ],
+        "tags": [
+          "deep"
+        ],
+        "source": {
+          "path": "src/layer4-drowned-galleries.twee",
+          "line": 425
+        },
+        "requiredPorts": [
+          "TheReflection:exit:0"
+        ]
+      },
+      "canonicalPassages": [
+        {
+          "passageId": "TheReflection",
+          "classification": "place",
+          "contentId": "TheReflection",
+          "levelId": "L4",
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 425,
+            "bodyDigest": "b1446452e8bee38433ecee608d83e63a6e0bbf8f40cd1570a3fa24f6b9088d5f"
+          },
+          "dynamicCombatReturns": [],
+          "macros": [
+            "/link",
+            "/linkreplace",
+            "corrupt",
+            "goto",
+            "link",
+            "linkreplace",
+            "soothe"
+          ]
+        }
+      ],
+      "outgoing": [
+        {
+          "exitId": "TheReflection:exit:0",
+          "passageId": "TheReflection",
+          "targetPassageId": "TheColonnade",
+          "expression": null,
+          "fromContentId": "TheReflection",
+          "toContentId": "TheColonnade",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Refuse it. Turn your back on the pool.\"",
+          "precedingActionEffects": [
+            "8"
+          ],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 458
+          }
+        }
+      ],
+      "incoming": [
+        {
+          "exitId": "TheColonnade:exit:0",
+          "passageId": "TheColonnade",
+          "targetPassageId": "TheReflection",
+          "expression": null,
+          "fromContentId": "TheColonnade",
+          "toContentId": "TheReflection",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Toward a still pool, at the colonnade's end\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 674
+          }
+        }
+      ],
+      "effects": [
+        {
+          "effectId": "TheReflection:effect:0",
+          "passageId": "TheReflection",
+          "macro": "corrupt",
+          "source": "\"head\" \"filth\" 32",
+          "conditions": [],
+          "trigger": "action",
+          "line": 446
+        },
+        {
+          "effectId": "TheReflection:effect:1",
+          "passageId": "TheReflection",
+          "macro": "soothe",
+          "source": "8",
+          "conditions": [],
+          "trigger": "action",
+          "line": 457
+        }
+      ],
+      "relevantProtectedRelations": [
+        "l4.reflection"
+      ]
+    },
+    "decision": "protected-unsupported-no-fit-for-dry-islet",
+    "existingNearDrySide": true,
+    "farBankSupplied": false,
+    "nativeGeometryBuilt": false,
+    "notReflectingHall": true,
+    "reason": "The existing near dry side remains; source expressly denies a far bank. Its pool cannot become another TombIsland or a supported crossing. Near-side extent/architecture is unmeasured."
+  },
+  "secondProfileBuilt": false
+}

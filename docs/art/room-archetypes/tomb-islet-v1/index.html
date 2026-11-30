@@ -1,0 +1,231 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>TombIsland | finite bare dry prototype</title><style>body{max-width:1200px;margin:auto;padding:26px;background:#e6dfd1;color:#303b39;font:18px/1.6 system-ui}img{max-width:100%;height:auto}figure{margin:28px 0}pre{white-space:pre-wrap;background:#f1ecdf;padding:20px}a{color:#665876}@media print{body{padding:0}figure{break-inside:avoid}}</style><h1>TombIsland</h1><p>ONE finite bare dry dressed-stone/tomb-slab prototype, before corpses, graves, lamp, crypt and water. Pending Architect review and final human material/tiling approval. All three original directions are unresolved source associations: canonical travel ports and port bindings are ZERO.</p><p>TheReflection is a genuinely independent proposal-only no-fit for this dry-islet template. Its existing near dry side remains, and it has no far bank. It is distinct from ReflectingHall.</p><p><a href="../../../../assets/room-archetypes/catalogue-v17.json">Combined v17</a> | <a href="../../../../art-source/room-archetypes/tomb-islet-v1/source-choices.json">Source choices / honest no-fit</a> | <a href="../../../../art-source/room-archetypes/tomb-islet-v1/source-binding-evidence.json">Exact mechanics / unbound associations</a> | <a href="../../../../assets/room-archetypes/tomb-islet-v1/visual-manifest.json">Separate visual identity</a> | <a href="headless-checks.json">Headless evidence</a> | <a href="../../../../assets/room-archetypes/tomb-islet-v1/public-query-check.json">Public BODY query proof</a> | <a href="artist-review.json">Artist QA</a></p><h2>TheTombIsland | L4 | exact original source and selected picture</h2><a href="../../../../assets/illustrations/rooms/L4/TheTombIsland-v2.png"><img src="../../../../assets/illustrations/rooms/L4/TheTombIsland-v2.png" alt="TheTombIsland selected illustration"></a><pre>:: TheTombIsland [deep]
+Across the black water there is, impossibly, dry land — a raised island of old
+tombstone and dressed slab, lifted just clear of the flood, where the dead were
+laid before the water rose to take the rest. And these dead are only dead. That is
+the whole comfort of the place, and after the drowned galleries it is an enormous
+one: properly dead, decently dead, going nowhere, wanting nothing, the first honest
+corpses you&#x27;ve met down here.
+
+You sit among them with your back to a slab worn nameless, and the lamp&#x27;s small
+warmth and the simple finished deadness of your company let something in you
+unclench. The water laps the island&#x27;s edge and does not climb it. For a little
+while, on the one dry stone in the drowned dark, you are only the living thing in a
+room of the safely dead, and that is enough.
+&lt;&lt;if $hp lt $maxhp&gt;&gt;&lt;&lt;run setup.passTime(setup.REST_TIME)&gt;&gt;&lt;&lt;/if&gt;&gt;&lt;&lt;set $hp to $maxhp&gt;&gt;
+
+&lt;&lt;if not $tombDeadKnown&gt;&gt;
+One of the dead is fresher than the rest — laid here before the water quite finished it, and still,
+just, able to talk; and when you sit it turns its head, unhurried, glad of the company, and asks
+nothing of you but to be heard.
+&lt;&lt;linkreplace &quot;Ask the fresh one what kind of place this is&quot;&gt;&gt;&lt;&lt;nobr&gt;&gt;&lt;&lt;set $tombDeadKnown to true&gt;&gt;
+//A patient one,// it says. //That&#x27;s all. People think the deep //kills.// It doesn&#x27;t kill. Killing&#x27;s
+a thing you do when you&#x27;re afraid the thing&#x27;ll get away — and the deep has never once been afraid of
+that.// The water laps the island and does not climb it. //It //keeps.// That&#x27;s the whole of it. The
+dirt drains down to feed, and the demons get to //be,// and the rest of us get kept — in the niches,
+in the silt, on the dry stone — and being kept //is// the winning, friend. There&#x27;s no second thing it
+wants. You&#x27;re being kept right now. You just haven&#x27;t noticed you stopped leaving.//
+&lt;&lt;/nobr&gt;&gt;&lt;&lt;corrupt &quot;head&quot; &quot;filth&quot; 6&gt;&gt;&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;else&gt;&gt;
+The fresh one notices what the galleries have started to make of you, and is kind about it, and says
+nothing more — there is nothing to say to a thing that is, like everyone here, only being kept.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Toward a sunken chapel&quot;&gt;&gt;&lt;&lt;goto &quot;TheSunkenChapel&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;A flooded vestry, off the slabs&quot;&gt;&gt;&lt;&lt;goto &quot;TheReliquary&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back across the causeway to the reflecting hall&quot;&gt;&gt;&lt;&lt;goto &quot;TheReflectingHall&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- SNARES (bad ends) ---------- */
+
+</pre><a href="../../../../art-source/room-illustrations/source-passages/L4-TheTombIsland.twee">Original source bytes</a><details><summary>TheReflectingHall | exact source and selected reference</summary><a href="../../../../assets/illustrations/rooms/L4/TheReflectingHall-v1.png"><img src="../../../../assets/illustrations/rooms/L4/TheReflectingHall-v1.png" alt="TheReflectingHall selected illustration"></a><pre>:: TheReflectingHall [deep]
+The hall beyond the plaza is the largest yet, and the most still: a black sheet
+of standing water from wall to distant wall, unbroken, holding the vaulted dark
+above it so perfectly that you cannot find the line where stone ends and reflection
+begins. The deeper galleries are across it. There is no bridge. There is only the
+water, and the thing the water does — which is to show you yourself, crossing,
+a half-beat before you move, and waiting for you on the far side with a patience
+you do not like.
+
+&lt;&lt;if $causewayFound&gt;&gt;
+But you have the font&#x27;s secret now: the true causeway runs just under the skin of
+the water, and the way to read it is to watch not your feet but your *reflection&#x27;s*,
+which step on the stones a moment before you reach them. You cross dry to the
+ankle, and the far-side you turns and walks into the dark a half-beat ahead, and is
+gone.
+
+&lt;&lt;link &quot;Across the causeway, into the deeper galleries&quot;&gt;&gt;&lt;&lt;goto &quot;TheTombIsland&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+You can&#x27;t find the footing by looking. The font-chamber off the side might hold
+the trick of it — or you can simply wade, straight out into the black, and trust
+that something in water this old and this still won&#x27;t take the offering of a warm
+body walking willingly in.
+
+&lt;&lt;link &quot;To the font-chamber, to learn the crossing&quot;&gt;&gt;&lt;&lt;goto &quot;TheStillFont&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;set _tlbl to &quot;Wade straight across the black (&quot; + setup.tollTag(&quot;legL&quot;, &quot;filth&quot;, 18) + &quot;)&quot;&gt;&gt;&lt;&lt;link _tlbl&gt;&gt;
+  &lt;&lt;corrupt &quot;legL&quot; &quot;filth&quot; 18&gt;&gt;
+  &lt;&lt;goto &quot;TheTombIsland&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+&lt;&lt;link &quot;A current tugs from a side-channel — investigate&quot;&gt;&gt;&lt;&lt;goto &quot;TheUndertow&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back to the plaza of lamps&quot;&gt;&gt;&lt;&lt;goto &quot;DeepHub&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- CACHES / PUZZLE ---------- */
+
+</pre><a href="../../../../art-source/room-illustrations/source-passages/L4-TheReflectingHall.twee">Original source bytes</a></details><details><summary>TheStillFont | exact source and selected reference</summary><a href="../../../../assets/illustrations/rooms/L4/TheStillFont-v1.png"><img src="../../../../assets/illustrations/rooms/L4/TheStillFont-v1.png" alt="TheStillFont selected illustration"></a><pre>:: TheStillFont [deep]
+A side-chamber off the reflecting hall, and at its centre a font — a wide shallow
+basin of the same black water, raised on a plinth carved with the worn figures of
+people kneeling to look into it. Whoever built this place came here to *read* the
+water. The trick declares itself as you lean in: your reflection in the font moves
+first. Lift your hand and the reflection has already lifted its own; the water runs
+a half-beat ahead of the world, and shows you what your body is about to do.
+
+&lt;&lt;if $causewayFound&gt;&gt;
+You have the way of it now — watch the reflection&#x27;s feet, not your own. The font
+has nothing left to teach.
+&lt;&lt;else&gt;&gt;
+&lt;&lt;linkreplace &quot;Kneel and learn to read the half-beat&quot;&gt;&gt;
+&lt;&lt;set $causewayFound to true&gt;&gt;&lt;&lt;corrupt &quot;torso&quot; &quot;filth&quot; 2&gt;&gt;
+You kneel where a thousand drowned penitents knelt, and you learn the thing they
+learned: to trust the reflection over the body, to step where the ahead-of-you
+already stepped. It is a small skill and a terrible one, because some cold patient
+part of you understands that this is how it begins — that you learn to follow the
+thing in the water, and then one day the thing in the water leads.
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $fontLooted&gt;&gt;
+The coin&#x27;s gone from the font&#x27;s lip now — you came back for it — and the figures carved
+into the plinth go on kneeling, untroubled by the lifting of what the kneeling drowned
+once left.
+&lt;&lt;else&gt;&gt;
+Coin rings the font&#x27;s lip, pressed edgewise into the carving by the kneeling dead,
+offerings left above the reading-water — there for whoever comes back to gather them.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Back to the reflecting hall&quot;&gt;&gt;&lt;&lt;goto &quot;TheReflectingHall&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Along the flooded colonnade&quot;&gt;&gt;&lt;&lt;goto &quot;TheColonnade&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre><a href="../../../../art-source/room-illustrations/source-passages/L4-TheStillFont.twee">Original source bytes</a></details><details><summary>TheSunkenChapel | exact source and selected reference</summary><a href="../../../../assets/illustrations/rooms/L4/TheSunkenChapel-v2.png"><img src="../../../../assets/illustrations/rooms/L4/TheSunkenChapel-v2.png" alt="TheSunkenChapel selected illustration"></a><pre>:: TheSunkenChapel [deep]
+A chapel to nothing the surface would recognise. You come in at the back, where a
+nave should be, and the lamp shows it to you in pieces out of the dark: the altar a
+slab of the same seeping flowstone as the deep drains, the pews drowned and ranked
+and still, the figure above the altar long since dissolved to a suggestion, a lean
+wet smear with too many arms folded in patience over a congregation it has clearly
+sat with for a very long time.
+
+Going up the flooded aisle, the place keeps its appointments around you. The pews
+are barnacled along their tops with a pale freshwater growth, soft and blind, that
+has taken the shape of the wood and gone on living past it. Drowned hymn-boards still
+carry their numbers, swollen illegible. The kneelers are worn through to the stone in
+two pale ovals each, the way only knees wear a thing, by people who knelt and knelt
+and meant it. You realise you have lowered your voice, the way you do in a church,
+the way you do in a place that is *being used.*
+
+And that is the unbearable part — not that the place is godless, but that it is the
+opposite: that it is some god&#x27;s, and the god kept its appointments, and the drowned
+in the niches are not its victims but its *congregation,* sat patient in their rows,
+faces to the altar, waiting on a service that down here has plainly never been called
+off.
+
+&lt;&lt;if not $communicantHeard&gt;&gt;
+A wet shape kneels in the back pew, head bowed to the dissolved figure above the altar, and does not
+break off its devotions when you enter — but it speaks, when you draw near, in the easy voice of
+someone who has made his peace and would like to share it.
+&lt;&lt;linkreplace &quot;A kneeler in the back pew lifts its head — speak to it&quot;&gt;&gt;&lt;&lt;nobr&gt;&gt;&lt;&lt;set $communicantHeard to true&gt;&gt;
+//They told it wrong, up top — that this place //takes// you. It doesn&#x27;t take. Taking would mean it
+wanted you somewhere you weren&#x27;t.// It does not turn its head. //No. You walk in on your own two feet,
+and you find it warm, and you find it kept, and you kneel — because your knees are tired and the god&#x27;s
+so patient — and that&#x27;s the whole of it. Nobody drowned me, friend. I sat down. The water only saw to
+the rest, the way water does: it finds the lowest part of you, and it fills it.// A pause, almost
+gentle. //Sit. You&#x27;ll find you already want to.//
+&lt;&lt;/nobr&gt;&gt;&lt;&lt;corrupt &quot;head&quot; &quot;filth&quot; 4&gt;&gt;&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;else&gt;&gt;
+The communicant has gone back to facing its god, lips moving on a service with no word in it but
+//stay;// it said the only thing it had, and it was an invitation, and you are still standing, which
+is its own kind of answer.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Toward an island of dry tombs&quot;&gt;&gt;&lt;&lt;goto &quot;TheTombIsland&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;A ring of half-drowned thrones&quot;&gt;&gt;&lt;&lt;goto &quot;TheSiltKings&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;A black well, sunk in the chapel floor&quot;&gt;&gt;&lt;&lt;goto &quot;TheDeepWell&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre><a href="../../../../art-source/room-illustrations/source-passages/L4-TheSunkenChapel.twee">Original source bytes</a></details><details><summary>TheReliquary | exact source and selected reference</summary><a href="../../../../assets/illustrations/rooms/L4/TheReliquary-v1.png"><img src="../../../../assets/illustrations/rooms/L4/TheReliquary-v1.png" alt="TheReliquary selected illustration"></a><pre>:: TheReliquary [deep]
+A drowned vestry, its cupboards burst, their contents settled across the floor
+under a hand&#x27;s depth of still water: a litter of the holy and the looted, chalices
+gone green, a reliquary box sprung open on a bone too long to be a finger, votive
+coin by the fistful. The water magnifies it all and makes it waver, so that
+reaching for a coin you grasp twice before you close on it, as if the water keeps
+a copy of everything, and is reluctant to give the copy up.
+
+Wading further in, the room sorts itself out of the murk. The cupboards weren&#x27;t
+burst by violence — their doors hang open the slow way, hinges given up to rot,
+nothing knocked, everything simply settled where it sank when the standing-water
+came up under it. Vestments float collar-down, their threads unravelling into the
+dark in long pale strands. A censer lies tipped on its side, still half-full of
+ash that the water hasn&#x27;t been able to dissolve in all this time, and you find you
+have been moving softly, the way you move past a thing that is sleeping rather than
+a thing that is dead.
+
+It is the orderliness that gets under you, in the end. Looted vestries are
+ransacked; this one was disrobed, gently, by water with nowhere to be, item by item
+laid down where it wanted to lie. The bone in the sprung box points off into the
+deeper dark like a finger that knows the way, and you understand that nothing was
+stolen from here, only *kept* — that this is less a robbed room than a furnished
+one, set out and waiting, with a place on the floor still clear for whatever the
+flood sees fit to lay down next.
+
+&lt;&lt;if $reliquaryLooted&gt;&gt;
+You&#x27;ve taken what spends. The green chalices you leave; nobody up there would buy a
+cup that came from down here, and you would not want to explain how you came by it.
+&lt;&lt;else&gt;&gt;
+Votive coin lies by the fistful under a hand&#x27;s depth of still water, wavering and
+doubled where the water keeps a copy of everything and is reluctant to give the copy
+up — there for whoever will put their hands back where they have been.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Through to the drowned archive&quot;&gt;&gt;&lt;&lt;goto &quot;TheArchive&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back to the tomb-island&quot;&gt;&gt;&lt;&lt;goto &quot;TheTombIsland&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre><a href="../../../../art-source/room-illustrations/source-passages/L4-TheReliquary.twee">Original source bytes</a></details><details><summary>TheReflection | exact source and selected reference</summary><a href="../../../../assets/illustrations/rooms/L4/TheReflection-v1.png"><img src="../../../../assets/illustrations/rooms/L4/TheReflection-v1.png" alt="TheReflection selected illustration"></a><pre>:: TheReflection [deep]
+At the colonnade&#x27;s end the water widens into a still pool, black and broad and
+perfectly without ripple, the kind of stillness you have learned down here to read
+as a held breath. The last pillars give out into it. There is no far wall you can
+find — only the pool, and the dark standing on the pool, and the cold coming off it
+in a slow sheet that touches your face like the open door of a cellar.
+
+Then the dark across the pool resolves, and on the far side of it, where there is no
+bank for anyone to stand on, *you* are standing — your reflection, but freed of any
+surface to be cast on, the half-beat-late you out for a walk of its own. It looks
+better than you feel. It is not tired. It is not afraid. It is not filthy. It
+regards you across the black water with an expression of enormous, patient sympathy,
+and it lifts one clean hand and beckons, and when it speaks the voice is yours from
+before all this.
+
+//You&#x27;ve carried it far enough,// it says, kindly. //Let me take a turn at being the
+one who&#x27;s frightened. You can be the one in the water for a while. The water is
+restful. Look how rested I am.//
+
+&lt;&lt;linkreplace &quot;Reach across to it — let it take a turn&quot;&gt;&gt;
+&lt;&lt;corrupt &quot;head&quot; &quot;filth&quot; 32&gt;&gt;
+You reach, and it reaches, and your fingers meet at the surface where the cold of
+the water is — and something passes the wrong way across that touch. You keep your
+body. You keep your place on the dry side. But the tiredness it offered to take, it
+took the *opposite* of — it gave you more, pressed a drowned and patient weariness
+into you through the fingertips, and stepped back onto its non-existent shore
+looking lighter, wearing a little of your warmth now, smiling with what used to be
+the muscles of your face.
+&lt;&lt;/linkreplace&gt;&gt;
+
+&lt;&lt;link &quot;Refuse it. Turn your back on the pool.&quot;&gt;&gt;
+  &lt;&lt;soothe 8&gt;&gt;
+  &lt;&lt;goto &quot;TheColonnade&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- COMBAT ---------- */
+
+</pre><a href="../../../../art-source/room-illustrations/source-passages/L4-TheReflection.twee">Original source bytes</a></details><h2>Actual finite prototype</h2><figure><a href="views/01-finite-islet.png"><img src="views/01-finite-islet.png" alt="01-finite-islet.png"></a><figcaption>01-finite-islet.png | complete actual geometry; no water plane or surrounding crypt</figcaption></figure><figure><a href="views/02-dry-top-view.png"><img src="views/02-dry-top-view.png" alt="02-dry-top-view.png"></a><figcaption>02-dry-top-view.png | complete actual geometry; no water plane or surrounding crypt</figcaption></figure><figure><a href="views/03-worn-edge.png"><img src="views/03-worn-edge.png" alt="03-worn-edge.png"></a><figcaption>03-worn-edge.png | complete actual geometry; no water plane or surrounding crypt</figcaption></figure><figure><a href="views/04-opposite-overview.png"><img src="views/04-opposite-overview.png" alt="04-opposite-overview.png"></a><figcaption>04-opposite-overview.png | complete actual geometry; no water plane or surrounding crypt</figcaption></figure><h2>Support and unresolved boundaries</h2><img src="plan.png" alt="Finite support plan with no canonical source ports"><p>The h3 query-air envelope is separate from the low physical mesh, whose top is h0. The air adds no ceiling or support. Local h0 and the illustrative flood reference are not realm, assembly or native elevation. Purple edge diagnostics check only clipped owned-side envelopes; they are not canonical own-side port lanes, landing centres or crossing permissions.</p><p><a href="perimeter-diagnostics.json">Exact separate boundary diagnostics</a> | <a href="../../../../art-source/room-archetypes/tomb-islet-v1/source-contexts.json">Full source/index/actual-line contexts</a> | <a href="../../../../art-source/room-archetypes/tomb-islet-v1/protected-branches.json">Causeway versus legL/filth18 wade; Chapel well versus Choir stair</a></p><h2>Original regional skins</h2><img src="skin-contact.png" alt="Original dressed-stone and worn tomb slab skins"><h2>Real resource costs</h2><p>17172 dense triangles to 5908 production (34.405%). Only the actual curved worn-edge sectors are simplified; all flat slabs stay unpadded. Exact extracted plain paving 912B; new laid-slab/worn-edge module geometry 28560B. Within-islet repetition is not independent-room reuse, and no RAM/CPU/FPS benefit is inferred.</p><p><a href="../../../../assets/room-archetypes/tomb-islet-v1/reuse-costs.json">Reachable/active/unused/origin costs</a> | <a href="../../../../assets/room-archetypes/tomb-islet-v1/extraction-provenance.json">Exact original stream signatures</a> | <a href="../../../../art-source/room-archetypes/tomb-islet-v1/source.obj">Editable dense OBJ</a> | <a href="../../../../assets/room-archetypes/tomb-islet-v1/production.gltf">Production glTF</a> | <a href="view-provenance.json">Exact view controls</a></p><p>Automatic conditional REST_TIME then hp=maxhp and the separate tombDeadKnown/head-filth6 action remain exact unexecuted data. No raised/submerged causeway support, wade ability, crypt, water optics, source action, special item or SDK/native/campaign/renderer adoption follows. No second native profile is built. Browser layout remains unclaimed.</p></html>
