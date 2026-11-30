@@ -110,8 +110,11 @@ leaves browser readability separate. The accepted
 [complete fourteen-form report](docs/reviews/2026-11-29-u48-catalogue-complete.md)
 now supplies all fourteen pages, 404 ordered records and 28 height-slice plans.
 The [first shared-template source-root model](docs/reviews/2026-11-29-u49-shared-binding-model.md)
-now distinguishes Cooling/Tallow contexts over one template. UI next completes
-the [pure source-root model catalogue](docs/contracts/shared-binding-review-complete-v1.md).
+distinguishes Cooling/Tallow contexts over one template. The accepted
+[complete pure source-root model catalogue](docs/reviews/2026-11-29-u410-binding-catalogue.md)
+now supplies sixteen template models, seventeen source-root models and bounded
+overview/reference models. UI next prepares the
+[first offline shared-binding report](docs/contracts/shared-binding-report-first-v1.md).
 The [complete L6 frontage kit](docs/reviews/2026-11-29-a5-l6-complete.md) contains
 the Quiet Booth and independent Lost-and-Found profiles. Their shared fixed
 components retain the distinct source routes and automatic source behavior.
@@ -154,7 +157,11 @@ after-growth footing remain unbuilt. The accepted
 [finite dry TombIsland](docs/reviews/2026-11-29-a5-tomb-islet.md) brings authoring
 to twenty templates/twenty-one empty source bindings, with zero travel ports.
 Water, causeway, crypt and contents remain unbuilt. Artist next prepares a
-[standing-shell reuse shortlist](docs/contracts/room-reuse-standing-shortlist-v1.md).
+[binding-only Curdworks pilot](docs/contracts/curdworks-template-first-v1.md)
+after the accepted [first standing reuse study](docs/reviews/2026-11-29-a5-standing-shortlist.md).
+Its unchanged PumpRoom shell is a conditional empty candidate; the current
+L2-only design is not eligible for L1, and the spare far opening stays unmatched.
+DrumStore, Crawl and StillFont remain initial screens.
 The separate [catalogue interface](docs/reviews/2026-11-29-c611-catalogue-interface.md)
 now has [complete fourteen-form pure evidence](docs/reviews/2026-11-29-c611-fourteen-catalogue.md).
 It retains all original source records, independent local floors, actual lane
