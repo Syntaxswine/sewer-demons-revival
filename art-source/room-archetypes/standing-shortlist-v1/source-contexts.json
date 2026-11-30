@@ -1,0 +1,4082 @@
+{
+  "policy": "Full original headers/bytes and all indexed outgoing/effect rows per context. Indexed line rows remain exact; actual goto witnesses record observed offsets. No dynamic target or reciprocal edge is invented.",
+  "contexts": [
+    {
+      "passage": {
+        "passageId": "TheLarder",
+        "classification": "place",
+        "contentId": "TheLarder",
+        "levelId": "L1",
+        "source": {
+          "path": "src/layer1-storm-drains.twee",
+          "line": 555,
+          "bodyDigest": "5099eefd547acdc82be66508453d9e237114acd6381bdef8a70cd791b66cea0f"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/linkreplace",
+          "/nobr",
+          "=",
+          "else",
+          "elseif",
+          "goto",
+          "if",
+          "link",
+          "linkreplace",
+          "nobr",
+          "run",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer1-storm-drains.twee",
+        "startLine": 555,
+        "endLine": 651,
+        "sha256": "1d9582e0a3c7340830fb961443edf9efd2083e381f1270f9b40a6381d6391d36"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheLarder:exit:0",
+          "passageId": "TheLarder",
+          "targetPassageId": "TheCurdworks",
+          "expression": null,
+          "fromContentId": "TheLarder",
+          "toContentId": "TheCurdworks",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Deeper into the nest, where the wheels are cured\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 643
+          }
+        },
+        {
+          "exitId": "TheLarder:exit:1",
+          "passageId": "TheLarder",
+          "targetPassageId": "TheCulvertRun",
+          "expression": null,
+          "fromContentId": "TheLarder",
+          "toContentId": "TheCulvertRun",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back along the culvert, away from the pallet\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 644
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheLarder:effect:0",
+          "passageId": "TheLarder",
+          "macro": "set",
+          "source": "_r to setup.eatCheese()",
+          "conditions": [
+            "setup.cheeseCompelled()"
+          ],
+          "trigger": "entry",
+          "line": 577
+        },
+        {
+          "effectId": "TheLarder:effect:1",
+          "passageId": "TheLarder",
+          "macro": "set",
+          "source": "_r to setup.eatCheese()",
+          "conditions": [
+            "not (setup.cheeseCompelled() or not setup.inuredEnough())"
+          ],
+          "trigger": "action",
+          "line": 594
+        },
+        {
+          "effectId": "TheLarder:effect:2",
+          "passageId": "TheLarder",
+          "macro": "set",
+          "source": "_r to setup.ratNestRest()",
+          "conditions": [
+            "setup.inuredEnough()"
+          ],
+          "trigger": "action",
+          "line": 605
+        },
+        {
+          "effectId": "TheLarder:effect:3",
+          "passageId": "TheLarder",
+          "macro": "run",
+          "source": "setup.learnMagic(\"cantor\")",
+          "conditions": [
+            "not ($magicKnown)"
+          ],
+          "trigger": "action",
+          "line": 631
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheLarder:exit:0",
+          "actualOriginalLine": 642,
+          "indexedLine": 643,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheCurdworks\">>"
+        },
+        {
+          "sourceExitId": "TheLarder:exit:1",
+          "actualOriginalLine": 643,
+          "indexedLine": 644,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheCulvertRun\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheCurdworks",
+        "classification": "place",
+        "contentId": "TheCurdworks",
+        "levelId": "L1",
+        "source": {
+          "path": "src/layer1-storm-drains.twee",
+          "line": 652,
+          "bodyDigest": "df5563581e6a9c32442a7661c4ff3d81c07f067c3b5c94b9ba152bef8d41683f"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/linkreplace",
+          "/nobr",
+          "=",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "linkreplace",
+          "nobr",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer1-storm-drains.twee",
+        "startLine": 652,
+        "endLine": 707,
+        "sha256": "912bf6afafaab3fbe16c38af7f19965a81d25c1297b983097440c97e42248e07"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheCurdworks:exit:0",
+          "passageId": "TheCurdworks",
+          "targetPassageId": "TheLarder",
+          "expression": null,
+          "fromContentId": "TheCurdworks",
+          "toContentId": "TheLarder",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the pallet\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer1-storm-drains.twee",
+            "line": 706
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheCurdworks:effect:0",
+          "passageId": "TheCurdworks",
+          "macro": "set",
+          "source": "$curdmasterHeard to true",
+          "conditions": [
+            "not $curdmasterHeard"
+          ],
+          "trigger": "action",
+          "line": 666
+        },
+        {
+          "effectId": "TheCurdworks:effect:1",
+          "passageId": "TheCurdworks",
+          "macro": "set",
+          "source": "_s to setup.cheeseShift(\"light\")",
+          "conditions": [],
+          "trigger": "action",
+          "line": 683
+        },
+        {
+          "effectId": "TheCurdworks:effect:2",
+          "passageId": "TheCurdworks",
+          "macro": "set",
+          "source": "_s to setup.cheeseShift(\"hard\")",
+          "conditions": [],
+          "trigger": "action",
+          "line": 690
+        },
+        {
+          "effectId": "TheCurdworks:effect:3",
+          "passageId": "TheCurdworks",
+          "macro": "set",
+          "source": "_s to setup.cheeseShift(\"inkind\")",
+          "conditions": [],
+          "trigger": "action",
+          "line": 698
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheCurdworks:exit:0",
+          "actualOriginalLine": 705,
+          "indexedLine": 706,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheLarder\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheFatberg",
+        "classification": "place",
+        "contentId": "TheFatberg",
+        "levelId": "L2",
+        "source": {
+          "path": "src/layer2-trunk-mains.twee",
+          "line": 456,
+          "bodyDigest": "1562a9be381ac740ccc7967d8aad46bface6ccde28ffd58df7387f63e6f236f6"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/linkreplace",
+          "else",
+          "elseif",
+          "goto",
+          "if",
+          "link",
+          "linkreplace",
+          "roomart",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer2-trunk-mains.twee",
+        "startLine": 456,
+        "endLine": 498,
+        "sha256": "e47db385f518ac4658dd6385a3035f9cb4105dda67c73d59f4dca5b60164de01"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheFatberg:exit:0",
+          "passageId": "TheFatberg",
+          "targetPassageId": "TheCatchbasin",
+          "expression": null,
+          "fromContentId": "TheFatberg",
+          "toContentId": "TheCatchbasin",
+          "kind": "physical",
+          "classification": "cross-level-shortcut",
+          "conditions": [
+            "$fatbergBurned"
+          ],
+          "actionLabel": "\"Up through the burned-out main, into the storm drains\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 470
+          }
+        },
+        {
+          "exitId": "TheFatberg:exit:1",
+          "passageId": "TheFatberg",
+          "targetPassageId": "TheCatchbasin",
+          "expression": null,
+          "fromContentId": "TheFatberg",
+          "toContentId": "TheCatchbasin",
+          "kind": "physical",
+          "classification": "cross-level-shortcut",
+          "conditions": [
+            "not ($fatbergBurned) and (setup.has(\"brand\"))"
+          ],
+          "actionLabel": "\"Up through the burned-out main, into the storm drains\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 485
+          }
+        },
+        {
+          "exitId": "TheFatberg:exit:2",
+          "passageId": "TheFatberg",
+          "targetPassageId": "Gut",
+          "expression": null,
+          "fromContentId": "TheFatberg",
+          "toContentId": "Gut",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"The narrow gut, into the fatberg\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 494
+          }
+        },
+        {
+          "exitId": "TheFatberg:exit:3",
+          "passageId": "TheFatberg",
+          "targetPassageId": "TheDrumStore",
+          "expression": null,
+          "fromContentId": "TheFatberg",
+          "toContentId": "TheDrumStore",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A drum-store, off the side passage\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 495
+          }
+        },
+        {
+          "exitId": "TheFatberg:exit:4",
+          "passageId": "TheFatberg",
+          "targetPassageId": "TheRisers",
+          "expression": null,
+          "fromContentId": "TheFatberg",
+          "toContentId": "TheRisers",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back down to the risers\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 496
+          }
+        },
+        {
+          "exitId": "TheFatberg:exit:5",
+          "passageId": "TheFatberg",
+          "targetPassageId": "Confluence",
+          "expression": null,
+          "fromContentId": "TheFatberg",
+          "toContentId": "Confluence",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the confluence\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 497
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheFatberg:effect:0",
+          "passageId": "TheFatberg",
+          "macro": "set",
+          "source": "$fatbergBurned to true",
+          "conditions": [
+            "not ($fatbergBurned) and (setup.has(\"brand\"))"
+          ],
+          "trigger": "action",
+          "line": 477
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheFatberg:exit:0",
+          "actualOriginalLine": 469,
+          "indexedLine": 470,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheCatchbasin\">>"
+        },
+        {
+          "sourceExitId": "TheFatberg:exit:1",
+          "actualOriginalLine": 484,
+          "indexedLine": 485,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheCatchbasin\">>"
+        },
+        {
+          "sourceExitId": "TheFatberg:exit:2",
+          "actualOriginalLine": 493,
+          "indexedLine": 494,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Gut\">>"
+        },
+        {
+          "sourceExitId": "TheFatberg:exit:3",
+          "actualOriginalLine": 494,
+          "indexedLine": 495,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheDrumStore\">>"
+        },
+        {
+          "sourceExitId": "TheFatberg:exit:4",
+          "actualOriginalLine": 495,
+          "indexedLine": 496,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheRisers\">>"
+        },
+        {
+          "sourceExitId": "TheFatberg:exit:5",
+          "actualOriginalLine": 496,
+          "indexedLine": 497,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Confluence\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheDrumStore",
+        "classification": "place",
+        "contentId": "TheDrumStore",
+        "levelId": "L2",
+        "source": {
+          "path": "src/layer2-trunk-mains.twee",
+          "line": 499,
+          "bodyDigest": "f4b9f7c677f60b411842473acfab838db4ae8eaee1e87164976be33d8c7acd74"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/linkreplace",
+          "/nobr",
+          "=",
+          "corrupt",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "linkreplace",
+          "nobr",
+          "run",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer2-trunk-mains.twee",
+        "startLine": 499,
+        "endLine": 542,
+        "sha256": "a674eade861142cffe5b3c46232927acfeaf570ad45fb08aca5744dc8e51953d"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheDrumStore:exit:0",
+          "passageId": "TheDrumStore",
+          "targetPassageId": "TheFatberg",
+          "expression": null,
+          "fromContentId": "TheDrumStore",
+          "toContentId": "TheFatberg",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Out, before you breathe more\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer2-trunk-mains.twee",
+            "line": 541
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheDrumStore:effect:0",
+          "passageId": "TheDrumStore",
+          "macro": "corrupt",
+          "source": "\"torso\" \"filth\" 2",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 501
+        },
+        {
+          "effectId": "TheDrumStore:effect:1",
+          "passageId": "TheDrumStore",
+          "macro": "set",
+          "source": "$tarmanDealt to true",
+          "conditions": [
+            "not $tarmanDealt"
+          ],
+          "trigger": "action",
+          "line": 529
+        },
+        {
+          "effectId": "TheDrumStore:effect:2",
+          "passageId": "TheDrumStore",
+          "macro": "set",
+          "source": "_c to random(14, 22)",
+          "conditions": [
+            "not $tarmanDealt"
+          ],
+          "trigger": "action",
+          "line": 529
+        },
+        {
+          "effectId": "TheDrumStore:effect:3",
+          "passageId": "TheDrumStore",
+          "macro": "run",
+          "source": "setup.gainCoins(_c)",
+          "conditions": [
+            "not $tarmanDealt"
+          ],
+          "trigger": "action",
+          "line": 529
+        },
+        {
+          "effectId": "TheDrumStore:effect:4",
+          "passageId": "TheDrumStore",
+          "macro": "corrupt",
+          "source": "\"head\" \"filth\" 22",
+          "conditions": [
+            "not $tarmanDealt"
+          ],
+          "trigger": "action",
+          "line": 535
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheDrumStore:exit:0",
+          "actualOriginalLine": 540,
+          "indexedLine": 541,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheFatberg\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheDeadLetterDrain",
+        "classification": "place",
+        "contentId": "TheDeadLetterDrain",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 205,
+          "bodyDigest": "838ec28ee3d9f87667d6c2b3c1484cf1972e45e3874aa3f7903d4d821d7cd4a5"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "else",
+          "goto",
+          "if",
+          "link"
+        ]
+      },
+      "original": {
+        "path": "src/layer3-old-drains.twee",
+        "startLine": 205,
+        "endLine": 238,
+        "sha256": "6a61d415702d161e9b491f0c061e6fdde0786a9250668c6e08f3c2b04d49ca80"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheDeadLetterDrain:exit:0",
+          "passageId": "TheDeadLetterDrain",
+          "targetPassageId": "TheCisternOverflow",
+          "expression": null,
+          "fromContentId": "TheDeadLetterDrain",
+          "toContentId": "TheCisternOverflow",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"An overflow tank, through the silt\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 234
+          }
+        },
+        {
+          "exitId": "TheDeadLetterDrain:exit:1",
+          "passageId": "TheDeadLetterDrain",
+          "targetPassageId": "TheLimeVault",
+          "expression": null,
+          "fromContentId": "TheDeadLetterDrain",
+          "toContentId": "TheLimeVault",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back toward the lime vault\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 235
+          }
+        }
+      ],
+      "allIndexedEffects": [],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheDeadLetterDrain:exit:0",
+          "actualOriginalLine": 233,
+          "indexedLine": 234,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheCisternOverflow\">>"
+        },
+        {
+          "sourceExitId": "TheDeadLetterDrain:exit:1",
+          "actualOriginalLine": 234,
+          "indexedLine": 235,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheLimeVault\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheCrawl",
+        "classification": "place",
+        "contentId": "TheCrawl",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 324,
+          "bodyDigest": "a63dce4a2aa0aa9803ddcc34c60c955980ac9117e90afd859a89e36dd4ac11d9"
+        },
+        "dynamicCombatReturns": [
+          "TheCrawlCleared"
+        ],
+        "macros": [
+          "/if",
+          "/link",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "run",
+          "scentof"
+        ]
+      },
+      "original": {
+        "path": "src/layer3-old-drains.twee",
+        "startLine": 324,
+        "endLine": 352,
+        "sha256": "8e73d65cc3f1c90e9ae710b648df292a28434c21237200b30bfbe4ebc811583e"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheCrawl:exit:0",
+          "passageId": "TheCrawl",
+          "targetPassageId": "TheDeadLetterDrain",
+          "expression": null,
+          "fromContentId": "TheCrawl",
+          "toContentId": "TheDeadLetterDrain",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$crawlCleared"
+          ],
+          "actionLabel": "\"On, to the dead-letter drain\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 336
+          }
+        },
+        {
+          "exitId": "TheCrawl:exit:1",
+          "passageId": "TheCrawl",
+          "targetPassageId": "TheBoneWeir",
+          "expression": null,
+          "fromContentId": "TheCrawl",
+          "toContentId": "TheBoneWeir",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$crawlCleared"
+          ],
+          "actionLabel": "\"Back out to the weir\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 337
+          }
+        },
+        {
+          "exitId": "TheCrawl:exit:2",
+          "passageId": "TheCrawl",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": "TheCrawl",
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($crawlCleared)"
+          ],
+          "actionLabel": "\"Meet it in the mouth of the crawl\"",
+          "precedingActionEffects": [
+            "setup.startFight(\"crawler\", \"TheCrawlCleared\")"
+          ],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 348
+          }
+        },
+        {
+          "exitId": "TheCrawl:exit:3",
+          "passageId": "TheCrawl",
+          "targetPassageId": "TheBoneWeir",
+          "expression": null,
+          "fromContentId": "TheCrawl",
+          "toContentId": "TheBoneWeir",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($crawlCleared)"
+          ],
+          "actionLabel": "\"Back out to the weir, quietly\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 350
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheCrawl:effect:0",
+          "passageId": "TheCrawl",
+          "macro": "run",
+          "source": "setup.startFight(\"crawler\", \"TheCrawlCleared\")",
+          "conditions": [
+            "not ($crawlCleared)"
+          ],
+          "trigger": "action",
+          "line": 347
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheCrawl:exit:0",
+          "actualOriginalLine": 335,
+          "indexedLine": 336,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheDeadLetterDrain\">>"
+        },
+        {
+          "sourceExitId": "TheCrawl:exit:1",
+          "actualOriginalLine": 336,
+          "indexedLine": 337,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheBoneWeir\">>"
+        },
+        {
+          "sourceExitId": "TheCrawl:exit:2",
+          "actualOriginalLine": 347,
+          "indexedLine": 348,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "TheCrawl:exit:3",
+          "actualOriginalLine": 349,
+          "indexedLine": 350,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheBoneWeir\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheCrawlCleared",
+        "classification": "state-variant",
+        "contentId": "TheCrawl",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 353,
+          "bodyDigest": "160f0063a167f75920ffaa073b579696ad90b4d81fedef97e04b4cd53d6cd92d"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/link",
+          "goto",
+          "link",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer3-old-drains.twee",
+        "startLine": 353,
+        "endLine": 366,
+        "sha256": "675ea2d630b344eaf1b0c5b23a8b1092c594531ec764e118fd46e6f36dccd691"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheCrawlCleared:exit:0",
+          "passageId": "TheCrawlCleared",
+          "targetPassageId": "TheDeadLetterDrain",
+          "expression": null,
+          "fromContentId": "TheCrawl",
+          "toContentId": "TheDeadLetterDrain",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"On, to the dead-letter drain\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 362
+          }
+        },
+        {
+          "exitId": "TheCrawlCleared:exit:1",
+          "passageId": "TheCrawlCleared",
+          "targetPassageId": "TheBoneWeir",
+          "expression": null,
+          "fromContentId": "TheCrawl",
+          "toContentId": "TheBoneWeir",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back out to the weir\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 363
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheCrawlCleared:effect:0",
+          "passageId": "TheCrawlCleared",
+          "macro": "set",
+          "source": "$crawlCleared to true",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 356
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheCrawlCleared:exit:0",
+          "actualOriginalLine": 361,
+          "indexedLine": 362,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheDeadLetterDrain\">>"
+        },
+        {
+          "sourceExitId": "TheCrawlCleared:exit:1",
+          "actualOriginalLine": 362,
+          "indexedLine": 363,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheBoneWeir\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheBoneWeir",
+        "classification": "place",
+        "contentId": "TheBoneWeir",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 367,
+          "bodyDigest": "9a3239e34a7b9e073e6da6fb4e6b44aba72a19b1d75733ecb53a43593494b96e"
+        },
+        "dynamicCombatReturns": [
+          "TheBoneWeirCleared"
+        ],
+        "macros": [
+          "/if",
+          "/link",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "run",
+          "scentof"
+        ]
+      },
+      "original": {
+        "path": "src/layer3-old-drains.twee",
+        "startLine": 367,
+        "endLine": 400,
+        "sha256": "14cbf439dd6973692722fb12927e788bf23bb80bcf1eddcc0a0c28ff2c1d1d86"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheBoneWeir:exit:0",
+          "passageId": "TheBoneWeir",
+          "targetPassageId": "TheOldOutfall",
+          "expression": null,
+          "fromContentId": "TheBoneWeir",
+          "toContentId": "TheOldOutfall",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$weirGolemCleared"
+          ],
+          "actionLabel": "\"A bricked outfall, off the basin\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 380
+          }
+        },
+        {
+          "exitId": "TheBoneWeir:exit:1",
+          "passageId": "TheBoneWeir",
+          "targetPassageId": "TheCrawl",
+          "expression": null,
+          "fromContentId": "TheBoneWeir",
+          "toContentId": "TheCrawl",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$weirGolemCleared"
+          ],
+          "actionLabel": "\"A low crawl, behind the weir\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 381
+          }
+        },
+        {
+          "exitId": "TheBoneWeir:exit:2",
+          "passageId": "TheBoneWeir",
+          "targetPassageId": "TheGreatSink",
+          "expression": null,
+          "fromContentId": "TheBoneWeir",
+          "toContentId": "TheGreatSink",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$weirGolemCleared"
+          ],
+          "actionLabel": "\"Back to the great sink\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 382
+          }
+        },
+        {
+          "exitId": "TheBoneWeir:exit:3",
+          "passageId": "TheBoneWeir",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": "TheBoneWeir",
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($weirGolemCleared)"
+          ],
+          "actionLabel": "\"Put it down before it finishes standing\"",
+          "precedingActionEffects": [
+            "setup.startFight(\"shitgolem\", \"TheBoneWeirCleared\")"
+          ],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 396
+          }
+        },
+        {
+          "exitId": "TheBoneWeir:exit:4",
+          "passageId": "TheBoneWeir",
+          "targetPassageId": "TheGreatSink",
+          "expression": null,
+          "fromContentId": "TheBoneWeir",
+          "toContentId": "TheGreatSink",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($weirGolemCleared)"
+          ],
+          "actionLabel": "\"Back to the great sink, while it's still gathering\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 398
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheBoneWeir:effect:0",
+          "passageId": "TheBoneWeir",
+          "macro": "run",
+          "source": "setup.startFight(\"shitgolem\", \"TheBoneWeirCleared\")",
+          "conditions": [
+            "not ($weirGolemCleared)"
+          ],
+          "trigger": "action",
+          "line": 395
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheBoneWeir:exit:0",
+          "actualOriginalLine": 379,
+          "indexedLine": 380,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheOldOutfall\">>"
+        },
+        {
+          "sourceExitId": "TheBoneWeir:exit:1",
+          "actualOriginalLine": 380,
+          "indexedLine": 381,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheCrawl\">>"
+        },
+        {
+          "sourceExitId": "TheBoneWeir:exit:2",
+          "actualOriginalLine": 381,
+          "indexedLine": 382,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheGreatSink\">>"
+        },
+        {
+          "sourceExitId": "TheBoneWeir:exit:3",
+          "actualOriginalLine": 395,
+          "indexedLine": 396,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "TheBoneWeir:exit:4",
+          "actualOriginalLine": 397,
+          "indexedLine": 398,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheGreatSink\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheBoneWeirCleared",
+        "classification": "state-variant",
+        "contentId": "TheBoneWeir",
+        "levelId": "L3",
+        "source": {
+          "path": "src/layer3-old-drains.twee",
+          "line": 401,
+          "bodyDigest": "7ae4201411237d593f9fb1d8f78fb988136c47d907c25ce66a7066fe2d4e914a"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/link",
+          "goto",
+          "link",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer3-old-drains.twee",
+        "startLine": 401,
+        "endLine": 414,
+        "sha256": "55dfb787d8b227547643f26f60b4f03eb79a7041642edbb43bfd7c283c25e7c7"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheBoneWeirCleared:exit:0",
+          "passageId": "TheBoneWeirCleared",
+          "targetPassageId": "TheOldOutfall",
+          "expression": null,
+          "fromContentId": "TheBoneWeir",
+          "toContentId": "TheOldOutfall",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Pick through what it leaves\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 411
+          }
+        },
+        {
+          "exitId": "TheBoneWeirCleared:exit:1",
+          "passageId": "TheBoneWeirCleared",
+          "targetPassageId": "TheCrawl",
+          "expression": null,
+          "fromContentId": "TheBoneWeir",
+          "toContentId": "TheCrawl",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A low crawl, behind the weir\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 412
+          }
+        },
+        {
+          "exitId": "TheBoneWeirCleared:exit:2",
+          "passageId": "TheBoneWeirCleared",
+          "targetPassageId": "TheGreatSink",
+          "expression": null,
+          "fromContentId": "TheBoneWeir",
+          "toContentId": "TheGreatSink",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the great sink\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer3-old-drains.twee",
+            "line": 413
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheBoneWeirCleared:effect:0",
+          "passageId": "TheBoneWeirCleared",
+          "macro": "set",
+          "source": "$weirGolemCleared to true",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 404
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheBoneWeirCleared:exit:0",
+          "actualOriginalLine": 410,
+          "indexedLine": 411,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheOldOutfall\">>"
+        },
+        {
+          "sourceExitId": "TheBoneWeirCleared:exit:1",
+          "actualOriginalLine": 411,
+          "indexedLine": 412,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheCrawl\">>"
+        },
+        {
+          "sourceExitId": "TheBoneWeirCleared:exit:2",
+          "actualOriginalLine": 412,
+          "indexedLine": 413,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheGreatSink\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheReflectingHall",
+        "classification": "place",
+        "contentId": "TheReflectingHall",
+        "levelId": "L4",
+        "source": {
+          "path": "src/layer4-drowned-galleries.twee",
+          "line": 210,
+          "bodyDigest": "3b8f87bc0c9429c088332b83c71421b5e13c611900912cb96923b3014644e728"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "corrupt",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "startLine": 210,
+        "endLine": 244,
+        "sha256": "efc8ec9788899b59050709be39a6d62cc849d51f8bcf0ee3fa8c4dbb6c615ddf"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheReflectingHall:exit:0",
+          "passageId": "TheReflectingHall",
+          "targetPassageId": "TheTombIsland",
+          "expression": null,
+          "fromContentId": "TheReflectingHall",
+          "toContentId": "TheTombIsland",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "$causewayFound"
+          ],
+          "actionLabel": "\"Across the causeway, into the deeper galleries\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 227
+          }
+        },
+        {
+          "exitId": "TheReflectingHall:exit:1",
+          "passageId": "TheReflectingHall",
+          "targetPassageId": "TheStillFont",
+          "expression": null,
+          "fromContentId": "TheReflectingHall",
+          "toContentId": "TheStillFont",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($causewayFound)"
+          ],
+          "actionLabel": "\"To the font-chamber, to learn the crossing\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 234
+          }
+        },
+        {
+          "exitId": "TheReflectingHall:exit:2",
+          "passageId": "TheReflectingHall",
+          "targetPassageId": "TheTombIsland",
+          "expression": null,
+          "fromContentId": "TheReflectingHall",
+          "toContentId": "TheTombIsland",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [
+            "not ($causewayFound)"
+          ],
+          "actionLabel": "_tlbl",
+          "precedingActionEffects": [
+            "\"legL\" \"filth\" 18"
+          ],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 237
+          }
+        },
+        {
+          "exitId": "TheReflectingHall:exit:3",
+          "passageId": "TheReflectingHall",
+          "targetPassageId": "TheUndertow",
+          "expression": null,
+          "fromContentId": "TheReflectingHall",
+          "toContentId": "TheUndertow",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A current tugs from a side-channel — investigate\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 240
+          }
+        },
+        {
+          "exitId": "TheReflectingHall:exit:4",
+          "passageId": "TheReflectingHall",
+          "targetPassageId": "DeepHub",
+          "expression": null,
+          "fromContentId": "TheReflectingHall",
+          "toContentId": "DeepHub",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the plaza of lamps\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 241
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheReflectingHall:effect:0",
+          "passageId": "TheReflectingHall",
+          "macro": "set",
+          "source": "_tlbl to \"Wade straight across the black (\" + setup.tollTag(\"legL\", \"filth\", 18) + \")\"",
+          "conditions": [
+            "not ($causewayFound)"
+          ],
+          "trigger": "entry",
+          "line": 235
+        },
+        {
+          "effectId": "TheReflectingHall:effect:1",
+          "passageId": "TheReflectingHall",
+          "macro": "corrupt",
+          "source": "\"legL\" \"filth\" 18",
+          "conditions": [
+            "not ($causewayFound)"
+          ],
+          "trigger": "action",
+          "line": 236
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheReflectingHall:exit:0",
+          "actualOriginalLine": 226,
+          "indexedLine": 227,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheTombIsland\">>"
+        },
+        {
+          "sourceExitId": "TheReflectingHall:exit:1",
+          "actualOriginalLine": 233,
+          "indexedLine": 234,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheStillFont\">>"
+        },
+        {
+          "sourceExitId": "TheReflectingHall:exit:2",
+          "actualOriginalLine": 236,
+          "indexedLine": 237,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheTombIsland\">>"
+        },
+        {
+          "sourceExitId": "TheReflectingHall:exit:3",
+          "actualOriginalLine": 239,
+          "indexedLine": 240,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheUndertow\">>"
+        },
+        {
+          "sourceExitId": "TheReflectingHall:exit:4",
+          "actualOriginalLine": 240,
+          "indexedLine": 241,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"DeepHub\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheStillFont",
+        "classification": "place",
+        "contentId": "TheStillFont",
+        "levelId": "L4",
+        "source": {
+          "path": "src/layer4-drowned-galleries.twee",
+          "line": 245,
+          "bodyDigest": "e0fa359af8d3d88af60f10a2bac8f07077a8f15b689607bff7f88dc522900eb2"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/linkreplace",
+          "corrupt",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "linkreplace",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "startLine": 245,
+        "endLine": 279,
+        "sha256": "04edb1081e37dbc0dc7568efea34ff5df404ad4344dcb67fc58129e860d2ca3c"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheStillFont:exit:0",
+          "passageId": "TheStillFont",
+          "targetPassageId": "TheReflectingHall",
+          "expression": null,
+          "fromContentId": "TheStillFont",
+          "toContentId": "TheReflectingHall",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the reflecting hall\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 277
+          }
+        },
+        {
+          "exitId": "TheStillFont:exit:1",
+          "passageId": "TheStillFont",
+          "targetPassageId": "TheColonnade",
+          "expression": null,
+          "fromContentId": "TheStillFont",
+          "toContentId": "TheColonnade",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Along the flooded colonnade\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 278
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheStillFont:effect:0",
+          "passageId": "TheStillFont",
+          "macro": "set",
+          "source": "$causewayFound to true",
+          "conditions": [
+            "not ($causewayFound)"
+          ],
+          "trigger": "action",
+          "line": 259
+        },
+        {
+          "effectId": "TheStillFont:effect:1",
+          "passageId": "TheStillFont",
+          "macro": "corrupt",
+          "source": "\"torso\" \"filth\" 2",
+          "conditions": [
+            "not ($causewayFound)"
+          ],
+          "trigger": "action",
+          "line": 259
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheStillFont:exit:0",
+          "actualOriginalLine": 276,
+          "indexedLine": 277,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheReflectingHall\">>"
+        },
+        {
+          "sourceExitId": "TheStillFont:exit:1",
+          "actualOriginalLine": 277,
+          "indexedLine": 278,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheColonnade\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "TheColonnade",
+        "classification": "place",
+        "contentId": "TheColonnade",
+        "levelId": "L4",
+        "source": {
+          "path": "src/layer4-drowned-galleries.twee",
+          "line": 638,
+          "bodyDigest": "d5c126a1a3507a3dd2fe4e304e84718e384e891f725c0c57870bafe30c3f6ebc"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/if",
+          "/link",
+          "/linkreplace",
+          "/nobr",
+          "else",
+          "goto",
+          "if",
+          "link",
+          "linkreplace",
+          "nobr",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/layer4-drowned-galleries.twee",
+        "startLine": 638,
+        "endLine": 677,
+        "sha256": "dd8c8e82a8f13957caff0317db2fade4c66a77a7542021811e6ee16a8b8fcbc8"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "TheColonnade:exit:0",
+          "passageId": "TheColonnade",
+          "targetPassageId": "TheReflection",
+          "expression": null,
+          "fromContentId": "TheColonnade",
+          "toContentId": "TheReflection",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Toward a still pool, at the colonnade's end\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 674
+          }
+        },
+        {
+          "exitId": "TheColonnade:exit:1",
+          "passageId": "TheColonnade",
+          "targetPassageId": "TheStillFont",
+          "expression": null,
+          "fromContentId": "TheColonnade",
+          "toContentId": "TheStillFont",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"A font-chamber, off the side\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 675
+          }
+        },
+        {
+          "exitId": "TheColonnade:exit:2",
+          "passageId": "TheColonnade",
+          "targetPassageId": "DeepHub",
+          "expression": null,
+          "fromContentId": "TheColonnade",
+          "toContentId": "DeepHub",
+          "kind": "physical",
+          "classification": "local-route",
+          "conditions": [],
+          "actionLabel": "\"Back to the plaza of lamps\"",
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/layer4-drowned-galleries.twee",
+            "line": 676
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "TheColonnade:effect:0",
+          "passageId": "TheColonnade",
+          "macro": "set",
+          "source": "$pilgrimHeard to true",
+          "conditions": [
+            "not $pilgrimHeard"
+          ],
+          "trigger": "action",
+          "line": 658
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "TheColonnade:exit:0",
+          "actualOriginalLine": 673,
+          "indexedLine": 674,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheReflection\">>"
+        },
+        {
+          "sourceExitId": "TheColonnade:exit:1",
+          "actualOriginalLine": 674,
+          "indexedLine": 675,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"TheStillFont\">>"
+        },
+        {
+          "sourceExitId": "TheColonnade:exit:2",
+          "actualOriginalLine": 675,
+          "indexedLine": 676,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"DeepHub\">>"
+        }
+      ]
+    },
+    {
+      "passage": {
+        "passageId": "Combat",
+        "classification": "system-or-action",
+        "contentId": null,
+        "levelId": null,
+        "source": {
+          "path": "src/sewer-demons.twee",
+          "line": 4742,
+          "bodyDigest": "304fbdeff0409c37263f3b037048ef30a0cf48eccf36df046d1ca4c5e9d0b609"
+        },
+        "dynamicCombatReturns": [],
+        "macros": [
+          "/capture",
+          "/for",
+          "/if",
+          "/link",
+          "/nobr",
+          "=",
+          "capture",
+          "else",
+          "elseif",
+          "for",
+          "goto",
+          "if",
+          "link",
+          "nobr",
+          "set"
+        ]
+      },
+      "original": {
+        "path": "src/sewer-demons.twee",
+        "startLine": 4742,
+        "endLine": 4993,
+        "sha256": "f0b9e5292899ab62b82b6de6ae8ba37a1052d009fe52da686deb7e46730b215c"
+      },
+      "allIndexedExits": [
+        {
+          "exitId": "Combat:exit:0",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "setup.autoSurrender()"
+          ],
+          "actionLabel": null,
+          "precedingActionEffects": [],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4751
+          }
+        },
+        {
+          "exitId": "Combat:exit:1",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "(_e.hp gt 0) and (setup.aliveEnemies().length gt 1) and (_i neq $target)"
+          ],
+          "actionLabel": "\"» aim here\"",
+          "precedingActionEffects": [
+            "$target to _i",
+            "$combatMenu to \"main\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4781
+          }
+        },
+        {
+          "exitId": "Combat:exit:2",
+          "passageId": "Combat",
+          "targetPassageId": "CombatVictory",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "$combatMenu is \"special\"",
+            "_o is \"victory\""
+          ],
+          "actionLabel": "_sp.name",
+          "precedingActionEffects": [
+            "_log to setup.doSpecial(_sp.id)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4804
+          }
+        },
+        {
+          "exitId": "Combat:exit:3",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "$combatMenu is \"special\"",
+            "not (_o is \"victory\") and (_o is \"loss\")"
+          ],
+          "actionLabel": "_sp.name",
+          "precedingActionEffects": [
+            "_log to setup.doSpecial(_sp.id)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4804
+          }
+        },
+        {
+          "exitId": "Combat:exit:4",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "$combatMenu is \"special\"",
+            "not (_o is \"victory\" or _o is \"loss\")"
+          ],
+          "actionLabel": "_sp.name",
+          "precedingActionEffects": [
+            "_log to setup.doSpecial(_sp.id)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4804
+          }
+        },
+        {
+          "exitId": "Combat:exit:5",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "$combatMenu is \"special\""
+          ],
+          "actionLabel": "\"Back\"",
+          "precedingActionEffects": [
+            "$combatMenu to \"main\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4808
+          }
+        },
+        {
+          "exitId": "Combat:exit:6",
+          "passageId": "Combat",
+          "targetPassageId": "CombatVictory",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")",
+            "_cons.length gt 0",
+            "_o is \"victory\""
+          ],
+          "actionLabel": "setup.items[_id].name",
+          "precedingActionEffects": [
+            "_log to setup.useItem(_id)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4822
+          }
+        },
+        {
+          "exitId": "Combat:exit:7",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")",
+            "_cons.length gt 0",
+            "not (_o is \"victory\") and (_o is \"loss\")"
+          ],
+          "actionLabel": "setup.items[_id].name",
+          "precedingActionEffects": [
+            "_log to setup.useItem(_id)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4822
+          }
+        },
+        {
+          "exitId": "Combat:exit:8",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")",
+            "_cons.length gt 0",
+            "not (_o is \"victory\" or _o is \"loss\")"
+          ],
+          "actionLabel": "setup.items[_id].name",
+          "precedingActionEffects": [
+            "_log to setup.useItem(_id)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4822
+          }
+        },
+        {
+          "exitId": "Combat:exit:9",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")"
+          ],
+          "actionLabel": "\"Back\"",
+          "precedingActionEffects": [
+            "$combatMenu to \"main\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4829
+          }
+        },
+        {
+          "exitId": "Combat:exit:10",
+          "passageId": "Combat",
+          "targetPassageId": "CombatYielded",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "setup.packListens()"
+          ],
+          "actionLabel": "_ylbl",
+          "precedingActionEffects": [
+            "$yieldTook to setup.yieldPurse()",
+            "$yieldKind to \"purse\"",
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4851
+          }
+        },
+        {
+          "exitId": "Combat:exit:11",
+          "passageId": "Combat",
+          "targetPassageId": "CombatVictory",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "not (setup.packListens())",
+            "_o is \"victory\""
+          ],
+          "actionLabel": "_ylbl",
+          "precedingActionEffects": [
+            "$yieldTook to setup.yieldPurse()",
+            "$yieldKind to \"purse\"",
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\"",
+            "_log to \"You hold the purse out and the offer dies in the air — nothing in front of you has a mind to buy. The gesture costs you the round.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4857
+          }
+        },
+        {
+          "exitId": "Combat:exit:12",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "not (setup.packListens())",
+            "not (_o is \"victory\") and (_o is \"loss\")"
+          ],
+          "actionLabel": "_ylbl",
+          "precedingActionEffects": [
+            "$yieldTook to setup.yieldPurse()",
+            "$yieldKind to \"purse\"",
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\"",
+            "_log to \"You hold the purse out and the offer dies in the air — nothing in front of you has a mind to buy. The gesture costs you the round.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4857
+          }
+        },
+        {
+          "exitId": "Combat:exit:13",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "not (setup.packListens())",
+            "not (_o is \"victory\" or _o is \"loss\")"
+          ],
+          "actionLabel": "_ylbl",
+          "precedingActionEffects": [
+            "$yieldTook to setup.yieldPurse()",
+            "$yieldKind to \"purse\"",
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\"",
+            "_log to \"You hold the purse out and the offer dies in the air — nothing in front of you has a mind to buy. The gesture costs you the round.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4857
+          }
+        },
+        {
+          "exitId": "Combat:exit:14",
+          "passageId": "Combat",
+          "targetPassageId": "CombatYielded",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "story",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "setup.packListens()"
+          ],
+          "actionLabel": "\"Offer the shift — your labour for your body\"",
+          "precedingActionEffects": [
+            "$yieldKind to \"shift\"",
+            "$workOwed to true",
+            "$yieldRoom to setup.workRoom()",
+            "$yieldRoom to setup.pressGangTo($combatOrigin)",
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4873
+          }
+        },
+        {
+          "exitId": "Combat:exit:15",
+          "passageId": "Combat",
+          "targetPassageId": "CombatVictory",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "story",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "not (setup.packListens())",
+            "_o is \"victory\""
+          ],
+          "actionLabel": "\"Offer the shift — your labour for your body\"",
+          "precedingActionEffects": [
+            "$yieldKind to \"shift\"",
+            "$workOwed to true",
+            "$yieldRoom to setup.workRoom()",
+            "$yieldRoom to setup.pressGangTo($combatOrigin)",
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\"",
+            "_log to \"You offer the one thing the deep is supposed to always want — and it goes unheard. What is in front of you does not recruit; it only continues. The words cost you the round.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4879
+          }
+        },
+        {
+          "exitId": "Combat:exit:16",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "story",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "not (setup.packListens())",
+            "not (_o is \"victory\") and (_o is \"loss\")"
+          ],
+          "actionLabel": "\"Offer the shift — your labour for your body\"",
+          "precedingActionEffects": [
+            "$yieldKind to \"shift\"",
+            "$workOwed to true",
+            "$yieldRoom to setup.workRoom()",
+            "$yieldRoom to setup.pressGangTo($combatOrigin)",
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\"",
+            "_log to \"You offer the one thing the deep is supposed to always want — and it goes unheard. What is in front of you does not recruit; it only continues. The words cost you the round.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4879
+          }
+        },
+        {
+          "exitId": "Combat:exit:17",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "story",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "not (setup.packListens())",
+            "not (_o is \"victory\" or _o is \"loss\")"
+          ],
+          "actionLabel": "\"Offer the shift — your labour for your body\"",
+          "precedingActionEffects": [
+            "$yieldKind to \"shift\"",
+            "$workOwed to true",
+            "$yieldRoom to setup.workRoom()",
+            "$yieldRoom to setup.pressGangTo($combatOrigin)",
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\"",
+            "_log to \"You offer the one thing the deep is supposed to always want — and it goes unheard. What is in front of you does not recruit; it only continues. The words cost you the round.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4879
+          }
+        },
+        {
+          "exitId": "Combat:exit:18",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")"
+          ],
+          "actionLabel": "\"Back\"",
+          "precedingActionEffects": [
+            "$combatMenu to \"main\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4882
+          }
+        },
+        {
+          "exitId": "Combat:exit:19",
+          "passageId": "Combat",
+          "targetPassageId": "CombatVictory",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")",
+            "$mana gte _sp.cost",
+            "_o is \"victory\""
+          ],
+          "actionLabel": "_spName",
+          "precedingActionEffects": [
+            "_log to setup.castSpell(_sp.id)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4897
+          }
+        },
+        {
+          "exitId": "Combat:exit:20",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")",
+            "$mana gte _sp.cost",
+            "not (_o is \"victory\") and (_o is \"loss\")"
+          ],
+          "actionLabel": "_spName",
+          "precedingActionEffects": [
+            "_log to setup.castSpell(_sp.id)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4897
+          }
+        },
+        {
+          "exitId": "Combat:exit:21",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")",
+            "$mana gte _sp.cost",
+            "not (_o is \"victory\" or _o is \"loss\")"
+          ],
+          "actionLabel": "_spName",
+          "precedingActionEffects": [
+            "_log to setup.castSpell(_sp.id)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4897
+          }
+        },
+        {
+          "exitId": "Combat:exit:22",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")"
+          ],
+          "actionLabel": "\"Back\"",
+          "precedingActionEffects": [
+            "$combatMenu to \"main\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4904
+          }
+        },
+        {
+          "exitId": "Combat:exit:23",
+          "passageId": "Combat",
+          "targetPassageId": "CombatVictory",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed",
+            "_o is \"victory\""
+          ],
+          "actionLabel": "\"Wrench yourself free\"",
+          "precedingActionEffects": [
+            "$engulfed to false",
+            "_log to \"You wrench and haul against the mass of it and drag yourself back into the air — the round goes to getting out.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4918
+          }
+        },
+        {
+          "exitId": "Combat:exit:24",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed",
+            "not (_o is \"victory\") and (_o is \"loss\")"
+          ],
+          "actionLabel": "\"Wrench yourself free\"",
+          "precedingActionEffects": [
+            "$engulfed to false",
+            "_log to \"You wrench and haul against the mass of it and drag yourself back into the air — the round goes to getting out.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4918
+          }
+        },
+        {
+          "exitId": "Combat:exit:25",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed",
+            "not (_o is \"victory\" or _o is \"loss\")"
+          ],
+          "actionLabel": "\"Wrench yourself free\"",
+          "precedingActionEffects": [
+            "$engulfed to false",
+            "_log to \"You wrench and haul against the mass of it and drag yourself back into the air — the round goes to getting out.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4918
+          }
+        },
+        {
+          "exitId": "Combat:exit:26",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed"
+          ],
+          "actionLabel": "\"Surrender\"",
+          "precedingActionEffects": [
+            "$combatLog to \"\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4920
+          }
+        },
+        {
+          "exitId": "Combat:exit:27",
+          "passageId": "Combat",
+          "targetPassageId": "CombatVictory",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack()",
+            "_o is \"victory\""
+          ],
+          "actionLabel": "\"Attack\"",
+          "precedingActionEffects": [
+            "_log to setup.playerStrike($target)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4931
+          }
+        },
+        {
+          "exitId": "Combat:exit:28",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack()",
+            "not (_o is \"victory\") and (_o is \"loss\")"
+          ],
+          "actionLabel": "\"Attack\"",
+          "precedingActionEffects": [
+            "_log to setup.playerStrike($target)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4931
+          }
+        },
+        {
+          "exitId": "Combat:exit:29",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack()",
+            "not (_o is \"victory\" or _o is \"loss\")"
+          ],
+          "actionLabel": "\"Attack\"",
+          "precedingActionEffects": [
+            "_log to setup.playerStrike($target)",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4931
+          }
+        },
+        {
+          "exitId": "Combat:exit:30",
+          "passageId": "Combat",
+          "targetPassageId": "CombatVictory",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "_o is \"victory\""
+          ],
+          "actionLabel": "\"Guard\"",
+          "precedingActionEffects": [
+            "_log to \"You set your feet, cover up, take the next blows braced.\"",
+            "_log to _log + setup.enemyTurn(true)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4942
+          }
+        },
+        {
+          "exitId": "Combat:exit:31",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "not (_o is \"victory\") and (_o is \"loss\")"
+          ],
+          "actionLabel": "\"Guard\"",
+          "precedingActionEffects": [
+            "_log to \"You set your feet, cover up, take the next blows braced.\"",
+            "_log to _log + setup.enemyTurn(true)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4942
+          }
+        },
+        {
+          "exitId": "Combat:exit:32",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "not (_o is \"victory\" or _o is \"loss\")"
+          ],
+          "actionLabel": "\"Guard\"",
+          "precedingActionEffects": [
+            "_log to \"You set your feet, cover up, take the next blows braced.\"",
+            "_log to _log + setup.enemyTurn(true)",
+            "$combatLog to _log",
+            "$combatMenu to \"main\"",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4942
+          }
+        },
+        {
+          "exitId": "Combat:exit:33",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack() and (setup.specialsLeft() gt 0) and (setup.availableSpecials().length gt 0)"
+          ],
+          "actionLabel": "_spLabel",
+          "precedingActionEffects": [
+            "$combatMenu to \"special\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4947
+          }
+        },
+        {
+          "exitId": "Combat:exit:34",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "$magicKnown",
+            "setup.canCastAny()"
+          ],
+          "actionLabel": "_castLabel",
+          "precedingActionEffects": [
+            "$combatMenu to \"cast\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4955
+          }
+        },
+        {
+          "exitId": "Combat:exit:35",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)"
+          ],
+          "actionLabel": "\"Items\"",
+          "precedingActionEffects": [
+            "$combatMenu to \"items\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4960
+          }
+        },
+        {
+          "exitId": "Combat:exit:36",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canSpeak()"
+          ],
+          "actionLabel": "\"Yield — offer them something\"",
+          "precedingActionEffects": [
+            "$combatMenu to \"yield\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4964
+          }
+        },
+        {
+          "exitId": "Combat:exit:37",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)"
+          ],
+          "actionLabel": "\"Surrender\"",
+          "precedingActionEffects": [
+            "$combatLog to \"\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4968
+          }
+        },
+        {
+          "exitId": "Combat:exit:38",
+          "passageId": "Combat",
+          "targetPassageId": null,
+          "expression": "$combatOrigin",
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "dynamic",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "setup.fleeRoll()"
+          ],
+          "actionLabel": "\"Run\"",
+          "precedingActionEffects": [
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\""
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4973
+          }
+        },
+        {
+          "exitId": "Combat:exit:39",
+          "passageId": "Combat",
+          "targetPassageId": "CombatVictory",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "not (setup.fleeRoll())",
+            "_o is \"victory\""
+          ],
+          "actionLabel": "\"Run\"",
+          "precedingActionEffects": [
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\"",
+            "_log to \"You break for it.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4979
+          }
+        },
+        {
+          "exitId": "Combat:exit:40",
+          "passageId": "Combat",
+          "targetPassageId": "CombatLost",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "not (setup.fleeRoll())",
+            "not (_o is \"victory\") and (_o is \"loss\")"
+          ],
+          "actionLabel": "\"Run\"",
+          "precedingActionEffects": [
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\"",
+            "_log to \"You break for it.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4979
+          }
+        },
+        {
+          "exitId": "Combat:exit:41",
+          "passageId": "Combat",
+          "targetPassageId": "Combat",
+          "expression": null,
+          "fromContentId": null,
+          "toContentId": null,
+          "kind": "physical",
+          "classification": "story-system",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "not (setup.fleeRoll())",
+            "not (_o is \"victory\" or _o is \"loss\")"
+          ],
+          "actionLabel": "\"Run\"",
+          "precedingActionEffects": [
+            "$combatLog to \"\"",
+            "$combatMenu to \"main\"",
+            "_log to \"You break for it.\"",
+            "_log to _log + setup.enemyTurn(false)",
+            "$combatLog to _log",
+            "_o to setup.combatOutcome()"
+          ],
+          "source": {
+            "path": "src/sewer-demons.twee",
+            "line": 4979
+          }
+        }
+      ],
+      "allIndexedEffects": [
+        {
+          "effectId": "Combat:effect:0",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to \"\"",
+          "conditions": [
+            "setup.autoSurrender()"
+          ],
+          "trigger": "entry",
+          "line": 4751
+        },
+        {
+          "effectId": "Combat:effect:1",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$target to setup.firstAliveIndex()",
+          "conditions": [
+            "not $enemies[$target] or $enemies[$target].hp lte 0"
+          ],
+          "trigger": "entry",
+          "line": 4753
+        },
+        {
+          "effectId": "Combat:effect:2",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_pac to setup.playerAC($scores)",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4754
+        },
+        {
+          "effectId": "Combat:effect:3",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_phpw to \"width:\" + Math.max(0, Math.round($hp / $maxhp * 100)) + \"%\"",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4755
+        },
+        {
+          "effectId": "Combat:effect:4",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_ptype to setup.playerWeaponType()",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4756
+        },
+        {
+          "effectId": "Combat:effect:5",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_pkind to setup.playerWeaponKind()",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4756
+        },
+        {
+          "effectId": "Combat:effect:6",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_pimg to setup.becameClass() ? (\"img/enemy/player_\" + setup.becameClass() + \".png\") : \"img/enemy/player.png\"",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4760
+        },
+        {
+          "effectId": "Combat:effect:7",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_e to $enemies[_i]",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4769
+        },
+        {
+          "effectId": "Combat:effect:8",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_eclass to \"cbt enemy\" + (_e.hp lte 0 ? \" dead\" : \"\") + ((_i is $target) and (_e.hp gt 0) ? \" targeted\" : \"\")",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4770
+        },
+        {
+          "effectId": "Combat:effect:9",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_ehpw to \"width:\" + Math.max(0, Math.round(_e.hp / _e.maxhp * 100)) + \"%\"",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4771
+        },
+        {
+          "effectId": "Combat:effect:10",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_eimg to \"img/enemy/\" + _e.img + \".png\"",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4772
+        },
+        {
+          "effectId": "Combat:effect:11",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$target to _i",
+          "conditions": [
+            "(_e.hp gt 0) and (setup.aliveEnemies().length gt 1) and (_i neq $target)"
+          ],
+          "trigger": "action",
+          "line": 4781
+        },
+        {
+          "effectId": "Combat:effect:12",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "(_e.hp gt 0) and (setup.aliveEnemies().length gt 1) and (_i neq $target)"
+          ],
+          "trigger": "action",
+          "line": 4781
+        },
+        {
+          "effectId": "Combat:effect:13",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_tgt to $enemies[$target]",
+          "conditions": [],
+          "trigger": "entry",
+          "line": 4790
+        },
+        {
+          "effectId": "Combat:effect:14",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to setup.doSpecial(_sp.id)",
+          "conditions": [
+            "$combatMenu is \"special\""
+          ],
+          "trigger": "action",
+          "line": 4800
+        },
+        {
+          "effectId": "Combat:effect:15",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to _log + setup.enemyTurn(false)",
+          "conditions": [
+            "$combatMenu is \"special\"",
+            "setup.combatOutcome() neq \"victory\""
+          ],
+          "trigger": "action",
+          "line": 4801
+        },
+        {
+          "effectId": "Combat:effect:16",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to _log",
+          "conditions": [
+            "$combatMenu is \"special\""
+          ],
+          "trigger": "action",
+          "line": 4802
+        },
+        {
+          "effectId": "Combat:effect:17",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "$combatMenu is \"special\""
+          ],
+          "trigger": "action",
+          "line": 4802
+        },
+        {
+          "effectId": "Combat:effect:18",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_o to setup.combatOutcome()",
+          "conditions": [
+            "$combatMenu is \"special\""
+          ],
+          "trigger": "action",
+          "line": 4803
+        },
+        {
+          "effectId": "Combat:effect:19",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "$combatMenu is \"special\""
+          ],
+          "trigger": "action",
+          "line": 4808
+        },
+        {
+          "effectId": "Combat:effect:20",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_cons to setup.usableItems()",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")"
+          ],
+          "trigger": "entry",
+          "line": 4812
+        },
+        {
+          "effectId": "Combat:effect:21",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to setup.useItem(_id)",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")",
+            "_cons.length gt 0"
+          ],
+          "trigger": "action",
+          "line": 4818
+        },
+        {
+          "effectId": "Combat:effect:22",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to _log + setup.enemyTurn(false)",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")",
+            "_cons.length gt 0",
+            "setup.combatOutcome() neq \"victory\""
+          ],
+          "trigger": "action",
+          "line": 4819
+        },
+        {
+          "effectId": "Combat:effect:23",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to _log",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")",
+            "_cons.length gt 0"
+          ],
+          "trigger": "action",
+          "line": 4820
+        },
+        {
+          "effectId": "Combat:effect:24",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")",
+            "_cons.length gt 0"
+          ],
+          "trigger": "action",
+          "line": 4820
+        },
+        {
+          "effectId": "Combat:effect:25",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_o to setup.combatOutcome()",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")",
+            "_cons.length gt 0"
+          ],
+          "trigger": "action",
+          "line": 4821
+        },
+        {
+          "effectId": "Combat:effect:26",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\") and ($combatMenu is \"items\")"
+          ],
+          "trigger": "action",
+          "line": 4829
+        },
+        {
+          "effectId": "Combat:effect:27",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_listens to setup.packListens()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")"
+          ],
+          "trigger": "entry",
+          "line": 4837
+        },
+        {
+          "effectId": "Combat:effect:28",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_ylbl to \"Toss them the purse — they take what they take (\" + $coins + \" carried)\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0"
+          ],
+          "trigger": "entry",
+          "line": 4845
+        },
+        {
+          "effectId": "Combat:effect:29",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$yieldTook to setup.yieldPurse()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "setup.packListens()"
+          ],
+          "trigger": "action",
+          "line": 4848
+        },
+        {
+          "effectId": "Combat:effect:30",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$yieldKind to \"purse\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "setup.packListens()"
+          ],
+          "trigger": "action",
+          "line": 4849
+        },
+        {
+          "effectId": "Combat:effect:31",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to \"\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "setup.packListens()"
+          ],
+          "trigger": "action",
+          "line": 4850
+        },
+        {
+          "effectId": "Combat:effect:32",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "setup.packListens()"
+          ],
+          "trigger": "action",
+          "line": 4850
+        },
+        {
+          "effectId": "Combat:effect:33",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to \"You hold the purse out and the offer dies in the air — nothing in front of you has a mind to buy. The gesture costs you the round.\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4853
+        },
+        {
+          "effectId": "Combat:effect:34",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to _log + setup.enemyTurn(false)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4854
+        },
+        {
+          "effectId": "Combat:effect:35",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to _log",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4855
+        },
+        {
+          "effectId": "Combat:effect:36",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4855
+        },
+        {
+          "effectId": "Combat:effect:37",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_o to setup.combatOutcome()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "$coins gt 0",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4856
+        },
+        {
+          "effectId": "Combat:effect:38",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$yieldKind to \"shift\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "setup.packListens()"
+          ],
+          "trigger": "action",
+          "line": 4865
+        },
+        {
+          "effectId": "Combat:effect:39",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$workOwed to true",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "setup.packListens()",
+            "$workCursed"
+          ],
+          "trigger": "action",
+          "line": 4867
+        },
+        {
+          "effectId": "Combat:effect:40",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$yieldRoom to setup.workRoom()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "setup.packListens()",
+            "$workCursed"
+          ],
+          "trigger": "action",
+          "line": 4868
+        },
+        {
+          "effectId": "Combat:effect:41",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$yieldRoom to setup.pressGangTo($combatOrigin)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "setup.packListens()",
+            "not ($workCursed)"
+          ],
+          "trigger": "action",
+          "line": 4870
+        },
+        {
+          "effectId": "Combat:effect:42",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to \"\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "setup.packListens()"
+          ],
+          "trigger": "action",
+          "line": 4872
+        },
+        {
+          "effectId": "Combat:effect:43",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "setup.packListens()"
+          ],
+          "trigger": "action",
+          "line": 4872
+        },
+        {
+          "effectId": "Combat:effect:44",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to \"You offer the one thing the deep is supposed to always want — and it goes unheard. What is in front of you does not recruit; it only continues. The words cost you the round.\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4875
+        },
+        {
+          "effectId": "Combat:effect:45",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to _log + setup.enemyTurn(false)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4876
+        },
+        {
+          "effectId": "Combat:effect:46",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to _log",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4877
+        },
+        {
+          "effectId": "Combat:effect:47",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4877
+        },
+        {
+          "effectId": "Combat:effect:48",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_o to setup.combatOutcome()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")",
+            "not (setup.packListens())"
+          ],
+          "trigger": "action",
+          "line": 4878
+        },
+        {
+          "effectId": "Combat:effect:49",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\") and ($combatMenu is \"yield\")"
+          ],
+          "trigger": "action",
+          "line": 4882
+        },
+        {
+          "effectId": "Combat:effect:50",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_spName to _sp.name + \" (\" + _sp.cost + \")\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")",
+            "$mana gte _sp.cost"
+          ],
+          "trigger": "entry",
+          "line": 4891
+        },
+        {
+          "effectId": "Combat:effect:51",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to setup.castSpell(_sp.id)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")",
+            "$mana gte _sp.cost"
+          ],
+          "trigger": "action",
+          "line": 4893
+        },
+        {
+          "effectId": "Combat:effect:52",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to _log + setup.enemyTurn(false)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")",
+            "$mana gte _sp.cost",
+            "setup.combatOutcome() neq \"victory\""
+          ],
+          "trigger": "action",
+          "line": 4894
+        },
+        {
+          "effectId": "Combat:effect:53",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to _log",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")",
+            "$mana gte _sp.cost"
+          ],
+          "trigger": "action",
+          "line": 4895
+        },
+        {
+          "effectId": "Combat:effect:54",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")",
+            "$mana gte _sp.cost"
+          ],
+          "trigger": "action",
+          "line": 4895
+        },
+        {
+          "effectId": "Combat:effect:55",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_o to setup.combatOutcome()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")",
+            "$mana gte _sp.cost"
+          ],
+          "trigger": "action",
+          "line": 4896
+        },
+        {
+          "effectId": "Combat:effect:56",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\") and ($combatMenu is \"cast\")"
+          ],
+          "trigger": "action",
+          "line": 4904
+        },
+        {
+          "effectId": "Combat:effect:57",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$engulfed to false",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed"
+          ],
+          "trigger": "action",
+          "line": 4913
+        },
+        {
+          "effectId": "Combat:effect:58",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to \"You wrench and haul against the mass of it and drag yourself back into the air — the round goes to getting out.\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed"
+          ],
+          "trigger": "action",
+          "line": 4914
+        },
+        {
+          "effectId": "Combat:effect:59",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to _log + setup.enemyTurn(false)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed"
+          ],
+          "trigger": "action",
+          "line": 4915
+        },
+        {
+          "effectId": "Combat:effect:60",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to _log",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed"
+          ],
+          "trigger": "action",
+          "line": 4916
+        },
+        {
+          "effectId": "Combat:effect:61",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed"
+          ],
+          "trigger": "action",
+          "line": 4916
+        },
+        {
+          "effectId": "Combat:effect:62",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_o to setup.combatOutcome()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed"
+          ],
+          "trigger": "action",
+          "line": 4917
+        },
+        {
+          "effectId": "Combat:effect:63",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to \"\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "$engulfed"
+          ],
+          "trigger": "action",
+          "line": 4920
+        },
+        {
+          "effectId": "Combat:effect:64",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to setup.playerStrike($target)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack()"
+          ],
+          "trigger": "action",
+          "line": 4927
+        },
+        {
+          "effectId": "Combat:effect:65",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to _log + setup.enemyTurn(false)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack()",
+            "setup.combatOutcome() neq \"victory\""
+          ],
+          "trigger": "action",
+          "line": 4928
+        },
+        {
+          "effectId": "Combat:effect:66",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to _log",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack()"
+          ],
+          "trigger": "action",
+          "line": 4929
+        },
+        {
+          "effectId": "Combat:effect:67",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack()"
+          ],
+          "trigger": "action",
+          "line": 4929
+        },
+        {
+          "effectId": "Combat:effect:68",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_o to setup.combatOutcome()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack()"
+          ],
+          "trigger": "action",
+          "line": 4930
+        },
+        {
+          "effectId": "Combat:effect:69",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to \"You set your feet, cover up, take the next blows braced.\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)"
+          ],
+          "trigger": "action",
+          "line": 4937
+        },
+        {
+          "effectId": "Combat:effect:70",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to _log + setup.enemyTurn(true)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)"
+          ],
+          "trigger": "action",
+          "line": 4938
+        },
+        {
+          "effectId": "Combat:effect:71",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to _log",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)"
+          ],
+          "trigger": "action",
+          "line": 4939
+        },
+        {
+          "effectId": "Combat:effect:72",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)"
+          ],
+          "trigger": "action",
+          "line": 4939
+        },
+        {
+          "effectId": "Combat:effect:73",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_o to setup.combatOutcome()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)"
+          ],
+          "trigger": "action",
+          "line": 4941
+        },
+        {
+          "effectId": "Combat:effect:74",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_spLabel to \"Special (\" + setup.specialsLeft() + \")\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack() and (setup.specialsLeft() gt 0) and (setup.availableSpecials().length gt 0)"
+          ],
+          "trigger": "entry",
+          "line": 4946
+        },
+        {
+          "effectId": "Combat:effect:75",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"special\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canAttack() and (setup.specialsLeft() gt 0) and (setup.availableSpecials().length gt 0)"
+          ],
+          "trigger": "action",
+          "line": 4947
+        },
+        {
+          "effectId": "Combat:effect:76",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_castLabel to \"Cast (\" + Math.max(0, $mana) + \")\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "$magicKnown",
+            "setup.canCastAny()"
+          ],
+          "trigger": "entry",
+          "line": 4954
+        },
+        {
+          "effectId": "Combat:effect:77",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"cast\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "$magicKnown",
+            "setup.canCastAny()"
+          ],
+          "trigger": "action",
+          "line": 4955
+        },
+        {
+          "effectId": "Combat:effect:78",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"items\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)"
+          ],
+          "trigger": "action",
+          "line": 4960
+        },
+        {
+          "effectId": "Combat:effect:79",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"yield\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canSpeak()"
+          ],
+          "trigger": "action",
+          "line": 4964
+        },
+        {
+          "effectId": "Combat:effect:80",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to \"\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)"
+          ],
+          "trigger": "action",
+          "line": 4968
+        },
+        {
+          "effectId": "Combat:effect:81",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to \"\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "setup.fleeRoll()"
+          ],
+          "trigger": "action",
+          "line": 4973
+        },
+        {
+          "effectId": "Combat:effect:82",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatMenu to \"main\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "setup.fleeRoll()"
+          ],
+          "trigger": "action",
+          "line": 4973
+        },
+        {
+          "effectId": "Combat:effect:83",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to \"You break for it.\"",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "not (setup.fleeRoll())"
+          ],
+          "trigger": "action",
+          "line": 4975
+        },
+        {
+          "effectId": "Combat:effect:84",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_log to _log + setup.enemyTurn(false)",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "not (setup.fleeRoll())"
+          ],
+          "trigger": "action",
+          "line": 4976
+        },
+        {
+          "effectId": "Combat:effect:85",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "$combatLog to _log",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "not (setup.fleeRoll())"
+          ],
+          "trigger": "action",
+          "line": 4977
+        },
+        {
+          "effectId": "Combat:effect:86",
+          "passageId": "Combat",
+          "macro": "set",
+          "source": "_o to setup.combatOutcome()",
+          "conditions": [
+            "not ($combatMenu is \"special\" or $combatMenu is \"items\" or $combatMenu is \"yield\" or $combatMenu is \"cast\")",
+            "not ($engulfed)",
+            "setup.canRun() and not $held",
+            "not (setup.fleeRoll())"
+          ],
+          "trigger": "action",
+          "line": 4978
+        }
+      ],
+      "gotoWitnesses": [
+        {
+          "sourceExitId": "Combat:exit:0",
+          "actualOriginalLine": 4750,
+          "indexedLine": 4751,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:1",
+          "actualOriginalLine": 4780,
+          "indexedLine": 4781,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:2",
+          "actualOriginalLine": 4803,
+          "indexedLine": 4804,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatVictory\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:3",
+          "actualOriginalLine": 4803,
+          "indexedLine": 4804,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:4",
+          "actualOriginalLine": 4803,
+          "indexedLine": 4804,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:5",
+          "actualOriginalLine": 4807,
+          "indexedLine": 4808,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:6",
+          "actualOriginalLine": 4821,
+          "indexedLine": 4822,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatVictory\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:7",
+          "actualOriginalLine": 4821,
+          "indexedLine": 4822,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:8",
+          "actualOriginalLine": 4821,
+          "indexedLine": 4822,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:9",
+          "actualOriginalLine": 4828,
+          "indexedLine": 4829,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:10",
+          "actualOriginalLine": 4850,
+          "indexedLine": 4851,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatYielded\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:11",
+          "actualOriginalLine": 4856,
+          "indexedLine": 4857,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatVictory\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:12",
+          "actualOriginalLine": 4856,
+          "indexedLine": 4857,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:13",
+          "actualOriginalLine": 4856,
+          "indexedLine": 4857,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:14",
+          "actualOriginalLine": 4872,
+          "indexedLine": 4873,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatYielded\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:15",
+          "actualOriginalLine": 4878,
+          "indexedLine": 4879,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatVictory\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:16",
+          "actualOriginalLine": 4878,
+          "indexedLine": 4879,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:17",
+          "actualOriginalLine": 4878,
+          "indexedLine": 4879,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:18",
+          "actualOriginalLine": 4881,
+          "indexedLine": 4882,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:19",
+          "actualOriginalLine": 4896,
+          "indexedLine": 4897,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatVictory\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:20",
+          "actualOriginalLine": 4896,
+          "indexedLine": 4897,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:21",
+          "actualOriginalLine": 4896,
+          "indexedLine": 4897,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:22",
+          "actualOriginalLine": 4903,
+          "indexedLine": 4904,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:23",
+          "actualOriginalLine": 4917,
+          "indexedLine": 4918,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatVictory\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:24",
+          "actualOriginalLine": 4917,
+          "indexedLine": 4918,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:25",
+          "actualOriginalLine": 4917,
+          "indexedLine": 4918,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:26",
+          "actualOriginalLine": 4919,
+          "indexedLine": 4920,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:27",
+          "actualOriginalLine": 4930,
+          "indexedLine": 4931,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatVictory\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:28",
+          "actualOriginalLine": 4930,
+          "indexedLine": 4931,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:29",
+          "actualOriginalLine": 4930,
+          "indexedLine": 4931,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:30",
+          "actualOriginalLine": 4941,
+          "indexedLine": 4942,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatVictory\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:31",
+          "actualOriginalLine": 4941,
+          "indexedLine": 4942,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:32",
+          "actualOriginalLine": 4941,
+          "indexedLine": 4942,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:33",
+          "actualOriginalLine": 4946,
+          "indexedLine": 4947,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:34",
+          "actualOriginalLine": 4954,
+          "indexedLine": 4955,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:35",
+          "actualOriginalLine": 4959,
+          "indexedLine": 4960,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:36",
+          "actualOriginalLine": 4963,
+          "indexedLine": 4964,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:37",
+          "actualOriginalLine": 4967,
+          "indexedLine": 4968,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:38",
+          "actualOriginalLine": 4972,
+          "indexedLine": 4973,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto $combatOrigin>>"
+        },
+        {
+          "sourceExitId": "Combat:exit:39",
+          "actualOriginalLine": 4978,
+          "indexedLine": 4979,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatVictory\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:40",
+          "actualOriginalLine": 4978,
+          "indexedLine": 4979,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"CombatLost\">>"
+        },
+        {
+          "sourceExitId": "Combat:exit:41",
+          "actualOriginalLine": 4978,
+          "indexedLine": 4979,
+          "indexedMinusActual": 1,
+          "exactGotoToken": "<<goto \"Combat\">>"
+        }
+      ]
+    }
+  ]
+}

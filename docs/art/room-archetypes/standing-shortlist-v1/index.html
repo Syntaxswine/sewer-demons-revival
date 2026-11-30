@@ -1,0 +1,179 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Four standing reuse choices / one Curdworks comparison</title><style>body{max-width:1600px;margin:auto;padding:26px;background:#eee7d8;color:#303c3b;font:20px/1.5 system-ui}img{max-width:100%;height:auto}nav{display:flex;gap:20px;flex-wrap:wrap}section{margin:44px 0;border-top:1px solid #a9aa9b;padding-top:16px}pre{white-space:pre-wrap;font:16px/1.6 Georgia}code{overflow-wrap:anywhere}a{color:#516b73}details{padding:14px;background:#f8f4e9}.pair{display:grid;grid-template-columns:1fr 1fr;gap:20px}@media(max-width:800px){.pair{display:block}}@media print{body{font-size:11pt;padding:0}details{display:block}section{break-before:page}}</style><h1>Four standing reuse choices</h1><p>One detailed conditional Curdworks comparison; DrumStore, Crawl and StillFont remain initial screens. Baseline d99d04f. Proposal only: all 20 templates / 21 empty source bindings remain exact. No new native geometry, query, skin, catalogue, binding or contents.</p><nav><a href="#TheCurdworks">TheCurdworks</a><a href="#TheDrumStore">TheDrumStore</a><a href="#TheCrawl">TheCrawl</a><a href="#TheStillFont">TheStillFont</a></nav><p><strong>The unchanged PumpRoom mesh/query/skin may be a conditional Curdworks candidate. Its existing L2-only record is not eligible for an L1 binding.</strong> Future level/reference/material-role/source-association changes require a separate review. Floor mappings are null and query witnesses empty.</p><a href="comparison.png"><img src="comparison.png" alt="Conditional Curdworks source relation beside unchanged donor measurements and explicit limits"></a><p><a href="comparison.svg">Vector plan</a> | <a href="diagram-provenance.json">Diagram provenance</a></p><h2>Unchanged donor / actual-buffer export views</h2><div class="pair"><a href="../pump-room-v1/views/01-inside-near.png"><img src="../pump-room-v1/views/01-inside-near.png" alt="Unchanged PumpRoom actual glTF view from its near end"></a><a href="../pump-room-v1/views/02-inside-far.png"><img src="../pump-room-v1/views/02-inside-far.png" alt="Unchanged PumpRoom actual glTF view from its far end"></a></div><p>These remain PumpRoom review images, not newly rendered Curdworks. The far aperture stays present and unmatched. The single Curdworks return does not erase it or add a story exit. Any required cap, skin, roof, size, opening or handedness change becomes configuration. Rack/aisle/wash/closure fit, stock and exterior support stay unproved.</p><section id="TheCurdworks"><h2>TheCurdworks / L1</h2><p><strong>exact-shell-candidate</strong> | detailed-conditional</p><a href="../../../../assets/illustrations/rooms/L1/TheCurdworks-v1.png"><img src="../../../../assets/illustrations/rooms/L1/TheCurdworks-v1.png" alt="Exact selected TheCurdworks illustration"></a><p>Compare the ENTIRE unchanged PumpRoom empty masonry shell as an authored 6 by 12 m / spring 4.5 m / crown 6.0 m workshop hypothesis. Current form is L2-only and NOT eligible for L1 binding. No source/level/material-role revision is supplied.</p><p>Warm brick barrel vault, close receding rack aisles, grey wash and adult rat-curers. Length, crown, rack spacing, stock scale, lamps and anatomy are illustration choices.</p><ul><li>Independent curing workshop deeper than Larder&#x27;s pallet; warm damp masonry, working rack aisles and grey rind wash.</li><li>One original outward return to TheLarder; source links do not count physical openings.</li><li>Keep curdmasterHeard and three cheeseShift work/wage actions exact, including gainCoins/coinrot and eatCheese dependencies; no automatic donor rest.</li></ul><details><summary>Full original text and exact outgoing identities</summary><h4>TheCurdworks</h4><pre>:: TheCurdworks [upper]
+Deeper than the pallet, where the heaped wax is oldest and the warm dark is warmest, the bay opens into a
+curing-cave the rats have made their whole life&#x27;s work: rack on rack of wheels going quietly to their
+reward, rounds and truckles and great sweating drums of the stuff, some scavenged whole off the pallet and
+some — you slowly understand — //built//, pressed up out of God knows what the drains bring down and left
+to ripen in the reek. The rat-things tend it with an unhurried craft that is horrible precisely because it
+//is// craft: turning the wheels, washing the rinds in a grey trickle you do not look at too closely,
+easing back the wax to check the crawling life inside — because the good ones //crawl//, that is the whole
+art of it, and the curers are proud of the crawl. Your belly, traitor to the last, waters.
+
+&lt;&lt;if not $curdmasterHeard&gt;&gt;
+An old curer straightens off a rack — grey almost all the way over, deft-fingered, patient — and looks you
+over the way it looks over a wheel not yet ready.
+&lt;&lt;linkreplace &quot;Hear the old curer out&quot;&gt;&gt;&lt;&lt;nobr&gt;&gt;&lt;&lt;set $curdmasterHeard to true&gt;&gt;
+//Steady work, this,// it says, the words furred and close. //Turning, washing, tending. Wants doing
+right, takes a lifetime to learn doing right, and the pay//— a dry whiskered laugh —//the pay&#x27;s nothing.
+Coin&#x27;s for topside, for them as still spend it. Down here there&#x27;s no coin. There&#x27;s only the //wheel//.// It
+taps a ripening round, fond. //So that&#x27;s how a body&#x27;s paid here: in what we make. Take your keep in the
+cheese and you&#x27;ll never want, and you&#x27;ll never leave, and you&#x27;ll never once mind — I didn&#x27;t. Started
+turning wheels for a night&#x27;s keep. Look at me now. I //am// the keep. Good, aren&#x27;t I. Ready right through.//
+&lt;&lt;/nobr&gt;&gt;&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;else&gt;&gt;
+The old curer gives you the nod of a thing you tend the racks beside now, and goes back to the turning; the
+work does not say it twice.
+&lt;&lt;/if&gt;&gt;
+
+There is work here for anyone who can stand the reek and hasn&#x27;t the coin to be proud. What you take for it
+is your own affair.
+
+&lt;&lt;linkreplace &quot;Turn the wheels — light work, hands up out of the wash&quot;&gt;&gt;&lt;&lt;nobr&gt;&gt;
+&lt;&lt;set _s to setup.cheeseShift(&quot;light&quot;)&gt;&gt;
+You go down the racks giving the ripening rounds their quarter-turn each, the way you are shown, and it is
+honest and it is nothing, and you come away &lt;&lt;if _s.coin gt 0&gt;&gt;&lt;&lt;= _s.coin&gt;&gt; coin&lt;&lt;if _s.coin neq 1&gt;&gt;s&lt;&lt;/if&gt;&gt; the better&lt;&lt;else&gt;&gt;with a coin that curdles to rubbish before you can pocket it&lt;&lt;/if&gt;&gt; and only a little of the cave soaked into you where you weren&#x27;t watching.
+//(&lt;&lt;= _s.rat&gt;&gt; rat worked into you; &lt;&lt;if _s.coin gt 0&gt;&gt;+&lt;&lt;= _s.coin&gt;&gt; coin&lt;&lt;else&gt;&gt;no coin kept&lt;&lt;/if&gt;&gt;)//
+&lt;&lt;/nobr&gt;&gt;&lt;&lt;/linkreplace&gt;&gt;
+
+&lt;&lt;linkreplace &quot;Wash the rinds — hands deep in the wash, down among the crawling&quot;&gt;&gt;&lt;&lt;nobr&gt;&gt;
+&lt;&lt;set _s to setup.cheeseShift(&quot;hard&quot;)&gt;&gt;
+You work the bad end of it — hands in the grey wash to the wrist, easing wax back off the crawling rounds,
+breathing what lifts off them for hours — and it gets into you the way the work always does, under the
+nails and into the skin and somewhere behind that, and you come up &lt;&lt;if _s.coin gt 0&gt;&gt;&lt;&lt;= _s.coin&gt;&gt; coin&lt;&lt;if _s.coin neq 1&gt;&gt;s&lt;&lt;/if&gt;&gt; the better&lt;&lt;else&gt;&gt;with a fist of coin that rots to rubbish before you can spend it&lt;&lt;/if&gt;&gt; and wearing more of the cave than you walked in with.
+//(&lt;&lt;= _s.rat&gt;&gt; rat worked deep into you; &lt;&lt;if _s.coin gt 0&gt;&gt;+&lt;&lt;= _s.coin&gt;&gt; coin&lt;&lt;else&gt;&gt;no coin kept&lt;&lt;/if&gt;&gt;)//
+&lt;&lt;/nobr&gt;&gt;&lt;&lt;/linkreplace&gt;&gt;
+
+&lt;&lt;linkreplace &quot;Take your wage in the wheel — coin&#x27;s for topside&quot;&gt;&gt;&lt;&lt;nobr&gt;&gt;
+&lt;&lt;set _s to setup.cheeseShift(&quot;inkind&quot;)&gt;&gt;
+You work the shift and take your keep the way the curers do — a cured round broken off warm and eaten down
+crouched among them, crawling and all, and it is rich and it is animal and it is the //best// part of the
+day, and you understand, chewing, exactly why not one of them ever climbed back up the culvert. You pocket
+&lt;&lt;if _s.coin gt 0&gt;&gt;a single coin besides&lt;&lt;else&gt;&gt;no coin — there wasn&#x27;t any, there never is&lt;&lt;/if&gt;&gt;, and carry the rest of your wage out inside you.
+//(the work: &lt;&lt;= _s.rat&gt;&gt; rat into you. the wage: a whole wheel — +&lt;&lt;= _s.ration.heal&gt;&gt; vigor&lt;&lt;if _s.ration.mana gt 0&gt;&gt;, +&lt;&lt;= _s.ration.mana&gt;&gt; mana&lt;&lt;/if&gt;&gt;; &lt;&lt;= _s.ration.bite&gt;&gt; rat worked deeper, and the cheese&#x27;s hold set &lt;&lt;if setup.dominantAddiction() is &quot;cheese&quot;&gt;&gt;hard — it is the loudest thing in you now&lt;&lt;else&gt;&gt;deeper&lt;&lt;/if&gt;&gt;)//
+&lt;&lt;/nobr&gt;&gt;&lt;&lt;/linkreplace&gt;&gt;
+
+&lt;&lt;link &quot;Back to the pallet&quot;&gt;&gt;&lt;&lt;goto &quot;TheLarder&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre><ul><li><code>TheCurdworks:exit:0</code> &rarr; TheLarder; local-route; conditions <code>[]</code></li></ul><p>Incoming/return/system contexts and all indexed effects: <a href="../../../../art-source/room-archetypes/standing-shortlist-v1/source-contexts.json">source context ledger</a>. Actions and CORE code stay unexecuted.</p></details></section><section id="TheDrumStore"><h2>TheDrumStore / L2</h2><p><strong>fixed-module-configuration-candidate</strong> | initial-screen-only</p><a href="../../../../assets/illustrations/rooms/L2/TheDrumStore-v1.png"><img src="../../../../assets/illustrations/rooms/L2/TheDrumStore-v1.png" alt="Exact selected TheDrumStore illustration"></a><p>Initial configuration screen only. Existing masonry spans/paving may help, but intact dry donor support/skins do not certify the damaged floor or slick. No new geometry or substrate patch is supplied.</p><p>Damaged concrete exposes rebar beside an oily black low corner; brickwork and pipes frame receding drums. Exact damage/pond/stock dimensions are unmeasured.</p><ul><li>Single original Fatberg return; entry torso/filth 2 stays automatic source data.</li><li>Corroded concrete, low black slick/pond and split drums; firm standing margin and slippery behavior remain unmeasured.</li><li>Tarman is a former man; optional tarmanDealt/random 14..22 coins/head-filth 22 action is not entry loot.</li></ul><details><summary>Full original text and exact outgoing identities</summary><h4>TheDrumStore</h4><pre>:: TheDrumStore [upper]
+&lt;&lt;corrupt &quot;torso&quot; &quot;filth&quot; 2&gt;&gt;
+A side chamber stacked with steel drums, most split and slumped, their contents
+long since wept across the floor in stains that have eaten the concrete down to
+bare rebar. The air in here is different the instant you cross the threshold —
+heavier, sweetish, with a chemical edge that sits on the tongue like the smell of a
+hospital gone wrong. Your eyes water. At the back of your sinuses, something faintly
+begins to itch, and to change.
+
+The drums go back further than your light: rank on rank of them into the dark, some
+upright and bulging, some folded flat where their seams let go, all of them bleeding
+into a single shared slick that has found the low corner of the floor and made a
+black pond there. The stencils have rotted to a few legible letters — a partial word,
+a hazard diamond bleached to a ghost, a lot-number — enough to know none of this was
+ever meant to be down here, that someone tipped it down a manhole one quiet night
+rather than pay to have it taken away honest, and that to breathe it is a slow
+mistake.
+
+You should not stay. You know you should not stay; the room itself is telling you, in
+the only language it has, that everything it touches it keeps. But the slick on the
+floor catches your lamp in oily rainbows, almost pretty, and the longer you stand the
+less your eyes water, which is not the room growing kinder. It is you growing used to
+it.
+
+&lt;&lt;if not $tarmanDealt&gt;&gt;
+Among the split drums something shifts that you took for another stain: a man who came down for the
+drums and stayed too long breathing them, gone slick and black-streaked, more of the leaked chemistry
+now than of himself. He has been stripping the dead who fell here, and he has their coin, and he will
+deal.
+&lt;&lt;linkreplace &quot;Take the dead men&#x27;s coin off the Tarman — your skin for their purse&quot;&gt;&gt;&lt;&lt;nobr&gt;&gt;&lt;&lt;set $tarmanDealt to true&gt;&gt;&lt;&lt;set _c to random(14, 22)&gt;&gt;&lt;&lt;run setup.gainCoins(_c)&gt;&gt;
+He pours it into your hands, warm from him, more than you have held down here — and as you lean in to
+take it the fumes come with it, into your eyes and your sinuses and the soft wet back of your throat,
+and something there that was holding out stops holding out. //Spends the same up there as down,// he
+says, sinking back among his drums, //if you get up there. I had a purse like that once.//
+//(+&lt;&lt;= _c&gt;&gt; coins)//
+&lt;&lt;/nobr&gt;&gt;&lt;&lt;corrupt &quot;head&quot; &quot;filth&quot; 22&gt;&gt;&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;else&gt;&gt;
+The Tarman has gone back to being mostly tar, settled among the drums he is becoming a part of; he
+gave you the coin, and what&#x27;s left of him has nothing else you would carry out.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Out, before you breathe more&quot;&gt;&gt;&lt;&lt;goto &quot;TheFatberg&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre><ul><li><code>TheDrumStore:exit:0</code> &rarr; TheFatberg; local-route; conditions <code>[]</code></li></ul><p>Incoming/return/system contexts and all indexed effects: <a href="../../../../art-source/room-archetypes/standing-shortlist-v1/source-contexts.json">source context ledger</a>. Actions and CORE code stay unexecuted.</p></details></section><section id="TheCrawl"><h2>TheCrawl / L3</h2><p><strong>protected-unsupported-no-fit</strong> | initial-screen-only</p><a href="../../../../assets/illustrations/rooms/L3/TheCrawl-v1.png"><img src="../../../../assets/illustrations/rooms/L3/TheCrawl-v1.png" alt="Exact selected TheCrawl illustration"></a><p>Protected no-fit for the standing 1.75 m body and current ordinary lanes. Do not widen/raise, place its unknown inlet or add a new crouch ability. Low-boundary components are reference only.</p><p>Low shoulder-width old-brick mouth and one live blind pale crawler; exact anatomy/tunnel metres remain incidental.</p><ul><li>TheCrawl/TheCrawlCleared remain one physical root and a cleared state, with low descending travel in both states.</li><li>Preserve BoneWeir/weirGolemCleared approaches, crawlCleared onward/return branches and crawler fight as a separately classified story-system action.</li><li>The DeadLetterDrain inlet remains unknown/unplaced; a cleared tenant does not raise the crawl to standing height.</li></ul><details><summary>Full original text and exact outgoing identities</summary><h4>TheCrawl</h4><pre>:: TheCrawl [upper]
+Behind the bone-weir a crawl opens in the old brick, shoulder-width, going back and
+down. The smell that comes out of it is not the chemical reek of the mains nor the
+cold nothing of the deep but something between — a hot animal stink, a den-smell,
+ammonia and milk and rot.
+
+&lt;&lt;if $crawlCleared&gt;&gt;
+The crawl is quiet now, its tenant dealt with, only the den-stink lingering and a
+litter of cracked pale things you choose not to examine. The way through opens onto
+the silted dead-end drain beyond.
+
+&lt;&lt;link &quot;On, to the dead-letter drain&quot;&gt;&gt;&lt;&lt;goto &quot;TheDeadLetterDrain&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back out to the weir&quot;&gt;&gt;&lt;&lt;goto &quot;TheBoneWeir&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;else&gt;&gt;
+Something is denned in there, and as your light reaches in it comes to meet you —
+not a rat. Longer. Pale as a root, blind, its skin the wet white of a thing grown
+in the dark and never finished, with a mouth that opens too wide and too eagerly
+for a head that has no eyes to aim it. A drain-crawler. It has heard you for some
+time, and it is glad.
+
+&lt;&lt;scentof &quot;crawler&quot;&gt;&gt;
+&lt;&lt;link &quot;Meet it in the mouth of the crawl&quot;&gt;&gt;
+  &lt;&lt;run setup.startFight(&quot;crawler&quot;, &quot;TheCrawlCleared&quot;)&gt;&gt;
+  &lt;&lt;goto &quot;Combat&quot;&gt;&gt;
+&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back out to the weir, quietly&quot;&gt;&gt;&lt;&lt;goto &quot;TheBoneWeir&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+
+</pre><h4>TheCrawlCleared</h4><pre>:: TheCrawlCleared [upper]
+/* lands here after the crawler fight; sets the cleared flag, then folds onward */
+&lt;&lt;set $crawlCleared to true&gt;&gt;
+The crawler comes apart in the throat of the crawl, pale and wet and wrong to the
+last, and you push past what&#x27;s left of it on your hands and knees through a stink
+that will be in your clothes for the rest of your life, however long that proves.
+The crawl opens out beyond into a silted dead-end where the old water gave up.
+
+&lt;&lt;link &quot;On, to the dead-letter drain&quot;&gt;&gt;&lt;&lt;goto &quot;TheDeadLetterDrain&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Back out to the weir&quot;&gt;&gt;&lt;&lt;goto &quot;TheBoneWeir&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+/* ---------- PASSAGE / ATMOSPHERE FILLER ---------- */
+
+</pre><ul><li><code>TheCrawl:exit:0</code> &rarr; TheDeadLetterDrain; local-route; conditions <code>[&quot;$crawlCleared&quot;]</code></li><li><code>TheCrawl:exit:1</code> &rarr; TheBoneWeir; local-route; conditions <code>[&quot;$crawlCleared&quot;]</code></li><li><code>TheCrawl:exit:2</code> &rarr; Combat; story-system; conditions <code>[&quot;not ($crawlCleared)&quot;]</code></li><li><code>TheCrawl:exit:3</code> &rarr; TheBoneWeir; local-route; conditions <code>[&quot;not ($crawlCleared)&quot;]</code></li><li><code>TheCrawlCleared:exit:0</code> &rarr; TheDeadLetterDrain; local-route; conditions <code>[]</code></li><li><code>TheCrawlCleared:exit:1</code> &rarr; TheBoneWeir; local-route; conditions <code>[]</code></li></ul><p>Incoming/return/system contexts and all indexed effects: <a href="../../../../art-source/room-archetypes/standing-shortlist-v1/source-contexts.json">source context ledger</a>. Actions and CORE code stay unexecuted.</p></details></section><section id="TheStillFont"><h2>TheStillFont / L4</h2><p><strong>fixed-module-configuration-candidate</strong> | initial-screen-only</p><a href="../../../../assets/illustrations/rooms/L4/TheStillFont-v1.png"><img src="../../../../assets/illustrations/rooms/L4/TheStillFont-v1.png" alt="Exact selected TheStillFont illustration"></a><p>Initial configuration screen: the unchanged dry raised single-entry SumpVault does not preserve this flooded floor/plinth composition. That is not a claim that all standing construction is impossible. Any masonry reuse needs a separately measured dry/wet support boundary.</p><p>Wide black font on carved plinth, coin-lined lip, flooded stone floor and multiple surrounding arches. Exact dimensions/depth and arch count remain illustration choices.</p><ul><li>Distinct ReflectingHall return and flooded-Colonnade onward direction; keep the incoming not-causewayFound condition.</li><li>Reading font/plinth and half-beat reflection are source requirements, not a granted causeway skill or water capability.</li><li>Keep causewayFound/torso-filth 2 kneeling action and fontLooted/CORE goodfind 4..7 with absent fresh field exact and unexecuted.</li></ul><details><summary>Full original text and exact outgoing identities</summary><h4>TheStillFont</h4><pre>:: TheStillFont [deep]
+A side-chamber off the reflecting hall, and at its centre a font — a wide shallow
+basin of the same black water, raised on a plinth carved with the worn figures of
+people kneeling to look into it. Whoever built this place came here to *read* the
+water. The trick declares itself as you lean in: your reflection in the font moves
+first. Lift your hand and the reflection has already lifted its own; the water runs
+a half-beat ahead of the world, and shows you what your body is about to do.
+
+&lt;&lt;if $causewayFound&gt;&gt;
+You have the way of it now — watch the reflection&#x27;s feet, not your own. The font
+has nothing left to teach.
+&lt;&lt;else&gt;&gt;
+&lt;&lt;linkreplace &quot;Kneel and learn to read the half-beat&quot;&gt;&gt;
+&lt;&lt;set $causewayFound to true&gt;&gt;&lt;&lt;corrupt &quot;torso&quot; &quot;filth&quot; 2&gt;&gt;
+You kneel where a thousand drowned penitents knelt, and you learn the thing they
+learned: to trust the reflection over the body, to step where the ahead-of-you
+already stepped. It is a small skill and a terrible one, because some cold patient
+part of you understands that this is how it begins — that you learn to follow the
+thing in the water, and then one day the thing in the water leads.
+&lt;&lt;/linkreplace&gt;&gt;
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;if $fontLooted&gt;&gt;
+The coin&#x27;s gone from the font&#x27;s lip now — you came back for it — and the figures carved
+into the plinth go on kneeling, untroubled by the lifting of what the kneeling drowned
+once left.
+&lt;&lt;else&gt;&gt;
+Coin rings the font&#x27;s lip, pressed edgewise into the carving by the kneeling dead,
+offerings left above the reading-water — there for whoever comes back to gather them.
+&lt;&lt;/if&gt;&gt;
+
+&lt;&lt;link &quot;Back to the reflecting hall&quot;&gt;&gt;&lt;&lt;goto &quot;TheReflectingHall&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+&lt;&lt;link &quot;Along the flooded colonnade&quot;&gt;&gt;&lt;&lt;goto &quot;TheColonnade&quot;&gt;&gt;&lt;&lt;/link&gt;&gt;
+
+
+</pre><ul><li><code>TheStillFont:exit:0</code> &rarr; TheReflectingHall; local-route; conditions <code>[]</code></li><li><code>TheStillFont:exit:1</code> &rarr; TheColonnade; local-route; conditions <code>[]</code></li></ul><p>Incoming/return/system contexts and all indexed effects: <a href="../../../../art-source/room-archetypes/standing-shortlist-v1/source-contexts.json">source context ledger</a>. Actions and CORE code stay unexecuted.</p></details></section><h2>Measured reference costs / no performance claim</h2><p>Entire donor geometry backing: 172,752 bytes; full reachable runtime closure: 782,364 bytes. The two selected existing paving/threshold modules contain 1,824 stream bytes. Referencing the unchanged entry still retains 170,928 other geometry bytes. No future extraction/container is encoded, and future unique bytes remain null.</p><p><a href="../../../../assets/room-archetypes/standing-shortlist-v1/reference-costs.json">All 20 immutable reference costs</a> | <a href="../../../../assets/room-archetypes/standing-shortlist-v1/selected-module-costs.json">Selected accessor streams and complete charged backing</a> | <a href="../../../../assets/room-archetypes/standing-shortlist-v1/comparison.json">Detailed conditional comparison</a> | <a href="../../../../assets/room-archetypes/standing-shortlist-v1/source-model.json">Source/alias/mechanics model</a> | <a href="checks.json">Checks and 22 refusal controls</a> | <a href="README.md">Scope/replay commands</a> | <a href="artist-review.json">Artist review</a></p><p>Contents remain unbuilt, not a stripped/looted state. Donor pump/rest/Backflow/Confluence semantics never transfer. Source actions/CORE data are preserved and unexecuted. No current source-entry, SDK/provider, campaign, water ability, native-render or CPU/FPS claim. Human material/tiling and browser layout remain open.</p></html>

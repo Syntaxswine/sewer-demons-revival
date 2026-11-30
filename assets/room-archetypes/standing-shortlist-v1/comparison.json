@@ -1,0 +1,394 @@
+{
+  "contentId": "TheCurdworks",
+  "status": "conditional exact EMPTY shell only; no measured candidate or eligible L1 design",
+  "donorArchetypeId": "processing.tall-dry-pump-hall",
+  "donorRecord": {
+    "archetypeId": "processing.tall-dry-pump-hall",
+    "revision": 1,
+    "levelIds": [
+      "L2"
+    ],
+    "referenceContentIds": [
+      "ThePumpRoom"
+    ],
+    "geometryRef": {
+      "path": "assets/room-archetypes/pump-room-v1/geometry.json",
+      "sha256": "c7a253faaee5cea834db99fa3ee9017ed82379dc7227cfbb9a17d88e448479bc"
+    },
+    "allowedQuarterTurns": [
+      0,
+      1,
+      2,
+      3
+    ],
+    "materialRoles": [
+      "structure",
+      "surface"
+    ],
+    "ports": [
+      {
+        "portId": "port.confluence",
+        "kind": "walk",
+        "position": {
+          "x": 0,
+          "y": -0.23999999463558197,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": -1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.4,
+        "supportId": "support.return-pad",
+        "approachAnchorId": "approach.confluence"
+      },
+      {
+        "portId": "port.far-backflow",
+        "kind": "walk",
+        "position": {
+          "x": 0,
+          "y": 12.239999994635582,
+          "h": 0
+        },
+        "normal": {
+          "x": 0,
+          "y": 1
+        },
+        "clearWidthM": 1,
+        "clearHeightM": 2.4,
+        "supportId": "support.far-pad",
+        "approachAnchorId": "approach.backflow"
+      }
+    ],
+    "anchors": [
+      {
+        "anchorId": "approach.confluence",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 0.6,
+          "h": 0.0
+        },
+        "supportId": "support.return-pad"
+      },
+      {
+        "anchorId": "approach.backflow",
+        "role": "standing",
+        "position": {
+          "x": 0.0,
+          "y": 11.4,
+          "h": 0.0
+        },
+        "supportId": "support.far-pad"
+      },
+      {
+        "anchorId": "story.pump-hall",
+        "role": "story",
+        "position": {
+          "x": 0.6,
+          "y": 6.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor"
+      },
+      {
+        "anchorId": "standing.right-aisle",
+        "role": "standing",
+        "position": {
+          "x": 1.6,
+          "y": 6.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor"
+      },
+      {
+        "anchorId": "standing.rear-aisle",
+        "role": "standing",
+        "position": {
+          "x": 0.6,
+          "y": 9.0,
+          "h": 0.0
+        },
+        "supportId": "support.floor"
+      }
+    ],
+    "reservedZones": [
+      {
+        "zoneId": "empty.pump-row-plinths",
+        "role": "clearance-reserved",
+        "bounds": {
+          "min": {
+            "x": -2.85,
+            "y": 1.6,
+            "h": 0.0
+          },
+          "max": {
+            "x": -0.65,
+            "y": 10.4,
+            "h": 4.5
+          }
+        },
+        "contents": []
+      },
+      {
+        "zoneId": "empty.overhead-pipes",
+        "role": "clearance-reserved",
+        "bounds": {
+          "min": {
+            "x": -2.6,
+            "y": 1.0,
+            "h": 4.5
+          },
+          "max": {
+            "x": 2.6,
+            "y": 11.0,
+            "h": 5.0
+          }
+        },
+        "contents": []
+      },
+      {
+        "zoneId": "empty.controls-chair-jacket",
+        "role": "clearance-reserved",
+        "bounds": {
+          "min": {
+            "x": 2.2,
+            "y": 1.4,
+            "h": 0.0
+          },
+          "max": {
+            "x": 2.9,
+            "y": 3.4,
+            "h": 2.3
+          }
+        },
+        "contents": []
+      },
+      {
+        "zoneId": "empty.entry-closure-leaf",
+        "role": "clearance-reserved",
+        "bounds": {
+          "min": {
+            "x": -0.89,
+            "y": 0.0,
+            "h": 0.0
+          },
+          "max": {
+            "x": 0.89,
+            "y": 1.1,
+            "h": 2.85
+          }
+        },
+        "contents": []
+      }
+    ],
+    "limits": [
+      "New6x12m local authoring, spring4.5/crown6.0; not recovered source scale or machine fit.",
+      "Empty architectural configuration. Source enormous machines, plinths, control board/chair/jacket/door leaf and overhead pipes reserved, unbuilt.",
+      "Source automatic conditional rest retained as data; no effects, door state, lock or source-entry trigger executed.",
+      "Port source associations preserve far Backflow and distinct Confluence return; unmatched exteriors/basin/support remain unbuilt.",
+      "Local floor only. No shared realm/assembly/SDK floor mapping or native/campaign adoption.",
+      "Fixed extracted component geometry reused; new whole shell/skins/buffer containers; no whole-form/performance or after-contents path claim."
+    ]
+  },
+  "donorMeasurements": {
+    "interiorWidth": 6,
+    "interiorLength": 12,
+    "spring": 4.5,
+    "innerCrown": 6,
+    "wallThickness": 0.24,
+    "apertureWidth": 1.8,
+    "apertureHeight": 2.9,
+    "laneWidth": 1,
+    "laneHeight": 2.4
+  },
+  "donorAuthoringRef": {
+    "path": "assets/room-archetypes/pump-room-v1/authoring.json",
+    "sha256": "b68791ad62f3dd35d64f4c902e1669efd3d1502483ab57c3eaa694325f9528ed"
+  },
+  "geometryIdentity": {
+    "path": "assets/room-archetypes/pump-room-v1/geometry.json",
+    "sha256": "c7a253faaee5cea834db99fa3ee9017ed82379dc7227cfbb9a17d88e448479bc"
+  },
+  "visualManifest": {
+    "path": "assets/room-archetypes/pump-room-v1/visual-manifest.json",
+    "sha256": "455b8a86c7e3c63b2a9233fcdfb1d72018bab5e99034507e0d98315b76c6e6d6"
+  },
+  "currentDonorLevelIds": [
+    "L2"
+  ],
+  "candidateLevelId": "L1",
+  "currentL1BindingEligible": false,
+  "futureMetadataRevisionRequired": [
+    "levelIds",
+    "referenceContentIds",
+    "material-role compatibility and source associations require separate review"
+  ],
+  "geometryEdits": {
+    "dimensions": false,
+    "openings": false,
+    "roof": false,
+    "handedness": false,
+    "materials": false
+  },
+  "diagramReference": {
+    "quarterTurn": 0,
+    "translationM": {
+      "x": 0,
+      "y": 0,
+      "h": 0
+    },
+    "scale": 1,
+    "mirror": false,
+    "nativeInstanceCreated": false
+  },
+  "hypotheticalReturn": {
+    "sourceExitId": "TheCurdworks:exit:0",
+    "targetPassageId": "TheLarder",
+    "donorPortId": "port.confluence",
+    "donorApproachAnchorId": "approach.confluence",
+    "formalBinding": false
+  },
+  "physicallyPresentUnmatchedFarAperture": {
+    "donorPortId": "port.far-backflow",
+    "sourceExitId": null,
+    "targetPassageId": null,
+    "capAdded": false,
+    "formalBinding": false
+  },
+  "physicalDoorCountRecovered": null,
+  "sourceExitCount": 1,
+  "candidatePorts": [],
+  "candidateSupport": [],
+  "queryWitnesses": [],
+  "candidateLocalFloorId": null,
+  "realmFloorId": null,
+  "assemblyFloorId": null,
+  "nativeFloorId": null,
+  "donorLocalFloorId": "floor.pump.local",
+  "donorNamesAreProvenanceNotTargetAuthority": true,
+  "donorReservedZonesNotTransferred": true,
+  "originalDonorEffects": [
+    {
+      "effectId": "ThePumpRoom:effect:0",
+      "passageId": "ThePumpRoom",
+      "macro": "run",
+      "source": "setup.passTime(setup.REST_TIME)",
+      "conditions": [
+        "$hp lt $maxhp"
+      ],
+      "trigger": "entry",
+      "line": 106
+    },
+    {
+      "effectId": "ThePumpRoom:effect:1",
+      "passageId": "ThePumpRoom",
+      "macro": "set",
+      "source": "$hp to $maxhp",
+      "conditions": [],
+      "trigger": "entry",
+      "line": 106
+    }
+  ],
+  "sourceOriginalEffects": [
+    {
+      "effectId": "TheCurdworks:effect:0",
+      "passageId": "TheCurdworks",
+      "macro": "set",
+      "source": "$curdmasterHeard to true",
+      "conditions": [
+        "not $curdmasterHeard"
+      ],
+      "trigger": "action",
+      "line": 666
+    },
+    {
+      "effectId": "TheCurdworks:effect:1",
+      "passageId": "TheCurdworks",
+      "macro": "set",
+      "source": "_s to setup.cheeseShift(\"light\")",
+      "conditions": [],
+      "trigger": "action",
+      "line": 683
+    },
+    {
+      "effectId": "TheCurdworks:effect:2",
+      "passageId": "TheCurdworks",
+      "macro": "set",
+      "source": "_s to setup.cheeseShift(\"hard\")",
+      "conditions": [],
+      "trigger": "action",
+      "line": 690
+    },
+    {
+      "effectId": "TheCurdworks:effect:3",
+      "passageId": "TheCurdworks",
+      "macro": "set",
+      "source": "_s to setup.cheeseShift(\"inkind\")",
+      "conditions": [],
+      "trigger": "action",
+      "line": 698
+    }
+  ],
+  "racksAislesWashClosureFitProved": false,
+  "bodyAfterContentsProved": false,
+  "exteriorSupportProved": false,
+  "sourceEntryBound": false,
+  "sourceEffectsImplemented": false,
+  "wholeFormReuseProved": false,
+  "performanceProved": false,
+  "newGeometryPayloadProducedBytes": 0,
+  "futureUniqueEncodedGeometryBytes": null,
+  "futureEncodedMetadataBytes": null,
+  "referenceCost": {
+    "archetypeId": "processing.tall-dry-pump-hall",
+    "referenceContentIds": [
+      "ThePumpRoom"
+    ],
+    "queryGeometry": {
+      "path": "assets/room-archetypes/pump-room-v1/geometry.json",
+      "sha256": "c7a253faaee5cea834db99fa3ee9017ed82379dc7227cfbb9a17d88e448479bc"
+    },
+    "visualManifest": {
+      "path": "assets/room-archetypes/pump-room-v1/visual-manifest.json",
+      "sha256": "455b8a86c7e3c63b2a9233fcdfb1d72018bab5e99034507e0d98315b76c6e6d6"
+    },
+    "visualEntry": {
+      "path": "assets/room-archetypes/pump-room-v1/production.gltf",
+      "sha256": "d6338c5a65526f91c2680d1c0486de4bb13f8e00630788183861ea221b2df82f"
+    },
+    "declaredBuffers": [
+      {
+        "path": "assets/room-archetypes/pump-room-v1/reused-extracted.bin",
+        "sha256": "588077a5d3c261523b2483028ea68bc96d58b307ceaae565c7ee31fdb93223c2",
+        "byteLength": 1824
+      },
+      {
+        "path": "assets/room-archetypes/pump-room-v1/unique-architecture.bin",
+        "sha256": "f643b6ea0777dc81756e1513336577aef4dffc24c8d27772e964d2bd9750a76e",
+        "byteLength": 170928
+      }
+    ],
+    "declaredGeometryBufferBytes": 172752,
+    "activeSceneAccessorStorageBytes": 172752,
+    "declaredBufferBytesOutsideActiveAccessors": 0,
+    "activeUniquePrimitiveRecords": 149,
+    "activeAccessorIds": 596,
+    "primitiveNodeUses": 720,
+    "expandedTriangleCount": 8640,
+    "runtimeResourceBytes": 782364,
+    "runtimeResourceCount": 6,
+    "imageBytes": 83745,
+    "authority": "Measured immutable reference-file/accessor costs only. No new candidate mesh, allocated-memory, draw-call, CPU or FPS inference."
+  },
+  "preferredOption": "Conditional unchanged PumpRoom empty masonry shell as a candidate worth testing: its warm brick vault and generous working volume suit the curing workshop. This is a subjective/source-linked preference, not recovered scale or acceptance.",
+  "alternatives": [
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "decision": "Possible fixed paving/threshold vocabulary, but smaller chalk-lime side-bay appearance differs from the accepted warm rack workshop. Changed size/skin/roof/opening is configuration. No enlarged or recoloured LimeVault is supplied."
+    }
+  ],
+  "downgradeRule": "Any required cap, changed opening, roof, dimension, handedness or skin becomes configuration. If source/art rejects the present unmatched far aperture, do not silently cap it or invent another exit. Failed future contents/aisle/wash/closure fit is refusal or a separately reviewed configuration.",
+  "authority": "Explanatory existing donor reference only. No native instance, new port/support, accepted binding, contents state, source ability, current L1 eligibility or query witness."
+}
