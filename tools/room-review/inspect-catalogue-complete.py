@@ -67,12 +67,13 @@ overview=load('models/overview.json');p,_=page('index.html');links=len(p.links)
 yes(digest((pack/'models/overview.json').read_bytes())==examples['overview']['view']['sha256'])
 yes(len(overview['forms'])==14 and len(overview['levels'])==9)
 yes([overview['sourceCoverage'][k] for k in ['artReferences','passageDispositions','sourceExits','sourceEffects','directAliases','physicalRoots','protectedRelations']]==[187,245,688,950,15,172,42])
-body_count=lane_count=unbound_count=point_count=text_count=0
+body_count=lane_count=unbound_count=point_count=text_count=record_count=0
 for i in range(1,15):
  slot=f'{i:02}';v=load(f'models/form-{slot}.json');layout=load(f'layouts/form-{slot}.json');p,html=page(f'forms/form-{slot}.html');links+=len(p.links)
  yes(digest((pack/f'models/form-{slot}.json').read_bytes())==examples['forms'][i-1]['view']['sha256'])
  yes(v['identity']['localId']==overview['forms'][i-1]['localArtifact']['artifactId']);yes(len(v['comparisons']['transforms'])==4)
  expected=v['local']['ordinaryPaths']+v['local']['fullLanePaths'];yes(len(p.records)==len(expected));yes(len(p.text_ids)==len(set(p.text_ids)))
+ record_count+=len(p.records)
  offset=0
  for profile,records in [('body',v['local']['ordinaryPaths']),('lane',v['local']['fullLanePaths'])]:
   for index,r in enumerate(records):
@@ -126,4 +127,4 @@ for i in range(1,15):
    yes([dict(zip(['x','y'],map(float,q.split(',')))) for q in poly.attrib['points'].split()]==selected['svgPoints'])
   yes(v['campaign']['instanceCount']==v['campaign']['sourceRouteBindingCount']==0)
 yes([body_count,lane_count,unbound_count]==[202,196,6])
-print(json.dumps({'ok':True,'checks':checks,'resources':90,'htmlPages':15,'plans':28,'orderedRecords':402,'orderedPoints':point_count,'bodyChecked':body_count,'laneChecked':lane_count,'laneUnbound':unbound_count,'textExtents':text_count,'resolvingRelativeLinks':links,'scope':'Sequential headless source/resource/finite-presentation inspection; no browser/native/query acceptance.'},sort_keys=True))
+print(json.dumps({'ok':True,'checks':checks,'resources':90,'htmlPages':15,'plans':28,'orderedRecords':record_count,'orderedPoints':point_count,'bodyChecked':body_count,'laneChecked':lane_count,'laneUnbound':unbound_count,'textExtents':text_count,'resolvingRelativeLinks':links,'scope':'Sequential headless source/resource/finite-presentation inspection; no browser/native/query acceptance.'},sort_keys=True))
