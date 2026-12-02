@@ -1,0 +1,179 @@
+{
+  "phase": "representative-bay-only",
+  "world": {
+    "id": "lime-native-bay",
+    "name": "Native masonry and weighted storage bay",
+    "widthM": 8,
+    "depthM": 8,
+    "floorCount": 1,
+    "storyHeightM": 2.12,
+    "groundHeightM": 0,
+    "heightM": 6,
+    "minHeightM": -0.12
+  },
+  "instances": [
+    {
+      "id": "f00",
+      "definition": {
+        "id": "lime-kit:floor",
+        "version": "1.0.0"
+      },
+      "transform": {
+        "x": 2,
+        "y": 2,
+        "h": 0,
+        "quarterTurns": 0
+      },
+      "parameters": {},
+      "initial": [],
+      "mode": "functional",
+      "children": []
+    },
+    {
+      "id": "f01",
+      "definition": {
+        "id": "lime-kit:floor",
+        "version": "1.0.0"
+      },
+      "transform": {
+        "x": 2,
+        "y": 3,
+        "h": 0,
+        "quarterTurns": 0
+      },
+      "parameters": {},
+      "initial": [],
+      "mode": "functional",
+      "children": []
+    },
+    {
+      "id": "f10",
+      "definition": {
+        "id": "lime-kit:floor",
+        "version": "1.0.0"
+      },
+      "transform": {
+        "x": 3,
+        "y": 2,
+        "h": 0,
+        "quarterTurns": 0
+      },
+      "parameters": {},
+      "initial": [],
+      "mode": "functional",
+      "children": []
+    },
+    {
+      "id": "f11",
+      "definition": {
+        "id": "lime-kit:floor",
+        "version": "1.0.0"
+      },
+      "transform": {
+        "x": 3,
+        "y": 3,
+        "h": 0,
+        "quarterTurns": 0
+      },
+      "parameters": {},
+      "initial": [],
+      "mode": "functional",
+      "children": []
+    },
+    {
+      "id": "w0",
+      "definition": {
+        "id": "lime-kit:wall",
+        "version": "1.0.0"
+      },
+      "transform": {
+        "x": 2,
+        "y": 2,
+        "h": 0,
+        "quarterTurns": 0
+      },
+      "parameters": {},
+      "initial": [],
+      "mode": "functional",
+      "children": []
+    },
+    {
+      "id": "w1",
+      "definition": {
+        "id": "lime-kit:wall",
+        "version": "1.0.0"
+      },
+      "transform": {
+        "x": 3,
+        "y": 2,
+        "h": 0,
+        "quarterTurns": 0
+      },
+      "parameters": {},
+      "initial": [],
+      "mode": "functional",
+      "children": []
+    },
+    {
+      "id": "shelf",
+      "definition": {
+        "id": "lime-kit:shelf",
+        "version": "1.0.0"
+      },
+      "transform": {
+        "x": 2,
+        "y": 2.08,
+        "h": 0,
+        "quarterTurns": 0
+      },
+      "parameters": {},
+      "initial": [],
+      "mode": "functional",
+      "children": []
+    },
+    {
+      "id": "sack",
+      "definition": {
+        "id": "lime-kit:weighted-burst",
+        "version": "1.0.0"
+      },
+      "transform": {
+        "x": 3,
+        "y": 2.47,
+        "h": 0,
+        "quarterTurns": 0
+      },
+      "parameters": {
+        "mountH": 1.2000000476837158
+      },
+      "initial": [],
+      "mode": "functional",
+      "children": []
+    }
+  ],
+  "connections": [],
+  "bodyProfile": {
+    "radiusM": 0.25,
+    "heightM": 1.75
+  },
+  "laneProfile": {
+    "widthM": 1,
+    "heightM": 2.4
+  },
+  "ordinaryAndLaneRoute": [
+    [
+      2.5,
+      3.5,
+      0
+    ],
+    [
+      3.5,
+      3.5,
+      0
+    ]
+  ],
+  "sourceContentId": null,
+  "sourceEffectsImplemented": false,
+  "exteriorSupport": null,
+  "standingFloorId": "floor-0"
+}

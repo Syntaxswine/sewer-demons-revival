@@ -1,0 +1,248 @@
+{
+  "result": "pass",
+  "scope": "Actual exported bay and separate conservative public parts solids; headless only",
+  "meshCount": 33,
+  "nativeAabbContainmentComparisons": 198,
+  "floorTopTriangles": 8,
+  "paths": [
+    {
+      "envelope": "ordinary-body",
+      "radiusM": 0.25,
+      "heightM": 1.75,
+      "direction": "forward",
+      "points": [
+        [
+          2.5,
+          3.5,
+          0
+        ],
+        [
+          3.5,
+          3.5,
+          0
+        ]
+      ],
+      "result": "clear"
+    },
+    {
+      "envelope": "ordinary-body",
+      "radiusM": 0.25,
+      "heightM": 1.75,
+      "direction": "reverse",
+      "points": [
+        [
+          3.5,
+          3.5,
+          0
+        ],
+        [
+          2.5,
+          3.5,
+          0
+        ]
+      ],
+      "result": "clear"
+    },
+    {
+      "envelope": "full-lane",
+      "radiusM": 0.5,
+      "heightM": 2.4,
+      "direction": "forward",
+      "points": [
+        [
+          2.5,
+          3.5,
+          0
+        ],
+        [
+          3.5,
+          3.5,
+          0
+        ]
+      ],
+      "result": "clear"
+    },
+    {
+      "envelope": "full-lane",
+      "radiusM": 0.5,
+      "heightM": 2.4,
+      "direction": "reverse",
+      "points": [
+        [
+          3.5,
+          3.5,
+          0
+        ],
+        [
+          2.5,
+          3.5,
+          0
+        ]
+      ],
+      "result": "clear"
+    }
+  ],
+  "loadContacts": [
+    {
+      "mesh": "sack/weighted-burst.cloth",
+      "decodedBaseH": 1.2000000476837158,
+      "decodedBoardH": 1.2000000476837158,
+      "baseRectangle": [
+        2.7569360733032227,
+        2.0900000047683718,
+        3.231083855032921,
+        2.9053732466697695
+      ],
+      "fullBaseSupported": true
+    },
+    {
+      "mesh": "sack/weighted-burst.load",
+      "decodedBaseH": 1.2000000476837158,
+      "decodedBoardH": 1.2000000476837158,
+      "baseRectangle": [
+        2.683501034975052,
+        2.0940021884441378,
+        3.316498965024948,
+        2.8459978115558626
+      ],
+      "fullBaseSupported": true
+    }
+  ],
+  "properTransformChecks": [
+    {
+      "quarterTurns": 0,
+      "translation": [
+        11.0,
+        -7.0,
+        3.0
+      ],
+      "radiusM": 0.25,
+      "heightM": 1.75,
+      "directions": 2
+    },
+    {
+      "quarterTurns": 0,
+      "translation": [
+        11.0,
+        -7.0,
+        3.0
+      ],
+      "radiusM": 0.5,
+      "heightM": 2.4,
+      "directions": 2
+    },
+    {
+      "quarterTurns": 1,
+      "translation": [
+        11.0,
+        -7.0,
+        3.0
+      ],
+      "radiusM": 0.25,
+      "heightM": 1.75,
+      "directions": 2
+    },
+    {
+      "quarterTurns": 1,
+      "translation": [
+        11.0,
+        -7.0,
+        3.0
+      ],
+      "radiusM": 0.5,
+      "heightM": 2.4,
+      "directions": 2
+    },
+    {
+      "quarterTurns": 2,
+      "translation": [
+        11.0,
+        -7.0,
+        3.0
+      ],
+      "radiusM": 0.25,
+      "heightM": 1.75,
+      "directions": 2
+    },
+    {
+      "quarterTurns": 2,
+      "translation": [
+        11.0,
+        -7.0,
+        3.0
+      ],
+      "radiusM": 0.5,
+      "heightM": 2.4,
+      "directions": 2
+    },
+    {
+      "quarterTurns": 3,
+      "translation": [
+        11.0,
+        -7.0,
+        3.0
+      ],
+      "radiusM": 0.25,
+      "heightM": 1.75,
+      "directions": 2
+    },
+    {
+      "quarterTurns": 3,
+      "translation": [
+        11.0,
+        -7.0,
+        3.0
+      ],
+      "radiusM": 0.5,
+      "heightM": 2.4,
+      "directions": 2
+    }
+  ],
+  "negativeCases": [
+    {
+      "case": "finite-floor-outside",
+      "result": "refused"
+    },
+    {
+      "case": "shelf-in-lane",
+      "result": "refused"
+    },
+    {
+      "case": "thin-blocker-between-poses",
+      "result": "refused"
+    },
+    {
+      "case": "body-clear-full-lane-too-low",
+      "result": "refused"
+    },
+    {
+      "case": "positive-tile-seam-gap",
+      "result": "refused"
+    },
+    {
+      "case": "board-is-not-an-extra-standing-floor",
+      "result": "refused"
+    }
+  ],
+  "positiveGapArea": {
+    "numerator": "1",
+    "denominator": "1099511627776",
+    "squareMetres": 9.094947017729282e-13,
+    "positive": true
+  },
+  "ordinaryBody": {
+    "radiusM": 0.25,
+    "heightM": 1.75
+  },
+  "fullLane": {
+    "widthM": 1,
+    "heightM": 2.4
+  },
+  "standingFloors": [
+    "floor-0"
+  ],
+  "shelfFloorsInvented": false,
+  "externalSupport": null,
+  "sourceEffectsExecuted": false,
+  "nativeGameplayProved": false
+}

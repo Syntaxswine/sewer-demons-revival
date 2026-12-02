@@ -1,0 +1,71 @@
+{
+  "phase": "first-bay",
+  "corePinUnchanged": true,
+  "completed": [
+    {
+      "step": "Strict public definitions",
+      "evidence": "Four exact versions and compiler locks"
+    },
+    {
+      "step": "Installed isolated consumer",
+      "evidence": "All465 installed archive files byte-checked outside source ancestry"
+    },
+    {
+      "step": "Headless edit/save/reopen",
+      "evidence": {
+        "instanceId": "f00",
+        "definition": {
+          "id": "lime-kit:floor",
+          "version": "1.0.0"
+        },
+        "operation": "Quarter-turn + translation of unit floor; same footprint, no scaling",
+        "from": {
+          "h": 0,
+          "quarterTurns": 0,
+          "x": 2,
+          "y": 2
+        },
+        "to": {
+          "h": 0,
+          "quarterTurns": 1,
+          "x": 3,
+          "y": 2
+        }
+      }
+    },
+    {
+      "step": "Actual offline meshes and populated clearance",
+      "evidence": "33 imported meshes; ordinary and full lane separate"
+    }
+  ],
+  "pending": [
+    {
+      "step": "Workshop registry and editor commands/history",
+      "owner": "Nautilus Editor",
+      "status": "not implemented"
+    },
+    {
+      "step": "Engine mesh/material presenter",
+      "owner": "Nautilus presentation/UI with Artist map",
+      "actualUnsupportedInput": {
+        "definitionExtraField": "gltf",
+        "refusal": {
+          "case": "arbitrary-gltf-field-in-strict-definition",
+          "code": "INVALID_FIELD",
+          "path": "/"
+        }
+      },
+      "status": "Strict gltf field refuses; separate actual visual map is provided, engine binding unimplemented"
+    },
+    {
+      "step": "Complete kit and 4x4 neutral reuse fixture",
+      "owner": "Artist",
+      "status": "Next bounded phase after this local contract check"
+    },
+    {
+      "step": "Game/native movement/performance/source entry",
+      "owner": "Architect selects later integration",
+      "status": "Not assigned or proved"
+    }
+  ]
+}

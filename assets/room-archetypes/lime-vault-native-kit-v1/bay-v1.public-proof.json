@@ -1,0 +1,198 @@
+{
+  "result": "pass",
+  "scope": "Public headless document authoring, isolated installed exact core; no player runtime or workshop operation",
+  "coreCommit": "5d19e6198b25e14ef98caf8dbad04ba739f96506",
+  "coreArchiveSha256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+  "definitions": [
+    {
+      "id": "lime-kit:floor",
+      "version": "1.0.0",
+      "label": "Native 1 m floor / 0.12 m slab",
+      "profileId": "native-aabb-parts-v1",
+      "parameters": [],
+      "partCount": 1,
+      "source": {
+        "project": "Sewer Demons Revival original Artist kit",
+        "commit": null,
+        "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+        "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+        "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/USAGE.md"
+      },
+      "sha256": "d65b0ef08a77df24c35103b8e7a127f4f38e56a511263e29d82c5e2404c5f488"
+    },
+    {
+      "id": "lime-kit:shelf",
+      "version": "1.0.0",
+      "label": "Native 2 m shelf bay / 3 m posts",
+      "profileId": "native-aabb-parts-v1",
+      "parameters": [],
+      "partCount": 9,
+      "source": {
+        "project": "Sewer Demons Revival original Artist kit",
+        "commit": null,
+        "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+        "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+        "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/USAGE.md"
+      },
+      "sha256": "6066d04d249c4159fa737a673537f07df622fd2b6e26c1ffc44d8eccd88ed545"
+    },
+    {
+      "id": "lime-kit:wall",
+      "version": "1.0.0",
+      "label": "Native 1 x 2 x 0.16 m masonry panel",
+      "profileId": "native-aabb-parts-v1",
+      "parameters": [],
+      "partCount": 1,
+      "source": {
+        "project": "Sewer Demons Revival original Artist kit",
+        "commit": null,
+        "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+        "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+        "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/USAGE.md"
+      },
+      "sha256": "982e26f47a62d560c98717c241570c86072d9a81de5c594cd0e0ad0e0500fd1d"
+    },
+    {
+      "id": "lime-kit:weighted-burst",
+      "version": "1.0.0",
+      "label": "Weighted burst cloth and native dry load",
+      "profileId": "native-aabb-parts-v1",
+      "parameters": [
+        {
+          "id": "mountH",
+          "type": "number",
+          "default": 0,
+          "min": 0,
+          "max": 3,
+          "unit": "metres"
+        }
+      ],
+      "partCount": 2,
+      "source": {
+        "project": "Sewer Demons Revival original Artist kit",
+        "commit": null,
+        "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+        "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+        "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/USAGE.md"
+      },
+      "sha256": "ddc5845bced575d842f65cf0ac635637a1de6ee004b0ec730ca77b72f7cc7ebd"
+    }
+  ],
+  "definitionLocks": [
+    {
+      "id": "lime-kit:floor",
+      "version": "1.0.0",
+      "sha256": "d65b0ef08a77df24c35103b8e7a127f4f38e56a511263e29d82c5e2404c5f488"
+    },
+    {
+      "id": "lime-kit:shelf",
+      "version": "1.0.0",
+      "sha256": "6066d04d249c4159fa737a673537f07df622fd2b6e26c1ffc44d8eccd88ed545"
+    },
+    {
+      "id": "lime-kit:wall",
+      "version": "1.0.0",
+      "sha256": "982e26f47a62d560c98717c241570c86072d9a81de5c594cd0e0ad0e0500fd1d"
+    },
+    {
+      "id": "lime-kit:weighted-burst",
+      "version": "1.0.0",
+      "sha256": "ddc5845bced575d842f65cf0ac635637a1de6ee004b0ec730ca77b72f7cc7ebd"
+    }
+  ],
+  "profileId": "native-quarter-turn-parts-v1",
+  "instances": 8,
+  "definitionCount": 4,
+  "originalSceneId": "scene:079889300359a708403657fc60a6f0fe7d53ee71c097bed7ec064b7e95afff2d",
+  "editedSceneId": "scene:079889300359a708403657fc60a6f0fe7d53ee71c097bed7ec064b7e95afff2d",
+  "bodyProfile": {
+    "radiusM": 0.25,
+    "heightM": 1.75
+  },
+  "fullLaneCheckedSeparately": {
+    "widthM": 1,
+    "heightM": 2.4
+  },
+  "supportedEdit": {
+    "instanceId": "f00",
+    "definition": {
+      "id": "lime-kit:floor",
+      "version": "1.0.0"
+    },
+    "operation": "Quarter-turn + translation of unit floor; same footprint, no scaling",
+    "from": {
+      "h": 0,
+      "quarterTurns": 0,
+      "x": 2,
+      "y": 2
+    },
+    "to": {
+      "h": 0,
+      "quarterTurns": 1,
+      "x": 3,
+      "y": 2
+    }
+  },
+  "serializeReopenByteIdentical": true,
+  "definitionLocksPreserved": true,
+  "onlyOneExplicitFloor": true,
+  "materialIdentityPreserved": true,
+  "resourceHashesVerified": true,
+  "sourceEffectsExecuted": false,
+  "negativeCases": [
+    {
+      "case": "arbitrary-gltf-field-in-strict-definition",
+      "code": "INVALID_FIELD",
+      "path": "/"
+    },
+    {
+      "case": "source-rest-effect-in-generic-definition",
+      "code": "INVALID_FIELD",
+      "path": "/"
+    },
+    {
+      "case": "scaled-instance-labelled-native",
+      "code": "UNSUPPORTED_PART_TRANSFORM",
+      "path": "/instances/0/transform/scale"
+    },
+    {
+      "case": "257-instance-document",
+      "code": "PARTS_LIMIT",
+      "path": "/instances"
+    },
+    {
+      "case": "prop-transform-height-does-not-invent-floor",
+      "code": "MISSING_PART_FLOOR",
+      "path": "/instances/7/transform/h"
+    }
+  ],
+  "liveEditorAvailable": false,
+  "assetLibraryRegistered": false,
+  "meshPresenterBound": false,
+  "intakeGap": {
+    "unsupportedInput": {
+      "definitionExtraField": "gltf",
+      "refusal": {
+        "case": "arbitrary-gltf-field-in-strict-definition",
+        "code": "INVALID_FIELD",
+        "path": "/"
+      }
+    },
+    "remedy": "Engine-owned visual registry/presenter must explicitly bind the package-relative glTF map and mountH placement. Editor owns selection/edit/history/save/reopen UI. This consumer only edits strict plain document data through public open/serialize/compile."
+  },
+  "unchangedLimits": {
+    "bytes": 8000000,
+    "definitions": 64,
+    "partsPerDefinition": 128,
+    "instances": 256,
+    "depth": 8,
+    "parameters": 32,
+    "openings": 32,
+    "holes": 32,
+    "connections": 1024,
+    "renderBindings": 49152,
+    "runtimeActors": 128,
+    "journal": 4096,
+    "hostBytes": 1000000
+  }
+}

@@ -1,0 +1,261 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Artist native kit actual mesh export v1"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "weighted-burst.cloth",
+      "mesh": 0,
+      "extras": {
+        "componentId": "weighted-burst",
+        "queryPartId": "cloth"
+      }
+    },
+    {
+      "name": "weighted-burst.load",
+      "mesh": 1,
+      "extras": {
+        "componentId": "weighted-burst",
+        "queryPartId": "load"
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "weighted-burst.cloth",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "weighted-burst.load",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "weighted-burst.bin",
+      "byteLength": 58392
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4860
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4860,
+      "byteLength": 4860
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9720,
+      "byteLength": 3240
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12960,
+      "byteLength": 8928
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21888,
+      "byteLength": 8316
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 30204,
+      "byteLength": 8316
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 38520,
+      "byteLength": 5544
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 44064,
+      "byteLength": 14328
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 405,
+      "type": "VEC3",
+      "min": [
+        -0.38030895590782166,
+        0.0,
+        -0.3799999952316284
+      ],
+      "max": [
+        0.4612809121608734,
+        0.6600000262260437,
+        0.4446595013141632
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 405,
+      "type": "VEC3",
+      "min": [
+        -0.9952250719070435,
+        -1.0,
+        -1.0
+      ],
+      "max": [
+        0.9833885431289673,
+        0.9867787957191467,
+        0.5002919435501099
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 405,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5125,
+      "count": 2232,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 693,
+      "type": "VEC3",
+      "min": [
+        -0.3164989650249481,
+        0.0,
+        -0.3759978115558624
+      ],
+      "max": [
+        0.3164989650249481,
+        0.4169360101222992,
+        0.3759978115558624
+      ]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 693,
+      "type": "VEC3",
+      "min": [
+        -0.9388845562934875,
+        -1.0,
+        -0.9184491038322449
+      ],
+      "max": [
+        0.9475184679031372,
+        1.0,
+        0.9192557334899902
+      ]
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 693,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 3582,
+      "type": "SCALAR"
+    }
+  ],
+  "materials": [
+    {
+      "name": "lime-kit:lime-powder",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 0
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.96
+      },
+      "normalTexture": {
+        "index": 1,
+        "scale": 1.0
+      },
+      "doubleSided": true
+    },
+    {
+      "name": "lime-kit:rag-cloth",
+      "pbrMetallicRoughness": {
+        "baseColorTexture": {
+          "index": 2
+        },
+        "metallicFactor": 0,
+        "roughnessFactor": 0.96
+      },
+      "normalTexture": {
+        "index": 3,
+        "scale": 1.0
+      },
+      "doubleSided": true
+    }
+  ],
+  "images": [
+    {
+      "uri": "../materials/lime-powder.png"
+    },
+    {
+      "uri": "../materials/lime-powder-normal.png"
+    },
+    {
+      "uri": "../materials/rag-cloth.png"
+    },
+    {
+      "uri": "../materials/rag-cloth-normal.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    },
+    {
+      "source": 1
+    },
+    {
+      "source": 2
+    },
+    {
+      "source": 3
+    }
+  ]
+}

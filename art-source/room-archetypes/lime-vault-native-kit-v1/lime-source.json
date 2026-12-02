@@ -1,0 +1,38 @@
+{
+  "originalFile": {
+    "path": "source/original/twine/0f3451fc69956d68219d75f6c40928527c88e0ae/src/layer3-old-drains.twee",
+    "sha256": "51e15bda4aef283a84ae19f2c8a396ffff23e4b2eb50b3c56c3205a743c308b3",
+    "rawLines": [
+      239,
+      266
+    ]
+  },
+  "selectedImage": {
+    "path": "assets/illustrations/rooms/L3/TheLimeVault-v1.png",
+    "sha256": "aa729398801ca52325215cd166ee030886f9197bb0c1778930943d738463be0a"
+  },
+  "selectedRecord": {
+    "path": "art-source/room-illustrations/L3/TheLimeVault/v1.record.json",
+    "sha256": "5c814c10fa477cff7f38400ffddf61719879648686d7e6e0bf40d7a125757c97"
+  },
+  "originalSourceCode": "<<if $hp lt $maxhp>><<run setup.passTime(setup.REST_TIME)>><</if>><<set $hp to $maxhp>>",
+  "sourceExitAssociations": [
+    {
+      "sourceExitId": "TheLimeVault:exit:1",
+      "targetContentId": "TheChokedArch",
+      "studyPort": "study.return",
+      "externalSupport": null,
+      "crossingBound": false
+    },
+    {
+      "sourceExitId": "TheLimeVault:exit:0",
+      "targetContentId": "TheDeadLetterDrain",
+      "studyPort": "study.far",
+      "externalSupport": null,
+      "crossingBound": false
+    }
+  ],
+  "sourceEffectsExecuted": false,
+  "genericDefinitionsCarryStorySemantics": false,
+  "phase": "First bay is generic, not a source-location binding. Later 4x12 room is separately authored."
+}

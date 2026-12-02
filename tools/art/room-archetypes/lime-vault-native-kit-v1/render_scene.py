@@ -1,0 +1,71 @@
+"""Actual imported component bay. Declared review camera/light only."""
+import sys
+sys.dont_write_bytecode=True
+from pathlib import Path
+sys.path.insert(0,str(Path(__file__).resolve().parent))
+import bpy,json,math,hashlib,struct,zlib
+import numpy as np
+from mathutils import Vector
+from common import *
+from visual import decoded
+VIEWS=[
+ dict(id='bay-eye',label='Inside the actual bay / eye h1.60m',position=[3.35,3.55,1.60],target=[2.85,2.44,1.50],fovDeg=78,clay=False),
+ dict(id='bay-clay',label='Native 2 x 2m bay / 3m shelf / clay',position=[5.8,6.9,5.0],target=[3,2.75,1.45],orthoScale=5.5,clay=True),
+ dict(id='weighted-close',label='Full-size burst cloth and dry load / actual board contact',position=[3.65,3.55,2.02],target=[3,2.48,1.48],fovDeg=52,clay=False)
+]
+LIGHTS=[
+ dict(id='warm-key',position=[1,4.6,5.2],target=[3,2.5,1.2],energy=500,color=[1,.78,.51],size=3.0),
+ dict(id='cool-fill',position=[5.2,4.8,3.6],target=[3,2.5,1.3],energy=100,color=[.64,.76,1],size=3.5)
+]
+def B(p):return Vector((p[0],-p[1],p[2]))
+def normalise_png(path):
+ data=path.read_bytes();need(data[:8]==b'\x89PNG\r\n\x1a\n','PNG signature');out=bytearray(data[:8]);offset=8;idats=[]
+ while offset<len(data):
+  n=struct.unpack('>I',data[offset:offset+4])[0];kind=data[offset+4:offset+8];chunk=data[offset:offset+n+12]
+  need(len(chunk)==n+12 and zlib.crc32(chunk[4:-4])&0xffffffff==struct.unpack('>I',chunk[-4:])[0],'PNG CRC')
+  if kind==b'IDAT':idats.append(chunk[8:-4])
+  if kind not in [b'tEXt',b'eXIf',b'zTXt',b'iTXt']:out.extend(chunk)
+  offset+=n+12
+ path.write_bytes(out);return hashlib.sha256(b''.join(idats)).hexdigest()
+def setup(clay):
+ bpy.ops.object.select_all(action='SELECT');bpy.ops.object.delete(use_global=False)
+ path=OUT/'bay-v1.gltf';expected=decoded(path)
+ bpy.ops.import_scene.gltf(filepath=str(path))
+ objects=[o for o in bpy.context.scene.objects if o.type=='MESH']
+ need(len(objects)==len(expected),'Actual imported mesh count')
+ need(sum(len(o.data.polygons) for o in objects)==sum(len(m['triangles']) for m in expected),'Actual imported triangle count')
+ actual=np.concatenate([np.array([o.matrix_world@v.co for v in o.data.vertices]) for o in objects])
+ vv=np.concatenate([m['vertices'] for m in expected]);vv[:,1]*=-1
+ delta=max(float(np.max(np.abs(actual.min(0)-vv.min(0)))),float(np.max(np.abs(actual.max(0)-vv.max(0)))))
+ need(delta<2e-5,'Blender imported bounds, rendering observation only')
+ need(all(len(o.modifiers)==0 for o in objects),'No renderer-only geometry modifiers')
+ if clay:
+  mat=bpy.data.materials.new('neutral-clay');mat.diffuse_color=(.47,.43,.36,1);mat.use_nodes=True;bs=mat.node_tree.nodes.get('Principled BSDF');bs.inputs['Base Color'].default_value=(.47,.43,.36,1);bs.inputs['Roughness'].default_value=.88
+  for o in objects:
+   for i in range(len(o.data.materials)):o.data.materials[i]=mat
+ scene=bpy.context.scene;scene.render.engine='CYCLES';scene.cycles.device='CPU';scene.cycles.samples=32;scene.cycles.seed=871009;scene.cycles.use_animated_seed=False;scene.cycles.use_adaptive_sampling=False;scene.cycles.use_denoising=True
+ if hasattr(scene.cycles,'denoiser'):scene.cycles.denoiser='OPENIMAGEDENOISE'
+ if hasattr(scene.cycles,'denoising_use_gpu'):scene.cycles.denoising_use_gpu=False
+ scene.cycles.max_bounces=6;scene.cycles.diffuse_bounces=4;scene.cycles.glossy_bounces=2
+ scene.render.threads_mode='FIXED';scene.render.threads=4;scene.render.resolution_x=1200;scene.render.resolution_y=900;scene.render.resolution_percentage=100
+ scene.render.image_settings.file_format='PNG';scene.render.image_settings.color_mode='RGB';scene.render.image_settings.color_depth='8';scene.render.film_transparent=False
+ scene.view_settings.view_transform='AgX';scene.view_settings.look='AgX - Medium High Contrast';scene.view_settings.exposure=0;scene.view_settings.gamma=1
+ world=bpy.data.worlds.new('review-neutral-background');world.use_nodes=True;scene.world=world
+ world.node_tree.nodes['Background'].inputs['Color'].default_value=(.26,.25,.22,1);world.node_tree.nodes['Background'].inputs['Strength'].default_value=.16
+ for light in LIGHTS:
+  lamp=bpy.data.lights.new(light['id'],'AREA');lamp.energy=light['energy'];lamp.color=light['color'];lamp.shape='DISK';lamp.size=light['size']
+  o=bpy.data.objects.new(light['id'],lamp);scene.collection.objects.link(o);o.location=B(light['position']);o.rotation_euler=(B(light['target'])-o.location).to_track_quat('-Z','Y').to_euler()
+ return scene,len(objects),delta
+def main():
+ need(bpy.app.version==(4,5,17) and bpy.app.build_hash==b'2f5ec98689b8','Exact Blender version/build')
+ rows=[];(DOC/'views').mkdir(exist_ok=True)
+ for v in VIEWS:
+  scene,count,delta=setup(v['clay'])
+  camera=bpy.data.cameras.new('actual-size-review-camera');o=bpy.data.objects.new('actual-size-review-camera',camera);scene.collection.objects.link(o);o.location=B(v['position']);o.rotation_euler=(B(v['target'])-o.location).to_track_quat('-Z','Y').to_euler();scene.camera=o
+  camera.clip_start=.03;camera.clip_end=100
+  if 'orthoScale' in v:camera.type='ORTHO';camera.ortho_scale=v['orthoScale']
+  else:camera.type='PERSP';camera.lens_unit='FOV';camera.angle=math.radians(v['fovDeg'])
+  target=DOC/'views'/(v['id']+'.png');scene.render.filepath=str(target);bpy.ops.render.render(write_still=True);idat=normalise_png(target)
+  rows.append(dict(**v,path=target.relative_to(ROOT).as_posix(),sha256=sha(target),pngIdatSha256=idat,resolution=[1200,900],importedMeshCount=count,maximumImportBoundsDeltaM=delta,sourceScene=ref(OUT/'bay-v1.gltf') if 'ref' in globals() else dict(path=(OUT/'bay-v1.gltf').relative_to(ROOT).as_posix(),sha256=sha(OUT/'bay-v1.gltf'))))
+ dump(DOC/'bay-v1.view-provenance.json',dict(renderer='Pinned Blender4.5.17 LTS / Cycles CPU',views=rows,lights=LIGHTS,seed=871009,samples=32,threads=4,geometryModifiers=False,groundReceiverAdded=False,bodyClearanceIsSeparate=True,environment=dict(color=[.26,.25,.22],strength=.16),coordinateConversion='native(x,y,h) -> glTF(x,h,y) -> Blender(x,-y,h)',limits=['Offline actual export views; not an engine presenter/workshop/native-play proof.','No source effects, exterior support or extra walking floor.']))
+if __name__=='__main__':main()

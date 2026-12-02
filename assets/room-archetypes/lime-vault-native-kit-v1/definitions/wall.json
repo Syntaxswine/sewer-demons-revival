@@ -1,0 +1,40 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "lime-kit:wall",
+  "contentVersion": "1.0.0",
+  "label": "Native 1 x 2 x 0.16 m masonry panel",
+  "profileId": "native-aabb-parts-v1",
+  "parameters": [],
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parts": [
+    {
+      "id": "panel",
+      "type": "wall",
+      "floorId": "local",
+      "material": "lime-kit:wall-stone",
+      "axis": "x",
+      "origin": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "lengthM": 1,
+      "heightM": 2,
+      "thicknessM": 0.16,
+      "openings": []
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival original Artist kit",
+    "commit": null,
+    "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+    "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+    "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/USAGE.md"
+  }
+}

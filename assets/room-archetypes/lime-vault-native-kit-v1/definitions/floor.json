@@ -1,0 +1,43 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "lime-kit:floor",
+  "contentVersion": "1.0.0",
+  "label": "Native 1 m floor / 0.12 m slab",
+  "profileId": "native-aabb-parts-v1",
+  "parameters": [],
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parts": [
+    {
+      "id": "deck",
+      "type": "slab",
+      "floorId": "local",
+      "material": "lime-kit:floor-stone",
+      "bounds": {
+        "min": {
+          "x": 0,
+          "y": 0,
+          "h": -0.12
+        },
+        "max": {
+          "x": 1,
+          "y": 1,
+          "h": 0
+        }
+      },
+      "holes": []
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival original Artist kit",
+    "commit": null,
+    "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+    "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+    "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/USAGE.md"
+  }
+}

@@ -1,0 +1,156 @@
+{
+  "renderer": "Pinned Blender4.5.17 LTS / Cycles CPU",
+  "views": [
+    {
+      "id": "bay-eye",
+      "label": "Inside the actual bay / eye h1.60m",
+      "position": [
+        3.35,
+        3.55,
+        1.6
+      ],
+      "target": [
+        2.85,
+        2.44,
+        1.5
+      ],
+      "fovDeg": 78,
+      "clay": false,
+      "path": "docs/art/room-archetypes/lime-vault-native-kit-v1/views/bay-eye.png",
+      "sha256": "dd3b919d16aac5641958607084128500243683de447263554d7c2a7c8c9fba7f",
+      "pngIdatSha256": "b8219b75fc7e7c722cbe7dc71d2306b7fde96d01d9d8f2dbbac5cfe3e39a3941",
+      "resolution": [
+        1200,
+        900
+      ],
+      "importedMeshCount": 33,
+      "maximumImportBoundsDeltaM": 2.9802322387695312e-08,
+      "sourceScene": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/bay-v1.gltf",
+        "sha256": "9d1b45006e59380fbdcc09dd326b98978fd91ef324c2ca297742aa66a4cacec8",
+        "bytes": 60115
+      }
+    },
+    {
+      "id": "bay-clay",
+      "label": "Native 2 x 2m bay / 3m shelf / clay",
+      "position": [
+        5.8,
+        6.9,
+        5.0
+      ],
+      "target": [
+        3,
+        2.75,
+        1.45
+      ],
+      "orthoScale": 5.5,
+      "clay": true,
+      "path": "docs/art/room-archetypes/lime-vault-native-kit-v1/views/bay-clay.png",
+      "sha256": "ef0989ba6cfa403eeb3f983819f7b221b1606a7d267d2e584453fd69c3f65ba2",
+      "pngIdatSha256": "ae8474326e4f74dbdea0ffd8341074d69161ccd94387ba8cd59cc2f1a37fd140",
+      "resolution": [
+        1200,
+        900
+      ],
+      "importedMeshCount": 33,
+      "maximumImportBoundsDeltaM": 2.9802322387695312e-08,
+      "sourceScene": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/bay-v1.gltf",
+        "sha256": "9d1b45006e59380fbdcc09dd326b98978fd91ef324c2ca297742aa66a4cacec8",
+        "bytes": 60115
+      }
+    },
+    {
+      "id": "weighted-close",
+      "label": "Full-size burst cloth and dry load / actual board contact",
+      "position": [
+        3.65,
+        3.55,
+        2.02
+      ],
+      "target": [
+        3,
+        2.48,
+        1.48
+      ],
+      "fovDeg": 52,
+      "clay": false,
+      "path": "docs/art/room-archetypes/lime-vault-native-kit-v1/views/weighted-close.png",
+      "sha256": "2ac9ab247080f1791208b0786cf85685998af8cab4d742d3f91ac8a1ad252e46",
+      "pngIdatSha256": "b0b89be90c20bcec19932d1fb3fcb1880bca58a8b1ccba015d7c42d1fbf88bde",
+      "resolution": [
+        1200,
+        900
+      ],
+      "importedMeshCount": 33,
+      "maximumImportBoundsDeltaM": 2.9802322387695312e-08,
+      "sourceScene": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/bay-v1.gltf",
+        "sha256": "9d1b45006e59380fbdcc09dd326b98978fd91ef324c2ca297742aa66a4cacec8",
+        "bytes": 60115
+      }
+    }
+  ],
+  "lights": [
+    {
+      "id": "warm-key",
+      "position": [
+        1,
+        4.6,
+        5.2
+      ],
+      "target": [
+        3,
+        2.5,
+        1.2
+      ],
+      "energy": 500,
+      "color": [
+        1,
+        0.78,
+        0.51
+      ],
+      "size": 3.0
+    },
+    {
+      "id": "cool-fill",
+      "position": [
+        5.2,
+        4.8,
+        3.6
+      ],
+      "target": [
+        3,
+        2.5,
+        1.3
+      ],
+      "energy": 100,
+      "color": [
+        0.64,
+        0.76,
+        1
+      ],
+      "size": 3.5
+    }
+  ],
+  "seed": 871009,
+  "samples": 32,
+  "threads": 4,
+  "geometryModifiers": false,
+  "groundReceiverAdded": false,
+  "bodyClearanceIsSeparate": true,
+  "environment": {
+    "color": [
+      0.26,
+      0.25,
+      0.22
+    ],
+    "strength": 0.16
+  },
+  "coordinateConversion": "native(x,y,h) -> glTF(x,h,y) -> Blender(x,-y,h)",
+  "limits": [
+    "Offline actual export views; not an engine presenter/workshop/native-play proof.",
+    "No source effects, exterior support or extra walking floor."
+  ]
+}

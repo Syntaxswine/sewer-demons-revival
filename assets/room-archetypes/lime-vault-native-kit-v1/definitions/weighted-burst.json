@@ -1,0 +1,85 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "lime-kit:weighted-burst",
+  "contentVersion": "1.0.0",
+  "label": "Weighted burst cloth and native dry load",
+  "profileId": "native-aabb-parts-v1",
+  "parameters": [
+    {
+      "id": "mountH",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "unit": "metres"
+    }
+  ],
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parts": [
+    {
+      "id": "cloth",
+      "type": "solid",
+      "floorId": "local",
+      "material": "lime-kit:rag-cloth",
+      "bounds": {
+        "min": {
+          "x": -0.38030895590782166,
+          "y": -0.3799999952316284,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.4612809121608734,
+          "y": 0.4446595013141632,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.6600000262260437
+          }
+        }
+      }
+    },
+    {
+      "id": "load",
+      "type": "solid",
+      "floorId": "local",
+      "material": "lime-kit:lime-powder",
+      "bounds": {
+        "min": {
+          "x": -0.3164989650249481,
+          "y": -0.3759978115558624,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.3164989650249481,
+          "y": 0.3759978115558624,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.4169360101222992
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival original Artist kit",
+    "commit": null,
+    "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+    "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+    "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/USAGE.md"
+  }
+}

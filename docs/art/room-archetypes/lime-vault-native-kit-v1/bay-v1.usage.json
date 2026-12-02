@@ -1,0 +1,45 @@
+{
+  "id": "lime-vault-native-kit-v1",
+  "phase": "representative-bay",
+  "units": "metres",
+  "horizontalGridM": 1,
+  "coordinateConversion": "native(x,y,h) -> glTF(x,h,y), reflected basis with reversed index winding; exact proper quarter-turn instance matrices",
+  "bodyProfile": {
+    "radiusM": 0.25,
+    "heightM": 1.75
+  },
+  "fullLaneProfile": {
+    "widthM": 1,
+    "heightM": 2.4
+  },
+  "coreCommit": "5d19e6198b25e14ef98caf8dbad04ba739f96506",
+  "coreArchiveSha256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+  "publicImports": [
+    "@nautilus-engine/core/parts",
+    "@nautilus-engine/core/world"
+  ],
+  "supportedOperations": [
+    "discover/open exact definitions",
+    "compile strict document",
+    "plain supported transform edit then public open",
+    "serialize/reopen/recompile",
+    "package-relative actual mesh/material loading"
+  ],
+  "requiredBindings": [
+    {
+      "owner": "Nautilus Editor",
+      "missing": "Workshop library selection, edit/history and save/reopen UI"
+    },
+    {
+      "owner": "Nautilus presentation/UI with Artist map",
+      "missing": "Engine curved mesh/material presenter",
+      "actualInput": "Separate glTF/component map plus mountH translation"
+    }
+  ],
+  "limits": [
+    "First four definitions/eight placed instances only; complete kit and neutral fixture remain pending.",
+    "No source action, rest/HP, exterior support, gameplay or performance adoption.",
+    "Headless plain-data edit is not a live workshop operation."
+  ],
+  "consumer": "node consume.mjs KIT_ROOT assets/room-archetypes/lime-vault-native-kit-v1/bay-v1.manifest.json OUTPUT"
+}
