@@ -46,6 +46,11 @@ It uses the approved visual test to build measured native parts, editable
 assemblies and an independent reuse example. Workshop registration and gameplay
 adoption remain explicit integration steps.
 
+The [first native shelf bay](docs/reviews/2026-12-02-a6-native-kit-bay.md) supplies
+four reusable definitions with a checked public edit/save/reopen workflow and
+complete visual-resource verification. The remaining kit and both example
+assemblies are in progress.
+
 The foundation project is [reusable room archetypes](docs/projects/reusable-rooms.md).
 Artist builds source-linked form/material families and a small measured shell kit;
 Coder builds a separate seeded physical assembler with story/port validation;
