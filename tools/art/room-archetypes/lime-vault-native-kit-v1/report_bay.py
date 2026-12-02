@@ -34,12 +34,12 @@ def costs():
  for p in sorted(paths):
   if p.suffix=='.png':
    with Image.open(p) as im:images.append(dict(**ref(p),resolution=list(im.size),decodedPixelBytes=im.width*im.height*len(im.getbands())))
- manifest=read(OUT/'bay-v1.manifest.json');metadata=[OUT/'bay-v1.manifest.json',OUT/'bay-v1.parts.json',*sorted((OUT/'definitions').glob('*.json'))]
+ manifest=read(OUT/'bay-v1.manifest.json');inventory=read(SRC/'bay-v1.source-inventory.json');metadata=[OUT/'bay-v1.manifest.json',OUT/'bay-v1.parts.json',*(ROOT/c['definition']['path'] for c in manifest['components'])]
  d=dict(scope='Exact encoded asset/JSON/source costs; no CPU/FPS/memory inference',phase='first-bay-only',
   visualReachableResources=[ref(p) for p in sorted(paths)],fullVisualReachableBytes=sum(p.stat().st_size for p in paths),buffers=buffers,images=images,
   nativeMetadata=[ref(p) for p in metadata],nativeMetadataBytes=sum(p.stat().st_size for p in metadata),
-  editableSourceBytes=sum(p.stat().st_size for p in SRC.rglob('*') if p.is_file()),
-  reproductionCodeBytes=sum(p.stat().st_size for p in Path(__file__).parent.iterdir() if p.is_file()),
+  editableSourceBytes=sum((ROOT/p).stat().st_size for p in inventory['sourcePaths']),
+  reproductionCodeBytes=sum((ROOT/p).stat().st_size for p in inventory['toolPaths']),
   denseUniqueTriangles=sum(c['denseTriangles'] for c in manifest['components']),productionUniqueTriangles=sum(c['productionTriangles'] for c in manifest['components']),
   drawnTriangles=sum(scene['accessors'][p['indices']]['count']//3 for m in scene['meshes'] for p in m['primitives']),
   componentMetrics=manifest['components'],unusedMaterialResources=[ref(p) for p in sorted((OUT/'materials').glob('*.png')) if p not in paths],
