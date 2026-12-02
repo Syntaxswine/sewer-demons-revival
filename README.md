@@ -40,7 +40,13 @@ links each picture to its original description, prompt, references and revisions
 This is not a count of independent physical rooms; co-located scenes and source
 states remain distinct narrative identities. Final human art approval remains open.
 
-The active project is [reusable room archetypes](docs/projects/reusable-rooms.md).
+New content follows the [native creative workflow](docs/projects/native-content-production.md),
+starting with a [LimeVault masonry and storage kit](docs/contracts/lime-vault-native-kit-v1.md).
+It uses the approved visual test to build measured native parts, editable
+assemblies and an independent reuse example. Workshop registration and gameplay
+adoption remain explicit integration steps.
+
+The foundation project is [reusable room archetypes](docs/projects/reusable-rooms.md).
 Artist builds source-linked form/material families and a small measured shell kit;
 Coder builds a separate seeded physical assembler with story/port validation;
 UI builds pure review projections and an offline inspection report. The
