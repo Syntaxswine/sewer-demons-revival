@@ -1,6 +1,6 @@
 // Small offline consumer. Only public package imports; no workshop/mesh-provider claim.
 import assert from 'node:assert/strict';
-import {readFileSync,writeFileSync,mkdirSync} from 'node:fs';
+import {readFileSync,writeFileSync,mkdirSync,rmSync} from 'node:fs';
 import {resolve,join,relative,sep} from 'node:path';
 import {createHash} from 'node:crypto';
 import {createWorld} from '@nautilus-engine/core/world';
@@ -8,16 +8,19 @@ import {
  openPartDefinition,openPartsDocument,createPartsDocument,serializePartsDocument,
  discoverPartDefinitions,compileParts,PARTS_LIMITS
 } from '@nautilus-engine/core/parts';
+import {verifyVisualClosure} from './visual-closure.mjs';
 const [kitArg,manifestArg,outArg]=process.argv.slice(2);
 assert.ok(kitArg&&manifestArg&&outArg,'node consume.mjs KIT_ROOT MANIFEST_RELATIVE OUT');
 const kit=resolve(kitArg),out=resolve(outArg);mkdirSync(out,{recursive:true});
+rmSync(join(out,'report.json'),{force:true}); // Never leave a stale success report after a refused replay.
 const hash=b=>createHash('sha256').update(b).digest('hex');
 const read=p=>JSON.parse(readFileSync(p,'utf8'));
 function bound(path){const p=resolve(kit,path);assert.ok(p.startsWith(kit+sep));return p;}
 function resource(ref){const b=readFileSync(bound(ref.path));assert.equal(hash(b),ref.sha256,'Exact package-relative resource '+ref.path);return b;}
 const manifest=read(bound(manifestArg)),recipe=JSON.parse(resource(manifest.recipe));
 const definitions=manifest.components.map(c=>{const d=openPartDefinition(JSON.parse(resource(c.definition)));assert.equal(d.id,c.id);assert.equal(d.contentVersion,c.contentVersion);return d;});
-for(const c of manifest.components)resource(c.visual);
+const closure=read(bound(manifestArg.replace(/\.manifest\.json$/,'.visual-closure.json')));
+const visualClosure=verifyVisualClosure(kit,manifest,closure);
 for(const pair of manifest.materialOrigins)resource(pair.copy);
 const before=JSON.stringify(definitions);
 const discovery=discoverPartDefinitions(definitions);
@@ -67,7 +70,7 @@ const report={result:'pass',scope:'Public headless document authoring, isolated 
  bodyProfile:recipe.bodyProfile,fullLaneCheckedSeparately:recipe.laneProfile,
  supportedEdit:{instanceId:floor.id,definition:floor.definition,operation:'Quarter-turn + translation of unit floor; same footprint, no scaling',from:oldTransform,to:floor.transform},
  serializeReopenByteIdentical:true,definitionLocksPreserved:true,onlyOneExplicitFloor:true,
- materialIdentityPreserved:true,resourceHashesVerified:true,sourceEffectsExecuted:false,
+ materialIdentityPreserved:true,resourceHashesVerified:true,visualClosure,sourceEffectsExecuted:false,
  negativeCases:refusals,liveEditorAvailable:false,assetLibraryRegistered:false,meshPresenterBound:false,
  intakeGap:{unsupportedInput:{definitionExtraField:'gltf',refusal:refusals[0]},
  remedy:'Engine-owned visual registry/presenter must explicitly bind the package-relative glTF map and mountH placement. Editor owns selection/edit/history/save/reopen UI. This consumer only edits strict plain document data through public open/serialize/compile.'},

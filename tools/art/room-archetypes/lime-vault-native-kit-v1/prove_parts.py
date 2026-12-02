@@ -39,7 +39,7 @@ def main():
  for prefix in ['art-source/room-archetypes','assets/room-archetypes','docs/art/room-archetypes','tools/art/room-archetypes']:
   target=kit/prefix/NAME;target.parent.mkdir(parents=True,exist_ok=True);shutil.copytree(ROOT/prefix/NAME,target)
  dump(consumer/'package.json',dict(name='lime-native-isolated-consumer',private=True,type='module'))
- shutil.copyfile(Path(__file__).with_name('consume.mjs'),consumer/'consume.mjs')
+ for script in ['consume.mjs','visual-closure.mjs','closure-controls.mjs']:shutil.copyfile(Path(__file__).with_name(script),consumer/script)
  run([shutil.which('npm.cmd'),'install','--offline','--ignore-scripts','--package-lock=false','--no-audit','--no-fund',str(archive)],'install')
  installed=consumer/'node_modules/@nautilus-engine/core';checked=[]
  with tarfile.open(archive) as tar:
@@ -52,6 +52,8 @@ def main():
  need(provenance['source']['commit']==CORE_COMMIT and provenance['source']['dirty'] is False,'Exact public provenance')
  need(provenance['source']['payloadSHA256']=='16f0c5688a86ac6a84a65db192b0b2b14067df533c54863f18e2589785e77210','Accepted payload')
  run(['node','consume.mjs','kit',f'assets/room-archetypes/{NAME}/{phase}.manifest.json','result'],'consumer')
+ run(['node','closure-controls.mjs','kit',f'assets/room-archetypes/{NAME}/{phase}.manifest.json','closure-results'],'closure-controls')
+ shutil.copyfile(consumer/'closure-results/closure-controls.json',OUT/(phase+'.visual-closure-controls.json'))
  mapping={'document.json':'.parts.json','edited-document.json':'.edited.parts.json','reopened-document.json':'.reopened.parts.json','compiled-scene.json':'.compiled.json','edited-compiled-scene.json':'.edited.compiled.json','report.json':'.public-proof.json'}
  for name,suffix in mapping.items():shutil.copyfile(consumer/'result'/name,OUT/(phase+suffix))
  dump(OUT/(phase+'.installed-core.json'),dict(result='pass',coreCommit=CORE_COMMIT,archiveSha256=CORE_SHA,installedFiles=checked,publicImports=['@nautilus-engine/core/parts','@nautilus-engine/core/world'],outsideSourceAncestry=True,offlineInstall=True,ignoreInstallScripts=True,workerRuntimeImported=False))
