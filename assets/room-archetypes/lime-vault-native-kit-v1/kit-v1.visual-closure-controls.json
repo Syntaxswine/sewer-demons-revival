@@ -1,0 +1,39 @@
+{
+  "result": "pass",
+  "actualConsumerInvoked": true,
+  "controls": [
+    {
+      "case": "original-control",
+      "expected": "pass",
+      "exitCode": 0,
+      "noFalseSuccessReport": null
+    },
+    {
+      "case": "positions-translated-quarter-metre",
+      "expected": "VISUAL_RESOURCE_HASH",
+      "exitCode": 1,
+      "noFalseSuccessReport": true
+    },
+    {
+      "case": "stale-success-report",
+      "expected": "VISUAL_RESOURCE_HASH",
+      "exitCode": 1,
+      "noFalseSuccessReport": true
+    },
+    {
+      "case": "missing-floor-buffer",
+      "expected": "VISUAL_RESOURCE_MISSING",
+      "exitCode": 1,
+      "noFalseSuccessReport": true
+    },
+    {
+      "case": "restored-control",
+      "expected": "pass",
+      "exitCode": 0,
+      "noFalseSuccessReport": null
+    }
+  ],
+  "restoredBytesIdentical": true,
+  "nativeSceneIdAndDefinitionLocksUnchanged": true,
+  "retainedHelpers": []
+}

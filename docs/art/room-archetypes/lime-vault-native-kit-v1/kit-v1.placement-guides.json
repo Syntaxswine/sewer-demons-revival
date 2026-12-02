@@ -1,0 +1,903 @@
+{
+  "kind": "artist-native-placement-guides-v1",
+  "schemaOwner": "Artist documentation only",
+  "units": "metres",
+  "frame": "Native x,y,h; exact proper quarter turns and translations; no scale/mirror",
+  "scope": "External placement/load guides for the twelve fixed component definitions. This file is not a nautilus-part-definition field, engine Anchor record, registered editor command, travel port or source-entry grant.",
+  "coreConsumesThisDocument": false,
+  "standingSupport": "Only actual floor tiles. Shelf, roof and prop guides do not create walking floors.",
+  "materialUvPolicy": {
+    "instanceUvScale": false,
+    "unitTileShelfAndWallBacking": "Authored metric planar UVs, 0.5 repeats per metre",
+    "customClosure": "Authored projected UVs, 0.4 repeats per metre",
+    "archEndFaces": "Authored projected UVs, 0.33 repeats per metre",
+    "chippedStone": "Authored 0.65 repeats per metre projected faces",
+    "vault": "Authored longitudinal y*0.33 and angular t*0.55 charts, retained per fixed component",
+    "cloth": "Original full-native-size sewn-sheet charts; literal UV streams retained",
+    "nativeSizePreserved": true
+  },
+  "components": [
+    {
+      "definitionId": "lime-kit:floor",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/floor.gltf",
+        "sha256": "964f13052dc49cf5047b3995d1e9877a267d7a01f923fd721986c8eaa579e0e2",
+        "bytes": 2318
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": -0.11999999731779099
+        },
+        "max": {
+          "x": 1.0,
+          "y": 1.0,
+          "h": 0.0
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "corner-00",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Actual unit-tile top corner",
+          "standingPermission": false,
+          "surface": "Real flat support when the tile is placed; complete body support still requires the assembled union"
+        },
+        {
+          "id": "corner-10",
+          "nativePoint": [
+            1,
+            0,
+            0
+          ],
+          "role": "Actual unit-tile top corner",
+          "standingPermission": false,
+          "surface": "Real flat support when the tile is placed; complete body support still requires the assembled union"
+        },
+        {
+          "id": "corner-01",
+          "nativePoint": [
+            0,
+            1,
+            0
+          ],
+          "role": "Actual unit-tile top corner",
+          "standingPermission": false,
+          "surface": "Real flat support when the tile is placed; complete body support still requires the assembled union"
+        },
+        {
+          "id": "corner-11",
+          "nativePoint": [
+            1,
+            1,
+            0
+          ],
+          "role": "Actual unit-tile top corner",
+          "standingPermission": false,
+          "surface": "Real flat support when the tile is placed; complete body support still requires the assembled union"
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:wall",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/wall.gltf",
+        "sha256": "cb5fdc8ae4b901e24b53471c475b8c6360427ba6b88b9ba486471bf578d6224d",
+        "bytes": 15218
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": 0.0,
+          "y": -0.0785159170627594,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.0,
+          "y": 0.07899214327335358,
+          "h": 2.0
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "run-start",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Ground-level run centreline start",
+          "standingPermission": false
+        },
+        {
+          "id": "run-end",
+          "nativePoint": [
+            1,
+            0,
+            0
+          ],
+          "role": "Ground-level run centreline end",
+          "standingPermission": false
+        },
+        {
+          "id": "top-centre",
+          "nativePoint": [
+            0.5,
+            0,
+            2
+          ],
+          "role": "Standard 2m panel top",
+          "standingPermission": false
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:shelf",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/shelf.gltf",
+        "sha256": "34c9807c39552e9990a311170fc49e1c45ef4c93f42fc4892ce3d1bb7e263bfe",
+        "bytes": 14318
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.0,
+          "y": 0.8500000238418579,
+          "h": 3.0
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "board.0-load-datum",
+          "nativePoint": [
+            1,
+            0.425,
+            0.20000000298023224
+          ],
+          "role": "Measured board loading plane",
+          "standingPermission": false,
+          "decodedSurfaceH": 0.20000000298023224,
+          "projectedBoardBounds": {
+            "min": [
+              0.09000000357627869,
+              0.0
+            ],
+            "max": [
+              1.909999966621399,
+              0.8500000238418579
+            ]
+          },
+          "mountOperation": "Set the prop mountH parameter and its visual translation to this actual decoded height. Check the entire projected footprint.",
+          "supportsStandingFloor": false
+        },
+        {
+          "id": "board.1-load-datum",
+          "nativePoint": [
+            1,
+            0.425,
+            1.2000000476837158
+          ],
+          "role": "Measured board loading plane",
+          "standingPermission": false,
+          "decodedSurfaceH": 1.2000000476837158,
+          "projectedBoardBounds": {
+            "min": [
+              0.09000000357627869,
+              0.0
+            ],
+            "max": [
+              1.909999966621399,
+              0.8500000238418579
+            ]
+          },
+          "mountOperation": "Set the prop mountH parameter and its visual translation to this actual decoded height. Check the entire projected footprint.",
+          "supportsStandingFloor": false
+        },
+        {
+          "id": "board.2-load-datum",
+          "nativePoint": [
+            1,
+            0.425,
+            2.200000047683716
+          ],
+          "role": "Measured board loading plane",
+          "standingPermission": false,
+          "decodedSurfaceH": 2.200000047683716,
+          "projectedBoardBounds": {
+            "min": [
+              0.09000000357627869,
+              0.0
+            ],
+            "max": [
+              1.909999966621399,
+              0.8500000238418579
+            ]
+          },
+          "mountOperation": "Set the prop mountH parameter and its visual translation to this actual decoded height. Check the entire projected footprint.",
+          "supportsStandingFloor": false
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:weighted-burst",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/weighted-burst.gltf",
+        "sha256": "6ca4230a456977df5e99f9e00d3a44a21f2e9ba5923fffec993ce7783b1cbc30",
+        "bytes": 4579
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": -0.38030895590782166,
+          "y": -0.3799999952316284,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.4612809121608734,
+          "y": 0.4446595013141632,
+          "h": 0.6600000262260437
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "mount-datum",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Native bottom mounting datum; not necessarily a contact vertex",
+          "standingPermission": false,
+          "requiresActualBacking": true,
+          "mountParameter": "mountH"
+        },
+        {
+          "id": "weighted-burst.cloth-lowest",
+          "nativePoint": [
+            -0.10105051100254059,
+            -0.3799999952316284,
+            0.0
+          ],
+          "role": "One actual lowest vertex; full projected backing checked separately",
+          "standingPermission": false,
+          "actualLowestH": 0.0,
+          "lowestVertexCount": 96
+        },
+        {
+          "id": "weighted-burst.load-lowest",
+          "nativePoint": [
+            -0.31582894921302795,
+            -0.3744766414165497,
+            0.0
+          ],
+          "role": "One actual lowest vertex; full projected backing checked separately",
+          "standingPermission": false,
+          "actualLowestH": 0.0,
+          "lowestVertexCount": 189
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:wall-upper",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/wall-upper.gltf",
+        "sha256": "de081942996b328739b89f83535d1569b46d1445f4e3aaa180cf45e8bd059ebd",
+        "bytes": 8841
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": 0.0,
+          "y": -0.0781552866101265,
+          "h": 2.0
+        },
+        "max": {
+          "x": 1.0,
+          "y": 0.07899214327335358,
+          "h": 3.0
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "course-bottom",
+          "nativePoint": [
+            0.5,
+            0,
+            2
+          ],
+          "role": "Custom upper course underside",
+          "standingPermission": false
+        },
+        {
+          "id": "course-top",
+          "nativePoint": [
+            0.5,
+            0,
+            3
+          ],
+          "role": "Custom upper course top; not a new floor",
+          "standingPermission": false
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:vault-span4",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/vault-span4.gltf",
+        "sha256": "d3e82e65e1a0dbb65dd430988a74787e9ad5f19fb2a4530c9d7386e38f08fc57",
+        "bytes": 17847
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": -0.18000000715255737,
+          "y": 0.0,
+          "h": 3.0
+        },
+        "max": {
+          "x": 4.179999828338623,
+          "y": 1.0,
+          "h": 4.578210353851318
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "left-spring",
+          "nativePoint": [
+            0,
+            0.5,
+            3
+          ],
+          "role": "Four-metre inner spring-span endpoint",
+          "standingPermission": false
+        },
+        {
+          "id": "right-spring",
+          "nativePoint": [
+            4,
+            0.5,
+            3
+          ],
+          "role": "Four-metre inner spring-span endpoint",
+          "standingPermission": false
+        },
+        {
+          "id": "centre-inner-chord",
+          "nativePoint": [
+            2,
+            0.5,
+            4.398414134979248
+          ],
+          "role": "Actual decoded inner ceiling chord at the centre",
+          "standingPermission": false,
+          "analyticCrownH": 4.4,
+          "collisionProof": "This point is a placement guide, not a complete body/headroom certificate"
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:shelf-tall",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/shelf-tall.gltf",
+        "sha256": "87075a8b736291e7cc9a2468447c32076934462be75fffe02a7069bb73a86c9f",
+        "bytes": 17457
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": 0.0,
+          "y": 0.0,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.0,
+          "y": 0.8500000238418579,
+          "h": 3.5999999046325684
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "board.0-load-datum",
+          "nativePoint": [
+            1,
+            0.425,
+            0.20000000298023224
+          ],
+          "role": "Measured board loading plane",
+          "standingPermission": false,
+          "decodedSurfaceH": 0.20000000298023224,
+          "projectedBoardBounds": {
+            "min": [
+              0.09000000357627869,
+              0.0
+            ],
+            "max": [
+              1.909999966621399,
+              0.8500000238418579
+            ]
+          },
+          "mountOperation": "Set the prop mountH parameter and its visual translation to this actual decoded height. Check the entire projected footprint.",
+          "supportsStandingFloor": false
+        },
+        {
+          "id": "board.1-load-datum",
+          "nativePoint": [
+            1,
+            0.425,
+            1.2000000476837158
+          ],
+          "role": "Measured board loading plane",
+          "standingPermission": false,
+          "decodedSurfaceH": 1.2000000476837158,
+          "projectedBoardBounds": {
+            "min": [
+              0.09000000357627869,
+              0.0
+            ],
+            "max": [
+              1.909999966621399,
+              0.8500000238418579
+            ]
+          },
+          "mountOperation": "Set the prop mountH parameter and its visual translation to this actual decoded height. Check the entire projected footprint.",
+          "supportsStandingFloor": false
+        },
+        {
+          "id": "board.2-load-datum",
+          "nativePoint": [
+            1,
+            0.425,
+            2.200000047683716
+          ],
+          "role": "Measured board loading plane",
+          "standingPermission": false,
+          "decodedSurfaceH": 2.200000047683716,
+          "projectedBoardBounds": {
+            "min": [
+              0.09000000357627869,
+              0.0
+            ],
+            "max": [
+              1.909999966621399,
+              0.8500000238418579
+            ]
+          },
+          "mountOperation": "Set the prop mountH parameter and its visual translation to this actual decoded height. Check the entire projected footprint.",
+          "supportsStandingFloor": false
+        },
+        {
+          "id": "board.3-load-datum",
+          "nativePoint": [
+            1,
+            0.425,
+            3.0
+          ],
+          "role": "Measured board loading plane",
+          "standingPermission": false,
+          "decodedSurfaceH": 3.0,
+          "projectedBoardBounds": {
+            "min": [
+              0.09000000357627869,
+              0.0
+            ],
+            "max": [
+              1.909999966621399,
+              0.8500000238418579
+            ]
+          },
+          "mountOperation": "Set the prop mountH parameter and its visual translation to this actual decoded height. Check the entire projected footprint.",
+          "supportsStandingFloor": false
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:closure-span4",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/closure-span4.gltf",
+        "sha256": "b145844c1a67ac92e531fab366d0e03657ea59a90015a22f547980950dcb43e4",
+        "bytes": 5861
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": 0.0,
+          "y": -0.07999999821186066,
+          "h": 0.0
+        },
+        "max": {
+          "x": 4.0,
+          "y": 0.07999999821186066,
+          "h": 4.3940277099609375
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "opening-centreline",
+          "nativePoint": [
+            2,
+            0,
+            0
+          ],
+          "role": "Static opening centreline; actual floor must be supplied separately",
+          "standingPermission": false,
+          "nominalPlaneY": 0,
+          "clearRectangularWidthM": 1.5,
+          "decodedClearRectangularHeightM": 2.5999999046325684,
+          "nativeTravelPort": false,
+          "sourceExitBinding": false
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:hardened-bag",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/hardened-bag.gltf",
+        "sha256": "137b87b07e02ed544051e92ac5a00f764900f8ca7bbb46a6a1bf87a30e1ac280",
+        "bytes": 2491
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": -0.39630886912345886,
+          "y": -0.3446173071861267,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.35429954528808594,
+          "y": 0.3442137837409973,
+          "h": 0.519454836845398
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "mount-datum",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Native bottom mounting datum; not necessarily a contact vertex",
+          "standingPermission": false,
+          "requiresActualBacking": true,
+          "mountParameter": "mountH"
+        },
+        {
+          "id": "hardened-bag.body-lowest",
+          "nativePoint": [
+            0.29600000381469727,
+            0.0,
+            0.0
+          ],
+          "role": "One actual lowest vertex; full projected backing checked separately",
+          "standingPermission": false,
+          "actualLowestH": 0.0,
+          "lowestVertexCount": 43
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:weighted-closed",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/weighted-closed.gltf",
+        "sha256": "5e08723cec6cc7db4e8fde057d88d12536b5be5c57f3eb25888e0217b8300d19",
+        "bytes": 2528
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": -0.3660169243812561,
+          "y": -0.33132123947143555,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.3660169243812561,
+          "y": 0.33132123947143555,
+          "h": 0.4888777434825897
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "mount-datum",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Native bottom mounting datum; not necessarily a contact vertex",
+          "standingPermission": false,
+          "requiresActualBacking": true,
+          "mountParameter": "mountH"
+        },
+        {
+          "id": "weighted-closed.body-lowest",
+          "nativePoint": [
+            -0.28820401430130005,
+            -0.2867000102996826,
+            0.0
+          ],
+          "role": "One actual lowest vertex; full projected backing checked separately",
+          "standingPermission": false,
+          "actualLowestH": 0.0,
+          "lowestVertexCount": 104
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:empty-cloth",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/empty-cloth.gltf",
+        "sha256": "2c2eb8622000f306a1a0b894d347bccbf96d24ab917e2bff7cdd6118f486d2da",
+        "bytes": 2491
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": -0.4300000071525574,
+          "y": -0.33500000834465027,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.4300000071525574,
+          "y": 0.2660871148109436,
+          "h": 0.12003504484891891
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "mount-datum",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Native bottom mounting datum; not necessarily a contact vertex",
+          "standingPermission": false,
+          "requiresActualBacking": true,
+          "mountParameter": "mountH"
+        },
+        {
+          "id": "empty-cloth.folded-lowest",
+          "nativePoint": [
+            -0.17325250804424286,
+            0.0,
+            0.0
+          ],
+          "role": "One actual lowest vertex; full projected backing checked separately",
+          "standingPermission": false,
+          "actualLowestH": 0.0,
+          "lowestVertexCount": 1
+        }
+      ]
+    },
+    {
+      "definitionId": "lime-kit:connected-deposit",
+      "contentVersion": "1.0.0",
+      "visual": {
+        "path": "assets/room-archetypes/lime-vault-native-kit-v1/components/connected-deposit.gltf",
+        "sha256": "2bd2260e2726c35409b67e86ed6fb17cb770a09c16e0a4ef517fcbb2bed5145b",
+        "bytes": 5786
+      },
+      "nativePivot": {
+        "x": 0,
+        "y": 0,
+        "h": 0
+      },
+      "actualBounds": {
+        "min": {
+          "x": -0.3537338078022003,
+          "y": -0.7916243076324463,
+          "h": -0.0020000000949949026
+        },
+        "max": {
+          "x": 0.43613582849502563,
+          "y": 0.7916243076324463,
+          "h": 0.36460432410240173
+        }
+      },
+      "guides": [
+        {
+          "id": "native-origin",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Unscaled template placement datum; proper quarter-turns only",
+          "standingPermission": false
+        },
+        {
+          "id": "ground-datum",
+          "nativePoint": [
+            0,
+            0,
+            0
+          ],
+          "role": "Seat at the real floor surface",
+          "standingPermission": false,
+          "nominalBaseH": -0.002,
+          "decodedBaseH": -0.0020000000949949026,
+          "standingSupport": false,
+          "requiresFiniteFloorUnderWholeFootprint": true
+        }
+      ]
+    }
+  ],
+  "unboundConnections": true,
+  "sourceSemanticsOutsideGenericParts": true
+}

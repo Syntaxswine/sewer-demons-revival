@@ -1,0 +1,59 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "lime-kit:empty-cloth",
+  "contentVersion": "1.0.0",
+  "label": "Collapsed torn cloth / explicit bottom pivot",
+  "profileId": "native-aabb-parts-v1",
+  "parameters": [
+    {
+      "id": "mountH",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "unit": "metres"
+    }
+  ],
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parts": [
+    {
+      "id": "p0",
+      "type": "solid",
+      "floorId": "local",
+      "material": "lime-kit:rag-cloth",
+      "bounds": {
+        "min": {
+          "x": -0.4300000071525574,
+          "y": -0.33500000834465027,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.4300000071525574,
+          "y": 0.2660871148109436,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.12003504484891891
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival original Artist kit",
+    "commit": null,
+    "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+    "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+    "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/COMPLETE-USAGE.md"
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "lime-kit:hardened-bag",
+  "contentVersion": "1.0.0",
+  "label": "Native full-size set-in-its-load bag",
+  "profileId": "native-aabb-parts-v1",
+  "parameters": [
+    {
+      "id": "mountH",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "unit": "metres"
+    }
+  ],
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parts": [
+    {
+      "id": "p0",
+      "type": "solid",
+      "floorId": "local",
+      "material": "lime-kit:hard-lime",
+      "bounds": {
+        "min": {
+          "x": -0.39630886912345886,
+          "y": -0.3446173071861267,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.35429954528808594,
+          "y": 0.3442137837409973,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.519454836845398
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival original Artist kit",
+    "commit": null,
+    "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+    "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+    "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/COMPLETE-USAGE.md"
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "lime-kit:weighted-burst",
+  "contentVersion": "1.1.0",
+  "label": "Weighted burst cloth and native dry load / full-kit visual v2 geometry",
+  "profileId": "native-aabb-parts-v1",
+  "parameters": [
+    {
+      "id": "mountH",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "unit": "metres"
+    }
+  ],
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parts": [
+    {
+      "id": "cloth",
+      "type": "solid",
+      "floorId": "local",
+      "material": "lime-kit:rag-cloth",
+      "bounds": {
+        "min": {
+          "x": -0.39774084091186523,
+          "y": -0.25999999046325684,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.30794069170951843,
+          "y": 0.3246594965457916,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.6800000071525574
+          }
+        }
+      }
+    },
+    {
+      "id": "load",
+      "type": "solid",
+      "floorId": "local",
+      "material": "lime-kit:lime-powder",
+      "bounds": {
+        "min": {
+          "x": -0.2331683486700058,
+          "y": -0.2374872863292694,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.2331683486700058,
+          "y": 0.2374872863292694,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.251351535320282
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival original Artist kit",
+    "commit": null,
+    "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+    "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+    "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/USAGE.md"
+  }
+}

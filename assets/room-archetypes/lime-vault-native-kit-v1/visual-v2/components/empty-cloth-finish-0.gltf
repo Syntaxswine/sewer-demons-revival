@@ -1,0 +1,154 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Artist native kit full finish v2"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "empty-cloth.folded",
+      "mesh": 0,
+      "extras": {
+        "componentId": "empty-cloth",
+        "visualVariant": "empty-cloth-finish-0",
+        "queryPartId": "p0"
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "empty-cloth.folded",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "empty-cloth-finish-0.bin",
+      "byteLength": 23064
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 5184
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 5184,
+      "byteLength": 5184
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 10368,
+      "byteLength": 3456
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 13824,
+      "byteLength": 9240
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 432,
+      "type": "VEC3",
+      "min": [
+        -0.4300000071525574,
+        0.0,
+        -0.33500000834465027
+      ],
+      "max": [
+        0.4300000071525574,
+        0.12003504484891891,
+        0.2660871148109436
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 432,
+      "type": "VEC3",
+      "min": [
+        -0.6121867895126343,
+        -0.4470093250274658,
+        -0.9886098504066467
+      ],
+      "max": [
+        0.6671894192695618,
+        1.0,
+        0.45986753702163696
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 432,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5125,
+      "count": 2310,
+      "type": "SCALAR"
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.94,
+          0.94,
+          0.9,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.97,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "doubleSided": true,
+      "name": "lime-kit:rag-cloth",
+      "normalTexture": {
+        "index": 1,
+        "scale": 0.5
+      }
+    }
+  ],
+  "images": [
+    {
+      "uri": "../../materials/rag-cloth.png"
+    },
+    {
+      "uri": "../../materials/rag-cloth-normal.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    },
+    {
+      "source": 1
+    }
+  ]
+}

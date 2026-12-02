@@ -1,0 +1,275 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Artist native kit full finish v2"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0,
+        1
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "burst-v2.bag.hero-open",
+      "mesh": 0,
+      "extras": {
+        "componentId": "weighted-burst",
+        "visualVariant": "weighted-burst-finish-0",
+        "queryPartId": "cloth"
+      }
+    },
+    {
+      "name": "burst-v2.bag.hero-fill",
+      "mesh": 1,
+      "extras": {
+        "componentId": "weighted-burst",
+        "visualVariant": "weighted-burst-finish-0",
+        "queryPartId": "load"
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "burst-v2.bag.hero-open",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 1
+        }
+      ]
+    },
+    {
+      "name": "burst-v2.bag.hero-fill",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 4,
+            "NORMAL": 5,
+            "TEXCOORD_0": 6
+          },
+          "indices": 7,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "weighted-burst-finish-0.bin",
+      "byteLength": 52984
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 4860
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 4860,
+      "byteLength": 4860
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 9720,
+      "byteLength": 3240
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 12960,
+      "byteLength": 8928
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 21888,
+      "byteLength": 7116
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 29004,
+      "byteLength": 7116
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 36120,
+      "byteLength": 4744
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 40864,
+      "byteLength": 12120
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 405,
+      "type": "VEC3",
+      "min": [
+        -0.39774084091186523,
+        0.0,
+        -0.25999999046325684
+      ],
+      "max": [
+        0.30794069170951843,
+        0.6800000071525574,
+        0.3246594965457916
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 405,
+      "type": "VEC3",
+      "min": [
+        -0.9028456807136536,
+        -1.0,
+        -1.0
+      ],
+      "max": [
+        0.9991053342819214,
+        0.9776742458343506,
+        0.6161038279533386
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 405,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5125,
+      "count": 2232,
+      "type": "SCALAR"
+    },
+    {
+      "bufferView": 4,
+      "componentType": 5126,
+      "count": 593,
+      "type": "VEC3",
+      "min": [
+        -0.2331683486700058,
+        0.0,
+        -0.2374872863292694
+      ],
+      "max": [
+        0.2331683486700058,
+        0.251351535320282,
+        0.2374872863292694
+      ]
+    },
+    {
+      "bufferView": 5,
+      "componentType": 5126,
+      "count": 593,
+      "type": "VEC3",
+      "min": [
+        -0.9169617891311646,
+        -1.0,
+        -0.9055678248405457
+      ],
+      "max": [
+        0.946662962436676,
+        1.0,
+        0.8363819718360901
+      ]
+    },
+    {
+      "bufferView": 6,
+      "componentType": 5126,
+      "count": 593,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 7,
+      "componentType": 5125,
+      "count": 3030,
+      "type": "SCALAR"
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.94,
+          0.94,
+          0.9,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.97,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "doubleSided": true,
+      "name": "lime-kit:lime-powder",
+      "normalTexture": {
+        "index": 1,
+        "scale": 0.65
+      }
+    },
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.94,
+          0.94,
+          0.9,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.97,
+        "baseColorTexture": {
+          "index": 2
+        }
+      },
+      "doubleSided": true,
+      "name": "lime-kit:rag-cloth",
+      "normalTexture": {
+        "index": 3,
+        "scale": 0.5
+      }
+    }
+  ],
+  "images": [
+    {
+      "uri": "../../materials/lime-powder.png"
+    },
+    {
+      "uri": "../../materials/lime-powder-normal.png"
+    },
+    {
+      "uri": "../../materials/rag-cloth.png"
+    },
+    {
+      "uri": "../../materials/rag-cloth-normal.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    },
+    {
+      "source": 1
+    },
+    {
+      "source": 2
+    },
+    {
+      "source": 3
+    }
+  ]
+}

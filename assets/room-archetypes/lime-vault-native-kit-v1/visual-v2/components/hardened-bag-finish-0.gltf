@@ -1,0 +1,154 @@
+{
+  "asset": {
+    "version": "2.0",
+    "generator": "Artist native kit full finish v2"
+  },
+  "scene": 0,
+  "scenes": [
+    {
+      "nodes": [
+        0
+      ]
+    }
+  ],
+  "nodes": [
+    {
+      "name": "hardened-bag.body",
+      "mesh": 0,
+      "extras": {
+        "componentId": "hardened-bag",
+        "visualVariant": "hardened-bag-finish-0",
+        "queryPartId": "p0"
+      }
+    }
+  ],
+  "meshes": [
+    {
+      "name": "hardened-bag.body",
+      "primitives": [
+        {
+          "attributes": {
+            "POSITION": 0,
+            "NORMAL": 1,
+            "TEXCOORD_0": 2
+          },
+          "indices": 3,
+          "material": 0
+        }
+      ]
+    }
+  ],
+  "buffers": [
+    {
+      "uri": "hardened-bag-finish-0.bin",
+      "byteLength": 32992
+    }
+  ],
+  "bufferViews": [
+    {
+      "buffer": 0,
+      "byteOffset": 0,
+      "byteLength": 7080
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 7080,
+      "byteLength": 7080
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 14160,
+      "byteLength": 4720
+    },
+    {
+      "buffer": 0,
+      "byteOffset": 18880,
+      "byteLength": 14112
+    }
+  ],
+  "accessors": [
+    {
+      "bufferView": 0,
+      "componentType": 5126,
+      "count": 590,
+      "type": "VEC3",
+      "min": [
+        -0.39630886912345886,
+        0.0,
+        -0.3446173071861267
+      ],
+      "max": [
+        0.35429954528808594,
+        0.519454836845398,
+        0.3442137837409973
+      ]
+    },
+    {
+      "bufferView": 1,
+      "componentType": 5126,
+      "count": 590,
+      "type": "VEC3",
+      "min": [
+        -0.9988892674446106,
+        -1.0,
+        -0.9998692274093628
+      ],
+      "max": [
+        0.9966281652450562,
+        0.9999921321868896,
+        0.9947138428688049
+      ]
+    },
+    {
+      "bufferView": 2,
+      "componentType": 5126,
+      "count": 590,
+      "type": "VEC2"
+    },
+    {
+      "bufferView": 3,
+      "componentType": 5125,
+      "count": 3528,
+      "type": "SCALAR"
+    }
+  ],
+  "materials": [
+    {
+      "pbrMetallicRoughness": {
+        "baseColorFactor": [
+          0.94,
+          0.94,
+          0.9,
+          1
+        ],
+        "metallicFactor": 0,
+        "roughnessFactor": 0.97,
+        "baseColorTexture": {
+          "index": 0
+        }
+      },
+      "doubleSided": false,
+      "name": "lime-kit:hard-lime",
+      "normalTexture": {
+        "index": 1,
+        "scale": 0.65
+      }
+    }
+  ],
+  "images": [
+    {
+      "uri": "../../materials/hard-lime.png"
+    },
+    {
+      "uri": "../../materials/hard-lime-normal.png"
+    }
+  ],
+  "textures": [
+    {
+      "source": 0
+    },
+    {
+      "source": 1
+    }
+  ]
+}
