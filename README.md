@@ -48,8 +48,11 @@ adoption remain explicit integration steps.
 
 The [first native shelf bay](docs/reviews/2026-12-02-a6-native-kit-bay.md) supplies
 four reusable definitions with a checked public edit/save/reopen workflow and
-complete visual-resource verification. The remaining kit and both example
-assemblies are in progress.
+complete visual-resource verification. The [complete reviewed kit](docs/reviews/2026-12-02-a6-native-kit-complete.md)
+now supplies twelve definitions across eight families, a 4 by 12 m LimeVault
+and an independent 4 by 4 m storage example. Its revised masonry, paving and
+packing retain the approved room study as the visual target. Workshop selection
+and the engine's curved-mesh presentation remain pending.
 
 The foundation project is [reusable room archetypes](docs/projects/reusable-rooms.md).
 Artist builds source-linked form/material families and a small measured shell kit;
