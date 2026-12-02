@@ -1,0 +1,39 @@
+{
+  "result": "pass",
+  "checks": 2505,
+  "preservedParentPaths": 247,
+  "parentDocumentationExceptions": [
+    "assets/room-archetypes/lime-vault-native-kit-v1/kit-v1.costs.json",
+    "docs/art/room-archetypes/lime-vault-native-kit-v1/COMPLETE-USAGE.md",
+    "tools/art/room-archetypes/lime-vault-native-kit-v1/report_full.py"
+  ],
+  "nativeDefinitionCount": 12,
+  "nativeVersionsChanged": [
+    "vault-span4@1.1.0",
+    "weighted-burst@1.1.0"
+  ],
+  "newNativeIds": 0,
+  "finishEntryCount": 30,
+  "physicalStreamsUnchangedForOtherTen": true,
+  "properPlacements": 267,
+  "negativeCases": [
+    {
+      "case": "changed-position-is-not-a-finish-only-variant",
+      "result": "refused"
+    },
+    {
+      "case": "scaled-placement-is-not-proper-native-reuse",
+      "result": "refused"
+    },
+    {
+      "case": "old-geometry-version-is-not-the-new-vault",
+      "result": "refused"
+    },
+    {
+      "case": "out-of-range-colour-multiplier",
+      "result": "refused"
+    }
+  ],
+  "oldFirstBayEdited": false,
+  "engineFieldsAdded": false
+}

@@ -30,7 +30,9 @@ def scene_cost(path):
  return dict(scene=ref(path),reachableResources=[ref(p) for p in sorted(resources)],fullReachableBytes=sum(p.stat().st_size for p in resources),buffers=buffers,drawnTriangles=sum(d['accessors'][p['indices']]['count']//3 for m in d['meshes'] for p in m['primitives']),meshPrimitives=sum(len(m['primitives']) for m in d['meshes']),textureCount=len({(path.parent/i['uri']).resolve() for i in d['images']}))
 
 def costs(manifest):
- inventory=dict(schemaVersion=1,scope='Complete kit source/tool closure, including fixed first phase; no future files inferred',sourcePaths=sorted({linked(p) for p in SRC.rglob('*') if p.is_file()}|{linked(SRC/'kit-v1.source-inventory.json')}),toolPaths=sorted(linked(p) for p in Path(__file__).parent.iterdir() if p.is_file()))
+ # This is the fixed v1 inventory, not an invitation to absorb future children.
+ # A visual child carries its own source/tool inventory and costs separately.
+ inventory=read(SRC/'kit-v1.source-inventory.json') if (SRC/'kit-v1.source-inventory.json').exists() else dict(schemaVersion=1,scope='Complete kit source/tool closure, including fixed first phase; no future files inferred',sourcePaths=sorted({linked(p) for p in SRC.rglob('*') if p.is_file()}|{linked(SRC/'kit-v1.source-inventory.json')}),toolPaths=sorted(linked(p) for p in Path(__file__).parent.iterdir() if p.is_file()))
  dump(SRC/'kit-v1.source-inventory.json',inventory)
  scene_rows=[scene_cost(ROOT/a['scene']['path']) for a in manifest['arrangements']]
  assembled=set().union(*(reachable(ROOT/a['scene']['path']) for a in manifest['arrangements']))
@@ -143,7 +145,7 @@ The actual populated meshes separately admit the 1.75 m/r0.25 body and the full1
 
 The LimeVault near ChokedArch return and far DeadLetterDrain associations remain distinct inert metadata outside generic definitions. Original conditional REST_TIME followed by hp=maxhp is preserved without execution. Neutral storage acquires none of that behavior or adjacency. The new 4 x 12 m grid room is authored interpretation, not a scaled approved3.6 x 12 m shell or a claimed source-derived measurement.
 
-The selected strict parts contract does not accept glTF fields. Nautilus Editor owns workshop registry/select/edit/history/save/reopen UI. Presentation/UI owns the actual curved mesh/material/mountH binding. These steps remain unimplemented; the compiler's generic AABB render bindings are not the pictured art. No player, source dispatch, SDK, campaign, runtime selector, performance or publication claim is made.
+The selected strict parts contract does not accept glTF fields. Nautilus Editor owns workshop registry/select/edit/history/save/reopen UI. Presentation/UI owns the actual curved mesh/material/mountH binding. These steps remain unimplemented; the compiler's generic AABB render bindings are not the pictured art. The installed public authoring proof above is real. No installed movement/presentation adoption, player, source dispatch, campaign, runtime selector, performance or publication claim is made.
 
 ## Reproduce and inspect
 

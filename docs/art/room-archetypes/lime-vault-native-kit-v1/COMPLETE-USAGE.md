@@ -27,7 +27,7 @@ The actual populated meshes separately admit the 1.75 m/r0.25 body and the full1
 
 The LimeVault near ChokedArch return and far DeadLetterDrain associations remain distinct inert metadata outside generic definitions. Original conditional REST_TIME followed by hp=maxhp is preserved without execution. Neutral storage acquires none of that behavior or adjacency. The new 4 x 12 m grid room is authored interpretation, not a scaled approved3.6 x 12 m shell or a claimed source-derived measurement.
 
-The selected strict parts contract does not accept glTF fields. Nautilus Editor owns workshop registry/select/edit/history/save/reopen UI. Presentation/UI owns the actual curved mesh/material/mountH binding. These steps remain unimplemented; the compiler's generic AABB render bindings are not the pictured art. No player, source dispatch, SDK, campaign, runtime selector, performance or publication claim is made.
+The selected strict parts contract does not accept glTF fields. Nautilus Editor owns workshop registry/select/edit/history/save/reopen UI. Presentation/UI owns the actual curved mesh/material/mountH binding. These steps remain unimplemented; the compiler's generic AABB render bindings are not the pictured art. The installed public authoring proof above is real. No installed movement/presentation adoption, player, source dispatch, campaign, runtime selector, performance or publication claim is made.
 
 ## Reproduce and inspect
 
