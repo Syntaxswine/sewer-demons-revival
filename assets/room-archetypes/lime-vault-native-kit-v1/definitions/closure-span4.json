@@ -1,0 +1,78 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "lime-kit:closure-span4",
+  "contentVersion": "1.0.0",
+  "label": "Custom 4m static end cap / 1.5m rectangular opening / arch crown3.15",
+  "profileId": "native-aabb-parts-v1",
+  "parameters": [],
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parts": [
+    {
+      "id": "p0",
+      "type": "solid",
+      "floorId": "local",
+      "material": "lime-kit:wall-stone",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -0.07999999821186066,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.25,
+          "y": 0.07999999821186066,
+          "h": 3.0
+        }
+      }
+    },
+    {
+      "id": "p1",
+      "type": "solid",
+      "floorId": "local",
+      "material": "lime-kit:wall-stone",
+      "bounds": {
+        "min": {
+          "x": 2.75,
+          "y": -0.07999999821186066,
+          "h": 0.0
+        },
+        "max": {
+          "x": 4.0,
+          "y": 0.07999999821186066,
+          "h": 3.0
+        }
+      }
+    },
+    {
+      "id": "p2",
+      "type": "solid",
+      "floorId": "local",
+      "material": "lime-kit:arch-stone",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -0.07999999821186066,
+          "h": 2.5999999046325684
+        },
+        "max": {
+          "x": 4.0,
+          "y": 0.07999999821186066,
+          "h": 4.3940277099609375
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival original Artist kit",
+    "commit": null,
+    "path": "art-source/room-archetypes/lime-vault-native-kit-v1",
+    "notice": "docs/art/room-archetypes/lime-vault-native-kit-v1/NOTICE.md",
+    "guide": "docs/art/room-archetypes/lime-vault-native-kit-v1/COMPLETE-USAGE.md"
+  }
+}

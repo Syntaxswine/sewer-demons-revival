@@ -1,0 +1,56 @@
+{
+  "id": "lime-vault-native-kit-v1",
+  "phase": "complete-eight-family-kit",
+  "definitionCount": 12,
+  "units": "metres",
+  "gridM": 1,
+  "body": {
+    "radiusM": 0.25,
+    "heightM": 1.75
+  },
+  "fullLane": {
+    "widthM": 1,
+    "heightM": 2.4
+  },
+  "coordinateConversion": "native(x,y,h) -> glTF(x,h,y), reflected basis with reversed index winding; exact proper quarter-turn instance matrices",
+  "coreCommit": "5d19e6198b25e14ef98caf8dbad04ba739f96506",
+  "coreArchiveSha256": "4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20",
+  "sourceContentSeparateFromGenericDefinitions": true,
+  "sourceEffectsExecuted": false,
+  "sourceAndNeutralPhysicalContextsIndependent": true,
+  "globalFloorMappings": null,
+  "publicImports": [
+    "@nautilus-engine/core/parts",
+    "@nautilus-engine/core/world"
+  ],
+  "smallestConsumer": "node consume_full.mjs KIT_ROOT assets/room-archetypes/lime-vault-native-kit-v1/kit-v1.manifest.json OUTPUT [neutral-storage-v1]",
+  "requiredEditorPresenterBindings": [
+    {
+      "step": "Nautilus workshop registration/select/edit/history/save/reopen UI",
+      "owner": "Nautilus Editor",
+      "actualInput": "Strict definitions plus separate visual map; no public registry/editor operation executed"
+    },
+    {
+      "step": "Engine curved mesh/material presenter",
+      "owner": "Nautilus presentation/UI with Artist map",
+      "actualUnsupportedInput": {
+        "definitionExtraField": "gltf",
+        "refusal": {
+          "case": "gltf-is-not-a-strict-native-field",
+          "code": "INVALID_FIELD",
+          "path": null
+        }
+      },
+      "requirement": "Bind actual component glTF, fixed buffers/images, proper transforms and mountH; compiler boxes are not the art"
+    },
+    {
+      "step": "Independent actual rendered engine consumer",
+      "owner": "Nautilus presentation/editor integration",
+      "status": "Offline exported fixture render exists; installed engine presentation is unimplemented"
+    }
+  ],
+  "externalPlacementGuides": "kit-v1.placement-guides.json",
+  "supportedEdit": "Translate + proper quarter turn a unit floor in a plain document; same footprint, no scaling",
+  "rawDefinitionSourceCommit": null,
+  "afterContentsClearance": "Measured for these exact arrangements only; moving/replacing content requires rechecking"
+}

@@ -1,0 +1,4435 @@
+{
+  "result": "pass",
+  "scope": "Actual exported meshes and conservative native solids, exact finite support; no SDK/player/source-entry authority",
+  "priorArtistAndCorrectedBayPathsPreserved": 1348,
+  "definitionCount": 12,
+  "requiredFamilies": 8,
+  "ordinaryBody": {
+    "radiusM": 0.25,
+    "heightM": 1.75
+  },
+  "fullLane": {
+    "widthM": 1,
+    "heightM": 2.4
+  },
+  "arrangements": [
+    {
+      "id": "lime-vault-v1",
+      "result": "pass",
+      "meshCount": 726,
+      "nativeAabbContainmentComparisons": 4356,
+      "actualFloorTopTriangles": 96,
+      "nativeSupportSlabs": 48,
+      "allNativePartsVisuallyMapped": true,
+      "floorFootprint": [
+        4,
+        4,
+        8,
+        16
+      ],
+      "positiveUncoveredArea": {
+        "numerator": "0",
+        "denominator": "1",
+        "squareMetres": 0.0,
+        "positive": false
+      },
+      "paths": [
+        {
+          "envelope": "ordinary-body",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "direction": "forward",
+          "points": [
+            [
+              6,
+              4.65,
+              0
+            ],
+            [
+              6,
+              15.35,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "ordinary-body",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "direction": "reverse",
+          "points": [
+            [
+              6,
+              15.35,
+              0
+            ],
+            [
+              6,
+              4.65,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "ordinary-body",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "standingPad": "near-inward",
+          "points": [
+            [
+              6,
+              4.65,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "ordinary-body",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "standingPad": "far-inward",
+          "points": [
+            [
+              6,
+              15.35,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "full-lane",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "direction": "forward",
+          "points": [
+            [
+              6,
+              4.65,
+              0
+            ],
+            [
+              6,
+              15.35,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "full-lane",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "direction": "reverse",
+          "points": [
+            [
+              6,
+              15.35,
+              0
+            ],
+            [
+              6,
+              4.65,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "full-lane",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "standingPad": "near-inward",
+          "points": [
+            [
+              6,
+              4.65,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "full-lane",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "standingPad": "far-inward",
+          "points": [
+            [
+              6,
+              15.35,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "ordinary-body-only",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "points": [
+            [
+              6,
+              8.5,
+              0
+            ],
+            [
+              6.784999976158143,
+              8.5,
+              0
+            ]
+          ],
+          "sourceRestExecuted": false,
+          "fullLaneClaim": false
+        }
+      ],
+      "loadedContacts": [
+        {
+          "mesh": "load0/hardened-bag.body",
+          "supportMesh": "left0/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load1/weighted-closed.body",
+          "supportMesh": "left0/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load2/weighted-closed.body",
+          "supportMesh": "left0/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load3/weighted-burst.cloth",
+          "supportMesh": "left0/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load3/weighted-burst.load",
+          "supportMesh": "left0/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load4/weighted-burst.cloth",
+          "supportMesh": "left0/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load4/weighted-burst.load",
+          "supportMesh": "left0/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load5/weighted-closed.body",
+          "supportMesh": "left0/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth0/empty-cloth.folded",
+          "supportMesh": "left0/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load6/hardened-bag.body",
+          "supportMesh": "left1/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load7/weighted-closed.body",
+          "supportMesh": "left1/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load8/weighted-closed.body",
+          "supportMesh": "left1/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load9/hardened-bag.body",
+          "supportMesh": "left1/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load10/hardened-bag.body",
+          "supportMesh": "left1/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load11/weighted-closed.body",
+          "supportMesh": "left1/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth1/empty-cloth.folded",
+          "supportMesh": "left1/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load12/hardened-bag.body",
+          "supportMesh": "left2/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load13/weighted-burst.cloth",
+          "supportMesh": "left2/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load13/weighted-burst.load",
+          "supportMesh": "left2/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load14/weighted-burst.cloth",
+          "supportMesh": "left2/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load14/weighted-burst.load",
+          "supportMesh": "left2/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load15/hardened-bag.body",
+          "supportMesh": "left2/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load16/hardened-bag.body",
+          "supportMesh": "left2/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load17/weighted-closed.body",
+          "supportMesh": "left2/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth2/empty-cloth.folded",
+          "supportMesh": "left2/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load18/weighted-closed.body",
+          "supportMesh": "left3/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load19/weighted-closed.body",
+          "supportMesh": "left3/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load20/weighted-burst.cloth",
+          "supportMesh": "left3/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load20/weighted-burst.load",
+          "supportMesh": "left3/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load21/weighted-burst.cloth",
+          "supportMesh": "left3/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load21/weighted-burst.load",
+          "supportMesh": "left3/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load22/hardened-bag.body",
+          "supportMesh": "left3/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load23/hardened-bag.body",
+          "supportMesh": "left3/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load24/weighted-closed.body",
+          "supportMesh": "left3/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth3/empty-cloth.folded",
+          "supportMesh": "left3/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load25/hardened-bag.body",
+          "supportMesh": "left4/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load26/weighted-closed.body",
+          "supportMesh": "left4/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load27/weighted-closed.body",
+          "supportMesh": "left4/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load28/weighted-burst.cloth",
+          "supportMesh": "left4/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load28/weighted-burst.load",
+          "supportMesh": "left4/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load29/weighted-burst.cloth",
+          "supportMesh": "left4/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load29/weighted-burst.load",
+          "supportMesh": "left4/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load30/hardened-bag.body",
+          "supportMesh": "left4/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load31/hardened-bag.body",
+          "supportMesh": "left4/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load32/weighted-closed.body",
+          "supportMesh": "left4/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth4/empty-cloth.folded",
+          "supportMesh": "left4/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load33/hardened-bag.body",
+          "supportMesh": "right0/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load34/weighted-closed.body",
+          "supportMesh": "right0/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load35/weighted-closed.body",
+          "supportMesh": "right0/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load36/weighted-burst.cloth",
+          "supportMesh": "right0/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load36/weighted-burst.load",
+          "supportMesh": "right0/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load37/weighted-burst.cloth",
+          "supportMesh": "right0/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load37/weighted-burst.load",
+          "supportMesh": "right0/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load38/hardened-bag.body",
+          "supportMesh": "right0/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth5/empty-cloth.folded",
+          "supportMesh": "right0/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load39/hardened-bag.body",
+          "supportMesh": "right1/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load40/weighted-closed.body",
+          "supportMesh": "right1/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load41/weighted-burst.cloth",
+          "supportMesh": "right1/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load41/weighted-burst.load",
+          "supportMesh": "right1/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load42/hardened-bag.body",
+          "supportMesh": "right1/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth6/empty-cloth.folded",
+          "supportMesh": "right1/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load43/hardened-bag.body",
+          "supportMesh": "right2/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load44/weighted-closed.body",
+          "supportMesh": "right2/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load45/weighted-closed.body",
+          "supportMesh": "right2/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load46/weighted-burst.cloth",
+          "supportMesh": "right2/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load46/weighted-burst.load",
+          "supportMesh": "right2/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load47/weighted-burst.cloth",
+          "supportMesh": "right2/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load47/weighted-burst.load",
+          "supportMesh": "right2/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth7/empty-cloth.folded",
+          "supportMesh": "right2/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load48/hardened-bag.body",
+          "supportMesh": "right3/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load49/weighted-closed.body",
+          "supportMesh": "right3/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load50/weighted-closed.body",
+          "supportMesh": "right3/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load51/hardened-bag.body",
+          "supportMesh": "right3/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth8/empty-cloth.folded",
+          "supportMesh": "right3/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        }
+      ],
+      "stockRoofBounds": [
+        {
+          "instanceId": "left0",
+          "actualBounds": {
+            "min": {
+              "x": 4.3,
+              "y": 5.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 5.150000023841858,
+              "y": 7.0,
+              "h": 3.5999999046325684
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1678812442500744827577",
+            "denominator": "449398444216605999104",
+            "squareMetres": 3.7356881495824057,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "60978086178938639033",
+            "denominator": "449398444216605999104",
+            "squareMetres": 0.13568824494983733,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load0",
+          "actualBounds": {
+            "min": {
+              "x": 4.3633826928138735,
+              "y": 6.060700454711914,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 5.0522137837409975,
+              "y": 6.811308869123459,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "82591233821056949127",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8020073471216076,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "66962473149482916743",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.0825525072959774,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load1",
+          "actualBounds": {
+            "min": {
+              "x": 4.402678760528564,
+              "y": 5.218983075618744,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 5.0653212394714355,
+              "y": 5.951016924381256,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "83430362258643939101",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8406358109098675,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "68465829621612736285",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.1517580644470455,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load2",
+          "actualBounds": {
+            "min": {
+              "x": 4.388678760528564,
+              "y": 6.008983075618744,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 5.051321239471435,
+              "y": 6.741016924381256,
+              "h": 1.6888777911663055
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "498788437108078023397",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8268736579900864,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "278662875302931337957",
+            "denominator": "130338360156380725248",
+            "squareMetres": 2.137995866823781,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load3",
+          "actualBounds": {
+            "min": {
+              "x": 4.310000004768371,
+              "y": 5.143719087839127,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 5.134659501314163,
+              "y": 5.985308955907822,
+              "h": 1.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "842130556924523751171",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.747812515873439,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "424189987195614701315",
+            "denominator": "224699222108302999552",
+            "squareMetres": 1.8878124419636795,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load4",
+          "actualBounds": {
+            "min": {
+              "x": 4.315000004768372,
+              "y": 5.933719087839126,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 5.1396595013141635,
+              "y": 6.775308955907821,
+              "h": 2.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "210873181028016936411",
+            "denominator": "56174805527075749888",
+            "squareMetres": 3.753874696128284,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "50213233068713924059",
+            "denominator": "56174805527075749888",
+            "squareMetres": 0.8938746222185247,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load5",
+          "actualBounds": {
+            "min": {
+              "x": 4.402678760528564,
+              "y": 5.218983075618744,
+              "h": 3.0
+            },
+            "max": {
+              "x": 5.0653212394714355,
+              "y": 5.951016924381256,
+              "h": 3.4888777434825897
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "83430362258643939101",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8406358109098675,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "7641261613374828317",
+            "denominator": "21723060026063454208",
+            "squareMetres": 0.35175806742727767,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth0",
+          "actualBounds": {
+            "min": {
+              "x": 4.37499999165535,
+              "y": 5.569999992847443,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 4.976087114810944,
+              "y": 6.430000007152557,
+              "h": 0.32003504782915115
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "497035858091363402419",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8134272787766923,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "455323014764742967987",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.493392230947541,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "left1",
+          "actualBounds": {
+            "min": {
+              "x": 4.3,
+              "y": 7.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 5.150000023841858,
+              "y": 9.0,
+              "h": 3.5999999046325684
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1678812442500744827577",
+            "denominator": "449398444216605999104",
+            "squareMetres": 3.7356881495824057,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "60978086178938639033",
+            "denominator": "449398444216605999104",
+            "squareMetres": 0.13568824494983733,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load6",
+          "actualBounds": {
+            "min": {
+              "x": 4.389786216259003,
+              "y": 7.978691130876541,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 5.078617307186127,
+              "y": 8.729299545288086,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "249465164400594963799",
+            "denominator": "65169180078190362624",
+            "squareMetres": 3.8279622990696707,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "202578882385872866647",
+            "denominator": "65169180078190362624",
+            "squareMetres": 3.1085074592440405,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load7",
+          "actualBounds": {
+            "min": {
+              "x": 4.388678760528564,
+              "y": 7.238983075618744,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 5.051321239471435,
+              "y": 7.9710169243812565,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "498788437108078023397",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8268736579900864,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "409001241285890806501",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.1379959115272644,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load8",
+          "actualBounds": {
+            "min": {
+              "x": 4.376678760528565,
+              "y": 8.028983075618743,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 5.039321239471436,
+              "y": 8.761016924381256,
+              "h": 1.6888777911663055
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "82875158121281739655",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8150775269159887,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "46187564487090625415",
+            "denominator": "21723060026063454208",
+            "squareMetres": 2.126199735749683,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load9",
+          "actualBounds": {
+            "min": {
+              "x": 4.3633826928138735,
+              "y": 7.230700454711914,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 5.0522137837409975,
+              "y": 7.981308869123459,
+              "h": 2.7194548845291138
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "82591233821056949127",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8020073471216076,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "23516352126259551111",
+            "denominator": "21723060026063454208",
+            "squareMetres": 1.0825524625924936,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load10",
+          "actualBounds": {
+            "min": {
+              "x": 4.389382692813873,
+              "y": 8.020700454711914,
+              "h": 3.0
+            },
+            "max": {
+              "x": 5.078213783740997,
+              "y": 8.771308869123459,
+              "h": 3.519454836845398
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "83146437958419148573",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.827565631115486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "6693109278607208221",
+            "denominator": "21723060026063454208",
+            "squareMetres": 0.308110794270088,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load11",
+          "actualBounds": {
+            "min": {
+              "x": 4.388678760528564,
+              "y": 7.238983075618744,
+              "h": 3.0
+            },
+            "max": {
+              "x": 5.051321239471435,
+              "y": 7.9710169243812565,
+              "h": 3.4888777434825897
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "498788437108078023397",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8268736579900864,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "44053833236463358693",
+            "denominator": "130338360156380725248",
+            "squareMetres": 0.3379959145074966,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth1",
+          "actualBounds": {
+            "min": {
+              "x": 4.37499999165535,
+              "y": 7.569999992847443,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 4.976087114810944,
+              "y": 8.430000007152557,
+              "h": 1.3200350925326347
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "497035858091363402419",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8134272787766923,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "324984648781783499443",
+            "denominator": "130338360156380725248",
+            "squareMetres": 2.4933921862440576,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "left2",
+          "actualBounds": {
+            "min": {
+              "x": 4.3,
+              "y": 9.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 5.150000023841858,
+              "y": 11.0,
+              "h": 3.5999999046325684
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1678812442500744827577",
+            "denominator": "449398444216605999104",
+            "squareMetres": 3.7356881495824057,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "60978086178938639033",
+            "denominator": "449398444216605999104",
+            "squareMetres": 0.13568824494983733,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load12",
+          "actualBounds": {
+            "min": {
+              "x": 4.375382692813873,
+              "y": 10.040700454711914,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 5.064213783740997,
+              "y": 10.791308869123458,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "497084891306729280229",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.813803478195705,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "403312327277285085925",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.0943486383700747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load13",
+          "actualBounds": {
+            "min": {
+              "x": 4.320000004768372,
+              "y": 9.123719087839127,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 5.144659501314163,
+              "y": 9.965308955907823,
+              "h": 1.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "489989038028013302401",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.759361690910654,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "247559678503868297857",
+            "denominator": "130338360156380725248",
+            "squareMetres": 1.899361617000895,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load14",
+          "actualBounds": {
+            "min": {
+              "x": 4.310000004768371,
+              "y": 9.913719087839127,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 5.134659501314163,
+              "y": 10.755308955907822,
+              "h": 2.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "842130556924523751171",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.747812515873439,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "199490765087311701763",
+            "denominator": "224699222108302999552",
+            "squareMetres": 0.8878124419636796,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load15",
+          "actualBounds": {
+            "min": {
+              "x": 4.389786216259003,
+              "y": 9.208691130876542,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 5.078617307186127,
+              "y": 9.959299545288086,
+              "h": 2.7194548845291138
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "249465164400594963799",
+            "denominator": "65169180078190362624",
+            "squareMetres": 3.8279622990696707,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "72240519316202769751",
+            "denominator": "65169180078190362624",
+            "squareMetres": 1.108507414540557,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load16",
+          "actualBounds": {
+            "min": {
+              "x": 4.375786216259002,
+              "y": 9.99869113087654,
+              "h": 3.0
+            },
+            "max": {
+              "x": 5.0646173071861265,
+              "y": 10.749299545288086,
+              "h": 3.519454836845398
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "165712197452468105463",
+            "denominator": "43446120052126908416",
+            "squareMetres": 3.8142001461498896,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "12805540092844224759",
+            "denominator": "43446120052126908416",
+            "squareMetres": 0.2947453093044917,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load17",
+          "actualBounds": {
+            "min": {
+              "x": 4.376678760528565,
+              "y": 9.258983075618744,
+              "h": 3.0
+            },
+            "max": {
+              "x": 5.039321239471436,
+              "y": 9.991016924381256,
+              "h": 3.4888777434825897
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "82875158121281739655",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8150775269159887,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "7086057476012628871",
+            "denominator": "21723060026063454208",
+            "squareMetres": 0.32619978343339917,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth2",
+          "actualBounds": {
+            "min": {
+              "x": 4.37499999165535,
+              "y": 9.569999992847443,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 4.976087114810944,
+              "y": 10.430000007152557,
+              "h": 0.32003504782915115
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "497035858091363402419",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8134272787766923,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "455323014764742967987",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.493392230947541,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "left3",
+          "actualBounds": {
+            "min": {
+              "x": 4.3,
+              "y": 11.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 5.150000023841858,
+              "y": 13.0,
+              "h": 3.5999999046325684
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1678812442500744827577",
+            "denominator": "449398444216605999104",
+            "squareMetres": 3.7356881495824057,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "60978086178938639033",
+            "denominator": "449398444216605999104",
+            "squareMetres": 0.13568824494983733,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load18",
+          "actualBounds": {
+            "min": {
+              "x": 4.402678760528564,
+              "y": 11.218983075618745,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 5.0653212394714355,
+              "y": 11.951016924381257,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "83430362258643939101",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8406358109098675,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "68465829621612736285",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.1517580644470455,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load19",
+          "actualBounds": {
+            "min": {
+              "x": 4.388678760528564,
+              "y": 12.008983075618744,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 5.051321239471435,
+              "y": 12.741016924381256,
+              "h": 1.6888777911663055
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "498788437108078023397",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8268736579900864,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "278662875302931337957",
+            "denominator": "130338360156380725248",
+            "squareMetres": 2.137995866823781,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load20",
+          "actualBounds": {
+            "min": {
+              "x": 4.310000004768371,
+              "y": 11.143719087839127,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 5.134659501314163,
+              "y": 11.985308955907822,
+              "h": 1.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "842130556924523751171",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.747812515873439,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "424189987195614701315",
+            "denominator": "224699222108302999552",
+            "squareMetres": 1.8878124419636795,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load21",
+          "actualBounds": {
+            "min": {
+              "x": 4.315000004768372,
+              "y": 11.933719087839126,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 5.1396595013141635,
+              "y": 12.775308955907821,
+              "h": 2.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "210873181028016936411",
+            "denominator": "56174805527075749888",
+            "squareMetres": 3.753874696128284,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "50213233068713924059",
+            "denominator": "56174805527075749888",
+            "squareMetres": 0.8938746222185247,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load22",
+          "actualBounds": {
+            "min": {
+              "x": 4.375382692813873,
+              "y": 11.270700454711914,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 5.064213783740997,
+              "y": 12.021308869123459,
+              "h": 2.7194548845291138
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "497084891306729280229",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.813803478195705,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "142635601137944892133",
+            "denominator": "130338360156380725248",
+            "squareMetres": 1.094348593666591,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load23",
+          "actualBounds": {
+            "min": {
+              "x": 4.3633826928138735,
+              "y": 12.060700454711913,
+              "h": 3.0
+            },
+            "max": {
+              "x": 5.0522137837409975,
+              "y": 12.811308869123458,
+              "h": 3.519454836845398
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "82591233821056949127",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8020073471216076,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "6137905141245008775",
+            "denominator": "21723060026063454208",
+            "squareMetres": 0.2825525102762094,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load24",
+          "actualBounds": {
+            "min": {
+              "x": 4.402678760528564,
+              "y": 11.218983075618745,
+              "h": 3.0
+            },
+            "max": {
+              "x": 5.0653212394714355,
+              "y": 11.951016924381257,
+              "h": 3.4888777434825897
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "83430362258643939101",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8406358109098675,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "7641261613374828317",
+            "denominator": "21723060026063454208",
+            "squareMetres": 0.35175806742727767,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth3",
+          "actualBounds": {
+            "min": {
+              "x": 4.37499999165535,
+              "y": 11.569999992847443,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 4.976087114810944,
+              "y": 12.430000007152557,
+              "h": 1.3200350925326347
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "497035858091363402419",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8134272787766923,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "324984648781783499443",
+            "denominator": "130338360156380725248",
+            "squareMetres": 2.4933921862440576,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "left4",
+          "actualBounds": {
+            "min": {
+              "x": 4.3,
+              "y": 13.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 5.150000023841858,
+              "y": 15.0,
+              "h": 3.5999999046325684
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1678812442500744827577",
+            "denominator": "449398444216605999104",
+            "squareMetres": 3.7356881495824057,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "60978086178938639033",
+            "denominator": "449398444216605999104",
+            "squareMetres": 0.13568824494983733,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load25",
+          "actualBounds": {
+            "min": {
+              "x": 4.389382692813873,
+              "y": 14.020700454711914,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 5.078213783740997,
+              "y": 14.771308869123459,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "83146437958419148573",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.827565631115486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "67517677286845116189",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.108110791289856,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load26",
+          "actualBounds": {
+            "min": {
+              "x": 4.388678760528564,
+              "y": 13.238983075618744,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 5.051321239471435,
+              "y": 13.971016924381257,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "498788437108078023397",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8268736579900864,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "409001241285890806501",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.1379959115272644,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load27",
+          "actualBounds": {
+            "min": {
+              "x": 4.376678760528565,
+              "y": 14.028983075618743,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 5.039321239471436,
+              "y": 14.761016924381256,
+              "h": 1.6888777911663055
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "82875158121281739655",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8150775269159887,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "46187564487090625415",
+            "denominator": "21723060026063454208",
+            "squareMetres": 2.126199735749683,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load28",
+          "actualBounds": {
+            "min": {
+              "x": 4.315000004768372,
+              "y": 13.163719087839127,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 5.1396595013141635,
+              "y": 14.005308955907822,
+              "h": 1.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "210873181028016936411",
+            "denominator": "56174805527075749888",
+            "squareMetres": 3.753874696128284,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "106388038595789673947",
+            "denominator": "56174805527075749888",
+            "squareMetres": 1.8938746222185245,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load29",
+          "actualBounds": {
+            "min": {
+              "x": 4.320000004768372,
+              "y": 13.953719087839126,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 5.144659501314163,
+              "y": 14.79530895590782,
+              "h": 2.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "489989038028013302401",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.759361690910654,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "117221318347487572609",
+            "denominator": "130338360156380725248",
+            "squareMetres": 0.8993616170008948,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load30",
+          "actualBounds": {
+            "min": {
+              "x": 4.3633826928138735,
+              "y": 13.230700454711915,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 5.0522137837409975,
+              "y": 13.98130886912346,
+              "h": 2.7194548845291138
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "82591233821056949127",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.8020073471216076,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "23516352126259551111",
+            "denominator": "21723060026063454208",
+            "squareMetres": 1.0825524625924936,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load31",
+          "actualBounds": {
+            "min": {
+              "x": 4.389382692813873,
+              "y": 14.020700454711914,
+              "h": 3.0
+            },
+            "max": {
+              "x": 5.078213783740997,
+              "y": 14.771308869123459,
+              "h": 3.519454836845398
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "83146437958419148573",
+            "denominator": "21723060026063454208",
+            "squareMetres": 3.827565631115486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "6693109278607208221",
+            "denominator": "21723060026063454208",
+            "squareMetres": 0.308110794270088,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load32",
+          "actualBounds": {
+            "min": {
+              "x": 4.388678760528564,
+              "y": 13.238983075618744,
+              "h": 3.0
+            },
+            "max": {
+              "x": 5.051321239471435,
+              "y": 13.971016924381257,
+              "h": 3.4888777434825897
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "498788437108078023397",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8268736579900864,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "44053833236463358693",
+            "denominator": "130338360156380725248",
+            "squareMetres": 0.3379959145074966,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth4",
+          "actualBounds": {
+            "min": {
+              "x": 4.37499999165535,
+              "y": 13.569999992847443,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 4.976087114810944,
+              "y": 14.430000007152557,
+              "h": 0.32003504782915115
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "497035858091363402419",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.8134272787766923,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "455323014764742967987",
+            "denominator": "130338360156380725248",
+            "squareMetres": 3.493392230947541,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "right0",
+          "actualBounds": {
+            "min": {
+              "x": 7.0499999761581424,
+              "y": 5.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 7.9,
+              "y": 7.0,
+              "h": 3.0
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "50456833593010699557",
+            "denominator": "14698341808853745664",
+            "squareMetres": 3.4328248893094417,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "6361808166449462565",
+            "denominator": "14698341808853745664",
+            "squareMetres": 0.4328248893094418,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load33",
+          "actualBounds": {
+            "min": {
+              "x": 7.135382692813874,
+              "y": 5.2507004547119145,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.824213783740998,
+              "y": 6.001308869123459,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "333253073332506231391",
+            "denominator": "93343576201717874688",
+            "squareMetres": 3.570176833725952,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "266096585667547791967",
+            "denominator": "93343576201717874688",
+            "squareMetres": 2.8507219939003217,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load34",
+          "actualBounds": {
+            "min": {
+              "x": 7.1606787605285644,
+              "y": 6.008983075618744,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.8233212394714355,
+              "y": 6.741016924381256,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1333523098918142605135",
+            "denominator": "373374304806871498752",
+            "squareMetres": 3.571544912839971,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "1076313849235662174031",
+            "denominator": "373374304806871498752",
+            "squareMetres": 2.882667166377149,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load35",
+          "actualBounds": {
+            "min": {
+              "x": 7.134678760528564,
+              "y": 5.218983075618744,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.797321239471435,
+              "y": 5.951016924381256,
+              "h": 1.6888777911663055
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "74911276212265377511",
+            "denominator": "20743016933715083264",
+            "squareMetres": 3.6113973416522076,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "39878855591127375591",
+            "denominator": "20743016933715083264",
+            "squareMetres": 1.922519550485902,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load36",
+          "actualBounds": {
+            "min": {
+              "x": 7.055340498685837,
+              "y": 6.034691044092178,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.879999995231628,
+              "y": 6.8762809121608734,
+              "h": 1.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "380362478633",
+            "denominator": "109511180288",
+            "squareMetres": 3.473275309723598,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "1413373401627",
+            "denominator": "876089442304",
+            "squareMetres": 1.6132752358138387,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load37",
+          "actualBounds": {
+            "min": {
+              "x": 7.065340498685837,
+              "y": 5.244691044092178,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 7.889999995231628,
+              "y": 6.086280912160873,
+              "h": 2.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "50754110716666619933",
+            "denominator": "14698341808853745664",
+            "squareMetres": 3.4530501043385855,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "8716852056993998877",
+            "denominator": "14698341808853745664",
+            "squareMetres": 0.593050030428826,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load38",
+          "actualBounds": {
+            "min": {
+              "x": 7.121786216259002,
+              "y": 5.998691130876541,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 7.810617307186126,
+              "y": 6.7492995452880855,
+              "h": 2.7194548845291138
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "223465599164363971765",
+            "denominator": "62229050801145249792",
+            "squareMetres": 3.591017318879808,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "54236503003579161781",
+            "denominator": "62229050801145249792",
+            "squareMetres": 0.871562434350694,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth5",
+          "actualBounds": {
+            "min": {
+              "x": 7.223912885189057,
+              "y": 5.569999992847443,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.8250000083446505,
+              "y": 6.430000007152557,
+              "h": 1.3200350925326347
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "222093722464136997749",
+            "denominator": "62229050801145249792",
+            "squareMetres": 3.568971719877971,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "139949191631629200245",
+            "denominator": "62229050801145249792",
+            "squareMetres": 2.248936627345336,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "right1",
+          "actualBounds": {
+            "min": {
+              "x": 7.0499999761581424,
+              "y": 7.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 7.9,
+              "y": 9.0,
+              "h": 3.0
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "50456833593010699557",
+            "denominator": "14698341808853745664",
+            "squareMetres": 3.4328248893094417,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "6361808166449462565",
+            "denominator": "14698341808853745664",
+            "squareMetres": 0.4328248893094418,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load39",
+          "actualBounds": {
+            "min": {
+              "x": 7.147786216259003,
+              "y": 7.188691130876541,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.836617307186127,
+              "y": 7.939299545288086,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1325913722083549640527",
+            "denominator": "373374304806871498752",
+            "squareMetres": 3.551164890067571,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "1057287771423715882831",
+            "denominator": "373374304806871498752",
+            "squareMetres": 2.831710050241941,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load40",
+          "actualBounds": {
+            "min": {
+              "x": 7.134678760528564,
+              "y": 8.048983075618743,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.797321239471435,
+              "y": 8.781016924381255,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "74911276212265377511",
+            "denominator": "20743016933715083264",
+            "squareMetres": 3.6113973416522076,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "60621873452127575783",
+            "denominator": "20743016933715083264",
+            "squareMetres": 2.9225195951893856,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load41",
+          "actualBounds": {
+            "min": {
+              "x": 7.060340498685837,
+              "y": 7.224691044092179,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 7.884999995231628,
+              "y": 8.066280912160874,
+              "h": 2.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "101805498415236425757",
+            "denominator": "29396683617707491328",
+            "squareMetres": 3.463162707031092,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "17730981095891183645",
+            "denominator": "29396683617707491328",
+            "squareMetres": 0.6031626331213323,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load42",
+          "actualBounds": {
+            "min": {
+              "x": 7.135382692813874,
+              "y": 8.020700454711914,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 7.824213783740998,
+              "y": 8.771308869123459,
+              "h": 2.7194548845291138
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "333253073332506231391",
+            "denominator": "93343576201717874688",
+            "squareMetres": 3.570176833725952,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "79409429091329016415",
+            "denominator": "93343576201717874688",
+            "squareMetres": 0.8507219491968381,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth6",
+          "actualBounds": {
+            "min": {
+              "x": 7.223912885189057,
+              "y": 7.569999992847443,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.8250000083446505,
+              "y": 8.430000007152557,
+              "h": 0.32003504782915115
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "222093722464136997749",
+            "denominator": "62229050801145249792",
+            "squareMetres": 3.568971719877971,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "202178245214629800821",
+            "denominator": "62229050801145249792",
+            "squareMetres": 3.2489366720488198,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "right2",
+          "actualBounds": {
+            "min": {
+              "x": 7.0499999761581424,
+              "y": 10.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 7.9,
+              "y": 12.0,
+              "h": 3.0
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "50456833593010699557",
+            "denominator": "14698341808853745664",
+            "squareMetres": 3.4328248893094417,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "6361808166449462565",
+            "denominator": "14698341808853745664",
+            "squareMetres": 0.4328248893094418,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load43",
+          "actualBounds": {
+            "min": {
+              "x": 7.121786216259002,
+              "y": 10.228691130876541,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.810617307186126,
+              "y": 10.979299545288086,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "223465599164363971765",
+            "denominator": "62229050801145249792",
+            "squareMetres": 3.591017318879808,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "178694607387725012149",
+            "denominator": "62229050801145249792",
+            "squareMetres": 2.8715624790541776,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load44",
+          "actualBounds": {
+            "min": {
+              "x": 7.148678760528565,
+              "y": 11.028983075618743,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.811321239471436,
+              "y": 11.761016924381256,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "111699227713792650101",
+            "denominator": "31114525400572624896",
+            "squareMetres": 3.5899383415225405,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "90265123573585947509",
+            "denominator": "31114525400572624896",
+            "squareMetres": 2.9010605950597186,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load45",
+          "actualBounds": {
+            "min": {
+              "x": 7.1606787605285644,
+              "y": 10.238983075618744,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.8233212394714355,
+              "y": 10.971016924381257,
+              "h": 1.6888777911663055
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1333523098918142605135",
+            "denominator": "373374304806871498752",
+            "squareMetres": 3.571544912839971,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "702939527737658570575",
+            "denominator": "373374304806871498752",
+            "squareMetres": 1.8826671216736655,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load46",
+          "actualBounds": {
+            "min": {
+              "x": 7.060340498685837,
+              "y": 10.994691044092178,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.884999995231628,
+              "y": 11.836280912160873,
+              "h": 1.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "101805498415236425757",
+            "denominator": "29396683617707491328",
+            "squareMetres": 3.463162707031092,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "47127664713598674973",
+            "denominator": "29396683617707491328",
+            "squareMetres": 1.6031626331213322,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load47",
+          "actualBounds": {
+            "min": {
+              "x": 7.055340498685837,
+              "y": 10.20469104409218,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 7.879999995231628,
+              "y": 11.046280912160874,
+              "h": 2.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "380362478633",
+            "denominator": "109511180288",
+            "squareMetres": 3.473275309723598,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "537283959323",
+            "denominator": "876089442304",
+            "squareMetres": 0.6132752358138387,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth7",
+          "actualBounds": {
+            "min": {
+              "x": 7.223912885189057,
+              "y": 10.569999992847443,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.8250000083446505,
+              "y": 11.430000007152557,
+              "h": 1.3200350925326347
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "222093722464136997749",
+            "denominator": "62229050801145249792",
+            "squareMetres": 3.568971719877971,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "139949191631629200245",
+            "denominator": "62229050801145249792",
+            "squareMetres": 2.248936627345336,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "right3",
+          "actualBounds": {
+            "min": {
+              "x": 7.0499999761581424,
+              "y": 13.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 7.9,
+              "y": 15.0,
+              "h": 3.0
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "50456833593010699557",
+            "denominator": "14698341808853745664",
+            "squareMetres": 3.4328248893094417,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "6361808166449462565",
+            "denominator": "14698341808853745664",
+            "squareMetres": 0.4328248893094418,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load48",
+          "actualBounds": {
+            "min": {
+              "x": 7.135786216259003,
+              "y": 13.208691130876542,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.824617307186127,
+              "y": 13.959299545288086,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "111065112977576569717",
+            "denominator": "31114525400572624896",
+            "squareMetres": 3.5695583187501407,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "88679617089257089909",
+            "denominator": "31114525400572624896",
+            "squareMetres": 2.8501034789245105,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load49",
+          "actualBounds": {
+            "min": {
+              "x": 7.1606787605285644,
+              "y": 14.008983075618744,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.8233212394714355,
+              "y": 14.741016924381256,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1333523098918142605135",
+            "denominator": "373374304806871498752",
+            "squareMetres": 3.571544912839971,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "1076313849235662174031",
+            "denominator": "373374304806871498752",
+            "squareMetres": 2.882667166377149,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load50",
+          "actualBounds": {
+            "min": {
+              "x": 7.134678760528564,
+              "y": 13.218983075618745,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.797321239471435,
+              "y": 13.951016924381257,
+              "h": 1.6888777911663055
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "74911276212265377511",
+            "denominator": "20743016933715083264",
+            "squareMetres": 3.6113973416522076,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "39878855591127375591",
+            "denominator": "20743016933715083264",
+            "squareMetres": 1.922519550485902,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load51",
+          "actualBounds": {
+            "min": {
+              "x": 7.121786216259002,
+              "y": 13.99869113087654,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 7.810617307186126,
+              "y": 14.749299545288086,
+              "h": 2.7194548845291138
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "223465599164363971765",
+            "denominator": "62229050801145249792",
+            "squareMetres": 3.591017318879808,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "54236503003579161781",
+            "denominator": "62229050801145249792",
+            "squareMetres": 0.871562434350694,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth8",
+          "actualBounds": {
+            "min": {
+              "x": 7.223912885189057,
+              "y": 13.569999992847443,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.8250000083446505,
+              "y": 14.430000007152557,
+              "h": 0.32003504782915115
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "222093722464136997749",
+            "denominator": "62229050801145249792",
+            "squareMetres": 3.568971719877971,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "202178245214629800821",
+            "denominator": "62229050801145249792",
+            "squareMetres": 3.2489366720488198,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankL0",
+          "actualBounds": {
+            "min": {
+              "x": 4.576266192197799,
+              "y": 4.608375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 5.366135828495025,
+              "y": 6.191624307632447,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "161888769914080437359",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.9819520758661486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "147065551449942238319",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.617347751763747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankR0",
+          "actualBounds": {
+            "min": {
+              "x": 6.983864171504974,
+              "y": 4.608375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 7.7737338078022,
+              "y": 6.191624307632447,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "819318658411059959259",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.6462905866944024,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "737392350407926699483",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.2816862625920007,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankL1",
+          "actualBounds": {
+            "min": {
+              "x": 4.576266192197799,
+              "y": 5.808375692367553,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 5.366135828495025,
+              "y": 7.391624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "161888769914080437359",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.9819520758661486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "147065551449942238319",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.617347751763747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankR1",
+          "actualBounds": {
+            "min": {
+              "x": 6.983864171504974,
+              "y": 5.808375692367553,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 7.7737338078022,
+              "y": 7.391624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "819318658411059959259",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.6462905866944024,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "737392350407926699483",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.2816862625920007,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankL2",
+          "actualBounds": {
+            "min": {
+              "x": 4.576266192197799,
+              "y": 7.208375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 5.366135828495025,
+              "y": 8.791624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "161888769914080437359",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.9819520758661486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "147065551449942238319",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.617347751763747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankL3",
+          "actualBounds": {
+            "min": {
+              "x": 4.576266192197799,
+              "y": 9.008375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 5.366135828495025,
+              "y": 10.591624307632447,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "161888769914080437359",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.9819520758661486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "147065551449942238319",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.617347751763747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankR3",
+          "actualBounds": {
+            "min": {
+              "x": 6.983864171504974,
+              "y": 9.008375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 7.7737338078022,
+              "y": 10.591624307632447,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "819318658411059959259",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.6462905866944024,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "737392350407926699483",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.2816862625920007,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankL4",
+          "actualBounds": {
+            "min": {
+              "x": 4.576266192197799,
+              "y": 10.408375692367553,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 5.366135828495025,
+              "y": 11.991624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "161888769914080437359",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.9819520758661486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "147065551449942238319",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.617347751763747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankR4",
+          "actualBounds": {
+            "min": {
+              "x": 6.983864171504974,
+              "y": 10.408375692367553,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 7.7737338078022,
+              "y": 11.991624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "819318658411059959259",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.6462905866944024,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "737392350407926699483",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.2816862625920007,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankL5",
+          "actualBounds": {
+            "min": {
+              "x": 4.576266192197799,
+              "y": 11.708375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 5.366135828495025,
+              "y": 13.291624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "161888769914080437359",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.9819520758661486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "147065551449942238319",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.617347751763747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankR5",
+          "actualBounds": {
+            "min": {
+              "x": 6.983864171504974,
+              "y": 11.708375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 7.7737338078022,
+              "y": 13.291624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "819318658411059959259",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.6462905866944024,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "737392350407926699483",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.2816862625920007,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankL6",
+          "actualBounds": {
+            "min": {
+              "x": 4.576266192197799,
+              "y": 13.708375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 5.366135828495025,
+              "y": 15.291624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "161888769914080437359",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.9819520758661486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "147065551449942238319",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.617347751763747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankR6",
+          "actualBounds": {
+            "min": {
+              "x": 6.983864171504974,
+              "y": 13.708375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 7.7737338078022,
+              "y": 15.291624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "819318658411059959259",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.6462905866944024,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "737392350407926699483",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.2816862625920007,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        }
+      ],
+      "properTransforms": [
+        {
+          "quarterTurns": 0,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 0,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 1,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 1,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 2,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 2,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 3,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 3,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        }
+      ],
+      "negativeCases": [
+        {
+          "case": "outside-near-finite-support",
+          "result": "refused"
+        },
+        {
+          "case": "outside-far-finite-support",
+          "result": "refused"
+        },
+        {
+          "case": "shelf-post-and-stock-are-real-blockers",
+          "result": "refused"
+        },
+        {
+          "case": "positive-thin-blocker-between-endpoints",
+          "result": "refused"
+        },
+        {
+          "case": "body-clear-but-full-2.4-lane-blocked",
+          "result": "refused"
+        },
+        {
+          "case": "positive-thin-floor-gap-not-epsilon-bridged",
+          "result": "refused"
+        },
+        {
+          "case": "empty-air-or-shelf-not-standing-floor",
+          "result": "refused"
+        },
+        {
+          "case": "compiler-did-not-create-upper-walking-support",
+          "result": "refused"
+        }
+      ],
+      "thinGapUncoveredArea": {
+        "numerator": "11",
+        "denominator": "1099511627776",
+        "squareMetres": 1.000444171950221e-11,
+        "positive": true
+      },
+      "canonicalStandingFloors": [
+        "floor-0"
+      ],
+      "localContext": "lime-vault-v1",
+      "globalOrNativeMapping": null,
+      "externalSupport": null,
+      "sourceEffectsExecuted": false
+    },
+    {
+      "id": "neutral-storage-v1",
+      "result": "pass",
+      "meshCount": 230,
+      "nativeAabbContainmentComparisons": 1380,
+      "actualFloorTopTriangles": 32,
+      "nativeSupportSlabs": 16,
+      "allNativePartsVisuallyMapped": true,
+      "floorFootprint": [
+        4,
+        4,
+        8,
+        8
+      ],
+      "positiveUncoveredArea": {
+        "numerator": "0",
+        "denominator": "1",
+        "squareMetres": 0.0,
+        "positive": false
+      },
+      "paths": [
+        {
+          "envelope": "ordinary-body",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "direction": "forward",
+          "points": [
+            [
+              6,
+              4.65,
+              0
+            ],
+            [
+              6,
+              7.35,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "ordinary-body",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "direction": "reverse",
+          "points": [
+            [
+              6,
+              7.35,
+              0
+            ],
+            [
+              6,
+              4.65,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "ordinary-body",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "standingPad": "near-inward",
+          "points": [
+            [
+              6,
+              4.65,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "ordinary-body",
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "standingPad": "far-inward",
+          "points": [
+            [
+              6,
+              7.35,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "full-lane",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "direction": "forward",
+          "points": [
+            [
+              6,
+              4.65,
+              0
+            ],
+            [
+              6,
+              7.35,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "full-lane",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "direction": "reverse",
+          "points": [
+            [
+              6,
+              7.35,
+              0
+            ],
+            [
+              6,
+              4.65,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "full-lane",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "standingPad": "near-inward",
+          "points": [
+            [
+              6,
+              4.65,
+              0
+            ]
+          ]
+        },
+        {
+          "envelope": "full-lane",
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "standingPad": "far-inward",
+          "points": [
+            [
+              6,
+              7.35,
+              0
+            ]
+          ]
+        }
+      ],
+      "loadedContacts": [
+        {
+          "mesh": "load0/hardened-bag.body",
+          "supportMesh": "neutral-left/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load1/weighted-closed.body",
+          "supportMesh": "neutral-left/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load2/weighted-closed.body",
+          "supportMesh": "neutral-left/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load3/weighted-burst.cloth",
+          "supportMesh": "neutral-left/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load3/weighted-burst.load",
+          "supportMesh": "neutral-left/shelf.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load4/weighted-burst.cloth",
+          "supportMesh": "neutral-left/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load4/weighted-burst.load",
+          "supportMesh": "neutral-left/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load5/hardened-bag.body",
+          "supportMesh": "neutral-left/shelf.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth0/empty-cloth.folded",
+          "supportMesh": "neutral-left/shelf.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load6/hardened-bag.body",
+          "supportMesh": "neutral-right/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load7/weighted-closed.body",
+          "supportMesh": "neutral-right/shelf-tall.board.0",
+          "nominalBoardH": 0.2,
+          "decodedContactH": 0.20000000298023224,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load8/weighted-closed.body",
+          "supportMesh": "neutral-right/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load9/weighted-burst.cloth",
+          "supportMesh": "neutral-right/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load9/weighted-burst.load",
+          "supportMesh": "neutral-right/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load10/weighted-burst.cloth",
+          "supportMesh": "neutral-right/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load10/weighted-burst.load",
+          "supportMesh": "neutral-right/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load11/hardened-bag.body",
+          "supportMesh": "neutral-right/shelf-tall.board.2",
+          "nominalBoardH": 2.2,
+          "decodedContactH": 2.200000047683716,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load12/hardened-bag.body",
+          "supportMesh": "neutral-right/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "load13/hardened-bag.body",
+          "supportMesh": "neutral-right/shelf-tall.board.3",
+          "nominalBoardH": 3.0,
+          "decodedContactH": 3.0,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        },
+        {
+          "mesh": "cloth1/empty-cloth.folded",
+          "supportMesh": "neutral-right/shelf-tall.board.1",
+          "nominalBoardH": 1.2,
+          "decodedContactH": 1.2000000476837158,
+          "entireProjectedFootprintBacked": true,
+          "minimumTouchesPlane": true,
+          "structuralCapacityProved": false
+        }
+      ],
+      "stockRoofBounds": [
+        {
+          "instanceId": "neutral-left",
+          "actualBounds": {
+            "min": {
+              "x": 4.22,
+              "y": 5.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 5.070000023841858,
+              "y": 7.0,
+              "h": 3.0
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1358314189051149496371",
+            "denominator": "373373812225662255104",
+            "squareMetres": 3.6379471311989127,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "238192752374162731059",
+            "denominator": "373373812225662255104",
+            "squareMetres": 0.6379471311989127,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load0",
+          "actualBounds": {
+            "min": {
+              "x": 4.283382692813873,
+              "y": 6.060700454711914,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 4.972213783740997,
+              "y": 6.811308869123459,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "104359888891439629407",
+            "denominator": "28087402763537874944",
+            "squareMetres": 3.715540727279923,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "84152271035080524895",
+            "denominator": "28087402763537874944",
+            "squareMetres": 2.9960858874542926,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load1",
+          "actualBounds": {
+            "min": {
+              "x": 4.322678760528564,
+              "y": 5.218983075618744,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 4.9853212394714355,
+              "y": 5.951016924381256,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "122583062753986504709",
+            "denominator": "32584590039095181312",
+            "squareMetres": 3.761994937082548,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "100136263798439700485",
+            "denominator": "32584590039095181312",
+            "squareMetres": 3.073117190619726,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load2",
+          "actualBounds": {
+            "min": {
+              "x": 4.308678760528564,
+              "y": 6.008983075618744,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 4.971321239471435,
+              "y": 6.741016924381256,
+              "h": 1.6888777911663055
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1683541211628968999757",
+            "denominator": "449398444216605999104",
+            "squareMetres": 3.7462105917249624,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "924562159806853282637",
+            "denominator": "449398444216605999104",
+            "squareMetres": 2.057332800558657,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load3",
+          "actualBounds": {
+            "min": {
+              "x": 4.230000004768372,
+              "y": 5.143719087839127,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 5.0546595013141635,
+              "y": 5.985308955907822,
+              "h": 1.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1640671763847646938291",
+            "denominator": "449398444216605999104",
+            "squareMetres": 3.6508176317959347,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "804790624389828838579",
+            "denominator": "449398444216605999104",
+            "squareMetres": 1.7908175578861751,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load4",
+          "actualBounds": {
+            "min": {
+              "x": 4.235000004768372,
+              "y": 5.933719087839126,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 5.059659501314163,
+              "y": 6.775308955907821,
+              "h": 2.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "821698049111367221649",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.6568798120507786,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "179058257274155172241",
+            "denominator": "224699222108302999552",
+            "squareMetres": 0.7968797381410191,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load5",
+          "actualBounds": {
+            "min": {
+              "x": 4.295382692813873,
+              "y": 5.270700454711914,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 4.984213783740997,
+              "y": 6.021308869123459,
+              "h": 2.7194548845291138
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1676296624763243985741",
+            "denominator": "449398444216605999104",
+            "squareMetres": 3.730089959891548,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "454177830538610342733",
+            "denominator": "449398444216605999104",
+            "squareMetres": 1.0106350753624342,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth0",
+          "actualBounds": {
+            "min": {
+              "x": 4.29499999165535,
+              "y": 5.569999992847443,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 4.8960871148109435,
+              "y": 6.430000007152557,
+              "h": 0.32003504782915115
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "152371645779903071661",
+            "denominator": "40854404019691454464",
+            "squareMetres": 3.729625959210207,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "139296804635429651885",
+            "denominator": "40854404019691454464",
+            "squareMetres": 3.4095909113810556,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "neutral-right",
+          "actualBounds": {
+            "min": {
+              "x": 6.849999976158142,
+              "y": 5.0,
+              "h": 0.0
+            },
+            "max": {
+              "x": 7.7,
+              "y": 7.0,
+              "h": 3.5999999046325684
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "1678812426262446559929",
+            "denominator": "449398444216605999104",
+            "squareMetres": 3.7356881134489957,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "60978069940640371385",
+            "denominator": "449398444216605999104",
+            "squareMetres": 0.13568820881642726,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load6",
+          "actualBounds": {
+            "min": {
+              "x": 6.921382692813873,
+              "y": 5.270700454711914,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.610213783740997,
+              "y": 6.021308869123459,
+              "h": 0.7194548398256302
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "249465228583432801623",
+            "denominator": "65169197670376407040",
+            "squareMetres": 3.82796225058991,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "202578933911927311703",
+            "denominator": "65169197670376407040",
+            "squareMetres": 3.10850741076428,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load7",
+          "actualBounds": {
+            "min": {
+              "x": 6.948678760528565,
+              "y": 6.0289830756187435,
+              "h": 0.20000000298023224
+            },
+            "max": {
+              "x": 7.611321239471436,
+              "y": 6.761016924381256,
+              "h": 0.688877746462822
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "99757713094750739809",
+            "denominator": "26067679068150562816",
+            "squareMetres": 3.8268736098042004,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "81800269082767105377",
+            "denominator": "26067679068150562816",
+            "squareMetres": 3.1379958633413785,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load8",
+          "actualBounds": {
+            "min": {
+              "x": 6.960678760528564,
+              "y": 5.238983075618744,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.623321239471435,
+              "y": 5.9710169243812565,
+              "h": 1.6888777911663055
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "248625538546683056789",
+            "denominator": "65169197670376407040",
+            "squareMetres": 3.8150774819144253,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "138562727933057405589",
+            "denominator": "65169197670376407040",
+            "squareMetres": 2.1261996907481198,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load9",
+          "actualBounds": {
+            "min": {
+              "x": 6.8603404986858365,
+              "y": 5.994691044092178,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.684999995231628,
+              "y": 6.836280912160873,
+              "h": 1.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "210873178998229652955",
+            "denominator": "56174805527075749888",
+            "squareMetres": 3.753874659994874,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "106388036566002390491",
+            "denominator": "56174805527075749888",
+            "squareMetres": 1.8938745860851145,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load10",
+          "actualBounds": {
+            "min": {
+              "x": 6.8553404986858375,
+              "y": 5.204691044092178,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 7.679999995231629,
+              "y": 6.046280912160873,
+              "h": 2.8600000739097595
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "122497291598422216063",
+            "denominator": "32584598835188203520",
+            "squareMetres": 3.759361660949376,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "29305336521464089983",
+            "denominator": "32584598835188203520",
+            "squareMetres": 0.8993615870396161,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load11",
+          "actualBounds": {
+            "min": {
+              "x": 6.9477862162590025,
+              "y": 6.018691130876541,
+              "h": 2.200000047683716
+            },
+            "max": {
+              "x": 7.6366173071861265,
+              "y": 6.769299545288086,
+              "h": 2.7194548845291138
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "49554753129201737041",
+            "denominator": "13033839534075281408",
+            "squareMetres": 3.802007305648291,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "14109814544092044625",
+            "denominator": "13033839534075281408",
+            "squareMetres": 1.0825524211191773,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load12",
+          "actualBounds": {
+            "min": {
+              "x": 6.921786216259003,
+              "y": 5.228691130876541,
+              "h": 3.0
+            },
+            "max": {
+              "x": 7.610617307186127,
+              "y": 5.979299545288086,
+              "h": 3.519454836845398
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "249439378058095283543",
+            "denominator": "65169197670376407040",
+            "squareMetres": 3.8275655827428046,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "20079330103755197783",
+            "denominator": "65169197670376407040",
+            "squareMetres": 0.30811074589740645,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "load13",
+          "actualBounds": {
+            "min": {
+              "x": 6.9353826928138735,
+              "y": 6.040700454711914,
+              "h": 3.0
+            },
+            "max": {
+              "x": 7.624213783740998,
+              "y": 6.791308869123458,
+              "h": 3.519454836845398
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "497136720723079992037",
+            "denominator": "130338395340752814080",
+            "squareMetres": 3.814200101385172,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "38416624814399820517",
+            "denominator": "130338395340752814080",
+            "squareMetres": 0.2947452645397739,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "cloth1",
+          "actualBounds": {
+            "min": {
+              "x": 7.023912885189056,
+              "y": 5.569999992847443,
+              "h": 1.2000000476837158
+            },
+            "max": {
+              "x": 7.62500000834465,
+              "y": 6.430000007152557,
+              "h": 1.3200350925326347
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "497035986457039078067",
+            "denominator": "130338395340752814080",
+            "squareMetres": 3.8134272342206073,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "324984730702853309107",
+            "denominator": "130338395340752814080",
+            "squareMetres": 2.4933921416879725,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankL0",
+          "actualBounds": {
+            "min": {
+              "x": 4.576266192197799,
+              "y": 4.708375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 5.366135828495025,
+              "y": 6.291624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "161888769914080437359",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.9819520758661486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "147065551449942238319",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.617347751763747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankR0",
+          "actualBounds": {
+            "min": {
+              "x": 6.983864171504974,
+              "y": 4.708375692367554,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 7.7737338078022,
+              "y": 6.291624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "819318658411059959259",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.6462905866944024,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "737392350407926699483",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.2816862625920007,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankL1",
+          "actualBounds": {
+            "min": {
+              "x": 4.576266192197799,
+              "y": 5.808375692367553,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 5.366135828495025,
+              "y": 7.391624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "161888769914080437359",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.9819520758661486,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "147065551449942238319",
+            "denominator": "40655629909575598080",
+            "squareMetres": 3.617347751763747,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        },
+        {
+          "instanceId": "bankR1",
+          "actualBounds": {
+            "min": {
+              "x": 6.983864171504974,
+              "y": 5.808375692367553,
+              "h": -0.0020000000949949026
+            },
+            "max": {
+              "x": 7.7737338078022,
+              "y": 7.391624307632446,
+              "h": 0.36460432410240173
+            }
+          },
+          "minimumRoofChordHeight": {
+            "numerator": "819318658411059959259",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.6462905866944024,
+            "positive": true
+          },
+          "roofClearanceLowerBound": {
+            "numerator": "737392350407926699483",
+            "denominator": "224699222108302999552",
+            "squareMetres": 3.2816862625920007,
+            "positive": true
+          },
+          "noStructuralCapacityClaim": true
+        }
+      ],
+      "properTransforms": [
+        {
+          "quarterTurns": 0,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 0,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 1,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 1,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 2,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 2,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 3,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.25,
+          "heightM": 1.75,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        },
+        {
+          "quarterTurns": 3,
+          "translation": [
+            11.0,
+            -7.0,
+            3.0
+          ],
+          "mappedEvidenceFloorH": 3,
+          "radiusM": 0.5,
+          "heightM": 2.4,
+          "directions": 2,
+          "nativeWorldFloorAdoption": false
+        }
+      ],
+      "negativeCases": [
+        {
+          "case": "outside-near-finite-support",
+          "result": "refused"
+        },
+        {
+          "case": "outside-far-finite-support",
+          "result": "refused"
+        },
+        {
+          "case": "shelf-post-and-stock-are-real-blockers",
+          "result": "refused"
+        },
+        {
+          "case": "positive-thin-blocker-between-endpoints",
+          "result": "refused"
+        },
+        {
+          "case": "body-clear-but-full-2.4-lane-blocked",
+          "result": "refused"
+        },
+        {
+          "case": "positive-thin-floor-gap-not-epsilon-bridged",
+          "result": "refused"
+        },
+        {
+          "case": "empty-air-or-shelf-not-standing-floor",
+          "result": "refused"
+        },
+        {
+          "case": "compiler-did-not-create-upper-walking-support",
+          "result": "refused"
+        }
+      ],
+      "thinGapUncoveredArea": {
+        "numerator": "3",
+        "denominator": "1099511627776",
+        "squareMetres": 2.7284841053187847e-12,
+        "positive": true
+      },
+      "canonicalStandingFloors": [
+        "floor-0"
+      ],
+      "localContext": "neutral-storage-v1",
+      "globalOrNativeMapping": null,
+      "externalSupport": null,
+      "sourceEffectsExecuted": false
+    }
+  ],
+  "properRigidDefinitionReuse": true,
+  "sourceEffectsExecuted": false,
+  "exteriorsBound": false,
+  "nativeGameplayProved": false,
+  "noPerformanceInference": true
+}
