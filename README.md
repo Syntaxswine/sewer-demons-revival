@@ -53,6 +53,10 @@ now supplies twelve definitions across eight families, a 4 by 12 m LimeVault
 and an independent 4 by 4 m storage example. Its revised masonry, paving and
 packing retain the approved room study as the visual target. Workshop selection
 and the engine's curved-mesh presentation remain pending.
+The next [parts-workshop host](docs/contracts/native-parts-workshop-v1.md) connects
+the selected kit to real mesh/material previews, placement, undo/redo and complete
+save/reopen through the pinned public contracts. Its reviewed result can then be
+offered for shared Nautilus workshop adoption.
 
 The foundation project is [reusable room archetypes](docs/projects/reusable-rooms.md).
 Artist builds source-linked form/material families and a small measured shell kit;
