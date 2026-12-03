@@ -4,12 +4,13 @@ from http.server import BaseHTTPRequestHandler,ThreadingHTTPServer
 from urllib.parse import urlsplit,unquote
 from datetime import datetime,timezone,timedelta
 import argparse,hashlib,json,os,threading,mimetypes,time
+from paths import canonical_root,checked_resource
 p=argparse.ArgumentParser();p.add_argument('--root',required=True);p.add_argument('--record',required=True);p.add_argument('--ttl',type=int,default=1200);p.add_argument('--port',type=int,default=0);a=p.parse_args()
 assert 1<=a.ttl<=1800
-root=Path(a.root).resolve(strict=True);record=Path(a.record).resolve(strict=True);assert not root.is_symlink() and not (record/'start.json').exists()
+root=canonical_root(a.root);record=canonical_root(a.record);assert not (record/'start.json').exists()
 audit=Path(str(root)+'.audit.json');data=json.loads(audit.read_text());content={}
 for r in data['files']:
- f=(root/r['path']).resolve(strict=True);assert f.is_relative_to(root) and not f.is_symlink();b=f.read_bytes();assert len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256'];content['/'+r['path']]=(b,mimetypes.guess_type(f.name)[0] or 'application/octet-stream')
+ f=checked_resource(root,r['path']);b=f.read_bytes();assert len(b)==r['bytes'] and hashlib.sha256(b).hexdigest()==r['sha256'];content['/'+r['path']]=(b,mimetypes.guess_type(f.name)[0] or 'application/octet-stream')
 assert '/index.html' in content
 for key,(b,mime) in list(content.items()):
  if key.endswith(('.mjs','.js')):content[key]=(b,'text/javascript')

@@ -111,6 +111,7 @@ From this exact Git checkout, with the two byte-verified offline archives:
 npm run check
 npm test
 npm run test:native-workshop
+python -B tests/native-workshop/portable_cases.py
 node tools/native-workshop/build.mjs --commit FULL_TASK_SHA --out tmp/workshop-fixed --core-archive CORE_TGZ --renderer-archive RENDERER_TGZ
 python -B tools/native-workshop/portable.py --site tmp/workshop-fixed --out tmp/workshop-first-portable.zip
 ```
@@ -133,6 +134,16 @@ before binding and serves immutable verified bytes from memory. A retained
 background use must be hidden, have exact PID/creation/port/restart ownership,
 be registered under the user's helper policy, and stop immediately after review.
 No server was started for this blocked candidate.
+
+The preserved first ZIP attempt exposed Python's ordinary Windows path limit
+on a deep, existing vendor notice. The task-owned path helper uses the extended
+Windows namespace and checks each component/regular-file identity before reading;
+it keeps containment, alias and hash guards. It does not omit the long notice.
+The focused Python regression covers that path, escape refusal and hardlinks.
+The packager also extracts every actual ZIP member into a verified outside-ancestry
+temporary directory and checks all bytes before cleanup. Python extraction to
+a deep Windows location should likewise use its extended `\\?\` namespace;
+the included server/path helper preserves the deep original notice names.
 
 The required unchanged legacy proof is:
 
