@@ -47,6 +47,14 @@ export function space(points, scalars, work) {
   const maxBits = vertices.reduce((n, p) => Math.max(n, ...p.map(v => abs(v).toString(2).length)), 1);
   return { vertices, scalar: integer, e, maxBits };
 }
+// Charge a conservative bit bound BEFORE composed scalar products. Vertex-only
+// degree bounds do not cover an independently large caller policy scalar.
+export function boundedProduct(work, ...factors) {
+  if (factors.some(n => n === 0n)) return 0n;
+  const bits = factors.reduce((sum, n) => sum + abs(n).toString(2).length, 0);
+  work.bits(bits);
+  return factors.reduce((product, n) => product * n, 1n);
+}
 export function orient2(a, b, c, work) {
   work.charge('predicateCalls');
   return (b[0]-a[0])*(c[1]-a[1]) - (b[1]-a[1])*(c[0]-a[0]);

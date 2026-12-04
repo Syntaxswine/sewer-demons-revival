@@ -1,6 +1,6 @@
 // Pure CPU construction/validation. No environment, hashing or file operations.
 import { need } from './errors.mjs';
-import { createWork, space, cross, sub, dot, orient2, sign, dominant, project, squared, squaredRecord, unitNormal } from './exact.mjs';
+import { createWork, space, cross, sub, dot, orient2, sign, dominant, project, squared, squaredRecord, unitNormal, boundedProduct } from './exact.mjs';
 import { aliasesFor, selectedBoundary, patchIncidence, facePositions } from './topology.mjs';
 import { badTriangleContact } from './intersections.mjs';
 const isZero=v=>v.every(x=>x===0n);
@@ -10,8 +10,8 @@ function segmentCross(a,b,c,d,work){
 }
 function capFaces(loop, plane, vertices, scalar, work, exponent) {
   const refs=plane.points.map(i=>vertices[i]),normal=cross(sub(refs[1],refs[0]),sub(refs[2],refs[0]));need(!isZero(normal),'PLANE');
-  const axis=dominant(normal),warp=scalar(plane.maxWarpM),norm2=dot(normal,normal);
-  for(const id of loop){const distance=dot(normal,sub(vertices[id],refs[0]));need(distance*distance<=warp*warp*norm2,'CAP_WARP');}
+  const axis=dominant(normal),warp=scalar(plane.maxWarpM),norm2=dot(normal,normal),warpBound=boundedProduct(work,warp,warp,norm2);
+  for(const id of loop){const distance=dot(normal,sub(vertices[id],refs[0]));need(boundedProduct(work,distance,distance)<=warpBound,'CAP_WARP');}
   const p=loop.map(id=>project(vertices[id],axis));
   for(let i=0;i<p.length;i++){
     need(!p[i].every((v,k)=>v===p[(i+1)%p.length][k]),'DEGENERATE_EDGE');
@@ -32,9 +32,9 @@ function capFaces(loop, plane, vertices, scalar, work, exponent) {
   const sum=faces.reduce((n,t)=>n+orient2(project(vertices[t[0]],axis),project(vertices[t[1]],axis),project(vertices[t[2]],axis),work),0n);
   need(sum===area,'CAP_COVERAGE');return {faces,coverage:{projectedDoubleArea:squaredRecord(area,exponent),triangleDoubleArea:squaredRecord(sum,exponent),projectionAxis:axis,originalBoundaryPreserved:true}};
 }
-function stitchFaces(request, aliases, vertices, scalar) {
+function stitchFaces(request, aliases, vertices, scalar, work) {
   const {a,b,endpoints,winding}=request.selection,faces=[],diagonals=[];
-  for(let i=0;i<a.length;i++)if(request.guards.maxBridgeSpanM!==null){const max=scalar(request.guards.maxBridgeSpanM);need(squared(vertices[a[i]],vertices[b[i]])<=max*max,'BRIDGE_SPAN','/selection/'+i);}
+  for(let i=0;i<a.length;i++)if(request.guards.maxBridgeSpanM!==null){const max=scalar(request.guards.maxBridgeSpanM);need(squared(vertices[a[i]],vertices[b[i]])<=boundedProduct(work,max,max),'BRIDGE_SPAN','/selection/'+i);}
   for(let i=0;i<a.length-1;i++){
     const [a0,a1,b0,b1]=[a[i],a[i+1],b[i],b[i+1]].map(id=>aliases[id]);
     const first=squared(vertices[a0],vertices[b1]),second=squared(vertices[a1],vertices[b0]);
@@ -52,10 +52,10 @@ export function repairGeometry(mesh,request,selected,limits) {
   for(const group of request.aliases)need(group.every(i=>positions[i].every((v,k)=>v===positions[group[0]][k])),'ALIAS_COINCIDENCE');
   const scalars=[request.nudges.maxDistanceM,request.guards.maxBridgeSpanM??0,...(request.mode==='cap'?[request.selection.plane.maxWarpM]:[])],s=space(positions.concat(changes.map(c=>c.before)),scalars,work),vertices=s.vertices.slice(0,positions.length);
   work.bits(8*(s.maxBits+1)+16);
-  const nudge= s.scalar(request.nudges.maxDistanceM);
-  changes.forEach((c,i)=>{const distance=squared(vertices[c.position],s.vertices[positions.length+i]);need(distance<=nudge*nudge,'NUDGE_LIMIT','/nudges/'+c.position);c.squaredDistance=squaredRecord(distance,s.e);c.displacementM=Math.hypot(...c.after.map((v,k)=>v-c.before[k]));});
+  const nudge= s.scalar(request.nudges.maxDistanceM),nudgeBound=boundedProduct(work,nudge,nudge);
+  changes.forEach((c,i)=>{const distance=squared(vertices[c.position],s.vertices[positions.length+i]);need(distance<=nudgeBound,'NUDGE_LIMIT','/nudges/'+c.position);c.squaredDistance=squaredRecord(distance,s.e);c.displacementM=Math.hypot(...c.after.map((v,k)=>v-c.before[k]));});
   const boundary=selectedBoundary(mesh,request,aliases);
-  const built=request.mode==='stitch'?stitchFaces(request,aliases,vertices,s.scalar):capFaces(request.selection.loop.map(i=>aliases[i]),{...request.selection.plane,points:request.selection.plane.points.map(i=>aliases[i])},vertices,s.scalar,work,s.e);
+  const built=request.mode==='stitch'?stitchFaces(request,aliases,vertices,s.scalar,work):capFaces(request.selection.loop.map(i=>aliases[i]),{...request.selection.plane,points:request.selection.plane.points.map(i=>aliases[i])},vertices,s.scalar,work,s.e);
   if(request.mode==='cap'&&request.selection.winding==='loop-reverse'){built.faces=built.faces.map(([a,b,c])=>[a,c,b]);built.coverage.inputDoubleArea=built.coverage.projectedDoubleArea;built.coverage.projectedDoubleArea={...built.coverage.projectedDoubleArea,numerator:String(-BigInt(built.coverage.projectedDoubleArea.numerator))};built.coverage.triangleDoubleArea={...built.coverage.triangleDoubleArea,numerator:String(-BigInt(built.coverage.triangleDoubleArea.numerator))};}
   const patch=built.faces;need(patch.length>0&&patch.length<=limits.addedFaces,'WORK_BUDGET','/addedFaces');
   for(const face of patch)need(!isZero(cross(sub(vertices[face[1]],vertices[face[0]]),sub(vertices[face[2]],vertices[face[0]]))),'DEGENERATE_FACE');
