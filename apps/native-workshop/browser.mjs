@@ -41,7 +41,7 @@ export async function mountNativeWorkshop({root,resourceBase=new URL('../../kit/
     const partInfo=el('div',null,library,{className:'part-info'}),partName=el('h3','',partInfo),dimensions=el('p','',partInfo),version=el('p','',partInfo),finishLabel=el('label','Visual finish',partInfo),finish=el('select',null,finishLabel);
     button('Preview selected part',partInfo,()=>presenter.showPreview(palette.id,finish.value).then(result=>{if(result.ok)show('Asset preview only. Nothing has been placed; switch to Workspace to edit.');}));
     const placeForm=el('form',null,partInfo),placeInputs={};
-    function numberInput(parent,label,value,step='.1'){const l=el('label',label,parent),input=el('input',null,l,{type:'number',value:String(value),step});return input;}
+    function numberInput(parent,label,value){const l=el('label',label,parent),input=el('input',null,l,{type:'number',value:String(value),step:'any'});return input;}
     el('h3','Place at ground floor',placeForm);for(const [key,label,value] of [['x','x (m)',5],['y','y (m)',6],['h','Floor height h (m)',0]])placeInputs[key]=numberInput(placeForm,label,value);
     const qLabel=el('label','Quarter turns',placeForm),placeTurn=el('select',null,qLabel);for(let i=0;i<4;i++)el('option',`${i} · ${i*90}°`,placeTurn,{value:String(i)});
     const placeParams=el('div',null,placeForm),parameterInputs=new Map();const place=el('button','Place part',placeForm,{type:'submit'});

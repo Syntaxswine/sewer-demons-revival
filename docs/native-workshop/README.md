@@ -5,12 +5,13 @@ This is a separate Revival reference host, starting at exact
 the inherited shared Nautilus map workshop. Existing game/phone/room-review,
 Artist files, source selectors and both engine pins remain unchanged.
 
-**Browser acceptance is blocked, not passed.** On 2026-12-03 the computer-use
-inventory returned no browser providers and the explicit hidden in-app request
-returned `Browser is not available: iab`. No visible desktop fallback, browser
-reset, preview server or takeover was used. The files below implement the real
-host; Node tests, stream/material comparisons and lifecycle doubles do not prove
-that its viewport, controls or IndexedDB workflow have run in an actual browser.
+**Full browser acceptance remains pending.** This UI chat's inventory returned
+no browser providers and its explicit hidden in-app request returned
+`Browser is not available: iab`. No visible desktop fallback, reset, server or
+takeover was used here. The Architect independently exercised real rendering,
+editing/history and IndexedDB Save/Reopen in its hidden browser; the literal
+positives, remaining cases and bounded numeric correction are recorded in
+[NW-F2.md](NW-F2.md). Headless tests do not establish those browser results.
 
 ## Implemented boundary
 

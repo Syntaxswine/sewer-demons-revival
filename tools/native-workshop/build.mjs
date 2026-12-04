@@ -41,9 +41,13 @@ try {
   for(const ref of selection.resources){const b=git(['show',selection.artistCommit+':'+ref.path],null);if(b.length!==ref.bytes||sha(b)!==ref.sha256)throw Error('SELECTED_ART_BYTES '+ref.path);write('kit/'+ref.path,b);const target=join(consumer,'kit',ref.path);mkdirSync(dirname(target),{recursive:true});writeFileSync(target,b);resources.push(ref);}
   const proofPath='tools/native-workshop/installed.mjs',proofBytes=sourceCommit?git(['show',sourceCommit+':'+proofPath],null):readFileSync(join(root,proofPath));writeFileSync(join(consumer,'installed.mjs'),proofBytes);writeFileSync(join(replay,'installed.mjs'),proofBytes);
   console.log(run(['installed.mjs']).trim());for(const name of ['installed-report.json','slice-save.json'])copyFileSync(join(consumer,name),join(proof,name));
-  const regressionPath='tests/native-workshop/byte-view-cases.mjs',regressionBytes=sourceCommit?git(['show',sourceCommit+':'+regressionPath],null):readFileSync(join(root,regressionPath));
-  const regressionTarget=join(consumer,'kit',regressionPath);mkdirSync(dirname(regressionTarget),{recursive:true});writeFileSync(regressionTarget,regressionBytes);writeFileSync(join(replay,'byte-view-cases.mjs'),regressionBytes);
-  const regressionLog=run(['--test',regressionTarget]);writeFileSync(join(proof,'byte-view-tests.log'),regressionLog);console.log(regressionLog.split(/\r?\n/).filter(s=>s.includes('pass ')||s.includes('fail ')).join('\n'));
+  for(const name of ['byte-view-cases.mjs','numeric-cases.mjs','numeric-harness.mjs']){
+    const path='tests/native-workshop/'+name,b=sourceCommit?git(['show',sourceCommit+':'+path],null):readFileSync(join(root,path)),target=join(consumer,'kit',path);
+    mkdirSync(dirname(target),{recursive:true});writeFileSync(target,b);writeFileSync(join(replay,name),b);
+  }
+  for(const [name,log] of [['byte-view-cases.mjs','byte-view-tests.log'],['numeric-cases.mjs','numeric-tests.log']]){
+    const result=run(['--test',join(consumer,'kit/tests/native-workshop',name)]);writeFileSync(join(proof,log),result);console.log(result.split(/\r?\n/).filter(s=>s.includes('pass ')||s.includes('fail ')).join('\n'));
+  }
   const notices=[];for(const key of ['core','renderer']){const p=JSON.parse(readFileSync(join(roots[key],'package-provenance.json')));for(const f of p.files.filter(f=>/(?:^|\/)[^/]*(?:NOTICE|LICENSE|COPYING)[^/]*$/i.test(f.path))){const path='notices/'+key+'/'+f.path;write(path,readFileSync(join(roots[key],f.path)));notices.push(path);}}
   write('notices/revival.md',readFileSync(join(roots.game,'source/NOTICE.md')));notices.push('notices/revival.md');
   write('intake.json',JSON.stringify({version:1,sourceCommit:sourceCommit??git(['rev-parse','HEAD']).trim(),fixedGit:!!sourceCommit,artistCommit:selection.artistCommit,engineCommit:'5d19e6198b25e14ef98caf8dbad04ba739f96506',archives:{core:sha(readFileSync(core)),renderer:sha(readFileSync(renderer))},definitionAndVisualSelection:selection,notices,moduleSources:sources,scope:'Reference authoring host; source effects/native movement/browser acceptance not established.'},null,2)+'\n');
