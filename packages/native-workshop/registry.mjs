@@ -1,6 +1,23 @@
 import selection from '../../source/native-workshop/selection.json' with {type:'json'};
 import {capture,freeze,canonical,sha256,requireThat} from './data.mjs';
 const entries=new WeakSet();
+const typedArrayPrototype=Object.getPrototypeOf(Uint8Array.prototype),apply=Reflect.apply,ByteArray=Uint8Array;
+const nativeTag=Object.getOwnPropertyDescriptor(typedArrayPrototype,Symbol.toStringTag).get;
+const nativeLength=Object.getOwnPropertyDescriptor(typedArrayPrototype,'byteLength').get,nativeOffset=Object.getOwnPropertyDescriptor(typedArrayPrototype,'byteOffset').get,nativeBuffer=Object.getOwnPropertyDescriptor(typedArrayPrototype,'buffer').get;
+const nativeBufferLength=Object.getOwnPropertyDescriptor(ArrayBuffer.prototype,'byteLength').get,nativeSet=typedArrayPrototype.set;
+function ownedResourceBytes(raw,expectedBytes) {
+  let length,offset,buffer;
+  try {
+    if(apply(nativeTag,raw,[])==='Uint8Array'){
+      length=apply(nativeLength,raw,[]);offset=apply(nativeOffset,raw,[]);buffer=apply(nativeBuffer,raw,[]);
+      apply(nativeBufferLength,buffer,[]); // Ordinary ArrayBuffer backing only; shared races are unsupported.
+    }else{length=apply(nativeBufferLength,raw,[]);offset=0;buffer=raw;}
+  }catch{requireThat(false,'WORKSHOP_RESOURCE','Return an actual Uint8Array or ordinary ArrayBuffer span.');}
+  requireThat(length===expectedBytes,'WORKSHOP_RESOURCE_IDENTITY','Missing, oversized or mismatched actual selected byte span.');
+  // Native ArrayBuffer-view construction and TypedArray#set inspect internal
+  // slots, not source metadata, iterator, constructor, slice or species hooks.
+  const owned=new ByteArray(length);apply(nativeSet,owned,[new ByteArray(buffer,offset,length)]);return owned;
+}
 export const workshopSelection=freeze(capture(selection));
 export function requireRegistry(registry){requireThat(entries.has(registry),'WORKSHOP_REGISTRY','Use an opened exact workshop registry.');return registry;}
 export function resolveResource(from,uri) {
@@ -16,9 +33,7 @@ export async function openWorkshopRegistry({readResource}) {
     const ref=refs.get(path);requireThat(ref,'WORKSHOP_RESOURCE','The resource is outside the selected closure.');
     if(signal?.aborted)throw new DOMException('Aborted','AbortError');
     const raw=await readResource(path,{signal,maximumBytes:ref.bytes});
-    requireThat(raw instanceof Uint8Array||raw instanceof ArrayBuffer,'WORKSHOP_RESOURCE','Resource reader must return bytes.');
-    requireThat(raw.byteLength===ref.bytes,'WORKSHOP_RESOURCE_IDENTITY','Missing or oversized selected asset: '+path);
-    const bytes=new Uint8Array(raw instanceof ArrayBuffer?raw:raw.buffer.slice(raw.byteOffset,raw.byteOffset+raw.byteLength));
+    const bytes=ownedResourceBytes(raw,ref.bytes);
     requireThat(bytes.byteLength===ref.bytes&&await sha256(bytes)===ref.sha256,'WORKSHOP_RESOURCE_IDENTITY','Missing, changed or mismatched selected asset: '+path);
     if(signal?.aborted)throw new DOMException('Aborted','AbortError');return bytes;
   }
