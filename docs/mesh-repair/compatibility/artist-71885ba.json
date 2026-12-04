@@ -1,0 +1,194 @@
+{
+  "scope": "Compatibility inspection of fixed UNDER-REVIEW Artist input, not adoption or visual acceptance",
+  "commit": "71885ba870ed486f353eb5a7a8ce9c732d7fa378",
+  "sources": [
+    {
+      "path": "assets/room-archetypes/mesh-seam-fill-v1/fixtures.manifest.json",
+      "bytes": 4290,
+      "sha256": "2e2985a00774d20e1a76cb270cc35c95c11dc4f1b9f9827b6c60666d4a2b7f71"
+    },
+    {
+      "path": "assets/room-archetypes/mesh-seam-fill-v1/fixtures/bag-production-decoded.preview-mesh.json",
+      "bytes": 691693,
+      "sha256": "59befa2beabfcbaf67ae51e7df5d91a05f2b11da8ef6ed09a349cf217cc6d387"
+    },
+    {
+      "path": "art-source/room-archetypes/mesh-seam-fill-v1/selections/bag-production-decoded.json",
+      "bytes": 94632,
+      "sha256": "08fd388f4ed0b2d654edf8b36ed339aee4cf95ec88f0d62e72b9895523593f25"
+    },
+    {
+      "path": "assets/room-archetypes/mesh-seam-fill-v1/fixtures/bent-duct-original.preview-mesh.json",
+      "bytes": 40389,
+      "sha256": "7c575326e0c44daf541dd910e28bd2f06e19d6a6e3b38fa1ec5b0cb2ac32c1aa"
+    },
+    {
+      "path": "art-source/room-archetypes/mesh-seam-fill-v1/selections/bent-duct.json",
+      "bytes": 10026,
+      "sha256": "73d6397bc47cf8de98d3a4f1b3e89a008d74ac96e2a1a1dc3de88031f7d18621"
+    },
+    {
+      "path": "art-source/room-archetypes/mesh-seam-fill-v1/selections/bent-duct-nudge-request.json",
+      "bytes": 892,
+      "sha256": "649e95b4de8b5f70645d9d1e7af86b6f5741e790fa659b1222d6f8896c98f145"
+    }
+  ],
+  "materialization": "Read intent carrier into final generic request: exact arrays/aliases/UV values, exact matching original normal corners; explicit lock expansion and nudge unlocking. Source bytes untouched.",
+  "rows": [
+    {
+      "name": "artist-C30",
+      "ok": true,
+      "inputId": "mesh-repair-input-v1:e43818cf0a061abf0e02abfceaeb77ee1e3f0039b1d5bbe239a0ebd5d16a4d06",
+      "planId": "mesh-repair-plan-v1:89da049b965650770ffba4e973561d8d9fe9e1152af99c09972da009a4a6edc5",
+      "report": {
+        "addedFaces": 30,
+        "addedCorners": 90,
+        "addedNormals": 0,
+        "addedUvs": 90,
+        "movedPoints": 0,
+        "maximumDisplacementM": 0,
+        "candidateCanonicalBytes": 697576,
+        "existingPositionsPreservedExceptDeclaredNudges": true,
+        "existingTrianglesAndAttributeElementsPreserved": true,
+        "selectedTopology": {
+          "selectedEdgesClosed": 32,
+          "openEndEdges": 0,
+          "patchVertices": 32,
+          "patchEdges": 61,
+          "patchFaces": 30,
+          "eulerCharacteristic": 1
+        },
+        "work": {
+          "intersectionTests": 339,
+          "broadPhasePairs": 127215,
+          "predicateCalls": 11909,
+          "predicateBitBound": 472
+        },
+        "entireMeshWatertightProved": false,
+        "collisionAuthority": false
+      }
+    },
+    {
+      "name": "artist-duct",
+      "ok": true,
+      "inputId": "mesh-repair-input-v1:f53eabfd5caf9954726a3b0a0d4cd4294863d6e3fcf5d5401b023ec6072ff2d5",
+      "planId": "mesh-repair-plan-v1:9db916bdbf7c0edfa1b79c9e75af93e178b420d03d2bb5fd2f22899af062a600",
+      "report": {
+        "addedFaces": 18,
+        "addedCorners": 54,
+        "addedNormals": 0,
+        "addedUvs": 54,
+        "movedPoints": 0,
+        "maximumDisplacementM": 0,
+        "candidateCanonicalBytes": 44209,
+        "existingPositionsPreservedExceptDeclaredNudges": true,
+        "existingTrianglesAndAttributeElementsPreserved": true,
+        "selectedTopology": {
+          "selectedEdgesClosed": 20,
+          "openEndEdges": 0,
+          "patchVertices": 20,
+          "patchEdges": 37,
+          "patchFaces": 18,
+          "eulerCharacteristic": 1
+        },
+        "work": {
+          "intersectionTests": 187,
+          "broadPhasePairs": 4833,
+          "predicateCalls": 7585,
+          "predicateBitBound": 896
+        },
+        "entireMeshWatertightProved": false,
+        "collisionAuthority": false
+      }
+    },
+    {
+      "name": "artist-duct-nudge",
+      "ok": true,
+      "inputId": "mesh-repair-input-v1:f53eabfd5caf9954726a3b0a0d4cd4294863d6e3fcf5d5401b023ec6072ff2d5",
+      "planId": "mesh-repair-plan-v1:664b4f547df197e5f31fcd724f02cb7924c36630736fcae321b0b2f16c69c33e",
+      "report": {
+        "addedFaces": 18,
+        "addedCorners": 54,
+        "addedNormals": 0,
+        "addedUvs": 54,
+        "movedPoints": 1,
+        "maximumDisplacementM": 0.0031622776601683824,
+        "candidateCanonicalBytes": 44209,
+        "existingPositionsPreservedExceptDeclaredNudges": true,
+        "existingTrianglesAndAttributeElementsPreserved": true,
+        "selectedTopology": {
+          "selectedEdgesClosed": 20,
+          "openEndEdges": 0,
+          "patchVertices": 20,
+          "patchEdges": 37,
+          "patchFaces": 18,
+          "eulerCharacteristic": 1
+        },
+        "work": {
+          "intersectionTests": 217,
+          "broadPhasePairs": 5607,
+          "predicateCalls": 8599,
+          "predicateBitBound": 896
+        },
+        "entireMeshWatertightProved": false,
+        "collisionAuthority": false
+      }
+    }
+  ],
+  "children": [
+    {
+      "owner": "Coder mesh-repair compatibility",
+      "purpose": "Read fixed Artist object only",
+      "pid": 24736,
+      "executable": "git",
+      "started": "2026-12-04T03:59:03.267Z",
+      "ended": "2026-12-04T03:59:03.325Z",
+      "status": 0
+    },
+    {
+      "owner": "Coder mesh-repair compatibility",
+      "purpose": "Read fixed Artist object only",
+      "pid": 28504,
+      "executable": "git",
+      "started": "2026-12-04T03:59:03.326Z",
+      "ended": "2026-12-04T03:59:03.386Z",
+      "status": 0
+    },
+    {
+      "owner": "Coder mesh-repair compatibility",
+      "purpose": "Read fixed Artist object only",
+      "pid": 40744,
+      "executable": "git",
+      "started": "2026-12-04T03:59:03.389Z",
+      "ended": "2026-12-04T03:59:03.446Z",
+      "status": 0
+    },
+    {
+      "owner": "Coder mesh-repair compatibility",
+      "purpose": "Read fixed Artist object only",
+      "pid": 43292,
+      "executable": "git",
+      "started": "2026-12-04T03:59:03.446Z",
+      "ended": "2026-12-04T03:59:03.504Z",
+      "status": 0
+    },
+    {
+      "owner": "Coder mesh-repair compatibility",
+      "purpose": "Read fixed Artist object only",
+      "pid": 39064,
+      "executable": "git",
+      "started": "2026-12-04T03:59:03.504Z",
+      "ended": "2026-12-04T03:59:03.566Z",
+      "status": 0
+    },
+    {
+      "owner": "Coder mesh-repair compatibility",
+      "purpose": "Read fixed Artist object only",
+      "pid": 10232,
+      "executable": "git",
+      "started": "2026-12-04T03:59:03.566Z",
+      "ended": "2026-12-04T03:59:03.623Z",
+      "status": 0
+    }
+  ]
+}
