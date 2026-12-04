@@ -6,10 +6,12 @@ or hashing. The Node data/hash adapter and JSON CLI are separate. No new license
 has been selected; the dependency/original-code note is in
 [NOTICE](../../packages/mesh-repair/NOTICE.md).
 
-The first checkpoint is a numerical C30 dry run, not accepted replacement art.
-Only the selected production seam and small independent examples are evidenced
-here. Dense/all-four-seam, exported-rounding and broader adversarial gates are
-still pending. It creates no collision, support, game or visual authority.
+The historical first checkpoint is a numerical C30 dry run; its original scope
+flags stay exact. The separate full numerical packet adds all selected seams,
+dense and production carriers, an independent duct, adversarial checks and
+rounded-construction evidence. Actual exported asset/appearance acceptance
+remains an Artist/Architect gate. The tool creates no collision, support, game
+or engine authority.
 
 ## Public API and data
 
@@ -36,8 +38,9 @@ A stitch request declares equal-length `selection.a`/`b` position-index arrays,
 its edges must oppose the existing boundary. Open end rungs remain boundaries.
 A cap declares one simple `selection.loop`, `loop-forward|loop-reverse`, and a
 plane `{points:[i,j,k],maxWarpM}` using three noncollinear loop positions. Cap
-triangulation does not flatten the original 3D boundary. Unequal correspondence,
-multiple holes and arbitrary warped caps refuse.
+triangulation does not flatten the original 3D boundary. Unequal correspondence
+and multiple holes refuse. The cap requires a simple projection within the
+caller's declared warp; it is not a general nonplanar filling solver.
 
 Every request also supplies `aliases`, `lockedPositions`,
 `nudges:{maxDistanceM,targets:[{position,point}]}`, `attributes`, and
@@ -140,3 +143,6 @@ explicit intent-carrier materialization: supplied UV values are copied, every
 supplied lip normal must match an original corner exactly, alias/end rules are
 retained, and the caller supplies the complete lock list. A nudge does not
 silently unlock a point. Neither adapter contains a repair algorithm.
+
+The [complete numerical packet](full/README.md) is a separate current tranche.
+It retains the historical first packet and compatibility receipt unchanged.

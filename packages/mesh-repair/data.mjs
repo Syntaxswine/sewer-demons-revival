@@ -31,7 +31,7 @@ export function detach(value, limits = LIMITS) {
     seen.add(v);
     const proto = Object.getPrototypeOf(v), array = Array.isArray(v);
     need(array ? proto === Array.prototype : proto === Object.prototype || proto === null, 'PLAIN_DATA');
-    if (array) { const length=Object.getOwnPropertyDescriptor(v,'length')?.value;need(Number.isSafeInteger(length)&&length>=0&&length<=limits.nodes,'DATA_BUDGET'); }
+    if (array) { const length=Object.getOwnPropertyDescriptor(v,'length')?.value;need(Number.isSafeInteger(length)&&length>=0&&length<=limits.nodes-nodes,'DATA_BUDGET'); }
     const ds = Object.getOwnPropertyDescriptors(v), keys = Reflect.ownKeys(ds);
     need(keys.every(k => typeof k === 'string'), 'PLAIN_DATA');
     if (array) {

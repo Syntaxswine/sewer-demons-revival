@@ -1,0 +1,43 @@
+{
+  "kind": "artist-nudge-request-v1",
+  "meshId": "bent-duct-original",
+  "selectedPosition": 70,
+  "before": [
+    0.06984737469287233,
+    0.5522455351755182,
+    0.5060000000000001
+  ],
+  "target": [
+    0.07284737469287234,
+    0.5532455351755182,
+    0.5060000000000001
+  ],
+  "maxNudgeM": 0.005,
+  "allOtherOriginalPositionsLocked": true,
+  "requestedSquaredDistanceM2": 1.0000000000000018e-05,
+  "applied": false,
+  "actualToolResult": null,
+  "controls": [
+    {
+      "id": "zero-budget",
+      "maxNudgeM": 0,
+      "expected": "refuse"
+    },
+    {
+      "id": "point-locked",
+      "maxNudgeM": 0.005,
+      "selectedPointLocked": true,
+      "expected": "refuse"
+    },
+    {
+      "id": "over-limit",
+      "target": [
+        0.07584737469287234,
+        0.5522455351755182,
+        0.5060000000000001
+      ],
+      "maxNudgeM": 0.005,
+      "expected": "refuse"
+    }
+  ]
+}
