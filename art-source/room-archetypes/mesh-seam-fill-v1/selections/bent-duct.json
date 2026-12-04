@@ -1,0 +1,591 @@
+{
+  "id": "duct-longitudinal-split",
+  "operationIntent": "stitch",
+  "selected": {
+    "A": [
+      13,
+      27,
+      41,
+      55,
+      69,
+      83,
+      97,
+      111,
+      125,
+      139,
+      153
+    ],
+    "B": [
+      0,
+      14,
+      28,
+      42,
+      56,
+      70,
+      84,
+      98,
+      112,
+      126,
+      140
+    ]
+  },
+  "winding": "b-forward",
+  "originalBoundaryDirections": {
+    "A": 1,
+    "B": -1
+  },
+  "sourceHalfEdges": [
+    {
+      "chain": "A",
+      "face": 24,
+      "fromPoint": 13,
+      "toPoint": 27,
+      "requiredPatchHalfEdge": [
+        27,
+        13
+      ]
+    },
+    {
+      "chain": "A",
+      "face": 50,
+      "fromPoint": 27,
+      "toPoint": 41,
+      "requiredPatchHalfEdge": [
+        41,
+        27
+      ]
+    },
+    {
+      "chain": "A",
+      "face": 76,
+      "fromPoint": 41,
+      "toPoint": 55,
+      "requiredPatchHalfEdge": [
+        55,
+        41
+      ]
+    },
+    {
+      "chain": "A",
+      "face": 102,
+      "fromPoint": 55,
+      "toPoint": 69,
+      "requiredPatchHalfEdge": [
+        69,
+        55
+      ]
+    },
+    {
+      "chain": "A",
+      "face": 128,
+      "fromPoint": 69,
+      "toPoint": 83,
+      "requiredPatchHalfEdge": [
+        83,
+        69
+      ]
+    },
+    {
+      "chain": "A",
+      "face": 154,
+      "fromPoint": 83,
+      "toPoint": 97,
+      "requiredPatchHalfEdge": [
+        97,
+        83
+      ]
+    },
+    {
+      "chain": "A",
+      "face": 180,
+      "fromPoint": 97,
+      "toPoint": 111,
+      "requiredPatchHalfEdge": [
+        111,
+        97
+      ]
+    },
+    {
+      "chain": "A",
+      "face": 206,
+      "fromPoint": 111,
+      "toPoint": 125,
+      "requiredPatchHalfEdge": [
+        125,
+        111
+      ]
+    },
+    {
+      "chain": "A",
+      "face": 232,
+      "fromPoint": 125,
+      "toPoint": 139,
+      "requiredPatchHalfEdge": [
+        139,
+        125
+      ]
+    },
+    {
+      "chain": "A",
+      "face": 258,
+      "fromPoint": 139,
+      "toPoint": 153,
+      "requiredPatchHalfEdge": [
+        153,
+        139
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 1,
+      "fromPoint": 14,
+      "toPoint": 0,
+      "requiredPatchHalfEdge": [
+        0,
+        14
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 27,
+      "fromPoint": 28,
+      "toPoint": 14,
+      "requiredPatchHalfEdge": [
+        14,
+        28
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 53,
+      "fromPoint": 42,
+      "toPoint": 28,
+      "requiredPatchHalfEdge": [
+        28,
+        42
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 79,
+      "fromPoint": 56,
+      "toPoint": 42,
+      "requiredPatchHalfEdge": [
+        42,
+        56
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 105,
+      "fromPoint": 70,
+      "toPoint": 56,
+      "requiredPatchHalfEdge": [
+        56,
+        70
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 131,
+      "fromPoint": 84,
+      "toPoint": 70,
+      "requiredPatchHalfEdge": [
+        70,
+        84
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 157,
+      "fromPoint": 98,
+      "toPoint": 84,
+      "requiredPatchHalfEdge": [
+        84,
+        98
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 183,
+      "fromPoint": 112,
+      "toPoint": 98,
+      "requiredPatchHalfEdge": [
+        98,
+        112
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 209,
+      "fromPoint": 126,
+      "toPoint": 112,
+      "requiredPatchHalfEdge": [
+        112,
+        126
+      ]
+    },
+    {
+      "chain": "B",
+      "face": 235,
+      "fromPoint": 140,
+      "toPoint": 126,
+      "requiredPatchHalfEdge": [
+        126,
+        140
+      ]
+    }
+  ],
+  "endpointAliases": [
+    {
+      "end": "start",
+      "positions": [
+        0,
+        13
+      ],
+      "exactPosition": [
+        1.4695761589768237e-17,
+        0.54,
+        0.0
+      ],
+      "renderCornerMerge": false
+    },
+    {
+      "end": "end",
+      "positions": [
+        140,
+        153
+      ],
+      "exactPosition": [
+        2.4492935982947062e-17,
+        0.54,
+        1.1
+      ],
+      "renderCornerMerge": false
+    }
+  ],
+  "endRules": {
+    "start": "shared",
+    "end": "shared"
+  },
+  "maxBridgeSpanM": 0.025,
+  "maxNudgeM": 0,
+  "allOriginalPositionsLocked": true,
+  "measuredMaximumGapM": 0.019043602824571723,
+  "newCornerAttributeScaffold": [
+    {
+      "positionA": 13,
+      "positionB": 0,
+      "normalA": [
+        0.22680050168532423,
+        0.9201658067600927,
+        -0.3191495268754642
+      ],
+      "normalB": [
+        -0.23531983337980855,
+        0.947645605599625,
+        -0.21585268635302904
+      ],
+      "uvA": [
+        2.0,
+        0
+      ],
+      "uvB": [
+        2.0,
+        0
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 27,
+      "positionB": 14,
+      "normalA": [
+        0.23007547171819343,
+        0.9230961650284647,
+        -0.3081537723659929
+      ],
+      "normalB": [
+        -0.2402718239460493,
+        0.9494421085765716,
+        -0.2020622010157073
+      ],
+      "uvA": [
+        2.0,
+        0.03
+      ],
+      "uvB": [
+        2.0011982214302106,
+        0.03
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 41,
+      "positionB": 28,
+      "normalA": [
+        0.238247410821197,
+        0.933019188603315,
+        -0.26965415801542425
+      ],
+      "normalB": [
+        -0.2500308145680153,
+        0.9571628026898831,
+        -0.14602726085667236
+      ],
+      "uvA": [
+        2.0,
+        0.09
+      ],
+      "uvB": [
+        2.0035521513578782,
+        0.09
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 55,
+      "positionB": 42,
+      "normalA": [
+        0.2526488229042055,
+        0.9547792195385272,
+        -0.15673293917527456
+      ],
+      "normalB": [
+        -0.26231472103223247,
+        0.964943025455007,
+        -0.00871462882283062
+      ],
+      "uvA": [
+        2.0,
+        0.18
+      ],
+      "uvB": [
+        2.0068218363183417,
+        0.18
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 69,
+      "positionB": 56,
+      "normalA": [
+        0.2654277734112129,
+        0.963628344574562,
+        0.031120903496767854
+      ],
+      "normalB": [
+        -0.26737221083634843,
+        0.9500929505875411,
+        0.1607342095396728
+      ],
+      "uvA": [
+        2.0,
+        0.31
+      ],
+      "uvB": [
+        2.0105287960659557,
+        0.31
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 83,
+      "positionB": 70,
+      "normalA": [
+        0.2671441240858821,
+        0.9421213971677534,
+        0.20258649995759065
+      ],
+      "normalB": [
+        -0.26651616415176294,
+        0.9356066579008738,
+        0.23153685654208023
+      ],
+      "uvA": [
+        2.0,
+        0.46
+      ],
+      "uvB": [
+        2.012628681349206,
+        0.46
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 97,
+      "positionB": 84,
+      "normalA": [
+        0.26601551682263147,
+        0.9361999201375845,
+        0.2297073232266853
+      ],
+      "normalB": [
+        -0.26737682968257537,
+        0.9510368576191215,
+        0.15504362740481117
+      ],
+      "uvA": [
+        2.0,
+        0.62
+      ],
+      "uvB": [
+        2.0118355530156444,
+        0.62
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 111,
+      "positionB": 98,
+      "normalA": [
+        0.26688476127518473,
+        0.9584860835194261,
+        0.1003840221284219
+      ],
+      "normalB": [
+        -0.26272387624549637,
+        0.9640992547674119,
+        -0.03858486500510649
+      ],
+      "uvA": [
+        2.0,
+        0.73
+      ],
+      "uvB": [
+        2.009549277801511,
+        0.73
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 125,
+      "positionB": 112,
+      "normalA": [
+        0.259443403752482,
+        0.9642131127764428,
+        -0.05460946254349602
+      ],
+      "normalB": [
+        -0.24799266937446554,
+        0.9477221167083043,
+        -0.2008044457636791
+      ],
+      "uvA": [
+        2.0,
+        0.84
+      ],
+      "uvB": [
+        2.0061334986696666,
+        0.84
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 139,
+      "positionB": 126,
+      "normalA": [
+        0.24663646578259998,
+        0.9549414049022127,
+        -0.1650980525313874
+      ],
+      "normalB": [
+        -0.23428187674273418,
+        0.9303597470069769,
+        -0.2820332309835428
+      ],
+      "uvA": [
+        2.0,
+        0.94
+      ],
+      "uvB": [
+        2.0023857906581233,
+        0.94
+      ],
+      "material": "study:bare-metal"
+    },
+    {
+      "positionA": 153,
+      "positionB": 140,
+      "normalA": [
+        0.23725118810742207,
+        0.948450053552092,
+        -0.2101294116934858
+      ],
+      "normalB": [
+        -0.2280152100786207,
+        0.92509407244024,
+        -0.3036610299474308
+      ],
+      "uvA": [
+        2.0,
+        1.0
+      ],
+      "uvB": [
+        2.0,
+        1.0
+      ],
+      "material": "study:bare-metal"
+    }
+  ],
+  "originalTrianglesIntersectingSeamAabb": 40,
+  "estimatedBaseAddedFaces": 18,
+  "addedFacesActuallyConstructed": 0,
+  "nonuniformLongitudinalSamples": [
+    0,
+    0.03,
+    0.09,
+    0.18,
+    0.31,
+    0.46,
+    0.62,
+    0.73,
+    0.84,
+    0.94,
+    1.0
+  ],
+  "protectedOpenEnds": [
+    {
+      "id": "near",
+      "positions": [
+        0,
+        1,
+        2,
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10,
+        11,
+        12,
+        13
+      ],
+      "capRequested": false
+    },
+    {
+      "id": "far",
+      "positions": [
+        140,
+        141,
+        142,
+        143,
+        144,
+        145,
+        146,
+        147,
+        148,
+        149,
+        150,
+        151,
+        152,
+        153
+      ],
+      "capRequested": false
+    }
+  ],
+  "sourceContentId": null,
+  "standingFloor": null,
+  "repairApplied": false
+}

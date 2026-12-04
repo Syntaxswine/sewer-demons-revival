@@ -1,0 +1,24 @@
+{
+  "kind": "artist-render-policy-v1",
+  "schemaStatus": "Artist intent; final reviewed Coder JSON/types remain authoritative",
+  "existing": {
+    "positions": "All locked for bag; original raw buffer retained byte-exact",
+    "triangles": "Existing triplets retained in original order",
+    "normals": "Existing values retained; no global recomputation",
+    "uvs": "Existing values/islands retained",
+    "corners": "Original position/normal/uv indices remain distinct",
+    "materials": "Original cloth material and image payloads unchanged"
+  },
+  "patch": {
+    "normals": "Explicit supplied original lip normal per appended render corner",
+    "uvs": "Supplied metric-width chart; B lip retains a deliberate UV boundary. Visual continuity and stripe check still pending.",
+    "material": "lime-kit:sack-cloth",
+    "endpointAliases": "Full exact logical incidence groups; no render-corner merge or tolerance welding"
+  },
+  "exportPreference": "No-movement candidate should preserve original buffer and append separately identified patch streams/nodes; no exporter/repair implemented yet",
+  "unsupported": [
+    "skin",
+    "morph"
+  ],
+  "repairApplied": false
+}

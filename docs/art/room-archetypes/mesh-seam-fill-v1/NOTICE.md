@@ -1,0 +1,1 @@
+Original Artist fixture/selection code and bent-duct geometry for Sewer Demons Revival. Bag data and reference views are exact deliberately selected existing Artist work; their original provenance/notices remain. No external photographs, engine code or third-party repair implementation is included. No new license decision is made.

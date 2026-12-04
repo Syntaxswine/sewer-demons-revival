@@ -1,0 +1,130 @@
+{
+  "result": "fixture-checks-pass",
+  "scope": "Selection/attribute/provenance/limit checks only; no repair kernel, intersection acceptance or applied nudge proved",
+  "checks": 14,
+  "negativeCases": [
+    {
+      "case": "reversed-correspondence",
+      "result": "refused"
+    },
+    {
+      "case": "non-boundary-selection",
+      "result": "refused"
+    },
+    {
+      "case": "missing-existing-cap-alias",
+      "result": "refused"
+    },
+    {
+      "case": "wrong-winding",
+      "result": "refused"
+    },
+    {
+      "case": "real-bag-nudge-not-authorized",
+      "result": "refused"
+    },
+    {
+      "case": "unlocked-original-position",
+      "result": "refused"
+    },
+    {
+      "case": "span-below-measured-gap",
+      "result": "refused"
+    },
+    {
+      "case": "stale-lip-attribute-scaffold",
+      "result": "refused"
+    },
+    {
+      "case": "unequal-duct-count",
+      "result": "refused"
+    },
+    {
+      "case": "nudge-zero-budget",
+      "result": "refused"
+    },
+    {
+      "case": "nudge-over-budget",
+      "result": "refused"
+    }
+  ],
+  "variants": [
+    {
+      "id": "bag-production-decoded",
+      "inputBytes": 691693,
+      "vertices": 2354,
+      "originalFaces": 4226,
+      "selectedIncludingAliases": 144,
+      "winding": [
+        "a-forward",
+        "a-forward",
+        "a-forward",
+        "a-forward"
+      ],
+      "maximumGaps": [
+        0.04949298118961293,
+        0.04949296011810445,
+        0.04949298118961293,
+        0.04949296011810445
+      ],
+      "naiveNewOriginalTestEstimate": 507120,
+      "seamAabbFilteredNewOriginalUpperEstimate": 8340,
+      "estimateNotRepairResult": true
+    },
+    {
+      "id": "bag-production-authoring",
+      "inputBytes": 684904,
+      "vertices": 2354,
+      "originalFaces": 4226,
+      "selectedIncludingAliases": 144,
+      "winding": [
+        "a-forward",
+        "a-forward",
+        "a-forward",
+        "a-forward"
+      ],
+      "maximumGaps": [
+        0.04949297827430412,
+        0.04949297827430412,
+        0.04949297827430412,
+        0.04949297827430412
+      ],
+      "naiveNewOriginalTestEstimate": 507120,
+      "seamAabbFilteredNewOriginalUpperEstimate": 8340,
+      "estimateNotRepairResult": true
+    },
+    {
+      "id": "bag-dense-authoring",
+      "inputBytes": 2092708,
+      "vertices": 6626,
+      "originalFaces": 12434,
+      "selectedIncludingAliases": 240,
+      "winding": [
+        "a-forward",
+        "a-forward",
+        "a-forward",
+        "a-forward"
+      ],
+      "maximumGaps": [
+        0.04949297827430412,
+        0.04949297827430412,
+        0.04949297827430412,
+        0.04949297827430412
+      ],
+      "naiveNewOriginalTestEstimate": 2685744,
+      "seamAabbFilteredNewOriginalUpperEstimate": 31212,
+      "estimateNotRepairResult": true
+    }
+  ],
+  "nonBag": {
+    "vertices": 154,
+    "faces": 260,
+    "chainSamples": 11,
+    "maximumGapM": 0.019043602824571723,
+    "winding": "b-forward",
+    "nudgeRequestedSquaredDistanceM2": 1.0000000000000018e-05,
+    "nudgeApplied": false
+  },
+  "inputPreserved": true,
+  "repairApplied": false
+}
