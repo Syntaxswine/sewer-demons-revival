@@ -1,0 +1,25 @@
+{
+  "result": "pass",
+  "toolCommit": "31bdb9b2423d5118c8b02ca3c28e5babb2e8e98b",
+  "commands": [
+    {
+      "operation": "plan",
+      "exactApiEquality": true
+    },
+    {
+      "operation": "apply",
+      "exactApiEquality": true
+    },
+    {
+      "operation": "restore",
+      "exactApiEquality": true
+    }
+  ],
+  "negative": {
+    "case": "altered-mesh-stale-plan",
+    "code": "STALE_INPUT",
+    "exitCode": 1,
+    "partialCandidate": false
+  },
+  "inputFilesChanged": false
+}
