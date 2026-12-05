@@ -62,8 +62,17 @@ exact squared distance and constructed output are checked; all old/new values
 and exact rational squared distances are retained. The displayed Euclidean
 maximum is a floating point measurement; the squared comparison is exact.
 
-The readonly declarations are supplied in `index.d.mts`. At this early stage no
-TypeScript compiler is selected: they are not yet claimed type-checked.
+The readonly declarations are supplied in `index.d.mts`. A focused TypeScript
+5.9.3 strict NodeNext/ES2023 public-entry proof checks the error constructor,
+readonly metadata/shape controls and the inspect/plan/apply/restore type flow.
+This is a development check, not compiler coverage of every declared operation.
+Use `node tools/mesh-repair/prove-types.mjs --typescript-archive <typescript-5.9.3.tgz>
+--game-archive <game.tgz>` with a raw-Git game archive from the full/FIRST proof.
+The tool checks the pinned official compiler archive's SHA-256 and registry
+integrity, installs it only in a disposable offline development consumer, and
+retains diagnostics, payload hashes and cleanup records under `tmp/`. No
+compiler dependency is added to the game package. `--expect-before` retains
+the original TS2554 control when given the unchanged pre-fix game archive.
 
 ## CLI and complete consumer
 

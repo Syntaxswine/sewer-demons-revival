@@ -6,7 +6,7 @@ export interface RepairMesh {readonly schemaVersion:1;readonly id:string;readonl
 export interface RepairLimits {readonly bytes:number;readonly nodes:number;readonly depth:number;readonly originalFaces:number;readonly positions:number;readonly corners:number;readonly selectedVertices:number;readonly addedFaces:number;readonly boundaryEdges:number;readonly intersectionTests:number;readonly broadPhasePairs:number;readonly predicateCalls:number;readonly predicateBits:number}
 export const MESH_REPAIR_LIMITS:Readonly<RepairLimits>;
 export const MAX_NUDGE_M:0.005;
-export class MeshRepairError extends Error {readonly code:string;readonly path:string;readonly detail:string}
+export class MeshRepairError extends Error {constructor(code:string,path?:string,detail?:string);readonly code:string;readonly path:string;readonly detail:string}
 export function errorRecord(value:unknown):Readonly<{code:string;path:string;detail:string}>;
 export interface AttributePolicy {readonly material:string;readonly uvByPosition:readonly(readonly[number,Vec2])[];readonly normal:Readonly<{kind:'flat'}>|Readonly<{kind:'from-corners';byPosition:readonly(readonly[number,number])[]}>}
 interface RequestBase {readonly schemaVersion:1;readonly aliases:readonly(readonly number[])[];readonly lockedPositions:readonly number[];readonly nudges:Readonly<{maxDistanceM:number;targets:readonly Readonly<{position:number;point:Vec3}>[]}>;readonly attributes:AttributePolicy;readonly guards:Readonly<{maxBridgeSpanM:number|null}>;readonly limits?:Partial<RepairLimits>}
