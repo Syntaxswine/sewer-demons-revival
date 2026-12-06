@@ -48,6 +48,7 @@
   "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}, "@nautilus-engine/renderer":{"optional":true}},
   "engines": {"node": ">=22"},
   "scripts": {
+    "test:crust-matrix": "node tools/room-library/prove-crust-matrix.mjs",
     "test:bindings-set-native": "node tools/room-library/prove-bindings-set.mjs",
     "test:mesh-repair": "node --test tests/mesh-repair/*.test.mjs",
     "test:native-workshop": "node --test tests/native-workshop/*.test.mjs tests/native-workshop/*-cases.mjs",

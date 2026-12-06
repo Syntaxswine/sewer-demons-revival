@@ -1,0 +1,295 @@
+{
+  "schemaVersion": 1,
+  "profile": "crust-native-four-frame-controls-v1",
+  "identities": [
+    {
+      "id": "Crust.q0",
+      "contextId": "room-binding-set-native-context:55808218d1cf3f9363cef3b42a3020e7809a10f3ced446e5f0c29597c3289213",
+      "bindingId": "room-binding-set-native:9b5ef7652bff699e23a9f6b944d351dccec822115a3d5476e1c4ee72569d1f2f",
+      "worldId": "rbsn.world.e1c69b0e1887aa40987af4f8edd56a1e6a51e423ee70b0a3e7694499bb894fc6",
+      "actorId": "rbsn.actor.cb60a2ee29ff4165fc0efc5b70439aa9d2a6176c5da557cb4dc7acca9baed48f",
+      "nativeFloorId": "rbsn.floor.c3e6ade30fdd8642c63a4521fe352fd330b3c828d165d961fe90c56e5096416b"
+    },
+    {
+      "id": "Crust.q1",
+      "contextId": "room-binding-set-native-context:17732874b931ecbfcf1f34b6d6e05ae8ee54ac856dc04fd03c6ece55ba512068",
+      "bindingId": "room-binding-set-native:11e3a1b0309c9569991f460a2a9fc77a43064bcff33e63ec7fadc85829b1b4f3",
+      "worldId": "rbsn.world.9cbd03eaff4e9abb764a8a6b78be6260e101795544b53f201f68a5a297a9c816",
+      "actorId": "rbsn.actor.0c7ece610a4ff82c988213cb8f514857d7960384fe9894e4790ec3c148689c96",
+      "nativeFloorId": "rbsn.floor.8496aa473f1a2561230aa6e1c5f80509e938dc30570fb73fc5df0e159a3d678c"
+    },
+    {
+      "id": "Crust.q2",
+      "contextId": "room-binding-set-native-context:603719c7ae692156bab577a7d5a0acb38cbb8dbda6853e95de4db94f5b913b73",
+      "bindingId": "room-binding-set-native:2fd9ce6f44c0b0d825d74dc6fc33d8c538293fe104602450f7ce9001c83beb60",
+      "worldId": "rbsn.world.832bc8ddb10349c6781bbe9dd9fbf6a513d464db1b7d08c1d3a1a967692b2ad0",
+      "actorId": "rbsn.actor.32baa05ddd4ef5872f1c46135ca134e2c844e472741d67ef9a81d0754e701cf5",
+      "nativeFloorId": "rbsn.floor.fb1dee28bebcc688e5bde75d576a377214b2f16b2302f86ccae0ab5d7455c4c4"
+    },
+    {
+      "id": "Crust.q3",
+      "contextId": "room-binding-set-native-context:4055eb0d02c95db26c28367dc456da74d8bfa572311046bfc599c1c551eef672",
+      "bindingId": "room-binding-set-native:d7a874eeff6cb8bfa218446482a135234d5937886e932e12b8dab5db36383522",
+      "worldId": "rbsn.world.cdf999c464820d4293548f5a1b3c8f2bc58b524f8033a9e2c4f5aa8889fd4bff",
+      "actorId": "rbsn.actor.2e1b8707044b292d49a609761d29ab26bf1a6814de67310820ba6e7e853ffce7",
+      "nativeFloorId": "rbsn.floor.a238021a36b17dce52ee1728c7ac38792966e7a9636cf2af1a82637a2e982d79"
+    }
+  ],
+  "cases": [
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q0",
+      "to": "Crust.q1",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q0",
+      "to": "Crust.q2",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q0",
+      "to": "Crust.q3",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "explicit-unpinned-complete-frame",
+      "from": "Crust.q0",
+      "to": "Crust.q1",
+      "accepted": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q1",
+      "to": "Crust.q0",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q1",
+      "to": "Crust.q2",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q1",
+      "to": "Crust.q3",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "explicit-unpinned-complete-frame",
+      "from": "Crust.q1",
+      "to": "Crust.q2",
+      "accepted": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q2",
+      "to": "Crust.q0",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q2",
+      "to": "Crust.q1",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q2",
+      "to": "Crust.q3",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "explicit-unpinned-complete-frame",
+      "from": "Crust.q2",
+      "to": "Crust.q3",
+      "accepted": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q3",
+      "to": "Crust.q0",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q3",
+      "to": "Crust.q1",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "foreign-frame-pinned-load",
+      "from": "Crust.q3",
+      "to": "Crust.q2",
+      "code": "ROOM_BINDING_SET_NATIVE_CONTEXT",
+      "priorPreserved": true
+    },
+    {
+      "kind": "explicit-unpinned-complete-frame",
+      "from": "Crust.q3",
+      "to": "Crust.q0",
+      "accepted": true
+    },
+    {
+      "kind": "current-resealed-source-effect",
+      "code": "ROOM_BINDING_SET_NATIVE_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "current-resealed-floor",
+      "code": "ROOM_BINDING_SET_NATIVE_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "current-resealed-reverse-origin",
+      "code": "ROOM_BINDING_SET_NATIVE_IDENTITY",
+      "priorPreserved": true
+    },
+    {
+      "kind": "current-resealed-air-cap-as-roof",
+      "code": "ROOM_BINDING_SET_NATIVE_IDENTITY",
+      "priorPreserved": true
+    }
+  ],
+  "sharedControls": {
+    "source": "unchanged bindings-set-first/report.json",
+    "scope": "Strict current-package FIRST replay covers source/body/floor/reverse/policy/work/data/hostile-input guards once."
+  },
+  "sourcePermissionEvaluated": false,
+  "sourceEvents": [],
+  "availability": [
+    {
+      "archetypeId": "service-run.daylight-grate-gallery",
+      "contentId": "TheGalleryOfGrates",
+      "physicalLocationId": "TheGalleryOfGrates",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "dry-service-cell.gauge-flat",
+      "contentId": "TheGaugeHouse",
+      "physicalLocationId": "TheGaugeHouse",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "service-run.abandoned-barrel",
+      "contentId": "TheLostConduit",
+      "physicalLocationId": "TheLostConduit",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "old-drain.choked-approach",
+      "contentId": "TheChokedArch",
+      "physicalLocationId": "TheChokedArch",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "old-drain.counterweight-side",
+      "contentId": "TheCounterweight",
+      "physicalLocationId": "TheCounterweight",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "old-drain.dead-letter-terminal",
+      "contentId": "TheDeadLetterDrain",
+      "physicalLocationId": "TheDeadLetterDrain",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "dry-masonry-vaulted-bay",
+      "contentId": "TheLimeVault",
+      "physicalLocationId": "TheLimeVault",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "dry-service-cell.sump-vaulted",
+      "contentId": "TheSumpVault",
+      "physicalLocationId": "TheSumpVault",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "frontage.open-lost-found-counter",
+      "contentId": "TheLostAndFound",
+      "physicalLocationId": "TheLostAndFound",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "frontage.closed-quiet-awning",
+      "contentId": "TheQuietBooth",
+      "physicalLocationId": "TheQuietBooth",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "organic.inert-unfinished-cell",
+      "contentId": "TheStillborn",
+      "physicalLocationId": "TheStillborn",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "organic.grown-bone-surgery-cell",
+      "contentId": "TheSurgery",
+      "physicalLocationId": "TheSurgery",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "industrial.grey-cold-store",
+      "contentId": "TheColdStore",
+      "physicalLocationId": "TheColdStore",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "industrial.dry-cooling-store",
+      "contentId": "TheCooling",
+      "physicalLocationId": "TheCooling",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "industrial.dry-cooling-store",
+      "contentId": "TheTallowStore",
+      "physicalLocationId": "TheTallowStore",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    },
+    {
+      "archetypeId": "mineral.cold-hard-shelf",
+      "contentId": "TheCrust",
+      "physicalLocationId": "TheCrust",
+      "enabled": true,
+      "code": "FIRST_INSTALLED_SET_BINDING"
+    },
+    {
+      "archetypeId": "mineral.grown-yellow-hall",
+      "contentId": "TheYellowHall",
+      "physicalLocationId": "TheYellowHall",
+      "enabled": false,
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING"
+    }
+  ]
+}
