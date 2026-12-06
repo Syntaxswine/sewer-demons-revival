@@ -4,6 +4,8 @@
   "private": true,
   "type": "module",
   "exports": {
+    "./room-library/bindings/set": {"types":"./packages/room-library/bindings-set.d.mts","import":"./packages/room-library/bindings-set.mjs"},
+    "./room-library/bindings/set/nautilus": {"types":"./packages/room-library/bindings-set-nautilus.d.mts","import":"./packages/room-library/bindings-set-nautilus.mjs"},
     "./mesh-repair": {"types":"./packages/mesh-repair/index.d.mts","import":"./packages/mesh-repair/index.mjs"},
     "./native-workshop": {"types":"./packages/native-workshop/index.d.mts","import":"./packages/native-workshop/index.mjs"},
     "./native-workshop/browser": {"types":"./apps/native-workshop/browser.d.mts","import":"./apps/native-workshop/browser.mjs"},
@@ -46,6 +48,7 @@
   "peerDependenciesMeta": {"@nautilus-engine/core": {"optional": true}, "@nautilus-engine/renderer":{"optional":true}},
   "engines": {"node": ">=22"},
   "scripts": {
+    "test:bindings-set-native": "node tools/room-library/prove-bindings-set.mjs",
     "test:mesh-repair": "node --test tests/mesh-repair/*.test.mjs",
     "test:native-workshop": "node --test tests/native-workshop/*.test.mjs tests/native-workshop/*-cases.mjs",
     "build:native-workshop": "node tools/native-workshop/build.mjs",
