@@ -1,0 +1,211 @@
+{
+  "schemaVersion": 1,
+  "profile": "crust-sdk-free-four-frame-checkpoint-v1",
+  "root": "TheCrust",
+  "frames": [
+    {
+      "quarterTurn": 0,
+      "translation": {
+        "x": 24,
+        "y": 24,
+        "h": 2
+      }
+    },
+    {
+      "quarterTurn": 1,
+      "translation": {
+        "x": 40,
+        "y": 40,
+        "h": 3
+      }
+    },
+    {
+      "quarterTurn": 2,
+      "translation": {
+        "x": 48,
+        "y": 48,
+        "h": 4
+      }
+    },
+    {
+      "quarterTurn": 3,
+      "translation": {
+        "x": 56,
+        "y": 56,
+        "h": 5
+      }
+    }
+  ],
+  "artifacts": [
+    {
+      "path": "Crust.q0.json",
+      "bytes": 510483,
+      "sha256": "51601e95a810b514274bfeabc5a836a241fd60d7f208afa8d765f2811caf8a64",
+      "nodes": 13079,
+      "depth": 8,
+      "contextId": "room-binding-set-native-context:55808218d1cf3f9363cef3b42a3020e7809a10f3ced446e5f0c29597c3289213"
+    },
+    {
+      "path": "Crust.q1.json",
+      "bytes": 510327,
+      "sha256": "ae86760b592060caf4111a357fc9ffc3598600a9e5fd7c18eb68c56e219d6552",
+      "nodes": 13079,
+      "depth": 8,
+      "contextId": "room-binding-set-native-context:17732874b931ecbfcf1f34b6d6e05ae8ee54ac856dc04fd03c6ece55ba512068"
+    },
+    {
+      "path": "Crust.q2.json",
+      "bytes": 510327,
+      "sha256": "ac9a335b1b42851aafa671ea0a093fbe90198e4e655a0d0a5208d22c56ab879d",
+      "nodes": 13079,
+      "depth": 8,
+      "contextId": "room-binding-set-native-context:603719c7ae692156bab577a7d5a0acb38cbb8dbda6853e95de4db94f5b913b73"
+    },
+    {
+      "path": "Crust.q3.json",
+      "bytes": 510327,
+      "sha256": "04577c3998c4cfda78a5944142cad33920c989239c898373086c64e47d5364b0",
+      "nodes": 13079,
+      "depth": 8,
+      "contextId": "room-binding-set-native-context:4055eb0d02c95db26c28367dc456da74d8bfa572311046bfc599c1c551eef672"
+    }
+  ],
+  "first": [
+    {
+      "path": "set.json",
+      "bytes": 28337,
+      "sha256": "3d949fa58a36cb4d1851b180c832c619f0a2804e8f126e8b1549b2e191369111"
+    },
+    {
+      "path": "definition.json",
+      "bytes": 746032,
+      "sha256": "4e2eedbc6153711c4efc2fca6f6e2327cf54e7137eeed2f50e67808615ef3e0f"
+    },
+    {
+      "path": "checkpoint.json",
+      "bytes": 746825,
+      "sha256": "018b4775f3923a3ea33ef56ae9668c7cda5e1c3a7679d470cb30d4ef9c3130b6"
+    },
+    {
+      "path": "contact-checkpoint.json",
+      "bytes": 746854,
+      "sha256": "88f96c636720ad3e61b54c12377d4c0d5801c9acc6ea925aea7c401b0946ddee"
+    },
+    {
+      "path": "commands.json",
+      "bytes": 163320,
+      "sha256": "baca65cbe90273b16aec807f27a3674028c8855f378e59b5c786420c83bb3d91"
+    },
+    {
+      "path": "report.json",
+      "bytes": 48894,
+      "sha256": "e88b83b7144ac23d24db582b8bbd33b5fe5d15c38434815ea8530b1223e87239"
+    }
+  ],
+  "controls": [
+    {
+      "options": {
+        "quarterTurn": 4
+      },
+      "code": "ROOM_BINDING_SET_NATIVE_TRANSFORM",
+      "path": "/quarterTurn"
+    },
+    {
+      "options": {
+        "translation": {
+          "x": -24,
+          "y": 24,
+          "h": 2
+        }
+      },
+      "code": "ROOM_BINDING_SET_NATIVE_TRANSFORM",
+      "path": "/translation"
+    },
+    {
+      "options": {
+        "queryLimits": {
+          "pathChecks": 0
+        }
+      },
+      "code": "ROOM_BINDING_SET_NATIVE_WORK",
+      "path": "/queryLimits/pathChecks"
+    },
+    {
+      "options": {
+        "queryLimits": {
+          "coverageWork": 5000001
+        }
+      },
+      "code": "ROOM_BINDING_SET_NATIVE_WORK",
+      "path": "/queryLimits/coverageWork"
+    },
+    {
+      "options": {
+        "scale": 2
+      },
+      "code": "RECORD_FIELDS",
+      "path": "/options"
+    },
+    {
+      "options": {
+        "roof": true
+      },
+      "code": "RECORD_FIELDS",
+      "path": "/options"
+    },
+    {
+      "options": {
+        "contentId": "TheCooling"
+      },
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING",
+      "path": "/contentId"
+    },
+    {
+      "options": {
+        "contentId": "TheTallowStore"
+      },
+      "code": "BINDING_SET_NATIVE_EVIDENCE_PENDING",
+      "path": "/contentId"
+    },
+    {
+      "options": {
+        "contentId": "TheGypsumWalk"
+      },
+      "code": "ROOM_BINDING_SET_NATIVE_ROOT",
+      "path": "/contentId"
+    },
+    {
+      "options": {
+        "contentId": "TheVentField"
+      },
+      "code": "ROOM_BINDING_SET_NATIVE_ROOT",
+      "path": "/contentId"
+    },
+    {
+      "kind": "accessor-not-read",
+      "reads": 0,
+      "code": "PLAIN_DATA_REQUIRED"
+    }
+  ],
+  "totals": {
+    "independentFrames": 4,
+    "ordinaryDirectedLocalRecords": 20,
+    "ordinaryTransformedWitnesses": 80,
+    "stationaryViews": 20,
+    "fullOwnSideLanes": 8,
+    "laneDirections": 16,
+    "transformedBoxes": 780
+  },
+  "currentScope": "Pure source/query/transform/strict-support measurements; installed evidence pending.",
+  "firstStageUnchanged": true,
+  "sdkMovementExecuted": false,
+  "sourcePermissionEvaluated": false,
+  "sourceEntryBound": false,
+  "sourceEvents": [],
+  "limitations": [
+    "Four selected numeric frames; no universal translation claim.",
+    "Twenty local directed witnesses are not eighty new source routes.",
+    "Own-side full-width lanes do not prove full-width internal paths.",
+    "Query-air h3 adds no surfaces. Rest/HP and source exits remain unexecuted data."
+  ]
+}
