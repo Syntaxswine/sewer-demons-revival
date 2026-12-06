@@ -36,3 +36,38 @@ will carry the expanded coverage without changing provider identities.
 `--write` only selects a new absent pure evidence directory; it never overwrites
 accepted evidence. `--check` requires every reference and compares exact bytes.
 Serialized artifacts remain under the existing8MB/250k-node/depth28 boundary.
+
+## Current installed evidence
+
+The separate `native/` packet drives all twenty declared ordinary witnesses in
+each selected frame: eighty transformed witness runs, twenty stationary views,
+eight reached complete mid-walk/contact restores with actual continuation,
+four genuine ridge bends and sixteen full own-side lane directions. None of
+these counts is a new source route or a claim about the other sixteen roots.
+
+Run `npm run test:crust-matrix -- --core-archive PATH --full`. The core archive
+must hash to4c6eaf15f5d053f84e9e89351afc304c0b89d8effa187814977e1bff7e1e9e20.
+Strict mode requires every native/pure/FIRST reference. Selection mode
+`--regenerate` cannot overwrite a fixed native directory and is not acceptance.
+The proof installs outside source ancestry, audits all game/core payloads and
+reachable imports, and runs a second actual SDK-absent metadata consumer. Its
+finite replay sources, archives, diagnostics and cleanup records remain under
+`tmp/`; no server or renderer is used.
+
+Every admitted human step is compared to public walk/move/solver output, with
+contiguous bent segments ending at the exact committed actor/revision. Quiet
+candidates are retained separately; this matrix observed zero nonzero-candidate
+no-bump cases. Contact prefixes exclude restored continuation, and a deliberately
+extended range is rejected. All poses are actual SDK values: endpoint distance
+monitoring at1e-12m never relaxes support/clearance or snaps an actor.
+
+Complete per-frame definitions and two reached checkpoints are retained.
+Other path actors/traces are regenerated from the retained anchor starts and
+literal commands. Constructor/load use the unchanged common decoder/store.
+Cross-frame pinning and resealed-source/floor/reverse/air controls supplement the
+unchanged FIRST guard suite, replayed once on the current package. Crust's absent
+authoring source record stays `null`; no Cooling/Tallow CORE metadata is borrowed.
+
+The original six FIRST files and five SDK-free files remain historical and exact.
+Current coverage lives only in the new index/reports. No provider, identity, body,
+policy, limit, input, public availability or previous save is retargeted.
