@@ -18,7 +18,7 @@ class GalleryLinks(HTMLParser):
         self.links = []
 
     def handle_starttag(self, tag, attrs):
-        self.links.extend(value for key, value in attrs if value and key in ('href', 'src'))
+        self.links.extend(value for key, value in attrs if value and key in ('href', 'src', 'poster'))
 
 
 def pack(output):
@@ -69,6 +69,17 @@ def pack(output):
             raise ValueError(f'View does not identify the packaged scene and image: {path}')
         checked(view['scene'])
         checked(view['image'])
+
+    walk = ASSETS.parent / 'curdworks-walk-v1' / 'manifest.json'
+    if walk.is_file():
+        manifest = read(walk)
+        add(walk)
+        checked(manifest['trace'])
+        checked(manifest['roomVisual'])
+        for ref in manifest['galleryResources'].values():
+            checked(ref)
+        add(DOCS / 'walk/README.md', repository_text=True)
+        add(ROOT / 'tools/art/room-archetypes/curdworks-walk-v1/trace.mjs', repository_text=True)
 
     add(ROOT / 'source/NOTICE.md', repository_text=True)
     add(Path(__file__).with_name('prove-toolbox.mjs'), repository_text=True)

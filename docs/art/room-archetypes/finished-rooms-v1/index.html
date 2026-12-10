@@ -13,7 +13,8 @@
   a:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
   article{margin-top:2rem;border-top:1px solid var(--line);padding-top:1.4rem}
   .pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:15px}
-  img{display:block;width:100%;height:auto;background:#0d0d0b;border:1px solid var(--line);border-radius:4px}
+  img,video{display:block;width:100%;height:auto;background:#0d0d0b;border:1px solid var(--line);border-radius:4px}
+  .walk{margin:1.3rem 0}.walk h3{font-size:1.12rem;margin:0 0 .55rem}
   .actions{display:flex;flex-wrap:wrap;gap:8px 20px;margin:.7rem 0 1rem}
   @media(max-width:680px){.pair{grid-template-columns:1fr}}
 </style>
@@ -44,6 +45,17 @@
       <a href="../../../../assets/room-archetypes/finished-rooms-v1/curdworks-finished-v1.parts.json">Curdworks parts document</a>
       <a href="../../../../assets/room-archetypes/finished-rooms-v1/curdworks-finished-v1.manifest.json">Curdworks kit manifest</a>
     </div>
+    <section class="walk" id="curdworks-walk">
+      <h3>Robed traveller walkthrough</h3>
+      <video controls playsinline preload="metadata" poster="walk/curdworks-walk.png" width="960" height="600" aria-label="A robed traveller walks down the Curdworks aisle">
+        <source src="walk/curdworks-walk.mp4" type="video/mp4">
+      </video>
+      <div class="actions">
+        <a href="walk/curdworks-walk.mp4">Open the video</a>
+        <a href="../../../../assets/room-archetypes/curdworks-walk-v1/robed-traveller.glb">Animated character GLB</a>
+        <a href="walk/README.md">Walk and character notes</a>
+      </div>
+    </section>
     <a href="views/curdworks.png"><img src="views/curdworks.png" width="1440" height="1000" alt="Inside Curdworks looking down the flagstone aisle under a warm barrel vault"></a>
     <div class="pair">
       <a href="views/curdworks-detail.png"><img src="views/curdworks-detail.png" width="1280" height="900" loading="lazy" alt="Cheese wheels and a cut wheel on the Curdworks bench"></a>
