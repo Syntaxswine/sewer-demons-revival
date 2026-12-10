@@ -1,0 +1,150 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "curdworks-kit:wash-trough",
+  "contentVersion": "1.0.0",
+  "label": "Stone wash trough with a still brine surface",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parameters": [],
+  "parts": [
+    {
+      "id": "wash.base",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:wash-stone",
+      "bounds": {
+        "min": {
+          "x": -0.8500000238418579,
+          "y": -0.4699999988079071,
+          "h": 0.0
+        },
+        "max": {
+          "x": 0.8500000238418579,
+          "y": 0.4699999988079071,
+          "h": 0.5799999833106995
+        }
+      }
+    },
+    {
+      "id": "wash.front",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:cellar-stone",
+      "bounds": {
+        "min": {
+          "x": -0.8999999761581421,
+          "y": -0.5199999809265137,
+          "h": 0.5699999928474426
+        },
+        "max": {
+          "x": 0.8999999761581421,
+          "y": -0.3400000035762787,
+          "h": 0.8600000143051147
+        }
+      }
+    },
+    {
+      "id": "wash.back",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:cellar-stone",
+      "bounds": {
+        "min": {
+          "x": -0.8999999761581421,
+          "y": 0.33000001311302185,
+          "h": 0.5699999928474426
+        },
+        "max": {
+          "x": 0.8999999761581421,
+          "y": 0.5099999904632568,
+          "h": 0.8600000143051147
+        }
+      }
+    },
+    {
+      "id": "wash.left",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:cellar-stone",
+      "bounds": {
+        "min": {
+          "x": -0.8999999761581421,
+          "y": -0.3400000035762787,
+          "h": 0.5699999928474426
+        },
+        "max": {
+          "x": -0.7300000190734863,
+          "y": 0.33000001311302185,
+          "h": 0.8600000143051147
+        }
+      }
+    },
+    {
+      "id": "wash.right",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:cellar-stone",
+      "bounds": {
+        "min": {
+          "x": 0.7300000190734863,
+          "y": -0.3400000035762787,
+          "h": 0.5699999928474426
+        },
+        "max": {
+          "x": 0.8999999761581421,
+          "y": 0.33000001311302185,
+          "h": 0.8600000143051147
+        }
+      }
+    },
+    {
+      "id": "wash.brine",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:brine",
+      "bounds": {
+        "min": {
+          "x": -0.7269999980926514,
+          "y": -0.3370000123977661,
+          "h": 0.7490000128746033
+        },
+        "max": {
+          "x": 0.7269999980926514,
+          "y": 0.3269999921321869,
+          "h": 0.753000020980835
+        }
+      }
+    },
+    {
+      "id": "wash.spout",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:iron",
+      "bounds": {
+        "min": {
+          "x": -0.4410000145435333,
+          "y": 0.1503312885761261,
+          "h": 0.8793880939483643
+        },
+        "max": {
+          "x": -0.38206997513771057,
+          "y": 0.4982984662055969,
+          "h": 1.0793204307556152
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/finished-rooms-v1/curdworks/definitions/wash-trough.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/finished-rooms-v1/README.md"
+  }
+}

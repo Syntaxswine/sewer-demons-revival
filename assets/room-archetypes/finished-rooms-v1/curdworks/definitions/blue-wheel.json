@@ -1,0 +1,59 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "curdworks-kit:blue-wheel",
+  "contentVersion": "1.0.0",
+  "label": "Mottled cellar cheese wheel",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parameters": [
+    {
+      "id": "mountH",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "unit": "metres"
+    }
+  ],
+  "parts": [
+    {
+      "id": "wheel",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:aged-rind",
+      "bounds": {
+        "min": {
+          "x": -0.3127540349960327,
+          "y": -0.3143369257450104,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.30724596977233887,
+          "y": 0.3059426248073578,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.25999999046325684
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/finished-rooms-v1/curdworks/definitions/blue-wheel.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/finished-rooms-v1/README.md"
+  }
+}

@@ -1,0 +1,42 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "curdworks-kit:vault-6m",
+  "contentVersion": "1.0.0",
+  "label": "One metre bay of the six metre cellar vault",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parameters": [],
+  "parts": [
+    {
+      "id": "ceiling",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:mortar",
+      "bounds": {
+        "min": {
+          "x": -3.25,
+          "y": 0.0,
+          "h": 2.95740008354187
+        },
+        "max": {
+          "x": 3.25,
+          "y": 1.0,
+          "h": 4.900000095367432
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/finished-rooms-v1/curdworks/definitions/vault-6m.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/finished-rooms-v1/README.md"
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "curdworks-kit:back-wall",
+  "contentVersion": "1.0.0",
+  "label": "Closed masonry cellar end",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parameters": [],
+  "parts": [
+    {
+      "id": "cap.mortar.0",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:mortar",
+      "bounds": {
+        "min": {
+          "x": -3.0799999237060547,
+          "y": -0.09700000286102295,
+          "h": 0.0
+        },
+        "max": {
+          "x": 3.0799999237060547,
+          "y": 0.109839528799057,
+          "h": 3.0
+        }
+      }
+    },
+    {
+      "id": "cap.gable",
+      "type": "solid",
+      "floorId": "local",
+      "material": "curdworks-kit:mortar",
+      "bounds": {
+        "min": {
+          "x": -3.0799999237060547,
+          "y": -0.08799999952316284,
+          "h": 2.997999906539917
+        },
+        "max": {
+          "x": 3.0799999237060547,
+          "y": 0.09399999678134918,
+          "h": 4.775000095367432
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/finished-rooms-v1/curdworks/definitions/back-wall.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/finished-rooms-v1/README.md"
+  }
+}
