@@ -9,8 +9,9 @@ from PIL import Image
 
 sys.path.insert(0, str(Path(__file__).resolve().parent.parent / 'finished-rooms-v1'))
 from toolbox import ASSETS as ORIGINAL, ROOT, compose, read, rebase, reference, relative, resources, write
-from curdworks import component, wheel
+from curdworks import cap, component, wheel
 from geom import box, chipped_stone, face_mesh, mesh, sheet, transform
+from masonry import SKINS, painted_masonry, skin_structure
 
 NAME = 'curdworks-larder-v1'
 ASSETS = ORIGINAL.parent / NAME
@@ -22,7 +23,6 @@ JOIN_Y = 6
 GRADE_TOP, GRADE_BOTTOM = 4.49, 2.58
 TOP_PAD, LOW_PAD = 5.507, 2.48
 MATERIALS = {
-    'brick': ((85, 52, 36), .72, 0, 308),
     'damp-stone': ((65, 64, 54), .50, 0, 154),
     'stained-oak': ((68, 44, 26), .78, 0, 541),
     'rind': ((135, 96, 49), .47, 0, 722),
@@ -75,11 +75,12 @@ def paint():
     wet = .60 + .11*np.cos(2*pi*(3*u+v)+1.5*np.sin(2*pi*(u-3*v))) + .045*np.cos(2*pi*(31*u-21*v))
     paving = paving * wet[..., None] * np.array([.85, .87, .85])
     Image.fromarray(np.uint8(paving.clip(0, 255))).save(path / 'wet-paving.png')
+    painted_masonry(path)
 
 
 def authored(key, label, meshes, *, mount=False):
     return component(key, label, meshes, mount=mount, directory=ASSETS, namespace=NAMESPACE,
-                     profiles=MATERIALS, normal_maps=MATERIALS, guide=GUIDE)
+                     profiles={**MATERIALS, **SKINS}, normal_maps=MATERIALS, guide=GUIDE)
 
 
 def spoiled(role, radius, height, phase, cut):
@@ -146,18 +147,9 @@ def pallet():
 
 
 def sidewall():
-    parts = [box('backing',(0,-.1,0),(2,.074,3.04),'damp-stone')]
-    for j in range(11):
-        edges=[0, *[i*.31+(.08 if j%2 else 0) for i in range(1,7)], 2]
-        for i,(a,b) in enumerate(zip(edges,edges[1:])):
-            h=j*.276
-            if b-a < .07:
-                continue
-            parts.append(box(f'brick.{j}.{i}',(a+.008,-.117-.010*cos(9*i+2*j),h+.01),
-                             (b-.008,.106+.009*cos(5*i+j),h+.262),'brick'))
-    for p in parts:
-        p['queryPartId']='masonry'
-    return authored('damp-wall-2m','Two metre damp brick wall',parts)
+    wall = box('masonry',(0,-.127,0),(2,.115,3.04),'brick-skin')
+    return authored('damp-wall-2m','Two metre damp brick wall',
+                    [skin_structure(wall,'brick-skin','damp-stone')])
 
 
 def point(x,y,h):
@@ -165,15 +157,9 @@ def point(x,y,h):
 
 
 def foundation():
-    backing=box('footing',(0,-.08,0),(2,.128,RISE),'damp-stone')
-    facing=[]
-    for j in range(2):
-        edges=[0,.42+.15*j,.9+.12*j,1.44+.09*j,2]
-        for i,(a,b) in enumerate(zip(edges,edges[1:])):
-            block=box(f'footing.stone.{j}.{i}',(a+.009,-.104,j*.237+.009),(b-.009,.144,(j+1)*.238-.007),'brick')
-            block['queryPartId']='footing'
-            facing.append(block)
-    return authored('retaining-foot','Retaining masonry below the curing-room wall',[backing,*facing])
+    footing=box('footing',(0,-.104,0),(2,.144,RISE),'brick-skin')
+    return authored('retaining-foot','Retaining masonry below the curing-room wall',
+                    [skin_structure(footing,'brick-skin','damp-stone')])
 
 
 def grade():
@@ -193,7 +179,7 @@ def grade():
         for i,(a,b) in enumerate(zip(cuts,cuts[1:])):
             p=box(f'grade.guard.{side}.{i}',(x1,a,0),(x2,b,max(height(a),height(b))+.21),'brick')
             p['queryPartId']=f'grade.guard.{side}'
-            pieces.append(p)
+            pieces.append(skin_structure(p,'brick-skin','brick'))
     part = authored('sloped-run','Broad sloped stone run',pieces)
     path = ROOT / part['definition']['path']
     definition = read(path)
@@ -229,6 +215,27 @@ def wet_variant(part, old, id, paving=False):
     part['visualVariants'].append({'id':id,'visual':reference(output)})
 
 
+def painted_finish(part, id, structure, role):
+    variant=component(id,id,[skin_structure(p,role) for p in structure],directory=ASSETS,
+                      namespace=NAMESPACE,profiles=SKINS,visual_only=True)
+    part['visualVariants'].append(variant)
+
+
+def painted_walls(parts):
+    wall=parts['lime-kit:wall']
+    painted_finish(wall,'painted-cellar-wall',[box('panel',(0,-.08,0),(1,.08,2),'curing-skin')],'curing-skin')
+    upper=parts['lime-kit:wall-upper']
+    painted_finish(upper,'painted-cellar-wall-upper',[box('p0',(0,-.07816,2),(1,.078994,3),'curing-skin')],'curing-skin')
+    # The door surrounds and gable backing give the room its shape. Decorative
+    # blocks on their faces are represented by the shared color skin.
+    def structure(front):
+        return [p for p in cap(front) if not p['id'].startswith(('cap.block.','cap.gable.stone.'))]
+    rear=parts['curdworks-kit:back-wall']
+    painted_finish(rear,'painted-curing-end',structure(False),'curing-skin')
+    painted_finish(rear,'damp-back-wall',structure(False),'brick-skin')
+    painted_finish(parts['curdworks-kit:entrance'],'painted-return-arch',structure(True),'curing-skin')
+
+
 def build():
     paint()
     base=read(ORIGINAL/'curdworks-finished-v1.manifest.json')
@@ -242,13 +249,15 @@ def build():
     floor = original_parts['lime-kit:floor']
     for variant in floor['visualVariants'][:]:
         wet_variant(floor,variant,'damp-'+variant['id'],paving=True)
-    for id in ('curdworks-kit:back-wall','curdworks-kit:vault-6m'):
-        part=original_parts[id]
-        wet_variant(part,part['visualVariants'][0],'damp-'+id.split(':')[1])
+    vault=original_parts['curdworks-kit:vault-6m']
+    wet_variant(vault,vault['visualVariants'][0],'damp-vault-6m')
+    painted_walls(original_parts)
     new_parts = [*spoiled_parts.values(),sidewall(),foundation(),grade(),pallet()]
     parts={**original_parts,**{p['id']:p for p in new_parts}}
     selections=deepcopy(recipe['visualSelections'])
     instances=doc['instances']
+    wall_finishes={'lime-kit:wall':'painted-cellar-wall','lime-kit:wall-upper':'painted-cellar-wall-upper',
+                   'curdworks-kit:back-wall':'painted-curing-end','curdworks-kit:entrance':'painted-return-arch'}
     for entry in instances:
         entry['transform']['y']+=2
         entry['transform']['h']+=RISE
@@ -259,6 +268,8 @@ def build():
             selections[entry['id']]=part['visualVariants'][0]['id']
         elif id=='lime-kit:floor':
             selections[entry['id']]='damp-'+selections[entry['id']]
+        elif id in wall_finishes:
+            selections[entry['id']]=wall_finishes[id]
 
     def place(id, key, x,y,h,q=0,variant=None):
         part=parts[key]

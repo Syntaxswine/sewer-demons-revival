@@ -27,6 +27,28 @@ for instance in recipe['instances']:
     assert n['extras']['definition']==instance['definition']
     assert n['extras']['visualVariant']==recipe['visualSelections'][instance['id']]
 
+wall_variants = {'damp-wall-2m', 'retaining-foot', 'painted-cellar-wall', 'painted-cellar-wall-upper',
+                 'painted-curing-end', 'damp-back-wall', 'painted-return-arch'}
+single_boxes = {'damp-wall-2m', 'retaining-foot', 'painted-cellar-wall', 'painted-cellar-wall-upper'}
+skins = set()
+for room_component in manifest['components']:
+    for finish in room_component['visualVariants']:
+        id = finish['id']
+        if id not in wall_variants:
+            continue
+        skins.add(id)
+        wall = read(ROOT/finish['visual']['path'])
+        if id in single_boxes:
+            node, = wall['nodes']
+            primitive, = wall['meshes'][node['mesh']]['primitives']
+            assert wall['accessors'][primitive['indices']]['count'] == 36
+        assert all(not n['name'].startswith(('cap.block.', 'cap.gable.stone.')) for n in wall['nodes'])
+        for material in wall['materials']:
+            assert 'normalTexture' not in material
+            texture = wall['textures'][material['pbrMetallicRoughness']['baseColorTexture']['index']]
+            assert wall['images'][texture['source']]['uri'].endswith(('brick-skin.png', 'curing-skin.png'))
+assert skins == wall_variants
+
 meshes=decoded(ROOT/entry['scene']['path'])
 grade=[m for m in meshes if m['id'].startswith('larder-grade/grade.flag.')]
 assert len(grade)==20
@@ -57,4 +79,5 @@ assert lower[0]>7.5 and lower[2]==0
 assert len([i for i in recipe['instances'] if ':spoiled-' in i['definition']['id']])==52
 assert all(np.isfinite(m['vertices']).all() and np.isfinite(m['normals']).all() for m in meshes)
 print(json.dumps({'rigidInstances':len(nodes),'gradePanels':len(grade),'decodedGradeMaxDeltaM':error,
+                  'paintedWallFinishes':len(skins),'flatBoxFinishes':len(single_boxes),
                   'palletMeshNodes':len(heap),'palletNativeSolids':1, 'worldBounds':[lower.tolist(),upper.tolist()]}))

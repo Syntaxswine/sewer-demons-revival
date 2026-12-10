@@ -132,7 +132,7 @@ def build(engine, target):
             if ref['bytes'] != len(data) or ref['sha256'] != digest(data):
                 raise ValueError(f'Room manifest mismatch {name}')
         materialize(ROOT, ROOM, room, 'art-source/room-archetypes/finished-rooms-v1/curdworks-views.json')
-        for name in ('index.html', 'play.mjs', 'room.mjs', 'interactions.mjs'):
+        for name in ('index.html', 'play.mjs', 'room.mjs', 'interactions.mjs', 'grade-walking.mjs'):
             source = ROOT / 'apps/curdworks-playtest' / name
             add(name, source.read_bytes().replace(b'\r\n', b'\n'), {'path': f'apps/curdworks-playtest/{name}'})
 

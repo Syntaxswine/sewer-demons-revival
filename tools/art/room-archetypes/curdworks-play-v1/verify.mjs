@@ -19,6 +19,20 @@ async function step(page, keys, frames = 1, seconds = .05) {
   finally { for (const key of keys) await page.keyboard.up(key); }
   return read(page);
 }
+async function walkToLanding(page, key, target, sign) {
+  await page.keyboard.down(key);
+  try {
+    return await page.evaluate(({ target, sign }) => {
+      for (let i = 0; i < 24; i++) {
+        window.curdworksReview.tick(.05);
+        const current = window.curdworksReview.read();
+        const { y, h } = current.actor.position;
+        if (h === target.h && sign*(y-target.y) >= 0) return current;
+      }
+      throw new Error('Holding an ordinary walking direction must reach the other landing.');
+    }, { target, sign });
+  } finally { await page.keyboard.up(key); }
+}
 const action = (page, name) => page.getByRole('button', { name, exact: true });
 const dispatch = (page, intent) => page.evaluate(intent => window.curdworksReview.dispatch(intent), intent);
 const near = (a, b, tolerance = 1e-7) => assert.ok(Math.abs(a - b) < tolerance, `${a} != ${b}`);
@@ -36,7 +50,8 @@ await withArtReview('Curdworks and Larder shared controls, descent and room acti
   const initial = await read(page);
   assert.equal(audit.roomManifest, 'assets/room-archetypes/curdworks-larder-v1/joined.manifest.json');
   assert.equal(initial.surfaces, 499);
-  assert.ok(initial.triangles > 104490);
+  assert.equal(initial.sceneId, 'scene:146c9ac3e498699bfd23b70fdea3bf9d3584e4442fa19957c7ca110954959f9c');
+  assert.equal(initial.triangles, 69344);
   assert.equal(initial.model, 'goat');
   assert.equal(initial.outfit, 'cloth-robe');
   assert.equal(initial.actor.speedMps, 7.2);
@@ -125,15 +140,27 @@ await withArtReview('Curdworks and Larder shared controls, descent and room acti
   assert.equal((await dispatch(page, closeOffer)).code, 'DOOR_OCCUPIED');
   assert.deepEqual((await read(page)).door, occupied.door);
   const mid = await step(page, ['ArrowUp'], 5);
-  assert.equal(mid.actor.traversal?.stairId, mid.grade.id);
+  assert.equal(mid.actor.traversal, null);
+  assert.equal(mid.movement.profile, 'supported-surface-v1');
+  assert.ok(!mid.actions.some(entry => entry.actionId === mid.grade.id));
   assert.ok(mid.actor.position.h > 0 && mid.actor.position.h < .48, JSON.stringify(mid.actor));
   assert.deepEqual(mid.native.last.position, mid.actor.position);
   await page.screenshot({ path: join(out, 'stone-descent.png') });
-  await tick(page, 15);
-  const arrived = await read(page);
+  await tick(page, 8);
+  assert.deepEqual((await read(page)).actor, mid.actor);
+  const reversed = await step(page, ['ArrowDown'], 1, .018);
+  assert.ok(reversed.actor.position.y > mid.actor.position.y && reversed.actor.position.h > mid.actor.position.h);
+  const sideways = await step(page, ['a'], 1, .025);
+  assert.ok(sideways.actor.position.x < reversed.actor.position.x);
+  near(sideways.actor.position.y, reversed.actor.position.y);
+  near(sideways.actor.position.h, reversed.actor.position.h);
+  await step(page, ['d'], 1, .025);
+
+  const arrived = await walkToLanding(page, 'ArrowUp', mid.recipe.larderLowerPad, -1);
   assert.equal(arrived.actor.traversal, null);
   assert.equal(arrived.actor.floorId, arrived.grade.to.floorId);
   assert.deepEqual(arrived.actor.position, arrived.recipe.larderLowerPad);
+  assert.ok(!arrived.actions.some(entry => entry.actionId === arrived.grade.id));
 
   await page.locator('canvas').focus();
   const approachPallet = await step(page, ['w'], 3);
@@ -150,12 +177,12 @@ await withArtReview('Curdworks and Larder shared controls, descent and room acti
   assert.ok(pileContact.actor.position.x >= 7 && pileContact.actor.position.x < 7.23);
   const farWall = await step(page, ['w'], 8);
   assert.ok(farWall.actor.position.y >= .45 && farWall.actor.position.y < 1);
-  const climbInput = await step(page, ['s'], 8);
-  assert.equal(climbInput.actor.traversal?.stairId, climbInput.grade.id);
-  await tick(page, 14);
-  const upper = await read(page);
+  const upper = await walkToLanding(page, 's', arrived.recipe.larderUpperPad, 1);
   assert.equal(upper.actor.floorId, initial.actor.floorId);
-  assert.deepEqual(upper.actor.position, upper.recipe.larderUpperPad);
+  near(upper.actor.position.y, upper.recipe.larderUpperPad.y);
+  near(upper.actor.position.h, upper.recipe.larderUpperPad.h);
+  assert.equal(upper.actor.traversal, null);
+  assert.ok(!upper.actions.some(entry => entry.actionId === upper.grade.id));
   await action(page, 'Close Larder door').click();
   await tick(page);
   const reclosed = await read(page);
@@ -235,15 +262,24 @@ await withArtReview('Curdworks and Larder shared controls, descent and room acti
     await tick(touch);
     const touchDoor = await read(touch);
     assert.equal(touchDoor.door.open, true);
-    const stick = await touch.getByRole('application', { name: joystickName }).boundingBox();
-    const nextTouch = { x: stick.x + stick.width/2, y: stick.y + stick.height/2 };
-    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [nextTouch] });
-    try {
-      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: nextTouch.x, y: nextTouch.y-stick.width*.35 }] });
-      await tick(touch, 15);
-    } finally { await cdp.send('Input.dispatchTouchEvent', { type: 'touchCancel', touchPoints: [] }); }
-    await tick(touch, 12);
-    assert.equal((await read(touch)).actor.floorId, touchDoor.grade.to.floorId);
+    async function dragOnGrade(frames) {
+      const stick = await touch.getByRole('application', { name: joystickName }).boundingBox();
+      const nextTouch = { x: stick.x + stick.width/2, y: stick.y + stick.height/2 };
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [nextTouch] });
+      try {
+        await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [{ x: nextTouch.x, y: nextTouch.y-stick.width*.35 }] });
+        await tick(touch, frames);
+        return await read(touch);
+      } finally { await cdp.send('Input.dispatchTouchEvent', { type: 'touchCancel', touchPoints: [] }); }
+    }
+    const touchMid = await dragOnGrade(8);
+    assert.ok(touchMid.actor.position.h > 0 && touchMid.actor.position.h < .48);
+    await tick(touch, 8);
+    assert.deepEqual((await read(touch)).actor, touchMid.actor);
+    const touchBottom = await dragOnGrade(6);
+    assert.equal(touchBottom.actor.floorId, touchDoor.grade.to.floorId);
+    assert.equal(touchBottom.actor.traversal, null);
+    assert.ok(!touchBottom.actions.some(entry => entry.actionId === touchBottom.grade.id));
     await touch.evaluate(() => window.curdworksReview.close());
     await writeFile(join(out, 'proof.json'), JSON.stringify({
       sceneId: initial.sceneId, compiledSurfaces: initial.surfaces, sceneTriangles: initial.triangles,
@@ -254,7 +290,8 @@ await withArtReview('Curdworks and Larder shared controls, descent and room acti
       door: { id: initial.door.id, insideStop: closed.actor.position, outsideStop: outsideContact.actor.position,
         returnInside: returnInside.actor.position,
         occupiedRefusal: 'DOOR_OCCUPIED', staleRefusal: 'STALE_ACTION', openByKey: true, touchOpen: true },
-      grade: { mid: mid.actor.position, lower: arrived.actor.position, upper: upper.actor.position, touchDescended: true },
+      grade: { mid: mid.actor.position, lower: arrived.actor.position, upper: upper.actor.position,
+        noAction: true, stopsOnRelease: true, reversesOnInput: true, lateralSteering: true, touchDescended: true, touchStopsOnRelease: true },
       pallet: { collision: pileContact.actor.position, contacts: pileContact.movement.contacts, farWall: farWall.actor.position }, inspections,
       keyboardRelease: true, touchCancel: true, menuPause: true, exactConfirmedNativePose: true,
     }, null, 2) + '\n');

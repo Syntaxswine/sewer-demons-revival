@@ -143,7 +143,6 @@ async function mount() {
     function tick(seconds) {
       if (retired) return;
       ui.advanceInput(seconds);
-      if (!pauseOwners.size) world.advance(seconds);
       draw();
     }
     let previous;

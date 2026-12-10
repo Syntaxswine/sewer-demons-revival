@@ -14,8 +14,9 @@ The robed goat uses a 0.45 m radius and a 1.8 m standing height.
 The [joined Toolbox assembly](../../docs/art/room-archetypes/curdworks-larder-v1/README.md)
 uses the original curing layout on the upper floor, with battered wheels and
 wet paving. The Larder door leads to a 0.48 m descent into the delivery bay.
-Walk straight onto the grade or choose the named action. The engine traverses
-that path to the other supported landing. The closed leaf blocks walking on
+Walk across the grade with ordinary movement. Release input to stop, or steer
+back uphill at any point. Painted colour skins carry the masonry joints and
+weathering on the walls. The closed leaf blocks walking on
 both sides, and the engine refuses a close while the doorway is occupied.
 
 Inspect the wash trough and cutting bench from the curing aisle. Inspect the

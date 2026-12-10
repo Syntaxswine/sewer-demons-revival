@@ -98,7 +98,7 @@ def pt(values):
 
 def component(key, label, meshes, *, mount=False, directory=ASSETS / 'curdworks',
               namespace='curdworks-kit', profiles=PROFILES, normal_maps=(),
-              guide='docs/art/room-archetypes/finished-rooms-v1/README.md'):
+              guide='docs/art/room-archetypes/finished-rooms-v1/README.md', visual_only=False):
     """Write original continuous-scale meshes and conservative native solids."""
     model = directory / 'components' / f'{key}.gltf'
     model.parent.mkdir(parents=True, exist_ok=True)
@@ -150,7 +150,7 @@ def component(key, label, meshes, *, mount=False, directory=ASSETS / 'curdworks'
         qid = part.get('queryPartId', part['id'])
         local = np.asarray(part['vertices'], dtype='<f4')
         vertices.extend(local.tolist())
-        groups.setdefault(qid, [part['material'], []])[1].extend(local.tolist())
+        groups.setdefault(qid, [part.get('queryMaterial', part['material']), []])[1].extend(local.tolist())
         p = accessor(local[:, [0, 2, 1]], 'VEC3')
         n = accessor(np.asarray(part['normals'])[:, [0, 2, 1]], 'VEC3')
         u = accessor(part['uv'], 'VEC2')
@@ -169,6 +169,8 @@ def component(key, label, meshes, *, mount=False, directory=ASSETS / 'curdworks'
     binary_path.write_bytes(binary)
     document['buffers'].append({'uri': binary_path.name, 'byteLength': len(binary)})
     write(model, document)
+    if visual_only:
+        return {'id': key, 'visual': reference(model)}
     solids = []
     for qid, (material, points) in groups.items():
         query = bounds(points)

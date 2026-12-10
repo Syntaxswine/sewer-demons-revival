@@ -6,12 +6,15 @@ Dark wet paving carries through to the lower delivery bay. The broken pallet,
 burst shrink-wrap, cheese and crumbs share one solid footprint. The main aisle
 passes to the left of it.
 
-The Larder sits 0.48 m below the Curdworks door. The sloped stone run follows
-an authored bidirectional Nautilus stair path with two supported landings.
-The shared player controls start that path when you walk straight onto the
-grade. The **Descend to Larder** and **Climb to Curdworks** actions use the same
-path. Use **WASD**, the **arrow keys** or the **walking joystick**. Use **E** or
-the action buttons for the door and nearby objects.
+The Larder sits 0.48 m below the Curdworks door. The Toolbox binding identifies
+the grade and its two supported landings. The playtest feeds the measured grade
+to Nautilus supported walking so you can steer, stop and reverse using **WASD**,
+the **arrow keys** or the **walking joystick**. Use **E** or the action buttons
+for the door and nearby objects.
+
+Painted colour skins supply the masonry joints, chipped edges and damp marks
+on the walls and retaining faces. The vault, arched opening and grade retain
+their structural forms.
 
 ## Editable resources
 

@@ -3370,7 +3370,7 @@
   ],
   "materials": [
     {
-      "name": "larder-kit:brick",
+      "name": "larder-kit:brick-skin",
       "pbrMetallicRoughness": {
         "baseColorFactor": [
           1,
@@ -3378,15 +3378,11 @@
           1,
           1
         ],
-        "roughnessFactor": 0.72,
+        "roughnessFactor": 0.8,
         "metallicFactor": 0,
         "baseColorTexture": {
           "index": 0
         }
-      },
-      "normalTexture": {
-        "index": 1,
-        "scale": 0.75
       }
     },
     {
@@ -3401,21 +3397,18 @@
         "roughnessFactor": 0.5,
         "metallicFactor": 0,
         "baseColorTexture": {
-          "index": 2
+          "index": 1
         }
       },
       "normalTexture": {
-        "index": 3,
+        "index": 2,
         "scale": 0.75
       }
     }
   ],
   "images": [
     {
-      "uri": "../materials/brick.png"
-    },
-    {
-      "uri": "../materials/brick-normal.png"
+      "uri": "../materials/brick-skin.png"
     },
     {
       "uri": "../materials/damp-stone.png"
@@ -3433,9 +3426,6 @@
     },
     {
       "source": 2
-    },
-    {
-      "source": 3
     }
   ]
 }
