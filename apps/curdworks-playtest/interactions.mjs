@@ -1,6 +1,5 @@
-import { compileParts } from '@nautilus-engine/map-core/parts';
 import {
-  applyInteraction, createInteractionActor, createInteractionQueries, DEFAULT_WALK_SPEED_MPS,
+  advanceTraversal, applyInteraction, createInteractionActor, createInteractionQueries, DEFAULT_WALK_SPEED_MPS,
   previewInteraction, walkActor,
 } from '@nautilus-engine/map-core/interactions';
 
@@ -8,41 +7,23 @@ export const ACTOR = 'robed-traveller';
 export const MOVEMENT_PROFILE = 'disc-slide-v1';
 export const BODY = Object.freeze({ radiusM: .45, heightM: 1.8 });
 
-export function compilePlaytestEntry(document, definitions, definition) {
-  const arch = document.instances.find(instance => instance.id === 'entry-arch');
-  const landing = ['tile-2-0', 'tile-3-0'].map(sourceId => {
-    const source = document.instances.find(instance => instance.id === sourceId);
-    const transform = { ...source.transform, y: source.transform.y - 1 };
-    return { source, instance: { ...source, id: 'landing-' + sourceId, transform } };
-  });
-  const entry = { ...arch, id: 'larder-return', definition: { id: definition.id, version: definition.contentVersion } };
-  const compiled = compileParts({ ...document, revision: document.revision + 1,
-    instances: [...document.instances, entry, ...landing.map(row => row.instance)],
-  }, { definitions: [...definitions, definition], bodyProfile: BODY });
-  if (!compiled.ok) throw new Error('Curdworks entry could not be compiled: ' + JSON.stringify(compiled.diagnostics));
-  const { renderBindings, interactions } = compiled.scene;
-  const bindings = renderBindings.filter(binding => binding.instanceId === entry.id);
-  const leaf = bindings.find(binding => binding.type === 'door-leaf');
-  if (interactions.doors.length !== 1 || interactions.doors[0].id !== leaf?.doorId || interactions.stairs.length) {
-    throw new Error('The Curdworks playtest requires exactly one compiled door and no stairs.');
-  }
-  return { scene: compiled.scene, leaf, frame: bindings.filter(binding => binding.type === 'box'), landing };
-}
-
 const receipt = (ok, committed, code = null, reason = null) => ({ version: 1, ok, committed, code, reason });
-const unavailable = () => receipt(false, false, 'WORLD_RETIRED', 'Curdworks is closed.');
+const unavailable = () => receipt(false, false, 'WORLD_RETIRED', 'The room preview is closed.');
 
 const propDescriptions = [
   { id: 'cutting-bench', label: 'cutting bench', approachY: [7.2, 8.3],
-    description: 'A cut wheel and an intact wheel sit on the board.' },
+    description: 'The split rind has sagged onto the board. Grey-green mould runs through the exposed curd.' },
   { id: 'wash-station', label: 'wash trough', approachY: [5.85, 6.6],
     description: 'A metal spout hangs over the stone wash trough.' },
 ];
+const pallet = { id: 'larder-pallet', label: 'spoiled pallet',
+  description: 'Split wheels, mould and torn wrap have settled into one mass over the broken slats.' };
 
-export function createCurdworksWorld({ identity, scene, start }) {
+export function createCurdworksWorld({ identity, scene, start, curdworksOffset }) {
   const { world } = scene;
   let state = scene.interactions;
-  let actor = createInteractionActor({ id: ACTOR, floorId: world.floors[0].id, position: start,
+  const grade = state.stairs[0];
+  let actor = createInteractionActor({ id: ACTOR, floorId: grade.from.floorId, position: start,
     ...BODY, speedMps: DEFAULT_WALK_SPEED_MPS });
   let retired = false, inspection = null, movement = null;
   const listeners = new Set();
@@ -55,8 +36,12 @@ export function createCurdworksWorld({ identity, scene, start }) {
   const offer = () => JSON.stringify([state.revision, actor.revision]);
   function nearbyProps() {
     const { x, y } = actor.position;
-    // Use the supported central approach to each prop. Neither can be inspected through its back or a wall.
-    return x < 6.52 || x > 7.48 ? [] : propDescriptions.filter(p => y >= p.approachY[0] && y <= p.approachY[1]);
+    if (actor.traversal) return [];
+    if (actor.floorId === grade.to.floorId) {
+      return x >= 6.4 && x <= 7.28 && y >= .83 && y <= 2.12 ? [pallet] : [];
+    }
+    const sourceY = y - curdworksOffset.y;
+    return x < 6.52 || x > 7.48 ? [] : propDescriptions.filter(p => sourceY >= p.approachY[0] && sourceY <= p.approachY[1]);
   }
   function publish() {
     for (const listener of listeners) listener();
@@ -70,14 +55,27 @@ export function createCurdworksWorld({ identity, scene, start }) {
     if (changed) publish();
     return receipt(true, changed);
   }
+  function requestTarget(id) {
+    const candidate = previewInteraction(state, actor, { targetId: id }, queries);
+    if (!candidate.ok) return receipt(false, false, candidate.code, candidate.reason);
+    return commit(applyInteraction(state, actor, candidate.command, queries));
+  }
+  function approachesGrade(vector) {
+    const fromTop = actor.floorId === grade.from.floorId;
+    const anchor = fromTop ? grade.from.position : grade.to.position;
+    return vector.y*(fromTop ? -1 : 1) > .2 && Math.abs(vector.x) < Math.abs(vector.y)*.4 &&
+      Math.abs(actor.position.x-anchor.x) < .24 && Math.abs(actor.position.y-anchor.y) < .45;
+  }
   function readActions() {
     const actions = [];
-    const target = door();
-    const candidate = previewInteraction(state, actor, { targetId: target.id }, queries);
-    if (candidate.code !== 'OUT_OF_REACH') {
-      const verb = target.open ? 'close-door' : 'open-door';
-      actions.push({ id: target.id, target: { id: target.id }, verb, label: target.open ? 'Close Larder door' : 'Open Larder door',
-        enabled: candidate.ok, reason: candidate.reason ?? null });
+    if (actor.traversal) return { context: offer(), actions };
+    for (const target of [door(), grade]) {
+      const candidate = previewInteraction(state, actor, { targetId: target.id }, queries);
+      if (candidate.code === 'OUT_OF_REACH') continue;
+      const [verb, label] = target === grade
+        ? ['traverse-stairs', actor.floorId === grade.from.floorId ? 'Descend to Larder' : 'Climb to Curdworks']
+        : target.open ? ['close-door', 'Close Larder door'] : ['open-door', 'Open Larder door'];
+      actions.push({ id: target.id, target: { id: target.id }, verb, label, enabled: candidate.ok, reason: candidate.reason ?? null });
     }
     for (const prop of nearbyProps()) {
       actions.push({ id: prop.id, target: { id: prop.id }, verb: 'inspect', label: 'Inspect ' + prop.label, enabled: true });
@@ -88,12 +86,13 @@ export function createCurdworksWorld({ identity, scene, start }) {
     readPose: () => ({ actorId: ACTOR, revision: actor.revision, position: { ...actor.position }, mode: 'on-foot' }),
     readOpen: () => door().open,
     readInspection: () => inspection?.description ?? '',
-    readReview: () => structuredClone({ actor, door: door(), movement, interactionRevision: state.revision }),
+    readReview: () => structuredClone({ actor, door: door(), grade, movement, interactionRevision: state.revision }),
     scene: {
       content: identity,
       actorIds: [ACTOR],
-      read: () => ({ version: 1, actorId: ACTOR, mode: 'on-foot', contextId: ACTOR, walkingAllowed: true,
-        position: { ...actor.position }, status: [] }),
+      read: () => ({ version: 1, actorId: ACTOR, mode: 'on-foot', contextId: ACTOR, walkingAllowed: !actor.traversal,
+        position: { ...actor.position }, status: [{ id: 'room', label: 'Room',
+          value: actor.traversal ? 'Stone descent' : actor.floorId === grade.from.floorId ? 'Curdworks' : 'Larder' }] }),
       subscribe(listener) { listeners.add(listener); return () => listeners.delete(listener); },
     },
     walking: {
@@ -104,8 +103,12 @@ export function createCurdworksWorld({ identity, scene, start }) {
         }
         const result = walkActor(state, actor, { direction: intent.vector, seconds: intent.seconds }, queries);
         movement = result.movement ?? null;
+        if (result.code === 'NO_SUPPORT' && approachesGrade(intent.vector)) return requestTarget(grade.id);
         return commit(result);
       },
+    },
+    advance(seconds) {
+      if (!retired && actor.traversal) return commit(advanceTraversal(state, actor, { seconds }, queries));
     },
     actions: {
       id: 'curdworks.interactions',
@@ -113,11 +116,7 @@ export function createCurdworksWorld({ identity, scene, start }) {
       request(id, currentOffer) {
         if (retired) return unavailable();
         if (currentOffer !== offer()) return receipt(false, false, 'STALE_ACTION', 'Choose the current interaction again.');
-        if (id === door().id) {
-          const candidate = previewInteraction(state, actor, { targetId: id }, queries);
-          return candidate.ok ? commit(applyInteraction(state, actor, candidate.command, queries)) :
-            receipt(false, false, candidate.code, candidate.reason);
-        }
+        if (id === door().id || id === grade.id) return requestTarget(id);
         const prop = nearbyProps().find(target => target.id === id);
         if (!prop) return receipt(false, false, 'OUT_OF_REACH', 'Move to the aisle beside the object.');
         inspection = prop;

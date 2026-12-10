@@ -16,19 +16,19 @@ async function mount() {
   const renderer = new T.WebGLRenderer({ antialias: true });
   const canvas = renderer.domElement;
   canvas.tabIndex = 0;
-  canvas.setAttribute('aria-label', 'Curdworks. Use WASD, arrow keys or the walking joystick. Use E or an action button to interact.');
+  canvas.setAttribute('aria-label', 'Curdworks and Larder. Use WASD, arrow keys or the walking joystick. Use E or an action button to interact.');
   viewport.append(canvas);
   renderer.setPixelRatio(Math.min(2, devicePixelRatio || 1));
   renderer.outputColorSpace = T.SRGBColorSpace;
   renderer.toneMapping = T.ACESFilmicToneMapping;
-  renderer.toneMappingExposure = .82;
+  renderer.toneMappingExposure = .77;
   renderer.shadowMap.enabled = true;
   renderer.shadowMap.type = T.PCFSoftShadowMap;
   const scene = new T.Scene();
-  scene.background = new T.Color('#211d18');
+  scene.background = new T.Color('#171612');
   const camera = new T.PerspectiveCamera(52, 1, .035, 50);
-  scene.add(new T.HemisphereLight(0xdccdba, 0x47342a, .93));
-  const key = new T.DirectionalLight(0xffe6c8, .95);
+  scene.add(new T.HemisphereLight(0xcbbca5, 0x4c3830, .42));
+  const key = new T.DirectionalLight(0xffe1b1, .52);
   key.castShadow = true;
   key.shadow.mapSize.set(1024, 1024);
   Object.assign(key.shadow.camera, { left: -1.8, right: 1.8, bottom: -1.8, top: 1.8, near: .03, far: 9 });
@@ -58,12 +58,19 @@ async function mount() {
     const planResponse = await fetch('./art-source/room-archetypes/finished-rooms-v1/curdworks-views.json');
     if (!planResponse.ok) throw new Error('The Curdworks lights could not be loaded.');
     const plan = (await planResponse.json()).curdworks;
-    for (const { position: [x, y, h], color, energy } of plan.lights) {
-      const light = new T.PointLight(new T.Color().fromArray(color), energy * .30, 5.5, 2);
+    room = await openCurdworks();
+    const offset = room.recipe.curdworksOffset;
+    const lights = [...plan.lights.map(({ position: [x,y,h], color, energy }) =>
+      ({ position: [x+offset.x,y+offset.y,h+offset.h], color, energy: energy*.25 })),
+      { position: [8.56,2.46,2.56], color: [1,.66,.36], energy: 32 },
+      { position: [4.86,1.6,1.94], color: [.66,.73,.77], energy: 24 },
+      { position: [7.05,4.51,2.98], color: [1,.74,.47], energy: 29 },
+    ];
+    for (const { position: [x, y, h], color, energy } of lights) {
+      const light = new T.PointLight(new T.Color().fromArray(color), energy, 5.5, 2);
       light.position.set(x, h, y);
       scene.add(light);
     }
-    room = await openCurdworks();
     const world = room.ownedWorld;
     scene.add(room.art);
     const first = world.readPose(ACTOR);
@@ -122,9 +129,10 @@ async function mount() {
         const cy = hudSafe.y + hudSafe.height / 2 - rect.y;
         camera.setViewOffset(width, height, width / 2 - cx, height / 2 - cy, width, height);
       }
-      // Follow along the aisle, with the eye kept inside the rear wall.
-      const eyeX = T.MathUtils.clamp(x + .24, room.start.x - .4, room.start.x + .4);
-      camera.position.set(eyeX, h + 1.92, Math.min(y + 2.56, room.bounds.maxY - .16));
+      const { minX, maxX, maxY, joinY } = room.recipe.roomEnvelope;
+      const insideBackRoom = y >= joinY;
+      const eyeX = T.MathUtils.clamp(x + .24, minX + .45, maxX - .45);
+      camera.position.set(eyeX, h + 1.92, Math.min(y + 2.56, (insideBackRoom ? maxY : joinY) - .19));
       camera.lookAt(x, h + .88, y - .5);
       camera.updateProjectionMatrix();
       key.position.set(x + .8, h + 3.1, y - .6);
@@ -135,6 +143,7 @@ async function mount() {
     function tick(seconds) {
       if (retired) return;
       ui.advanceInput(seconds);
+      if (!pauseOwners.size) world.advance(seconds);
       draw();
     }
     let previous;
@@ -151,8 +160,8 @@ async function mount() {
     if (!manual) raf = requestAnimationFrame(frame);
     if (manual) window.curdworksReview = {
       tick, close: dispose, dispatch: ui.dispatch, read: () => ({ ...world.readReview(), native: native.checkpoint(),
-        model: native.spec.id, outfit: garment.spec.id, surfaces: room.playtestEntry.scene.world.surfaces.length,
-        triangles: room.triangles, baseSceneId: room.baseSceneId, sceneId: room.playtestEntry.scene.id, doorYaw,
+        model: native.spec.id, outfit: garment.spec.id, surfaces: room.scene.world.surfaces.length,
+        triangles: room.triangles, sceneId: room.scene.id, doorYaw, recipe: room.recipe.poses,
         lastWalk, actions: ui.readActions().actions, controls: ui.readControls(), configuration: ui.readConfiguration() }),
     };
     addEventListener('pagehide', () => { void dispose(); }, { once: true });
@@ -165,6 +174,6 @@ async function mount() {
 
 mount().catch(error => {
   loading.hidden = false;
-  loading.textContent = 'Curdworks could not start. ' + error.message;
+  loading.textContent = 'The rooms could not start. ' + error.message;
   console.error(error);
 });

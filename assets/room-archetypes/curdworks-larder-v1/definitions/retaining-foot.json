@@ -1,0 +1,42 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "larder-kit:retaining-foot",
+  "contentVersion": "1.0.0",
+  "label": "Retaining masonry below the curing-room wall",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parameters": [],
+  "parts": [
+    {
+      "id": "footing",
+      "type": "solid",
+      "floorId": "local",
+      "material": "larder-kit:damp-stone",
+      "bounds": {
+        "min": {
+          "x": 0.0,
+          "y": -0.10400000214576721,
+          "h": 0.0
+        },
+        "max": {
+          "x": 2.0,
+          "y": 0.14399999380111694,
+          "h": 0.47999998927116394
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/curdworks-larder-v1/definitions/retaining-foot.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/curdworks-larder-v1/README.md"
+  }
+}

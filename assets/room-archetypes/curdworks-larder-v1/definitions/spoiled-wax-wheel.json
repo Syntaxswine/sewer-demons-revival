@@ -1,0 +1,59 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "larder-kit:spoiled-wax-wheel",
+  "contentVersion": "1.0.0",
+  "label": "Spoiled wax wheel",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parameters": [
+    {
+      "id": "mountH",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "unit": "metres"
+    }
+  ],
+  "parts": [
+    {
+      "id": "wheel",
+      "type": "solid",
+      "floorId": "local",
+      "material": "larder-kit:wax",
+      "bounds": {
+        "min": {
+          "x": -0.32709336280822754,
+          "y": -0.3465280830860138,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.3885780870914459,
+          "y": 0.35148629546165466,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.24344393610954285
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/curdworks-larder-v1/definitions/spoiled-wax-wheel.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/curdworks-larder-v1/README.md"
+  }
+}

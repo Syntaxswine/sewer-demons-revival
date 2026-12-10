@@ -1,10 +1,10 @@
 import * as T from '@nautilus-engine/renderer/render-effects/three';
 import { compileParts, openPartDefinition, openPartsDocument } from '@nautilus-engine/map-core/parts';
-import { compilePlaytestEntry, createCurdworksWorld } from './interactions.mjs';
+import { BODY, createCurdworksWorld } from './interactions.mjs';
 import { accessorData } from './packages/native-workshop/gltf.mjs';
 import { buildVisualTemplate } from './packages/native-workshop/three.mjs';
 
-const ROOM_PATH = 'assets/room-archetypes/finished-rooms-v1/curdworks-finished-v1.manifest.json';
+const ROOM_PATH = 'assets/room-archetypes/curdworks-larder-v1/joined.manifest.json';
 
 export async function checkedBytes(url, ref) {
   const response = await fetch(url);
@@ -16,10 +16,10 @@ export async function checkedBytes(url, ref) {
 }
 
 async function loadRoom() {
-  const [entry, door] = await Promise.all([fetch(ROOM_PATH), fetch('./larder-door.json')]);
-  if (!entry.ok || !door.ok) throw new Error('The Curdworks manifest or entry part could not be read.');
-  const [manifest, doorDefinition] = await Promise.all([entry.json(), door.json().then(openPartDefinition)]);
-  const arrangement = manifest.arrangements.find(a => a.id === 'curdworks-finished-v1');
+  const entry = await fetch(ROOM_PATH);
+  if (!entry.ok) throw new Error('The joined room manifest could not be read.');
+  const manifest = await entry.json();
+  const [arrangement] = manifest.arrangements;
   const cached = new Map();
   function bytes(ref) {
     if (!cached.has(ref.path)) cached.set(ref.path, checkedBytes(new URL(ref.path, document.baseURI), ref));
@@ -28,23 +28,19 @@ async function loadRoom() {
   const json = async ref => JSON.parse(new TextDecoder().decode(await bytes(ref)));
   const [partDocument, recipe, definitions, gltf] = await Promise.all([
     json(arrangement.document).then(openPartsDocument), json(arrangement.recipe),
-    Promise.all(manifest.components.map(c => json(c.definition).then(openPartDefinition))), json(arrangement.scene),
+    Promise.all([...manifest.components.map(c => c.definition), manifest.doorDefinition].map(ref => json(ref).then(openPartDefinition))),
+    json(arrangement.scene),
   ]);
-  const compiled = compileParts(partDocument, { definitions, bodyProfile: manifest.bodyProfile });
-  if (!compiled.ok) throw new Error('Curdworks could not be compiled: ' + JSON.stringify(compiled.diagnostics));
-  const { world, interactions } = compiled.scene;
-  if (world.floors.length !== 1 || world.links.length || world.entities.length || interactions.doors.length || interactions.stairs.length) {
-    throw new Error('The local Curdworks playtest requires the reviewed single-floor room.');
+  const compiled = compileParts(partDocument, { definitions, bodyProfile: BODY });
+  if (!compiled.ok) throw new Error('The joined rooms could not be compiled: ' + JSON.stringify(compiled.diagnostics));
+  const { world, interactions, renderBindings } = compiled.scene;
+  const doorBindings = renderBindings.filter(binding => binding.instanceId === 'larder-return');
+  const leaf = doorBindings.find(binding => binding.type === 'door-leaf');
+  if (world.floors.length !== 2 || interactions.stairs.length !== 1 || interactions.doors.length !== 1 || interactions.doors[0].id !== leaf?.doorId) {
+    throw new Error('The preview requires two floors, one native descent and one native door.');
   }
-  const playtestEntry = compilePlaytestEntry(partDocument, definitions, doorDefinition);
-  const settled = new Map(playtestEntry.scene.world.surfaces.map(surface => [surface.id, surface]));
-  if (world.surfaces.some(surface => JSON.stringify(settled.get(surface.id)) !== JSON.stringify(surface))) {
-    throw new Error('The playtest entry altered a reviewed room surface.');
-  }
-  const identity = { id: 'curdworks-interactions-v1', version: 1, sourcePin: 'c5084a21b30383b1aafed44422bb8e93e6ef3cb3' };
-  const [rearX, rearY, floor] = recipe.ordinaryAndLaneRoute.at(-1);
-  const position = { x: rearX, y: rearY - 2.4, h: floor };
-  const ownedWorld = createCurdworksWorld({ identity, scene: playtestEntry.scene, start: position });
+  const identity = { id: manifest.id, version: 1, sourcePin: 'f98cef12057cec28227e98f1b3acc94d79bba343' };
+  const ownedWorld = createCurdworksWorld({ identity, scene: compiled.scene, start: recipe.poses.spawn, curdworksOffset: recipe.curdworksOffset });
   const byURL = new Map(manifest.visualResources.map(ref => [new URL(ref.path, document.baseURI).href, ref]));
   const visualURL = new URL(arrangement.scene.path, document.baseURI);
   const visualBytes = uri => {
@@ -52,23 +48,13 @@ async function loadRoom() {
     if (!ref) throw new Error('The glTF uses an undeclared resource: ' + uri);
     return bytes(ref);
   };
-  return { identity, ownedWorld, playtestEntry, baseSceneId: compiled.scene.id, gltf, visualBytes,
-    start: position, bounds: { maxY: rearY + .8 } };
+  return { identity, ownedWorld, scene: compiled.scene, leaf, frame: doorBindings.filter(binding => binding.type === 'box'),
+    gltf, visualBytes, recipe };
 }
 
-function addEntryArt(art, { landing, frame, leaf }, ownedGeometry) {
+function addEntryArt(art, { frame, leaf }, ownedGeometry) {
   const group = new T.Group();
-  group.name = 'Curdworks return and landing';
-  for (const { source, instance } of landing) {
-    const donor = art.root.getObjectByName(source.id);
-    if (!donor || donor.matrixAutoUpdate) throw new Error('The landing tile donor is missing its baked placement.');
-    const copy = donor.clone(true);
-    copy.name = instance.id;
-    const { x, y, h } = instance.transform;
-    // The authored tile is repeated at the exact compiled grid placement.
-    copy.matrix.setPosition(x, h, y);
-    group.add(copy);
-  }
+  group.name = 'Door to Curdworks';
   const oak = art.materials.find(material => material.name === leaf.material);
   const iron = art.materials.find(material => material.name === 'curdworks-kit:iron');
   if (!oak || !iron) throw new Error('The Curdworks entry materials are missing.');
@@ -143,14 +129,19 @@ export async function openCurdworks() {
       }
     }
     art = buildVisualTemplate({ gltf, geometry, entryPath: ROOM_PATH }, textures);
+    for (const [index, descriptor] of gltf.materials.entries()) {
+      if (descriptor.alphaMode === 'BLEND') {
+        art.materials[index].transparent = true;
+        art.materials[index].depthWrite = false;
+      }
+    }
     let triangles = 0;
     art.root.traverse(object => {
       if (!object.isMesh) return;
       triangles += object.geometry.index.count / 3;
-      object.receiveShadow = /floor|deck/.test(object.name);
+      object.receiveShadow = /floor|deck|grade.flag|pallet/.test(object.name);
     });
-    if (triangles !== 104490) throw new Error('The Curdworks mesh inventory differs.');
-    const updateDoor = addEntryArt(art, room.playtestEntry, entryGeometry);
+    const updateDoor = addEntryArt(art, room, entryGeometry);
     return { ...room, art: art.root, triangles, updateDoor, dispose() { disposeArt(); room.ownedWorld.dispose(); } };
   } catch (error) {
     disposeArt();

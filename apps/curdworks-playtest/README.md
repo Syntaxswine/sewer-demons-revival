@@ -1,4 +1,4 @@
-# Curdworks playtest
+# Curdworks and Larder playtest
 
 The native Goat Worker wears Nautilus's `cloth-robe` art pilot and uses its
 distance-driven gait. Drag the shared walking joystick or use **WASD** or the
@@ -11,17 +11,15 @@ while a straight hit stops at contact. Curdworks keeps the Farmyard standing
 speed of 7.2 m/s at pace 1 and the Farmyard and Tinderbox control presets.
 The robed goat uses a 0.45 m radius and a 1.8 m standing height.
 
-The build reads the exact Curdworks parts document, definitions and glTF. A
-playtest assembly adds a native hinged door at the Larder return and a two-tile
-landing using the same floor module. The compiler retains all 443 original
-surfaces and adds the frame and landing. The rendered leaf follows the
-confirmed door state and its collision bounds. A closed leaf blocks walking on
-both sides. The engine refuses closing while the doorway is occupied, and
-walking beyond the finite landing refuses for lack of support.
+The [joined Toolbox assembly](../../docs/art/room-archetypes/curdworks-larder-v1/README.md)
+uses the original curing layout on the upper floor, with battered wheels and
+wet paving. The Larder door leads to a 0.48 m descent into the delivery bay.
+Walk straight onto the grade or choose the named action. The engine traverses
+that path to the other supported landing. The closed leaf blocks walking on
+both sides, and the engine refuses a close while the doorway is occupied.
 
-Inspect the wash trough and cutting bench from the central aisle. The landing
-is the end of the playable route. The Larder source association is recorded
-for later map assembly.
+Inspect the wash trough and cutting bench from the curing aisle. Inspect the
+spoiled pallet from the aisle on its left.
 
 ## Build and exercise a local preview
 

@@ -21,7 +21,7 @@ ROOM = 'c5084a21b30383b1aafed44422bb8e93e6ef3cb3'
 REVIVAL_READER = '8d10e4d2a18bfcef570519ace2b8a3cefecd2071'
 AFT = 'vendor/aft/781246a668c723d5a4c5463e70534cc04b6a5641/dist'
 OUTFIT = 'assets/goat-medieval-outfits/'
-ROOM_MANIFEST = 'assets/room-archetypes/finished-rooms-v1/curdworks-finished-v1.manifest.json'
+ROOM_MANIFEST = 'assets/room-archetypes/curdworks-larder-v1/joined.manifest.json'
 IMPORTS = re.compile(r'''(?:\bfrom\s*|\bimport\s*\(?\s*)['"](\.[^'"]+)['"]''')
 VENDOR_IMAGE = re.compile(r'''['"](\.\./\.\./vendor/[^'"]+\.(?:png|webp))['"]''')
 CSS_URL = re.compile(r'''url\(['"]?([^'"\s)]+)''')
@@ -116,23 +116,28 @@ def build(engine, target):
         ], engine_source)
         closure(ROOT, ['packages/native-workshop/gltf.mjs', 'packages/native-workshop/three.mjs'],
                 lambda name: (REVIVAL_READER, revision))
-        manifest = json.loads(materialize(ROOT, ROOM, room, ROOM_MANIFEST))
-        proof = json.loads(git(ROOT, 'cat-file', 'blob', f'{REVIVAL_READER}:art-source/room-archetypes/curdworks-walk-v1/trace.json'))
+        manifest = json.loads(add(ROOM_MANIFEST, (ROOT / ROOM_MANIFEST).read_bytes(), {'path': ROOM_MANIFEST}))
+        if manifest['id'] != 'curdworks-larder-v1':
+            raise ValueError('Expected the joined Curdworks and Larder manifest.')
         arrangement, = manifest['arrangements']
-        assert arrangement['scene'] == proof['visual']
-        refs = [*manifest['visualResources'], manifest['sourceData'], arrangement['recipe'], arrangement['document'],
+        refs = [*manifest['visualResources'], manifest['sourceData'], arrangement['recipe'], arrangement['document'], manifest['doorDefinition'],
                 *(component['definition'] for component in manifest['components'])]
         for ref in refs:
-            data = materialize(ROOT, ROOM, room, ref['path'])
+            name = ref['path']
+            safe_path(name)
+            if name in room:
+                data = materialize(ROOT, ROOM, room, name)
+            else:
+                data = add(name, (ROOT / name).read_bytes(), {'path': name})
             if ref['bytes'] != len(data) or ref['sha256'] != digest(data):
-                raise ValueError(f'Room manifest mismatch {ref["path"]}')
+                raise ValueError(f'Room manifest mismatch {name}')
         materialize(ROOT, ROOM, room, 'art-source/room-archetypes/finished-rooms-v1/curdworks-views.json')
-        for name in ('index.html', 'play.mjs', 'room.mjs', 'interactions.mjs', 'larder-door.json'):
+        for name in ('index.html', 'play.mjs', 'room.mjs', 'interactions.mjs'):
             source = ROOT / 'apps/curdworks-playtest' / name
             add(name, source.read_bytes().replace(b'\r\n', b'\n'), {'path': f'apps/curdworks-playtest/{name}'})
 
         files = [placed[name] for name in sorted(placed)]
-        audit = {'enginePin': ENGINE, 'localRobePilot': ROBE, 'roomPin': ROOM, 'roomSceneId': proof['sceneId'],
+        audit = {'enginePin': ENGINE, 'localRobePilot': ROBE, 'roomPin': ROOM, 'roomManifest': ROOM_MANIFEST,
                  'files': files, 'siteSHA256': digest(json.dumps(files, separators=(',', ':')).encode())}
         shutil.move(stage, extended(target))
         audit_path = extended(str(target) + '.audit.json')

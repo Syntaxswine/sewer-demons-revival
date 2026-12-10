@@ -1,0 +1,59 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "larder-kit:spoiled-blue-wheel",
+  "contentVersion": "1.0.0",
+  "label": "Spoiled blue wheel",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parameters": [
+    {
+      "id": "mountH",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "unit": "metres"
+    }
+  ],
+  "parts": [
+    {
+      "id": "wheel",
+      "type": "solid",
+      "floorId": "local",
+      "material": "larder-kit:blue",
+      "bounds": {
+        "min": {
+          "x": -0.3090765178203583,
+          "y": -0.30723315477371216,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.298463374376297,
+          "y": 0.31987884640693665,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.26794320344924927
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/curdworks-larder-v1/definitions/spoiled-blue-wheel.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/curdworks-larder-v1/README.md"
+  }
+}

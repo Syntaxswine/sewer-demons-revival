@@ -1,0 +1,59 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "larder-kit:spoiled-cut-wheel",
+  "contentVersion": "1.0.0",
+  "label": "Spoiled cut wheel",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parameters": [
+    {
+      "id": "mountH",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "unit": "metres"
+    }
+  ],
+  "parts": [
+    {
+      "id": "wheel",
+      "type": "solid",
+      "floorId": "local",
+      "material": "larder-kit:rind",
+      "bounds": {
+        "min": {
+          "x": -0.2818359136581421,
+          "y": -0.28848546743392944,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.29059022665023804,
+          "y": 0.29883918166160583,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.23178455233573914
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/curdworks-larder-v1/definitions/spoiled-cut-wheel.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/curdworks-larder-v1/README.md"
+  }
+}

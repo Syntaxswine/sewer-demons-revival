@@ -96,12 +96,14 @@ def pt(values):
     return dict(zip(('x', 'y', 'h'), values))
 
 
-def component(key, label, meshes, *, mount=False):
+def component(key, label, meshes, *, mount=False, directory=ASSETS / 'curdworks',
+              namespace='curdworks-kit', profiles=PROFILES, normal_maps=(),
+              guide='docs/art/room-archetypes/finished-rooms-v1/README.md'):
     """Write original continuous-scale meshes and conservative native solids."""
-    model = ASSETS / 'curdworks/components' / f'{key}.gltf'
+    model = directory / 'components' / f'{key}.gltf'
     model.parent.mkdir(parents=True, exist_ok=True)
-    path = ASSETS / 'curdworks/definitions' / f'{key}.json'
-    group = f'curdworks-kit:{key}'
+    path = directory / 'definitions' / f'{key}.json'
+    group = f'{namespace}:{key}'
     material_names = sorted({m['material'] for m in meshes})
     document = {
         'asset': {'version': '2.0', 'generator': 'Revival original Curdworks parts'}, 'scene': 0,
@@ -111,16 +113,21 @@ def component(key, label, meshes, *, mount=False):
     binary = bytearray()
 
     for mat in material_names:
-        rgb, roughness, metal, seed = PROFILES[mat]
+        rgb, roughness, metal, seed = profiles[mat]
         pbr = {'baseColorFactor': [1, 1, 1, 1], 'roughnessFactor': roughness, 'metallicFactor': metal}
         if seed is None:
             pbr['baseColorFactor'] = [*(value / 255 for value in rgb), 1]
         else:
-            texture = ASSETS / 'curdworks/materials' / f'{mat}.png'
+            texture = directory / 'materials' / f'{mat}.png'
             pbr['baseColorTexture'] = {'index': len(document['textures'])}
             document['textures'].append({'source': len(document['images'])})
             document['images'].append({'uri': relative(texture, model.parent)})
-        document['materials'].append({'name': f'curdworks-kit:{mat}', 'pbrMetallicRoughness': pbr})
+        material = {'name': f'{namespace}:{mat}', 'pbrMetallicRoughness': pbr}
+        if mat in normal_maps:
+            material['normalTexture'] = {'index': len(document['textures']), 'scale': .75}
+            document['textures'].append({'source': len(document['images'])})
+            document['images'].append({'uri': relative(directory / 'materials' / f'{mat}-normal.png', model.parent)})
+        document['materials'].append(material)
 
     def accessor(array, kind, index=False):
         a = np.asarray(array, dtype='<u4' if index else '<f4')
@@ -169,7 +176,7 @@ def component(key, label, meshes, *, mount=False):
             for side in query.values():
                 side['h'] = {'parameter': 'mountH', 'scale': 1, 'offset': side['h']}
         solids.append({'id': qid, 'type': 'solid', 'floorId': 'local',
-                       'material': 'curdworks-kit:' + material, 'bounds': query})
+                       'material': namespace + ':' + material, 'bounds': query})
     definition = {
         'kind': 'nautilus-part-definition', 'version': 1, 'id': group, 'contentVersion': '1.0.0',
         'label': label, 'profileId': 'native-aabb-parts-v1', 'floors': [{'id': 'local', 'elevationM': 0}],
@@ -177,7 +184,7 @@ def component(key, label, meshes, *, mount=False):
                          'unit': 'metres'}] if mount else []),
         'parts': solids,
         'source': {'project': 'Sewer Demons Revival', 'commit': None, 'path': relative(path),
-                   'notice': 'source/NOTICE.md', 'guide': 'docs/art/room-archetypes/finished-rooms-v1/README.md'},
+                   'notice': 'source/NOTICE.md', 'guide': guide},
     }
     write(path, definition)
     visual = reference(model)

@@ -1,0 +1,59 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "larder-kit:spoiled-gold-wheel",
+  "contentVersion": "1.0.0",
+  "label": "Spoiled gold wheel",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    }
+  ],
+  "parameters": [
+    {
+      "id": "mountH",
+      "type": "number",
+      "default": 0,
+      "min": 0,
+      "max": 3,
+      "unit": "metres"
+    }
+  ],
+  "parts": [
+    {
+      "id": "wheel",
+      "type": "solid",
+      "floorId": "local",
+      "material": "larder-kit:rind",
+      "bounds": {
+        "min": {
+          "x": -0.30933278799057007,
+          "y": -0.33936476707458496,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.0
+          }
+        },
+        "max": {
+          "x": 0.3696705102920532,
+          "y": 0.3221791088581085,
+          "h": {
+            "parameter": "mountH",
+            "scale": 1,
+            "offset": 0.2790016531944275
+          }
+        }
+      }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/curdworks-larder-v1/definitions/spoiled-gold-wheel.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/curdworks-larder-v1/README.md"
+  }
+}

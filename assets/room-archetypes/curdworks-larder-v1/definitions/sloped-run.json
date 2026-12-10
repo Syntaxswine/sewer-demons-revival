@@ -1,0 +1,114 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "larder-kit:sloped-run",
+  "contentVersion": "1.0.0",
+  "label": "Broad sloped stone run",
+  "profileId": "native-aabb-parts-v1",
+  "floors": [
+    {
+      "id": "local",
+      "elevationM": 0
+    },
+    {
+      "id": "upper",
+      "elevationM": 0.48
+    }
+  ],
+  "parameters": [],
+  "parts": [
+    {
+      "id": "grade.guard.0",
+      "type": "solid",
+      "floorId": "local",
+      "material": "larder-kit:brick",
+      "bounds": {
+        "min": {
+          "x": -1.0099999904632568,
+          "y": 2.5799999237060547,
+          "h": 0.0
+        },
+        "max": {
+          "x": -0.8899999856948853,
+          "y": 5.0,
+          "h": 0.6899999976158142
+        }
+      }
+    },
+    {
+      "id": "grade.guard.1",
+      "type": "solid",
+      "floorId": "local",
+      "material": "larder-kit:brick",
+      "bounds": {
+        "min": {
+          "x": 0.8899999856948853,
+          "y": 2.5799999237060547,
+          "h": 0.0
+        },
+        "max": {
+          "x": 1.0099999904632568,
+          "y": 5.0,
+          "h": 0.6899999976158142
+        }
+      }
+    },
+    {
+      "id": "grade",
+      "type": "stairs",
+      "floorId": "local",
+      "material": "larder-kit:damp-stone",
+      "from": {
+        "floorId": "upper",
+        "surfaceId": null,
+        "position": {
+          "x": 0,
+          "y": 5.507,
+          "h": 0.48
+        }
+      },
+      "to": {
+        "floorId": "local",
+        "surfaceId": null,
+        "position": {
+          "x": 0,
+          "y": 2.48,
+          "h": 0
+        }
+      },
+      "path": [
+        {
+          "x": 0,
+          "y": 5.507,
+          "h": 0.48
+        },
+        {
+          "x": 0,
+          "y": 4.49,
+          "h": 0.48
+        },
+        {
+          "x": 0,
+          "y": 2.58,
+          "h": 0
+        },
+        {
+          "x": 0,
+          "y": 2.48,
+          "h": 0
+        }
+      ],
+      "widthM": 1.0,
+      "clearanceM": 2.45,
+      "bidirectional": true,
+      "reachM": 0.68
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "assets/room-archetypes/curdworks-larder-v1/definitions/sloped-run.json",
+    "notice": "source/NOTICE.md",
+    "guide": "docs/art/room-archetypes/curdworks-larder-v1/README.md"
+  }
+}
