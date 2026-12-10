@@ -2,18 +2,26 @@
 
 The native Goat Worker wears Nautilus's `cloth-robe` art pilot and uses its
 distance-driven gait. Drag the shared walking joystick or use **WASD** or the
-**arrow keys**. **Enter** opens the shared setup menu. **Escape** closes it.
+**arrow keys**. Use **E** when one action is available, or choose its action
+button. **Enter** opens setup and **Escape** closes it.
 
-The published Nautilus player UI reads input and requests movement from the
-published default player world. Curdworks uses the Farmyard standing-walk
-default of 7.2 m/s at pace 1. The shared menu provides the walking pace and
-Farmyard and Tinderbox skins. The player uses a 0.45 m visual-clearance radius
-and 1.8 m standing height for this room. The camera follows inside the cellar.
+The published Nautilus player UI routes input to `walkActor` with the
+`disc-slide-v1` query profile. A glancing hit retains movement along the wall,
+while a straight hit stops at contact. Curdworks keeps the Farmyard standing
+speed of 7.2 m/s at pace 1 and the Farmyard and Tinderbox control presets.
+The robed goat uses a 0.45 m radius and a 1.8 m standing height.
 
-The build reads the exact Curdworks parts document, definitions and glTF
-resources. Browser compilation supplies the same 443 surfaces and native
-floor to the movement host. The playable area ends at the finite floor inside
-the room. The Larder passage remains a source association for map assembly.
+The build reads the exact Curdworks parts document, definitions and glTF. A
+playtest assembly adds a native hinged door at the Larder return and a two-tile
+landing using the same floor module. The compiler retains all 443 original
+surfaces and adds the frame and landing. The rendered leaf follows the
+confirmed door state and its collision bounds. A closed leaf blocks walking on
+both sides. The engine refuses closing while the doorway is occupied, and
+walking beyond the finite landing refuses for lack of support.
+
+Inspect the wash trough and cutting bench from the central aisle. The landing
+is the end of the playable route. The Larder source association is recorded
+for later map assembly.
 
 ## Build and exercise a local preview
 

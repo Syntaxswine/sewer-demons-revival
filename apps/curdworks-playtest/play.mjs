@@ -2,19 +2,21 @@ import * as T from '@nautilus-engine/renderer/render-effects/three';
 import { mountPlayerUI, createPlayerConfiguration, PLAYER_PORTS, providerPort } from '@nautilus-engine/map-core/player-ui';
 import { prepareNativeActor } from '@nautilus-engine/map-core/native-actors/three';
 import { bindGoatMedievalOutfit, goatOutfitResourceURL } from './packages/goat-medieval-outfit-art/three.js';
-import { ACTOR, checkedBytes, openCurdworks } from './room.mjs';
+import { ACTOR } from './interactions.mjs';
+import { checkedBytes, openCurdworks } from './room.mjs';
 
 const MODEL = 'goat';
 const ROBE = 'cloth-robe';
 const PAINT = { bytes: 733866, sha256: 'd6c5e837999b03fa0e6eb96d8ffad627f3bf350d2580a1f6ae32bc5d69c816ad' };
 const loading = document.querySelector('#loading');
 const viewport = document.querySelector('#view');
+const inspection = document.querySelector('#inspection');
 
 async function mount() {
   const renderer = new T.WebGLRenderer({ antialias: true });
   const canvas = renderer.domElement;
   canvas.tabIndex = 0;
-  canvas.setAttribute('aria-label', 'Curdworks. Use WASD, arrow keys or the walking joystick.');
+  canvas.setAttribute('aria-label', 'Curdworks. Use WASD, arrow keys or the walking joystick. Use E or an action button to interact.');
   viewport.append(canvas);
   renderer.setPixelRatio(Math.min(2, devicePixelRatio || 1));
   renderer.outputColorSpace = T.SRGBColorSpace;
@@ -96,11 +98,15 @@ async function mount() {
     };
     const configuration = createPlayerConfiguration({ content: room.identity, actorId: ACTOR });
     configuration.components = configuration.components.filter(c => c.id !== 'player.trains');
-    ui = await mountPlayerUI(document.querySelector('#controls'), { configuration, providers: [provider] });
+    ui = await mountPlayerUI(document.querySelector('#controls'), { configuration, providers: [provider], actionProviders: [world.actions] });
 
+    let doorYaw;
     function draw() {
       const pose = world.readPose(ACTOR);
       native.updateConfirmed(pose, { settle: !pauseOwners.size });
+      doorYaw = room.updateDoor(world.readOpen());
+      const description = pauseOwners.size ? '' : world.readInspection();
+      if (inspection.textContent !== description) inspection.textContent = description;
       const { x, y, h } = pose.position;
       const rect = canvas.getBoundingClientRect();
       const width = Math.max(1, Math.round(rect.width));
@@ -129,7 +135,6 @@ async function mount() {
     function tick(seconds) {
       if (retired) return;
       ui.advanceInput(seconds);
-      if (!pauseOwners.size) world.advance(seconds);
       draw();
     }
     let previous;
@@ -145,9 +150,10 @@ async function mount() {
     draw();
     if (!manual) raf = requestAnimationFrame(frame);
     if (manual) window.curdworksReview = {
-      tick, close: dispose, read: () => ({ actor: world.read(ACTOR).actor, native: native.checkpoint(),
-        model: native.spec.id, outfit: garment.spec.id, surfaces: room.surfaces, triangles: room.triangles,
-        sceneId: room.compiledSceneId, lastWalk, controls: ui.readControls(), configuration: ui.readConfiguration() }),
+      tick, close: dispose, dispatch: ui.dispatch, read: () => ({ ...world.readReview(), native: native.checkpoint(),
+        model: native.spec.id, outfit: garment.spec.id, surfaces: room.playtestEntry.scene.world.surfaces.length,
+        triangles: room.triangles, baseSceneId: room.baseSceneId, sceneId: room.playtestEntry.scene.id, doorYaw,
+        lastWalk, actions: ui.readActions().actions, controls: ui.readControls(), configuration: ui.readConfiguration() }),
     };
     addEventListener('pagehide', () => { void dispose(); }, { once: true });
     addEventListener('pageshow', e => { if (e.persisted) location.reload(); });

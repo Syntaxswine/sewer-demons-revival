@@ -1,0 +1,46 @@
+{
+  "kind": "nautilus-part-definition",
+  "version": 1,
+  "id": "curdworks-playtest:larder-door",
+  "contentVersion": "1.0.0",
+  "label": "Larder return",
+  "profileId": "native-aabb-parts-v1",
+  "parameters": [],
+  "floors": [{ "id": "local", "elevationM": 0 }],
+  "parts": [
+    {
+      "id": "frame",
+      "type": "wall",
+      "floorId": "local",
+      "material": "curdworks-kit:oak",
+      "axis": "x",
+      "origin": { "x": -1.06, "y": 0, "h": 0 },
+      "lengthM": 2.12,
+      "heightM": 2.5,
+      "thicknessM": 0.16,
+      "openings": [{ "id": "entry", "enabled": true, "offsetM": 0.28, "widthM": 1.56, "heightM": 2.42, "bottomM": 0 }]
+    },
+    {
+      "id": "door",
+      "type": "door",
+      "floorId": "local",
+      "material": "curdworks-kit:oak",
+      "portalId": "entry",
+      "axis": "x",
+      "origin": { "x": -0.78, "y": 0, "h": 0 },
+      "hand": "end",
+      "hingeInsetM": 0.04,
+      "leaf": { "widthM": 1.48, "heightM": 2.39, "thicknessM": 0.07, "offsetM": 0, "bottomM": 0 },
+      "swing": -1,
+      "reachM": 2.2,
+      "initial": { "open": false, "locked": false }
+    }
+  ],
+  "source": {
+    "project": "Sewer Demons Revival",
+    "commit": null,
+    "path": "apps/curdworks-playtest/larder-door.json",
+    "notice": "Original Curdworks playtest part",
+    "guide": "apps/curdworks-playtest/README.md"
+  }
+}

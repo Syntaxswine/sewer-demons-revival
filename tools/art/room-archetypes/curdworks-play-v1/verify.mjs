@@ -10,9 +10,17 @@ const audit = JSON.parse(await readFile(site + '.audit.json', 'utf8'));
 const { withArtReview } = await import(pathToFileURL(join(site, 'tools/art-review-browser.mjs')));
 const joystickName = 'Walking joystick; drag to move, or use WASD and arrow keys';
 const read = page => page.evaluate(() => window.curdworksReview.read());
-const tick = (page, frames = 1) => page.evaluate(frames => {
-  for (let i = 0; i < frames; i++) window.curdworksReview.tick(.05);
-}, frames);
+const tick = (page, frames = 1, seconds = .05) => page.evaluate(({ frames, seconds }) => {
+  for (let i = 0; i < frames; i++) window.curdworksReview.tick(seconds);
+}, { frames, seconds });
+async function step(page, keys, frames = 1, seconds = .05) {
+  for (const key of keys) await page.keyboard.down(key);
+  try { await tick(page, frames, seconds); }
+  finally { for (const key of keys) await page.keyboard.up(key); }
+  return read(page);
+}
+const action = (page, name) => page.getByRole('button', { name, exact: true });
+const dispatch = (page, intent) => page.evaluate(intent => window.curdworksReview.dispatch(intent), intent);
 const near = (a, b, tolerance = 1e-7) => assert.ok(Math.abs(a - b) < tolerance, `${a} != ${b}`);
 const resume = async (page, base) => {
   await page.goto(base + '/?review=1');
@@ -22,18 +30,21 @@ const resume = async (page, base) => {
   await page.getByRole('application', { name: joystickName }).waitFor({ state: 'visible' });
 };
 
-await withArtReview('Curdworks shared walking, collision, pause and real touch joystick', async ({ page, browser, baseURL, out }) => {
+await withArtReview('Curdworks shared walking, wall sliding and room actions', async ({ page, browser, baseURL, out }) => {
   await page.setViewportSize({ width: 1120, height: 720 });
   await resume(page, baseURL);
   const initial = await read(page);
-  assert.equal(initial.sceneId, audit.roomSceneId);
-  assert.equal(initial.surfaces, 443);
+  assert.equal(initial.baseSceneId, audit.roomSceneId);
+  assert.notEqual(initial.sceneId, initial.baseSceneId);
+  assert.equal(initial.surfaces, 450);
   assert.equal(initial.triangles, 104490);
   assert.equal(initial.model, 'goat');
   assert.equal(initial.outfit, 'cloth-robe');
   assert.equal(initial.actor.speedMps, 7.2);
   assert.equal(initial.controls.context.mode, 'on-foot');
   assert.equal(initial.controls.inputOwner, null);
+  assert.equal(initial.door.open, false);
+  assert.equal(initial.actions.length, 0);
 
   await page.keyboard.down('w');
   await tick(page, 3);
@@ -65,6 +76,20 @@ await withArtReview('Curdworks shared walking, collision, pause and real touch j
   near((await read(page)).actor.position.x, fixtureContact.actor.position.x, 1e-5);
 
   await resume(page, baseURL);
+  const headOn = await step(page, ['s'], 13);
+  assert.equal(headOn.movement.profile, 'disc-slide-v1');
+  const rearWall = headOn.movement.contacts[0].id;
+  assert.equal(Buffer.from(rearWall.split(':')[2], 'base64url').toString(), 'rear-stonework');
+  const stopped = await step(page, ['s']);
+  near(stopped.actor.position.y, headOn.actor.position.y);
+  near(stopped.actor.position.x, headOn.actor.position.x);
+  const slid = await step(page, ['s', 'd']);
+  assert.ok(slid.movement.contacts.some(contact => contact.id === rearWall));
+  near(slid.actor.position.y, stopped.actor.position.y, 1e-5);
+  assert.ok(slid.actor.position.x - stopped.actor.position.x > .15);
+  assert.deepEqual(slid.native.last.position, slid.actor.position);
+
+  await resume(page, baseURL);
   await page.keyboard.down('w');
   await tick(page, 2);
   await page.locator('.pui-menu-button').click();
@@ -77,13 +102,65 @@ await withArtReview('Curdworks shared walking, collision, pause and real touch j
   await tick(page, 2);
   assert.deepEqual((await read(page)).actor.position, paused.actor.position);
 
-  await page.keyboard.down('ArrowUp');
-  await tick(page, 32);
-  await page.keyboard.up('ArrowUp');
-  const edge = await read(page);
-  assert.ok(edge.actor.position.y >= 4.45 - 1e-6 && edge.actor.position.y < 4.9);
-  assert.equal(edge.actor.floorId, initial.actor.floorId);
-  await page.screenshot({ path: join(out, 'desktop.png') });
+  const closed = await step(page, ['ArrowUp'], 32);
+  near(closed.actor.position.y, closed.door.closedBounds.max.y + initial.actor.radiusM, 1e-5);
+  assert.ok(closed.movement.contacts.some(contact => contact.id === closed.door.id));
+  const oldOffer = closed.actions.find(entry => entry.actionId === closed.door.id).intent;
+  await page.screenshot({ path: join(out, 'door-closed.png') });
+  await page.keyboard.press('e');
+  await tick(page);
+  const opened = await read(page);
+  assert.equal(opened.door.open, true);
+  near(Math.abs(opened.doorYaw - closed.doorYaw), Math.PI / 2);
+  assert.deepEqual(opened.actor.position, closed.actor.position);
+  assert.equal(opened.interactionRevision, closed.interactionRevision + 1);
+  await page.screenshot({ path: join(out, 'door-open.png') });
+  assert.equal((await dispatch(page, oldOffer)).code, 'STALE_ACTION');
+
+  const occupied = await step(page, ['ArrowUp']);
+  assert.equal(await action(page, 'Close Larder door').isDisabled(), true);
+  const closeOffer = occupied.actions.find(entry => entry.actionId === occupied.door.id).intent;
+  assert.equal((await dispatch(page, closeOffer)).code, 'DOOR_OCCUPIED');
+  assert.deepEqual((await read(page)).door, occupied.door);
+  await step(page, ['ArrowUp']);
+  const landing = await step(page, ['ArrowUp'], 1, .035);
+  assert.ok(landing.actor.position.y < 3.55 && landing.actor.position.y > 3.45);
+  assert.equal(landing.actor.floorId, initial.actor.floorId);
+  const edge = await step(page, ['ArrowUp']);
+  assert.equal(edge.lastWalk.code, 'NO_SUPPORT');
+  assert.deepEqual(edge.actor, landing.actor);
+  await action(page, 'Close Larder door').click();
+  await tick(page);
+  const reclosed = await read(page);
+  assert.equal(reclosed.door.open, false);
+  near(reclosed.doorYaw, closed.doorYaw);
+  await page.locator('canvas').focus();
+  const outsideContact = await step(page, ['s'], 3);
+  near(outsideContact.actor.position.y, outsideContact.door.closedBounds.min.y - initial.actor.radiusM, 1e-5);
+  assert.ok(outsideContact.movement.contacts.some(contact => contact.id === outsideContact.door.id));
+  await action(page, 'Open Larder door').click();
+  await page.locator('canvas').focus();
+  const returnInside = await step(page, ['s'], 4);
+  assert.equal(returnInside.door.open, true);
+  assert.ok(returnInside.actor.position.y > 4.9);
+
+  const inspections = [];
+  for (const [label, description] of [
+    ['Inspect wash trough', 'A metal spout hangs over the stone wash trough.'],
+    ['Inspect cutting bench', 'A cut wheel and an intact wheel sit on the board.'],
+  ]) {
+    const approach = await step(page, ['s'], 4);
+    assert.equal(await action(page, label).isEnabled(), true);
+    assert.equal(await page.locator('#inspection').textContent(), '');
+    await page.keyboard.press('e');
+    await tick(page);
+    const inspected = await read(page);
+    assert.deepEqual(inspected.actor, approach.actor);
+    assert.equal(inspected.interactionRevision, approach.interactionRevision);
+    assert.equal(await page.locator('#inspection').textContent(), description);
+    inspections.push(label);
+  }
+  await page.screenshot({ path: join(out, 'inspection.png') });
   await page.evaluate(() => window.curdworksReview.close());
 
   await resume(page, baseURL);
@@ -120,12 +197,27 @@ await withArtReview('Curdworks shared walking, collision, pause and real touch j
     await tick(touch, 4);
     assert.deepEqual((await read(touch)).actor.position, walking.actor.position);
     await touch.screenshot({ path: join(out, 'touch.png') });
+
+    const full = { x: centre.x, y: centre.y - box.width * .35 };
+    await cdp.send('Input.dispatchTouchEvent', { type: 'touchStart', touchPoints: [centre] });
+    try {
+      await cdp.send('Input.dispatchTouchEvent', { type: 'touchMove', touchPoints: [full] });
+      await tick(touch, 24);
+    } finally { await cdp.send('Input.dispatchTouchEvent', { type: 'touchCancel', touchPoints: [] }); }
+    await action(touch, 'Open Larder door').tap();
+    await tick(touch);
+    assert.equal((await read(touch)).door.open, true);
     await touch.evaluate(() => window.curdworksReview.close());
     await writeFile(join(out, 'proof.json'), JSON.stringify({
-      exactSceneId: initial.sceneId, compiledSurfaces: initial.surfaces, model: initial.model, outfit: initial.outfit,
+      baseSceneId: initial.baseSceneId, sceneId: initial.sceneId, compiledSurfaces: initial.surfaces,
+      model: initial.model, outfit: initial.outfit,
       farmyardWalkingSpeedMps: initial.actor.speedMps, keyboardTravelM: initial.actor.position.y - forward.actor.position.y,
       diagonalTravelM: Math.hypot(dx, dy), halfStickTravelM: travel, tinderboxPresetTravelIn50MsM: tinderboxTravel,
-      fixtureContact: fixtureContact.actor.position, unsupportedEdge: edge.actor.position,
+      fixtureContact: fixtureContact.actor.position, wallSlide: { surfaceId: rearWall, before: stopped.actor.position, after: slid.actor.position },
+      door: { id: initial.door.id, insideStop: closed.actor.position, outsideStop: outsideContact.actor.position,
+        unsupportedEdge: edge.actor.position, returnInside: returnInside.actor.position,
+        occupiedRefusal: 'DOOR_OCCUPIED', staleRefusal: 'STALE_ACTION', openByKey: true, touchOpen: true },
+      inspections,
       keyboardRelease: true, touchCancel: true, menuPause: true, exactConfirmedNativePose: true,
     }, null, 2) + '\n');
   } finally { await touchContext.close(); }
@@ -149,4 +241,4 @@ await withArtReview('Curdworks shared walking, collision, pause and real touch j
   }
   assert.ok(presentedMovement, 'The focused ordinary live clock must present movement.');
 }, { source: true, owner: '01a21a6d-81eb-73d2-84cf-ff04c4914472', output: reviewName, timeoutMs: 150000 });
-console.log('Curdworks passed the real keyboard, touch, pause and live-clock checks.');
+console.log('Curdworks passed real keyboard, touch, wall-slide, door, inspection, pause and live-clock checks.');

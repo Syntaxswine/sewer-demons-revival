@@ -1,12 +1,10 @@
 import * as T from '@nautilus-engine/renderer/render-effects/three';
 import { compileParts, openPartDefinition, openPartsDocument } from '@nautilus-engine/map-core/parts';
-import { DEFAULT_WALK_SPEED_MPS } from '@nautilus-engine/map-core/interactions';
-import { createDefaultWorld } from '@nautilus-engine/map-core/player-setup';
+import { compilePlaytestEntry, createCurdworksWorld } from './interactions.mjs';
 import { accessorData } from './packages/native-workshop/gltf.mjs';
 import { buildVisualTemplate } from './packages/native-workshop/three.mjs';
 
 const ROOM_PATH = 'assets/room-archetypes/finished-rooms-v1/curdworks-finished-v1.manifest.json';
-export const ACTOR = 'robed-traveller';
 
 export async function checkedBytes(url, ref) {
   const response = await fetch(url);
@@ -18,9 +16,9 @@ export async function checkedBytes(url, ref) {
 }
 
 async function loadRoom() {
-  const entry = await fetch(ROOM_PATH);
-  if (!entry.ok) throw new Error('The Curdworks manifest could not be read.');
-  const manifest = await entry.json();
+  const [entry, door] = await Promise.all([fetch(ROOM_PATH), fetch('./larder-door.json')]);
+  if (!entry.ok || !door.ok) throw new Error('The Curdworks manifest or entry part could not be read.');
+  const [manifest, doorDefinition] = await Promise.all([entry.json(), door.json().then(openPartDefinition)]);
   const arrangement = manifest.arrangements.find(a => a.id === 'curdworks-finished-v1');
   const cached = new Map();
   function bytes(ref) {
@@ -38,21 +36,15 @@ async function loadRoom() {
   if (world.floors.length !== 1 || world.links.length || world.entities.length || interactions.doors.length || interactions.stairs.length) {
     throw new Error('The local Curdworks playtest requires the reviewed single-floor room.');
   }
-  const identity = { id: 'curdworks-finished-v1', version: 1, sourcePin: 'c5084a21b30383b1aafed44422bb8e93e6ef3cb3' };
+  const playtestEntry = compilePlaytestEntry(partDocument, definitions, doorDefinition);
+  const settled = new Map(playtestEntry.scene.world.surfaces.map(surface => [surface.id, surface]));
+  if (world.surfaces.some(surface => JSON.stringify(settled.get(surface.id)) !== JSON.stringify(surface))) {
+    throw new Error('The playtest entry altered a reviewed room surface.');
+  }
+  const identity = { id: 'curdworks-interactions-v1', version: 1, sourcePin: 'c5084a21b30383b1aafed44422bb8e93e6ef3cb3' };
   const [rearX, rearY, floor] = recipe.ordinaryAndLaneRoute.at(-1);
   const position = { x: rearX, y: rearY - 2.4, h: floor };
-  // This playtest keeps the standing mover and the Farmyard speed. Its native
-  // goat needs a wider visual envelope than the earlier ordinary-body proof.
-  const ownedWorld = createDefaultWorld({ kind: 'nautilus-player-content', version: 1, identity,
-    world: { ...world.bounds, id: world.id, name: world.name, floorCount: 1,
-      storyHeightM: manifest.standardFloorSpacingM, groundHeightM: world.floors[0].elevationM },
-    surfaces: world.surfaces, interactions: { doors: [], stairs: [] },
-    actors: [{ id: ACTOR, floorId: world.floors[0].id, position, radiusM: .45, heightM: 1.8,
-      speedMps: DEFAULT_WALK_SPEED_MPS }], resources: { [ACTOR]: {} }, appearance: { ground: 0x2a2017, sky: 0x1c1714 },
-  }, { actorId: ACTOR });
-  if (JSON.stringify(ownedWorld.read().world.surfaces) !== JSON.stringify(world.surfaces)) {
-    throw new Error('The player world altered the compiled room surfaces.');
-  }
+  const ownedWorld = createCurdworksWorld({ identity, scene: playtestEntry.scene, start: position });
   const byURL = new Map(manifest.visualResources.map(ref => [new URL(ref.path, document.baseURI).href, ref]));
   const visualURL = new URL(arrangement.scene.path, document.baseURI);
   const visualBytes = uri => {
@@ -60,17 +52,70 @@ async function loadRoom() {
     if (!ref) throw new Error('The glTF uses an undeclared resource: ' + uri);
     return bytes(ref);
   };
-  return { identity, ownedWorld, compiledSceneId: compiled.scene.id, gltf, visualBytes, surfaces: world.surfaces.length,
+  return { identity, ownedWorld, playtestEntry, baseSceneId: compiled.scene.id, gltf, visualBytes,
     start: position, bounds: { maxY: rearY + .8 } };
+}
+
+function addEntryArt(art, { landing, frame, leaf }, ownedGeometry) {
+  const group = new T.Group();
+  group.name = 'Curdworks return and landing';
+  for (const { source, instance } of landing) {
+    const donor = art.root.getObjectByName(source.id);
+    if (!donor || donor.matrixAutoUpdate) throw new Error('The landing tile donor is missing its baked placement.');
+    const copy = donor.clone(true);
+    copy.name = instance.id;
+    const { x, y, h } = instance.transform;
+    // The authored tile is repeated at the exact compiled grid placement.
+    copy.matrix.setPosition(x, h, y);
+    group.add(copy);
+  }
+  const oak = art.materials.find(material => material.name === leaf.material);
+  const iron = art.materials.find(material => material.name === 'curdworks-kit:iron');
+  if (!oak || !iron) throw new Error('The Curdworks entry materials are missing.');
+  function box(parent, material, x, y, z, width, height, depth) {
+    const geometry = new T.BoxGeometry(width, height, depth);
+    ownedGeometry.push(geometry);
+    const mesh = new T.Mesh(geometry, material);
+    mesh.position.set(x, y, z);
+    mesh.castShadow = true;
+    mesh.receiveShadow = true;
+    parent.add(mesh);
+  }
+  for (const { bounds: { min, max } } of frame) {
+    box(group, oak, (min.x + max.x) / 2, (min.h + max.h) / 2, (min.y + max.y) / 2,
+      max.x - min.x, max.h - min.h, max.y - min.y);
+  }
+  const pivot = new T.Group();
+  pivot.position.set(leaf.hinge.x, leaf.hinge.h, leaf.hinge.y);
+  const { widthM: width, heightM: height, thicknessM: depth, offsetM: offset, bottomM: bottom } = leaf.leaf;
+  const boardWidth = width / 7;
+  box(pivot, oak, offset + width / 2, bottom + height / 2, 0, width, height, depth - .014);
+  for (let i = 0; i < 7; i++) {
+    box(pivot, oak, offset + (i + .5) * boardWidth, bottom + height / 2, 0, boardWidth - .003, height, depth - .006);
+  }
+  for (const face of [-1, 1]) {
+    for (const rail of [.27, .72]) {
+      box(pivot, iron, offset + width / 2, bottom + height * rail, face * (depth / 2 - .003), width - .09, .075, .006);
+    }
+    box(pivot, iron, offset + width - .16, bottom + height * .46, face * (depth / 2 - .003), .13, .17, .006);
+  }
+  group.add(pivot);
+  art.root.add(group);
+  return open => {
+    pivot.rotation.y = open ? leaf.openYawRadians : leaf.closedYawRadians;
+    return pivot.rotation.y;
+  };
 }
 
 export async function openCurdworks() {
   const room = await loadRoom();
   const { gltf, visualBytes } = room;
   const textures = new Map(), bitmaps = [];
+  const entryGeometry = [];
   let art;
   const disposeArt = () => {
     art?.dispose();
+    for (const geometry of entryGeometry) geometry.dispose();
     for (const texture of textures.values()) texture.dispose();
     for (const bitmap of bitmaps) bitmap.close();
   };
@@ -105,7 +150,8 @@ export async function openCurdworks() {
       object.receiveShadow = /floor|deck/.test(object.name);
     });
     if (triangles !== 104490) throw new Error('The Curdworks mesh inventory differs.');
-    return { ...room, art: art.root, triangles, dispose() { disposeArt(); room.ownedWorld.dispose(); } };
+    const updateDoor = addEntryArt(art, room.playtestEntry, entryGeometry);
+    return { ...room, art: art.root, triangles, updateDoor, dispose() { disposeArt(); room.ownedWorld.dispose(); } };
   } catch (error) {
     disposeArt();
     room.ownedWorld.dispose();
